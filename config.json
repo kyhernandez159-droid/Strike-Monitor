@@ -1,0 +1,40 @@
+{
+  "_comment": "Edit this file to tune the bot. Channels are public Telegram channels read through their t.me/s/ web preview.",
+
+  "channels": [
+    {"handle": "eyes_everywhere_ua",   "role": "local",    "default_place": "zaporizhzhia", "note": "Kyle's #1. Drone-by-drone tracking + 'Вибух' posts"},
+    {"handle": "operatyvnohlep",       "role": "local",    "default_place": "zaporizhzhia", "note": "Kyle's #2"},
+    {"handle": "info_zp",              "role": "local",    "default_place": "zaporizhzhia", "note": "Kyle's #4"},
+    {"handle": "suspilnezaporizhzhya", "role": "local",    "default_place": "zaporizhzhia", "note": "Kyle's #5, Suspilne regional"},
+    {"handle": "yuzhny_front_ZOV",     "role": "claims",   "default_place": null,           "note": "Kyle's #6. Russian-side channel: target claims, slow"},
+    {"handle": "kpszsu",               "role": "airforce", "default_place": null,           "note": "Ukrainian Air Force: live drone/missile tracks + morning tally"},
+    {"handle": "suspilnenews",         "role": "national", "default_place": null,           "note": "Suspilne national: 'Вибухи в <city>' posts"},
+    {"handle": "astrapress",           "role": "russia",   "default_place": null,           "note": "ASTRA: explosions/attacks inside Russia"}
+  ],
+
+  "series": {
+    "_comment": "A series = at least min_impacts separate impact events in the same region within window_minutes.",
+    "min_impacts": 2,
+    "window_minutes": 180,
+    "merge_minutes": 5,
+    "merge_minutes_news": 45,
+    "alert_max_age_minutes": 90,
+    "update_at": [5, 10, 20, 40],
+    "group_by": "region",
+    "wave_min_regions": 3,
+    "wave_window_minutes": 60
+  },
+
+  "weights": {
+    "_comment": "Not used for filtering yet; recorded for the dashboard so you can tune later.",
+    "ukraine": 0.7,
+    "russia": 0.3
+  },
+
+  "display_timezones": ["Europe/Kyiv", "America/New_York"],
+
+  "pages_per_channel": 5,
+  "keep_days": 30,
+  "firms_every_minutes": 60,
+  "firms_bbox": "22,44,50,57"
+}

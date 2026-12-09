@@ -1,0 +1,137 @@
+"""Offline tests built from real posts captured 2026-12-09. Run: python -m unittest discover tests"""
+import os
+import sys
+import unittest
+from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import monitor as m  # noqa: E402
+from places import find_places  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CFG = {"series": {"min_impacts": 2, "window_minutes": 180, "merge_minutes": 5,
+                  "wave_min_regions": 3, "wave_window_minutes": 60},
+       "display_timezones": ["Europe/Kyiv", "America/New_York"]}
+LOCAL = {"role": "local", "default_place": "zaporizhzhia"}
+NATIONAL = {"role": "national", "default_place": None}
+
+TALLY = ("⚡️ ЗБИТО/ПОДАВЛЕНО 117 ВОРОЖИХ ЦІЛЕЙ➖➖➖У ніч на 06 грудня (з 18:00 05грудня) противник атакував 127 ударними "
+         "БпЛА типу Shahed (54 із них – реактивні), Гербера, дронами-імітаторами типу “Пародія” із напрямків: Орел, Міллерово."
+         "Повітряний напад відбивали авіація.💥 За попередніми даними, станом на 07:30 протиповітряною обороною збито/подавлено "
+         "117 ворожих БпЛА типу Shahed. Атака триває.Зафіксовано влучання засобів повітряного нападу противника на шести "
+         "локаціях, а також падіння збитих (уламки) на п’яти локаціях.")
+TALLY2 = ("⚡️ ЗБИТО/ПОДАВЛЕНО 50 ВОРОЖИХ ЦІЛЕЙ У ніч на 09 грудня (з 18:00 08 грудня) противник атакував балістичними "
+          "ракетами Іскандер-М/С-400/Циркон із Брянської та Ростовської обл., 76 ударними БпЛА типу Shahed (усі — реактивні). "
+          "Повітряний напад відбивали авіація. збито/подавлено 50 ворожих БпЛА. Зафіксовано влучання засобів повітряного "
+          "нападу противника на 24 локаціях, а також падіння збитих БпЛА (уламків) на 4 локаціях.")
+
+
+def post(ch, i, t, text):
+    return {"ch": ch, "id": i, "t": t, "text": text}
+
+
+class TestParse(unittest.TestCase):
+    def test_preview(self):
+        with open(os.path.join(HERE, "fixture_operatyvnohlep.html"), encoding="utf-8") as f:
+            ps = m.parse_preview(f.read())
+        self.assertEqual([p["id"] for p in ps], [233527, 233528, 233530])
+        self.assertEqual(ps[1]["text"], "Вибух")
+        self.assertEqual(ps[1]["t"], "2026-12-09T15:17:40+00:00")
+        # reply quote must not leak into the message's own text
+        self.assertTrue(ps[2]["text"].startswith("Збиття"))
+
+    def test_tally(self):
+        d = m.parse_tally(TALLY)
+        self.assertEqual((d["drones_launched"], d["downed_total"], d["hit_locations"], d["debris_locations"]),
+                         (127, 117, 6, 5))
+        d = m.parse_tally(TALLY2)
+        self.assertEqual((d["drones_launched"], d["downed_total"], d["hit_locations"], d["debris_locations"]),
+                         (76, 50, 24, 4))
+        self.assertIsNone(d["missiles_launched"])
+        self.assertTrue(d["missiles_mentioned"])
+
+
+class TestClassify(unittest.TestCase):
+    def test_kinds(self):
+        self.assertEqual(m.classify("Вибух", "local"), "impact")
+        self.assertEqual(m.classify("❗ Вибух", "local"), "impact")
+        self.assertEqual(m.classify("У Запоріжжі знов лунають звуки вибухів", "local"), "impact")
+        self.assertEqual(m.classify("27 человек доставили в больницы Таганрога из-за атаки ВСУ", "russia"), "impact")
+        self.assertEqual(m.classify("🛵 БпЛА на Харків з півночі", "airforce"), "threat")
+        self.assertEqual(m.classify("Реактивні БпЛА курсом на Запоріжжя з півдня", "local"), "threat")
+        self.assertIsNone(m.classify("🟢 ВІДБІЙ", "local"))
+        self.assertIsNone(m.classify("На Кічкас", "local"))
+
+    def test_targets(self):
+        self.assertIn("commercial", m.tags("В Чернигове попадание по торговому центру", m.TARGETS))
+        self.assertIn("oil & gas", m.tags("СБУ уразила нафтобазу «Дінська»", m.TARGETS))
+        self.assertIn("residential", m.tags("квартира, яка постраждала внаслідок прильоту", m.TARGETS))
+
+
+class TestPlaces(unittest.TestCase):
+    def test_places(self):
+        self.assertEqual(find_places("Вибухи в Києві, повідомляють наші кореспонденти")[0]["city"], "Kyiv")
+        self.assertEqual(find_places("27 человек доставили в больницы Таганрога")[0]["city"], "Taganrog")
+        self.assertEqual(find_places("В Чернигове попадание по торговому центру")[0]["city"], "Chernihiv")
+        self.assertEqual(find_places("🏍 Київщина: реактивні БпЛА на Красятичі, Іванків")[0]["region"], "Kyiv")
+        self.assertEqual(find_places("уразила нафтобазу «Дінська» в Краснодарському краї")[0]["region"], "Krasnodar")
+        self.assertEqual(find_places("Вибух"), [])
+
+
+class TestSeries(unittest.TestCase):
+    def build(self, posts, cfgs):
+        events = []
+        for p, c in zip(posts, cfgs):
+            k = m.classify(p["text"], c["role"])
+            if k == "impact":
+                m.add_to_events(events, m.report_from_post(p, c, k), 5)
+        return events
+
+    def test_zaporizhzhia_morning(self):
+        # Real sequence 2026-12-09 15:17-15:19 UTC: three channels report the same explosion,
+        # and operatyvnohlep posts a second "Вибух" 2 min later.
+        posts = [post("eyes_everywhere_ua", 197695, "2026-12-09T15:17:10+00:00", "Вибух"),
+                 post("operatyvnohlep", 233528, "2026-12-09T15:17:40+00:00", "Вибух"),
+                 post("info_zp", 177771, "2026-12-09T15:17:50+00:00", "❗ Вибух"),
+                 post("operatyvnohlep", 233530, "2026-12-09T15:19:08+00:00", "Вибух")]
+        events = self.build(posts, [LOCAL] * 4)
+        self.assertEqual(len(events), 2)            # cross-channel reposts merged
+        self.assertEqual(len(events[0]["reports"]), 3)
+        state = {}
+        now = datetime(2026, 12, 9, 15, 25, tzinfo=timezone.utc)
+        alerts = m.detect(events, state, CFG, now)
+        self.assertEqual([a["type"] for a in alerts], ["series"])
+        self.assertEqual(alerts[0]["region"], "Zaporizhzhia")
+        txt = m.render_alert(alerts[0], CFG, "https://example.github.io/x/")
+        self.assertIn("STRIKE SERIES", txt)
+        self.assertIn("https://t.me/operatyvnohlep/233528", txt)
+        # same series again on next run: no duplicate alert
+        self.assertEqual(m.detect(events, state, CFG, now), [])
+
+    def test_single_explosion_no_alert(self):
+        events = self.build([post("info_zp", 1, "2026-12-09T15:17:50+00:00", "❗ Вибух")], [LOCAL])
+        self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 9, 15, 20, tzinfo=timezone.utc)), [])
+
+    def test_old_series_not_alerted(self):
+        posts = [post("info_zp", 1, "2026-12-09T08:00:00+00:00", "Вибух"),
+                 post("info_zp", 2, "2026-12-09T08:30:00+00:00", "Вибух")]
+        events = self.build(posts, [LOCAL] * 2)
+        self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 9, 15, 0, tzinfo=timezone.utc)), [])
+
+    def test_news_reports_of_same_strike_merge(self):
+        posts = [post("suspilnenews", 80725, "2026-12-09T17:16:00+00:00", "Перші кадри наслідків удару РФ по торговельному об’єкту в Чернігові"),
+                 post("astrapress", 133442, "2026-12-09T17:40:00+00:00", "В Чернигове попадание по торговому центру")]
+        events = self.build(posts, [NATIONAL, {"role": "russia", "default_place": None}])
+        self.assertEqual(len(events), 1)
+
+    def test_wave(self):
+        posts = [post("suspilnenews", 1, "2026-12-09T13:37:00+00:00", "Вибухи в Києві, повідомляють наші кореспонденти."),
+                 post("astrapress", 2, "2026-12-09T13:40:00+00:00", "Звуки взрывов в Таганроге"),
+                 post("info_zp", 3, "2026-12-09T13:45:00+00:00", "Вибух")]
+        events = self.build(posts, [NATIONAL, {"role": "russia", "default_place": None}, LOCAL])
+        alerts = m.detect(events, {}, CFG, datetime(2026, 12, 9, 13, 50, tzinfo=timezone.utc))
+        self.assertEqual([a["type"] for a in alerts], ["wave"])
+
+
+if __name__ == "__main__":
+    unittest.main()

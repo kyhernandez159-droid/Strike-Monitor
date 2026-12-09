@@ -1,0 +1,508 @@
+#!/usr/bin/env python3
+"""Strike-series monitor.
+
+One run = read new posts from the configured public Telegram channels
+(t.me/s/<channel> web previews), classify them, group impact reports into
+events, detect strike series, send Telegram alerts, and write JSON for the
+dashboard in docs/data/.
+
+Standard library only. Designed to run every 5 minutes on GitHub Actions.
+
+Environment:
+  TELEGRAM_BOT_TOKEN   bot token from @BotFather (required for alerts)
+  TELEGRAM_CHAT_ID     your chat id (if missing, the run prints candidates)
+  ALERTS_IN_UA_TOKEN   optional, alerts.in.ua API token (live air-raid alerts)
+  FIRMS_MAP_KEY        optional, NASA FIRMS map key (fire detections)
+  DASHBOARD_URL        optional, link added to alerts
+  DRY_RUN=1            don't send Telegram messages, print them instead
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+from places import find_places, place_by_key
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(ROOT, "docs", "data")
+UA = "Mozilla/5.0 (X11; Linux x86_64) strike-alert-monitor/1.0"
+
+# ---------------------------------------------------------------- classify
+IMPACT_RX = re.compile(
+    r"вибух|взрыв|прил[іе]т|влучан|влучил|попадан|уражен|поражен|пожеж|пожар|загоран|возгоран"
+    r"|детонац|руйнуван|разрушен|пошкоджен|поврежд|постраждал|пострадавш|поранен|загинул|загибл|погиб"
+    r"|наслідк\w* (?:удар|атак|обстріл)|последстви\w* (?:удар|атак)"
+    r"|(?:из-за|через|внаслідок|в результате|после|під час|во время) атак|больниц|госпитализ|шпиталізов"
+    r"|удар\w* по\b|удар\w* рф по|атак\w* на\b|атакован|работали по|відпрацювал|отработал"
+)
+THREAT_RX = re.compile(
+    r"бпла|шахед|shahed|герань|гербер|дрон|ракет|реактивн|балістик|баллист|крилат|крылат|\bкаб\b|молні|ланцет|\bfpv\b|\bфпв\b"
+)
+SKIP_RX = re.compile(r"#реклама|#ad\b|розіграш|промокод")
+
+TARGETS = [
+    ("energy",      r"енерг|энерг|\bтец\b|\bтэц\b|\bтес\b|\bтэс\b|\bгес\b|\bгэс\b|підстанц|подстанц|електропостач|электроснаб|знеструм|обесточ|блекаут|без світла|без света"),
+    ("oil & gas",   r"нафт|нефт|\bнпз\b|паливн|топлив|газов|газотранспорт|газодобув"),
+    ("residential", r"житлов|багатоповерх|многоэтаж|квартир|приватн\w* будин|будин|жил\w* дом|частн\w* дом"),
+    ("transport",   r"залізн|железн|\bдепо\b|локомотив|потяг|поезд|вокзал|\bміст\b|\bмост\b|\bпорт\b|портов|термінал|терминал"),
+    ("industry",    r"завод|підприємств|предприят|виробництв|производств|\bсклад"),
+    ("commercial",  r"торгов|\bтц\b|магазин|супермаркет|ринок|рынок"),
+    ("civilian",    r"школ|лікарн|больниц|дитяч|детск|садоч|університет|церкв|храм|зупинк|остановк"),
+    ("military",    r"аеродром|аэродром|військов\w* (?:об|частин)|воинск|позиці|позици|полігон|полигон|казарм|\bппо\b|\bпво\b|радар|\bрлс\b|пункт управл"),
+]
+TARGETS = [(n, re.compile(r)) for n, r in TARGETS]
+
+WEAPONS = [
+    ("drone",     r"бпла|шахед|shahed|герань|гербер|дрон|молні|ланцет|\bfpv\b|\bфпв\b"),
+    ("missile",   r"ракет|балістик|баллист|крилат|крылат|іскандер|искандер|кинджал|кинжал|калібр|калибр|х-101|х-22|циркон"),
+    ("glide bomb", r"\bкаб\b|авіабомб|авиабомб|\bкабами\b"),
+]
+WEAPONS = [(n, re.compile(r)) for n, r in WEAPONS]
+
+
+def classify(text, role):
+    t = text.lower()
+    if not t or SKIP_RX.search(t) or len(t) > 1500:
+        return None
+    impact = bool(IMPACT_RX.search(t))
+    threat = bool(THREAT_RX.search(t))
+    if role == "airforce":
+        # Air Force posts are tracks ("БпЛА на Харків") and tallies, not impact reports.
+        return "threat" if threat else None
+    if impact:
+        return "impact"
+    if threat:
+        return "threat"
+    return None
+
+
+def tags(text, table):
+    t = text.lower()
+    return [n for n, rx in table if rx.search(t)]
+
+
+# ---------------------------------------------------------------- air force tally
+NUM_WORDS = {"одній": 1, "одна": 1, "двох": 2, "двох": 2, "трьох": 3, "чотирьох": 4, "п'яти": 5, "п’яти": 5,
+             "пʼяти": 5, "шести": 6, "семи": 7, "восьми": 8, "дев'яти": 9, "дев’яти": 9, "десяти": 10,
+             "одинадцяти": 11, "дванадцяти": 12}
+
+
+def _num(s):
+    if s is None:
+        return None
+    s = s.strip().lower()
+    return int(s) if s.isdigit() else NUM_WORDS.get(s)
+
+
+def parse_tally(text):
+    """Parse the Air Force morning summary. Returns dict or None."""
+    if not re.search(r"противник атакував", text, re.I) or not re.search(r"збито/подавлено", text, re.I):
+        return None
+    head = re.split(r"Повітряний напад відбивал", text)[0]
+    d = {}
+    m = re.search(r"(\d+)\s+ударн\w*\s+БпЛА", head, re.I)
+    d["drones_launched"] = int(m.group(1)) if m else None
+    missiles = [int(x) for x in re.findall(r"(\d+)\s+(?:[\w\-«»\"]+\s+){0,2}ракет", head, re.I)]
+    d["missiles_launched"] = sum(missiles) if missiles else None
+    d["missiles_mentioned"] = bool(re.search(r"ракет", head, re.I))
+    m = re.search(r"збито/подавлено\s+(\d+)", text, re.I)
+    d["downed_total"] = int(m.group(1)) if m else None
+    m = re.search(r"влучання[^.]*?на\s+(\S+)\s+локаці", text, re.I)
+    d["hit_locations"] = _num(m.group(1)) if m else None
+    m = re.search(r"уламк\w*\)?\s+на\s+(\S+)\s+локаці", text, re.I)
+    d["debris_locations"] = _num(m.group(1)) if m else None
+    return d
+
+
+# ---------------------------------------------------------------- telegram preview scraper
+MSG_SPLIT = re.compile(r'<div class="tgme_widget_message [^"]*js-widget_message"')
+POST_RX = re.compile(r'data-post="([^"/]+)/(\d+)"')
+TIME_RX = re.compile(r'<time datetime="([^"]+)" class="time"')
+TIME_RX2 = re.compile(r'tgme_widget_message_date[^>]*>\s*<time datetime="([^"]+)"')
+TEXT_RX = re.compile(r'<div class="tgme_widget_message_text js-message_text"[^>]*>(.*?)</div>', re.S)
+TAG_RX = re.compile(r"<[^>]+>")
+
+
+def html_to_text(h):
+    h = re.sub(r"<br\s*/?>", "\n", h)
+    h = re.sub(r"<tg-emoji[^>]*>.*?</tg-emoji>", lambda m: TAG_RX.sub("", m.group(0)), h, flags=re.S)
+    return html.unescape(TAG_RX.sub("", h)).strip()
+
+
+def parse_preview(page):
+    out = []
+    for block in MSG_SPLIT.split(page)[1:]:
+        pm = POST_RX.search(block)
+        if not pm:
+            continue
+        tm = TIME_RX2.search(block) or TIME_RX.search(block)
+        texts = TEXT_RX.findall(block)
+        out.append({
+            "ch": pm.group(1), "id": int(pm.group(2)),
+            "t": tm.group(1) if tm else None,
+            "text": html_to_text(texts[-1]) if texts else "",
+        })
+    return out
+
+
+def http_get(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "uk,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def fetch_channel(handle, last_id, pages):
+    """New posts after last_id (oldest first). First run: one page only."""
+    posts, before = [], None
+    for _ in range(pages if last_id else 1):
+        url = f"https://t.me/s/{handle}" + (f"?before={before}" if before else "")
+        batch = parse_preview(http_get(url))
+        if not batch:
+            break
+        posts.extend(batch)
+        oldest = min(p["id"] for p in batch)
+        if not last_id or oldest <= last_id:
+            break
+        before = oldest
+        time.sleep(1)
+    uniq = {p["id"]: p for p in posts if p["t"] and (not last_id or p["id"] > last_id)}
+    return [uniq[k] for k in sorted(uniq)]
+
+
+# ---------------------------------------------------------------- helpers
+def iso(dt):
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_t(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(timezone.utc)
+
+
+def load(name, default):
+    p = os.path.join(DATA, name)
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return default
+
+
+def save(name, obj):
+    os.makedirs(DATA, exist_ok=True)
+    with open(os.path.join(DATA, name), "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=0, separators=(",", ":"))
+
+
+def fmt_times(dt, tzs):
+    parts = []
+    for tz in tzs:
+        z = ZoneInfo(tz)
+        label = {"Europe/Kyiv": "Kyiv", "America/New_York": "ET", "UTC": "UTC"}.get(tz, tz.split("/")[-1])
+        parts.append(f"{dt.astimezone(z):%H:%M} {label}")
+    return " / ".join(parts)
+
+
+# ---------------------------------------------------------------- events
+def report_from_post(post, ch_cfg, kind):
+    text = post["text"]
+    places = find_places(text)
+    if not places and ch_cfg.get("default_place"):
+        p = place_by_key(ch_cfg["default_place"])
+        places = [p] if p else []
+    return {
+        "ch": post["ch"], "id": post["id"], "t": post["t"], "kind": kind, "role": ch_cfg.get("role"),
+        "url": f"https://t.me/{post['ch']}/{post['id']}",
+        "text": text[:400], "places": places[:3],
+        "targets": tags(text, TARGETS), "weapons": tags(text, WEAPONS),
+    }
+
+
+FAST_ROLES = {"local"}
+
+
+def add_to_events(events, rep, merge_min, merge_news_min=45):
+    """Attach an impact report to an existing event or create one per place.
+
+    Fast local channels post within a minute or two, so their reports merge only
+    within merge_min. News outlets report the same strike later, so a report from
+    a non-local channel merges within merge_news_min.
+    """
+    t = parse_t(rep["t"])
+    for pl in rep["places"]:
+        hit = None
+        for ev in reversed(events):
+            if ev["place_key"] != pl["key"]:
+                continue
+            roles = {r.get("role") for r in ev["reports"]} | {rep.get("role")}
+            window = merge_min if roles <= FAST_ROLES else merge_news_min
+            if abs((parse_t(ev["last_t"]) - t).total_seconds()) <= window * 60 and \
+                    rep["ch"] not in {r["ch"] for r in ev["reports"]}:
+                hit = ev
+            break  # only compare with the latest event at that place
+        r = {k: rep[k] for k in ("ch", "id", "t", "url", "text", "role")}
+        if hit:
+            hit["reports"].append(r)
+            hit["last_t"] = max(hit["last_t"], rep["t"])
+            hit["first_t"] = min(hit["first_t"], rep["t"])
+            hit["targets"] = sorted(set(hit["targets"]) | set(rep["targets"]))
+            hit["weapons"] = sorted(set(hit["weapons"]) | set(rep["weapons"]))
+        else:
+            events.append({
+                "id": f"{rep['ch']}/{rep['id']}/{pl['key']}",
+                "first_t": rep["t"], "last_t": rep["t"],
+                "place_key": pl["key"], "city": pl["city"], "region": pl["region"],
+                "country": pl["country"], "lat": pl["lat"], "lon": pl["lon"],
+                "targets": rep["targets"], "weapons": rep["weapons"], "reports": [r],
+            })
+
+
+def detect(events, state, cfg, now):
+    """Return list of alert dicts for new series, series updates and waves."""
+    s = cfg["series"]
+    win = timedelta(minutes=s["window_minutes"])
+    max_age = timedelta(minutes=s.get("alert_max_age_minutes", 90))
+    alerts = []
+    by_region = {}
+    for ev in events:
+        by_region.setdefault((ev["country"], ev["region"]), []).append(ev)
+    series_state = state.setdefault("series", {})
+    for (country, region), evs in by_region.items():
+        evs.sort(key=lambda e: e["first_t"])
+        latest = parse_t(evs[-1]["first_t"])
+        if now - latest > max_age:
+            continue
+        recent = [e for e in evs if latest - parse_t(e["first_t"]) <= win]
+        if len(recent) < s["min_impacts"]:
+            continue
+        key = f"{country}|{region}"
+        st = series_state.get(key)
+        if st and latest - parse_t(st["last_t"]) <= win:
+            # ongoing series: extend, and send a short update at thresholds
+            ids = set(st["event_ids"]) | {e["id"] for e in recent}
+            st["event_ids"] = sorted(ids)
+            st["last_t"] = iso(latest)
+            n = len(ids)
+            for thr in s.get("update_at", [5, 10, 20, 40]):
+                if n >= thr and thr not in st.get("updates_sent", []):
+                    st.setdefault("updates_sent", []).append(thr)
+                    alerts.append({"type": "update", "country": country, "region": region,
+                                   "events": recent, "count": n, "since": st["first_t"]})
+                    break
+            continue
+        series_state[key] = {"first_t": recent[0]["first_t"], "last_t": iso(latest),
+                             "event_ids": [e["id"] for e in recent], "alerted_at": iso(now), "updates_sent": []}
+        alerts.append({"type": "series", "country": country, "region": region,
+                       "events": recent, "count": len(recent), "since": recent[0]["first_t"]})
+
+    # nationwide wave: impacts in many regions within a short window
+    wwin = timedelta(minutes=s.get("wave_window_minutes", 60))
+    fresh = [e for e in events if now - parse_t(e["first_t"]) <= wwin]
+    regions = sorted({e["region"] for e in fresh})
+    last_wave = state.get("wave_last")
+    if len(regions) >= s.get("wave_min_regions", 3) and \
+            (not last_wave or now - parse_t(last_wave) > win):
+        state["wave_last"] = iso(now)
+        alerts.append({"type": "wave", "regions": regions, "events": fresh, "count": len(fresh)})
+    return alerts
+
+
+# ---------------------------------------------------------------- alert text
+def esc(s):
+    return html.escape(s or "", quote=False)
+
+
+def lead_line(ev, rep):
+    t = parse_t(rep["t"])
+    loc = ev["city"] or ev["region"]
+    snippet = esc(rep["text"].replace("\n", " ")[:90])
+    return f"• <a href=\"{rep['url']}\">{rep['ch']}/{rep['id']}</a> | Telegram | {t:%Y-%m-%d %H:%MZ} | {esc(loc)} | {snippet}"
+
+
+def render_alert(a, cfg, dash_url):
+    tzs = cfg.get("display_timezones", ["Europe/Kyiv"])
+    evs = sorted(a["events"], key=lambda e: e["first_t"])
+    targets = sorted({x for e in evs for x in e["targets"]})
+    weapons = sorted({x for e in evs for x in e["weapons"]})
+    first = parse_t(evs[0]["first_t"])
+    last = parse_t(evs[-1]["first_t"])
+    span = int((last - first).total_seconds() // 60)
+    if a["type"] == "wave":
+        head = f"🌊 <b>STRIKE WAVE</b>: impacts reported in {len(a['regions'])} regions in the last hour\n{esc(', '.join(a['regions']))}"
+    elif a["type"] == "update":
+        head = f"🔁 <b>Series continues</b>: {esc(a['region'])} ({a['country']}), {a['count']} impact events since {fmt_times(parse_t(a['since']), tzs)}"
+    else:
+        head = f"🚨 <b>STRIKE SERIES</b>: {esc(a['region'])} ({a['country']})\n{a['count']} impact events in {span} min, first at {fmt_times(first, tzs)}"
+    lines = [head]
+    if targets:
+        lines.append("Reported targets: " + esc(", ".join(targets)))
+    if weapons:
+        lines.append("Weapons mentioned: " + esc(", ".join(weapons)))
+    lines.append("\n<b>Leads</b> (link | platform | post time | location | text):")
+    shown = 0
+    for ev in evs[-8:]:
+        for rep in ev["reports"][:2]:
+            lines.append(lead_line(ev, rep))
+            shown += 1
+    if dash_url:
+        lines.append(f"\n<a href=\"{dash_url}\">Dashboard</a>")
+    lines.append("Archive originals (URL + timestamp) before analysis.")
+    return "\n".join(lines)[:4000]
+
+
+def tg_send(token, chat_id, text):
+    data = urllib.parse.urlencode({"chat_id": chat_id, "text": text, "parse_mode": "HTML",
+                                   "disable_web_page_preview": "true"}).encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read())
+
+
+def tg_find_chats(token):
+    with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates", timeout=20) as r:
+        upd = json.loads(r.read())
+    chats = {}
+    for u in upd.get("result", []):
+        msg = u.get("message") or u.get("channel_post") or {}
+        c = msg.get("chat")
+        if c:
+            chats[c["id"]] = c.get("username") or c.get("title") or c.get("first_name")
+    return chats
+
+
+# ---------------------------------------------------------------- optional feeds
+def fetch_air_alerts(token):
+    url = "https://api.alerts.in.ua/v1/alerts/active.json"
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = json.loads(r.read())
+    out = []
+    for a in data.get("alerts", []):
+        out.append({"title": a.get("location_title"), "type": a.get("alert_type"),
+                    "location_type": a.get("location_type"), "oblast": a.get("location_oblast"),
+                    "started_at": a.get("started_at")})
+    return out
+
+
+def fetch_firms(key, bbox, days=2):
+    url = f"https://firms.modaps.eosdis.nasa.gov/api/area/csv/{key}/VIIRS_NOAA20_NRT/{bbox}/{days}"
+    rows = http_get(url, timeout=60).strip().splitlines()
+    if not rows or "latitude" not in rows[0]:
+        raise RuntimeError("FIRMS: unexpected response: " + (rows[0][:120] if rows else "empty"))
+    hdr = rows[0].split(",")
+    ix = {k: hdr.index(k) for k in ("latitude", "longitude", "acq_date", "acq_time", "frp", "confidence") if k in hdr}
+    pts = []
+    for line in rows[1:]:
+        c = line.split(",")
+        try:
+            pts.append([round(float(c[ix["latitude"]]), 4), round(float(c[ix["longitude"]]), 4),
+                        f"{c[ix['acq_date']]}T{c[ix['acq_time']].zfill(4)[:2]}:{c[ix['acq_time']].zfill(4)[2:]}Z",
+                        float(c[ix["frp"]]) if c[ix["frp"]] else 0.0, c[ix["confidence"]] if "confidence" in ix else ""])
+        except (ValueError, IndexError, KeyError):
+            continue
+    return pts
+
+
+# ---------------------------------------------------------------- main
+def main():
+    with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+        cfg = json.load(f)
+    now = datetime.now(timezone.utc)
+    keep = timedelta(days=cfg.get("keep_days", 30))
+    state = load("state.json", {})
+    events = load("events.json", {"events": []})["events"]
+    threats = load("threats.json", {"threats": []})["threats"]
+    tallies = load("tallies.json", {})
+    last_ids = state.setdefault("last_ids", {})
+    errors = []
+
+    for ch in cfg["channels"]:
+        h = ch["handle"]
+        try:
+            posts = fetch_channel(h, last_ids.get(h), cfg.get("pages_per_channel", 5))
+        except Exception as e:  # keep going on one bad channel
+            errors.append(f"{h}: {e}")
+            continue
+        for p in posts:
+            if ch.get("role") == "airforce":
+                tl = parse_tally(p["text"])
+                if tl:
+                    day = parse_t(p["t"]).astimezone(ZoneInfo("Europe/Kyiv")).date().isoformat()
+                    tl.update({"url": f"https://t.me/{h}/{p['id']}", "t": p["t"]})
+                    tallies[day] = tl
+                    continue
+            kind = classify(p["text"], ch.get("role"))
+            if not kind:
+                continue
+            rep = report_from_post(p, ch, kind)
+            if kind == "impact":
+                add_to_events(events, rep, cfg["series"]["merge_minutes"],
+                              cfg["series"].get("merge_minutes_news", 45))
+            else:
+                for pl in rep["places"][:2]:
+                    threats.append({"t": rep["t"], "region": pl["region"], "country": pl["country"],
+                                    "city": pl["city"], "lat": pl["lat"], "lon": pl["lon"],
+                                    "weapons": rep["weapons"], "url": rep["url"], "text": rep["text"][:160]})
+        if posts:
+            last_ids[h] = max(p["id"] for p in posts)
+
+    events = [e for e in events if now - parse_t(e["last_t"]) <= keep]
+    events.sort(key=lambda e: e["first_t"])
+    threats = [t for t in threats if now - parse_t(t["t"]) <= timedelta(days=7)]
+
+    alerts = detect(events, state, cfg, now)
+    history = load("alerts.json", {"alerts": []})["alerts"]
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat = os.environ.get("TELEGRAM_CHAT_ID")
+    dash = os.environ.get("DASHBOARD_URL", "")
+    dry = os.environ.get("DRY_RUN") == "1"
+    if token and not chat and not dry:
+        try:
+            print("TELEGRAM_CHAT_ID not set. Chats that messaged the bot:", tg_find_chats(token))
+        except Exception as e:
+            errors.append(f"getUpdates: {e}")
+    for a in alerts:
+        text = render_alert(a, cfg, dash)
+        history.append({"t": iso(now), "type": a["type"], "region": a.get("region"),
+                        "regions": a.get("regions"), "count": a["count"]})
+        if dry or not (token and chat):
+            print("---- ALERT (not sent) ----\n" + text)
+            continue
+        try:
+            tg_send(token, chat, text)
+        except Exception as e:
+            errors.append(f"send: {e}")
+
+    # optional feeds
+    if os.environ.get("ALERTS_IN_UA_TOKEN"):
+        try:
+            save("air_alerts.json", {"updated": iso(now), "alerts": fetch_air_alerts(os.environ["ALERTS_IN_UA_TOKEN"])})
+        except Exception as e:
+            errors.append(f"alerts.in.ua: {e}")
+    fk = os.environ.get("FIRMS_MAP_KEY")
+    last_f = state.get("firms_last")
+    if fk and (not last_f or now - parse_t(last_f) >= timedelta(minutes=cfg.get("firms_every_minutes", 60))):
+        try:
+            save("fires.json", {"updated": iso(now), "points": fetch_firms(fk, cfg["firms_bbox"])})
+            state["firms_last"] = iso(now)
+        except Exception as e:
+            errors.append(f"FIRMS: {e}")
+
+    state["last_run"] = iso(now)
+    state["errors"] = errors[-20:]
+    save("state.json", state)
+    save("events.json", {"updated": iso(now), "events": events})
+    save("threats.json", {"updated": iso(now), "threats": threats})
+    save("tallies.json", dict(sorted(tallies.items())[-120:]))
+    save("alerts.json", {"alerts": history[-500:]})
+    for e in errors:
+        print("WARN", e, file=sys.stderr)
+    print(f"ok: {len(events)} events, {len(threats)} threats, {len(alerts)} alerts, {len(errors)} errors")
+
+
+if __name__ == "__main__":
+    main()

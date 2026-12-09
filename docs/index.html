@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strike monitor</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<style>
+.viz-root {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --surface-2: #242424; --border: #333333;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2c2c2c;
+  --series-1: #338ced;  /* threats / launched */
+  --series-2: #e76624;  /* impacts / downed  */
+  --series-3: #00a888;  /* fires */
+  --critical: #eb6263;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 24px; padding: 16px 20px 8px; }
+h1 { font-size: 18px; margin: 0; font-weight: 600; }
+h2 { font-size: 13px; margin: 0 0 10px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .04em; }
+.muted { color: var(--text-secondary); }
+.filters { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; align-items: center; }
+.filters button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; }
+.filters button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-0); }
+.grid { display: grid; gap: 12px; padding: 0 20px 20px; grid-template-columns: repeat(12, 1fr); }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.tiles { grid-column: span 12; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tile .v { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .l { color: var(--text-secondary); font-size: 12px; }
+#map { height: 460px; border-radius: 8px; }
+.map-card { grid-column: span 8; }
+.side { grid-column: span 4; display: flex; flex-direction: column; gap: 12px; }
+.half { grid-column: span 6; }
+.full { grid-column: span 12; }
+@media (max-width: 1000px) { .map-card, .side, .half { grid-column: span 12; } }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
+td.n { text-align: right; }
+a { color: #84b9f3; }
+.legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin-top: 8px; flex-wrap: wrap; }
+.legend label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.feed { max-height: 520px; overflow: auto; }
+.bar { height: 8px; border-radius: 4px; background: var(--series-2); }
+.err { color: var(--critical); }
+.copy { background: none; border: 1px solid var(--border); color: var(--text-secondary); border-radius: 4px; cursor: pointer; font-size: 11px; }
+.chart-box { position: relative; height: 240px; }
+</style>
+</head>
+<body class="viz-root">
+<header>
+  <h1>Strike monitor: Ukraine 70 / Russia 30</h1>
+  <span class="muted" id="updated">loading…</span>
+  <span class="err" id="errors"></span>
+</header>
+<div class="filters" role="group" aria-label="Time range">
+  <span class="muted">Range:</span>
+  <button data-h="6">6 h</button><button data-h="24" aria-pressed="true">24 h</button>
+  <button data-h="72">3 d</button><button data-h="168">7 d</button><button data-h="720">30 d</button>
+  <span class="muted" style="margin-left:12px">Country:</span>
+  <button data-c="all" aria-pressed="true">All</button><button data-c="UA">Ukraine</button><button data-c="RU">Russia</button>
+</div>
+<div class="grid">
+  <div class="tiles">
+    <div class="card tile"><div class="v" id="t-imp">–</div><div class="l">Impact events reported</div></div>
+    <div class="card tile"><div class="v" id="t-reg">–</div><div class="l">Regions hit</div></div>
+    <div class="card tile"><div class="v" id="t-city">–</div><div class="l">Cities hit</div></div>
+    <div class="card tile"><div class="v" id="t-thr">–</div><div class="l">Drone / missile tracks (Air Force + local)</div></div>
+    <div class="card tile"><div class="v" id="t-af">–</div><div class="l" id="t-af-l">Last night: launched / downed (Air Force)</div></div>
+    <div class="card tile"><div class="v" id="t-fire">–</div><div class="l">Satellite fire detections (FIRMS)</div></div>
+  </div>
+
+  <div class="card map-card">
+    <h2>Map</h2>
+    <div id="map"></div>
+    <div class="legend">
+      <label><input type="checkbox" id="l-imp" checked><span class="sw" style="background:var(--series-2)"></span>Impacts (size = reports)</label>
+      <label><input type="checkbox" id="l-thr"><span class="sw" style="background:var(--series-1)"></span>Drone / missile tracks</label>
+      <label><input type="checkbox" id="l-fire"><span class="sw" style="background:var(--series-3)"></span>FIRMS fires</label>
+    </div>
+  </div>
+  <div class="side">
+    <div class="card"><h2>Regions hit</h2><table id="regions"></table></div>
+    <div class="card"><h2>Reported targets</h2><div id="targets"></div></div>
+    <div class="card"><h2>Active air-raid alerts</h2><div id="air" class="muted">Add an alerts.in.ua token to show these.</div></div>
+  </div>
+
+  <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
+    <div class="muted" style="font-size:12px">Source: Air Force morning summaries. Drones only where missile count is not given.</div></div>
+  <div class="card half"><h2>Impact events per day</h2><div class="chart-box"><canvas id="c-imp"></canvas></div></div>
+
+  <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
+  <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
+
+  <div class="card full"><h2>Impact reports (newest first) <button class="copy" id="copy-all">Copy as SIERRA leads</button></h2>
+    <div class="feed"><table id="feed"></table></div></div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+const esc = s => (s ?? '').toString().replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = iso => { const d = new Date(iso); return d.toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}); };
+const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
+let D = {}, hours = 24, country = 'all', charts = {};
+const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+  {attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18}).addTo(map);
+const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup()};
+[['l-imp','imp'],['l-thr','thr'],['l-fire','fire']].forEach(([id,k]) =>
+  $('#'+id).addEventListener('change', e => e.target.checked ? layers[k].addTo(map) : map.removeLayer(layers[k])));
+
+async function get(name, dflt) {
+  try { const r = await fetch('data/' + name + '?t=' + Date.now()); return r.ok ? await r.json() : dflt; } catch { return dflt; }
+}
+async function load() {
+  [D.events, D.threats, D.tallies, D.fires, D.air, D.alerts, D.state] = await Promise.all([
+    get('events.json', {events: []}), get('threats.json', {threats: []}), get('tallies.json', {}),
+    get('fires.json', {points: []}), get('air_alerts.json', null), get('alerts.json', {alerts: []}), get('state.json', {})]);
+  render();
+}
+const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
+
+function render() {
+  const since = Date.now() - hours * 3600e3;
+  const ev = D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country));
+  const th = D.threats.threats.filter(t => Date.parse(t.t) >= since && inCountry(t.country));
+  const fires = (D.fires.points || []).filter(p => Date.parse(p[2]) >= since);
+  $('#updated').textContent = D.state.last_run ? 'Updated ' + fmt(D.state.last_run) + ' (your time)' : 'No data yet';
+  $('#errors').textContent = (D.state.errors || []).length ? (D.state.errors.length + ' source error(s): ' + D.state.errors[0]) : '';
+
+  const regions = {}, cities = {}, targets = {};
+  ev.forEach(e => {
+    const rk = e.region + ' (' + e.country + ')';
+    regions[rk] = (regions[rk] || 0) + 1;
+    if (e.city) cities[e.city] = (cities[e.city] || 0) + 1;
+    (e.targets.length ? e.targets : ['not stated']).forEach(t => targets[t] = (targets[t] || 0) + 1);
+  });
+  $('#t-imp').textContent = ev.length;
+  $('#t-reg').textContent = Object.keys(regions).length;
+  $('#t-city').textContent = Object.keys(cities).length;
+  $('#t-thr').textContent = th.length;
+  $('#t-fire').textContent = D.fires.updated ? fires.length : '–';
+  const days = Object.keys(D.tallies).sort();
+  if (days.length) {
+    const t = D.tallies[days.at(-1)];
+    const launched = (t.drones_launched || 0) + (t.missiles_launched || 0);
+    $('#t-af').textContent = launched + ' / ' + (t.downed_total ?? '?');
+    $('#t-af-l').innerHTML = `Night of ${days.at(-1)}: launched / downed. Hits at ${t.hit_locations ?? '?'} locations. <a href="${t.url}" target="_blank">source</a>`;
+  }
+
+  const sortTop = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
+  $('#regions').innerHTML = '<tr><th>Region</th><th class="n">Events</th></tr>' +
+    sortTop(regions).slice(0, 12).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${v}</td></tr>`).join('') ;
+  $('#cities').innerHTML = '<tr><th>City</th><th class="n">Events</th></tr>' +
+    sortTop(cities).slice(0, 15).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${v}</td></tr>`).join('');
+  const tmax = Math.max(1, ...Object.values(targets));
+  $('#targets').innerHTML = sortTop(targets).map(([k, v]) =>
+    `<div style="display:grid;grid-template-columns:110px 1fr 32px;gap:8px;align-items:center;margin:4px 0" title="${esc(k)}: ${v}">
+      <span>${esc(k)}</span><div class="bar" style="width:${Math.max(3, 100 * v / tmax)}%"></div><span class="n">${v}</span></div>`).join('') || '<span class="muted">None in range</span>';
+
+  if (D.air) {
+    const a = D.air.alerts || [];
+    $('#air').innerHTML = a.length ? '<table><tr><th>Area</th><th>Type</th><th>Since</th></tr>' + a.slice(0, 25).map(x =>
+      `<tr><td>${esc(x.title)}</td><td>${esc(x.type)}</td><td>${x.started_at ? kyiv(x.started_at) + ' Kyiv' : ''}</td></tr>`).join('') + '</table>'
+      : 'No active alerts.';
+  }
+
+  layers.imp.clearLayers(); layers.thr.clearLayers(); layers.fire.clearLayers();
+  ev.forEach(e => L.circleMarker([e.lat, e.lon], {radius: 5 + Math.min(10, 2 * e.reports.length), color: css('--surface-1'), weight: 2,
+      fillColor: css('--series-2'), fillOpacity: .85})
+    .bindTooltip(`${esc(e.city || e.region)}: ${fmt(e.first_t)}<br>${e.reports.length} report(s)${e.targets.length ? '<br>Targets: ' + esc(e.targets.join(', ')) : ''}`)
+    .bindPopup(e.reports.map(r => `<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a> ${esc(r.text.slice(0, 120))}`).join('<br>'))
+    .addTo(layers.imp));
+  th.forEach(t => L.circleMarker([t.lat, t.lon], {radius: 5, color: css('--surface-1'), weight: 2, fillColor: css('--series-1'), fillOpacity: .7})
+    .bindTooltip(`${esc(t.city || t.region)}: ${fmt(t.t)}<br>${esc(t.text.slice(0, 100))}`).addTo(layers.thr));
+  fires.forEach(p => L.circleMarker([p[0], p[1]], {radius: 4, color: css('--surface-1'), weight: 1, fillColor: css('--series-3'), fillOpacity: .8})
+    .bindTooltip(`FIRMS ${fmt(p[2])}, FRP ${p[3]}`).addTo(layers.fire));
+
+  const feed = [...ev].sort((a, b) => b.first_t.localeCompare(a.first_t));
+  $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Text</th></tr>' +
+    feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)} (${e.country})</td>
+      <td><a href="${r.url}" target="_blank">${r.ch}/${r.id}</a></td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
+  $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
+    [r.url, 'Telegram', r.t, (e.city || e.region) + ', ' + e.country].join('\t'))).join('\n'));
+
+  $('#alerts').innerHTML = '<tr><th>Sent</th><th>Type</th><th>Where</th><th class="n">Events</th></tr>' +
+    [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>
+      <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td></tr>`).join('');
+  drawCharts();
+}
+
+function drawCharts() {
+  Chart.defaults.color = css('--text-secondary'); Chart.defaults.borderColor = css('--grid');
+  const days = Object.keys(D.tallies).sort().slice(-30);
+  const base = {responsive: true, maintainAspectRatio: false, interaction: {mode: 'index', intersect: false},
+    scales: {x: {grid: {display: false}}, y: {beginAtZero: true}}};
+  charts.af?.destroy();
+  charts.af = new Chart($('#c-af'), {type: 'bar', data: {labels: days.map(d => d.slice(5)), datasets: [
+      {label: 'Launched', data: days.map(d => (D.tallies[d].drones_launched || 0) + (D.tallies[d].missiles_launched || 0)),
+       backgroundColor: css('--series-1'), borderRadius: 4, borderSkipped: 'start'},
+      {label: 'Shot down / suppressed', data: days.map(d => D.tallies[d].downed_total),
+       backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'}]},
+    options: {...base, plugins: {legend: {position: 'top', align: 'start'}}}});
+  const per = {};
+  D.events.events.filter(e => inCountry(e.country)).forEach(e => {
+    const k = new Date(e.first_t).toLocaleDateString('sv', {timeZone: 'Europe/Kyiv'}); per[k] = (per[k] || 0) + 1; });
+  const pd = Object.keys(per).sort().slice(-30);
+  charts.imp?.destroy();
+  charts.imp = new Chart($('#c-imp'), {type: 'bar', data: {labels: pd.map(d => d.slice(5)),
+      datasets: [{label: 'Impact events', data: pd.map(d => per[d]), backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'}]},
+    options: {...base, plugins: {legend: {display: false}}}});
+}
+
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  const grp = b.dataset.h ? '[data-h]' : '[data-c]';
+  document.querySelectorAll('.filters button' + grp).forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.h) hours = +b.dataset.h; else country = b.dataset.c;
+  render();
+}));
+load(); setInterval(load, 5 * 60e3);
+</script>
+</body>
+</html>
