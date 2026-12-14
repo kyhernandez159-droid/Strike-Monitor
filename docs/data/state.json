@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":204095,
 "operatyvnohlep":238932,
-"info_zp":178716,
+"info_zp":178718,
 "suspilnezaporizhzhya":66155,
 "yuzhny_front_ZOV":29055,
 "kpszsu":105030,
@@ -47,7 +47,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-14T15:27:15+00:00",
-"last_t":"2026-12-14T21:24:27Z",
+"last_t":"2026-12-14T21:37:04Z",
 "event_ids":[
 "eyes_everywhere_ua/203850/zaporizhzhia",
 "eyes_everywhere_ua/203912/zaporizhzhia",
@@ -69,6 +69,7 @@
 "info_zp/178690/zaporizhzhia",
 "info_zp/178711/zaporizhzhia",
 "info_zp/178713/zaporizhzhia",
+"info_zp/178718/zaporizhzhia",
 "operatyvnohlep/238789/zaporizhzhia",
 "operatyvnohlep/238796/zaporizhzhia",
 "operatyvnohlep/238824/zaporizhzhia",
@@ -106,16 +107,10 @@
 ]
 }
 },
-"last_run":"2026-12-14T21:35:16Z",
+"last_run":"2026-12-14T21:40:23Z",
 "errors":[],
 "firms_last":"2026-12-14T21:16:52Z",
 "archive_queue":[
-"https://t.me/eyes_everywhere_ua/203930",
-"https://t.me/eyes_everywhere_ua/203959",
-"https://t.me/info_zp/178687",
-"https://t.me/info_zp/178690",
-"https://t.me/eyes_everywhere_ua/204023",
-"https://t.me/info_zp/178711",
 "https://t.me/eyes_everywhere_ua/204093",
 "https://t.me/info_zp/178713",
 "https://t.me/dsns_telegram/83198",
@@ -140,6 +135,12 @@
 "https://t.me/info_zp/178681":"https://web.archive.org/web/2/https://t.me/info_zp/178681",
 "https://t.me/eyes_everywhere_ua/203912":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203912",
 "https://t.me/info_zp/178684":"https://web.archive.org/web/2/https://t.me/info_zp/178684",
-"https://t.me/eyes_everywhere_ua/203925":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203925"
+"https://t.me/eyes_everywhere_ua/203925":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203925",
+"https://t.me/eyes_everywhere_ua/203930":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203930",
+"https://t.me/eyes_everywhere_ua/203959":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203959",
+"https://t.me/info_zp/178687":"https://web.archive.org/web/2/https://t.me/info_zp/178687",
+"https://t.me/info_zp/178690":"https://web.archive.org/web/2/https://t.me/info_zp/178690",
+"https://t.me/eyes_everywhere_ua/204023":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/204023",
+"https://t.me/info_zp/178711":"https://web.archive.org/web/2/https://t.me/info_zp/178711"
 }
 }

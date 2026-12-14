@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T21:35:16Z",
+"updated":"2026-12-14T21:40:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -3133,7 +3133,8 @@
 "t":"2026-12-14T19:01:13+00:00",
 "url":"https://t.me/eyes_everywhere_ua/203930",
 "text":"Вибух",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203930"
 }
 ],
 "confirm":{}
@@ -3157,7 +3158,8 @@
 "t":"2026-12-14T19:13:51+00:00",
 "url":"https://t.me/eyes_everywhere_ua/203959",
 "text":"Вільнянськ вибух, уважно",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203959"
 }
 ],
 "confirm":{}
@@ -3181,7 +3183,8 @@
 "t":"2026-12-14T19:23:58+00:00",
 "url":"https://t.me/info_zp/178687",
 "text":"❗ Вибухи",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/178687"
 }
 ],
 "confirm":{}
@@ -3232,7 +3235,8 @@
 "t":"2026-12-14T19:30:56+00:00",
 "url":"https://t.me/info_zp/178690",
 "text":"❗ Вибухи",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/178690"
 }
 ],
 "confirm":{}
@@ -3343,7 +3347,8 @@
 "url":"https://t.me/eyes_everywhere_ua/204023",
 "text":"Вибух на Правобережі без фіксації/акустики",
 "role":"local",
-"media":null
+"media":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/204023"
 }
 ],
 "confirm":{}
@@ -3368,7 +3373,8 @@
 "url":"https://t.me/info_zp/178711",
 "text":"❗ Вибух",
 "role":"local",
-"media":null
+"media":null,
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/178711"
 }
 ],
 "confirm":{}
@@ -3515,6 +3521,31 @@
 ],
 "sources":5
 }
+},
+{
+"id":"info_zp/178718/zaporizhzhia",
+"first_t":"2026-12-14T21:37:04+00:00",
+"last_t":"2026-12-14T21:37:04+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":178718,
+"t":"2026-12-14T21:37:04+00:00",
+"url":"https://t.me/info_zp/178718",
+"text":"😨 Наслідки ворожої атаки на Запоріжжя\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo"
+}
+],
+"confirm":{}
 }
 ]
 }
