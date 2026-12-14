@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T22:15:18Z",
+"updated":"2026-12-14T22:20:17Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -2213,6 +2213,67 @@
 ],
 "url":"https://t.me/operatyvnohlep/238940",
 "text":"«Молнія»/«Князь Владімір Святославіч» над Островом курсом на Малий"
+},
+{
+"t":"2026-12-14T22:19:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204104",
+"text":"Реактивний на Софіївку"
+},
+{
+"t":"2026-12-14T22:19:20+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/238944",
+"text":"Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-14T22:18:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/178727",
+"text":"❗ ТРИВОГА\nБпЛА над містом"
+},
+{
+"t":"2026-12-14T22:15:25+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105033",
+"text":"🏍 Вінниччина: реактивний БпЛА повз Погребище, курс - північно-західний."
+},
+{
+"t":"2026-12-14T22:16:27+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105034",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА курсом на Чаплине зі сходу"
 }
 ]
 }

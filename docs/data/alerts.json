@@ -55,6 +55,17 @@
 "region":"Sumy",
 "regions":null,
 "count":2
+},
+{
+"t":"2026-12-14T22:20:17Z",
+"type":"wave",
+"region":null,
+"regions":[
+"Kyiv city",
+"Sumy",
+"Zaporizhzhia"
+],
+"count":7
 }
 ]
 }
