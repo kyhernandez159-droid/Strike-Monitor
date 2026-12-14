@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T23:35:14Z",
+"updated":"2026-12-14T23:40:24Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -2607,6 +2607,80 @@
 ],
 "url":"https://t.me/operatyvnohlep/239002",
 "text":"FPV/«Молнія» на Біленьке з русла\n\nТа нова реактивна бляшка з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-14T23:35:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/204170",
+"text":"Біленьке уважно по ФПВ"
+},
+{
+"t":"2026-12-14T23:37:32+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105047",
+"text":"🏍 Реактивний БпЛА в р-ні Березанки (Миколаївщина) курс північний"
+},
+{
+"t":"2026-12-14T23:38:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105048",
+"text":"🏍 Реактивний БпЛА повз/на Вільнянськ курсом на Запоріжжя"
+},
+{
+"t":"2026-12-14T23:39:38+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105049",
+"text":"🏍 Одеса - реактивний БпЛА над містом."
+},
+{
+"t":"2026-12-14T23:36:39+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75270",
+"text":"Через Березанку на Березовку два реактивных\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-14T23:40:01+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75273",
+"text":"Петровка. Ивановка. Два реактивных на Березовский район\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

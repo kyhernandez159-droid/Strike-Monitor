@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T23:35:14Z",
+"updated":"2026-12-14T23:40:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -3809,7 +3809,7 @@
 {
 "id":"suspilnezaporizhzhya/66159/zaporizhzhia",
 "first_t":"2026-12-14T23:31:03+00:00",
-"last_t":"2026-12-14T23:32:33+00:00",
+"last_t":"2026-12-14T23:37:33+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -3836,13 +3836,22 @@
 "text":"Кількість постраждалих зросла до дев’яти.\n\nСеред них — одна дитина, четверо чоловіків та четверо жінок.",
 "role":"official",
 "media":null
+},
+{
+"ch":"suspilnenews",
+"id":81035,
+"t":"2026-12-14T23:37:33+00:00",
+"url":"https://t.me/suspilnenews/81035",
+"text":"Кількість постраждалих у Запоріжжі зросла до дев’яти, повідомив голова ОВА Семікін. \n\nСеред них — одна дитина, четверо чоловіків та четверо жінок.",
+"role":"national",
+"media":null
 }
 ],
 "confirm":{
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
