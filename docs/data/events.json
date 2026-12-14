@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T22:25:16Z",
+"updated":"2026-12-14T22:30:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -3689,7 +3689,8 @@
 "url":"https://t.me/suspilnenews/81030",
 "text":"Внаслідок російської атаки КАБами на Запоріжжя постраждали семеро людей, у тому числі 13-річна дитина. Є руйнування житла та нежитлових будівель.",
 "role":"national",
-"media":null
+"media":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81030"
 }
 ],
 "confirm":{
@@ -3719,6 +3720,32 @@
 "url":"https://t.me/suspilnenews/81033",
 "text":"В Оболонському районі Києва поліцейські застосували вогнепальну зброю під час затримання водія, який порушив ПДР, повідомляють у патрульній поліції столиці.\n\nПравоохоронці заявляють, що чоловік на Chevrolet проігнорував вимогу зупинитися. Під час затримання поліціянти заблокували автівку чоловіка, але він, пошкодивши службовий автомобіль, поїхав з місця події. Тоді інспектори застосували зброю та ",
 "role":"national",
+"media":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81033"
+}
+],
+"confirm":{}
+},
+{
+"id":"info_zp/178728/zaporizhzhia",
+"first_t":"2026-12-14T22:30:02+00:00",
+"last_t":"2026-12-14T22:30:02+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":178728,
+"t":"2026-12-14T22:30:02+00:00",
+"url":"https://t.me/info_zp/178728",
+"text":"❗ Вибух",
+"role":"local",
 "media":null
 }
 ],
