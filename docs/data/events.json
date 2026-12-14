@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T21:19:04Z",
+"updated":"2026-12-14T21:35:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -2970,7 +2970,8 @@
 "t":"2026-12-14T18:48:55+00:00",
 "url":"https://t.me/operatyvnohlep/238824",
 "text":"Вибух",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238824"
 },
 {
 "ch":"info_zp",
@@ -2978,7 +2979,8 @@
 "t":"2026-12-14T18:48:45+00:00",
 "url":"https://t.me/info_zp/178680",
 "text":"ВИБУХ",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/178680"
 }
 ],
 "confirm":{
@@ -3004,7 +3006,8 @@
 "t":"2026-12-14T18:48:55+00:00",
 "url":"https://t.me/info_zp/178681",
 "text":"🫤 Дискотека в День жалоби за 27 загиблими запоріжцями. І фотозвіт про те, як погуляли. \n\nВисновки кожен сам зробить\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/178681"
 }
 ],
 "confirm":{}
@@ -3028,7 +3031,8 @@
 "t":"2026-12-14T18:53:41+00:00",
 "url":"https://t.me/eyes_everywhere_ua/203912",
 "text":"Вибух",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203912"
 }
 ],
 "confirm":{}
@@ -3052,7 +3056,8 @@
 "t":"2026-12-14T18:53:42+00:00",
 "url":"https://t.me/info_zp/178684",
 "text":"ВИБУХ",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/178684"
 }
 ],
 "confirm":{}
@@ -3076,7 +3081,8 @@
 "t":"2026-12-14T18:59:11+00:00",
 "url":"https://t.me/eyes_everywhere_ua/203925",
 "text":"Оченята, ви теж можете допомагати нам тримати ситуацію під контролем☝️\n\nСтали свідками важливої події, помітили щось підозріле, почули вибух або маєте цікаві фото чи відео?✍️\n\n📩Повідомляйте нам через @Eyes88UA_bot\n@Eyes88UA_bot\n@Eyes88UA_bot\n@Eyes88UA_bot\n\nКожне повідомлення переглядаємо, перевіряємо та за потреби оперативно інформуємо наших підписників.\n\nМи на зв’язку 24/7👨‍💻\n\nПам’ятайте: \n\n«ОЧІ ",
-"role":"local"
+"role":"local",
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203925"
 }
 ],
 "confirm":{}
@@ -3416,6 +3422,99 @@
 }
 ],
 "confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/204094/zaporizhzhia",
+"first_t":"2026-12-14T21:23:50+00:00",
+"last_t":"2026-12-14T21:23:50+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":204094,
+"t":"2026-12-14T21:23:50+00:00",
+"url":"https://t.me/eyes_everywhere_ua/204094",
+"text":"Космос вибух, попередньо без фіксації/акустики",
+"role":"local",
+"media":null
+}
+],
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/204095/zaporizhzhia",
+"first_t":"2026-12-14T21:24:27+00:00",
+"last_t":"2026-12-14T21:26:52+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":204095,
+"t":"2026-12-14T21:24:38+00:00",
+"url":"https://t.me/eyes_everywhere_ua/204095",
+"text":"Є поранені, виникли пожежі та руйнування будинків. Ймовірно, під завалами ще є постраждалі люди: росіяни вчергове атакували Запоріжжя. \n\nУсі наслідки ворожих ударів встановлюються",
+"role":"local",
+"media":"photo"
+},
+{
+"ch":"operatyvnohlep",
+"id":238932,
+"t":"2026-12-14T21:25:10+00:00",
+"url":"https://t.me/operatyvnohlep/238932",
+"text":"Ворог завдав ударів по Шевченківському та Космічному районах Запоріжжя – ОВА \n\nПопередньо, є поранені. Інформація щодо постраждалих та наслідків атаки уточнюється.\n\n@prozaporizhzhia",
+"role":"local",
+"media":"photo"
+},
+{
+"ch":"info_zp",
+"id":178716,
+"t":"2026-12-14T21:25:35+00:00",
+"url":"https://t.me/info_zp/178716",
+"text":"❗ Ворог завдав ударів по Шевченківському та Космічному районах Запоріжжя. \n\nЄ поранені, виникли пожежі та руйнування будинків. Ймовірно, під завалами ще є постраждалі люди, - ЗОВА та рада оборони області.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66155,
+"t":"2026-12-14T21:26:52+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66155",
+"text":"Окупанти завдали ударів по Шевченківському та Космічному районах Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nПопередньо, є поранені. Інформація щодо постраждалих та наслідків атаки уточнюється.",
+"role":"local",
+"media":"photo"
+},
+{
+"ch":"zoda_gov_ua",
+"id":69991,
+"t":"2026-12-14T21:24:27+00:00",
+"url":"https://t.me/zoda_gov_ua/69991",
+"text":"Ворог завдав ударів по Шевченківському та Космічному районах Запоріжжя.\n\nПопередньо, є поранені. Інформація щодо постраждалих та наслідків атаки уточнюється.",
+"role":"official",
+"media":"photo"
+}
+],
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":5
+}
 }
 ]
 }
