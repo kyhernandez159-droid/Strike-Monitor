@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T23:00:33Z",
+"updated":"2026-12-14T23:05:15Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -2474,6 +2474,43 @@
 ],
 "url":"https://t.me/kharkivlife/163074",
 "text":"1 реактивний БпЛА над Харковом вектор Журавлівка \n\nПеребувайте в укриттях\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-14T23:03:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/info_zp/178732",
+"text":"🤬 Реактивний на місто"
+},
+{
+"t":"2026-12-14T23:01:06+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105045",
+"text":"🏍 Полтавщина: реактивний БпЛА повз Кобеляки  ➡️  у західному напрямку"
+},
+{
+"t":"2026-12-14T23:01:41+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163075",
+"text":"Ще над містом\n\n📍Онлайн мапа ворожих БпЛА у Харкові - https://t.me/+1wWU9I57xXw3NjFi\n\nupd: Вилетів в область \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
