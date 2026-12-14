@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T23:40:24Z",
+"updated":"2026-12-14T23:45:18Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -2681,6 +2681,45 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75273",
 "text":"Петровка. Ивановка. Два реактивных на Березовский район\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-14T23:42:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/204175",
+"text":"БпЛА повз Балабине на Обласну"
+},
+{
+"t":"2026-12-14T23:42:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239006",
+"text":"«Молнія» східніше Балабиного курсом до околиць Космоса"
+},
+{
+"t":"2026-12-14T23:40:34+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105050",
+"text":"🏍 Сумщина: реактивний БпЛА на Кролевець"
 }
 ]
 }
