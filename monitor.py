@@ -44,7 +44,10 @@ IMPACT_RX = re.compile(
 THREAT_RX = re.compile(
     r"бпла|шахед|shahed|герань|гербер|дрон|ракет|реактивн|балістик|баллист|крилат|крылат|\bкаб\b|молні|ланцет|\bfpv\b|\bфпв\b"
 )
-SKIP_RX = re.compile(r"#реклама|#ad\b|розіграш|промокод")
+SKIP_RX = re.compile(r"#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин")
+# Long posts (features, commentary) only count as impacts with a strong, concrete keyword.
+STRONG_RX = re.compile(r"вибух|взрыв|прил[іе]т|влучан|попадан|пожеж|пожар|поранен|постраждал|пострадавш|загинул|погиб")
+LONG_POST = 280
 
 TARGETS = [
     ("energy",      r"енерг|энерг|\bтец\b|\bтэц\b|\bтес\b|\bтэс\b|\bгес\b|\bгэс\b|підстанц|подстанц|електропостач|электроснаб|знеструм|обесточ|блекаут|без світла|без света"),
@@ -75,7 +78,7 @@ def classify(text, role):
     if role == "airforce":
         # Air Force posts are tracks ("БпЛА на Харків") and tallies, not impact reports.
         return "threat" if threat else None
-    if impact:
+    if impact and (len(t) <= LONG_POST or STRONG_RX.search(t)):
         return "impact"
     if threat:
         return "threat"

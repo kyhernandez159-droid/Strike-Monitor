@@ -61,6 +61,9 @@ class TestClassify(unittest.TestCase):
         self.assertEqual(m.classify("Реактивні БпЛА курсом на Запоріжжя з півдня", "local"), "threat")
         self.assertIsNone(m.classify("🟢 ВІДБІЙ", "local"))
         self.assertIsNone(m.classify("На Кічкас", "local"))
+        self.assertIsNone(m.classify("Минуло 40 днів відтоді, як російська авіабомба знищила школу", "local"))
+        long_commentary = "Ми щойно почули, як путін говорив про зростання цін та мир. Але найважчий удар по глобальній економіці " * 3
+        self.assertIsNone(m.classify(long_commentary, "local"))
 
     def test_targets(self):
         self.assertIn("commercial", m.tags("В Чернигове попадание по торговому центру", m.TARGETS))
