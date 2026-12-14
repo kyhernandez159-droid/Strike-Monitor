@@ -469,6 +469,13 @@ def main():
             print("TELEGRAM_CHAT_ID not set. Chat ids that messaged the bot:", sorted(tg_find_chats(token)))
         except Exception as e:
             errors.append(f"getUpdates: {e}")
+    if os.environ.get("TEST_ALERT") == "true" and token and chat:
+        try:
+            n = len([e for e in events if now - parse_t(e["first_t"]) <= timedelta(hours=24)])
+            tg_send(token, chat, f"✅ Strike monitor test: alerts reach you.\n{n} impact events logged in the last 24 h."
+                                 + (f"\n<a href=\"{dash}\">Dashboard</a>" if dash else ""))
+        except Exception as e:
+            errors.append(f"test send: {e}")
     for a in alerts:
         text = render_alert(a, cfg, dash)
         history.append({"t": iso(now), "type": a["type"], "region": a.get("region"),
