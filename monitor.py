@@ -465,7 +465,8 @@ def main():
     dry = os.environ.get("DRY_RUN") == "1"
     if token and not chat and not dry:
         try:
-            print("TELEGRAM_CHAT_ID not set. Chats that messaged the bot:", tg_find_chats(token))
+            # The repo is public, so print only chat ids (no names/usernames) to the log.
+            print("TELEGRAM_CHAT_ID not set. Chat ids that messaged the bot:", sorted(tg_find_chats(token)))
         except Exception as e:
             errors.append(f"getUpdates: {e}")
     for a in alerts:
