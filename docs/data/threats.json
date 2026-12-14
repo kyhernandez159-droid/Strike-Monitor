@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T22:10:19Z",
+"updated":"2026-12-14T22:15:18Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -2187,6 +2187,32 @@
 ],
 "url":"https://t.me/suspilnecherkasy/77821",
 "text":"Реактивний БпЛА повз Буки на Черкащині курсом на Вінниччину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-14T22:14:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/204102",
+"text":"БпЛА над Островом"
+},
+{
+"t":"2026-12-14T22:14:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/238940",
+"text":"«Молнія»/«Князь Владімір Святославіч» над Островом курсом на Малий"
 }
 ]
 }

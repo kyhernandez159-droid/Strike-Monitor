@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204100,
-"operatyvnohlep":238936,
-"info_zp":178721,
-"suspilnezaporizhzhya":66156,
+"eyes_everywhere_ua":204102,
+"operatyvnohlep":238940,
+"info_zp":178723,
+"suspilnezaporizhzhya":66157,
 "yuzhny_front_ZOV":29055,
 "kpszsu":105032,
 "suspilnenews":81029,
 "astrapress":133939,
-"zoda_gov_ua":69992,
+"zoda_gov_ua":69993,
 "synegubov":28583,
 "dnipropetrovskaODA":33997,
 "odeskaODA":23181,
@@ -47,7 +47,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-14T15:27:15+00:00",
-"last_t":"2026-12-14T21:37:04Z",
+"last_t":"2026-12-14T22:10:48Z",
 "event_ids":[
 "eyes_everywhere_ua/203850/zaporizhzhia",
 "eyes_everywhere_ua/203912/zaporizhzhia",
@@ -73,6 +73,7 @@
 "operatyvnohlep/238789/zaporizhzhia",
 "operatyvnohlep/238796/zaporizhzhia",
 "operatyvnohlep/238824/zaporizhzhia",
+"operatyvnohlep/238937/zaporizhzhia",
 "suspilnezaporizhzhya/66136/zaporizhzhia",
 "suspilnezaporizhzhya/66139/region:Zaporizhzhia"
 ],
@@ -118,7 +119,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-14T22:10:19Z",
+"last_run":"2026-12-14T22:15:18Z",
 "errors":[],
 "firms_last":"2026-12-14T21:16:52Z",
 "archive_queue":[],
