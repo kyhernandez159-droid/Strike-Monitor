@@ -110,8 +110,11 @@ const fmt = iso => { const d = new Date(iso); return d.toLocaleString([], {month
 const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
 let D = {}, hours = 24, country = 'all', charts = {};
 const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
-  {attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18}).addTo(map);
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19}).addTo(map);
+const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  {attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 19});
+L.control.layers({'OpenStreetMap': osm, 'Satellite (Esri)': sat}, null, {position: 'topright'}).addTo(map);
 const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup()};
 [['l-imp','imp'],['l-thr','thr'],['l-fire','fire']].forEach(([id,k]) =>
   $('#'+id).addEventListener('change', e => e.target.checked ? layers[k].addTo(map) : map.removeLayer(layers[k])));
