@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-14T23:25:15Z",
+"updated":"2026-12-14T23:30:30Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -2548,6 +2548,41 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75256",
 "text":"Новый реактивный летит"
+},
+{
+"t":"2026-12-14T23:29:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/204168",
+"text":"ФПВ над Трасою курсом на Балабине"
+},
+{
+"t":"2026-12-14T23:27:22+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75267",
+"text":"Новые реактивные пока Николаевская область\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-14T23:28:53+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75268",
+"text":"Очаков 2 \nВ море один. Всё реактивное\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
