@@ -74,6 +74,7 @@ a { color: #84b9f3; }
     <div class="card tile"><div class="v" id="t-city">–</div><div class="l">Cities hit</div></div>
     <div class="card tile"><div class="v" id="t-thr">–</div><div class="l">Drone / missile tracks (Air Force + local)</div></div>
     <div class="card tile"><div class="v" id="t-af">–</div><div class="l" id="t-af-l">Last night: launched / downed (Air Force)</div></div>
+    <div class="card tile"><div class="v" id="t-conf">–</div><div class="l">Events confirmed by an official channel</div></div>
     <div class="card tile"><div class="v" id="t-fire">–</div><div class="l">Satellite fire detections (FIRMS)</div></div>
   </div>
 
@@ -107,6 +108,9 @@ const $ = s => document.querySelector(s);
 const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
 const esc = s => (s ?? '').toString().replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt = iso => { const d = new Date(iso); return d.toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}); };
+const conf = c => { c = c || {}; const o = [];
+  if (c.official) o.push('✓ official'); if (c.air_alert) o.push('✓ air-raid alert'); if (c.firms) o.push('✓ FIRMS ×' + c.firms);
+  if (c.sources) o.push(c.sources + ' channels'); return o.join(' · '); };
 const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
 let D = {}, hours = 24, country = 'all', charts = {};
 const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
@@ -149,6 +153,7 @@ function render() {
   $('#t-reg').textContent = Object.keys(regions).length;
   $('#t-city').textContent = Object.keys(cities).length;
   $('#t-thr').textContent = th.length;
+  $('#t-conf').textContent = ev.filter(e => (e.confirm || {}).official).length + ' / ' + ev.length;
   $('#t-fire').textContent = D.fires.updated ? fires.length : '–';
   const days = Object.keys(D.tallies).sort();
   if (days.length) {
@@ -178,7 +183,7 @@ function render() {
   layers.imp.clearLayers(); layers.thr.clearLayers(); layers.fire.clearLayers();
   ev.forEach(e => L.circleMarker([e.lat, e.lon], {radius: 5 + Math.min(10, 2 * e.reports.length), color: css('--surface-1'), weight: 2,
       fillColor: css('--series-2'), fillOpacity: .85})
-    .bindTooltip(`${esc(e.city || e.region)}: ${fmt(e.first_t)}<br>${e.reports.length} report(s)${e.targets.length ? '<br>Targets: ' + esc(e.targets.join(', ')) : ''}`)
+    .bindTooltip(`${esc(e.city || e.region)}: ${fmt(e.first_t)}<br>${e.reports.length} report(s)${conf(e.confirm) ? '<br>' + conf(e.confirm) : ''}${e.targets.length ? '<br>Targets: ' + esc(e.targets.join(', ')) : ''}`)
     .bindPopup(e.reports.map(r => `<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a> ${esc(r.text.slice(0, 120))}`).join('<br>'))
     .addTo(layers.imp));
   th.forEach(t => L.circleMarker([t.lat, t.lon], {radius: 5, color: css('--surface-1'), weight: 2, fillColor: css('--series-1'), fillOpacity: .7})
@@ -187,9 +192,9 @@ function render() {
     .bindTooltip(`FIRMS ${fmt(p[2])}, FRP ${p[3]}`).addTo(layers.fire));
 
   const feed = [...ev].sort((a, b) => b.first_t.localeCompare(a.first_t));
-  $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Text</th></tr>' +
+  $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
     feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)} (${e.country})</td>
-      <td><a href="${r.url}" target="_blank">${r.ch}/${r.id}</a></td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
+      <td><a href="${r.url}" target="_blank">${r.ch}/${r.id}</a></td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, 'Telegram', r.t, (e.city || e.region) + ', ' + e.country].join('\t'))).join('\n'));
 

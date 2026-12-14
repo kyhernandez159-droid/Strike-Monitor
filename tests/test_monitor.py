@@ -136,5 +136,26 @@ class TestSeries(unittest.TestCase):
         self.assertEqual([a["type"] for a in alerts], ["wave"])
 
 
+class TestCorroborate(unittest.TestCase):
+    def test_tags(self):
+        official = {"role": "official", "default_place": "zaporizhzhia"}
+        posts = [post("info_zp", 1, "2026-12-14T16:54:00+00:00", "ВИБУХ"),
+                 post("zoda_gov_ua", 2, "2026-12-14T16:56:00+00:00", "Внаслідок удару по Запоріжжю пошкоджено будинок")]
+        events = []
+        for p, c in zip(posts, [LOCAL, official]):
+            m.add_to_events(events, m.report_from_post(p, c, "impact"), 5, 45)
+        self.assertEqual(len(events), 1)
+        air = [{"title": "Запорізька область", "oblast": "Запорізька область"}]
+        fires = [[47.85, 35.15, "2026-12-14T18:00Z", 5.0, "n"], [50.0, 30.0, "2026-12-14T18:00Z", 5.0, "n"]]
+        now = datetime(2026, 12, 14, 17, 0, tzinfo=timezone.utc)
+        m.corroborate(events, air, fires, {}, now)
+        c = events[0]["confirm"]
+        self.assertEqual(c["official"], ["zoda_gov_ua"])
+        self.assertTrue(c["air_alert"])
+        self.assertEqual(c["firms"], 1)
+        self.assertEqual(c["sources"], 2)
+        self.assertIn("✓ official", m.confirm_label(c))
+
+
 if __name__ == "__main__":
     unittest.main()

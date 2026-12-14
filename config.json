@@ -9,7 +9,25 @@
     {"handle": "yuzhny_front_ZOV",     "role": "claims",   "default_place": null,           "note": "Kyle's #6. Russian-side channel: target claims, slow"},
     {"handle": "kpszsu",               "role": "airforce", "default_place": null,           "note": "Ukrainian Air Force: live drone/missile tracks + morning tally"},
     {"handle": "suspilnenews",         "role": "national", "default_place": null,           "note": "Suspilne national: 'Вибухи в <city>' posts"},
-    {"handle": "astrapress",           "role": "russia",   "default_place": null,           "note": "ASTRA: explosions/attacks inside Russia"}
+    {"handle": "astrapress",           "role": "russia",   "default_place": null,           "note": "ASTRA: explosions/attacks inside Russia"},
+
+    {"handle": "zoda_gov_ua",          "role": "official", "default_place": "zaporizhzhia", "note": "Zaporizhzhia OVA (Semikin)"},
+    {"handle": "synegubov",            "role": "official", "default_place": "kharkiv",      "note": "Kharkiv OVA"},
+    {"handle": "dnipropetrovskaODA",   "role": "official", "default_place": "dnipro",       "note": "Dnipropetrovsk OVA, very active"},
+    {"handle": "odeskaODA",            "role": "official", "default_place": "odesa",        "note": "Odesa OVA"},
+    {"handle": "VA_Kyiv",              "role": "official", "default_place": "kyiv",         "note": "Kyiv city military administration"},
+    {"handle": "chernigivskaODA",      "role": "official", "default_place": "chernihiv",    "note": "Chernihiv OVA"},
+    {"handle": "khersonskaODA",        "role": "official", "default_place": "kherson",      "note": "Kherson OVA"},
+    {"handle": "dsns_telegram",        "role": "official", "default_place": null,           "note": "State Emergency Service: rescue photos, often geolocatable"},
+    {"handle": "Ukrenergo",            "role": "official", "default_place": null,           "note": "Grid operator: confirms energy hits"},
+    {"handle": "truexanewsua",         "role": "national", "default_place": null,           "note": "Trukha aggregator, fast"},
+    {"handle": "monitorwarr",          "role": "national", "default_place": null,           "note": "Missile/drone monitoring"},
+    {"handle": "mod_russia",           "role": "russia_official", "default_place": null,    "note": "Russian MoD: intercept claims by region"},
+    {"handle": "opershtab23",          "role": "russia_official", "default_place": "krasnodar", "note": "Krasnodar krai operational HQ"},
+    {"handle": "gusev_36",             "role": "russia_official", "default_place": "voronezh",  "note": "Voronezh governor"},
+    {"handle": "exilenova_plus",       "role": "russia",   "default_place": null,           "note": "Footage of strikes inside Russia"},
+    {"handle": "bazabazon",            "role": "russia",   "default_place": null,           "note": "Baza: fast Russian footage"},
+    {"handle": "shot_shot",            "role": "russia",   "default_place": null,           "note": "SHOT: fast Russian footage"}
   ],
 
   "series": {
@@ -36,5 +54,7 @@
   "pages_per_channel": 5,
   "keep_days": 30,
   "firms_every_minutes": 60,
-  "firms_bbox": "22,44,50,57"
+  "firms_bbox": "22,44,50,57",
+  "firms_match_km": 10,
+  "firms_match_hours": 12
 }

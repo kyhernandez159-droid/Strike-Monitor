@@ -314,6 +314,74 @@ def detect(events, state, cfg, now):
     return alerts
 
 
+# ---------------------------------------------------------------- corroboration
+import math
+
+OFFICIAL_ROLES = {"official", "russia_official"}
+# English region name -> alerts.in.ua oblast title
+UA_OBLAST = {
+    "Kyiv city": "м. Київ", "Kyiv": "Київська область", "Kharkiv": "Харківська область", "Odesa": "Одеська область",
+    "Dnipropetrovsk": "Дніпропетровська область", "Zaporizhzhia": "Запорізька область", "Lviv": "Львівська область",
+    "Mykolaiv": "Миколаївська область", "Kherson": "Херсонська область", "Sumy": "Сумська область",
+    "Chernihiv": "Чернігівська область", "Poltava": "Полтавська область", "Cherkasy": "Черкаська область",
+    "Vinnytsia": "Вінницька область", "Zhytomyr": "Житомирська область", "Rivne": "Рівненська область",
+    "Volyn": "Волинська область", "Ternopil": "Тернопільська область", "Khmelnytskyi": "Хмельницька область",
+    "Ivano-Frankivsk": "Івано-Франківська область", "Zakarpattia": "Закарпатська область",
+    "Chernivtsi": "Чернівецька область", "Kirovohrad": "Кіровоградська область", "Donetsk": "Донецька область",
+    "Luhansk": "Луганська область", "Crimea": "Автономна Республіка Крим",
+}
+
+
+def km(a_lat, a_lon, b_lat, b_lon):
+    p = math.pi / 180
+    h = (math.sin((b_lat - a_lat) * p / 2) ** 2 +
+         math.cos(a_lat * p) * math.cos(b_lat * p) * math.sin((b_lon - a_lon) * p / 2) ** 2)
+    return 12742 * math.asin(math.sqrt(h))
+
+
+def corroborate(events, air_alerts, fires, cfg, now):
+    """Add ev["confirm"]: official / multi-source / air-raid alert / FIRMS hotspot."""
+    active = {a.get("oblast") for a in (air_alerts or [])} | {a.get("title") for a in (air_alerts or [])}
+    rkm = cfg.get("firms_match_km", 10)
+    rh = cfg.get("firms_match_hours", 12)
+    for ev in events:
+        c = ev.setdefault("confirm", {})
+        t0 = parse_t(ev["first_t"])
+        if now - t0 > timedelta(hours=48):
+            continue
+        chans = {r["ch"] for r in ev["reports"]}
+        if any(r.get("role") in OFFICIAL_ROLES for r in ev["reports"]):
+            c["official"] = sorted({r["ch"] for r in ev["reports"] if r.get("role") in OFFICIAL_ROLES})
+        if len(chans) >= 2:
+            c["sources"] = len(chans)
+        # air-raid alert: only checkable live, so record it while the event is fresh
+        if air_alerts is not None and now - parse_t(ev["last_t"]) <= timedelta(minutes=30):
+            ob = UA_OBLAST.get(ev["region"])
+            if ob and ob in active:
+                c["air_alert"] = True
+        if fires and ev.get("city"):  # region centroids are too coarse for a 10 km match
+            n = 0
+            for lat, lon, ts, *_ in fires:
+                dt = (parse_t(ts) - t0).total_seconds() / 3600
+                if -1 <= dt <= rh and km(ev["lat"], ev["lon"], lat, lon) <= rkm:
+                    n += 1
+            if n:
+                c["firms"] = n
+
+
+def confirm_label(c):
+    out = []
+    if c.get("official"):
+        out.append("✓ official (" + ", ".join(c["official"][:2]) + ")")
+    if c.get("air_alert"):
+        out.append("✓ air-raid alert active")
+    if c.get("firms"):
+        out.append(f"✓ FIRMS hotspot x{c['firms']}")
+    if c.get("sources"):
+        out.append(f"{c['sources']} channels")
+    return " · ".join(out)
+
+
 # ---------------------------------------------------------------- alert text
 def esc(s):
     return html.escape(s or "", quote=False)
@@ -323,7 +391,8 @@ def lead_line(ev, rep):
     t = parse_t(rep["t"])
     loc = ev["city"] or ev["region"]
     snippet = esc(rep["text"].replace("\n", " ")[:90])
-    return f"• <a href=\"{rep['url']}\">{rep['ch']}/{rep['id']}</a> | Telegram | {t:%Y-%m-%d %H:%MZ} | {esc(loc)} | {snippet}"
+    mark = "✓" if ev.get("confirm", {}).get("official") else "•"
+    return f"{mark} <a href=\"{rep['url']}\">{rep['ch']}/{rep['id']}</a> | Telegram | {t:%Y-%m-%d %H:%MZ} | {esc(loc)} | {snippet}"
 
 
 def render_alert(a, cfg, dash_url):
@@ -345,6 +414,12 @@ def render_alert(a, cfg, dash_url):
         lines.append("Reported targets: " + esc(", ".join(targets)))
     if weapons:
         lines.append("Weapons mentioned: " + esc(", ".join(weapons)))
+    n_off = sum(1 for e in evs if e.get("confirm", {}).get("official"))
+    n_air = sum(1 for e in evs if e.get("confirm", {}).get("air_alert"))
+    n_fire = sum(1 for e in evs if e.get("confirm", {}).get("firms"))
+    conf = [f"official {n_off}/{len(evs)}"] + ([f"air-raid alert {n_air}/{len(evs)}"] if n_air else []) + \
+        ([f"FIRMS {n_fire}/{len(evs)}"] if n_fire else [])
+    lines.append("Confirmation: " + ", ".join(conf))
     lines.append("\n<b>Leads</b> (link | platform | post time | location | text):")
     shown = 0
     for ev in evs[-8:]:
@@ -457,6 +532,26 @@ def main():
     events.sort(key=lambda e: e["first_t"])
     threats = [t for t in threats if now - parse_t(t["t"]) <= timedelta(days=7)]
 
+    air = None
+    # optional feeds
+    if os.environ.get("ALERTS_IN_UA_TOKEN"):
+        try:
+            air = fetch_air_alerts(os.environ["ALERTS_IN_UA_TOKEN"])
+            save("air_alerts.json", {"updated": iso(now), "alerts": air})
+        except Exception as e:
+            errors.append(f"alerts.in.ua: {e}")
+    fk = os.environ.get("FIRMS_MAP_KEY")
+    last_f = state.get("firms_last")
+    if fk and (not last_f or now - parse_t(last_f) >= timedelta(minutes=cfg.get("firms_every_minutes", 60))):
+        try:
+            save("fires.json", {"updated": iso(now), "points": fetch_firms(fk, cfg["firms_bbox"])})
+            state["firms_last"] = iso(now)
+        except Exception as e:
+            errors.append(f"FIRMS: {e}")
+
+    fires = load("fires.json", {"points": []}).get("points", [])
+    corroborate(events, air, fires, cfg, now)
+
     alerts = detect(events, state, cfg, now)
     history = load("alerts.json", {"alerts": []})["alerts"]
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -487,21 +582,6 @@ def main():
             tg_send(token, chat, text)
         except Exception as e:
             errors.append(f"send: {e}")
-
-    # optional feeds
-    if os.environ.get("ALERTS_IN_UA_TOKEN"):
-        try:
-            save("air_alerts.json", {"updated": iso(now), "alerts": fetch_air_alerts(os.environ["ALERTS_IN_UA_TOKEN"])})
-        except Exception as e:
-            errors.append(f"alerts.in.ua: {e}")
-    fk = os.environ.get("FIRMS_MAP_KEY")
-    last_f = state.get("firms_last")
-    if fk and (not last_f or now - parse_t(last_f) >= timedelta(minutes=cfg.get("firms_every_minutes", 60))):
-        try:
-            save("fires.json", {"updated": iso(now), "points": fetch_firms(fk, cfg["firms_bbox"])})
-            state["firms_last"] = iso(now)
-        except Exception as e:
-            errors.append(f"FIRMS: {e}")
 
     state["last_run"] = iso(now)
     state["errors"] = errors[-20:]
