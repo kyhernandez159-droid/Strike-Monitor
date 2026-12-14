@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204099,
+"eyes_everywhere_ua":204100,
 "operatyvnohlep":238936,
 "info_zp":178721,
 "suspilnezaporizhzhya":66156,
 "yuzhny_front_ZOV":29055,
 "kpszsu":105032,
-"suspilnenews":81028,
+"suspilnenews":81029,
 "astrapress":133939,
 "zoda_gov_ua":69992,
 "synegubov":28583,
@@ -108,8 +108,9 @@
 },
 "UA|Sumy":{
 "first_t":"2026-12-14T18:59:36+00:00",
-"last_t":"2026-12-14T21:54:35Z",
+"last_t":"2026-12-14T22:07:48Z",
 "event_ids":[
+"suspilnenews/81029/region:Sumy",
 "suspilnesumy/49864/sumy",
 "suspilnesumy/49865/sumy"
 ],
@@ -117,7 +118,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-14T22:05:23Z",
+"last_run":"2026-12-14T22:10:19Z",
 "errors":[],
 "firms_last":"2026-12-14T21:16:52Z",
 "archive_queue":[],
