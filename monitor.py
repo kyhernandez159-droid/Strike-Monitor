@@ -297,12 +297,12 @@ def detect(events, state, cfg, now):
             st["event_ids"] = sorted(ids)
             st["last_t"] = iso(latest)
             n = len(ids)
-            for thr in s.get("update_at", [5, 10, 20, 40]):
-                if n >= thr and thr not in st.get("updates_sent", []):
-                    st.setdefault("updates_sent", []).append(thr)
-                    alerts.append({"type": "update", "country": country, "region": region,
-                                   "events": recent, "count": n, "since": st["first_t"]})
-                    break
+            crossed = [t for t in s.get("update_at", [5, 10, 20, 40])
+                       if n >= t and t not in st.get("updates_sent", [])]
+            if crossed:  # one message even if several thresholds were crossed at once
+                st.setdefault("updates_sent", []).extend(crossed)
+                alerts.append({"type": "update", "country": country, "region": region,
+                               "events": recent, "count": n, "since": st["first_t"]})
             continue
         series_state[key] = {"first_t": recent[0]["first_t"], "last_t": iso(latest),
                              "event_ids": [e["id"] for e in recent], "alerted_at": iso(now), "updates_sent": []}
@@ -504,9 +504,14 @@ def wayback_save(url):
     """Ask the Wayback Machine to capture url. Returns the archive URL or None."""
     req = urllib.request.Request("https://web.archive.org/save/" + url, headers={"User-Agent": UA})
     try:
-        with urllib.request.urlopen(req, timeout=45) as r:
+        with urllib.request.urlopen(req, timeout=20) as r:
             final = r.geturl()
             loc = r.headers.get("Content-Location")
+    except (TimeoutError, OSError) as e:
+        if isinstance(e, urllib.error.HTTPError):
+            raise
+        # Save Page Now keeps working after we hang up; link to the newest capture.
+        return "https://web.archive.org/web/2/" + url
     except urllib.error.HTTPError as e:
         loc = e.headers.get("Content-Location") if e.headers else None
         final = None
