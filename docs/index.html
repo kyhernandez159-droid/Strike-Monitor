@@ -43,6 +43,9 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
 th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
 td.n { text-align: right; }
+#regions tr[data-r] { cursor: pointer; }
+#regions tr[data-r]:hover td { background: var(--surface-2); }
+#regions tr.sel td { background: var(--surface-2); font-weight: 600; }
 a { color: #84b9f3; }
 .legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin-top: 8px; flex-wrap: wrap; }
 .legend label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
@@ -66,6 +69,9 @@ a { color: #84b9f3; }
   <button data-h="72">3 d</button><button data-h="168">7 d</button><button data-h="720">30 d</button>
   <span class="muted" style="margin-left:12px">Country:</span>
   <button data-c="all" aria-pressed="true">All</button><button data-c="UA">Ukraine</button><button data-c="RU">Russia</button>
+  <span class="muted" style="margin-left:12px">Region:</span>
+  <span id="region-label">All (click a region in the table or on the map)</span>
+  <button id="region-clear" hidden>Show all regions</button>
 </div>
 <div class="grid">
   <div class="tiles">
@@ -95,7 +101,7 @@ a { color: #84b9f3; }
 
   <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
     <div class="muted" style="font-size:12px">Source: Air Force morning summaries. Drones only where missile count is not given.</div></div>
-  <div class="card half"><h2>Impact events per day</h2><div class="chart-box"><canvas id="c-imp"></canvas></div></div>
+  <div class="card half"><h2>Impact events per day <span class="muted" id="per-day-scope"></span></h2><div class="chart-box"><canvas id="c-imp"></canvas></div></div>
 
   <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
   <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
@@ -112,7 +118,7 @@ const conf = c => { c = c || {}; const o = [];
   if (c.official) o.push('✓ official'); if (c.air_alert) o.push('✓ air-raid alert'); if (c.firms) o.push('✓ FIRMS ×' + c.firms);
   if (c.sources) o.push(c.sources + ' channels'); return o.join(' · '); };
 const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
-let D = {}, hours = 24, country = 'all', charts = {};
+let D = {}, hours = 24, country = 'all', region = null, charts = {}, geo = null;
 const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
 const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   {attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19}).addTo(map);
@@ -120,6 +126,33 @@ const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Wo
   {attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 19});
 L.control.layers({'OpenStreetMap': osm, 'Satellite (Esri)': sat}, null, {position: 'topright'}).addTo(map);
 const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup()};
+const outlineStyle = f => f.properties.region === region
+  ? {color: '#0e3d7e', weight: 3, fillOpacity: 0.10, fillColor: '#338ced'}
+  : {color: '#7a7a7a', weight: 1, opacity: 0.6, fillOpacity: 0};
+const regionLayer = L.geoJSON(null, {style: outlineStyle,
+  onEachFeature: (f, l) => { l.bindTooltip(f.properties.region); l.on('click', () => selectRegion(f.properties.region)); }}).addTo(map);
+fetch('geo/regions.geojson').then(r => r.json()).then(g => { geo = g; regionLayer.addData(g); regionLayer.bringToBack();
+  const q = new URLSearchParams(location.search).get('region'); if (q) selectRegion(q); });
+map.attributionControl.addAttribution('Boundaries: <a href="https://www.geoboundaries.org">geoBoundaries</a> (CC BY 4.0)');
+function selectRegion(r) {
+  region = (r === region) ? null : r;
+  $('#region-label').textContent = region || 'All (click a region in the table or on the map)';
+  $('#region-clear').hidden = !region;
+  regionLayer.setStyle(outlineStyle);
+  if (region) {
+    const ls = regionLayer.getLayers().filter(l => l.feature.properties.region === region);
+    if (ls.length) map.fitBounds(L.featureGroup(ls).getBounds(), {padding: [20, 20]});
+  } else map.setView([49, 33], 5);
+  if (region) history.replaceState(null, '', '?region=' + encodeURIComponent(region)); else history.replaceState(null, '', location.pathname);
+  render();
+}
+function inRegionPoly(lat, lon) {
+  if (!region || !geo) return true;
+  const pip = (ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) c = !c; } return c; };
+  return geo.features.some(f => f.properties.region === region && f.geometry.coordinates.some(poly => pip(poly[0])));
+}
 [['l-imp','imp'],['l-thr','thr'],['l-fire','fire']].forEach(([id,k]) =>
   $('#'+id).addEventListener('change', e => e.target.checked ? layers[k].addTo(map) : map.removeLayer(layers[k])));
 
@@ -135,10 +168,12 @@ async function load() {
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
 function render() {
+  if (!D.events) return;
   const since = Date.now() - hours * 3600e3;
-  const ev = D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country));
-  const th = D.threats.threats.filter(t => Date.parse(t.t) >= since && inCountry(t.country));
-  const fires = (D.fires.points || []).filter(p => Date.parse(p[2]) >= since);
+  const inReg = x => !region || x.region === region;
+  const ev = D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country) && inReg(e));
+  const th = D.threats.threats.filter(t => Date.parse(t.t) >= since && inCountry(t.country) && inReg(t));
+  const fires = (D.fires.points || []).filter(p => Date.parse(p[2]) >= since && inRegionPoly(p[0], p[1]));
   $('#updated').textContent = D.state.last_run ? 'Updated ' + fmt(D.state.last_run) + ' (your time)' : 'No data yet';
   $('#errors').textContent = (D.state.errors || []).length ? (D.state.errors.length + ' source error(s): ' + D.state.errors[0]) : '';
 
@@ -150,6 +185,7 @@ function render() {
     (e.targets.length ? e.targets : ['not stated']).forEach(t => targets[t] = (targets[t] || 0) + 1);
   });
   $('#t-imp').textContent = ev.length;
+  $('#per-day-scope').textContent = region ? '· ' + region : '';
   $('#t-reg').textContent = Object.keys(regions).length;
   $('#t-city').textContent = Object.keys(cities).length;
   $('#t-thr').textContent = th.length;
@@ -164,8 +200,13 @@ function render() {
   }
 
   const sortTop = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
-  $('#regions').innerHTML = '<tr><th>Region</th><th class="n">Events</th></tr>' +
-    sortTop(regions).slice(0, 12).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${v}</td></tr>`).join('') ;
+  const allReg = {};
+  D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country))
+    .forEach(e => { allReg[e.region] = allReg[e.region] || {n: 0, c: e.country}; allReg[e.region].n++; });
+  $('#regions').innerHTML = '<tr><th>Region (click to zoom)</th><th class="n">Events</th></tr>' +
+    Object.entries(allReg).sort((a, b) => b[1].n - a[1].n).slice(0, 20).map(([k, v]) =>
+      `<tr data-r="${esc(k)}" class="${k === region ? 'sel' : ''}"><td>${esc(k)} (${v.c})</td><td class="n">${v.n}</td></tr>`).join('');
+  document.querySelectorAll('#regions tr[data-r]').forEach(tr => tr.onclick = () => selectRegion(tr.dataset.r));
   $('#cities').innerHTML = '<tr><th>City</th><th class="n">Events</th></tr>' +
     sortTop(cities).slice(0, 15).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${v}</td></tr>`).join('');
   const tmax = Math.max(1, ...Object.values(targets));
@@ -217,7 +258,7 @@ function drawCharts() {
        backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'}]},
     options: {...base, plugins: {legend: {position: 'top', align: 'start'}}}});
   const per = {};
-  D.events.events.filter(e => inCountry(e.country)).forEach(e => {
+  D.events.events.filter(e => inCountry(e.country) && (!region || e.region === region)).forEach(e => {
     const k = new Date(e.first_t).toLocaleDateString('sv', {timeZone: 'Europe/Kyiv'}); per[k] = (per[k] || 0) + 1; });
   const pd = Object.keys(per).sort().slice(-30);
   charts.imp?.destroy();
@@ -226,7 +267,8 @@ function drawCharts() {
     options: {...base, plugins: {legend: {display: false}}}});
 }
 
-document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+$('#region-clear').addEventListener('click', () => selectRegion(region));
+document.querySelectorAll('.filters button[data-h], .filters button[data-c]').forEach(b => b.addEventListener('click', () => {
   const grp = b.dataset.h ? '[data-h]' : '[data-c]';
   document.querySelectorAll('.filters button' + grp).forEach(x => x.setAttribute('aria-pressed', x === b));
   if (b.dataset.h) hours = +b.dataset.h; else country = b.dataset.c;
