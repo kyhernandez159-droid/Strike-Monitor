@@ -27,12 +27,32 @@
     {"handle": "gusev_36",             "role": "russia_official", "default_place": "voronezh",  "note": "Voronezh governor"},
     {"handle": "exilenova_plus",       "role": "russia",   "default_place": null,           "note": "Footage of strikes inside Russia"},
     {"handle": "bazabazon",            "role": "russia",   "default_place": null,           "note": "Baza: fast Russian footage"},
-    {"handle": "shot_shot",            "role": "russia",   "default_place": null,           "note": "SHOT: fast Russian footage"}
+    {"handle": "shot_shot",            "role": "russia",   "default_place": null,           "note": "SHOT: fast Russian footage"},
+
+    {"handle": "suspilne_kharkiv",     "role": "regional", "default_place": "kharkiv",      "note": "Suspilne Kharkiv"},
+    {"handle": "kharkivlife",          "role": "local",    "default_place": "kharkiv",      "note": "Kharkiv life, fast local"},
+    {"handle": "ihor_terekhov",        "role": "official", "default_place": "kharkiv",      "note": "Kharkiv mayor"},
+    {"handle": "suspilnednipro",       "role": "regional", "default_place": "dnipro",       "note": "Suspilne Dnipro"},
+    {"handle": "dnepr_operativ",       "role": "local",    "default_place": "dnipro",       "note": "Dnipro Operative, fast local"},
+    {"handle": "vilkul",               "role": "official", "default_place": "kryvyi_rih",   "note": "Kryvyi Rih city military admin head"},
+    {"handle": "suspilneodesa",        "role": "regional", "default_place": "odesa",        "note": "Suspilne Odesa"},
+    {"handle": "odesa_infoo",          "role": "local",    "default_place": "odesa",        "note": "Odesa INFO, fast local"},
+    {"handle": "vitaliy_klitschko",    "role": "official", "default_place": "kyiv",         "note": "Kyiv mayor"},
+    {"handle": "suspilnesumy",         "role": "regional", "default_place": "sumy",         "note": "Suspilne Sumy"},
+    {"handle": "suspilnemykolaiv",     "role": "regional", "default_place": "mykolaiv",     "note": "Suspilne Mykolaiv"},
+    {"handle": "suspilnepoltava",      "role": "regional", "default_place": "poltava",      "note": "Suspilne Poltava"},
+    {"handle": "poltavskaODA",         "role": "official", "default_place": "poltava",      "note": "Poltava OVA"},
+    {"handle": "suspilnecherkasy",     "role": "regional", "default_place": "cherkasy",     "note": "Suspilne Cherkasy"},
+    {"handle": "suspilnekherson",      "role": "regional", "default_place": "kherson",      "note": "Suspilne Kherson"},
+    {"handle": "suspilnelviv",         "role": "regional", "default_place": "lviv",         "note": "Suspilne Lviv"},
+    {"handle": "belgorod01",           "role": "russia",   "default_place": "belgorod",     "note": "Belgorod No.1 local news"},
+    {"handle": "kurskadm",             "role": "russia_official", "default_place": "kursk", "note": "Kursk oblast administration"}
   ],
 
   "series": {
     "_comment": "A series = at least min_impacts separate impact events in the same region within window_minutes.",
     "min_impacts": 2,
+    "region_min_impacts": {"Zaporizhzhia": 3},
     "window_minutes": 180,
     "merge_minutes": 5,
     "merge_minutes_news": 45,
@@ -50,6 +70,10 @@
   },
 
   "display_timezones": ["Europe/Kyiv", "America/New_York"],
+
+  "digest": {"time": "08:00", "tz": "America/New_York"},
+  "downtime_notice_minutes": 30,
+  "archive_per_run": 6,
 
   "pages_per_channel": 5,
   "keep_days": 30,

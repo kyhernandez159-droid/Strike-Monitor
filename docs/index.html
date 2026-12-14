@@ -106,7 +106,8 @@ a { color: #84b9f3; }
   <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
   <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
 
-  <div class="card full"><h2>Impact reports (newest first) <button class="copy" id="copy-all">Copy as SIERRA leads</button></h2>
+  <div class="card full"><h2>Impact reports (newest first) <button class="copy" id="copy-all">Copy as SIERRA leads</button>
+    <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="vid-only"> 🎥 video only</label></h2>
     <div class="feed"><table id="feed"></table></div></div>
 </div>
 <script>
@@ -232,12 +233,14 @@ function render() {
   fires.forEach(p => L.circleMarker([p[0], p[1]], {radius: 4, color: css('--surface-1'), weight: 1, fillColor: css('--series-3'), fillOpacity: .8})
     .bindTooltip(`FIRMS ${fmt(p[2])}, FRP ${p[3]}`).addTo(layers.fire));
 
-  const feed = [...ev].sort((a, b) => b.first_t.localeCompare(a.first_t));
+  const vidOnly = $('#vid-only').checked;
+  const feed = [...ev].sort((a, b) => b.first_t.localeCompare(a.first_t))
+    .map(e => ({...e, reports: e.reports.filter(r => !vidOnly || r.media === 'video')})).filter(e => e.reports.length);
   $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
     feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)} (${e.country})</td>
-      <td><a href="${r.url}" target="_blank">${r.ch}/${r.id}</a></td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
+      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
-    [r.url, 'Telegram', r.t, (e.city || e.region) + ', ' + e.country].join('\t'))).join('\n'));
+    [r.url, 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
 
   $('#alerts').innerHTML = '<tr><th>Sent</th><th>Type</th><th>Where</th><th class="n">Events</th></tr>' +
     [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>
@@ -268,6 +271,7 @@ function drawCharts() {
 }
 
 $('#region-clear').addEventListener('click', () => selectRegion(region));
+$('#vid-only').addEventListener('change', render);
 document.querySelectorAll('.filters button[data-h], .filters button[data-c]').forEach(b => b.addEventListener('click', () => {
   const grp = b.dataset.h ? '[data-h]' : '[data-c]';
   document.querySelectorAll('.filters button' + grp).forEach(x => x.setAttribute('aria-pressed', x === b));

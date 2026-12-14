@@ -157,5 +157,42 @@ class TestCorroborate(unittest.TestCase):
         self.assertIn("✓ official", m.confirm_label(c))
 
 
+class TestUpgrades(unittest.TestCase):
+    def test_video_flag(self):
+        html = ('<div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="x/5">'
+                '<a class="tgme_widget_message_video_player blured js-message_video_player" href="https://t.me/x/5"></a>'
+                '<div class="tgme_widget_message_text js-message_text" dir="auto">Вибух</div>'
+                '<a class="tgme_widget_message_date"><time datetime="2026-12-14T10:00:00+00:00" class="time">10:00</time></a></div>')
+        p = m.parse_preview(html)[0]
+        self.assertEqual(p["media"], "video")
+        rep = m.report_from_post(p, LOCAL, "impact")
+        ev = []
+        m.add_to_events(ev, rep, 5, 45)
+        self.assertIn("🎥", m.lead_line(ev[0], ev[0]["reports"][0]))
+
+    def test_region_threshold(self):
+        cfg = {"series": dict(CFG["series"], region_min_impacts={"Zaporizhzhia": 3}), "display_timezones": ["UTC"]}
+        events = []
+        for i, t in enumerate(["2026-12-14T10:00:00+00:00", "2026-12-14T10:30:00+00:00"]):
+            m.add_to_events(events, m.report_from_post(post("info_zp", i, t, "Вибух"), LOCAL, "impact"), 5, 45)
+        now = datetime(2026, 12, 14, 10, 35, tzinfo=timezone.utc)
+        self.assertEqual(m.detect(events, {}, cfg, now), [])
+        m.add_to_events(events, m.report_from_post(post("info_zp", 9, "2026-12-14T10:33:00+00:00", "Вибух"), LOCAL, "impact"), 5, 45)
+        self.assertEqual([a["type"] for a in m.detect(events, {}, cfg, now)], ["series"])
+
+    def test_digest(self):
+        cfg = {"digest": {"time": "08:00", "tz": "America/New_York"}}
+        self.assertFalse(m.digest_due({}, cfg, datetime(2026, 12, 14, 12, 59, tzinfo=timezone.utc)))
+        self.assertTrue(m.digest_due({}, cfg, datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc)))
+        self.assertFalse(m.digest_due({"digest_last": "2026-12-14"}, cfg, datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc)))
+        events = []
+        m.add_to_events(events, m.report_from_post(post("info_zp", 1, "2026-12-14T03:00:00+00:00", "Вибух"), LOCAL, "impact"), 5, 45)
+        tallies = {"2026-12-14": dict(m.parse_tally(TALLY2), url="https://t.me/kpszsu/1", t="x")}
+        txt = m.render_digest(events, tallies, [], datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc), cfg, "")
+        self.assertIn("Morning digest", txt)
+        self.assertIn("76 launched", txt)
+        self.assertIn("Zaporizhzhia", txt)
+
+
 if __name__ == "__main__":
     unittest.main()

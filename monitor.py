@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -146,10 +147,16 @@ def parse_preview(page):
             continue
         tm = TIME_RX2.search(block) or TIME_RX.search(block)
         texts = TEXT_RX.findall(block)
+        media = None
+        if re.search(r"tgme_widget_message_video|message_video_player|tgme_widget_message_roundvideo", block):
+            media = "video"
+        elif "tgme_widget_message_photo" in block:
+            media = "photo"
         out.append({
             "ch": pm.group(1), "id": int(pm.group(2)),
             "t": tm.group(1) if tm else None,
             "text": html_to_text(texts[-1]) if texts else "",
+            "media": media,
         })
     return out
 
@@ -219,7 +226,7 @@ def report_from_post(post, ch_cfg, kind):
         places = [p] if p else []
     return {
         "ch": post["ch"], "id": post["id"], "t": post["t"], "kind": kind, "role": ch_cfg.get("role"),
-        "url": f"https://t.me/{post['ch']}/{post['id']}",
+        "url": f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"),
         "text": text[:400], "places": places[:3],
         "targets": tags(text, TARGETS), "weapons": tags(text, WEAPONS),
     }
@@ -247,7 +254,7 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                     rep["ch"] not in {r["ch"] for r in ev["reports"]}:
                 hit = ev
             break  # only compare with the latest event at that place
-        r = {k: rep[k] for k in ("ch", "id", "t", "url", "text", "role")}
+        r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media")}
         if hit:
             hit["reports"].append(r)
             hit["last_t"] = max(hit["last_t"], rep["t"])
@@ -280,7 +287,7 @@ def detect(events, state, cfg, now):
         if now - latest > max_age:
             continue
         recent = [e for e in evs if latest - parse_t(e["first_t"]) <= win]
-        if len(recent) < s["min_impacts"]:
+        if len(recent) < s.get("region_min_impacts", {}).get(region, s["min_impacts"]):
             continue
         key = f"{country}|{region}"
         st = series_state.get(key)
@@ -392,6 +399,8 @@ def lead_line(ev, rep):
     loc = ev["city"] or ev["region"]
     snippet = esc(rep["text"].replace("\n", " ")[:90])
     mark = "✓" if ev.get("confirm", {}).get("official") else "•"
+    if rep.get("media") == "video":
+        mark += "🎥"
     return f"{mark} <a href=\"{rep['url']}\">{rep['ch']}/{rep['id']}</a> | Telegram | {t:%Y-%m-%d %H:%MZ} | {esc(loc)} | {snippet}"
 
 
@@ -420,15 +429,19 @@ def render_alert(a, cfg, dash_url):
     conf = [f"official {n_off}/{len(evs)}"] + ([f"air-raid alert {n_air}/{len(evs)}"] if n_air else []) + \
         ([f"FIRMS {n_fire}/{len(evs)}"] if n_fire else [])
     lines.append("Confirmation: " + ", ".join(conf))
-    lines.append("\n<b>Leads</b> (link | platform | post time | location | text):")
+    n_vid = sum(1 for e in evs for r in e["reports"] if r.get("media") == "video")
+    if n_vid:
+        lines.append(f"🎥 {n_vid} post(s) with video")
+    lines.append("\n<b>Leads</b> (✓ official, 🎥 video | link | platform | post time | location | text):")
     shown = 0
     for ev in evs[-8:]:
-        for rep in ev["reports"][:2]:
+        # show video posts first within each event
+        for rep in sorted(ev["reports"], key=lambda r: r.get("media") != "video")[:2]:
             lines.append(lead_line(ev, rep))
             shown += 1
     if dash_url:
         lines.append(f"\n<a href=\"{dash_url}\">Dashboard</a>")
-    lines.append("Archive originals (URL + timestamp) before analysis.")
+    lines.append("Leads are being auto-archived to the Wayback Machine (links on the dashboard).")
     return "\n".join(lines)[:4000]
 
 
@@ -485,6 +498,119 @@ def fetch_firms(key, bbox, days=2):
     return pts
 
 
+
+# ---------------------------------------------------------------- archiving
+def wayback_save(url):
+    """Ask the Wayback Machine to capture url. Returns the archive URL or None."""
+    req = urllib.request.Request("https://web.archive.org/save/" + url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=45) as r:
+            final = r.geturl()
+            loc = r.headers.get("Content-Location")
+    except urllib.error.HTTPError as e:
+        loc = e.headers.get("Content-Location") if e.headers else None
+        final = None
+        if not loc:
+            raise
+    if loc:
+        return "https://web.archive.org" + loc
+    if final and "/web/" in final:
+        return final
+    return None
+
+
+def archive_queue(state, alerts, limit, errors):
+    q = state.setdefault("archive_queue", [])
+    done = state.setdefault("archived", {})
+    for a in alerts:
+        for ev in a["events"]:
+            for r in ev["reports"]:
+                if r["url"] not in done and r["url"] not in q:
+                    q.append(r["url"])
+    n = 0
+    while q and n < limit:
+        url = q.pop(0)
+        try:
+            arch = wayback_save(url)
+            if arch:
+                done[url] = arch
+        except Exception as e:
+            errors.append(f"wayback {url}: {e}")
+            break  # likely rate limited; try the rest next run
+        n += 1
+        time.sleep(3)
+    # keep the map small
+    if len(done) > 3000:
+        for k in list(done)[:-3000]:
+            done.pop(k)
+
+
+# ---------------------------------------------------------------- air force tally (search)
+def fetch_tallies(tallies):
+    """The morning summary can scroll off the first page; search for it directly."""
+    page = http_get("https://t.me/s/kpszsu?q=" + urllib.parse.quote("ЗБИТО/ПОДАВЛЕНО"))
+    for p in parse_preview(page):
+        tl = parse_tally(p["text"]) if p["t"] else None
+        if tl:
+            day = parse_t(p["t"]).astimezone(ZoneInfo("Europe/Kyiv")).date().isoformat()
+            tl.update({"url": f"https://t.me/kpszsu/{p['id']}", "t": p["t"]})
+            tallies[day] = tl
+
+
+# ---------------------------------------------------------------- morning digest
+def render_digest(events, tallies, history, now, cfg, dash):
+    day = timedelta(days=1)
+    last24 = [e for e in events if now - parse_t(e["first_t"]) <= day]
+    prev7 = [e for e in events if day < now - parse_t(e["first_t"]) <= 8 * day]
+    by_reg, by_reg7 = {}, {}
+    for e in last24:
+        by_reg[(e["region"], e["country"])] = by_reg.get((e["region"], e["country"]), 0) + 1
+    for e in prev7:
+        by_reg7[(e["region"], e["country"])] = by_reg7.get((e["region"], e["country"]), 0) + 1
+    avg7 = len(prev7) / 7
+    lines = [f"☀️ <b>Morning digest</b>, {now.astimezone(ZoneInfo(cfg['digest']['tz'])):%a %d %b}"]
+    if tallies:
+        k = sorted(tallies)[-1]
+        t = tallies[k]
+        launched = (t.get("drones_launched") or 0) + (t.get("missiles_launched") or 0)
+        miss = " (missiles mentioned, count not given)" if t.get("missiles_mentioned") and not t.get("missiles_launched") else ""
+        lines.append(f"Air Force, night of {k}: {launched} launched{miss}, {t.get('downed_total', '?')} shot down/suppressed, "
+                     f"hits at {t.get('hit_locations', '?')} locations, debris at {t.get('debris_locations', '?')}. "
+                     f"<a href=\"{t['url']}\">source</a>")
+        prev = [tallies[d] for d in sorted(tallies)[-8:-1]]
+        if prev:
+            pa = sum((x.get("drones_launched") or 0) + (x.get("missiles_launched") or 0) for x in prev) / len(prev)
+            lines.append(f"7-night average launched: {pa:.0f} ({'above' if launched > pa else 'below'} average)")
+    trend = "above" if len(last24) > avg7 else "below"
+    lines.append(f"\nImpact events, last 24 h: <b>{len(last24)}</b> (7-day daily average {avg7:.1f}, {trend})")
+    for (r, c), n in sorted(by_reg.items(), key=lambda x: -x[1])[:10]:
+        a = by_reg7.get((r, c), 0) / 7
+        arrow = "▲" if n > a * 1.5 else ("▼" if n < a * 0.5 else "•")
+        lines.append(f"{arrow} {esc(r)} ({c}): {n} (avg {a:.1f})")
+    targets = {}
+    for e in last24:
+        for t in e["targets"]:
+            targets[t] = targets.get(t, 0) + 1
+    if targets:
+        lines.append("Reported targets: " + ", ".join(f"{k} {v}" for k, v in sorted(targets.items(), key=lambda x: -x[1])))
+    vids = sum(1 for e in last24 for r in e["reports"] if r.get("media") == "video")
+    sent = [h for h in history if now - parse_t(h["t"]) <= day]
+    lines.append(f"🎥 {vids} impact posts with video · {len(sent)} alerts sent")
+    if dash:
+        lines.append(f"<a href=\"{dash}\">Dashboard</a>")
+    return "\n".join(lines)[:4000]
+
+
+def digest_due(state, cfg, now):
+    d = cfg.get("digest")
+    if not d:
+        return False
+    local = now.astimezone(ZoneInfo(d["tz"]))
+    hh, mm = (int(x) for x in d["time"].split(":"))
+    today = local.date().isoformat()
+    return (local.hour, local.minute) >= (hh, mm) and state.get("digest_last") != today and local.hour < hh + 6
+
+
 # ---------------------------------------------------------------- main
 def main():
     with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
@@ -497,6 +623,8 @@ def main():
     tallies = load("tallies.json", {})
     last_ids = state.setdefault("last_ids", {})
     errors = []
+    prev_run = state.get("last_run")
+    gap_min = (now - parse_t(prev_run)).total_seconds() / 60 if prev_run else 0
 
     for ch in cfg["channels"]:
         h = ch["handle"]
@@ -527,6 +655,13 @@ def main():
                                     "weapons": rep["weapons"], "url": rep["url"], "text": rep["text"][:160]})
         if posts:
             last_ids[h] = max(p["id"] for p in posts)
+
+    today_kyiv = now.astimezone(ZoneInfo("Europe/Kyiv")).date().isoformat()
+    if today_kyiv not in tallies:
+        try:
+            fetch_tallies(tallies)
+        except Exception as e:
+            errors.append(f"tally search: {e}")
 
     events = [e for e in events if now - parse_t(e["last_t"]) <= keep]
     events.sort(key=lambda e: e["first_t"])
@@ -571,6 +706,22 @@ def main():
                                  + (f"\n<a href=\"{dash}\">Dashboard</a>" if dash else ""))
         except Exception as e:
             errors.append(f"test send: {e}")
+    notices = []
+    if gap_min >= cfg.get("downtime_notice_minutes", 30):
+        tzs = cfg.get("display_timezones", ["Europe/Kyiv"])
+        notices.append(f"⚠️ Monitor was not running for {gap_min:.0f} min (from {fmt_times(parse_t(prev_run), tzs)}). "
+                       "Posts from that gap were read on this run; alerts older than 90 min were not sent, so check the dashboard.")
+    if digest_due(state, cfg, now):
+        notices.append(render_digest(events, tallies, history, now, cfg, dash))
+        state["digest_last"] = now.astimezone(ZoneInfo(cfg["digest"]["tz"])).date().isoformat()
+    for text in notices:
+        if dry or not (token and chat):
+            print("---- NOTICE (not sent) ----\n" + text)
+            continue
+        try:
+            tg_send(token, chat, text)
+        except Exception as e:
+            errors.append(f"send notice: {e}")
     for a in alerts:
         text = render_alert(a, cfg, dash)
         history.append({"t": iso(now), "type": a["type"], "region": a.get("region"),
@@ -583,6 +734,12 @@ def main():
         except Exception as e:
             errors.append(f"send: {e}")
 
+    if not dry:
+        archive_queue(state, alerts, cfg.get("archive_per_run", 6), errors)
+    for ev in events:
+        for r in ev["reports"]:
+            if r["url"] in state.get("archived", {}):
+                r["archive"] = state["archived"][r["url"]]
     state["last_run"] = iso(now)
     state["errors"] = errors[-20:]
     save("state.json", state)
