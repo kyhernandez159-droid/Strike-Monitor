@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:50:17Z",
+"updated":"2026-12-15T20:55:13Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -10134,6 +10134,97 @@
 ],
 "url":"https://t.me/kpszsu/105360",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя"
+},
+{
+"t":"2026-12-15T20:51:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239841",
+"text":"Піски уважно по FPV"
+},
+{
+"t":"2026-12-15T20:53:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239845",
+"text":"Центр - акустика БпЛА"
+},
+{
+"t":"2026-12-15T20:54:33+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105361",
+"text":"🛵 БпЛА на Харків з півночі"
+},
+{
+"t":"2026-12-15T20:51:40+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8205",
+"text":"Внимание! Уважаемые жители Воронежской области, на территории региона вновь объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели"
+},
+{
+"t":"2026-12-15T20:54:51+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108586",
+"text":"БпЛА на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-15T20:54:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163146",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Р Лозову \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T20:54:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Lozova",
+"lat":48.889,
+"lon":36.317,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163146",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Р Лозову \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
