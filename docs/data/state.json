@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204481,
-"operatyvnohlep":239238,
+"eyes_everywhere_ua":204485,
+"operatyvnohlep":239241,
 "info_zp":178739,
 "suspilnezaporizhzhya":66160,
 "yuzhny_front_ZOV":29055,
@@ -29,8 +29,8 @@
 "kharkivlife":163080,
 "ihor_terekhov":5184,
 "suspilnednipro":75548,
-"dnepr_operativ":119827,
-"vilkul":19079,
+"dnepr_operativ":119828,
+"vilkul":19080,
 "suspilneodesa":84713,
 "odesa_infoo":75305,
 "vitaliy_klitschko":8428,
@@ -91,10 +91,11 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-15T05:30:38+00:00",
-"last_t":"2026-12-15T05:30:38Z",
+"last_t":"2026-12-15T05:35:25Z",
 "event_ids":[
 "dnipropetrovskaODA/33998/dnipro",
-"dnipropetrovskaODA/33998/nikopol"
+"dnipropetrovskaODA/33998/nikopol",
+"vilkul/19080/kryvyi_rih"
 ],
 "alerted_at":"2026-12-15T05:35:15Z",
 "updates_sent":[]
@@ -112,8 +113,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T05:35:15Z",
-"errors":[],
+"last_run":"2026-12-15T05:40:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-15T05:30:20Z",
 "archive_queue":[],
 "archived":{
