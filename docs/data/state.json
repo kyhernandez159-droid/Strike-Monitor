@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205270,
-"operatyvnohlep":239866,
+"eyes_everywhere_ua":205274,
+"operatyvnohlep":239870,
 "info_zp":178941,
-"suspilnezaporizhzhya":66225,
+"suspilnezaporizhzhya":66226,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105366,
+"kpszsu":105368,
 "suspilnenews":81100,
 "astrapress":133999,
 "zoda_gov_ua":70035,
@@ -25,9 +25,9 @@
 "exilenova_plus":36055,
 "bazabazon":51730,
 "shot_shot":103202,
-"suspilne_kharkiv":108590,
-"kharkivlife":163151,
-"ihor_terekhov":5196,
+"suspilne_kharkiv":108592,
+"kharkivlife":163153,
+"ihor_terekhov":5197,
 "suspilnednipro":75594,
 "dnepr_operativ":119904,
 "vilkul":19089,
@@ -178,7 +178,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-15T14:40:43+00:00",
-"last_t":"2026-12-15T21:12:33Z",
+"last_t":"2026-12-15T21:15:28Z",
 "event_ids":[
 "astrapress/133998/kharkiv",
 "kharkivlife/163108/kharkiv",
@@ -188,6 +188,7 @@
 "kharkivlife/163123/kharkiv",
 "kharkivlife/163132/kharkiv",
 "kharkivlife/163151/kharkiv",
+"kharkivlife/163152/kharkiv",
 "suspilne_kharkiv/108554/kharkiv",
 "suspilne_kharkiv/108567/kharkiv",
 "suspilne_kharkiv/108568/kharkiv",
@@ -310,9 +311,9 @@
 ]
 }
 },
-"last_run":"2026-12-15T21:15:17Z",
+"last_run":"2026-12-15T21:20:17Z",
 "errors":[],
-"firms_last":"2026-12-15T20:15:21Z",
+"firms_last":"2026-12-15T21:20:17Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
