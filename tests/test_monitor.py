@@ -106,7 +106,8 @@ class TestSeries(unittest.TestCase):
         self.assertEqual([a["type"] for a in alerts], ["series"])
         self.assertEqual(alerts[0]["region"], "Zaporizhzhia")
         txt = m.render_alert(alerts[0], CFG, "https://example.github.io/x/")
-        self.assertIn("STRIKE SERIES", txt)
+        self.assertIn("STRIKE", txt)
+        self.assertIn("independent channels", txt)
         self.assertIn("https://t.me/operatyvnohlep/233528", txt)
         # same series again on next run: no duplicate alert
         self.assertEqual(m.detect(events, state, CFG, now), [])
@@ -128,12 +129,19 @@ class TestSeries(unittest.TestCase):
         self.assertEqual(len(events), 1)
 
     def test_wave(self):
-        posts = [post("suspilnenews", 1, "2026-12-09T13:37:00+00:00", "Вибухи в Києві, повідомляють наші кореспонденти."),
-                 post("astrapress", 2, "2026-12-09T13:40:00+00:00", "Звуки взрывов в Таганроге"),
+        off = {"role": "official", "default_place": None}
+        posts = [post("VA_Kyiv", 1, "2026-12-09T13:37:00+00:00", "Вибухи в Києві"),
+                 post("opershtab23", 2, "2026-12-09T13:40:00+00:00", "Взрыв в Новороссийске"),
+                 post("synegubov", 4, "2026-12-09T13:42:00+00:00", "Вибух у Харкові"),
                  post("info_zp", 3, "2026-12-09T13:45:00+00:00", "Вибух")]
-        events = self.build(posts, [NATIONAL, {"role": "russia", "default_place": None}, LOCAL])
-        alerts = m.detect(events, {}, CFG, datetime(2026, 12, 9, 13, 50, tzinfo=timezone.utc))
+        events = self.build(posts, [off, {"role": "russia_official", "default_place": None}, off, LOCAL])
+        wcfg = dict(CFG, series=dict(CFG["series"], wave_alerts=True, wave_min_regions=3))
+        alerts = m.detect(events, {}, wcfg, datetime(2026, 12, 9, 13, 50, tzinfo=timezone.utc))
         self.assertEqual([a["type"] for a in alerts], ["wave"])
+        self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 9, 13, 50, tzinfo=timezone.utc)), [])  # off by default
+        # news channels alone can't make a wave
+        events = self.build(posts[:2], [NATIONAL, {"role": "russia", "default_place": None}])
+        self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 9, 13, 50, tzinfo=timezone.utc)), [])
 
 
 class TestCorroborate(unittest.TestCase):
@@ -178,18 +186,24 @@ class TestUpgrades(unittest.TestCase):
         now = datetime(2026, 12, 14, 10, 35, tzinfo=timezone.utc)
         self.assertEqual(m.detect(events, {}, cfg, now), [])
         m.add_to_events(events, m.report_from_post(post("info_zp", 9, "2026-12-14T10:33:00+00:00", "Вибух"), LOCAL, "impact"), 5, 45)
+        self.assertEqual(m.detect(events, {}, cfg, now), [])  # one channel only: rollup
+        m.add_to_events(events, m.report_from_post(post("operatyvnohlep", 9, "2026-12-14T10:34:00+00:00", "Вибух"), LOCAL, "impact"), 5, 45)
         self.assertEqual([a["type"] for a in m.detect(events, {}, cfg, now)], ["series"])
 
     def test_digest(self):
-        cfg = {"digest": {"time": "08:00", "tz": "America/New_York"}}
-        self.assertFalse(m.digest_due({}, cfg, datetime(2026, 12, 14, 12, 59, tzinfo=timezone.utc)))
-        self.assertTrue(m.digest_due({}, cfg, datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc)))
-        self.assertFalse(m.digest_due({"digest_last": "2026-12-14"}, cfg, datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc)))
+        cfg = {"digest": {"times": ["08:00", "14:00", "20:00"], "tz": "America/New_York"}}
+        st = {"digest_slot": m.last_slot(cfg, datetime(2026, 12, 14, 2, 0, tzinfo=timezone.utc)).isoformat()}  # 8 PM slot sent
+        self.assertFalse(m.digest_due(st, cfg, datetime(2026, 12, 14, 12, 59, tzinfo=timezone.utc)))
+        self.assertTrue(m.digest_due(st, cfg, datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc)))   # 8:05 AM ET
+        m.mark_digest(st, cfg, datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc))
+        self.assertFalse(m.digest_due(st, cfg, datetime(2026, 12, 14, 13, 10, tzinfo=timezone.utc)))
+        self.assertTrue(m.digest_due(st, cfg, datetime(2026, 12, 14, 19, 1, tzinfo=timezone.utc)))   # 2:01 PM ET
         events = []
         m.add_to_events(events, m.report_from_post(post("info_zp", 1, "2026-12-14T03:00:00+00:00", "Вибух"), LOCAL, "impact"), 5, 45)
         tallies = {"2026-12-14": dict(m.parse_tally(TALLY2), url="https://t.me/kpszsu/1", t="x")}
-        txt = m.render_digest(events, tallies, [], datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc), cfg, "")
-        self.assertIn("Morning digest", txt)
+        txt = m.render_digest(events, tallies, [], datetime(2026, 12, 14, 13, 5, tzinfo=timezone.utc), cfg, "",
+                              datetime(2026, 12, 14, 1, 0, tzinfo=timezone.utc))
+        self.assertIn("Rollup", txt)
         self.assertIn("76 launched", txt)
         self.assertIn("Zaporizhzhia", txt)
 
@@ -307,6 +321,32 @@ class TestFalseWaveFixes(unittest.TestCase):
         msg = m.render_alert({"type": "wave", "regions": ["Zaporizhzhia"], "events": evs, "count": 2}, {}, "")
         self.assertEqual(msg.count("x/1</a>"), 1)
         self.assertIn("Zaporizhzhia / Orikhiv", msg)
+
+
+class TestTightAlerts(unittest.TestCase):
+    def test_junk_not_impacts(self):
+        for t in ["Щоранку о 9:00 країна вшановує загиблих у війні хвилиною мовчання.",
+                  "Перший етап великого обміну полоненими. Додому повертаються 500 наших захисників.",
+                  "Одна людина загинула, двоє травмувались: на Миколаївщині сталася ДТП.",
+                  "Крупный пожар на юго-западе Москвы — загорелся строящийся корпус гостиницы. Есть пострадавшие.",
+                  "У Полтаві попрощаються із трьома військовими, які загинули на фронті"]:
+            self.assertIsNone(m.classify(t, "regional"), t)
+        self.assertEqual(m.classify("У Полтаві пролунав вибух", "regional"), "impact")
+
+    def test_single_casualty_strike_pings(self):
+        off = {"role": "official", "default_place": "kharkiv"}
+        events = []
+        m.add_to_events(events, m.report_from_post(
+            post("synegubov", 1, "2026-12-15T15:20:00+00:00", "Дрон влучив у Київський район Харкова. Загинула людина."), off, "impact"), 5, 45)
+        alerts = m.detect(events, {}, CFG, datetime(2026, 12, 15, 15, 25, tzinfo=timezone.utc))
+        self.assertEqual([a["type"] for a in alerts], ["series"])
+        self.assertIn("deaths", " ".join(alerts[0]["why"]))
+
+    def test_news_channel_alone_never_pings(self):
+        events = []
+        m.add_to_events(events, m.report_from_post(
+            post("suspilnenews", 1, "2026-12-15T15:20:00+00:00", "Вибух у Харкові, є поранені"), NATIONAL, "impact"), 5, 45)
+        self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 15, 15, 25, tzinfo=timezone.utc)), [])
 
 
 if __name__ == "__main__":

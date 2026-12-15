@@ -47,7 +47,18 @@ IMPACT_RX = re.compile(
 THREAT_RX = re.compile(
     r"бпла|шахед|shahed|герань|гербер|дрон|ракет|реактивн|балістик|баллист|крилат|крылат|\bкаб\b|молні|ланцет|\bfpv\b|\bфпв\b"
 )
-SKIP_RX = re.compile(r"(?:упродовж|протягом|за минулу|минулої) доб[иу]|за добу\b|за сутки|за минувшие сутки|ударів по \d+ населен|#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин")
+SKIP_RX = re.compile(
+    # everyday news that the city channels post: ceremonies, funerals, exchanges, crashes, court, digests, ads
+    r"хвилин\w* мовчання|минут\w* молчания|вшанов|попрощают|прощан|прощатимуться|похорон|поховали|обмін\w* полонен|обмен\w* пленн"
+    r"|повертаються \d+ наших|\bдтп\b|автопригод|наїхал|сбила|сбил[аи]? (?:пешеход|семью)|чадн|угарн|пауэрбанк|павербанк"
+    r"|суд засуд|засудив|приговор|підозр\w* в організац|подали жалоб|дайджест|головні новини|головні події|главные новости"
+    r"|конкурс|грант|вифлеєм|вебінар|розклад руху|"
+    r"(?:упродовж|протягом|за минулу|минулої) доб[иу]|за добу\b|за сутки|за минувшие сутки|ударів по \d+ населен|#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин")
+# An impact must also name an attack: plain fires, accidents and crime news don't count.
+ATTACK_RX = re.compile(
+    r"атак|удар|обстріл|обстрел|вибух|взрыв|прил[іе]т|влучан|влучил|попадан|обломк|уламк|бпла|дрон|ракет|\bкаб|шахед|герань"
+    r"|\bfpv\b|\bфпв\b|авіабомб|авиабомб|снаряд|артил|детонац|окупант|ворог|ворож|\bрф\b|росіян|российск\w* (?:удар|атак)|всу\b"
+)
 # Long posts (features, commentary) only count as impacts with a strong, concrete keyword.
 STRONG_RX = re.compile(r"вибух|взрыв|прил[іе]т|влучан|попадан|пожеж|пожар|поранен|постраждал|пострадавш|загинул|погиб")
 LONG_POST = 280
@@ -81,7 +92,7 @@ def classify(text, role):
     if role == "airforce":
         # Air Force posts are tracks ("БпЛА на Харків") and tallies, not impact reports.
         return "threat" if threat else None
-    if impact and (len(t) <= LONG_POST or STRONG_RX.search(t)):
+    if impact and ATTACK_RX.search(t) and (len(t) <= LONG_POST or STRONG_RX.search(t)):
         return "impact"
     if threat:
         return "threat"
@@ -300,6 +311,26 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
             })
 
 
+# Only these channels can start an alert; national/regional news, Russian media, claims and websites only confirm.
+TRIGGER_ROLES = {"local", "official", "airforce", "russia_official"}
+CASUALTY_RX = re.compile(r"загин|загибл|погиб|жертв|вбит|убит")  # deaths ping instantly; injuries go to the rollup
+
+
+def trigger_reports(ev):
+    return [r for r in ev["reports"] if r.get("role") in TRIGGER_ROLES]
+
+
+def event_major(ev):
+    """Why an event deserves an instant ping on its own (empty list = rollup only)."""
+    why = []
+    txt = " ".join(r["text"].lower() for r in trigger_reports(ev))
+    if CASUALTY_RX.search(txt):
+        why.append("deaths reported")
+    if "missile" in ev.get("weapons", []) and ev.get("city"):
+        why.append(f"missile / ballistic strike on {ev['city']}")
+    return why
+
+
 def detect(events, state, cfg, now):
     """Return list of alert dicts for new series, series updates and waves."""
     s = cfg["series"]
@@ -307,8 +338,8 @@ def detect(events, state, cfg, now):
     max_age = timedelta(minutes=s.get("alert_max_age_minutes", 90))
     alerts = []
     by_region = {}
-    # website-only events add detail and coverage on the dashboard but don't trigger alerts
-    events = [e for e in events if any(r.get("role") != "web" for r in e["reports"])]
+    # events need a report from a trigger channel (local / official / Air Force / Russian officials)
+    events = [e for e in events if trigger_reports(e)]
     for ev in events:
         by_region.setdefault((ev["country"], ev["region"]), []).append(ev)
     series_state = state.setdefault("series", {})
@@ -318,40 +349,47 @@ def detect(events, state, cfg, now):
         if now - latest > max_age:
             continue
         recent = [e for e in evs if latest - parse_t(e["first_t"]) <= win]
-        if len(recent) < s.get("region_min_impacts", {}).get(region, s["min_impacts"]):
-            continue
+        majors = sorted({w for e in recent for w in event_major(e)})
+        chans = {r["ch"] for e in recent for r in trigger_reports(e)}
+        series_ok = len(recent) >= s.get("region_min_impacts", {}).get(region, s["min_impacts"]) and len(chans) >= 2
         key = f"{country}|{region}"
         st = series_state.get(key)
         if st and latest - parse_t(st["last_t"]) <= win:
-            # ongoing series: extend, and send a short update at thresholds
+            # ongoing series: at most ONE update, when it turns serious or gets big
             ids = set(st["event_ids"]) | {e["id"] for e in recent}
             st["event_ids"] = sorted(ids)
             st["last_t"] = iso(latest)
             n = len(ids)
-            crossed = [t for t in s.get("update_at", [5, 10, 20, 40])
-                       if n >= t and t not in st.get("updates_sent", [])]
-            if crossed:  # one message even if several thresholds were crossed at once
-                st.setdefault("updates_sent", []).extend(crossed)
-                alerts.append({"type": "update", "country": country, "region": region,
+            new_major = [w for w in majors if w not in st.get("why", [])]
+            if not st.get("updates_sent") and ((new_major and not st.get("major"))):
+                st["updates_sent"] = [n]
+                why = new_major or [f"{n} impact events so far"]
+                alerts.append({"type": "update", "country": country, "region": region, "why": why,
                                "events": recent, "count": n, "since": st["first_t"]})
+            st["major"] = st.get("major") or bool(majors)
+            st["why"] = sorted(set(st.get("why", [])) | set(majors))
             continue
-        series_state[key] = {"first_t": recent[0]["first_t"], "last_t": iso(latest),
+        if not (majors or series_ok):
+            continue  # left for the rollup
+        why = majors + ([f"{len(recent)} impacts from {len(chans)} independent channels"] if series_ok else [])
+        series_state[key] = {"first_t": recent[0]["first_t"], "last_t": iso(latest), "major": bool(majors), "why": majors,
                              "event_ids": [e["id"] for e in recent], "alerted_at": iso(now), "updates_sent": []}
-        alerts.append({"type": "series", "country": country, "region": region,
+        alerts.append({"type": "series", "country": country, "region": region, "why": why,
                        "events": recent, "count": len(recent), "since": recent[0]["first_t"]})
 
     # nationwide wave: impacts in many regions within a short window
     wwin = timedelta(minutes=s.get("wave_window_minutes", 60))
     fresh = [e for e in events if now - parse_t(e["first_t"]) <= wwin]
     regions = sorted({e["region"] for e in fresh})
-    wave_posts = {r["url"] for e in fresh for r in e["reports"] if r.get("role") != "web"}
+    wave_posts = {r["url"] for e in fresh for r in trigger_reports(e)}
     if len(wave_posts) < 2:
         regions = []  # one post naming many places is not a wave
     last_wave = state.get("wave_last")
-    if len(regions) >= s.get("wave_min_regions", 3) and \
+    if s.get("wave_alerts", False) and len(regions) >= s.get("wave_min_regions", 3) and \
             (not last_wave or now - parse_t(last_wave) > win):
         state["wave_last"] = iso(now)
-        alerts.append({"type": "wave", "regions": regions, "events": fresh, "count": len(fresh)})
+        alerts.append({"type": "wave", "regions": regions, "events": fresh, "count": len(fresh),
+                       "why": [f"impacts in {len(regions)} regions within {s.get('wave_window_minutes', 60)} min"]})
     return alerts
 
 
@@ -454,8 +492,10 @@ def render_alert(a, cfg, dash_url):
     elif a["type"] == "update":
         head = f"🔁 <b>Series continues</b>: {esc(a['region'])} ({a['country']}), {a['count']} impact events since {fmt_times(parse_t(a['since']), tzs)}"
     else:
-        head = f"🚨 <b>STRIKE SERIES</b>: {esc(a['region'])} ({a['country']})\n{a['count']} impact events in {span} min, first at {fmt_times(first, tzs)}"
+        head = f"🚨 <b>STRIKE</b>: {esc(a['region'])} ({a['country']})\n{a['count']} impact event(s) in {span} min, first at {fmt_times(first, tzs)}"
     lines = [head]
+    if a.get("why"):
+        lines.append("Why you're getting this: " + esc("; ".join(a["why"])))
     if targets:
         lines.append("Reported targets: " + esc(", ".join(targets)))
     if weapons:
@@ -608,58 +648,112 @@ def fetch_tallies(tallies):
 
 
 # ---------------------------------------------------------------- morning digest
-def render_digest(events, tallies, history, now, cfg, dash):
-    day = timedelta(days=1)
-    last24 = [e for e in events if now - parse_t(e["first_t"]) <= day]
-    prev7 = [e for e in events if day < now - parse_t(e["first_t"]) <= 8 * day]
+def _slots(cfg):
+    d = cfg.get("digest") or {}
+    times = d.get("times") or ([d["time"]] if d.get("time") else [])
+    return [tuple(int(x) for x in t.split(":")) for t in times]
+
+
+def last_slot(cfg, now):
+    """Most recent scheduled rollup time (aware datetime) at or before now, or None."""
+    d = cfg.get("digest")
+    slots = _slots(cfg)
+    if not d or not slots:
+        return None
+    tz = ZoneInfo(d["tz"])
+    local = now.astimezone(tz)
+    cands = []
+    for back in (0, 1):
+        day = (local - timedelta(days=back)).date()
+        for hh, mm in slots:
+            t = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
+            if t <= local:
+                cands.append(t)
+    return max(cands) if cands else None
+
+
+def digest_due(state, cfg, now):
+    slot = last_slot(cfg, now)
+    if not slot:
+        return False
+    key = slot.isoformat()
+    return state.get("digest_slot") != key and now - slot <= timedelta(hours=3)
+
+
+def mark_digest(state, cfg, now):
+    state["digest_slot"] = last_slot(cfg, now).isoformat()
+    state["digest_last_sent"] = iso(now)
+
+
+def render_digest(events, tallies, history, now, cfg, dash, since=None, gc=None):
+    tzname = cfg["digest"]["tz"]
+    local = now.astimezone(ZoneInfo(tzname))
+    since = since or now - timedelta(hours=8)
+    span_h = max(1.0, (now - since).total_seconds() / 3600)
+    period = [e for e in events if since < parse_t(e["first_t"]) <= now
+              and any(r.get("role") != "web" and classify(r["text"], r.get("role")) == "impact" for r in e["reports"])]
+    prev7 = [e for e in events if since - timedelta(days=7) < parse_t(e["first_t"]) <= since]
+    scale = span_h / (7 * 24)  # 7-day average for a period this long
     by_reg, by_reg7 = {}, {}
-    for e in last24:
+    for e in period:
         by_reg[(e["region"], e["country"])] = by_reg.get((e["region"], e["country"]), 0) + 1
     for e in prev7:
         by_reg7[(e["region"], e["country"])] = by_reg7.get((e["region"], e["country"]), 0) + 1
-    avg7 = len(prev7) / 7
-    lines = [f"☀️ <b>Morning digest</b>, {now.astimezone(ZoneInfo(cfg['digest']['tz'])):%a %d %b}"]
-    if tallies:
+    lines = [f"🗞 <b>Rollup</b>, {local:%a %d %b %I:%M %p} ET · since {since.astimezone(ZoneInfo(tzname)):%I:%M %p} ({span_h:.0f} h)"]
+    if tallies and local.hour < 12:
         k = sorted(tallies)[-1]
         t = tallies[k]
         launched = (t.get("drones_launched") or 0) + (t.get("missiles_launched") or 0)
         miss = " (missiles mentioned, count not given)" if t.get("missiles_mentioned") and not t.get("missiles_launched") else ""
         lines.append(f"Air Force, night of {k}: {launched} launched{miss}, {t.get('downed_total', '?')} shot down/suppressed, "
-                     f"hits at {t.get('hit_locations', '?')} locations, debris at {t.get('debris_locations', '?')}. "
-                     f"<a href=\"{t['url']}\">source</a>")
+                     f"hits at {t.get('hit_locations', '?')} locations. <a href=\"{t['url']}\">source</a>")
         prev = [tallies[d] for d in sorted(tallies)[-8:-1]]
         if prev:
             pa = sum((x.get("drones_launched") or 0) + (x.get("missiles_launched") or 0) for x in prev) / len(prev)
             lines.append(f"7-night average launched: {pa:.0f} ({'above' if launched > pa else 'below'} average)")
-    trend = "above" if len(last24) > avg7 else "below"
-    lines.append(f"\nImpact events, last 24 h: <b>{len(last24)}</b> (7-day daily average {avg7:.1f}, {trend})")
-    for (r, c), n in sorted(by_reg.items(), key=lambda x: -x[1])[:10]:
-        a = by_reg7.get((r, c), 0) / 7
-        arrow = "▲" if n > a * 1.5 else ("▼" if n < a * 0.5 else "•")
-        lines.append(f"{arrow} {esc(r)} ({c}): {n} (avg {a:.1f})")
-    targets = {}
-    for e in last24:
-        for t in e["targets"]:
-            targets[t] = targets.get(t, 0) + 1
-    if targets:
-        lines.append("Reported targets: " + ", ".join(f"{k} {v}" for k, v in sorted(targets.items(), key=lambda x: -x[1])))
-    vids = sum(1 for e in last24 for r in e["reports"] if r.get("media") == "video")
-    sent = [h for h in history if now - parse_t(h["t"]) <= day]
-    lines.append(f"🎥 {vids} impact posts with video · {len(sent)} alerts sent")
+    # compare with the last 7 days only once the tuned bot has a full week of history
+    base_ok = since - timedelta(days=7) >= parse_t(cfg["digest"].get("baseline_from", "2000-01-01T00:00:00Z"))
+    exp = len(prev7) * scale
+    lines.append(f"\nImpact events: <b>{len(period)}</b>" + (f" (usual for {span_h:.0f} h: {exp:.0f})" if base_ok else ""))
+    for (r, c), n in sorted(by_reg.items(), key=lambda x: -x[1])[:8]:
+        if base_ok:
+            a = by_reg7.get((r, c), 0) * scale
+            arrow = "▲" if n > a * 1.5 else ("▼" if n < a * 0.5 else "•")
+            lines.append(f"{arrow} {esc(r)} ({c}): {n} (usual {a:.1f})")
+        else:
+            lines.append(f"• {esc(r)} ({c}): {n}")
+    serious = [e for e in period if event_major(e)]
+    if serious:
+        lines.append("\n<b>Casualties / missile strikes</b>:")
+        shown = set()
+        for e in reversed(serious):
+            r = (trigger_reports(e) or e["reports"])[0]
+            if r["url"] in shown:
+                continue
+            shown.add(r["url"])
+            lines.append(lead_line(e, r))
+            if len(shown) >= 6:
+                break
+    vids = [(e, r) for e in period for r in e["reports"] if r.get("media") == "video" and r.get("role") != "web"]
+    if vids:
+        lines.append(f"\n<b>Leads with video</b> ({len(vids)} total, newest {min(5, len(vids))}):")
+        seen = set()
+        for e, r in sorted(vids, key=lambda x: x[1]["t"], reverse=True):
+            if r["url"] in seen:
+                continue
+            seen.add(r["url"])
+            lines.append(lead_line(e, r))
+            if len(seen) >= 5:
+                break
+    if gc:
+        sd = since.strftime("%Y-%m-%d")
+        n_gc = sum(1 for p in gc.get("points", []) if p[1] >= sd)
+        lines.append(f"\n📍 GeoConfirmed: {n_gc} points dated since {sd} (check before working a lead)")
+    sent = [h for h in history if parse_t(h["t"]) > since]
+    lines.append(f"🔔 {len(sent)} instant alerts in this period")
     if dash:
         lines.append(f"<a href=\"{dash}\">Dashboard</a>")
     return "\n".join(lines)[:4000]
-
-
-def digest_due(state, cfg, now):
-    d = cfg.get("digest")
-    if not d:
-        return False
-    local = now.astimezone(ZoneInfo(d["tz"]))
-    hh, mm = (int(x) for x in d["time"].split(":"))
-    today = local.date().isoformat()
-    return (local.hour, local.minute) >= (hh, mm) and state.get("digest_last") != today and local.hour < hh + 6
-
 
 
 # ---------------------------------------------------------------- news-site RSS feeds
@@ -820,8 +914,11 @@ def main():
         notices.append(f"⚠️ Monitor was not running for {gap_min:.0f} min (from {fmt_times(parse_t(prev_run), tzs)}). "
                        "Posts from that gap were read on this run; alerts older than 90 min were not sent, so check the dashboard.")
     if digest_due(state, cfg, now):
-        notices.append(render_digest(events, tallies, history, now, cfg, dash))
-        state["digest_last"] = now.astimezone(ZoneInfo(cfg["digest"]["tz"])).date().isoformat()
+        prev = state.get("digest_last_sent")
+        since = parse_t(prev) if prev else now - timedelta(hours=8)
+        since = max(since, now - timedelta(hours=14))
+        notices.append(render_digest(events, tallies, history, now, cfg, dash, since, load("geolocated.json", {})))
+        mark_digest(state, cfg, now)
     for text in notices:
         if dry or not (token and chat):
             print("---- NOTICE (not sent) ----\n" + text)
