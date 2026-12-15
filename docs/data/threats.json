@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:55:19Z",
+"updated":"2026-12-15T20:00:28Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -9866,6 +9866,19 @@
 ],
 "url":"https://t.me/monitorwarr/44256",
 "text":"Балістика на Дніпро."
+},
+{
+"t":"2026-12-15T19:55:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/205164",
+"text":"Дніпро під атакою балістики"
 }
 ]
 }

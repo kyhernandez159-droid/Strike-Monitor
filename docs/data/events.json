@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:55:19Z",
+"updated":"2026-12-15T20:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10924,7 +10924,8 @@
 "text":"Війська РФ атакували Дніпро ракетами, пошкоджено підприємство. На місце виїхали екстрені служби, повідомив начальник ОВА Ганжа.",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75587"
 }
 ],
 "district":null,
@@ -11034,7 +11035,8 @@
 "text":"‼️ Ворог атакував Дніпро ракетами — ДніпроОВА \n\nПошкоджено підприємство. На місце виїхали екстрені служби.",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119889"
 }
 ],
 "district":null,
@@ -11065,7 +11067,8 @@
 "text":"❗️Ворог атакував Дніпро ракетами. Пошкоджено підприємство. - ДніпроОВА \n\nНа місце виїхали екстрені служби.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
 "role":"local",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/R76dYPxfZR4dO32gAv34qbtOmRSRUfREgRn5RmpTbMUiEtzwZ5nnLMEqJFWfqImDYCWtTg20e_xyXaEwIcLcRJS8ORWid1PBcPVPVdZo1AXOYiDtysuD9kRvYParmKJ8l1QeBYJlzgdIUQlcF8u5dQuEVlZ9YfLllSEMz69Wzy1Jym2wH9rHEspgY_eKXlkbFhuTjRAl93mV7OV2Nbz2RxFlnqGzEAWnsXkgShWJK8Qr31iSNHp-ZuN3E7QAS9TgwoSsJlzKzzTZuEC_fzQVoFwk_xCx9Axu2gf5HlF6jvU36xkQqlGwQkQY3VnZxmoTmWJQUEFkY6DwUhzL2k9xWQ"
+"thumb":"https://cdn4.telesco.pe/file/R76dYPxfZR4dO32gAv34qbtOmRSRUfREgRn5RmpTbMUiEtzwZ5nnLMEqJFWfqImDYCWtTg20e_xyXaEwIcLcRJS8ORWid1PBcPVPVdZo1AXOYiDtysuD9kRvYParmKJ8l1QeBYJlzgdIUQlcF8u5dQuEVlZ9YfLllSEMz69Wzy1Jym2wH9rHEspgY_eKXlkbFhuTjRAl93mV7OV2Nbz2RxFlnqGzEAWnsXkgShWJK8Qr31iSNHp-ZuN3E7QAS9TgwoSsJlzKzzTZuEC_fzQVoFwk_xCx9Axu2gf5HlF6jvU36xkQqlGwQkQY3VnZxmoTmWJQUEFkY6DwUhzL2k9xWQ",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119890"
 }
 ],
 "district":null,
@@ -11446,7 +11449,8 @@
 "text":"🔻Дайджест новин за 15 грудня\n \n〰️ Війська РФ вдарили по Дніпропетровщині дронами й артилерією: троє поранених, пошкоджено енергооб'єкт \n \n〰️ «На льодоступах доводиться ходити». Яка ситуація на дорогах Дніпра через ожеледицю \n \n〰️ «З НРК евакуація не стала легкою»: як працює медевак на Олександрівському напрямку \n \n〰️ Безкоштовний проїзд у транспорті Дніпра: як реагували пасажири і що буде з кондук",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75589"
 }
 ],
 "district":null,
@@ -11455,7 +11459,7 @@
 {
 "id":"vitaliy_klitschko/8440/kyiv",
 "first_t":"2026-12-15T19:49:27+00:00",
-"last_t":"2026-12-15T19:49:27+00:00",
+"last_t":"2026-12-15T19:59:01+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -11463,7 +11467,9 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[],
-"weapons":[],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"vitaliy_klitschko",
@@ -11474,13 +11480,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":178930,
+"t":"2026-12-15T19:59:01+00:00",
+"url":"https://t.me/info_zp/178930",
+"text":"😱 Жах в Києві після ударів балістики: є загиблі\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/kZF_SKiTdVUcKG846EzGF3FgqkZgp_hu6K2U4KUxKQZhsr52zrxfyVd3neOuZ07S0lnvC9C-wuuS5tSlbxvYzzLKUhY4CiPTVGFy_-OnpGNjfznWHzisR2l0VFLlGAyainAU_IC5xM5nSkzTn0jsmYmH_7wCO_pBAa_HvIWaZtuGnkXbWIe01ZBlac6Hn-Cy8p8xXbK5hcRJkB0-Xe7m9dywNp3PxNWgONsc6oayLRZg_7fFg7TL5ig256CoTdOMF0cPxWix7FacxDuEzdL2d_f-ml6yCshIxuM7ryKXM-aTcNuwg75viepDzV73VjPLzGwj7Ce8c2iZ0-3pHgXc-Q"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "vitaliy_klitschko"
-]
+],
+"sources":2
 }
 },
 {
@@ -11525,7 +11542,7 @@
 {
 "id":"suspilnednipro/75591/pavlohrad",
 "first_t":"2026-12-15T19:54:54+00:00",
-"last_t":"2026-12-15T19:54:54+00:00",
+"last_t":"2026-12-15T19:56:42+00:00",
 "place_key":"pavlohrad",
 "city":"Pavlohrad",
 "region":"Dnipropetrovsk",
@@ -11544,10 +11561,53 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":119899,
+"t":"2026-12-15T19:56:42+00:00",
+"url":"https://t.me/dnepr_operativ/119899",
+"text":"💥Вибухи у Павлограді",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"vitaliy_klitschko/8441/kyiv",
+"first_t":"2026-12-15T20:00:02+00:00",
+"last_t":"2026-12-15T20:00:02+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8441,
+"t":"2026-12-15T20:00:02+00:00",
+"url":"https://t.me/vitaliy_klitschko/8441",
+"text":"Попередньо, в Оболонському районі четверо загиблих та троє постраждалих.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+]
+}
 }
 ]
 }
