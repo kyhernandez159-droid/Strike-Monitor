@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:15:21Z",
+"updated":"2026-12-15T19:20:18Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -9358,6 +9358,69 @@
 ],
 "url":"https://t.me/kharkivlife/163127",
 "text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T19:15:42+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205103",
+"text":"Реактивний на Дніпропетровщині вздовж перетину на Славгород"
+},
+{
+"t":"2026-12-15T19:19:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239757",
+"text":"Реактивний БпЛА вздовж перетину областей на Солоне зі сходу"
+},
+{
+"t":"2026-12-15T19:19:57+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/239758",
+"text":"Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-15T19:19:28+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44250",
+"text":"Загроза балістики з Брянської області."
+},
+{
+"t":"2026-12-15T19:20:42+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44251",
+"text":"Балістика на Київ."
 }
 ]
 }

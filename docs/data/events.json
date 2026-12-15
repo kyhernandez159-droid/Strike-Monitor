@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:15:21Z",
+"updated":"2026-12-15T19:20:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10711,7 +10711,8 @@
 "text":"Російські військові атакували Золочів та Одноробівку на Харківщині: поранених немає, повідомив Суспільному очільник громади Віктор Коваленко.\n\nЧотири КАБи вдарили по Одноробівці о 12:40. Пошкоджені три двоповерхові будинки, адміністративне приміщення місцевого сільгосппідприємства. У населеному пункті лишається п'ятеро жителів, зазначив Коваленко. \n\nБлизько 14:15 FPV-дрон влучив по домоволодінню у",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108578"
 }
 ],
 "district":null,
@@ -11149,7 +11150,8 @@
 "text":"Вибухи в передмісті\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163123"
 }
 ],
 "district":null,
@@ -11177,6 +11179,34 @@
 "role":"local",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"kharkivlife/163132/kharkiv",
+"first_t":"2026-12-15T19:16:20+00:00",
+"last_t":"2026-12-15T19:16:20+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"kharkivlife",
+"id":163132,
+"t":"2026-12-15T19:16:20+00:00",
+"url":"https://t.me/kharkivlife/163132",
+"text":"Вибух\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163132"
 }
 ],
 "district":null,
