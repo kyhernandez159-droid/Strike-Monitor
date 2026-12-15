@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T11:30:23Z",
+"updated":"2026-12-15T11:35:15Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -6261,6 +6261,43 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/80965",
 "text":"Реактивний БпЛА на Миколаїв з півдня — ПС ЗСУ."
+},
+{
+"t":"2026-12-15T11:32:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204726",
+"text":"Реактивний без фіксацїі."
+},
+{
+"t":"2026-12-15T11:30:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Lozova",
+"lat":48.889,
+"lon":36.317,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105216",
+"text":"🏍 Харківщина: реактивний БпЛА на Лозову"
+},
+{
+"t":"2026-12-15T11:34:42+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105217",
+"text":"🏍 Чернігівщина: реактивний БпЛА на Ніжин"
 }
 ]
 }
