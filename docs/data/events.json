@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T17:40:19Z",
+"updated":"2026-12-15T17:45:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10248,7 +10248,7 @@
 {
 "id":"zoda_gov_ua/70033/zaporizhzhia",
 "first_t":"2026-12-15T17:36:11+00:00",
-"last_t":"2026-12-15T17:36:11+00:00",
+"last_t":"2026-12-15T17:41:41+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -10267,13 +10267,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66215,
+"t":"2026-12-15T17:41:41+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66215",
+"text":"До 11 зросла кількість поранених внаслідок масованого авіаудару РФ по Запоріжжю, повідомив співголова Ради оборони області Іван Федоров.\n\nСеред травмованих — 14-річний підліток.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/AMWhn9nUqCuJLJGFDh2fluWl1CcTi5goKcaIQnlL3tl8v4FSeQwsNIawu3Mu8TNiwyH4PvyJLb24mJtauhrpw-4xu04d_UkafeiVQ0UBJEDPHBTLsuqpne98VaQEOCE9141Tm9KZXDvgZqSvjRM-bQ-7FCx7BGjmvSCRL3F2I2bpIXwTBCeiKAgpSc5Ivib4Y-NNtrKbSJde6ipKAfNQwLIJ0JInAqWs4dXs38_g4aVu6wXEwSOC2ucgBDrwcjpDHqyXyqOahAOF5UbJbvLDHvBS2Rw4BLJSTCCrCIw8s3Wy8ek1VF7ddjEcaNnFNbWpRjgYxxkt9BeZqXBauLaEvQ.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "zoda_gov_ua"
-]
+],
+"sources":2
 }
 }
 ]
