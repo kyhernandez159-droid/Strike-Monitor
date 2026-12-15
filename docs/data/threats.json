@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:45:18Z",
+"updated":"2026-12-15T19:50:18Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -9673,6 +9673,32 @@
 ],
 "url":"https://t.me/operatyvnohlep/239772",
 "text":"росіяни вдарили балістикою прямо по автівках в районі Почайної у Києві\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-15T19:46:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105341",
+"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T19:48:30+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105342",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА на Васильківку"
 }
 ]
 }
