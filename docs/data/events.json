@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T05:55:14Z",
+"updated":"2026-12-15T06:00:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -4644,7 +4644,7 @@
 {
 "id":"dsns_telegram/83205/zaporizhzhia",
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T05:48:26+00:00",
+"last_t":"2026-12-15T05:57:24+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -4665,13 +4665,24 @@
 "role":"official",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/FwsNws3NTQmaFllRflTIq_VxRWVsqY0BpnmaiYl7VqNR9z47sgCkzEZ0mCZLL0F94i6ZGj5iAL0LwIJsiFUaouv_rYaRdK-5tMspiZCICeCuV1NczBa7z-ddW34PYfiwpxFoShBelWMNsjDmmwL3f1Xb1YSTZg4s6rYO6suvgZHcwyL-TmUj5iz9pyUxPmwTdbo9xdzHwiduVmwvRqY_WAbQr2yULaZRm18RlJ1CzvpZcRk8Re6gRHP4IJSnCm9zabK8hwdgaKvPOAo3ZM4nqD4v6kaIlwxkVgaGnY_dAy-5iZyZfQgOkTolnOtECex-0U7fBmef6JF4BeIig_3kJg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66162,
+"t":"2026-12-15T05:57:24+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66162",
+"text":"Частково зруйнований освітній заклад та горіла окремо розташована господарча споруда на його території. Також зайнялося дві легкові автівки внаслідок авіаударів по Шевченківському та Космічному районах Запоріжжя 14 грудня, повідомили в ДСНС.\n\nВибуховою хвилею та уламками частково пошкоджені 13 приватних житлових будинків й транспортні засоби.\n\nФото: ГУ ДСНС у Запорізькій області",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/BJTSXOefhMcW8j0LJqNwr-57--tNZApElDxyrztkJrxFa9we23b6XnTnmtpfTHVAo-2_UM8wLU6qgmjCzSAuJR1t5l5j3wKqDsjV-5OFMIzCd417II_jPXVhoUu6NQixv--FYonSWhUwO2H1_wgqpnv5C5JWc8Cum8geoir1hRNEO-OuwhcH8dRTNUS1DNG4p4t-atXzFzAB8WzAfEqzKU9k3i6O0gNn443e37C0vYz7z-0DoJe29t7anjT_h0TILT3mVDXZ6p2cMs_zRoG_zEkQ5Of4RP_YDVh_1SojUB5EVlH62lUR7kLHtK6YA5opSNwgEUkzGg0Rd2nJ8KEWww.jpg"
 }
 ],
-"district":null,
+"district":"Shevchenkivskyi",
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {
