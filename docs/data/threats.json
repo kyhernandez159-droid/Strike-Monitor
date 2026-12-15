@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T23:00:33Z",
+"updated":"2026-12-15T23:05:15Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -10911,6 +10911,45 @@
 ],
 "url":"https://t.me/kpszsu/105392",
 "text":"🛵  Ударний БпЛА на Харків з півночі"
+},
+{
+"t":"2026-12-15T23:00:17+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105393",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА на Марганець з півдня"
+},
+{
+"t":"2026-12-15T23:03:24+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105394",
+"text":"🏍 Харківщина: реактивний БпЛА курсом на Балаклію/Савинці"
+},
+{
+"t":"2026-12-15T23:03:46+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163161",
+"text":"Реактивний БпЛА курсом на Балаклію/Савинці\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
