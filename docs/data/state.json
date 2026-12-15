@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204621,
-"operatyvnohlep":239348,
-"info_zp":178769,
+"eyes_everywhere_ua":204629,
+"operatyvnohlep":239355,
+"info_zp":178771,
 "suspilnezaporizhzhya":66179,
-"yuzhny_front_ZOV":29059,
-"kpszsu":105182,
+"yuzhny_front_ZOV":29060,
+"kpszsu":105183,
 "suspilnenews":81047,
 "astrapress":133966,
-"zoda_gov_ua":69996,
+"zoda_gov_ua":69997,
 "synegubov":28595,
 "dnipropetrovskaODA":34000,
 "odeskaODA":23181,
@@ -32,7 +32,7 @@
 "dnepr_operativ":119841,
 "vilkul":19081,
 "suspilneodesa":84728,
-"odesa_infoo":75398,
+"odesa_infoo":75399,
 "vitaliy_klitschko":8428,
 "suspilnesumy":49870,
 "suspilnemykolaiv":80960,
@@ -40,7 +40,7 @@
 "poltavskaODA":78933,
 "suspilnecherkasy":77839,
 "suspilnekherson":85720,
-"suspilnelviv":30661,
+"suspilnelviv":30662,
 "belgorod01":106448,
 "kurskadm":114176,
 "ivan_fedorov_zp":49471,
@@ -49,7 +49,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T09:09:23Z",
+"last_t":"2026-12-15T09:59:15Z",
 "event_ids":[
 "dsns_telegram/83205/zaporizhzhia",
 "eyes_everywhere_ua/204560/zaporizhzhia",
@@ -57,7 +57,8 @@
 "info_zp/178745/zaporizhzhia",
 "info_zp/178748/zaporizhzhia",
 "suspilnezaporizhzhya/66174/region:Zaporizhzhia",
-"suspilnezaporizhzhya/66175/zaporizhzhia"
+"suspilnezaporizhzhya/66175/zaporizhzhia",
+"zoda_gov_ua/69997/region:Zaporizhzhia"
 ],
 "alerted_at":"2026-12-15T06:50:16Z",
 "updates_sent":[
@@ -151,8 +152,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T09:55:13Z",
-"errors":[],
+"last_run":"2026-12-15T10:00:27Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-15T09:35:22Z",
 "archive_queue":[],
 "archived":{
