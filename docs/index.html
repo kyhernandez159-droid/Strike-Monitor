@@ -27,6 +27,7 @@ h2 { font-size: 13px; margin: 0 0 10px; font-weight: 600; color: var(--text-seco
 .filters { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; align-items: center; }
 .filters button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border);
   border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; }
+.filters .dt { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; font: inherit; color-scheme: dark; }
 .filters button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-0); }
 .grid { display: grid; gap: 12px; padding: 0 20px 20px; grid-template-columns: repeat(12, 1fr); }
 .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; min-width: 0; }
@@ -65,9 +66,16 @@ a { color: #84b9f3; }
 </header>
 <div class="filters" role="group" aria-label="Time range">
   <span class="muted">Range:</span>
-  <button data-h="6">6 h</button><button data-h="24" aria-pressed="true">24 h</button>
+  <button data-h="1">1 h</button><button data-h="6">6 h</button><button data-h="24" aria-pressed="true">24 h</button>
   <button data-h="72">3 d</button><button data-h="168">7 d</button><button data-h="720">30 d</button>
-  <span class="muted" style="margin-left:12px">Country:</span>
+  <span class="muted" style="margin-left:8px">or from</span>
+  <input type="datetime-local" id="r-from" class="dt" aria-label="From (your time)">
+  <span class="muted">to</span>
+  <input type="datetime-local" id="r-to" class="dt" aria-label="To (your time), blank = now">
+  <button id="r-apply" data-custom="1">Apply</button>
+  <span class="muted" id="r-note">your time; leave "to" blank for now</span>
+  <span style="flex-basis:100%;height:0"></span>
+  <span class="muted">Country:</span>
   <button data-c="all" aria-pressed="true">All</button><button data-c="UA">Ukraine</button><button data-c="RU">Russia</button>
   <span class="muted" style="margin-left:12px">Region:</span>
   <span id="region-label">All (click a region in the table or on the map)</span>
@@ -113,7 +121,7 @@ a { color: #84b9f3; }
   <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
   <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
 
-  <div class="card full"><h2>Impact reports (newest first) <button class="copy" id="copy-all">Copy as SIERRA leads</button>
+  <div class="card full"><h2>Impact reports <button class="copy" id="sort-btn" title="Change sort order">Newest first ↓</button> <button class="copy" id="copy-all">Copy as SIERRA leads</button>
     <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="vid-only"> 🎥 video only</label></h2>
     <div class="feed"><table id="feed"></table></div></div>
 </div>
@@ -126,7 +134,7 @@ const conf = c => { c = c || {}; const o = [];
   if (c.official) o.push('✓ official'); if (c.air_alert) o.push('✓ air-raid alert'); if (c.firms) o.push('✓ FIRMS ×' + c.firms);
   if (c.sources) o.push(c.sources + ' channels'); return o.join(' · '); };
 const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
-let D = {}, hours = 24, country = 'all', region = null, district = '', charts = {}, geo = null;
+let D = {}, hours = 24, rFrom = null, rTo = null, newestFirst = true, country = 'all', region = null, district = '', charts = {}, geo = null;
 const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
 const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   {attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19}).addTo(map);
@@ -207,16 +215,18 @@ const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA
 
 function render() {
   if (!D.events) return;
-  const since = Date.now() - hours * 3600e3;
+  const since = rFrom ?? Date.now() - hours * 3600e3, until = rTo ?? Infinity;
+  const inT = t => { const x = Date.parse(t); return x >= since && x <= until; };
+  const inEv = e => Date.parse(e.last_t) >= since && Date.parse(e.first_t) <= until;
   const inReg = x => !region || x.region === region;
   const zpDistricts = {};
-  D.events.events.filter(e => Date.parse(e.last_t) >= since && e.district).forEach(e => zpDistricts[e.district] = (zpDistricts[e.district] || 0) + 1);
+  D.events.events.filter(e => inEv(e) && e.district).forEach(e => zpDistricts[e.district] = (zpDistricts[e.district] || 0) + 1);
   $('#district').innerHTML = '<option value="">All</option>' + Object.entries(zpDistricts).sort((a, b) => b[1] - a[1])
     .map(([k, v]) => `<option value="${esc(k)}" ${k === district ? 'selected' : ''}>${esc(k)} (${v})</option>`).join('')
     + (district && !zpDistricts[district] ? `<option value="${esc(district)}" selected>${esc(district)} (0)</option>` : '');
-  const ev = D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country) && inReg(e) && (!district || e.district === district));
-  const th = D.threats.threats.filter(t => Date.parse(t.t) >= since && inCountry(t.country) && inReg(t));
-  const fires = (D.fires.points || []).filter(p => Date.parse(p[2]) >= since && inRegionPoly(p[0], p[1]));
+  const ev = D.events.events.filter(e => inEv(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district));
+  const th = D.threats.threats.filter(t => inT(t.t) && inCountry(t.country) && inReg(t));
+  const fires = (D.fires.points || []).filter(p => inT(p[2]) && inRegionPoly(p[0], p[1]));
   $('#updated').textContent = D.state.last_run ? 'Updated ' + fmt(D.state.last_run) + ' (your time)' : 'No data yet';
   $('#errors').textContent = (D.state.errors || []).length ? (D.state.errors.length + ' source error(s): ' + D.state.errors[0]) : '';
 
@@ -244,7 +254,7 @@ function render() {
 
   const sortTop = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
   const allReg = {};
-  D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country))
+  D.events.events.filter(e => inEv(e) && inCountry(e.country))
     .forEach(e => { allReg[e.region] = allReg[e.region] || {n: 0, c: e.country}; allReg[e.region].n++; });
   $('#regions').innerHTML = '<tr><th>Region (click to zoom)</th><th class="n">Events</th></tr>' +
     Object.entries(allReg).sort((a, b) => b[1].n - a[1].n).slice(0, 20).map(([k, v]) =>
@@ -278,10 +288,10 @@ function render() {
     .bindTooltip(`FIRMS ${fmt(p[2])}, FRP ${p[3]}`).addTo(layers.fire));
 
   const vidOnly = $('#vid-only').checked;
-  const feed = [...ev].sort((a, b) => b.first_t.localeCompare(a.first_t))
+  const feed = [...ev].sort((a, b) => newestFirst ? b.first_t.localeCompare(a.first_t) : a.first_t.localeCompare(b.first_t))
     .map(e => ({...e, reports: e.reports.filter(r => !vidOnly || r.media === 'video')})).filter(e => e.reports.length);
   $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
-    feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+    feed.flatMap(e => [...e.reports].sort((a, b) => newestFirst ? b.t.localeCompare(a.t) : a.t.localeCompare(b.t)).map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
@@ -318,11 +328,25 @@ $('#region-clear').addEventListener('click', () => selectRegion(region));
 $('#vid-only').addEventListener('change', render);
 $('#district').addEventListener('change', e => { district = e.target.value; render(); });
 document.querySelectorAll('.filters button[data-h], .filters button[data-c]').forEach(b => b.addEventListener('click', () => {
-  const grp = b.dataset.h ? '[data-h]' : '[data-c]';
+  const grp = b.dataset.h ? '[data-h], .filters button[data-custom]' : '[data-c]';
   document.querySelectorAll('.filters button' + grp).forEach(x => x.setAttribute('aria-pressed', x === b));
-  if (b.dataset.h) hours = +b.dataset.h; else country = b.dataset.c;
+  if (b.dataset.h) { hours = +b.dataset.h; rFrom = rTo = null; $('#r-note').textContent = 'your time; leave "to" blank for now'; }
+  else country = b.dataset.c;
   render();
 }));
+$('#r-apply').addEventListener('click', () => {
+  const f = $('#r-from').value, t = $('#r-to').value;
+  if (!f) { $('#r-note').textContent = 'pick a "from" date first'; return; }
+  rFrom = new Date(f).getTime(); rTo = t ? new Date(t).getTime() : null;
+  if (rTo !== null && rTo < rFrom) [rFrom, rTo] = [rTo, rFrom];
+  document.querySelectorAll('.filters button[data-h]').forEach(x => x.setAttribute('aria-pressed', false));
+  $('#r-apply').setAttribute('aria-pressed', true);
+  const oldest = D.events && D.events.events.length ? Math.min(...D.events.events.map(e => Date.parse(e.first_t))) : null;
+  $('#r-note').textContent = 'custom range, your time' + (oldest && rFrom < oldest ? ` (data starts ${fmt(new Date(oldest).toISOString())}; the bot keeps 30 days)` : '');
+  render();
+});
+$('#sort-btn').addEventListener('click', () => { newestFirst = !newestFirst;
+  $('#sort-btn').textContent = newestFirst ? 'Newest first ↓' : 'Oldest first ↑'; render(); });
 load(); setInterval(load, 5 * 60e3);
 </script>
 </body>
