@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T02:20:15Z",
+"updated":"2026-12-15T02:25:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3128,6 +3128,45 @@
 ],
 "url":"https://t.me/kpszsu/105069",
 "text":"🏍 Вінниччина: реактивний БпЛА повз Дашів курсом на північний захід."
+},
+{
+"t":"2026-12-15T02:20:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204331",
+"text":"Пуски КАБ з-під Пришиба курсом на Малокатеринівку"
+},
+{
+"t":"2026-12-15T02:20:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/239127",
+"text":"Пуск КАБ вектором на Малокатеринівку/Річне"
+},
+{
+"t":"2026-12-15T02:21:20+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105070",
+"text":"🏍 Київщина: нові реактивні БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 }
 ]
 }
