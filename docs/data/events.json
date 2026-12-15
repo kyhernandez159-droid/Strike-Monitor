@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T18:10:17Z",
+"updated":"2026-12-15T18:15:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10401,7 +10401,7 @@
 {
 "id":"shot_shot/103190/moscow",
 "first_t":"2026-12-15T17:52:37+00:00",
-"last_t":"2026-12-15T17:58:26+00:00",
+"last_t":"2026-12-15T18:12:46+00:00",
 "place_key":"moscow",
 "city":"Moscow",
 "region":"Moscow",
@@ -10409,6 +10409,7 @@
 "lat":55.756,
 "lon":37.617,
 "targets":[
+"commercial",
 "residential"
 ],
 "weapons":[],
@@ -10433,11 +10434,21 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/p4zDhXQnHb6gpwRcHNGDxKbfKDX9xqvWJEjqUzWVK1aw-XWte5iircEUOVBdu0nR8u5U9EXnSCg_mrq_3hCtFDKBUsM70l0kcvliv8whIc-Gu5b63bbaEaZqUSDEms3pLnvBDkxi9SspO9s2HruglZL_2kBI9xwGMFxRHxz7m1k6jnyc7VJBQy1cWW8pgq9KXYa_o7gRWEghYPGGT8n0kr-ogfiR-orjkYN1OP0WQtWDKZop7B7AdaVJoTyH8IAJ25lhTD_BjtiX7zOrsfVzkB_i44yFuGED8bOfWYUXxfKfiNOJzfqfJ_IF71o8VzhBK7TmUtcBiHxX9sNv7BGtqA.jpg"
+},
+{
+"ch":"suspilneodesa",
+"id":84752,
+"t":"2026-12-15T18:12:46+00:00",
+"url":"https://t.me/suspilneodesa/84752",
+"text":"Сім років військовослужбовець із позивним «Москва» прожив у Росії, де працював торговим представником та захоплювався страйкболом. \n\nУ 2014 році, після початку російського вторгнення в Україну, чоловік повернувся додому та долучився до Збройних сил України. Відтоді він тричі зазнав бойових поранень, після останнього з яких досі відновлюється. \n\nПро життя в Росії, рішення стати військовим, бойовий ",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/R0NATSvniS1z-xE4apVlDkgkr0dDRSsfxCSCHeyo6yy0RwKMA557cgUdupy5iP93yob4Ksi0Pxl-s0Bm6NLCrzbpC9MMly6982soBIgB45I6PrKSUGcr9R9AcRVQID8mmBBrtBZMtxqg13mlDs3THtFEhj2bsOAcIJIm1vkjv6EUa3gK2zHETkeQNWDL-Xxhz63DJDcrZoLG5V5iWcf0o-W9WEI0IwGasug7wJPUSKn_EBklS7bAZpKzK8Q4z6WBK5UA-INQJtfykVdxJvbyLgUx9VNmqbSqVDDLWjtosbG_TGCgEoS43XX8Us5dJ-EFSTg2rOVz_VyIQRIxbvOoCg.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -10554,7 +10565,8 @@
 "text":"Головні події дня:\n \n📌 У Полтаві попрощалися із трьома військовими, які загинули на фронті;\n \n📌 У Полтаві впав російський БпЛА: є травмований;\n \n📌 Із російського полону повернувся воїн із Градизька Юрій Сосна;\n \n📌 У Чутівській ТГ хочуть виселити ВПО, які незаконно облаштували ферму на території колишньої школи;\n \n📌 На Полтавщині зросла кількість хворих на COVID-19 та ГРВІ;\n\nДякуємо, що залишаєтеся",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnepoltava/56726"
 }
 ],
 "district":null,
@@ -10563,7 +10575,7 @@
 {
 "id":"dnipropetrovskaODA/34027/dnipro",
 "first_t":"2026-12-15T18:08:22+00:00",
-"last_t":"2026-12-15T18:09:17+00:00",
+"last_t":"2026-12-15T18:15:41+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -10594,6 +10606,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":119880,
+"t":"2026-12-15T18:15:41+00:00",
+"url":"https://t.me/dnepr_operativ/119880",
+"text":"❗️росіяни атакували безпілотником залізничну інфраструктуру у Кам’янському районі. - ДніпроОВА \n\nІнформація про постраждалих уточнюється.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -10601,7 +10623,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
