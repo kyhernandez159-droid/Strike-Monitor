@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T16:35:15Z",
+"updated":"2026-12-15T16:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -9864,7 +9864,7 @@
 {
 "id":"dnipropetrovskaODA/34015/nikopol",
 "first_t":"2026-12-15T16:29:57+00:00",
-"last_t":"2026-12-15T16:29:57+00:00",
+"last_t":"2026-12-15T16:35:56+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -9872,9 +9872,9 @@
 "lat":47.567,
 "lon":34.395,
 "targets":[
+"civilian",
 "energy",
-"residential",
-"civilian"
+"residential"
 ],
 "weapons":[
 "drone"
@@ -9890,13 +9890,24 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/QGRNW8GH7GsgXHfj-2qPlv29uAwS9dnKY1ZFRI6zppnBnzDTLqbM9snLwljraxoKgWSESepkToGuY89ArbRvi493VHzfKzqeYbNiifOkUXWygBTltqbB9ub8C9h7NfEgwBwai5Vs42Dp555f_PL8532biKfXIVdHzMVX3s-TBesb3lpNk_MVtbZDpzogYNtYVg377tPlbGAXsZbMvYSDh7Mx7bUXslk79YF873qjTGUlYA1ugZo8Bnk9woN6TLaY58QbAz1-xEjnu0hENpB3kQ4g3FP3ttphc-WB7bpAs6mncL8OWYeLBZeXuF_4C6Kc7NWZH9slBAQ_OZcYe-GiaQ.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34015"
+},
+{
+"ch":"suspilnednipro",
+"id":75575,
+"t":"2026-12-15T16:35:56+00:00",
+"url":"https://t.me/suspilnednipro/75575",
+"text":"🔹Через удари РФ по Криворіжжю протягом 15 грудня поранено двох людей — чоловіків віком 32 та 36 років. У важкому стані їх доправили до лікарні. Пошкоджено легковий автомобіль.\n\n🔹На Нікопольщині під обстрілом опинилися Нікополь, Мирівська, Марганецька та Покровська громади. У Марганці травмувалася 34-річна жінка. Пошкоджено енергооб’єкт, два приватні будинки та господарську споруду.\n\n🔹У Синельников",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/OcuIRiXSKGk6mEe28ur4N1t9Vk_yFkyCmoFuhBmoB-r3syyIsBITe6voU37ASJA0aFKScf0VwgBcNJe33J2ynJSTtN_MFKzkNCP8SeCe0sKBI3z0XU-6zp6XPonDNEAvY7nd71346RVXzrP1dHDKr8u_gqhVW99fU-DuXFxbZ2PxFVMa7K31xte7Csy7I8H0oy5OJlHhnS9qrDaZfHZfPkhZjDAnSeZnbuySS4r5gJQxnuOnt4A3JhueiTVhhqP0Ff82mKd6XG2F35Y96vA5XeOFfkpdNqKHD0V4ayEEUsBwdyMxegAsLn52HSSs2A9fKXjjH3ZCJI_pM9HeJvj87Q.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dnipropetrovskaODA"
-]
+],
+"sources":2
 }
 }
 ]
