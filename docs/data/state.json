@@ -23,7 +23,7 @@
 "opershtab23":17345,
 "gusev_36":8197,
 "exilenova_plus":36038,
-"bazabazon":51687,
+"bazabazon":51688,
 "shot_shot":103151,
 "suspilne_kharkiv":108526,
 "kharkivlife":163080,
@@ -42,9 +42,9 @@
 "suspilnekherson":85715,
 "suspilnelviv":30655,
 "belgorod01":106435,
-"kurskadm":114159,
+"kurskadm":114166,
 "ivan_fedorov_zp":49470,
-"prozaporizhzhia":5310
+"prozaporizhzhia":5311
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -125,8 +125,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T04:25:17Z",
-"errors":[],
+"last_run":"2026-12-15T04:30:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-15T04:25:17Z",
 "archive_queue":[],
 "archived":{
