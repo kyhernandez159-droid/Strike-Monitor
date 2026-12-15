@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:30:23Z",
+"updated":"2026-12-15T20:35:25Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -9942,6 +9942,54 @@
 ],
 "url":"https://t.me/kpszsu/105353",
 "text":"🛵 Київщина: ударний БпЛА курсом на Яготин з південного сходу"
+},
+{
+"t":"2026-12-15T20:30:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205204",
+"text":"Без фіксації Реактивних на ТОТ, слідкуємо"
+},
+{
+"t":"2026-12-15T20:31:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205205",
+"text":"Реактивний на Дніпропетровщині вздовж перетину на Славгород"
+},
+{
+"t":"2026-12-15T20:33:28+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105354",
+"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Березнегувате з півдня"
+},
+{
+"t":"2026-12-15T20:34:30+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105355",
+"text":"🛵 БпЛА на Суми з півночі"
 }
 ]
 }

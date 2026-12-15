@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:30:23Z",
+"updated":"2026-12-15T20:35:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11586,7 +11586,7 @@
 "text":"❗️Загинула  37-річна жінка внаслідок ворожої атаки по Дніпру. Загорівся автомобіль. \n\nТакож вибило вікна у навчальному закладі та в гуртожитку. Пошкоджено трамвай.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/cF9GOV_z3M9oVWGQd1viDa4t94Paa5caMdGb2ZBZOMhMtSsmzYoOioOyzupAU1DHBcKptm6Au2ksp7zslsIu-7G6IouFdF80tyCuvQ5kC2fc9jsH763vS0_vzb7qai0j65jenjl9Emc9XhKZycjTWcpMWdz9s1M13yO40eiYb80zKrK-AJFOe7-_T7q5-_8ALWQDOiAokzZMFXhzO-KKmeEuWNQLK7tkSvnH1sPWQ3Q4GtcDmTm24OAC5zZ4sG7YrUDdZv0cpIGV_uWMN_qPlOjYhBA6tC8nslt_qhr0YM9qqGZMCzJhc1pKQSK8qrqkuyvyKtylwauCW6jRPB4hhg.jpg"
 }
 ],
 "district":null,
@@ -11784,7 +11784,7 @@
 {
 "id":"astrapress/133998/kharkiv",
 "first_t":"2026-12-15T20:04:30+00:00",
-"last_t":"2026-12-15T20:10:02+00:00",
+"last_t":"2026-12-15T20:34:56+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -11830,11 +11830,24 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/20261215203232/https://suspilne.media/kharkiv/1465969-patero-ludej-zvernulisa-po-dopomogu-medikiv-cerez-rosijski-udari-po-harkivsini-15-grudna/"
+},
+{
+"ch":"ihor_terekhov",
+"id":5195,
+"t":"2026-12-15T20:34:56+00:00",
+"url":"https://t.me/ihor_terekhov/5195",
+"text":"Зафіксовано удар ворожим дроном по Салтівському району.  Наслідки ураження уточнюємо.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4,
+"official":[
+"ihor_terekhov"
+]
 }
 },
 {
@@ -11893,7 +11906,8 @@
 "text":"Четыре человека погибли, трое пострадали от российского удара по Киеву, — мэр\n\n«Предварительно, в Оболонском районе четверо погибших и трое пострадавших», — сообщил мэр Киева Виталий Кличко.\n\nМестные паблики публикуют видео, на котором тело на земле тушат из огнетушителя.\n\nДо сообщения о жертвах Кличко рассказал об ударе баллистикой и возможных перебоях с теплоснабжением «в результате повреждения ",
 "role":"russia",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/Nr3_HxlKzJmeQNbHUDzDF7htJMWJb-RJUvlksUFXW1k7V9NBQVJ7m25Cx7XH8AkuJdzuzuIW8_8GmrWde8pS0a5EVY46obhrWUVjO6zMnxQCccRhz-MA5r1Y1szpYgQUqXF1VnhxXI_MqY_yo9lflP0islBhqrNujmUtst4VRHNOa38WB5V2861zi_yjwk3FSLPToYBTfatwweulMSpLdcWGzWtQpNL8P5GaQq-d6fRB-l1wuPZLstuQK2ddKO3DPHKmlXZgmR833DPlksYFX7zSuKLmbzrQGtBJYBWHr3QBHifcbZMuPxg329mpRETXX2IxsJAmxuLiNgWRG2w0GA"
+"thumb":"https://cdn4.telesco.pe/file/Nr3_HxlKzJmeQNbHUDzDF7htJMWJb-RJUvlksUFXW1k7V9NBQVJ7m25Cx7XH8AkuJdzuzuIW8_8GmrWde8pS0a5EVY46obhrWUVjO6zMnxQCccRhz-MA5r1Y1szpYgQUqXF1VnhxXI_MqY_yo9lflP0islBhqrNujmUtst4VRHNOa38WB5V2861zi_yjwk3FSLPToYBTfatwweulMSpLdcWGzWtQpNL8P5GaQq-d6fRB-l1wuPZLstuQK2ddKO3DPHKmlXZgmR833DPlksYFX7zSuKLmbzrQGtBJYBWHr3QBHifcbZMuPxg329mpRETXX2IxsJAmxuLiNgWRG2w0GA",
+"archive":"https://web.archive.org/web/20261215203135/https://t.me/astrapress/133999"
 },
 {
 "ch":"suspilnecherkasy",
@@ -11903,7 +11917,8 @@
 "text":"Попередньо, в Оболонському районі Києва четверо загиблих та троє постраждалих, повідомив міський голова Кличко.",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnecherkasy/77888"
 },
 {
 "ch":"operatyvnohlep",
@@ -11913,7 +11928,8 @@
 "text":"У Києві на Оболоні відомо про 4 загиблих – Кличко\n\nТакож є інформація про 3 постраждалих.\n\n@operatyvnohlep",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/239824"
 }
 ],
 "district":null,
@@ -11949,7 +11965,8 @@
 "text":"Російська армія завдала щонайменше п'ять авіаударів по різним районам Запоріжжя вдень, 15 грудня.\n\nВнаслідок авіаобстрілу загинула 25-річна дівчина, ще 14 людей поранені.\n\nОдна з авіабомб влучила у багатоквартирний будинок Вознесенівського району, зруйнувавши оселі на верхніх поверхах.\n\nПро наслідки атаки — у нашому матеріалі.",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/k0vlSkY_jSILnKvcia5RIufab3_orNjLGywYCZjsxn9f8YzKD441Xt7yl3J-E_t-_MTjwxTR9qNG2JjknEUet-lVr0Cqk-dbvkBEXZy9cU1U2BZeQav1dp87wrnpUFMcdLa3XGb2acFNVU72w1hytkIILgTV9DEwNnzH6vl6Fpv0N3yw5yL4L-G4t6af3ujOZPS0R5wi3Mz12-dCJvBJp6A43kDXX2x1ppKU0xvTRJbEQHrX5VoUjcC6bZXPhDnBLWg9AX2l-hVqe5ZrRJHf1VmmQE8F1EOgG82qYeRc3Bn-U91EHZKKQefdbKNwUCX6qPen6L8TVL-zwYBJB0FMNA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/k0vlSkY_jSILnKvcia5RIufab3_orNjLGywYCZjsxn9f8YzKD441Xt7yl3J-E_t-_MTjwxTR9qNG2JjknEUet-lVr0Cqk-dbvkBEXZy9cU1U2BZeQav1dp87wrnpUFMcdLa3XGb2acFNVU72w1hytkIILgTV9DEwNnzH6vl6Fpv0N3yw5yL4L-G4t6af3ujOZPS0R5wi3Mz12-dCJvBJp6A43kDXX2x1ppKU0xvTRJbEQHrX5VoUjcC6bZXPhDnBLWg9AX2l-hVqe5ZrRJHf1VmmQE8F1EOgG82qYeRc3Bn-U91EHZKKQefdbKNwUCX6qPen6L8TVL-zwYBJB0FMNA.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66219"
 }
 ],
 "district":"Voznesenivskyi",
@@ -11987,7 +12004,7 @@
 {
 "id":"dnepr_operativ/119901/dnipro",
 "first_t":"2026-12-15T20:30:24+00:00",
-"last_t":"2026-12-15T20:30:24+00:00",
+"last_t":"2026-12-15T20:30:33+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -12006,10 +12023,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnednipro",
+"id":75593,
+"t":"2026-12-15T20:30:33+00:00",
+"url":"https://t.me/suspilnednipro/75593",
+"text":"37-річна жінка загинула внаслідок атаки РФ по Дніпру. Загорівся автомобіль. Також вибило вікна у навчальному закладі та в гуртожитку. Пошкоджено трамвай, повідомив начальник ОВА Ганжа.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
