@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T07:00:23Z",
+"updated":"2026-12-15T07:05:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3730,6 +3730,32 @@
 ],
 "url":"https://t.me/operatyvnohlep/239304",
 "text":"Зеленський заявив, що Україна готова забезпечити повне припинення вогню на свята\n\nДуже важливо, щоб все це вийшло. На політичному рівні наша переговорна команда"
+},
+{
+"t":"2026-12-15T07:03:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/239305",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-15T07:03:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/178751",
+"text":"❗ Загроза КАБ"
 }
 ]
 }
