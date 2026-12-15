@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T21:25:16Z",
+"updated":"2026-12-15T21:30:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12531,7 +12531,7 @@
 {
 "id":"kharkivlife/163152/kharkiv",
 "first_t":"2026-12-15T21:15:28+00:00",
-"last_t":"2026-12-15T21:22:42+00:00",
+"last_t":"2026-12-15T21:30:19Z",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -12541,7 +12541,10 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone",
+"glide bomb"
+],
 "reports":[
 {
 "ch":"kharkivlife",
@@ -12572,6 +12575,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1465984,
+"t":"2026-12-15T21:30:19Z",
+"url":"https://suspilne.media/kharkiv/1465984-kiivskij-rajon-harkova-pid-atakou-droniv-ta-aviabomb-aki-naslidki-rosijskih-vlucan-vveceri-15-grudna/",
+"text":"Київський район Харкова під атакою дронів та авіабомб: які наслідки російських влучань ввечері 15 грудня. Ввечері Росія завдала кількох ударів по Київському району Харкова. Є попередня інформація про поранених. Удари завдавалися дронами та керованими авіабомбами, повідомив міський голова Ігор Терехов. Новина доповнюється…",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -12579,7 +12592,7 @@
 "official":[
 "ihor_terekhov"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
