@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T09:50:18Z",
+"updated":"2026-12-15T09:55:13Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5464,6 +5464,69 @@
 ],
 "url":"https://t.me/kpszsu/105180",
 "text":"🏍 Реактивні БпЛА з півночі Чернігівщини ➡️  на північ Київщини"
+},
+{
+"t":"2026-12-15T09:52:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204621",
+"text":"Реактивний повз Щасливе на Шевченківське"
+},
+{
+"t":"2026-12-15T09:53:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66179",
+"text":"Реактивний БпЛА на Запоріжжя зі сходу, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-15T09:53:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105181",
+"text":"🏍 Реактивний БпЛА на Запоріжжя зі сходу"
+},
+{
+"t":"2026-12-15T09:54:22+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105182",
+"text":"🏍 Реактивний БпЛА з півночі Київщини  ➡️  на північ Житомирщини"
+},
+{
+"t":"2026-12-15T09:54:22+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105182",
+"text":"🏍 Реактивний БпЛА з півночі Київщини  ➡️  на північ Житомирщини"
 }
 ]
 }
