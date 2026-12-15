@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T00:15:19Z",
+"updated":"2026-12-15T00:20:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -3809,7 +3809,7 @@
 {
 "id":"suspilnezaporizhzhya/66159/zaporizhzhia",
 "first_t":"2026-12-14T23:31:03+00:00",
-"last_t":"2026-12-14T23:37:33+00:00",
+"last_t":"2026-12-15T00:15:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -3845,13 +3845,22 @@
 "text":"Кількість постраждалих у Запоріжжі зросла до дев’яти, повідомив голова ОВА Семікін. \n\nСеред них — одна дитина, четверо чоловіків та четверо жінок.",
 "role":"national",
 "media":null
+},
+{
+"ch":"operatyvnohlep",
+"id":239024,
+"t":"2026-12-15T00:15:23+00:00",
+"url":"https://t.me/operatyvnohlep/239024",
+"text":"Вибух",
+"role":"local",
+"media":null
 }
 ],
 "confirm":{
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
