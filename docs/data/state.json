@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204304,
-"operatyvnohlep":239107,
+"eyes_everywhere_ua":204311,
+"operatyvnohlep":239112,
 "info_zp":178735,
 "suspilnezaporizhzhya":66159,
 "yuzhny_front_ZOV":29055,
@@ -19,14 +19,14 @@
 "Ukrenergo":5741,
 "truexanewsua":150544,
 "monitorwarr":44243,
-"mod_russia":69891,
+"mod_russia":69892,
 "opershtab23":17345,
 "gusev_36":8197,
 "exilenova_plus":36038,
 "bazabazon":51687,
 "shot_shot":103150,
 "suspilne_kharkiv":108526,
-"kharkivlife":163079,
+"kharkivlife":163080,
 "ihor_terekhov":5184,
 "suspilnednipro":75544,
 "dnepr_operativ":119825,
@@ -125,10 +125,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T02:05:14Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-15T02:10:23Z",
+"errors":[],
 "firms_last":"2026-12-15T01:25:14Z",
 "archive_queue":[],
 "archived":{
