@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:40:19Z",
+"updated":"2026-12-15T19:45:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11326,7 +11326,7 @@
 {
 "id":"vitaliy_klitschko/8439/kyiv",
 "first_t":"2026-12-15T19:38:47+00:00",
-"last_t":"2026-12-15T19:38:47+00:00",
+"last_t":"2026-12-15T19:45:00+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -11334,7 +11334,9 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[],
-"weapons":[],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"vitaliy_klitschko",
@@ -11346,13 +11348,24 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8439"
+},
+{
+"ch":"kharkivlife",
+"id":163142,
+"t":"2026-12-15T19:45:00+00:00",
+"url":"https://t.me/kharkivlife/163142",
+"text":"Ворог атакував столицю балістикою \n\nЄ постраждалі, горять авто \n\nБільше знімків із місця  – t.me/kyiv_radar\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/TPGUu5Iw3EsLK4B7lTCMjQNJ73vqhqcMfYZZcWRxll1UHkG01ekN3nhFQsztCtqEQvgESExjM53JulUU7jo8hbBsH6qTRLBOeSuBRheGCjqB0vqxHKELTU2spesQ6FeLcJdAAmRUgfm0vLAVsFg7q8vDTv60SyUkopnmK76JV_QJlwttWkadkraTwT-cnvljkmDmCS4wXh9xrlPiNbgzDFA5X0KelavPfyF4oZqbkcLY-YInkdaRnWjC7waSCzhOp64BeQnvRI-ellpxsp2gyxPJh0PkyO0hEkatJHYGsBaRvVpWmTT1nTEFl6Y4Pcf4nYdHMPkUObkTsn-tTUv7KQ"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "vitaliy_klitschko"
-]
+],
+"sources":2
 }
 }
 ]
