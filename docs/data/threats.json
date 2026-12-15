@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:55:13Z",
+"updated":"2026-12-15T21:00:27Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -10225,6 +10225,78 @@
 ],
 "url":"https://t.me/kharkivlife/163146",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Р Лозову \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T20:56:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205241",
+"text":"Реактивний на Долинське"
+},
+{
+"t":"2026-12-15T20:56:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205242",
+"text":"Реактивний на Кічкас"
+},
+{
+"t":"2026-12-15T20:59:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205249",
+"text":"Реактивний на Дніпропетровщині вздовж перетину на Софіївку"
+},
+{
+"t":"2026-12-15T20:55:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105362",
+"text":"🏍 Реактивний БпЛА  над Запоріжжям"
+},
+{
+"t":"2026-12-15T20:56:57+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105363",
+"text":"🛵 Чернігівщина: ударний БпЛА курсом на Парафіївку"
+},
+{
+"t":"2026-12-15T20:55:43+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163147",
+"text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
