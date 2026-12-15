@@ -1,15 +1,15 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205263,
-"operatyvnohlep":239861,
-"info_zp":178940,
+"eyes_everywhere_ua":205270,
+"operatyvnohlep":239866,
+"info_zp":178941,
 "suspilnezaporizhzhya":66225,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105365,
+"kpszsu":105366,
 "suspilnenews":81100,
 "astrapress":133999,
 "zoda_gov_ua":70035,
-"synegubov":28660,
+"synegubov":28669,
 "dnipropetrovskaODA":34030,
 "odeskaODA":23202,
 "VA_Kyiv":23437,
@@ -17,7 +17,7 @@
 "khersonskaODA":73557,
 "dsns_telegram":83283,
 "Ukrenergo":5744,
-"truexanewsua":150601,
+"truexanewsua":150604,
 "monitorwarr":44258,
 "mod_russia":69928,
 "opershtab23":17346,
@@ -25,8 +25,8 @@
 "exilenova_plus":36055,
 "bazabazon":51730,
 "shot_shot":103202,
-"suspilne_kharkiv":108589,
-"kharkivlife":163150,
+"suspilne_kharkiv":108590,
+"kharkivlife":163151,
 "ihor_terekhov":5196,
 "suspilnednipro":75594,
 "dnepr_operativ":119904,
@@ -43,13 +43,13 @@
 "suspilnelviv":30701,
 "belgorod01":106483,
 "kurskadm":114207,
-"ivan_fedorov_zp":49484,
+"ivan_fedorov_zp":49485,
 "prozaporizhzhia":5341
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T21:00:32Z",
+"last_t":"2026-12-15T21:10:28Z",
 "event_ids":[
 "ProZaporizhzhia/5320/zaporizhzhia",
 "dsns_telegram/83205/zaporizhzhia",
@@ -91,6 +91,7 @@
 "info_zp/178886/zaporizhzhia",
 "info_zp/178916/zaporizhzhia",
 "info_zp/178917/zaporizhzhia",
+"info_zp/178941/zaporizhzhia",
 "operatyvnohlep/239534/zaporizhzhia",
 "operatyvnohlep/239570/zaporizhzhia",
 "operatyvnohlep/239588/zaporizhzhia",
@@ -115,6 +116,11 @@
 10,
 20,
 40
+],
+"major":true,
+"why":[
+"deaths reported",
+"missile / ballistic strike on Zaporizhzhia"
 ]
 },
 "UA|Dnipropetrovsk":{
@@ -152,6 +158,11 @@
 5,
 10,
 20
+],
+"major":true,
+"why":[
+"deaths reported",
+"missile / ballistic strike on Dnipro"
 ]
 },
 "UA|Sumy":{
@@ -167,7 +178,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-15T14:40:43+00:00",
-"last_t":"2026-12-15T20:59:13Z",
+"last_t":"2026-12-15T21:12:33Z",
 "event_ids":[
 "astrapress/133998/kharkiv",
 "kharkivlife/163108/kharkiv",
@@ -176,6 +187,7 @@
 "kharkivlife/163113/kharkiv",
 "kharkivlife/163123/kharkiv",
 "kharkivlife/163132/kharkiv",
+"kharkivlife/163151/kharkiv",
 "suspilne_kharkiv/108554/kharkiv",
 "suspilne_kharkiv/108567/kharkiv",
 "suspilne_kharkiv/108568/kharkiv",
@@ -186,7 +198,9 @@
 "updates_sent":[
 5,
 10
-]
+],
+"major":false,
+"why":[]
 },
 "UA|Mykolaiv":{
 "first_t":"2026-12-15T11:23:08+00:00",
@@ -288,10 +302,15 @@
 "alerted_at":"2026-12-15T19:40:19Z",
 "updates_sent":[
 5
+],
+"major":true,
+"why":[
+"deaths reported",
+"missile / ballistic strike on Kyiv"
 ]
 }
 },
-"last_run":"2026-12-15T21:10:18Z",
+"last_run":"2026-12-15T21:15:17Z",
 "errors":[],
 "firms_last":"2026-12-15T20:15:21Z",
 "archive_queue":[],
@@ -581,9 +600,11 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1465976
+"suspilne.media":1465980
 },
 "frontline_last":"2026-12-15T20:30:23Z",
 "geoconfirmed_last":"2026-12-15T21:00:27Z",
-"digest_last":"2026-12-15"
+"digest_last":"2026-12-15",
+"digest_slot":"2026-12-15T14:00:00-05:00",
+"digest_last_sent":"2026-12-15T21:15:17Z"
 }
