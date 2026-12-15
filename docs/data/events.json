@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T12:15:17Z",
+"updated":"2026-12-15T12:20:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -5965,7 +5965,8 @@
 "text":"Війська РФ атакували Великочернеччинський старостат. Внаслідок влучання 2 КАБів пошкоджено 5 приватних садиб. Один з житлових будинків зруйнований повністю. Люди не постраждали, повідомили в МВА.",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49870"
 }
 ],
 "district":null,
@@ -6362,11 +6363,46 @@
 "text":"У Кролевецькій громаді РФ вдарила по будинку. Травмована жінка. \n\nЯк повідомили в ДСНС, ще три домоволодіння пошкоджені вибуховою хвилею. Виникла пожежа.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/f8rDERPBoUBnR40bscHrxYFl6Q8Fdxc5jF-RRR167YVcyyl3CJ_Si8vivyNK5BNaxG_AeQS73YZyXVqRz0AZShpK9vrKWnwe1FuYc234u689qtZncVa44zy8rCoUBp5X3LEkcgyzaV-Bor9CJATl_jiUXXUHBQdI2mJdMwm3nck5QRhLjVHTNL8wdGuFhqksa2gETrpTCF-9wwmr72PldctrMf_xswLlRMuWVPOvPSsxAfG6Jn87P3E2GvCVfE_A5bmuCFY9J5Xs5uIz5ZvknzNsjKeM7PtNuRZ1LBqTGG4Y634yapDPmlX7RjbpnsNbiAktm3TPOUAi5mscH4toXw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/f8rDERPBoUBnR40bscHrxYFl6Q8Fdxc5jF-RRR167YVcyyl3CJ_Si8vivyNK5BNaxG_AeQS73YZyXVqRz0AZShpK9vrKWnwe1FuYc234u689qtZncVa44zy8rCoUBp5X3LEkcgyzaV-Bor9CJATl_jiUXXUHBQdI2mJdMwm3nck5QRhLjVHTNL8wdGuFhqksa2gETrpTCF-9wwmr72PldctrMf_xswLlRMuWVPOvPSsxAfG6Jn87P3E2GvCVfE_A5bmuCFY9J5Xs5uIz5ZvknzNsjKeM7PtNuRZ1LBqTGG4Y634yapDPmlX7RjbpnsNbiAktm3TPOUAi5mscH4toXw.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49871"
 }
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"dsns_telegram/83244/region:Sumy",
+"first_t":"2026-12-15T12:16:54+00:00",
+"last_t":"2026-12-15T12:16:54+00:00",
+"place_key":"region:Sumy",
+"city":null,
+"region":"Sumy",
+"country":"UA",
+"lat":50.9,
+"lon":34.0,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":83244,
+"t":"2026-12-15T12:16:54+00:00",
+"url":"https://t.me/dsns_telegram/83244",
+"text":"❗️На Сумщині через російську атаку постраждала жінка\n\nОкупанти завдали прицільного удару по житловому будинку в Кролевецькій громаді, ще 3 домоволодіння пошкоджені вибуховою хвилею. Виникла пожежа.\n\nВогнеборці ліквідували всі осередки загоряння.\n\n🆘 Сайт •Fb •X •IG •YT •TT",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/RZs2tQuoFqt-e_NqmbhXzeZo2qY_sTsvMCYjkJF-VQci4TsPO_Ogq3yH0Ia89camYHGaVJsAIPYy8WzyyYQ7DBfwcnu3YfvVDF6CDc2ZLNTu-VeKgOi7z1srWKMecRrq2w-4sBFE0Qhi_uKsCIOqXPvoaOXBaCKr9nqz_4tZpq-Cwow2Fv-lyH5UAOaf4en_-Hm3UPWyEk2cEKLP6RkfWB00cRQBzprn2pN9cygWtm8VH1e0eST1LrXpU_hl1neXKW89yoO9TjyAP6NjotigvjilMkv0dRYgHKe6H0j0gtBtHEjAriKohHWRlwSK8ocCnh5D0ntCicj7dgo9xXxfhg.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83244"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
+}
 }
 ]
 }
