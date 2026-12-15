@@ -5,7 +5,7 @@
 "info_zp":178941,
 "suspilnezaporizhzhya":66226,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105388,
+"kpszsu":105389,
 "suspilnenews":81107,
 "astrapress":134005,
 "zoda_gov_ua":70035,
@@ -22,7 +22,7 @@
 "mod_russia":69928,
 "opershtab23":17346,
 "gusev_36":8208,
-"exilenova_plus":36060,
+"exilenova_plus":36062,
 "bazabazon":51730,
 "shot_shot":103202,
 "suspilne_kharkiv":108602,
@@ -312,10 +312,8 @@
 ]
 }
 },
-"last_run":"2026-12-15T22:40:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-15T22:45:25Z",
+"errors":[],
 "firms_last":"2026-12-15T22:20:19Z",
 "archive_queue":[],
 "archived":{
