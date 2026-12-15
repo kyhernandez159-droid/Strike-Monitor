@@ -7,8 +7,8 @@
 "yuzhny_front_ZOV":29066,
 "kpszsu":105304,
 "suspilnenews":81074,
-"astrapress":133987,
-"zoda_gov_ua":70031,
+"astrapress":133989,
+"zoda_gov_ua":70032,
 "synegubov":28628,
 "dnipropetrovskaODA":34015,
 "odeskaODA":23183,
@@ -26,9 +26,9 @@
 "bazabazon":51727,
 "shot_shot":103187,
 "suspilne_kharkiv":108575,
-"kharkivlife":163115,
+"kharkivlife":163116,
 "ihor_terekhov":5194,
-"suspilnednipro":75575,
+"suspilnednipro":75580,
 "dnepr_operativ":119879,
 "vilkul":19089,
 "suspilneodesa":84749,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":77863,
 "suspilnekherson":85730,
 "suspilnelviv":30693,
-"belgorod01":106481,
+"belgorod01":106482,
 "kurskadm":114194,
 "ivan_fedorov_zp":49483,
 "prozaporizhzhia":5337
@@ -49,7 +49,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T16:51:07Z",
+"last_t":"2026-12-15T17:08:35Z",
 "event_ids":[
 "ProZaporizhzhia/5320/zaporizhzhia",
 "dsns_telegram/83205/zaporizhzhia",
@@ -99,7 +99,8 @@
 "suspilnezaporizhzhya/66175/zaporizhzhia",
 "suspilnezaporizhzhya/66180/zaporizhzhia",
 "suspilnezaporizhzhya/66212/zaporizhzhia",
-"zoda_gov_ua/69997/region:Zaporizhzhia"
+"zoda_gov_ua/69997/region:Zaporizhzhia",
+"zoda_gov_ua/70032/zaporizhzhia"
 ],
 "alerted_at":"2026-12-15T06:50:16Z",
 "updates_sent":[
@@ -243,7 +244,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T17:05:15Z",
+"last_run":"2026-12-15T17:10:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
