@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T08:40:21Z",
+"updated":"2026-12-15T08:45:17Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -4980,6 +4980,45 @@
 ],
 "url":"https://t.me/suspilnecherkasy/77834",
 "text":"Реактивний БпЛА курсом на Шполу, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-15T08:43:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204590",
+"text":"Пуски КАБ східніше Полог курсом на Любицьке"
+},
+{
+"t":"2026-12-15T08:43:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/239326",
+"text":"Пуски КАБ з під Полог вектором на Любицьке"
+},
+{
+"t":"2026-12-15T08:42:17+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105162",
+"text":"🏍 Реактивний БпЛА на Кривий Ріг з півдня"
 }
 ]
 }
