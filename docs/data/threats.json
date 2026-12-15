@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T15:15:19Z",
+"updated":"2026-12-15T15:20:19Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -8121,6 +8121,58 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108566",
 "text":"БпЛА на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-15T15:16:38+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105287",
+"text":"🏍 Реактивні БпЛА курсом на Вознесенськ з півдня на Миколаївщині."
+},
+{
+"t":"2026-12-15T15:15:42+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163105",
+"text":"БПЛА на Центр\n\nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T15:19:03+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163107",
+"text":"ФПВ на Пʼятихатки\n\nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T15:17:52+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80984",
+"text":"Реактивні БпЛА курсом на Вознесенськ з півдня — ПС."
 }
 ]
 }
