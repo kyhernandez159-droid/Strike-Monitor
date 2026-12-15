@@ -19,6 +19,9 @@ for url in sys.argv[1:]:
         feeds = sorted(set(re.findall(r'<link[^>]+type="application/(?:rss|atom)\+xml"[^>]*href="([^"]+)"', body)))
         title = (re.search(r"<title>([^<]{0,80})", body) or [None, ""])[1].strip()
         print(f"OK  {url}\n    final={final} type={ctype[:30]} items={items} newest={newest[:40]} title={title!r}")
+        for it in re.findall(r"<item[ >].*?</item>", body, re.S)[:6]:
+            g = lambda tag: (re.search(rf"<{tag}[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{tag}>", it, re.S) or [None, ""])[1].strip()
+            print(f"    item: {g('pubDate')[:25]} | {g('link')[:70]} | cat={g('category')[:30]} | {g('title')[:70]}")
         for f in feeds[:5]:
             print(f"    advertised feed: {f}")
     except Exception as e:
