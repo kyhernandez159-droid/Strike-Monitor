@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T08:05:14Z",
+"updated":"2026-12-15T08:10:23Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -4570,6 +4570,71 @@
 ],
 "url":"https://t.me/suspilneodesa/84722",
 "text":"❗️Реактивний БпЛА курсом на Раухівку — Повітряні сили."
+},
+{
+"t":"2026-12-15T08:05:12+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105139",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА курсом на Покров, Божедарівку, Синельникове"
+},
+{
+"t":"2026-12-15T08:05:57+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105140",
+"text":"🏍 Житомирщина: реактивний БпЛА курсом на Чуднів"
+},
+{
+"t":"2026-12-15T08:06:39+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105141",
+"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Бахмач"
+},
+{
+"t":"2026-12-15T08:08:56+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105143",
+"text":"🏍 Черкащина: реактивні БпЛА курсом на Шполу"
+},
+{
+"t":"2026-12-15T08:09:13+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/77833",
+"text":"Реактивні БпЛА курсом на Шполу, повідомили у Повітряних силах."
 }
 ]
 }
