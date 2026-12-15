@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T14:20:18Z",
+"updated":"2026-12-15T14:25:15Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -7839,6 +7839,69 @@
 ],
 "url":"https://t.me/info_zp/178818",
 "text":"🤬Ще відео з місця ворожого ударі КАБ по будинку, — Ріа-Південь\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
+},
+{
+"t":"2026-12-15T14:23:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204914",
+"text":"Реактивний на Терсянку."
+},
+{
+"t":"2026-12-15T14:22:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/178824",
+"text":"🤬Ще КАБ упав прямо у парку на Райдузі!"
+},
+{
+"t":"2026-12-15T14:22:44+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105274",
+"text":"🏍 Реактивний БпЛА повз Ладижин, курс на Тульчин на Вінниччині."
+},
+{
+"t":"2026-12-15T14:23:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105275",
+"text":"🏍 Реактивний БпЛА курсом на Маяки з півночі на Одещині."
+},
+{
+"t":"2026-12-15T14:23:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105276",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
 }
 ]
 }
