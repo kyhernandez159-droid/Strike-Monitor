@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T09:15:19Z",
+"updated":"2026-12-15T09:20:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -5904,6 +5904,35 @@
 "t":"2026-12-15T09:14:37Z",
 "url":"https://suspilne.media/vinnytsia/1465610-zitlovi-budinki-poskodzeni-na-vinniccini-vnaslidok-nicnoi-ataki-rf/",
 "text":"Житлові будинки пошкоджені на Вінниччині внаслідок нічної атаки РФ. Внаслідок нічної атаки РФ на Вінниччині пошкоджень зазнали житлові будинки. За словами прем'єр-міністра, Сергія Корецького, після нічної атаки руйнування зафіксовані в десяти областях",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1465612/region:Kyiv",
+"first_t":"2026-12-15T09:20:17Z",
+"last_t":"2026-12-15T09:20:17Z",
+"place_key":"region:Kyiv",
+"city":null,
+"region":"Kyiv",
+"country":"UA",
+"lat":50.25,
+"lon":30.5,
+"targets":[
+"civilian"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1465612,
+"t":"2026-12-15T09:20:17Z",
+"url":"https://suspilne.media/culture/1465612-na-kiivsini-zgorila-cerkva-xix-stolitta-aka-pricina/",
+"text":"На Київщині згоріла церква XIX століття: яка причина. У Перемозі Броварського району згоріла дерев'яна церква XIX століття. За попередніми даними, пожежа сталася через нещасний випадок",
 "role":"web",
 "media":null,
 "thumb":null

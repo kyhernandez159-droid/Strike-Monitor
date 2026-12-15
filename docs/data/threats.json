@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T09:15:19Z",
+"updated":"2026-12-15T09:20:18Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5188,6 +5188,45 @@
 ],
 "url":"https://t.me/belgorod01/106448",
 "text":"«Тут всему полный кабздец»\n\nПредприниматель из Валуек показал последствия налёта БПЛА на город.\n\n❤️ Подпишись на Белгород №1"
+},
+{
+"t":"2026-12-15T09:18:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/204611",
+"text":"Невстановлений БпЛА Кушугум"
+},
+{
+"t":"2026-12-15T09:16:33+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239338",
+"text":"🏍 БпЛА з Дніпропетровщини на Любимівку"
+},
+{
+"t":"2026-12-15T09:18:45+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105171",
+"text":"🛵 Сумщина: ударний БпЛА курсом на Путивль"
 }
 ]
 }
