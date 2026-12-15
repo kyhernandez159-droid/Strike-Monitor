@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T14:45:22Z",
+"updated":"2026-12-15T14:50:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -7597,7 +7597,7 @@
 {
 "id":"suspilnepoltava/56711/region:Poltava",
 "first_t":"2026-12-15T14:32:11+00:00",
-"last_t":"2026-12-15T14:40:16+00:00",
+"last_t":"2026-12-15T14:45:48+00:00",
 "place_key":"region:Poltava",
 "city":null,
 "region":"Poltava",
@@ -7629,14 +7629,25 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/YuwbZ32Vho2I1jU2qPk8LE9fKZ7K8TU7XM1KCjQlbArw_aIztXGoRBhaZ0bKEmzp9kenw8IjpLJNvr_e72GNx7sGRoqYYMa1wtYC33V3tgOO1MkNh2c0IEXjKPUS_QvA73R22mWrHuCFC2b3FqUSFT7WquXtH3ybzXqNqBeQ-HI94FwfW2GlyedAJFXgwzjDwP_-QEmGLIU7f_7ixCZf98YxEjHdxpUht2a-47JUQVjHVWlGzAx5dvXIhgIg0fgFD_KBbWazO7BOdtMwXWH5fnQf0_ocfr0wdAbOIRZcPO-fPXOK56hE1tnX1zYa5kdLw5Q9-9u-TvTPle1JHB1aoA.jpg"
+},
+{
+"ch":"poltavskaoda",
+"id":78969,
+"t":"2026-12-15T14:45:48+00:00",
+"url":"https://t.me/poltavskaoda/78969",
+"text":"Ворог продовжує завдавати руйнівних ударів по житловій інфраструктурі Полтавщини та тероризувати мирне населення.\n\nВнаслідок чергової ворожої атаки було пошкоджено понад 10 домоволодінь у Котелевській селищній територіальній громаді.\n\nЗавдяки плідній співпраці Полтавської обласної військової адміністрації та Котелевської громади з Фондом Говарда Г. Баффета (The Howard G. Buffett Foundation) постра",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/pN5veUyWJxYJk2yU4on8M3-ANn2OLEX7l0SO_LHU-z-5KeiDegXx9LY6AjsjYqDY_VNWk5omQzyyMgrtaIHALi6m_pQUvaEy324zmZWmThjpW40bhqfKFFTwWgnoZJnoDq1nDF9hwvY_5NrD50AwMLYBLpqPZ1Zs4PPIXk0dqPH7PVvk_3fFtJFSMtpyju6xXvehc6diw6eEqX3yqWg_Ce8gfe3ZaVWhYrh5Id-WByZZeIY_BfyAxv9yxSA84Dqx5uTT7cAgBjEdpagxEuY9vCM2MGLDiD8jH_zlER-8ggDJI0YZrgUf-wzBzI8SPk-b4C4y_xA-DkcaWTeYsbFFnA.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
-"dsns_telegram"
+"dsns_telegram",
+"poltavskaoda"
 ],
-"sources":2
+"sources":3
 }
 },
 {
