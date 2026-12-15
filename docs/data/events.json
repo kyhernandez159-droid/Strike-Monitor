@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T07:45:17Z",
+"updated":"2026-12-15T07:50:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -5275,7 +5275,7 @@
 {
 "id":"odesa_infoo/75306/odesa",
 "first_t":"2026-12-15T06:59:02+00:00",
-"last_t":"2026-12-15T07:43:29+00:00",
+"last_t":"2026-12-15T07:48:03+00:00",
 "place_key":"odesa",
 "city":"Odesa",
 "region":"Odesa",
@@ -5305,11 +5305,21 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81043,
+"t":"2026-12-15T07:48:03+00:00",
+"url":"https://t.me/suspilnenews/81043",
+"text":"В Одесі пролунав вибух, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
