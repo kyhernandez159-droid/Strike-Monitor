@@ -60,6 +60,7 @@ CITIES = [
     ("donetsk",       "Donetsk (occ.)","UA-occ", "Donetsk",      48.016, 37.803, r"\bдонецьк(?!а|ій|у|ої)\b|\bдонецк(?!ая|ой|ую)\b"),
     ("luhansk",       "Luhansk (occ.)","UA-occ", "Luhansk",      48.574, 39.308, r"\bлуганськ(?!а|ій|у|ої)\b|\bлуганск(?!ая|ой|ую)\b"),
     ("melitopol",     "Melitopol",     "UA-occ", "Zaporizhzhia", 46.849, 35.365, r"\bмелітопол|\bмелитопол"),
+    ("prymorsk_zp",   "Prymorsk",      "UA-occ", "Zaporizhzhia", 46.734, 36.349, r"\bприморськ(?:а|у|ом)?\b|\bприморск(?:а|у|е|ом)?\b"),
     ("berdiansk",     "Berdiansk",     "UA-occ", "Zaporizhzhia", 46.758, 36.785, r"\bбердянськ|\bбердянск"),
     ("mariupol",      "Mariupol",      "UA-occ", "Donetsk",      47.097, 37.543, r"\bмар[іи]упол"),
     # ---- Russia ----
@@ -97,7 +98,9 @@ CITIES = [
     ("ufa",           "Ufa",           "RU", "Bashkortostan",    54.735, 55.958, r"\bуф(?:а|і|е|у)\b"),
     ("st_petersburg", "St Petersburg", "RU", "Leningrad",        59.939, 30.316, r"\bпетербург|\bпітер|\bпитер\b"),
     ("ust_luga",      "Ust-Luga",      "RU", "Leningrad",        59.675, 28.300, r"\bусть-луг"),
-    ("primorsk",      "Primorsk",      "RU", "Leningrad",        60.366, 28.613, r"\bприморськ(?!о)|\bприморск(?!о)"),
+    # Primorsk (Leningrad oil port) vs Prymorsk (occupied Zaporizhzhia): same name, resolved by context below.
+    # Forms only: "Приморське/Приморського" (villages) must not match.
+    ("primorsk",      "Primorsk",      "RU", "Leningrad",        60.366, 28.613, r"\bприморськ(?:а|у|ом)?\b|\bприморск(?:а|у|е|ом)?\b"),
     ("pskov",         "Pskov",         "RU", "Pskov",            57.819, 28.332, r"\bпсков"),
 ]
 
@@ -148,6 +151,9 @@ REGIONS = [
 _CITY_RX = [(c, re.compile(c[6])) for c in CITIES]
 _REGION_RX = [(r, re.compile(r[4])) for r in REGIONS]
 BY_KEY = {c[0]: c for c in CITIES}
+# Same-name places: the Leningrad port needs Baltic/oil/port context, otherwise it is the Zaporizhzhia town.
+_LENINGRAD_CTX = re.compile(r"ленінград|ленинград|балті|балти|порт|нафт|нефт|петербур|усть-луг")
+_NEEDS_CTX = {"primorsk": True, "prymorsk_zp": False}
 
 
 def _place(country, region, lat, lon, city=None, key=None):
@@ -160,11 +166,19 @@ _ADJ_ENDINGS = ("ська", "ській", "ської", "ську", "ськог�
                 "ского", "ском", "ский")
 
 
+_ADJ_NEXT = re.compile(r"\s+(?:обл|област|громад|ова\b|ода\b|район|військов|міськ|територ|окол|напрям)")
+
+
 def _is_region_word(t, start):
     """True if the word at `start` is an oblast form (Київщина, Харківська...), not the city."""
     w = _WORD.match(t, start)
     w = w.group(0) if w else ""
-    return "щин" in w or w.endswith(_ADJ_ENDINGS)
+    if "щин" in w:
+        return True
+    if w.endswith(("ська", "ську")):
+        # "Харківська область" (adjective) vs "у Краматорську" / "з Краматорська" (the city itself)
+        return bool(_ADJ_NEXT.match(t, start + len(w)))
+    return w.endswith(_ADJ_ENDINGS)
 
 
 def find_places(text):
@@ -172,6 +186,8 @@ def find_places(text):
     t = text.lower()
     hits = []
     for c, rx in _CITY_RX:
+        if c[0] in _NEEDS_CTX and bool(_LENINGRAD_CTX.search(t)) != _NEEDS_CTX[c[0]]:
+            continue
         for m in rx.finditer(t):
             if not _is_region_word(t, m.start()):
                 hits.append((m.start(), _place(c[2], c[3], c[4], c[5], city=c[1], key=c[0])))

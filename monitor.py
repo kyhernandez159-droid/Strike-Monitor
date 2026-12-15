@@ -47,7 +47,7 @@ IMPACT_RX = re.compile(
 THREAT_RX = re.compile(
     r"бпла|шахед|shahed|герань|гербер|дрон|ракет|реактивн|балістик|баллист|крилат|крылат|\bкаб\b|молні|ланцет|\bfpv\b|\bфпв\b"
 )
-SKIP_RX = re.compile(r"#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин")
+SKIP_RX = re.compile(r"(?:упродовж|протягом|за минулу|минулої) доб[иу]|за добу\b|за сутки|за минувшие сутки|ударів по \d+ населен|#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин")
 # Long posts (features, commentary) only count as impacts with a strong, concrete keyword.
 STRONG_RX = re.compile(r"вибух|взрыв|прил[іе]т|влучан|попадан|пожеж|пожар|поранен|постраждал|пострадавш|загинул|погиб")
 LONG_POST = 280
@@ -344,6 +344,9 @@ def detect(events, state, cfg, now):
     wwin = timedelta(minutes=s.get("wave_window_minutes", 60))
     fresh = [e for e in events if now - parse_t(e["first_t"]) <= wwin]
     regions = sorted({e["region"] for e in fresh})
+    wave_posts = {r["url"] for e in fresh for r in e["reports"] if r.get("role") != "web"}
+    if len(wave_posts) < 2:
+        regions = []  # one post naming many places is not a wave
     last_wave = state.get("wave_last")
     if len(regions) >= s.get("wave_min_regions", 3) and \
             (not last_wave or now - parse_t(last_wave) > win):
@@ -467,12 +470,20 @@ def render_alert(a, cfg, dash_url):
     if n_vid:
         lines.append(f"🎥 {n_vid} post(s) with video")
     lines.append("\n<b>Leads</b> (✓ official, 🎥 video | link | platform | post time | location | text):")
-    shown = 0
+    # one line per post: a post naming several places becomes several events, so merge them back here
+    picked, places_of = [], {}
     for ev in evs[-8:]:
         # show video posts first within each event
         for rep in sorted(ev["reports"], key=lambda r: r.get("media") != "video")[:2]:
-            lines.append(lead_line(ev, rep))
-            shown += 1
+            loc = ev.get("city") or ev.get("region")
+            if rep["url"] not in places_of:
+                places_of[rep["url"]] = []
+                picked.append((ev, rep))
+            if loc not in places_of[rep["url"]]:
+                places_of[rep["url"]].append(loc)
+    for ev, rep in picked:
+        locs = places_of[rep["url"]]
+        lines.append(lead_line(dict(ev, city=" / ".join(locs)) if len(locs) > 1 else ev, rep))
     if dash_url:
         lines.append(f"\n<a href=\"{dash_url}\">Dashboard</a>")
     lines.append("Leads are being auto-archived to the Wayback Machine (links on the dashboard).")

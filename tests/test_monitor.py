@@ -288,5 +288,26 @@ class TestThumb(unittest.TestCase):
                          [("photo", "https://cdn4.telesco.pe/file/p.jpg"), ("video", "https://cdn4.telesco.pe/file/v.jpg"), (None, None)])
 
 
+class TestFalseWaveFixes(unittest.TestCase):
+    def test_daily_roundup_skipped(self):
+        t = ("❗️Тринадцять людей поранені внаслідок ворожих атак на Запоріжжя. Загалом упродовж доби окупанти "
+             "завдали 698 ударів по 41 населеному пункту Запорізької області.")
+        self.assertIsNone(m.classify(t, "official"))
+
+    def test_primorsk_disambiguation(self):
+        from places import find_places
+        self.assertEqual([p["key"] for p in find_places("Удар по Приморському районі, вибух у Приморське")], [])
+        self.assertEqual(find_places("Вибухи: Приморськ")[0]["region"], "Zaporizhzhia")
+        self.assertEqual(find_places("Дрони атакували порт Приморськ")[0]["region"], "Leningrad")
+
+    def test_one_post_listed_once(self):
+        rep = {"ch": "x", "id": 1, "t": "2026-12-15T05:00:00Z", "url": "https://t.me/x/1", "text": "Вибух", "role": "official"}
+        evs = [{"city": c, "region": "Zaporizhzhia", "country": "UA", "first_t": rep["t"], "last_t": rep["t"],
+                "reports": [rep], "targets": [], "weapons": [], "confirm": {}} for c in ("Zaporizhzhia", "Orikhiv")]
+        msg = m.render_alert({"type": "wave", "regions": ["Zaporizhzhia"], "events": evs, "count": 2}, {}, "")
+        self.assertEqual(msg.count("x/1</a>"), 1)
+        self.assertIn("Zaporizhzhia / Orikhiv", msg)
+
+
 if __name__ == "__main__":
     unittest.main()
