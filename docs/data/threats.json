@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T22:55:20Z",
+"updated":"2026-12-15T23:00:33Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -10876,6 +10876,41 @@
 ],
 "url":"https://t.me/kpszsu/105391",
 "text":"🏍 Донеччина: реактивний БпЛА на Слов'янськ"
+},
+{
+"t":"2026-12-15T22:58:13+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205309",
+"text":"Реактивний з Херсонщини на Дніпрорудне"
+},
+{
+"t":"2026-12-15T22:57:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/239895",
+"text":"Реактивний з ТОТ на Вищетарасівку"
+},
+{
+"t":"2026-12-15T22:58:48+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105392",
+"text":"🛵  Ударний БпЛА на Харків з півночі"
 }
 ]
 }
