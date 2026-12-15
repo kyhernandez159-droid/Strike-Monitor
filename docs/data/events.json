@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T21:20:17Z",
+"updated":"2026-12-15T21:25:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12531,7 +12531,7 @@
 {
 "id":"kharkivlife/163152/kharkiv",
 "first_t":"2026-12-15T21:15:28+00:00",
-"last_t":"2026-12-15T21:15:39+00:00",
+"last_t":"2026-12-15T21:22:42+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -12562,6 +12562,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108594,
+"t":"2026-12-15T21:22:42+00:00",
+"url":"https://t.me/suspilne_kharkiv/108594",
+"text":"Вибух у Харкові",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -12569,7 +12579,7 @@
 "official":[
 "ihor_terekhov"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
