@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T18:00:27Z",
+"updated":"2026-12-15T18:05:25Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -8824,6 +8824,45 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81000",
 "text":"❗️ Постраждав 13-річний хлопець внаслідок атаки БпЛА в селі Кир’яківка Веснянської громади\n\n«Його госпіталізували, стан дитини середньої тяжкості. Медики надают"
+},
+{
+"t":"2026-12-15T18:03:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239717",
+"text":"FPV з русла на Біленьке"
+},
+{
+"t":"2026-12-15T18:02:39+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105321",
+"text":"🛵 БпЛА на Харків з півночі."
+},
+{
+"t":"2026-12-15T18:05:27+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108577",
+"text":"БпЛА на Харків з півночі — Повітряні сили"
 }
 ]
 }

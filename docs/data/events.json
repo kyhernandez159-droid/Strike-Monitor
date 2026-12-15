@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T18:00:27Z",
+"updated":"2026-12-15T18:05:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -9030,7 +9030,7 @@
 {
 "id":"suspilnemykolaiv/80985/region:Mykolaiv",
 "first_t":"2026-12-15T15:20:35+00:00",
-"last_t":"2026-12-15T15:30:15+00:00",
+"last_t":"2026-12-15T18:04:10Z",
 "place_key":"region:Mykolaiv",
 "city":null,
 "region":"Mykolaiv",
@@ -9039,6 +9039,7 @@
 "lon":32.0,
 "targets":[],
 "weapons":[
+"drone",
 "missile"
 ],
 "reports":[
@@ -9063,6 +9064,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/ZzloFgH6r7grrjzZPClKWIvdv8S7qpYHWb_MAgrQRlqq9v8J-TtYG2A9xGNE-3ezk54kLetcLPKvv49bYtO6MOlxw2x-m0RgH0-TG9f3GQ0MQKD5ep4Besl3rTqfv1E-trNc2WWu0QHD45ehTpisL_bSb9CKPjDutk-v0GHOuG6xawexc6i0c2IpXATgyruEBKZeqK47Ya_8FoTdihPpvYUCKDJn4ZCLbyPUzxRwvK9J11kRvZbjthiwNm5noHaFLRTkUl6f3yQGAMfish0y8mrwfzccGybnFFW5tXjzMIv3GPUpfyAm7Sx_Y7xgrFyiqjaDP0EqjoPivuqWxmqUBA.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83260"
+},
+{
+"ch":"suspilne.media",
+"id":1465937,
+"t":"2026-12-15T18:04:10Z",
+"url":"https://suspilne.media/mykolaiv/1465937-postrazdala-ditina-vnaslidok-ataki-bpla-po-selu-na-mikolaivsini/",
+"text":"Постраждала дитина внаслідок атаки БпЛА по селу на Миколаївщині. Внаслідок атаки безпілотника увечері 15 грудня постраждав 13-річний хлопець у селі Кир'яківка Веснянської громади, що на Миколаївщині. Стан дитини середньої тяжкості. Про це повідомили в Миколаївській ОВА. Травмованого хлопця госп",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -9070,7 +9081,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 }
 },
 {
@@ -10456,6 +10467,37 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"kurskadm/114198/region:Kursk",
+"first_t":"2026-12-15T18:06:03+00:00",
+"last_t":"2026-12-15T18:06:03+00:00",
+"place_key":"region:Kursk",
+"city":null,
+"region":"Kursk",
+"country":"RU",
+"lat":51.5,
+"lon":36.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"kurskadm",
+"id":114198,
+"t":"2026-12-15T18:06:03+00:00",
+"url":"https://t.me/kurskadm/114198",
+"text":"🕯 15 декабря — День памяти журналистов, погибших при исполнении профессиональных обязанностей. Региональное отделение партии «Единая Россия» совместно с Министерством информации и общественных коммуникаций Курской области организовало памятное мероприятие на Аллее военкоров. Почтить память коллег, которые до последней минуты остались верны служебному долгу, пришли представители региональных средст",
+"role":"russia_official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/jOWFtMCGiVxMsiwHQEIjzo2Sd0c8jjKMB5zy4-b5_YQqNVVygbdQHtjh_fuw12pZn3f4_gOO8k0qsaDwA-XpzvUv2QBFUuYZx1vTSBQlAte528O7T1yQ8DAzBCubGRVRrSmQPCZYkmLXsPKEAfd1ClbJ-GJucuJq518au5uxnslyOEXRIfW9LmkhVQMOn3lDdElA03d08YQMMrDgLyLR2gwZCSVuZrq_5LtWWg0aNWpxm6EC-a4aqM4mvnBjxZZ-s9wUnGMB4sojetTfvUAIIyn-qGJFhl5alZKPpS5aGrvFYlfdtUFeM0ndBA9SYbYxqtp5xv48_TaSclwxaURltQ.jpg"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"kurskadm"
+]
+}
 }
 ]
 }
