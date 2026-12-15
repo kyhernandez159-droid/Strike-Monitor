@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T13:20:20Z",
+"updated":"2026-12-15T13:25:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -2571,7 +2571,7 @@
 "url":"https://t.me/dnipropetrovskaODA/33994",
 "text":"Дніпропетровщина\n14 грудня\n18:30\n\nЧетверо людей загинули, 21 постраждала. Російські військові атакували Дніпро та область безпілотниками, FPV-дронами й артилерією.\n\n▪️Дніпро. Зранку ворог атакував місто безпілотниками. Троє людей загинули, 15 постраждали. Під ударами опинилися транспортна інфраструктура та приватні підприємства.\n\nОдин з ударів прийшовся по електровозу у Новокодацькому районі. На м",
 "role":"official",
-"thumb":"https://cdn4.telesco.pe/file/oHR_2Huf8ZgKmQy8tSe-r-h4S5u8CziXKq_CKzKMHb290LJaQTsSJRPVyTsUS2RUvCZg4ptFKq-jopkUtYBQHY_SryhewU9JdIUq5yhq2Z7n5y3CVFXN422dpibvIejQjXsOyTxERQocPpm8a_CR0TRZFW2sJnvcKOFYvcs-AFyCo_5l-85o0HtFkIF6N1dNUvIcO8r57hLSZ-vWuUtM5-F206M_uJDMieEjwUL41I_xhyxgn3A7viaLc92xMleUt7CY-jAKEZhLFwVKTGapsElP3XMiA0jZEZ6zsfpl55MUB9uriFtLCrCoLoN0VfZKiW66pQWZAaIEK-yHJqIbPA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/uMwrKutzJaSuWEp6E_u_s2F2ukrT8SVyAhgtoEKoni7htVPTya7OrqUnMrfinZuCuxPtva_a6YEqt1vfDaNpFirqRJkZOz3Uj6B36pEmdIUtq2XGGoi1k-IeN-zEWGmycuNUTF1IJwp3hnHyG-NbEshg_6wx9MDGr4_Mqq8TAlcjUHPx6HZe6F4yBZDTNsL1G6pE4p3Pk2lcM9c2uGwmMwQKcIqVyURp2RO2PB1WH3UTLlsvKujSWjbVsMAs1KgNBect-w7Ka0o4kIyAOljS5EiWyuE2xzOvZ7GB-WDzF5iBa-7ykCq25muBbH8mb7j0cSPr_R7uLosMke6aB-UOIA.jpg"
 }
 ],
 "confirm":{
@@ -2607,7 +2607,7 @@
 "url":"https://t.me/dnipropetrovskaODA/33994",
 "text":"Дніпропетровщина\n14 грудня\n18:30\n\nЧетверо людей загинули, 21 постраждала. Російські військові атакували Дніпро та область безпілотниками, FPV-дронами й артилерією.\n\n▪️Дніпро. Зранку ворог атакував місто безпілотниками. Троє людей загинули, 15 постраждали. Під ударами опинилися транспортна інфраструктура та приватні підприємства.\n\nОдин з ударів прийшовся по електровозу у Новокодацькому районі. На м",
 "role":"official",
-"thumb":"https://cdn4.telesco.pe/file/oHR_2Huf8ZgKmQy8tSe-r-h4S5u8CziXKq_CKzKMHb290LJaQTsSJRPVyTsUS2RUvCZg4ptFKq-jopkUtYBQHY_SryhewU9JdIUq5yhq2Z7n5y3CVFXN422dpibvIejQjXsOyTxERQocPpm8a_CR0TRZFW2sJnvcKOFYvcs-AFyCo_5l-85o0HtFkIF6N1dNUvIcO8r57hLSZ-vWuUtM5-F206M_uJDMieEjwUL41I_xhyxgn3A7viaLc92xMleUt7CY-jAKEZhLFwVKTGapsElP3XMiA0jZEZ6zsfpl55MUB9uriFtLCrCoLoN0VfZKiW66pQWZAaIEK-yHJqIbPA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/uMwrKutzJaSuWEp6E_u_s2F2ukrT8SVyAhgtoEKoni7htVPTya7OrqUnMrfinZuCuxPtva_a6YEqt1vfDaNpFirqRJkZOz3Uj6B36pEmdIUtq2XGGoi1k-IeN-zEWGmycuNUTF1IJwp3hnHyG-NbEshg_6wx9MDGr4_Mqq8TAlcjUHPx6HZe6F4yBZDTNsL1G6pE4p3Pk2lcM9c2uGwmMwQKcIqVyURp2RO2PB1WH3UTLlsvKujSWjbVsMAs1KgNBect-w7Ka0o4kIyAOljS5EiWyuE2xzOvZ7GB-WDzF5iBa-7ykCq25muBbH8mb7j0cSPr_R7uLosMke6aB-UOIA.jpg"
 },
 {
 "ch":"suspilnednipro",
@@ -6588,6 +6588,58 @@
 "district":null,
 "confirm":{
 "sources":2
+}
+},
+{
+"id":"suspilnenews/81055/poltava",
+"first_t":"2026-12-15T13:22:37+00:00",
+"last_t":"2026-12-15T13:23:58+00:00",
+"place_key":"poltava",
+"city":"Poltava",
+"region":"Poltava",
+"country":"UA",
+"lat":49.588,
+"lon":34.551,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81055,
+"t":"2026-12-15T13:22:57+00:00",
+"url":"https://t.me/suspilnenews/81055",
+"text":"У Полтаві пролунав вибух, повідомили кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnepoltava",
+"id":56707,
+"t":"2026-12-15T13:22:37+00:00",
+"url":"https://t.me/suspilnepoltava/56707",
+"text":"У Полтаві чули звук вибуху, повідомляють кореспонденти Суспільного",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"poltavskaoda",
+"id":78956,
+"t":"2026-12-15T13:23:58+00:00",
+"url":"https://t.me/poltavskaoda/78956",
+"text":"❗️У Полтаві чутно звуки вибухів. Інформація уточнюється. \n\nЗагроза триває!",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"poltavskaoda"
+],
+"sources":3
 }
 }
 ]

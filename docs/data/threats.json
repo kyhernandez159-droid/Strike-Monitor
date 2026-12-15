@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T13:20:20Z",
+"updated":"2026-12-15T13:25:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -7224,6 +7224,82 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75580",
 "text":"Нагадування \nВін один реактивний. Новоселівка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T13:21:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204806",
+"text":"Момент збиття реактивного"
+},
+{
+"t":"2026-12-15T13:22:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204810",
+"text":"Пуски КАБ з-під ТОТ Бурчак курсом на Запоріжжя"
+},
+{
+"t":"2026-12-15T13:24:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/178795",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-15T13:19:52+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105260",
+"text":"🏍 Реактивні БпЛА на Полтаву з півночі та півдня."
+},
+{
+"t":"2026-12-15T13:22:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105261",
+"text":"🏍 Реактивний БпЛА на Кам'янське з півночі.\n🛵 БпЛА на Запоріжжя."
+},
+{
+"t":"2026-12-15T13:20:40+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56706",
+"text":"Реактивні БпЛА на Полтаву з півночі та півдня — ПС ЗСУ"
 }
 ]
 }
