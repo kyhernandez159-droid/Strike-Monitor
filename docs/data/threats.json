@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T11:05:18Z",
+"updated":"2026-12-15T11:10:19Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -6144,6 +6144,45 @@
 ],
 "url":"https://t.me/kpszsu/105209",
 "text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-15T11:06:52+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105210",
+"text":"🏍 Реактивний БпЛА на Миколаїв з півночі."
+},
+{
+"t":"2026-12-15T11:09:03+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105211",
+"text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2026-12-15T11:08:15+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80962",
+"text":"Реактивний БпЛА на Миколаїв з півночі — ПС ЗСУ."
 }
 ]
 }

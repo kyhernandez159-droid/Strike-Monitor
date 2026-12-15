@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T11:05:18Z",
+"updated":"2026-12-15T11:10:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -6061,7 +6061,7 @@
 {
 "id":"dnepr_operativ/119848/region:Dnipropetrovsk",
 "first_t":"2026-12-15T10:57:34+00:00",
-"last_t":"2026-12-15T10:57:34+00:00",
+"last_t":"2026-12-15T11:06:36+00:00",
 "place_key":"region:Dnipropetrovsk",
 "city":null,
 "region":"Dnipropetrovsk",
@@ -6072,7 +6072,10 @@
 "energy",
 "industry"
 ],
-"weapons":[],
+"weapons":[
+"drone",
+"missile"
+],
 "reports":[
 {
 "ch":"dnepr_operativ",
@@ -6083,10 +6086,32 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/ot17sQsX-eSpOh_1suFHFkmexBV_XGYop3UmojNmETxuqDEqVAj1VenB6ccrbuaHA1XCmdkBGbcW5kINDjN-3lfQro_ThZKKHyqnMNiZn-6j2oTgpcZqk_sFIrMgQbXxKAa53_l3XMis5DD5oET_J3keU4bB5SCa_q4QCFX3trJeHIrO1NJ73Y9J52GOzrjaXicevFkm9swvf9HSrFHfOD1cOZ6DDYzd16_Hws_Oz8vr9nnZ_Z1PyRUB2hULiUJ28XgyBHLjM0IKCKRwUqJoOVIyJwLqe9yf5qV3oHQT_I-b8OBH7NGzMdysAbqcVJ3uyIgp_NapTUtN96MqeZpj7Q.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75557,
+"t":"2026-12-15T11:06:36+00:00",
+"url":"https://t.me/suspilnednipro/75557",
+"text":"5 енергооб’єктів та ремонтний автомобіль енергетиків атакували війська РФ на Дніпропетровщині, повідомили в ДТЕК 15 грудня. Ударів було завдано дронами й ракетою. Пошкоджено обладнання, транспорт, виникли пожежі.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/u-nCI_5fSm8f7TTCluiNU_AAiX6qh5IH-Bku_eM-FXxbmeVJnofnZtzYubnNAjNp0VrkTm0XpcrunEosU-dfPPjglcVzzLlUcrTred3q2D-TIXyeBheDs-wQM1IA8tQZO6DWpd-frBe22r4KMeWQaV5vElD8-sZl5weBdC7ri3YyQLHz9fXAkzvCLih1SWPv1mdNb1QQJmgoG95I4CKrp9ZCVUbbvsB9mrKqM80Hm1S86kwZkf5_voO_zMvs1R0wYOUJw-jXn8tUvk3QpgpDIo5rpJ0VNqEOUt4Rroc_mYZGmsOIe136BgkswBQOlcV3hHii6rzmnWTOna2sgFH05w.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1465687,
+"t":"2026-12-15T11:03:24Z",
+"url":"https://suspilne.media/dnipro/1465687-rf-atakuvala-pat-energoobektiv-ta-remontnij-avtomobil-na-dnipropetrovsini/",
+"text":"РФ атакувала п'ять енергооб'єктів та ремонтний автомобіль на Дніпропетровщині. Російські війська атакували п'ять енергооб'єктів та ремонтний автомобіль. Пошкоджено обладнання, виникли пожежі. Ударів по інфраструктурі було завдано дронами й ракетою",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":3
+}
 }
 ]
 }
