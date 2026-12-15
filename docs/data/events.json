@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T09:10:25Z",
+"updated":"2026-12-15T09:15:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -1508,7 +1508,7 @@
 "text":"В Охтирці на Сумщині сталася пожежа. Є загорання складу з готовою меблевою продукцією. Також вночі в Охтирському районі загинуло двоє людей.\nПро це повідомили Суспільному в ДСНС Сумщини.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/aKMwqTpPc6znP2UeDX7TsKcerb_4kI7An2WTCAtQPqqm5OZcTI13fE12KpatuQvmstPS-qDjQ9zlT3nEcoGvfhtjmfYMc6rp5p5kchO62hDOrUL7zJnq6MpAMn0aAMGw2wnV178GAD4sOehfK5ny9NhPJ9lfXtZ3z8OZhfCY0r2T1EEGivDv5MDByr9iX2aObHxQDu6IvLZqnfj-dNbGHwwBnXI8SkvseoTXqyLcvvHhjTOLQV86voYyYlu5M4s4Xe9TwsulIpZfoBYH7egEJ7C33M1O8BRjXZosfbfevPkmM8tWwRzCY6AMNJS4BgGCCJVuPw8ufkmiIbdKmbkRMA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/fcaM-R6DDiuxHHvxCYn-Iukea4ypVVWN3f8CROaOi5cM8qWdri0sxdl-mkB2jrmBV4DYW9A5DloWBxephEF1wWnxGQqmKNQrQ-GleefgxF_2NRAdbAguhCQWePN9DnwBcR_bU2HvYcSyv8EbUtbcaDB4u6XASfyBIQxK6G1rwywNQxxdVUGkM4ahsX4Wvl7T5nsQTQa-ImetaHqZkhS6eIlcjzbQ3HYnzQoqfMs2rPdbMO9504waERHYHN9CY2Cw4yOy2cSKWJKy0sOPzXgkAL-vklwQqIWHa3ToEOqeoc7sD2MqlFzb0QenkyLURzoiLbN_vY7vqsMhf40ctDNpVQ.jpg"
 }
 ],
 "confirm":{}
@@ -5878,6 +5878,35 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/kWbpANmNY9loExsbXV3Cu1aKh2c45Wvno04lYNTqzo87HMy0VGxfeF1QBhudIVi8tzbqH5tc4kL7c7rBVk1bwZlOMBaXZzEz7MMG27mxurp9GEhdJn4w5DTFWHuBkrUEIomuuhZgXJFcEfGubpg41155FNPc4PmhKc3xDgdYEJ79l58H1qW20CTFa9VoXSF61f8TnI6bXz5xHazU0ZhJCjkhKVFvUv6oSXcU_-YZX0rugvYjYZ8cYckm2WMtfzS_iUwRFxZpZQIxKkBY8Q6ZZgAGMpgwKox9Y6sHc96FO4d0PYAD8aKnBA9mRlJeUO6Tall1EHGmBtg_xNFa0pDNUQ.jpg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1465610/region:Vinnytsia",
+"first_t":"2026-12-15T09:14:37Z",
+"last_t":"2026-12-15T09:14:37Z",
+"place_key":"region:Vinnytsia",
+"city":null,
+"region":"Vinnytsia",
+"country":"UA",
+"lat":49.0,
+"lon":28.5,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1465610,
+"t":"2026-12-15T09:14:37Z",
+"url":"https://suspilne.media/vinnytsia/1465610-zitlovi-budinki-poskodzeni-na-vinniccini-vnaslidok-nicnoi-ataki-rf/",
+"text":"Житлові будинки пошкоджені на Вінниччині внаслідок нічної атаки РФ. Внаслідок нічної атаки РФ на Вінниччині пошкоджень зазнали житлові будинки. За словами прем'єр-міністра, Сергія Корецького, після нічної атаки руйнування зафіксовані в десяти областях",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
