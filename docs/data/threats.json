@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T15:10:18Z",
+"updated":"2026-12-15T15:15:19Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -8084,6 +8084,43 @@
 ],
 "url":"https://t.me/odesa_infoo/75794",
 "text":"Наша область поки чисто тривога тривае бо шахеди в ніко близько до нашого  кордону\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T15:12:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204977",
+"text":"Реактивний на Покровське."
+},
+{
+"t":"2026-12-15T15:10:12+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105286",
+"text":"🛵 БпЛА на Харків з півночі."
+},
+{
+"t":"2026-12-15T15:10:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108566",
+"text":"БпЛА на Харків з півночі — Повітряні сили"
 }
 ]
 }
