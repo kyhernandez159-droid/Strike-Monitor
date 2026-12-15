@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T17:55:16Z",
+"updated":"2026-12-15T18:00:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10360,14 +10360,16 @@
 {
 "id":"shot_shot/103190/moscow",
 "first_t":"2026-12-15T17:52:37+00:00",
-"last_t":"2026-12-15T17:52:37+00:00",
+"last_t":"2026-12-15T17:58:26+00:00",
 "place_key":"moscow",
 "city":"Moscow",
 "region":"Moscow",
 "country":"RU",
 "lat":55.756,
 "lon":37.617,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -10380,10 +10382,22 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/D3eExfpiGwDNXGM7nQeJYS5Hss69fDAi-xsk1ExPVSoh85Xym1ihlWbfLgcIMSb0rqFSUgQypkMmf2Ul0WdNfRKP8Ga1S3cVdVo1vUktVYDLI4AR-BXwMvuEQQXLgwO912NarrPcA6KOGXNMby4Etl9zQOCtkuF7SL3vvfdqSlDXvlZAzFO1LMpYEGewhAR1mw1gZiosXnehfZBZZJ-_Rbw7ejHlXple4KZ3ry0U6FxCw53HQzNyC9hyCUWoWICp5MoDe3lW4O01wSf2Q3Xg1iLcNxo2ZGCciMTAburx8fZRuPR1nmz9kZr15Zw5nWSN5Dk8brBLAN-M6WTxyz1BSw",
 "archive":"https://web.archive.org/web/2/https://t.me/shot_shot/103190"
+},
+{
+"ch":"bazabazon",
+"id":51728,
+"t":"2026-12-15T17:58:26+00:00",
+"url":"https://t.me/bazabazon/51728",
+"text":"«База» на сегодня: \n\n▪️В Верхней Салде (Свердловская область) после взрыва газа обрушился подъезд жилого дома. Три человека погибли, ещё трое пока числятся пропавшими без вести. Девять человек пострадали. Разбор завалов продолжается. \n\n▪️Рекордный обмен пленными по формуле «1702 на 1702» проходит впервые с начала СВО. В первый день Россия и Украина передали друг другу по 500 военных.\n\n▪️Канцлер Ге",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/p4zDhXQnHb6gpwRcHNGDxKbfKDX9xqvWJEjqUzWVK1aw-XWte5iircEUOVBdu0nR8u5U9EXnSCg_mrq_3hCtFDKBUsM70l0kcvliv8whIc-Gu5b63bbaEaZqUSDEms3pLnvBDkxi9SspO9s2HruglZL_2kBI9xwGMFxRHxz7m1k6jnyc7VJBQy1cWW8pgq9KXYa_o7gRWEghYPGGT8n0kr-ogfiR-orjkYN1OP0WQtWDKZop7B7AdaVJoTyH8IAJ25lhTD_BjtiX7zOrsfVzkB_i44yFuGED8bOfWYUXxfKfiNOJzfqfJ_IF71o8VzhBK7TmUtcBiHxX9sNv7BGtqA.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilneodesa/84751/region:Odesa",
@@ -10409,6 +10423,35 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/BbN4f3-o42i8eWRLI56yB9u_wsq2QGM53omPIfrntoC_jycwCIQt-RxEBZ-Aoyxo_eMWORLX5bNkgAmYdWn24mBVTVqzaKugK8rBahDoo2UjEhhmMBFHSg1EyJOfwWXuzQVz67yPnTCpGeNmvB4b9bjrsrB4-qQJdJi2Nn7fCPdr1RYd66e7jROJ9HVtCYv8feytBtwiIAUp0FYdAaHmQfQHF-uQkXIOD6DF-sB59jXCzgGJ5jGN84CwPUzP-8KGRz7ibJej0H2-7zxVwm7hCDtQWa1ktzKks-WQyvXik8N4B6HlCFsSF5niYPGJMBu3jNNE8AzPBTTPm-eOdJd80g.jpg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"bazabazon/51728/nizhny",
+"first_t":"2026-12-15T17:58:26+00:00",
+"last_t":"2026-12-15T17:58:26+00:00",
+"place_key":"nizhny",
+"city":"Nizhny Novgorod",
+"region":"Nizhny Novgorod",
+"country":"RU",
+"lat":56.296,
+"lon":43.936,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"bazabazon",
+"id":51728,
+"t":"2026-12-15T17:58:26+00:00",
+"url":"https://t.me/bazabazon/51728",
+"text":"«База» на сегодня: \n\n▪️В Верхней Салде (Свердловская область) после взрыва газа обрушился подъезд жилого дома. Три человека погибли, ещё трое пока числятся пропавшими без вести. Девять человек пострадали. Разбор завалов продолжается. \n\n▪️Рекордный обмен пленными по формуле «1702 на 1702» проходит впервые с начала СВО. В первый день Россия и Украина передали друг другу по 500 военных.\n\n▪️Канцлер Ге",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/p4zDhXQnHb6gpwRcHNGDxKbfKDX9xqvWJEjqUzWVK1aw-XWte5iircEUOVBdu0nR8u5U9EXnSCg_mrq_3hCtFDKBUsM70l0kcvliv8whIc-Gu5b63bbaEaZqUSDEms3pLnvBDkxi9SspO9s2HruglZL_2kBI9xwGMFxRHxz7m1k6jnyc7VJBQy1cWW8pgq9KXYa_o7gRWEghYPGGT8n0kr-ogfiR-orjkYN1OP0WQtWDKZop7B7AdaVJoTyH8IAJ25lhTD_BjtiX7zOrsfVzkB_i44yFuGED8bOfWYUXxfKfiNOJzfqfJ_IF71o8VzhBK7TmUtcBiHxX9sNv7BGtqA.jpg"
 }
 ],
 "district":null,
