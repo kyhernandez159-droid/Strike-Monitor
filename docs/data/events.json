@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T08:45:17Z",
+"updated":"2026-12-15T08:50:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -1452,7 +1452,7 @@
 "text":"Російські БпЛА атакували Кременчук: пошкоджені будівля ДСНС та залізнична інфраструктура\n\nРосійські безпілотники атакували Кременчук на Полтавщині. Зафіксували влучання на двох локаціях: пошкоджені будівля підрозділу ДСНС та залізнична інфраструктура. Станом на 11:03, звернень щодо травмованих до екстрених служб не надходило.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/TDahwL1Ge20LC40uRtbNWtS8Xd7OyUmM5Xv1tT0nocSHhXwksit5wx1hPtwB6bvlfYP1EDzvjlgxhp9vFSmu9zMZ5UbwH-Pf2naRGB6aGrb3To9NUezZHHopJbtrVvUE8h0K8GPBW2lDOnXMe9PzsJf_9BwloUGflLi8Gkny9ZhfZtYS8UR-2-paqnrc-VpQdc7u_94HGMTI-y91MlVv8IqFH1ElUMlRdJ_fU2niQahRVJQwz5gkCDRU_LR-pvoSuSbVe_JPb_cBvdhgAygd6GAi5afN8AeSkESOzSAyebWsTwi-YSkQyJePdTLAKQ2s4QoL5FsOlhUZkX4wnCp2aw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/r9yuShizkzp9ApwEZj5XePCGWnnoPnbG_BR8HCOXolYGa6OcJ0xpIXNf7BkRBxVIfMZ_0sJm_pXKimAf24tvTjsJXEseI5k3TllfBeN9Bh9n1sX6h8KAG_Im4e7Fz3_-fq2K_U4LQjmj9A91vNIT9myvw3_z5Wl3qSC6V859cxxme25A4MmIdt5SwCvLIwRbVtlGS4Whmdt3p1THgw6QeDCF2fdF_d9QKKoBEPjZ03oRRYhFaB4DsN4WwDWtZMJQu0BhZB9owYdYISdC71qS4N1Hs657Eyu37d-bI5UMDyPo7QH3S097ya2n8kLWsZat7phJiuk1uYB_3xfP8cCbkA.jpg"
 }
 ],
 "confirm":{}
@@ -5584,7 +5584,7 @@
 {
 "id":"suspilnezaporizhzhya/66174/region:Zaporizhzhia",
 "first_t":"2026-12-15T08:28:50+00:00",
-"last_t":"2026-12-15T08:28:50+00:00",
+"last_t":"2026-12-15T08:47:47+00:00",
 "place_key":"region:Zaporizhzhia",
 "city":null,
 "region":"Zaporizhzhia",
@@ -5603,10 +5603,22 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Wi2hFSZcbQtUfochi83NuKtiRc1y0GlTIlMmkABkjz65yX235hiDKSaP9uhiJqQ-78Hkh8K2Ey8aIbVVKjaKIhuox6DWTEYTfoz4uiVw7xz0wtbYjdLVNjY-_3tyowMbZ5h-d8z1Dr0-qR6U-Ij0NNsoICTw00bBqnDHcSyjmerEOvyUv-VwNNdRQZGUbEJ6B5kb5FN_n5Vnqg1TJxUwKe_nwtF8bOU_SiNbitB8cjV0swM7JGKU9dPeydc6kRjBfX9nooUN3LEyHOubjmqaj-mxw8lWFv9NvChyVA5zpuzmC-x0F-Sl6dE4_rYJ8PUxM-Rj6_tfA2V2i-6n17d5Cw"
+},
+{
+"ch":"suspilnenews",
+"id":81045,
+"t":"2026-12-15T08:47:47+00:00",
+"url":"https://t.me/suspilnenews/81045",
+"text":"«Заклад дуже пошкоджений. Фактично не відомо, чи буде він підлягати відновленню. Під час прямого попадання у приміщенні були кочегар і охоронець. Вон серйозно не постраждали», — розповіла Лія Пошва, заступниця директора з навчально-виховної роботи Запорізького академічного ліцею №23, який зазнав руйнувань внаслідок обстрілу РФ 14 грудня.\n\nВ укритті під будівлею, де зазвичай навчаються старшокласни",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/jQtCl-el7e4RP237URGo14kpbuOJUE39-pKBM1Vp1aaQ-d4sshHVjLmxj7IrXW10orMGrwJ9Nd9a-v0vgdYt_WmwZUHsFsq2MlbMO9bwya4-NxQ0661O7JVCq2kr67adGJebPcMoMw2y7Eq5Sp5RWg0Sc8I2JdF-KPlf-y40urT-VjZDnMyi5y0fTJcpYadsAhuhFWvQg36U3fA5rTJWSCKv1l6NU0E8e7hGiNj7OEuJhK4CNv_XB6rsJ00ULG4V3YqYoT2b-DdUmJbholdOsy4CzR53C59xVhEZYJXkjCLXkW4MFZdsS6QNQzpOGIrC4DD5WzemufDsDtXDblc-Xw"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne.media/1465578/sumy",
