@@ -270,5 +270,23 @@ class TestGeoConfirmed(unittest.TestCase):
         self.assertEqual(out["factions"], [{"name": "Russia", "color": "#E00000"}])
 
 
+class TestThumb(unittest.TestCase):
+    def test_photo_and_video_thumbs(self):
+        def blk(inner, pid):
+            return (f'<div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="x/{pid}">'
+                    '<a class="tgme_widget_message_reply" href="#"><i class="tgme_widget_message_reply_thumb" '
+                    "style=\"background-image:url('https://cdn.example/reply.jpg')\"></i></a>"
+                    + inner + '<div class="tgme_widget_message_text js-message_text">Вибух</div>'
+                    '<a class="tgme_widget_message_date"><time datetime="2026-12-14T10:00:00+00:00" class="time"></time></a>')
+        page = (blk('<a class="tgme_widget_message_photo_wrap 1 2" href="https://t.me/x/1?single" '
+                    "style=\"width:800px;background-image:url('https://cdn4.telesco.pe/file/p.jpg')\"></a>", 1)
+                + blk('<a class="tgme_widget_message_video_player" href="#"><i class="tgme_widget_message_video_thumb" '
+                      "style=\"background-image:url('//cdn4.telesco.pe/file/v.jpg')\"></i></a>", 2)
+                + blk("", 3))
+        posts = m.parse_preview(page)
+        self.assertEqual([(p["media"], p["thumb"]) for p in posts],
+                         [("photo", "https://cdn4.telesco.pe/file/p.jpg"), ("video", "https://cdn4.telesco.pe/file/v.jpg"), (None, None)])
+
+
 if __name__ == "__main__":
     unittest.main()

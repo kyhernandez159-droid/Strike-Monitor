@@ -27,6 +27,12 @@ h2 { font-size: 13px; margin: 0 0 10px; font-weight: 600; color: var(--text-seco
 .filters { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; align-items: center; }
 .filters button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border);
   border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; }
+.thumb { width: 112px; }
+.tw { position: relative; display: inline-block; }
+.tw img { width: 104px; height: 72px; object-fit: cover; border-radius: 4px; display: block; background: var(--surface-2); }
+.tw.vid::after { content: '▶'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 20px; text-shadow: 0 0 4px #000; }
+body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none; }
 .older-bar td { background: var(--surface-2); text-align: center; }
 .filters .dt { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; font: inherit; color-scheme: dark; }
 .filters button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-0); }
@@ -123,7 +129,8 @@ a { color: #84b9f3; }
   <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
 
   <div class="card full"><h2>Impact reports <button class="copy" id="sort-btn" title="Change sort order">Newest first ↓</button> <button class="copy" id="copy-all">Copy as SIERRA leads</button>
-    <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="vid-only"> 🎥 video only</label></h2>
+    <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="vid-only"> 🎥 video only</label>
+    <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="blur-th"> blur thumbnails (hover to view)</label></h2>
     <div class="feed"><table id="feed"></table></div></div>
 </div>
 <script>
@@ -214,9 +221,17 @@ async function load() {
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
-const rowCells = (e, r) => `<td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+const rowCells = (e, r) => `<td class="thumb">${thumbCell(r)}</td><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td>`;
 let showOlder = false;
+function thumbCell(r) {
+  const kind = r.media === 'video' ? 'video' : r.media === 'photo' ? 'photo' : null;
+  if (r.thumb) return `<a href="${r.url}" target="_blank" class="tw${kind === 'video' ? ' vid' : ''}"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(r.thumb)}" alt="${kind || 'preview'}"
+    onerror="this.parentNode.outerHTML='<span class=&quot;muted&quot;>${kind ? (kind === 'video' ? '🎥' : '📷') + ' ' + kind + ' (thumbnail expired, open post)' : 'preview expired'}</span>'"></a>`;
+  if (r.role === 'web') return '<span class="muted">web article</span>';
+  if (kind) return `<span class="muted">${kind === 'video' ? '🎥 video' : '📷 photo'}<br>(no thumbnail yet)</span>`;
+  return '<span class="muted">text only</span>';
+}
 function render() {
   if (!D.events) return;
   const since = rFrom ?? Date.now() - hours * 3600e3, until = rTo ?? Infinity;
@@ -298,12 +313,12 @@ function render() {
   const row = (e, r) => `<tr>${rowCells(e, r)}</tr>`;
   const allRows = feed.flatMap(e => e.reports.map(r => ({e, r}))).sort((a, b) => newestFirst ? b.r.t.localeCompare(a.r.t) : a.r.t.localeCompare(b.r.t));
   const recent = allRows.filter(x => Date.parse(x.r.t) >= oldCut), older = allRows.filter(x => Date.parse(x.r.t) < oldCut);
-  const olderBar = older.length ? `<tr class="older-bar"><td colspan="6"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
+  const olderBar = older.length ? `<tr class="older-bar"><td colspan="7"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
   const olderRows = showOlder ? older.map(x => row(x.e, x.r)).join('') : '';
-  $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
+  $('#feed').innerHTML = '<tr><th>Media</th><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
     (newestFirst ? recent.map(x => row(x.e, x.r)).join('') + olderBar + olderRows
                  : olderBar + olderRows + recent.map(x => row(x.e, x.r)).join(''))
-    + (recent.length || older.length ? '' : '<tr><td colspan="6" class="muted">No reports in this range</td></tr>');
+    + (recent.length || older.length ? '' : '<tr><td colspan="7" class="muted">No reports in this range</td></tr>');
   if ($('#older-btn')) $('#older-btn').onclick = () => { showOlder = !showOlder; render(); };
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
@@ -338,6 +353,8 @@ function drawCharts() {
 
 $('#region-clear').addEventListener('click', () => selectRegion(region));
 $('#vid-only').addEventListener('change', render);
+$('#blur-th').checked = localStorage.getItem('blurThumbs') === '1'; document.body.classList.toggle('blur', $('#blur-th').checked);
+$('#blur-th').addEventListener('change', e => { document.body.classList.toggle('blur', e.target.checked); localStorage.setItem('blurThumbs', e.target.checked ? '1' : '0'); });
 $('#district').addEventListener('change', e => { district = e.target.value; render(); });
 document.querySelectorAll('.filters button[data-h], .filters button[data-c]').forEach(b => b.addEventListener('click', () => {
   const grp = b.dataset.h ? '[data-h], .filters button[data-custom]' : '[data-c]';

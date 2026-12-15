@@ -133,12 +133,21 @@ TIME_RX = re.compile(r'<time datetime="([^"]+)" class="time"')
 TIME_RX2 = re.compile(r'tgme_widget_message_date[^>]*>\s*<time datetime="([^"]+)"')
 TEXT_RX = re.compile(r'<div class="tgme_widget_message_text js-message_text"[^>]*>(.*?)</div>', re.S)
 TAG_RX = re.compile(r"<[^>]+>")
+# first photo / video poster / link-preview image of the post (reply-quote thumbs and emoji excluded)
+THUMB_RX = re.compile(r'class="(?:tgme_widget_message_photo_wrap|tgme_widget_message_video_thumb|'
+                      r'tgme_widget_message_roundvideo_thumb|link_preview_image|link_preview_right_image)\b[^"]*"'
+                      r'[^>]*?background-image:url\(\'(https?:)?(//[^\']+)\'\)')
 
 
 def html_to_text(h):
     h = re.sub(r"<br\s*/?>", "\n", h)
     h = re.sub(r"<tg-emoji[^>]*>.*?</tg-emoji>", lambda m: TAG_RX.sub("", m.group(0)), h, flags=re.S)
     return html.unescape(TAG_RX.sub("", h)).strip()
+
+
+def _thumb(block):
+    m = THUMB_RX.search(block)
+    return ("https:" + m.group(2)) if m else None
 
 
 def parse_preview(page):
@@ -159,6 +168,7 @@ def parse_preview(page):
             "t": tm.group(1) if tm else None,
             "text": html_to_text(texts[-1]) if texts else "",
             "media": media,
+            "thumb": _thumb(block),
         })
     return out
 
@@ -175,6 +185,9 @@ def http_get(url, timeout=25):
         return r.read().decode("utf-8", "replace")
 
 
+SEEN_THUMBS = {}  # (channel, id) -> current thumbnail URL, from every page read this run
+
+
 def fetch_channel(handle, last_id, pages):
     """New posts after last_id (oldest first). First run: one page only."""
     posts, before = [], None
@@ -184,6 +197,7 @@ def fetch_channel(handle, last_id, pages):
         if not batch:
             break
         posts.extend(batch)
+        SEEN_THUMBS.update({(p["ch"].lower(), p["id"]): p["thumb"] for p in batch if p.get("thumb")})
         oldest = min(p["id"] for p in batch)
         if not last_id or oldest <= last_id:
             break
@@ -234,7 +248,7 @@ def report_from_post(post, ch_cfg, kind):
         places = [p] if p else []
     return {
         "ch": post["ch"], "id": post["id"], "t": post["t"], "kind": kind, "role": ch_cfg.get("role"),
-        "url": post.get("url") or f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"),
+        "url": post.get("url") or f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"), "thumb": post.get("thumb"),
         "text": text[:400], "places": places[:3],
         "targets": tags(text, TARGETS), "weapons": tags(text, WEAPONS),
         "district": zp_district(text),
@@ -266,7 +280,7 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                     rep["ch"] not in {r["ch"] for r in ev["reports"]}:
                 hit = ev
             break  # only compare with the latest event at that place
-        r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media")}
+        r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media", "thumb")}
         if hit:
             hit["reports"].append(r)
             hit["last_t"] = max(hit["last_t"], rep["t"])
@@ -716,6 +730,11 @@ def main():
         if posts:
             last_ids[h] = max(p["id"] for p in posts)
 
+    for ev in events:  # backfill / refresh thumbnails (Telegram CDN links expire)
+        for r in ev["reports"]:
+            th = SEEN_THUMBS.get((str(r.get("ch", "")).lower(), r.get("id")))
+            if th:
+                r["thumb"] = th
     today_kyiv = now.astimezone(ZoneInfo("Europe/Kyiv")).date().isoformat()
     if today_kyiv not in tallies:
         try:
