@@ -49,6 +49,18 @@
     {"handle": "kurskadm",             "role": "russia_official", "default_place": "kursk", "note": "Kursk oblast administration"}
   ],
 
+  "feeds": [
+    {"name": "suspilne.media", "url": "https://suspilne.media/rss/all.rss", "role": "web",
+     "note": "All Suspilne newsrooms in one feed. Region comes from the URL path (/kyiv/, /kryvbas/...). Detail, not speed.",
+     "path_places": {"zaporizhzhia": "zaporizhzhia", "kharkiv": "kharkiv", "dnipro": "dnipro", "odesa": "odesa",
+                     "kyiv": "kyiv", "sumy": "sumy", "mykolaiv": "mykolaiv", "poltava": "poltava", "cherkasy": "cherkasy",
+                     "kherson": "kherson", "lviv": "lviv", "chernihiv": "chernihiv", "vinnytsia": "vinnytsia",
+                     "zhytomyr": "zhytomyr", "rivne": "rivne", "lutsk": "lutsk", "volyn": "lutsk", "ternopil": "ternopil",
+                     "khmelnytskyi": "khmelnytskyi", "frankivsk": "ivano_frankivsk", "uzhgorod": "uzhhorod",
+                     "uzhhorod": "uzhhorod", "chernivtsi": "chernivtsi", "kropyvnytskyi": "kropyvnytskyi",
+                     "kryvbas": "kryvyi_rih", "donbas": "kramatorsk"}}
+  ],
+
   "series": {
     "_comment": "A series = at least min_impacts separate impact events in the same region within window_minutes.",
     "min_impacts": 2,

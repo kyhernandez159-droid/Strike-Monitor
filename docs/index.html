@@ -240,7 +240,7 @@ function render() {
     feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
-    [r.url, 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
+    [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
 
   $('#alerts').innerHTML = '<tr><th>Sent</th><th>Type</th><th>Where</th><th class="n">Events</th></tr>' +
     [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>

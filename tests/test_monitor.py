@@ -194,5 +194,41 @@ class TestUpgrades(unittest.TestCase):
         self.assertIn("Zaporizhzhia", txt)
 
 
+class TestFeeds(unittest.TestCase):
+    XML = """<rss><channel>
+<item><title>Внаслідок атаки на Київ пошкоджено житловий будинок</title>
+<link>https://suspilne.media/kyiv/1465600-vnaslidok-ataki/</link><pubDate>Tue, 15 Dec 2026 02:47:28 +0200</pubDate>
+<description><![CDATA[<p>Є постраждалі.</p>]]></description></item>
+<item><title>Трубін та Судаков вирвали перемогу</title>
+<link>https://suspilne.media/sport/1465484-trubin/</link><pubDate>Tue, 15 Dec 2026 00:14:43 +0200</pubDate></item>
+</channel></rss>"""
+
+    def test_parse_and_merge(self):
+        feed = {"name": "suspilne.media", "path_places": {"kyiv": "kyiv"}}
+        items = m.parse_feed(self.XML, feed)
+        self.assertEqual([i["id"] for i in items], [1465484, 1465600])
+        it = items[1]
+        self.assertEqual(it["t"], "2026-12-15T00:47:28Z")
+        self.assertEqual(it["default_place"], "kyiv")
+        self.assertEqual(m.classify(it["text"], "web"), "impact")
+        # a Telegram report 2 h earlier at the same place absorbs the website article
+        events = []
+        m.add_to_events(events, m.report_from_post(post("VA_Kyiv", 1, "2026-12-14T22:50:00+00:00", "Вибухи в Києві"),
+                                                   {"role": "official", "default_place": "kyiv"}, "impact"), 5, 45)
+        rep = m.report_from_post(it, {"role": "web", "default_place": "kyiv"}, "impact")
+        m.add_to_events(events, rep, 5, 45)
+        self.assertEqual(len(events), 1)
+        self.assertIn("| Web |", m.lead_line(events[0], events[0]["reports"][1]))
+
+    def test_web_only_events_do_not_alert(self):
+        events = []
+        for i, t in enumerate(["2026-12-15T00:00:00+00:00", "2026-12-15T04:00:00+00:00"]):
+            rep = m.report_from_post({"ch": "suspilne.media", "id": i, "t": t, "text": "Вибух у Києві"},
+                                     {"role": "web", "default_place": "kyiv"}, "impact")
+            m.add_to_events(events, rep, 5, 45)
+        self.assertEqual(len(events), 2)
+        self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 15, 4, 5, tzinfo=timezone.utc)), [])
+
+
 if __name__ == "__main__":
     unittest.main()

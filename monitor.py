@@ -226,13 +226,14 @@ def report_from_post(post, ch_cfg, kind):
         places = [p] if p else []
     return {
         "ch": post["ch"], "id": post["id"], "t": post["t"], "kind": kind, "role": ch_cfg.get("role"),
-        "url": f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"),
+        "url": post.get("url") or f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"),
         "text": text[:400], "places": places[:3],
         "targets": tags(text, TARGETS), "weapons": tags(text, WEAPONS),
     }
 
 
 FAST_ROLES = {"local"}
+WEB_MERGE_MIN = 180  # website articles trail Telegram by up to a few hours
 
 
 def add_to_events(events, rep, merge_min, merge_news_min=45):
@@ -250,6 +251,8 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                 continue
             roles = {r.get("role") for r in ev["reports"]} | {rep.get("role")}
             window = merge_min if roles <= FAST_ROLES else merge_news_min
+            if rep.get("role") == "web":
+                window = WEB_MERGE_MIN
             if abs((parse_t(ev["last_t"]) - t).total_seconds()) <= window * 60 and \
                     rep["ch"] not in {r["ch"] for r in ev["reports"]}:
                 hit = ev
@@ -278,6 +281,8 @@ def detect(events, state, cfg, now):
     max_age = timedelta(minutes=s.get("alert_max_age_minutes", 90))
     alerts = []
     by_region = {}
+    # website-only events add detail and coverage on the dashboard but don't trigger alerts
+    events = [e for e in events if any(r.get("role") != "web" for r in e["reports"])]
     for ev in events:
         by_region.setdefault((ev["country"], ev["region"]), []).append(ev)
     series_state = state.setdefault("series", {})
@@ -401,7 +406,8 @@ def lead_line(ev, rep):
     mark = "✓" if ev.get("confirm", {}).get("official") else "•"
     if rep.get("media") == "video":
         mark += "🎥"
-    return f"{mark} <a href=\"{rep['url']}\">{rep['ch']}/{rep['id']}</a> | Telegram | {t:%Y-%m-%d %H:%MZ} | {esc(loc)} | {snippet}"
+    platform = "Web" if rep.get("role") == "web" else "Telegram"
+    return f"{mark} <a href=\"{rep['url']}\">{rep['ch']}/{rep['id']}</a> | {platform} | {t:%Y-%m-%d %H:%MZ} | {esc(loc)} | {snippet}"
 
 
 def render_alert(a, cfg, dash_url):
@@ -616,6 +622,41 @@ def digest_due(state, cfg, now):
     return (local.hour, local.minute) >= (hh, mm) and state.get("digest_last") != today and local.hour < hh + 6
 
 
+
+# ---------------------------------------------------------------- news-site RSS feeds
+from email.utils import parsedate_to_datetime
+
+ITEM_RX = re.compile(r"<item[ >].*?</item>", re.S)
+
+
+def _tag(item, tag):
+    m = re.search(rf"<{tag}[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{tag}>", item, re.S)
+    return html.unescape(TAG_RX.sub(" ", m.group(1))).strip() if m else ""
+
+
+def parse_feed(xml, feed):
+    out = []
+    for it in ITEM_RX.findall(xml):
+        link = _tag(it, "link")
+        m = re.search(r"/(\d{5,})-", link)
+        if not link or not m:
+            continue
+        try:
+            t = parsedate_to_datetime(_tag(it, "pubDate")).astimezone(timezone.utc)
+        except (TypeError, ValueError):
+            continue
+        slug = urllib.parse.urlparse(link).path.strip("/").split("/")[0]
+        text = (_tag(it, "title") + ". " + _tag(it, "description")).strip()
+        out.append({"ch": feed["name"], "id": int(m.group(1)), "t": iso(t), "text": re.sub(r"\s+", " ", text),
+                    "url": link, "default_place": feed.get("path_places", {}).get(slug)})
+    return sorted(out, key=lambda p: p["id"])
+
+
+def fetch_feed(feed, last_id):
+    items = parse_feed(http_get(feed["url"], timeout=30), feed)
+    return [p for p in items if not last_id or p["id"] > last_id] if last_id else items[-40:]
+
+
 # ---------------------------------------------------------------- main
 def main():
     with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
@@ -667,6 +708,24 @@ def main():
             fetch_tallies(tallies)
         except Exception as e:
             errors.append(f"tally search: {e}")
+
+    feed_ids = state.setdefault("last_feed_ids", {})
+    for feed in cfg.get("feeds", []):
+        try:
+            items = fetch_feed(feed, feed_ids.get(feed["name"]))
+        except Exception as e:  # sites sometimes block cloud IPs; try again next run
+            errors.append(f"{feed['name']}: {e}")
+            continue
+        for p in items:
+            ch_cfg = {"role": feed.get("role", "web"), "default_place": p["default_place"]}
+            kind = classify(p["text"], "web")
+            if kind != "impact":
+                continue
+            rep_ = report_from_post(p, ch_cfg, kind)
+            if rep_["places"]:
+                add_to_events(events, rep_, cfg["series"]["merge_minutes"], cfg["series"].get("merge_minutes_news", 45))
+        if items:
+            feed_ids[feed["name"]] = max(p["id"] for p in items)
 
     events = [e for e in events if now - parse_t(e["last_t"]) <= keep]
     events.sort(key=lambda e: e["first_t"])
