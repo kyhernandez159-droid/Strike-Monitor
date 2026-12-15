@@ -22,7 +22,7 @@
 "mod_russia":69923,
 "opershtab23":17346,
 "gusev_36":8199,
-"exilenova_plus":36051,
+"exilenova_plus":36052,
 "bazabazon":51727,
 "shot_shot":103187,
 "suspilne_kharkiv":108575,
@@ -35,7 +35,7 @@
 "odesa_infoo":75870,
 "vitaliy_klitschko":8429,
 "suspilnesumy":49884,
-"suspilnemykolaiv":80991,
+"suspilnemykolaiv":80992,
 "suspilnepoltava":56725,
 "poltavskaODA":79004,
 "suspilnecherkasy":77863,
@@ -243,9 +243,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T17:00:26Z",
-"errors":[],
-"firms_last":"2026-12-15T16:00:27Z",
+"last_run":"2026-12-15T17:05:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-15T17:05:15Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
