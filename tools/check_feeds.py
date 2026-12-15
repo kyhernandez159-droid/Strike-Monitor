@@ -13,6 +13,11 @@ for url in sys.argv[1:]:
             body = r.read(3_000_000).decode("utf-8", "replace")
             ctype = r.headers.get("Content-Type", "")
             final = r.geturl()
+        if "json" in ctype or body.lstrip()[:1] in "[{":
+            print(f"JSON {url} type={ctype[:40]} bytes={len(body)}")
+            print("    head:", body[:1500].replace("\n", " "))
+            print("    tail:", body[-400:].replace("\n", " "))
+            continue
         items = len(re.findall(r"<item[ >]", body)) or len(re.findall(r"<entry[ >]", body))
         dates = re.findall(r"<pubDate>([^<]+)</pubDate>|<updated>([^<]+)</updated>", body)
         newest = next((a or b for a, b in dates), "")
