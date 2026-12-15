@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T14:13:24Z",
+"updated":"2026-12-15T14:16:42Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -6629,7 +6629,8 @@
 "text":"У Полтаві чули звук вибуху, повідомляють кореспонденти Суспільного",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnepoltava/56707"
 },
 {
 "ch":"poltavskaoda",
@@ -6639,7 +6640,8 @@
 "text":"❗️У Полтаві чутно звуки вибухів. Інформація уточнюється. \n\nЗагроза триває!",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/poltavskaoda/78956"
 }
 ],
 "district":null,
@@ -7259,7 +7261,7 @@
 {
 "id":"suspilnepoltava/56710/poltava",
 "first_t":"2026-12-15T14:07:26+00:00",
-"last_t":"2026-12-15T14:07:46+00:00",
+"last_t":"2026-12-15T14:14:43Z",
 "place_key":"poltava",
 "city":"Poltava",
 "region":"Poltava",
@@ -7279,7 +7281,8 @@
 "text":"У Полтаві зафіксоване падіння російського БпЛА на відкритій місцевості. За попередніми даними, пошкоджене авто. Одна людина отримала травми. Їй надають усю необхідну медичну допомогу, повідомив начальник Полтавської ОВА Віталій Дяківнич.",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/NOFmIKOP2fyEv9RRtBhg0nKBjGQmItrmeuhopABrIQX__rD0EUOXmmfm4RLsMjUtIjmDpqze1Z2JqE9bELQGAS1VMDwPljQ4keI0Z3wew_5JlkDzJWxJPgVjrqVakRdCebp0LzlPqYCCno-bCofMnaLAAJirWftiibaElc0PB2Va_J1Wa3ZSQY6X0YwNGgM2hMisCdRHmk2J3mNKhN2b8lvpqO5hDslegu03d_5iLGWgcNbD9hJb-gPQkTc7pQS6cfWcgvxltOjMmWLimXb4AtkKEzwAX6FsqHspd4j9kg4AygXOn4nH5a3-DiIDwYtjKpf3NVPhmeRPwk8Op2raNg.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnepoltava/56710"
 },
 {
 "ch":"poltavskaoda",
@@ -7289,6 +7292,17 @@
 "text":"❗У Полтаві зафіксовано падіння ворожого БпЛА на відкритій місцевості. За попередніми даними, пошкоджено авто. Одна людина отримала травми. Їй надають усю необхідну медичну допомогу. Інформація уточнюється.",
 "role":"official",
 "media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/poltavskaoda/78967"
+},
+{
+"ch":"suspilne.media",
+"id":1465811,
+"t":"2026-12-15T14:14:43Z",
+"url":"https://suspilne.media/poltava/1465811-u-poltavi-vpav-rosijskij-bpla-e-travmovanij/",
+"text":"У Полтаві впав російський БпЛА: є травмований. 15 грудня у Полтаві російський безпілотник упав на відкритій місцевості. Унаслідок падіння пошкоджений автомобіль, одна людина отримала травми. Що відомо про наслідки",
+"role":"web",
+"media":null,
 "thumb":null
 }
 ],
@@ -7297,13 +7311,13 @@
 "official":[
 "poltavskaoda"
 ],
-"sources":2
+"sources":3
 }
 },
 {
 "id":"eyes_everywhere_ua/204899/zaporizhzhia",
 "first_t":"2026-12-15T14:10:01+00:00",
-"last_t":"2026-12-15T14:10:40+00:00",
+"last_t":"2026-12-15T14:14:29+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -7344,11 +7358,21 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/JDTsddDt_W9-B3Urt0AAbkSJVg_EyPv3Ql7NCjmMwbOKiPs6zHZgMyn-wgS2XI23KVCL3awA1pIZ-IoCULKZ6K1UcBqp6fW1nkCkhYGTGDblYIsRO5IM6KzLTYEFPh5jX1WIVItS2xAgbI7jOG793vVKKowZ7UkrbF8dGKuuKNAPdROJH_VddpeNMaI4C4oznEhAJRjnEm7pKmXkFJqafsz3NFqluA8ZiqcEPw-J94WCGR8opZyMIckXw4nqL9Waxgc0WFLaK2IEUUNmvoTML3gPuRLTUWh02QLnAbcpX1cmAQxKiK4l3hZgQyW5NkIhAORZtKwo6oE0oHT1MGlK4Q.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66192,
+"t":"2026-12-15T14:14:29+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66192",
+"text":"Щонайменше чотири людини дістали поранень внаслідок атаки РФ по Запоріжжю, повідомив співголова Ради оборони області Іван Федоров.\n\nПошкоджена багатоповерхівка.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/pJ6iBJoEy-t46e7MGq1lCB-JWIcl8CojNRVktz7cj759rE1gidUmI9yA3gxypMGtbsyvYA6Z13qoda_DkDo9IB9islAziRA3hLqS0cMw_jQUnyhkWLzDXOhne602OMMD9CW0rTBm6q80xpWEZMnZka0cO1WPGGWFyiUvvUfoA1PztXG2aMJ9WUSNSdOhsgcEyR3IUIt1HUMbSp6VPljXybCN4g9SYQXrFLMnBf9kiJ-6aJnOK0oun_Y3gYkTBr7DCYE4-ZsTwZkAsEzUui2lnyDylCMktKfoqHJYsEMqwVYEmPweIC-k2WVDz1_0r6cAeVLoG2MfR6fSnUIG5Smlpw.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 }
 ]
