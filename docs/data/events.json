@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:25:23Z",
+"updated":"2026-12-15T20:30:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11511,7 +11511,7 @@
 {
 "id":"suspilnednipro/75590/dnipro",
 "first_t":"2026-12-15T19:54:16+00:00",
-"last_t":"2026-12-15T20:15:45+00:00",
+"last_t":"2026-12-15T20:29:13+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -11577,11 +11577,24 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/V9Urue5XSHgypQt-L9tb7vnzkpbYdacYFaYzRTx1FpczNfFMLmZC01JjqZ4HErM7l0w9Q61v-01PxLQxjgMEv__u7VGY2QC2zZ6xM7a3IGYL2xdY_bsLK8CpshT35V5bbKHJlz0CAo0iq3u3sDMJKjJ9mplCSz6eyZF3wLVCbio8O5qehVxECi9p6LH7qcaltPsKrmekzNWDQh764EB9Af9IYR7X45R7yWdXjNjDWc4XcWuSGzTSEC_UfuIi8cWdN9BP0F4kLsr3BumxAUFscHn5XoeNRRgff5KEy0WAJeCKiR6MNiBHEUAvxp7WP-vpNJhXM1qtug2FDp44DidW5g",
 "archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163143"
+},
+{
+"ch":"dnipropetrovskaODA",
+"id":34030,
+"t":"2026-12-15T20:29:13+00:00",
+"url":"https://t.me/dnipropetrovskaODA/34030",
+"text":"❗️Загинула  37-річна жінка внаслідок ворожої атаки по Дніпру. Загорівся автомобіль. \n\nТакож вибило вікна у навчальному закладі та в гуртожитку. Пошкоджено трамвай.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":5
+"sources":6,
+"official":[
+"dnipropetrovskaODA"
+]
 }
 },
 {
@@ -11616,7 +11629,8 @@
 "text":"💥Вибухи у Павлограді",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119899"
 }
 ],
 "district":null,
@@ -11760,7 +11774,8 @@
 "text":"🇺🇦 Головні новини 15 грудня 2026 року — в дайджесті Суспільне Миколаїв\n\nУкраїна та світ\n\n🔹Україна очікує на другий етап обміну полоненими вже завтра, 16 грудня — Зеленський\n \n🔹Словаччина й Угорщина продовжують блокувати відкриття кластерів про вступ України до ЄС\n\n🔹Українська стрічка «Мрія Кіри» ввійшла до програми американського кінофестивалю Slamdance\n\nМиколаївщина\n\n🔹«Повноправна членкиня колект",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnemykolaiv/81008"
 }
 ],
 "district":null,
@@ -11791,7 +11806,8 @@
 "text":"Пять человек, в том числе ребенок, пострадали в результате российских ударов по Харькову и области, — прокуратура\n\nВблизи села Зарожное Чугуевского района FPV-дрон попал в гражданский автомобиль. В результате атаки был ранен 38-летний экспедитор, а 64-летний водитель получил острую реакцию на стресс, сообщила областная прокуратура.\n\nВ поселке Кутузовка Ольховской территориальной общины Харьковског",
 "role":"russia",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/KYHa1oP8l1Vm2nIskrv9kvBkKrPS36_sSpVM5p62NPj3EFVjN7h-P6eUQJsz8UGOycvxgbBAEmhCK4jCmL_sbKI2Qs10Yzta7RmxtYMMDvp3kdsi3QaqLwIos8Q_Mv8wWgqbBd-9gqNPBAC9zI-kAHG4eyh1CSKd8GmfRWB7fFCBRNAJGfyrawHmTrj72dSn-I0HJ-AV_YWgWWRnbL_Zli-efZA5NfjolnQir61ec8wKSZWEbYi3pqwqS26gFfOA1P6nZ20WOMfSul8mkEoWPWqCrkHSP6oRFmSawfPlSNpB-3D0VUcXeUOlIErv9Rj5dRBaD6QbrL4KL0mcu7JKXA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/KYHa1oP8l1Vm2nIskrv9kvBkKrPS36_sSpVM5p62NPj3EFVjN7h-P6eUQJsz8UGOycvxgbBAEmhCK4jCmL_sbKI2Qs10Yzta7RmxtYMMDvp3kdsi3QaqLwIos8Q_Mv8wWgqbBd-9gqNPBAC9zI-kAHG4eyh1CSKd8GmfRWB7fFCBRNAJGfyrawHmTrj72dSn-I0HJ-AV_YWgWWRnbL_Zli-efZA5NfjolnQir61ec8wKSZWEbYi3pqwqS26gFfOA1P6nZ20WOMfSul8mkEoWPWqCrkHSP6oRFmSawfPlSNpB-3D0VUcXeUOlIErv9Rj5dRBaD6QbrL4KL0mcu7JKXA.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/astrapress/133998"
 },
 {
 "ch":"suspilne_kharkiv",
@@ -11801,7 +11817,8 @@
 "text":"Двоє людей поранені, ще троє — зазнали гострої реакції на стрес через удари через російські удари дронами 15 грудня по Харківщині, повідомили в облпрокуратурі.\n\nЗа даними слідства, близько 12:05 поблизу села Зарожного Чугуївського району FPV-дрон влучив у цивільний автомобіль, який перевозив товар. 64-річний водій зазнав гострої реакції на стрес, 38-річного експедитора поранено.\n\nБлизько 14:45 у с",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108584"
 },
 {
 "ch":"suspilne.media",
@@ -11811,7 +11828,8 @@
 "text":"П'ятеро людей звернулися по допомогу медиків через російські удари по Харківщині 15 грудня. Росія атакувала дронами 15 грудня Харків, Зарожне Чугуївського району та Кутузівку Вільхівської громади. Поранені двоє людей, ще в трьох — гостра реакція на стрес. Про це повідомили в облпрокуратурі. За даними слідства, близько 12",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/20261215203232/https://suspilne.media/kharkiv/1465969-patero-ludej-zvernulisa-po-dopomogu-medikiv-cerez-rosijski-udari-po-harkivsini-15-grudna/"
 }
 ],
 "district":null,
@@ -11864,7 +11882,8 @@
 "text":"Попередньо, в Оболонському районі Києва четверо загиблих та троє постраждалих, повідомив міський голова Кличко.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81093"
 },
 {
 "ch":"astrapress",
@@ -11934,6 +11953,62 @@
 }
 ],
 "district":"Voznesenivskyi",
+"confirm":{}
+},
+{
+"id":"dnepr_operativ/119900/dnipro",
+"first_t":"2026-12-15T20:26:36+00:00",
+"last_t":"2026-12-15T20:26:36+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":119900,
+"t":"2026-12-15T20:26:36+00:00",
+"url":"https://t.me/dnepr_operativ/119900",
+"text":"⚠️ У Дніпрі уламок балістичної ракети впав на проїзну частину. Горить автівка. Попередньо, є загиблі.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Jx3_AlIRF0wvVlFR47bkAmjNbtI-X5Txk_ffqTlv6cX_2y8W6Ne0BzgxOh0lwuRTMmI-N-SqssqP_Dx-3juHhjqixLpTuJyFuHfywQulWPbj_qj_OdfCUyXhSMYjFcT05m2Cj7pYk1OdwPMqzrPyrPrBhtMV4pBzzqfLLC1UBZxZIED5H9pQOoZe0qwlSwlznYjAhiVH0iWSxy_eZSgHcd6Wqs075B55AYT60b2HSrUc61voWIgmOdU6nLpHjtUq3-2WVNLonVXDBgTBVRbgsj_YguTcKBoPXb8JA7g_TCG2D8N_qMqqEJUyW0OzTChsmkCUQ_q0j4yUO3b3jjJB1A"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"dnepr_operativ/119901/dnipro",
+"first_t":"2026-12-15T20:30:24+00:00",
+"last_t":"2026-12-15T20:30:24+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":119901,
+"t":"2026-12-15T20:30:24+00:00",
+"url":"https://t.me/dnepr_operativ/119901",
+"text":"❗️Загинула  37-річна жінка внаслідок ворожої атаки по Дніпру. Загорівся автомобіль. - ДніпроОВА \n\nТакож вибило вікна у навчальному закладі та в гуртожитку. Пошкоджено трамвай.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
