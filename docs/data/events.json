@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T07:25:14Z",
+"updated":"2026-12-15T07:30:30Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -4814,7 +4814,8 @@
 "text":"Зайнялася будівля виробничого приміщення: війська РФ двома БпЛА атакували підприємство у Коропі. Вночі 15 грудня у селищі Короп на Чернігівщині зафіксували влучання двох російських БпЛА на території одного з місцевих підприємств. Унаслідок атаки зайнялася будівля виробничого приміщення",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/chernihiv/1465520-zajnalasa-budivla-virobnicogo-primisenna-vijska-rf-dvoma-bpla-atakuvali-pidpriemstvo-u-koropi/"
 },
 {
 "ch":"dsns_telegram",
@@ -4824,7 +4825,8 @@
 "text":"#Чернігівщина: вночі російські війська завдали удару по Новгород-Сіверському району - виникла пожежа у складській будівлі на території одного з підприємств\n\nПідрозділи ДСНС оперативно ліквідували загоряння.\n\nІнформація про постраждалих не надходила.\n\n🆘 Сайт •Fb •X •IG •YT •TT",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/jKW7UE_NDrcH7lb15osFZzQwP5zVtNCm260wpOZUiPD90fSTS0VB79bgYzDsMY2UKCHh2X4zit71688OYhcVzvqqR2AguRMT8Vly9jcn4K4QdI97FLxSKs86UY6sVSl0OgeihM3ygT4aDYPbcU2mdPaduUo_BFt3CYuku3zq5AOyCrqJxy-H01b4YvkdlReXsWS7Ug8O-x6f4YHQJ1idcWuo0MYsXa07SWZsPjg4FlWsuPgEupLV-e-xG5uXImVSEeat6_c-2zkzw1sb5ryZgDFYx1_MdlHI6WuEqNSIwBPWL9giQ0wps0LblUAZ8ehiPRyGot9aexQw9nvqfC8l8g.jpg"
+"thumb":"https://cdn4.telesco.pe/file/jKW7UE_NDrcH7lb15osFZzQwP5zVtNCm260wpOZUiPD90fSTS0VB79bgYzDsMY2UKCHh2X4zit71688OYhcVzvqqR2AguRMT8Vly9jcn4K4QdI97FLxSKs86UY6sVSl0OgeihM3ygT4aDYPbcU2mdPaduUo_BFt3CYuku3zq5AOyCrqJxy-H01b4YvkdlReXsWS7Ug8O-x6f4YHQJ1idcWuo0MYsXa07SWZsPjg4FlWsuPgEupLV-e-xG5uXImVSEeat6_c-2zkzw1sb5ryZgDFYx1_MdlHI6WuEqNSIwBPWL9giQ0wps0LblUAZ8ehiPRyGot9aexQw9nvqfC8l8g.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83215"
 }
 ],
 "district":null,
@@ -5324,6 +5326,43 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"chernigivskaODA/33305/chernihiv",
+"first_t":"2026-12-15T07:28:45+00:00",
+"last_t":"2026-12-15T07:28:45+00:00",
+"place_key":"chernihiv",
+"city":"Chernihiv",
+"region":"Chernihiv",
+"country":"UA",
+"lat":51.498,
+"lon":31.289,
+"targets":[
+"residential",
+"industry"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"chernigivskaODA",
+"id":33305,
+"t":"2026-12-15T07:28:45+00:00",
+"url":"https://t.me/chernigivskaODA/33305",
+"text":"Учора вдень росіяни «молніями» атакували одне із сіл у Новгород-Сіверській громаді. Пошкоджений приватний будинок. В іншому обійсті зайнялась господарська споруда – пожежу ліквідували.\n\nУ самому Новгороді-Сіверському – щонайменше три вибухи внаслідок дронової атаки. Під ударом – житло. Загорівся будинок і господарські споруди, пошкоджені вікна і фасади сусідніх осель. Постраждала жінка – у неї гос",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/PH2UTeK-PzK4nwYOkg0tNIInjcL3GOhWIxpzYyPIqS4oUFg0-_OjIEefIKDOtIlzz2k3PycVv3ZYyaWixJ_s_0FQhfjNWfuyX0gX2WJ9JkhVKWYwfAAHKGhjDhkF4iWpDEeqWgpHT0SZpPgw06IhleXyl2tV6fNa7wU54AWQnV-rivhyOwiJR9IkdzshUjfe7v-L5k1ComDsNUUVB0iauzY4S-ak-aMF19EY5XUkRqIZBiZZw3oRpo0CAYqpoOyGZTmTiiO_gxh6M4N7nEGpGFhGu9kb-b-XTXwbcJkwYzQqo8uuiAQj1RAMktBAbAXe6tHOkm-cNgx3dFmccnP8Jw.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/chernigivskaODA/33305"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"chernigivskaODA"
+]
+}
 }
 ]
 }
