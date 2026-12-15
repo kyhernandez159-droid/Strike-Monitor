@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T08:15:18Z",
+"updated":"2026-12-15T08:20:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -5506,6 +5506,35 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81044"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"astrapress/133957/st_petersburg",
+"first_t":"2026-12-15T08:16:46+00:00",
+"last_t":"2026-12-15T08:16:46+00:00",
+"place_key":"st_petersburg",
+"city":"St Petersburg",
+"region":"Leningrad",
+"country":"RU",
+"lat":59.939,
+"lon":30.316,
+"targets":[
+"civilian"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":133957,
+"t":"2026-12-15T08:16:46+00:00",
+"url":"https://t.me/astrapress/133957",
+"text":"В Петербурге эвакуировали более 600 учеников из школы из-за пожара\n\nКак пишет «Фонтанка», эвакуированы 627 учеников и около 60 сотрудников школы №149. Детей распределили по соседним учебным заведениям. \n\nВ администрации Калининского района сообщили, что возгорание произошло в актовом зале.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/mOgwaVI2Oma0j2AgbaM51Qoz9ZbWwAxdkRmcEk4Io8Es4PgQC0oKIB2HC3n0Q3-it-PwQqIq1pPCFtjA-igp2qZaon0d7hZ1kJOZeBq5sqBxtDpWjXWqOIf9v4yDafAJEa8VJH6zIvTIAzYrtN3FQMLgRjWZuMwptSLKkBTC0odeb9WETzzeP8P3Kf10TEKXLzzuYsnWReUuh1VuD-EiZeH27ROs_0iwz9W7WnaF4a13T7tChRuASl7zGjYYV_TikfW9m8cIf5AD6EgoEEHooJGVm5OffVxrtJLuvd211z2pHY-hcv8uyIQJEL4moLZxCKY6npHOtSAyDQTSweXQwg.jpg"
 }
 ],
 "district":null,
