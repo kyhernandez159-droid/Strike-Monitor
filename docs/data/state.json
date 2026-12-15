@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204431,
-"operatyvnohlep":239195,
-"info_zp":178735,
+"eyes_everywhere_ua":204438,
+"operatyvnohlep":239200,
+"info_zp":178736,
 "suspilnezaporizhzhya":66160,
 "yuzhny_front_ZOV":29055,
 "kpszsu":105077,
@@ -19,7 +19,7 @@
 "Ukrenergo":5741,
 "truexanewsua":150544,
 "monitorwarr":44243,
-"mod_russia":69893,
+"mod_russia":69894,
 "opershtab23":17345,
 "gusev_36":8197,
 "exilenova_plus":36038,
@@ -125,10 +125,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T04:50:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-15T04:55:14Z",
+"errors":[],
 "firms_last":"2026-12-15T04:25:17Z",
 "archive_queue":[],
 "archived":{
