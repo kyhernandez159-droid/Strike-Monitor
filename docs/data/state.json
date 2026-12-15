@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204632,
-"operatyvnohlep":239358,
+"eyes_everywhere_ua":204641,
+"operatyvnohlep":239364,
 "info_zp":178771,
-"suspilnezaporizhzhya":66179,
+"suspilnezaporizhzhya":66180,
 "yuzhny_front_ZOV":29060,
-"kpszsu":105186,
+"kpszsu":105187,
 "suspilnenews":81047,
 "astrapress":133966,
 "zoda_gov_ua":69997,
@@ -32,7 +32,7 @@
 "dnepr_operativ":119842,
 "vilkul":19081,
 "suspilneodesa":84728,
-"odesa_infoo":75399,
+"odesa_infoo":75404,
 "vitaliy_klitschko":8428,
 "suspilnesumy":49870,
 "suspilnemykolaiv":80960,
@@ -49,7 +49,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T09:59:15Z",
+"last_t":"2026-12-15T10:08:12Z",
 "event_ids":[
 "dsns_telegram/83205/zaporizhzhia",
 "eyes_everywhere_ua/204560/zaporizhzhia",
@@ -58,6 +58,7 @@
 "info_zp/178748/zaporizhzhia",
 "suspilnezaporizhzhya/66174/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66175/zaporizhzhia",
+"suspilnezaporizhzhya/66180/zaporizhzhia",
 "zoda_gov_ua/69997/region:Zaporizhzhia"
 ],
 "alerted_at":"2026-12-15T06:50:16Z",
@@ -155,7 +156,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T10:05:16Z",
+"last_run":"2026-12-15T10:10:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
