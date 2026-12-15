@@ -221,8 +221,8 @@ async function load() {
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
-const rowCells = (e, r) => `<td class="thumb">${thumbCell(r)}</td><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
-      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td>`;
+const rowCells = (e, r) => `<td>${fmt(r.t)}</td><td>${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td class="thumb">${thumbCell(r)}</td><td>${esc(r.text.slice(0, 160))}</td>`;
 let showOlder = false;
 function thumbCell(r) {
   const kind = r.media === 'video' ? 'video' : r.media === 'photo' ? 'photo' : null;
@@ -315,7 +315,7 @@ function render() {
   const recent = allRows.filter(x => Date.parse(x.r.t) >= oldCut), older = allRows.filter(x => Date.parse(x.r.t) < oldCut);
   const olderBar = older.length ? `<tr class="older-bar"><td colspan="7"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
   const olderRows = showOlder ? older.map(x => row(x.e, x.r)).join('') : '';
-  $('#feed').innerHTML = '<tr><th>Media</th><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
+  $('#feed').innerHTML = '<tr><th>Your time</th><th>Kyiv time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Media</th><th>Text</th></tr>' +
     (newestFirst ? recent.map(x => row(x.e, x.r)).join('') + olderBar + olderRows
                  : olderBar + olderRows + recent.map(x => row(x.e, x.r)).join(''))
     + (recent.length || older.length ? '' : '<tr><td colspan="7" class="muted">No reports in this range</td></tr>');
