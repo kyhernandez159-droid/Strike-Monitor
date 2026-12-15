@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T06:30:22Z",
+"updated":"2026-12-15T06:35:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -4644,7 +4644,7 @@
 {
 "id":"dsns_telegram/83205/zaporizhzhia",
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T05:57:24+00:00",
+"last_t":"2026-12-15T06:34:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -4654,7 +4654,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"dsns_telegram",
@@ -4675,6 +4677,16 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/BJTSXOefhMcW8j0LJqNwr-57--tNZApElDxyrztkJrxFa9we23b6XnTnmtpfTHVAo-2_UM8wLU6qgmjCzSAuJR1t5l5j3wKqDsjV-5OFMIzCd417II_jPXVhoUu6NQixv--FYonSWhUwO2H1_wgqpnv5C5JWc8Cum8geoir1hRNEO-OuwhcH8dRTNUS1DNG4p4t-atXzFzAB8WzAfEqzKU9k3i6O0gNn443e37C0vYz7z-0DoJe29t7anjT_h0TILT3mVDXZ6p2cMs_zRoG_zEkQ5Of4RP_YDVh_1SojUB5EVlH62lUR7kLHtK6YA5opSNwgEUkzGg0Rd2nJ8KEWww.jpg"
+},
+{
+"ch":"info_zp",
+"id":178744,
+"t":"2026-12-15T06:34:01+00:00",
+"url":"https://t.me/info_zp/178744",
+"text":"😨 Наслідки ударів КАБ по Космічному району Запоріжжя, - 5 Редакція\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ledd_eInVnJ_J_9qHYO3nJKqf1bnLq0zbO2uP4u-Yw8jHUKebRbzFTTpa07dpZ_SJvIWsj-u1WTYicF0Ox_ZD3pb8ShbhdZVI7j2YyILG34dXb7PwoLbkAzy9gI_qia8FC8LnmARZNJ7cP0pXXlp_i_PlO5dT4sf1kHfaVOQzXEsexePNlnt8mhNJJB7o1nErhz48HneHMMpfsboBuSknOcIq_dqrpL1OQMXsdZZ4jek5a3DHuy6CCZPw_FSTF4ERDYUaQlSjusxXEVC-NfGMtv7tZ_melGpn16t1Z5Ma-p3O7pLgCSpHjf7c3Y3BrOhY3ns5T6-P02j5ajEETc5KA"
 }
 ],
 "district":"Shevchenkivskyi",
@@ -4682,7 +4694,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 }
 },
 {
