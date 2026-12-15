@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T09:20:18Z",
+"updated":"2026-12-15T09:25:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5227,6 +5227,32 @@
 ],
 "url":"https://t.me/kpszsu/105171",
 "text":"🛵 Сумщина: ударний БпЛА курсом на Путивль"
+},
+{
+"t":"2026-12-15T09:19:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239341",
+"text":"Невстановлений БпЛА над Кушугумом кружляє"
+},
+{
+"t":"2026-12-15T09:21:24+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105172",
+"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Славутич"
 }
 ]
 }
