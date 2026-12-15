@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T07:15:17Z",
+"updated":"2026-12-15T07:20:16Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3843,6 +3843,58 @@
 "weapons":[],
 "url":"https://t.me/kpszsu/105097",
 "text":"🏍 Реактивний БпЛП над Дніпром. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T07:17:09+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105100",
+"text":"🏍 Вінниччина: реактивні БпЛА курсом на Хмільник, Дашів"
+},
+{
+"t":"2026-12-15T07:18:09+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105101",
+"text":"🏍 Харківщина: реактивні БпЛА курсом на Краснопавлівку"
+},
+{
+"t":"2026-12-15T07:19:09+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105102",
+"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Ріпки"
+},
+{
+"t":"2026-12-15T07:18:43+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108531",
+"text":"Реактивні БпЛА курсом на Краснопавлівку — Повітряні сили"
 }
 ]
 }
