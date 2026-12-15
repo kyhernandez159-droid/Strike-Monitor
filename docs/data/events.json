@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:20:18Z",
+"updated":"2026-12-15T19:25:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11211,6 +11211,60 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"suspilnenews/81091/kyiv",
+"first_t":"2026-12-15T19:23:10+00:00",
+"last_t":"2026-12-15T19:24:10+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81091,
+"t":"2026-12-15T19:23:10+00:00",
+"url":"https://t.me/suspilnenews/81091",
+"text":"Вибухи в Києві, повідомляють наші кореспонденти. У столиці оголошена ракетна загроза.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"monitorwarr",
+"id":44253,
+"t":"2026-12-15T19:23:59+00:00",
+"url":"https://t.me/monitorwarr/44253",
+"text":"По балістичних цілях чисто. Пролунали вибухи в Києві.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8438,
+"t":"2026-12-15T19:24:10+00:00",
+"url":"https://t.me/vitaliy_klitschko/8438",
+"text":"Вибухи в місті. Столиця під атакою балістики.\nПеребувайте в укриттях!",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+],
+"sources":3
+}
 }
 ]
 }
