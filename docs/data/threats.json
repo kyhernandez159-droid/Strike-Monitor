@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T08:55:13Z",
+"updated":"2026-12-15T09:00:27Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5071,6 +5071,45 @@
 ],
 "url":"https://t.me/VA_Kyiv/23417",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-15T08:55:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204597",
+"text":"Пуски КАБ з-під ТОТ Федорівки курс Тернувате"
+},
+{
+"t":"2026-12-15T08:55:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/239330",
+"text":"Знову пуски КАБ вектором на Барвінівку"
+},
+{
+"t":"2026-12-15T08:57:21+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105167",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА  курсом на Кривий Ріг, Авіаторське, Васильківку"
 }
 ]
 }
