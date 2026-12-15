@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:15:21Z",
+"updated":"2026-12-15T20:20:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11511,7 +11511,7 @@
 {
 "id":"suspilnednipro/75590/dnipro",
 "first_t":"2026-12-15T19:54:16+00:00",
-"last_t":"2026-12-15T20:09:57+00:00",
+"last_t":"2026-12-15T20:15:45+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -11519,7 +11519,9 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[],
-"weapons":[],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"suspilnednipro",
@@ -11550,11 +11552,31 @@
 "role":"national",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/aTjJf2By34W8bQH9rvmJfZrj0b4q3xXZ6ygTxI65Laa-j-XnKSP6MzbR9Jf55S5tzeiwUC46inV3WyiRAcxXsNzyQUUIjqoACwSzzmtyPfsgXWxqWefjAL3z5lzL-EUA4pZXxgJ2_FAdd0GWz5mEGBC1F6Ca-fp8XUX31NvFFhDSSx2DJ1pWJmWpB0YBQPvLK2pLj_ix_2Q_eNf7JnvuBUlZtJhAHZBNG-rrw4D8grWpnv6Nbn9aQoWlxSDjxcfgajba_jPZ_GaN_K1eWUpoJwU-CHntLIpsfbyIBr1IkhaA3jdfBJEUU2SWnr9q3tRavCigZPSdsUfFkVuHUiH0TA"
+},
+{
+"ch":"info_zp",
+"id":178933,
+"t":"2026-12-15T20:15:01+00:00",
+"url":"https://t.me/info_zp/178933",
+"text":"😨 Дніпро. Уламок балістичної ракети впав просто на проїжджу частину, де зайнявся легковий автомобіль і загинула людина.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Hq70HbAvs9YgzI2WDGe23ArzJu_NYfVh0rWWC7YbzNfzVIBLdaczRRUbMPpb9PBW9eNdF4FvVGHmLSjjFtUstpJP0CMltBqR8BHG_bBmkjL_ftITB8f7--apwteH8mQRe5Gl159cODQ49Lde5U6eFP-oE5c39IhZsJTYiYjo4e234UREgS6nf8o7MZxFttq9mviu-aisWDRCw05k1TyDrPA3ACS174-9o7uYryNt2f9f7DK2bEleHlx3JVaoS0FD8wyR1akzICU3_PmRZ4OpqP62lbUBZsMB_CV6m_xO_CMykz8DMb6p8HRrdyGnB8yFFd_PHMvQGz52R4kpRgVVFA"
+},
+{
+"ch":"kharkivlife",
+"id":163143,
+"t":"2026-12-15T20:15:45+00:00",
+"url":"https://t.me/kharkivlife/163143",
+"text":"В Дніпрі уламок ракети впав на проїзну частину, ймовірно, є загиблі\n\nПодробиці з місця тут - t.me/Dnipro\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/V9Urue5XSHgypQt-L9tb7vnzkpbYdacYFaYzRTx1FpczNfFMLmZC01JjqZ4HErM7l0w9Q61v-01PxLQxjgMEv__u7VGY2QC2zZ6xM7a3IGYL2xdY_bsLK8CpshT35V5bbKHJlz0CAo0iq3u3sDMJKjJ9mplCSz6eyZF3wLVCbio8O5qehVxECi9p6LH7qcaltPsKrmekzNWDQh764EB9Af9IYR7X45R7yWdXjNjDWc4XcWuSGzTSEC_UfuIi8cWdN9BP0F4kLsr3BumxAUFscHn5XoeNRRgff5KEy0WAJeCKiR6MNiBHEUAvxp7WP-vpNJhXM1qtug2FDp44DidW5g"
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":5
 }
 },
 {
@@ -11794,7 +11816,7 @@
 {
 "id":"VA_Kyiv/23434/kyiv",
 "first_t":"2026-12-15T20:06:11+00:00",
-"last_t":"2026-12-15T20:13:45+00:00",
+"last_t":"2026-12-15T20:18:27+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -11802,7 +11824,9 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[],
-"weapons":[],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"VA_Kyiv",
@@ -11835,6 +11859,26 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":133999,
+"t":"2026-12-15T20:18:27+00:00",
+"url":"https://t.me/astrapress/133999",
+"text":"Четыре человека погибли, трое пострадали от российского удара по Киеву, — мэр\n\n«Предварительно, в Оболонском районе четверо погибших и трое пострадавших», — сообщил мэр Киева Виталий Кличко.\n\nМестные паблики публикуют видео, на котором тело на земле тушат из огнетушителя.\n\nДо сообщения о жертвах Кличко рассказал об ударе баллистикой и возможных перебоях с теплоснабжением «в результате повреждения ",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Nr3_HxlKzJmeQNbHUDzDF7htJMWJb-RJUvlksUFXW1k7V9NBQVJ7m25Cx7XH8AkuJdzuzuIW8_8GmrWde8pS0a5EVY46obhrWUVjO6zMnxQCccRhz-MA5r1Y1szpYgQUqXF1VnhxXI_MqY_yo9lflP0islBhqrNujmUtst4VRHNOa38WB5V2861zi_yjwk3FSLPToYBTfatwweulMSpLdcWGzWtQpNL8P5GaQq-d6fRB-l1wuPZLstuQK2ddKO3DPHKmlXZgmR833DPlksYFX7zSuKLmbzrQGtBJYBWHr3QBHifcbZMuPxg329mpRETXX2IxsJAmxuLiNgWRG2w0GA"
+},
+{
+"ch":"suspilnecherkasy",
+"id":77888,
+"t":"2026-12-15T20:17:33+00:00",
+"url":"https://t.me/suspilnecherkasy/77888",
+"text":"Попередньо, в Оболонському районі Києва четверо загиблих та троє постраждалих, повідомив міський голова Кличко.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -11842,7 +11886,7 @@
 "official":[
 "VA_Kyiv"
 ],
-"sources":3
+"sources":5
 }
 }
 ]
