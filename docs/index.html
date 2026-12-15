@@ -53,7 +53,8 @@ body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none;
 .feed-card .feed { flex: 1 1 0; min-height: 0; max-height: none; overflow: auto; }
 .feed-card table { font-size: 12.5px; }
 .feed-card th { position: sticky; top: 0; background: var(--surface-1); z-index: 1; }
-.feed-opts { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin: -4px 0 8px; }
+.feed-opts label { white-space: nowrap; }
+.feed-opts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--text-secondary); margin: -4px 0 8px; }
 .under-map { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; margin-top: 14px; }
 .under-map .scroll { max-height: 260px; overflow: auto; }
 .half { grid-column: span 6; }
@@ -134,7 +135,8 @@ a { color: #84b9f3; }
   <div class="side">
     <div class="card feed-card"><h2>Impact reports <button class="copy" id="sort-btn" title="Change sort order">Newest first ↓</button> <button class="copy" id="copy-all">Copy as SIERRA leads</button></h2>
       <div class="feed-opts"><label><input type="checkbox" id="vid-only"> 🎥 video only</label>
-        <label><input type="checkbox" id="blur-th"> blur thumbnails (hover to view)</label></div>
+        <label><input type="checkbox" id="blur-th"> blur thumbnails (hover to view)</label>
+        <label><input type="checkbox" id="tr-on"> translate to English</label> <span id="tr-note"></span></div>
       <div class="feed"><table id="feed"></table></div></div>
   </div>
 
@@ -236,8 +238,46 @@ const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA
 
 const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td></tr>
-      <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt">${esc(r.text.slice(0, 320))}</div></div></td>`;
+      <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt" data-k="${esc(r.url)}">${rtHtml(r)}</div></div></td>`;
 let showOlder = false;
+// ---- translation (Impact reports only). Chrome/Edge desktop: built-in on-device Translator API; elsewhere: Google Translate links.
+let trOn = localStorage.getItem('translate') === '1', trMode = null; const TR = {}, trs = {};
+const srcLang = t => /[іїєґІЇЄҐ]/.test(t) ? 'uk' : /[ыэъёЫЭЪЁ]/.test(t) ? 'ru' : /[а-яА-Я]/.test(t) ? 'uk' : null;
+const gtLink = t => `https://translate.google.com/?sl=auto&tl=en&op=translate&text=${encodeURIComponent(t.slice(0, 1500))}`;
+function rtHtml(r) {
+  const t = r.text.slice(0, 320);
+  if (!trOn || !srcLang(t)) return esc(t);
+  if (TR[r.url]) return `${esc(TR[r.url])} <span class="muted" title="${esc(t)}">[EN · hover for original]</span>`;
+  if (trMode === 'api') return `${esc(t)} <span class="muted">[translating…]</span>`;
+  return `${esc(t)} <a class="muted" href="${gtLink(t)}" target="_blank">[translate ↗]</a>`;
+}
+async function setupTranslator() {  // must run inside the click (model download needs a user gesture)
+  if (!('Translator' in self)) { trMode = 'link'; return; }
+  try {
+    for (const sl of ['uk', 'ru']) {
+      const a = await Promise.race([Translator.availability({sourceLanguage: sl, targetLanguage: 'en'}), new Promise(r => setTimeout(() => r('timeout'), 4000))]);
+      if (a === 'timeout') break;
+      if (a === 'unavailable') continue;
+      if (!trs[sl]) trs[sl] = Translator.create({sourceLanguage: sl, targetLanguage: 'en',
+        monitor(m) { m.addEventListener('downloadprogress', e => $('#tr-note').textContent = `downloading ${sl}→en model ${Math.round(e.loaded * 100)}%`); }});
+    }
+    trMode = Object.keys(trs).length ? 'api' : 'link';
+  } catch (e) { trMode = 'link'; }
+}
+const findReport = k => { for (const e of D.events.events) for (const r of e.reports) if (r.url === k) return r; };
+async function translateVisible() {
+  if (!trOn) return;
+  if (trMode !== 'api') { $('#tr-note').textContent = trMode === 'link' ? 'click [translate ↗] on a report' : ''; return; }
+  for (const el of document.querySelectorAll('#feed .rt[data-k]')) {
+    const k = el.dataset.k; if (TR[k]) continue;
+    const r = findReport(k); if (!r) continue;
+    const sl = srcLang(r.text); if (!sl || !trs[sl]) continue;
+    try { TR[k] = await (await trs[sl]).translate(r.text.slice(0, 320)); }
+    catch (e) { trMode = 'link'; }
+    el.innerHTML = rtHtml(r);
+  }
+  $('#tr-note').textContent = trMode === 'api' ? 'translated on your device' : 'click [translate ↗] on a report';
+}
 function thumbCell(r) {
   const kind = r.media === 'video' ? 'video' : r.media === 'photo' ? 'photo' : null;
   if (r.thumb) return `<a href="${r.url}" target="_blank" class="tw${kind === 'video' ? ' vid' : ''}"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(r.thumb)}" alt="${kind || 'preview'}"
@@ -333,6 +373,7 @@ function render() {
     (newestFirst ? recent.map(x => row(x.e, x.r)).join('') + olderBar + olderRows
                  : olderBar + olderRows + recent.map(x => row(x.e, x.r)).join(''))
     + (recent.length || older.length ? '' : '<tr><td colspan="5" class="muted">No reports in this range</td></tr>');
+  translateVisible();
   if ($('#older-btn')) $('#older-btn').onclick = () => { showOlder = !showOlder; render(); };
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
@@ -367,6 +408,14 @@ function drawCharts() {
 
 $('#region-clear').addEventListener('click', () => selectRegion(region));
 $('#vid-only').addEventListener('change', render);
+$('#tr-on').checked = trOn;
+$('#tr-on').addEventListener('change', async e => { trOn = e.target.checked; localStorage.setItem('translate', trOn ? '1' : '0');
+  if (trOn && !trMode) { $('#tr-note').textContent = 'checking for on-device translation…'; await setupTranslator(); } if (!trOn) $('#tr-note').textContent = ''; render(); });
+if (trOn) {  // remembered from last visit: on-device works without a click only once the model is downloaded
+  if ('Translator' in self) Translator.availability({sourceLanguage: 'uk', targetLanguage: 'en'})
+    .then(a => a === 'available' ? setupTranslator().then(render) : (trMode = 'link', render())).catch(() => {});
+  else trMode = 'link';
+}
 $('#blur-th').checked = localStorage.getItem('blurThumbs') === '1'; document.body.classList.toggle('blur', $('#blur-th').checked);
 $('#blur-th').addEventListener('change', e => { document.body.classList.toggle('blur', e.target.checked); localStorage.setItem('blurThumbs', e.target.checked ? '1' : '0'); });
 $('#district').addEventListener('change', e => { district = e.target.value; render(); });
