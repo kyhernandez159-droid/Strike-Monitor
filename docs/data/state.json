@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204555,
-"operatyvnohlep":239298,
+"eyes_everywhere_ua":204558,
+"operatyvnohlep":239300,
 "info_zp":178745,
 "suspilnezaporizhzhya":66169,
 "yuzhny_front_ZOV":29056,
-"kpszsu":105089,
+"kpszsu":105090,
 "suspilnenews":81041,
 "astrapress":133952,
 "zoda_gov_ua":69996,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23415,
 "chernigivskaODA":33303,
 "khersonskaODA":73454,
-"dsns_telegram":83215,
+"dsns_telegram":83218,
 "Ukrenergo":5741,
 "truexanewsua":150547,
 "monitorwarr":44243,
@@ -28,7 +28,7 @@
 "suspilne_kharkiv":108529,
 "kharkivlife":163083,
 "ihor_terekhov":5184,
-"suspilnednipro":75549,
+"suspilnednipro":75550,
 "dnepr_operativ":119831,
 "vilkul":19080,
 "suspilneodesa":84715,
@@ -37,7 +37,7 @@
 "suspilnesumy":49866,
 "suspilnemykolaiv":80954,
 "suspilnepoltava":56686,
-"poltavskaODA":78917,
+"poltavskaODA":78918,
 "suspilnecherkasy":77829,
 "suspilnekherson":85716,
 "suspilnelviv":30655,
@@ -101,15 +101,13 @@
 "updates_sent":[]
 },
 "UA|Sumy":{
-"first_t":"2026-12-14T18:59:36+00:00",
-"last_t":"2026-12-14T22:58:59Z",
+"first_t":"2026-12-15T05:22:52+00:00",
+"last_t":"2026-12-15T06:44:26Z",
 "event_ids":[
-"astrapress/133945/region:Sumy",
-"suspilnenews/81029/region:Sumy",
-"suspilnesumy/49864/sumy",
-"suspilnesumy/49865/sumy"
+"astrapress/133949/region:Sumy",
+"dsns_telegram/83218/region:Sumy"
 ],
-"alerted_at":"2026-12-14T21:55:13Z",
+"alerted_at":"2026-12-15T06:45:17Z",
 "updates_sent":[]
 },
 "UA|Kharkiv":{
@@ -123,7 +121,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T06:40:16Z",
+"last_run":"2026-12-15T06:45:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -180,7 +178,9 @@
 "https://t.me/dnipropetrovskaODA/33998":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/33998",
 "https://t.me/suspilnednipro/75548":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75548",
 "https://t.me/dnepr_operativ/119827":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119827",
-"https://t.me/suspilne_kharkiv/108528":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108528"
+"https://t.me/suspilne_kharkiv/108528":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108528",
+"https://t.me/astrapress/133949":"https://web.archive.org/web/20261215053108/https://t.me/astrapress/133949",
+"https://t.me/dsns_telegram/83218":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83218"
 },
 "wave_last":"2026-12-15T05:05:14Z",
 "last_feed_ids":{

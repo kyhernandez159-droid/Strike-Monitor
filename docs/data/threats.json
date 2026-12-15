@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T06:40:16Z",
+"updated":"2026-12-15T06:45:17Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3679,6 +3679,30 @@
 ],
 "url":"https://t.me/kpszsu/105086",
 "text":"🏍 Вінниччина: реактивний БпЛА повз Липовець курсом на Вінницю"
+},
+{
+"t":"2026-12-15T06:41:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204558",
+"text":"Акустика реактивного Димитрова"
+},
+{
+"t":"2026-12-15T06:39:48+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105090",
+"text":"🏍 Реактивний БпЛА в напрямку Кривого Рогу зі сходу."
 }
 ]
 }

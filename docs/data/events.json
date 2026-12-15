@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T06:40:16Z",
+"updated":"2026-12-15T06:45:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -4474,7 +4474,8 @@
 "text":"В Сумской области Украины из-за атаки ВС РФ погиб мужчина, его дочь в тяжелом состоянии, — ОВА\n\nПо данным главы Сумской областной военной администрации Олега Григорова, от удара российского БПЛА погиб 51-летний мужчина, его 13-летняя дочь находится в тяжелом состоянии.  \n\n«Враг атаковал частный дом в Ричковской общине Сумского района. В результате попадания БПЛА возник пожар. Девочке с тяжелыми ож",
 "role":"russia",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/20261215053108/https://t.me/astrapress/133949"
 }
 ],
 "district":null,
@@ -4979,6 +4980,40 @@
 "district":null,
 "confirm":{
 "sources":2
+}
+},
+{
+"id":"dsns_telegram/83218/region:Sumy",
+"first_t":"2026-12-15T06:44:26+00:00",
+"last_t":"2026-12-15T06:44:26+00:00",
+"place_key":"region:Sumy",
+"city":null,
+"region":"Sumy",
+"country":"UA",
+"lat":50.9,
+"lon":34.0,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":83218,
+"t":"2026-12-15T06:44:26+00:00",
+"url":"https://t.me/dsns_telegram/83218",
+"text":"❗️ На Сумщині внаслідок російського удару по житловому будинку загинув чоловік, його 13-річна донька у тяжкому стані!\n\nВорог атакував приватний будинок у Річківській громаді Сумського району.\n\nСпівробітники ДСНС, попри постійну загрозу повторних ударів, працювали над ліквідацією наслідків. У палаючому будинку було виявлено тіло 51-річного чоловіка. Його 13-річна донька отримала тяжкі опіки. Дитину",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/HWGk-QImU7wOzMyokdcuxmqnTeCFgM5PgzXpHnllwzD09DrrpbPT_Px7dGWheSIgVqL9w0Ex1ZAYirNjMdpco7Rht4cgJBI9qDv6-RrvcFHpxJhSb95TQJDTGYbro4BnnvJmShfTCRRzrn7nyPEoPYLeI1kGkPlbZ0b7shQUmNzfT_t57ZKvnMLKb2Aa7i6-qpEXmBWmBQQf2LiLXIq2qs6nPeqZ4Adpjjv9y5-K0ejKzWkfqc0JZRGSig5aLHQW82vcqQ4VhZYcDiJYuOz0fs1_JbugpXyJ9-mpyaCx538lvw3rgMzNUkkizA0Gh0weIp8tbjzxxOfJwxH4IMpDjQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83218"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
 }
 }
 ]
