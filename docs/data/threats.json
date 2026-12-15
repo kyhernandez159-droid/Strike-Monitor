@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T12:35:15Z",
+"updated":"2026-12-15T12:40:16Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -6772,6 +6772,43 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75547",
 "text":"Реактивний вилетів в море\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T12:36:53+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105240",
+"text":"🏍 Реактивний БпЛА  над Черніговом. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T12:37:57+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Nikopol",
+"lat":47.567,
+"lon":34.395,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105241",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА на Нікополь"
+},
+{
+"t":"2026-12-15T12:35:42+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75549",
+"text":"Реактивный летит в сторону косы от нас"
 }
 ]
 }
