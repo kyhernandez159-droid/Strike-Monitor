@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T21:35:14Z",
+"updated":"2026-12-15T21:40:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12738,6 +12738,37 @@
 "t":"2026-12-15T21:31:25+00:00",
 "url":"https://t.me/suspilne_kharkiv/108597",
 "text":"У Харкові було чутно повторний вибух",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/49893/sumy",
+"first_t":"2026-12-15T21:40:03+00:00",
+"last_t":"2026-12-15T21:40:03+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49893,
+"t":"2026-12-15T21:40:03+00:00",
+"url":"https://t.me/suspilnesumy/49893",
+"text":"Російська «Молнія» влучила в дах багатоквартирного житлового будинку у Ковпаківському районі Сум пізно увечері, повідомили у МВА.\n\nПопередньо пошкоджено скління вікон та балконних рам. \n\nЗа попередньою інформацією, без поранених.",
 "role":"regional",
 "media":null,
 "thumb":null
