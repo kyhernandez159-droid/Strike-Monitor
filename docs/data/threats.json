@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T03:00:30Z",
+"updated":"2026-12-15T03:05:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3297,6 +3297,58 @@
 ],
 "url":"https://t.me/kpszsu/105073",
 "text":"🏍 Волинь: реактивний БпЛА курсом на Ковель"
+},
+{
+"t":"2026-12-15T03:03:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204403",
+"text":"Ще пуск КАБ з під Вербового на Оріхів"
+},
+{
+"t":"2026-12-15T03:04:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204404",
+"text":"Новоіванівка уважно по КАБ"
+},
+{
+"t":"2026-12-15T03:02:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/239174",
+"text":"Новоіванівка/сусіди – увага по КАБ"
+},
+{
+"t":"2026-12-15T03:04:05+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105075",
+"text":"🏍 Реактивний БпЛА курсом на Кривий Ріг з півночі."
 }
 ]
 }
