@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T10:35:15Z",
+"updated":"2026-12-15T10:40:30Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5912,6 +5912,71 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75434",
 "text":"В морі три реактивних✈️"
+},
+{
+"t":"2026-12-15T10:36:31+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105200",
+"text":"🏍 Полтавщина: реактивні БпЛА курсом на Білики"
+},
+{
+"t":"2026-12-15T10:37:00+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105201",
+"text":"🏍 Реактивний БпЛА на Кривий Ріг з півдня"
+},
+{
+"t":"2026-12-15T10:37:52+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105202",
+"text":"🏍 Харківщина: реактивні БпЛА на Коломак, Краснопавлівку"
+},
+{
+"t":"2026-12-15T10:39:58+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105203",
+"text":"🏍 Реактивний БпЛА на Миколаїв з південного сходу"
+},
+{
+"t":"2026-12-15T10:38:40+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108543",
+"text":"Реактивні БпЛА на Коломак, Краснопавлівку — Повітряні сили"
 }
 ]
 }
