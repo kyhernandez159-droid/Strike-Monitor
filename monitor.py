@@ -29,6 +29,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from frontline import fetch_frontline
+from geoconfirmed import fetch_geoconfirmed
 from places import find_places, place_by_key, zp_district
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -824,6 +825,13 @@ def main():
             state["frontline_last"] = iso(now)
         except Exception as e:
             errors.append(f"frontline: {e}")
+    gl = state.get("geoconfirmed_last")
+    if not gl or now - parse_t(gl) >= timedelta(hours=cfg.get("geoconfirmed_every_hours", 2)):
+        try:
+            save("geolocated.json", fetch_geoconfirmed(http_get_bytes, now, cfg.get("geoconfirmed_days", 30)))
+            state["geoconfirmed_last"] = iso(now)
+        except Exception as e:
+            errors.append(f"geoconfirmed: {e}")
     state["last_run"] = iso(now)
     state["errors"] = errors[-20:]
     save("state.json", state)

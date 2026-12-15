@@ -29,6 +29,13 @@ Everything is tunable in `config.json` (`series` block), and you can add channel
 - GitHub turns scheduled workflows off after 60 days without repository activity. The bot commits data
   on every run that finds something, which counts as activity.
 
+## Map overlays
+
+- Frontline: Project Owl's daily UA Control Map backup (github.com/owlmaps/UAControlMapBackups), refreshed every 6 hours.
+- Already geolocated: GeoConfirmed's public map data (geoconfirmed.org), refreshed every 2 hours. Only the id, date,
+  coordinates and side of the last 30 days are kept; each point links back to its GeoConfirmed page. Clicking an impact
+  shows how many GeoConfirmed points lie within 5 km since that day, as a quick "already solved?" check.
+
 ## One-time setup (about 15 minutes)
 
 1. **Telegram bot.** In Telegram, open @BotFather → `/newbot` → pick a name. Copy the token it gives you.

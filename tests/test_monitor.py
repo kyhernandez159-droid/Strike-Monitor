@@ -255,5 +255,20 @@ class TestDistrictAndFrontline(unittest.TestCase):
         self.assertEqual(fc[0]["properties"]["color"], "#A52714")
 
 
+class TestGeoConfirmed(unittest.TestCase):
+    def test_parse_recent_only(self):
+        from datetime import datetime, timezone
+        import geoconfirmed
+        data = [{"name": "Russia", "color": "#E00000", "icons": [{"placemarks": [
+                    {"id": "a", "date": "2026-12-14T00:00:00", "la": 47.8, "lo": 35.1},
+                    {"id": "b", "date": "2026-10-01T00:00:00", "la": 47.8, "lo": 35.1},
+                    {"id": "c", "date": None, "la": 47.8, "lo": 35.1}]}]},
+                {"name": "Belarus", "color": "#400080", "icons": [{"placemarks": [
+                    {"id": "d", "date": "2023-01-01T00:00:00", "la": 53.0, "lo": 27.0}]}]}]
+        out = geoconfirmed.parse_geoconfirmed(data, datetime(2026, 12, 15, tzinfo=timezone.utc), 30)
+        self.assertEqual([p[0] for p in out["points"]], ["a"])
+        self.assertEqual(out["factions"], [{"name": "Russia", "color": "#E00000"}])
+
+
 if __name__ == "__main__":
     unittest.main()
