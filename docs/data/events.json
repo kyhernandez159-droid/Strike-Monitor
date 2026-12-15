@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T22:15:17Z",
+"updated":"2026-12-15T22:20:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12792,7 +12792,7 @@
 {
 "id":"eyes_everywhere_ua/205307/zaporizhzhia",
 "first_t":"2026-12-15T21:58:08+00:00",
-"last_t":"2026-12-15T21:58:08+00:00",
+"last_t":"2026-12-15T22:18:09+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -12811,10 +12811,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5342,
+"t":"2026-12-15T22:18:09+00:00",
+"url":"https://t.me/ProZaporizhzhia/5342",
+"text":"Кількість поранених внаслідок російської атаки збільшилась до 17 людей – ОВА",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
