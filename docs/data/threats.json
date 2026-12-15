@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T08:00:23Z",
+"updated":"2026-12-15T08:05:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -4518,6 +4518,58 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108533",
 "text":"Реактивний БпЛА курсом на Зачепилівку — Повітряні сили"
+},
+{
+"t":"2026-12-15T08:00:28+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105135",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА курсом на Радушне, Софіївку, Чаплине"
+},
+{
+"t":"2026-12-15T08:01:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105136",
+"text":"🏍 Одещина: реактивний БпЛА курсом на Раухівку"
+},
+{
+"t":"2026-12-15T08:02:08+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105137",
+"text":"🏍 Вінниччина: реактивний БпЛА курсом на Теплик"
+},
+{
+"t":"2026-12-15T08:02:03+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84722",
+"text":"❗️Реактивний БпЛА курсом на Раухівку — Повітряні сили."
 }
 ]
 }
