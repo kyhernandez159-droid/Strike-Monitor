@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:50:18Z",
+"updated":"2026-12-15T19:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10755,7 +10755,8 @@
 "text":"💥Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119884"
 }
 ],
 "district":null,
@@ -10786,7 +10787,8 @@
 "text":"У Дніпрі пролунав вибух\n\nПовітряні сили ЗСУ попереджали про балістику на місто",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75583"
 }
 ],
 "district":null,
@@ -10813,7 +10815,8 @@
 "text":"💥Ще вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119885"
 }
 ],
 "district":null,
@@ -10840,7 +10843,8 @@
 "text":"Ще один гучний вибух у Дніпрі",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75584"
 }
 ],
 "district":null,
@@ -10898,7 +10902,8 @@
 "text":"💥Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119887"
 },
 {
 "ch":"dnipropetrovskaODA",
@@ -10908,7 +10913,8 @@
 "text":"Ворог атакував Дніпро ракетами. \n\nПошкоджено підприємство.\n\nНа місце виїхали екстрені служби.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34029"
 },
 {
 "ch":"suspilnednipro",
@@ -11403,7 +11409,7 @@
 "text":"🔞Просто жах: є загиблі у Києві, – місцеві канали.\n\nОбережно, чутливі кадри!\n\nДеталі з місця: https://t.me/+EWmw0Cq-Os03ZGQy",
 "role":"national",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/o555MBT-PUi6FdVY9pUXZVIRpZUk4rS3BofxHhdoocXy0Qq4pHmjw1FvPxsQ9VrOo9PxhIQwCUBCIjbronN8ZBrlaF75EKh-tiZnJhuFuKzXE9MvPx__pFQOz_sIGvhHhEHNwbjqaoxWqGLD28MXANxb-u05yAeRbOywZ76CnfNTNTSIODcPkO0318rrAVoTwoQ0cz14PbWCrkrJRgF6HFLiFs8ycFkq5SWKZOJVQ-qSGGHbsfYrmz9BheJ3s6PftW1g4XUPYSpfSSnv2G3IFqCG_Hv5aZFc6T7XcmIUcy2NJGGkOeQXzUwBZ-Jv5i6p1xHpcMvImEtc-lalc7ihDw"
+"thumb":"https://cdn4.telesco.pe/file/jCDsMUvCpOdrtsfTOOk7YydRa_kSnOc9a9ICRvaWRcHPMj32ob6Kozt6ebPXIY5BaIf_BG_hFwvBiyVvXiUtyFn3J4JooVc-jKIV5gQAZnxgj4v73H9r8L5oAIrTfRuxk-OI434oamMuvrNuwCf8A5-qndqFwlYKe3RbbIoHd670XwiMDBm6dqJgGRVlb5L9p00dcti8ptvTLBDH1hSNsLQfEReLYlHVgRwk-0C36bnwQ3cPDa_3xchPhj6vFxdxWtml84T0xelqPHNKp-DSOMDa1UMLIbVo5tpnFSmiS2V0RcspqIUS3AQAi31tlZyCc9yzjWdadQnWoES3PGwNrg"
 }
 ],
 "district":null,
@@ -11476,6 +11482,72 @@
 "vitaliy_klitschko"
 ]
 }
+},
+{
+"id":"suspilnednipro/75590/dnipro",
+"first_t":"2026-12-15T19:54:16+00:00",
+"last_t":"2026-12-15T19:54:22+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnednipro",
+"id":75590,
+"t":"2026-12-15T19:54:16+00:00",
+"url":"https://t.me/suspilnednipro/75590",
+"text":"У Дніпрі пролунали вибухи",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":119898,
+"t":"2026-12-15T19:54:22+00:00",
+"url":"https://t.me/dnepr_operativ/119898",
+"text":"💥Вибухи у Дніпрі",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnednipro/75591/pavlohrad",
+"first_t":"2026-12-15T19:54:54+00:00",
+"last_t":"2026-12-15T19:54:54+00:00",
+"place_key":"pavlohrad",
+"city":"Pavlohrad",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.534,
+"lon":35.871,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnednipro",
+"id":75591,
+"t":"2026-12-15T19:54:54+00:00",
+"url":"https://t.me/suspilnednipro/75591",
+"text":"У Павлограді також лунають вибухи",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
