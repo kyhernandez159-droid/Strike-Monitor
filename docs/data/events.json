@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:05:15Z",
+"updated":"2026-12-15T19:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10925,7 +10925,7 @@
 {
 "id":"info_zp/178917/zaporizhzhia",
 "first_t":"2026-12-15T18:34:53+00:00",
-"last_t":"2026-12-15T18:59:44+00:00",
+"last_t":"2026-12-15T19:08:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -10976,6 +10976,16 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/hs6kBQY9qqZJVEesf_KAH2TL9d5fHbAxA3C9CDbK_nGfzmapbv0z8d9ArazDcBVWI8G52f5Km4d_a6jyZDwhQUdih8okpwymyGcmMKkyJ8xLGg4RytHjp98rZirOlXqZZt8Hww_aBdK7wX0FEvcJuPCRq4N_mGCLBdpKLWg31Thr1yJSt_Nk01ZwfQY9tmAYgWbs_0807KrONwH84y7S7kweMwXR57lhMpSfR1Ig-HP1yDuToSQFD20BqvIuqwZlyKt9jXltrw05Vhf67DqyCHWbQ5pGMUy0eyEXxGWe59MiuxKCEk1LKsM80tvlaVffp-SMY9HBeO9rZcefOEgaMw.jpg"
+},
+{
+"ch":"astrapress",
+"id":133994,
+"t":"2026-12-15T19:08:23+00:00",
+"url":"https://t.me/astrapress/133994",
+"text":"До 14 человек выросло число пострадавших от российского удара в Запорожье, — ОВА\n\n«Число раненых в результате вражеской атаки возросло до 14 человек», — сообщил исполняющий обязанности руководителя Запорожской областной военной администрации Михаил Семикин.\n\nРанее он уточнял, что среди пострадавших — 11-летний ребенок. Бывший руководитель ОВА Иван Федоров сообщал, что среди раненых — 14-летний под",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -10983,7 +10993,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 },
 {
