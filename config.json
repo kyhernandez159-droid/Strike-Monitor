@@ -12,6 +12,8 @@
     {"handle": "astrapress",           "role": "russia",   "default_place": null,           "note": "ASTRA: explosions/attacks inside Russia"},
 
     {"handle": "zoda_gov_ua",          "role": "official", "default_place": "zaporizhzhia", "note": "Zaporizhzhia OVA (Semikin)"},
+    {"handle": "ivan_fedorov_zp",      "role": "official", "default_place": "zaporizhzhia", "note": "Ivan Fedorov, Zaporizhzhia oblast defence council"},
+    {"handle": "prozaporizhzhia",      "role": "regional", "default_place": "zaporizhzhia", "note": "ProZaporizhzhia local news"},
     {"handle": "synegubov",            "role": "official", "default_place": "kharkiv",      "note": "Kharkiv OVA"},
     {"handle": "dnipropetrovskaODA",   "role": "official", "default_place": "dnipro",       "note": "Dnipropetrovsk OVA, very active"},
     {"handle": "odeskaODA",            "role": "official", "default_place": "odesa",        "note": "Odesa OVA"},
