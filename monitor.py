@@ -28,7 +28,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from places import find_places, place_by_key
+from frontline import fetch_frontline
+from places import find_places, place_by_key, zp_district
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "docs", "data")
@@ -161,6 +162,12 @@ def parse_preview(page):
     return out
 
 
+def http_get_bytes(url, timeout=60):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
 def http_get(url, timeout=25):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "uk,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -229,6 +236,7 @@ def report_from_post(post, ch_cfg, kind):
         "url": post.get("url") or f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"),
         "text": text[:400], "places": places[:3],
         "targets": tags(text, TARGETS), "weapons": tags(text, WEAPONS),
+        "district": zp_district(text),
     }
 
 
@@ -264,6 +272,8 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
             hit["first_t"] = min(hit["first_t"], rep["t"])
             hit["targets"] = sorted(set(hit["targets"]) | set(rep["targets"]))
             hit["weapons"] = sorted(set(hit["weapons"]) | set(rep["weapons"]))
+            if pl["key"] == "zaporizhzhia" and rep.get("district") and not hit.get("district"):
+                hit["district"] = rep["district"]
         else:
             events.append({
                 "id": f"{rep['ch']}/{rep['id']}/{pl['key']}",
@@ -271,6 +281,7 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                 "place_key": pl["key"], "city": pl["city"], "region": pl["region"],
                 "country": pl["country"], "lat": pl["lat"], "lon": pl["lon"],
                 "targets": rep["targets"], "weapons": rep["weapons"], "reports": [r],
+                "district": rep.get("district") if pl["key"] == "zaporizhzhia" else None,
             })
 
 
@@ -402,6 +413,8 @@ def esc(s):
 def lead_line(ev, rep):
     t = parse_t(rep["t"])
     loc = ev["city"] or ev["region"]
+    if ev.get("district"):
+        loc += f" ({ev['district']})"
     snippet = esc(rep["text"].replace("\n", " ")[:90])
     mark = "✓" if ev.get("confirm", {}).get("official") else "•"
     if rep.get("media") == "video":
@@ -804,6 +817,13 @@ def main():
         for r in ev["reports"]:
             if r["url"] in state.get("archived", {}):
                 r["archive"] = state["archived"][r["url"]]
+    fl = state.get("frontline_last")
+    if not fl or now - parse_t(fl) >= timedelta(hours=cfg.get("frontline_every_hours", 6)):
+        try:
+            save("frontline.json", fetch_frontline(http_get_bytes, iso(now)))
+            state["frontline_last"] = iso(now)
+        except Exception as e:
+            errors.append(f"frontline: {e}")
     state["last_run"] = iso(now)
     state["errors"] = errors[-20:]
     save("state.json", state)

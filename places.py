@@ -195,3 +195,24 @@ def find_places(text):
 def place_by_key(key):
     c = BY_KEY.get(key)
     return _place(c[2], c[3], c[4], c[5], city=c[1], key=c[0]) if c else None
+
+
+# Zaporizhzhia city districts (raions). Matched only for events placed in Zaporizhzhia city.
+ZP_DISTRICTS = [
+    ("Voznesenivskyi", r"вознесенів|вознесенов"),
+    ("Dniprovskyi",    r"дніпровськ(?:ий|ому|ого) район|днепровск(?:ий|ом|ого) район|дніпровськ(?:ий|ому) р-н"),
+    ("Zavodskyi",      r"заводськ(?:ий|ому|ого)|заводск(?:ой|ом|ого) район"),
+    ("Komunarskyi",    r"комунарськ|коммунарск"),
+    ("Oleksandrivskyi", r"олександрівськ(?:ий|ому|ого) район|александровск(?:ий|ом|ого) район"),
+    ("Khortytskyi",    r"хортицьк(?:ий|ому|ого)|хортицк(?:ий|ом|ого) район"),
+    ("Shevchenkivskyi", r"шевченківськ|шевченковск"),
+]
+_ZP_RX = [(n, re.compile(r)) for n, r in ZP_DISTRICTS]
+
+
+def zp_district(text):
+    t = text.lower()
+    for name, rx in _ZP_RX:
+        if rx.search(t):
+            return name
+    return None

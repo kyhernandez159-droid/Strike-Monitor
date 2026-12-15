@@ -230,5 +230,30 @@ class TestFeeds(unittest.TestCase):
         self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 15, 4, 5, tzinfo=timezone.utc)), [])
 
 
+class TestDistrictAndFrontline(unittest.TestCase):
+    def test_district(self):
+        events = []
+        m.add_to_events(events, m.report_from_post(post("info_zp", 1, "2026-12-14T16:54:00+00:00", "ВИБУХ"), LOCAL, "impact"), 5, 45)
+        m.add_to_events(events, m.report_from_post(
+            post("zoda_gov_ua", 2, "2026-12-14T17:20:00+00:00", "Внаслідок атаки на Шевченківський район Запоріжжя пошкоджено будинок"),
+            {"role": "official", "default_place": "zaporizhzhia"}, "impact"), 5, 45)
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["district"], "Shevchenkivskyi")
+        self.assertIn("Zaporizhzhia (Shevchenkivskyi)", m.lead_line(events[0], events[0]["reports"][0]))
+
+    def test_frontline(self):
+        import frontline
+        kml = ("<Folder><name>Frontline</name><Placemark><name>Frontline</name><styleUrl>#line-A52714-2163</styleUrl>"
+               "<LineString><coordinates>35.0,47.0,0 35.5,47.2,0 36.0,47.5,0</coordinates></LineString></Placemark></Folder>"
+               "<Folder><name>Important Areas</name><Placemark><name>Initial Invasion Kyiv Axis</name><styleUrl>#poly-01579B-1-3</styleUrl>"
+               "<Polygon><outerBoundaryIs><LinearRing><coordinates>30,50 31,50 31,51 30,51 30,50</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>"
+               "<Placemark><name>Crimea</name><styleUrl>#poly-A52714-1901-41-nodesc</styleUrl>"
+               "<Polygon><outerBoundaryIs><LinearRing><coordinates>33,45 34,45 34,46 33,46 33,45</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>"
+               "</Folder><Folder><name>Ukrainian Unit Positions</name></Folder>")
+        fc = frontline.kml_to_geojson(kml)
+        self.assertEqual([f["properties"]["name"] for f in fc], ["Frontline", "Crimea"])
+        self.assertEqual(fc[0]["properties"]["color"], "#A52714")
+
+
 if __name__ == "__main__":
     unittest.main()

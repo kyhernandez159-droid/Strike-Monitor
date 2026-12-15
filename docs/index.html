@@ -72,6 +72,10 @@ a { color: #84b9f3; }
   <span class="muted" style="margin-left:12px">Region:</span>
   <span id="region-label">All (click a region in the table or on the map)</span>
   <button id="region-clear" hidden>Show all regions</button>
+  <span class="muted" style="margin-left:12px">Zaporizhzhia district:</span>
+  <select id="district" style="background:var(--surface-2);color:var(--text-primary);border:1px solid var(--border);border-radius:6px;padding:4px 8px;font:inherit">
+    <option value="">All</option>
+  </select>
 </div>
 <div class="grid">
   <div class="tiles">
@@ -91,6 +95,7 @@ a { color: #84b9f3; }
       <label><input type="checkbox" id="l-imp" checked><span class="sw" style="background:var(--series-2)"></span>Impacts (size = reports)</label>
       <label><input type="checkbox" id="l-thr"><span class="sw" style="background:var(--series-1)"></span>Drone / missile tracks</label>
       <label><input type="checkbox" id="l-fire"><span class="sw" style="background:var(--series-3)"></span>FIRMS fires</label>
+      <label><input type="checkbox" id="l-front" checked><span class="sw" style="background:#A52714;border-radius:1px;height:3px;width:14px"></span>Frontline (<a href="https://uacontrolmap.com" target="_blank">UA Control Map</a>) <span id="front-upd"></span></label>
     </div>
   </div>
   <div class="side">
@@ -119,14 +124,24 @@ const conf = c => { c = c || {}; const o = [];
   if (c.official) o.push('✓ official'); if (c.air_alert) o.push('✓ air-raid alert'); if (c.firms) o.push('✓ FIRMS ×' + c.firms);
   if (c.sources) o.push(c.sources + ' channels'); return o.join(' · '); };
 const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
-let D = {}, hours = 24, country = 'all', region = null, charts = {}, geo = null;
+let D = {}, hours = 24, country = 'all', region = null, district = '', charts = {}, geo = null;
 const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
 const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   {attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19}).addTo(map);
 const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
   {attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 19});
 L.control.layers({'OpenStreetMap': osm, 'Satellite (Esri)': sat}, null, {position: 'topright'}).addTo(map);
-const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup()};
+const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup(), front: L.layerGroup().addTo(map)};
+map.attributionControl.addAttribution('Frontline: Project Owl / <a href="https://uacontrolmap.com">UA Control Map</a>');
+fetch('data/frontline.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(fc => {
+  if (!fc) return;
+  $('#front-upd').textContent = fc.updated ? '· fetched ' + new Date(fc.updated).toLocaleDateString() : '';
+  L.geoJSON(fc, {interactive: true, style: f => f.properties.kind === 'frontline'
+      ? {color: f.properties.color, weight: 2.5, opacity: 0.9}
+      : {color: f.properties.color, weight: 1, opacity: 0.6, fillColor: f.properties.color, fillOpacity: 0.12},
+    onEachFeature: (f, l) => l.bindTooltip(f.properties.name || 'Frontline')}).addTo(layers.front);
+  layers.front.eachLayer(l => l.bringToBack && l.bringToBack());
+});
 const outlineStyle = f => f.properties.region === region
   ? {color: '#0e3d7e', weight: 3, fillOpacity: 0.10, fillColor: '#338ced'}
   : {color: '#7a7a7a', weight: 1, opacity: 0.6, fillOpacity: 0};
@@ -154,7 +169,7 @@ function inRegionPoly(lat, lon) {
     if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) c = !c; } return c; };
   return geo.features.some(f => f.properties.region === region && f.geometry.coordinates.some(poly => pip(poly[0])));
 }
-[['l-imp','imp'],['l-thr','thr'],['l-fire','fire']].forEach(([id,k]) =>
+[['l-imp','imp'],['l-thr','thr'],['l-fire','fire'],['l-front','front']].forEach(([id,k]) =>
   $('#'+id).addEventListener('change', e => e.target.checked ? layers[k].addTo(map) : map.removeLayer(layers[k])));
 
 async function get(name, dflt) {
@@ -172,7 +187,12 @@ function render() {
   if (!D.events) return;
   const since = Date.now() - hours * 3600e3;
   const inReg = x => !region || x.region === region;
-  const ev = D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country) && inReg(e));
+  const zpDistricts = {};
+  D.events.events.filter(e => Date.parse(e.last_t) >= since && e.district).forEach(e => zpDistricts[e.district] = (zpDistricts[e.district] || 0) + 1);
+  $('#district').innerHTML = '<option value="">All</option>' + Object.entries(zpDistricts).sort((a, b) => b[1] - a[1])
+    .map(([k, v]) => `<option value="${esc(k)}" ${k === district ? 'selected' : ''}>${esc(k)} (${v})</option>`).join('')
+    + (district && !zpDistricts[district] ? `<option value="${esc(district)}" selected>${esc(district)} (0)</option>` : '');
+  const ev = D.events.events.filter(e => Date.parse(e.last_t) >= since && inCountry(e.country) && inReg(e) && (!district || e.district === district));
   const th = D.threats.threats.filter(t => Date.parse(t.t) >= since && inCountry(t.country) && inReg(t));
   const fires = (D.fires.points || []).filter(p => Date.parse(p[2]) >= since && inRegionPoly(p[0], p[1]));
   $('#updated').textContent = D.state.last_run ? 'Updated ' + fmt(D.state.last_run) + ' (your time)' : 'No data yet';
@@ -237,7 +257,7 @@ function render() {
   const feed = [...ev].sort((a, b) => b.first_t.localeCompare(a.first_t))
     .map(e => ({...e, reports: e.reports.filter(r => !vidOnly || r.media === 'video')})).filter(e => e.reports.length);
   $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
-    feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)} (${e.country})</td>
+    feed.flatMap(e => e.reports.map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
@@ -272,6 +292,7 @@ function drawCharts() {
 
 $('#region-clear').addEventListener('click', () => selectRegion(region));
 $('#vid-only').addEventListener('change', render);
+$('#district').addEventListener('change', e => { district = e.target.value; render(); });
 document.querySelectorAll('.filters button[data-h], .filters button[data-c]').forEach(b => b.addEventListener('click', () => {
   const grp = b.dataset.h ? '[data-h]' : '[data-c]';
   document.querySelectorAll('.filters button' + grp).forEach(x => x.setAttribute('aria-pressed', x === b));
