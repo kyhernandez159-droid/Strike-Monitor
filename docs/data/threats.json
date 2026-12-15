@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T10:50:24Z",
+"updated":"2026-12-15T10:55:19Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -6092,6 +6092,45 @@
 ],
 "url":"https://t.me/suspilnepoltava/56697",
 "text":"Реактивний БпЛА повз Скороходове курсом на Полтаву, повідомили Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-15T10:52:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239396",
+"text":"🏍 БпЛА на Грушеве"
+},
+{
+"t":"2026-12-15T10:49:43+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105207",
+"text":"🏍 Реактивний БпЛА в напрямку Кривого Рогу з півдня."
+},
+{
+"t":"2026-12-15T10:50:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105208",
+"text":"🏍 Реактивні БпЛА курсом на Одещину з Чорного моря."
 }
 ]
 }
