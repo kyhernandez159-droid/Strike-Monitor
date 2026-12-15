@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T13:10:19Z",
+"updated":"2026-12-15T13:15:19Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -7163,6 +7163,56 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75569",
 "text":"З Миколаївської області через Очаков ще один реактивний на Південне\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T13:13:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/204797",
+"text":"Загроза КАБ."
+},
+{
+"t":"2026-12-15T13:11:44+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105258",
+"text":"🏍 Реактивний БпЛА над Полтавою. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T13:14:27+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75575",
+"text":"По реактивним:\n1 в морі (новий) \n1 Каїри. Курисове\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T13:12:13+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56703",
+"text":"Реактивний БпЛА над Полтавою — ПС ЗСУ"
 }
 ]
 }
