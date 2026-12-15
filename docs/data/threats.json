@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:20:17Z",
+"updated":"2026-12-15T20:25:23Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -9905,6 +9905,30 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/205186",
 "text":"Відбій балістики"
+},
+{
+"t":"2026-12-15T20:23:08+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205200",
+"text":"Реактивний з Херсонщини на Енергодар"
+},
+{
+"t":"2026-12-15T20:20:25+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105351",
+"text":"🛵 Сумщина: ударний БпЛА курсом на Ромни"
 }
 ]
 }

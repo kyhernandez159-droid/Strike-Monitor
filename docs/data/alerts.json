@@ -352,6 +352,22 @@
 "region":"Kyiv city",
 "regions":null,
 "count":5
+},
+{
+"t":"2026-12-15T20:25:23Z",
+"type":"wave",
+"region":null,
+"regions":[
+"Dnipropetrovsk",
+"Kharkiv",
+"Kyiv city",
+"Moscow",
+"Mykolaiv",
+"Odesa",
+"Sumy",
+"Zaporizhzhia"
+],
+"count":13
 }
 ]
 }
