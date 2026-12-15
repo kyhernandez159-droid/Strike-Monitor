@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T20:45:19Z",
+"updated":"2026-12-15T20:50:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12136,14 +12136,17 @@
 {
 "id":"vitaliy_klitschko/8443/kyiv",
 "first_t":"2026-12-15T20:41:32+00:00",
-"last_t":"2026-12-15T20:41:32+00:00",
+"last_t":"2026-12-15T20:46:17+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"civilian",
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -12155,13 +12158,25 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83273,
+"t":"2026-12-15T20:46:17+00:00",
+"url":"https://t.me/dsns_telegram/83273",
+"text":"#Київ: внаслідок російської атаки 5 людей загинули та щонайменше 6 постраждали, серед них - дитина \n\n▪️ В Оболонському районі сталося загоряння 2 автомобілів та зупинки громадського транспорту. Вибуховою хвилею пошкоджене скління та фасад поруч розташованої будівлі. У ході розвідки рятувальники виявили 5 загиблих та 5 постраждалих.\n\nПопередньо, до прибуття рятувальників медики госпіталізували двох",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YeUKVssoKBHz5tfMxJWATVf1802wiYysw2dCkBqsKlAZvnpZE588G0SRozXzilKaU2GD_vycxQ8laC7Tl5pwCBUmEIFm-fV-_fER_6UeM4IOMukph7fiT-tsO8ieaIm61T3lBT6O1c_rtY36ip4d0p2jkT2E3QWXHRd5nWISr2MSyhgk2qB46_5TMwWcqJ728W_XfG6_c_BtFtL0FujiVWADwdbuDEABjLIy6rVHcWE3wDoha-71lkdmB8k2hS_mTF5756Kav1NqfMX0jDvpYVnbyjz-MvvAMqGNkaM6kENUsCVLph4UTeeJiutiIrBHljreg8vReK52XiYPRnbR3A.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
+"dsns_telegram",
 "vitaliy_klitschko"
-]
+],
+"sources":2
 }
 }
 ]
