@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204477,
-"operatyvnohlep":239233,
+"eyes_everywhere_ua":204479,
+"operatyvnohlep":239236,
 "info_zp":178738,
 "suspilnezaporizhzhya":66160,
 "yuzhny_front_ZOV":29055,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":80951,
 "suspilnepoltava":56686,
 "poltavskaODA":78914,
-"suspilnecherkasy":77824,
+"suspilnecherkasy":77825,
 "suspilnekherson":85715,
 "suspilnelviv":30655,
 "belgorod01":106438,
@@ -125,11 +125,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T05:25:15Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-15T04:25:17Z",
+"last_run":"2026-12-15T05:30:20Z",
+"errors":[],
+"firms_last":"2026-12-15T05:30:20Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -182,7 +180,7 @@
 },
 "wave_last":"2026-12-15T05:05:14Z",
 "last_feed_ids":{
-"suspilne.media":1465507
+"suspilne.media":1465510
 },
 "frontline_last":"2026-12-15T02:30:20Z",
 "geoconfirmed_last":"2026-12-15T04:40:16Z"
