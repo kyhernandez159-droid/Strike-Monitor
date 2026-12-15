@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T13:00:32Z",
+"updated":"2026-12-15T13:05:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -7063,6 +7063,71 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75561",
 "text":"Реактивний на косу летить\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T13:00:20+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105253",
+"text":"🏍 Реактивний БпЛА над Полтавою. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T13:01:12+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Konotop",
+"lat":51.24,
+"lon":33.202,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105254",
+"text":"🏍 Сумщина: реактивні БпЛА на Конотоп, Тростянець"
+},
+{
+"t":"2026-12-15T13:02:05+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105255",
+"text":"🏍 Миколаївщина:  ще  реактивні БпЛА на південь області з акваторії Чорного моря"
+},
+{
+"t":"2026-12-15T13:03:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105256",
+"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T13:02:53+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80971",
+"text":"Ще реактивні БпЛА на південь області з акваторії Чорного моря — Повітряні сили"
 }
 ]
 }
