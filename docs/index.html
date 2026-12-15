@@ -27,9 +27,14 @@ h2 { font-size: 13px; margin: 0 0 10px; font-weight: 600; color: var(--text-seco
 .filters { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; align-items: center; }
 .filters button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border);
   border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; }
-.thumb { width: 112px; }
+.thumb { flex: 0 0 auto; width: 92px; font-size: 11.5px; }
+.nw { white-space: nowrap; }
+#feed tr:not(.body-row):not(.older-bar) td { border-bottom: none; padding-bottom: 2px; }
+#feed tr.body-row td { padding-top: 2px; padding-bottom: 10px; }
+.rb { display: flex; gap: 10px; align-items: flex-start; }
+.rt { color: var(--text-primary); }
 .tw { position: relative; display: inline-block; }
-.tw img { width: 104px; height: 72px; object-fit: cover; border-radius: 4px; display: block; background: var(--surface-2); }
+.tw img { width: 88px; height: 62px; object-fit: cover; border-radius: 4px; display: block; background: var(--surface-2); }
 .tw.vid::after { content: '▶'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
   color: #fff; font-size: 20px; text-shadow: 0 0 4px #000; }
 body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none; }
@@ -42,11 +47,18 @@ body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none;
 .tile .v { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .tile .l { color: var(--text-secondary); font-size: 12px; }
 #map { height: 460px; border-radius: 8px; }
-.map-card { grid-column: span 8; }
-.side { grid-column: span 4; display: flex; flex-direction: column; gap: 12px; }
+.map-card { grid-column: span 7; }
+.side { grid-column: span 5; position: relative; min-height: 400px; }
+.feed-card { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.feed-card .feed { flex: 1 1 0; min-height: 0; max-height: none; overflow: auto; }
+.feed-card table { font-size: 12.5px; }
+.feed-card th { position: sticky; top: 0; background: var(--surface-1); z-index: 1; }
+.feed-opts { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin: -4px 0 8px; }
+.under-map { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; margin-top: 14px; }
+.under-map .scroll { max-height: 260px; overflow: auto; }
 .half { grid-column: span 6; }
 .full { grid-column: span 12; }
-@media (max-width: 1000px) { .map-card, .side, .half { grid-column: span 12; } }
+@media (max-width: 1000px) { .map-card, .side, .half { grid-column: span 12; } .side { min-height: 0; } .feed-card { position: static; max-height: 80vh; } .under-map { grid-template-columns: 1fr; } }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
 th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
@@ -114,11 +126,16 @@ a { color: #84b9f3; }
       <label><input type="checkbox" id="l-gc" checked><span class="sw" style="background:transparent;border:2px solid #E00000"></span>Already geolocated (<a href="https://geoconfirmed.org/ukraine" target="_blank">GeoConfirmed</a>), last
         <select id="gc-days"><option value="3">3</option><option value="7" selected>7</option><option value="30">30</option></select> days, ring colour = side shown (red Russian, blue Ukrainian) <span id="gc-upd"></span></label>
     </div>
+    <div class="under-map">
+      <div><h2>Regions hit</h2><div class="scroll"><table id="regions"></table></div></div>
+      <div><h2>Active air-raid alerts</h2><div class="scroll"><div id="air" class="muted">Add an alerts.in.ua token to show these.</div></div></div>
+    </div>
   </div>
   <div class="side">
-    <div class="card"><h2>Regions hit</h2><table id="regions"></table></div>
-    <div class="card"><h2>Reported targets</h2><div id="targets"></div></div>
-    <div class="card"><h2>Active air-raid alerts</h2><div id="air" class="muted">Add an alerts.in.ua token to show these.</div></div>
+    <div class="card feed-card"><h2>Impact reports <button class="copy" id="sort-btn" title="Change sort order">Newest first ↓</button> <button class="copy" id="copy-all">Copy as SIERRA leads</button></h2>
+      <div class="feed-opts"><label><input type="checkbox" id="vid-only"> 🎥 video only</label>
+        <label><input type="checkbox" id="blur-th"> blur thumbnails (hover to view)</label></div>
+      <div class="feed"><table id="feed"></table></div></div>
   </div>
 
   <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
@@ -128,10 +145,6 @@ a { color: #84b9f3; }
   <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
   <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
 
-  <div class="card full"><h2>Impact reports <button class="copy" id="sort-btn" title="Change sort order">Newest first ↓</button> <button class="copy" id="copy-all">Copy as SIERRA leads</button>
-    <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="vid-only"> 🎥 video only</label>
-    <label style="text-transform:none;font-weight:400;margin-left:12px"><input type="checkbox" id="blur-th"> blur thumbnails (hover to view)</label></h2>
-    <div class="feed"><table id="feed"></table></div></div>
 </div>
 <script>
 const $ = s => document.querySelector(s);
@@ -221,8 +234,9 @@ async function load() {
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
-const rowCells = (e, r) => `<td>${fmt(r.t)}</td><td>${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
-      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td class="thumb">${thumbCell(r)}</td><td>${esc(r.text.slice(0, 160))}</td>`;
+const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td></tr>
+      <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt">${esc(r.text.slice(0, 320))}</div></div></td>`;
 let showOlder = false;
 function thumbCell(r) {
   const kind = r.media === 'video' ? 'video' : r.media === 'photo' ? 'photo' : null;
@@ -282,7 +296,7 @@ function render() {
   $('#cities').innerHTML = '<tr><th>City</th><th class="n">Events</th></tr>' +
     sortTop(cities).slice(0, 15).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${v}</td></tr>`).join('');
   const tmax = Math.max(1, ...Object.values(targets));
-  $('#targets').innerHTML = sortTop(targets).map(([k, v]) =>
+  if ($('#targets')) $('#targets').innerHTML = sortTop(targets).map(([k, v]) =>
     `<div style="display:grid;grid-template-columns:110px 1fr 32px;gap:8px;align-items:center;margin:4px 0" title="${esc(k)}: ${v}">
       <span>${esc(k)}</span><div class="bar" style="width:${Math.max(3, 100 * v / tmax)}%"></div><span class="n">${v}</span></div>`).join('') || '<span class="muted">None in range</span>';
 
@@ -313,12 +327,12 @@ function render() {
   const row = (e, r) => `<tr>${rowCells(e, r)}</tr>`;
   const allRows = feed.flatMap(e => e.reports.map(r => ({e, r}))).sort((a, b) => newestFirst ? b.r.t.localeCompare(a.r.t) : a.r.t.localeCompare(b.r.t));
   const recent = allRows.filter(x => Date.parse(x.r.t) >= oldCut), older = allRows.filter(x => Date.parse(x.r.t) < oldCut);
-  const olderBar = older.length ? `<tr class="older-bar"><td colspan="7"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
+  const olderBar = older.length ? `<tr class="older-bar"><td colspan="5"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
   const olderRows = showOlder ? older.map(x => row(x.e, x.r)).join('') : '';
-  $('#feed').innerHTML = '<tr><th>Your time</th><th>Kyiv time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Media</th><th>Text</th></tr>' +
+  $('#feed').innerHTML = '<tr><th>Your time</th><th>Kyiv</th><th>Location</th><th>Source</th><th>Confirmation</th></tr>' +
     (newestFirst ? recent.map(x => row(x.e, x.r)).join('') + olderBar + olderRows
                  : olderBar + olderRows + recent.map(x => row(x.e, x.r)).join(''))
-    + (recent.length || older.length ? '' : '<tr><td colspan="7" class="muted">No reports in this range</td></tr>');
+    + (recent.length || older.length ? '' : '<tr><td colspan="5" class="muted">No reports in this range</td></tr>');
   if ($('#older-btn')) $('#older-btn').onclick = () => { showOlder = !showOlder; render(); };
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
