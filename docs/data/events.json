@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T21:40:18Z",
+"updated":"2026-12-15T21:45:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12634,7 +12634,7 @@
 {
 "id":"suspilnenews/81105/dnipro",
 "first_t":"2026-12-15T21:30:37+00:00",
-"last_t":"2026-12-15T21:30:56+00:00",
+"last_t":"2026-12-15T21:42:18+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -12642,11 +12642,13 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[
+"industry",
 "residential",
 "transport"
 ],
 "weapons":[
-"drone"
+"drone",
+"missile"
 ],
 "reports":[
 {
@@ -12668,11 +12670,21 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134004,
+"t":"2026-12-15T21:42:18+00:00",
+"url":"https://t.me/astrapress/134004",
+"text":"ВС РФ атаковали Днепр баллистическими ракетами, погибла женщина, — ОВА\n\n«Погибла 37-летняя женщина в результате вражеской атаки по Днепру. Загорелся автомобиль. Также выбило окна в учебном заведении и в общежитии. Поврежден трамвай», — сообщил глава областной военной администрации Александр Ганжа.\n\nТакже он сообщил о повреждении неназванного предприятия.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/bj0RArAAMy4NfbdwGKf2jIsaB7lmwLuhtqwFlXZUUodD_cDU07Utj-Ohu-wcPNLbvYBaeKrxUC4uybD9DsW8K7pGyLzMr8uZ0LKjNzmJavsNPhemavoTKgLy4R09bdaDA6WS2R9JZ9YxOoRBGGgl_FCEvW5m4Fei_wmMX94KpBeiElBWsLNetG2jfaXVi0xRsRnk4L_J3C19kWiifOmfs-itGVv-CaDSNgY0kzYpT5TYTqdexSQwimmDciWlSL9Bf-cOZ5Rw6wrjbsIhjZAXQnvGl-6BezdwPiCYfvVGGrHEcFU2L1H5S5-J--41YFWhetsfZMD5mW08XUUU5iHlcA.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
