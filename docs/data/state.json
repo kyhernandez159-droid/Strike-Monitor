@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204231,
-"operatyvnohlep":239052,
-"info_zp":178734,
+"eyes_everywhere_ua":204241,
+"operatyvnohlep":239059,
+"info_zp":178735,
 "suspilnezaporizhzhya":66159,
 "yuzhny_front_ZOV":29055,
 "kpszsu":105062,
 "suspilnenews":81037,
-"astrapress":133946,
+"astrapress":133947,
 "zoda_gov_ua":69996,
 "synegubov":28583,
 "dnipropetrovskaODA":33997,
@@ -29,7 +29,7 @@
 "kharkivlife":163077,
 "ihor_terekhov":5184,
 "suspilnednipro":75544,
-"dnepr_operativ":119822,
+"dnepr_operativ":119823,
 "vilkul":19079,
 "suspilneodesa":84712,
 "odesa_infoo":75304,
@@ -123,9 +123,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T01:20:16Z",
-"errors":[],
-"firms_last":"2026-12-15T00:25:14Z",
+"last_run":"2026-12-15T01:25:14Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-15T01:25:14Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
