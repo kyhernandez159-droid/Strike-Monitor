@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T21:00:27Z",
+"updated":"2026-12-15T21:05:20Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -10297,6 +10297,69 @@
 ],
 "url":"https://t.me/kharkivlife/163147",
 "text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T21:00:34+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/239853",
+"text":"Ще 1 реактивний з Міллєрово курсує до нашої області через Дніпропетровщину"
+},
+{
+"t":"2026-12-15T21:03:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239856",
+"text":"По реактивних БпЛА:\n\n1 на Відрадне \n1 на Солоне зі сходу"
+},
+{
+"t":"2026-12-15T21:03:41+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108588",
+"text":"Удар дрона зафіксували у Київському районі Харкова, повідомив міський голова Ігор Терехов"
+},
+{
+"t":"2026-12-15T21:03:04+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163149",
+"text":"Ворог вдарив бойовим дроном по Київському району. Наслідки уточнюємо.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T21:02:52+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/ihor_terekhov/5196",
+"text":"Ворог вдарив бойовим дроном по Київському району. Наслідки уточнюємо."
 }
 ]
 }
