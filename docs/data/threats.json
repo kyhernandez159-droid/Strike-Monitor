@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T11:50:16Z",
+"updated":"2026-12-15T11:55:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -6311,6 +6311,58 @@
 ],
 "url":"https://t.me/kpszsu/105218",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Гірницьке  ➡️  у західному напрямку"
+},
+{
+"t":"2026-12-15T11:50:03+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105219",
+"text":"🏍 Реактивний БпЛА над Миколаєвом. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T11:51:24+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105220",
+"text":"🏍 Миколаївщина:  реактивний БпЛА на Очаків з акваторії Чорного моря"
+},
+{
+"t":"2026-12-15T11:50:25+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80968",
+"text":"Реактивний БпЛА над Миколаєвом — ПС ЗСУ."
+},
+{
+"t":"2026-12-15T11:51:54+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80969",
+"text":"Реактивний БпЛА на Очаків з акваторії Чорного моря — ПС ЗСУ."
 }
 ]
 }
