@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T17:10:17Z",
+"updated":"2026-12-15T17:15:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -10010,7 +10010,7 @@
 {
 "id":"zoda_gov_ua/70032/zaporizhzhia",
 "first_t":"2026-12-15T17:08:35+00:00",
-"last_t":"2026-12-15T17:08:35+00:00",
+"last_t":"2026-12-15T17:11:36+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -10029,13 +10029,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5338,
+"t":"2026-12-15T17:11:36+00:00",
+"url":"https://t.me/ProZaporizhzhia/5338",
+"text":"Кількість поранених зросла до чотирьох\n\nСеред травмованих – 11-річна дитина – ЗОВА",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "zoda_gov_ua"
-]
+],
+"sources":2
 }
 }
 ]
