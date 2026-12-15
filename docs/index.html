@@ -27,6 +27,7 @@ h2 { font-size: 13px; margin: 0 0 10px; font-weight: 600; color: var(--text-seco
 .filters { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; align-items: center; }
 .filters button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border);
   border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; }
+.older-bar td { background: var(--surface-2); text-align: center; }
 .filters .dt { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; font: inherit; color-scheme: dark; }
 .filters button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-0); }
 .grid { display: grid; gap: 12px; padding: 0 20px 20px; grid-template-columns: repeat(12, 1fr); }
@@ -213,6 +214,9 @@ async function load() {
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
+const rowCells = (e, r) => `<td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td>`;
+let showOlder = false;
 function render() {
   if (!D.events) return;
   const since = rFrom ?? Date.now() - hours * 3600e3, until = rTo ?? Infinity;
@@ -290,9 +294,17 @@ function render() {
   const vidOnly = $('#vid-only').checked;
   const feed = [...ev].sort((a, b) => newestFirst ? b.first_t.localeCompare(a.first_t) : a.first_t.localeCompare(b.first_t))
     .map(e => ({...e, reports: e.reports.filter(r => !vidOnly || r.media === 'video')})).filter(e => e.reports.length);
+  const OLD_MS = 32 * 3600e3, oldCut = Date.now() - OLD_MS;
+  const row = (e, r) => `<tr>${rowCells(e, r)}</tr>`;
+  const allRows = feed.flatMap(e => e.reports.map(r => ({e, r}))).sort((a, b) => newestFirst ? b.r.t.localeCompare(a.r.t) : a.r.t.localeCompare(b.r.t));
+  const recent = allRows.filter(x => Date.parse(x.r.t) >= oldCut), older = allRows.filter(x => Date.parse(x.r.t) < oldCut);
+  const olderBar = older.length ? `<tr class="older-bar"><td colspan="6"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
+  const olderRows = showOlder ? older.map(x => row(x.e, x.r)).join('') : '';
   $('#feed').innerHTML = '<tr><th>Kyiv time</th><th>Your time</th><th>Location</th><th>Source</th><th>Confirmation</th><th>Text</th></tr>' +
-    feed.flatMap(e => [...e.reports].sort((a, b) => newestFirst ? b.t.localeCompare(a.t) : a.t.localeCompare(b.t)).map(r => `<tr><td>${kyiv(r.t)}</td><td>${fmt(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
-      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td><td>${esc(r.text.slice(0, 160))}</td></tr>`)).join('');
+    (newestFirst ? recent.map(x => row(x.e, x.r)).join('') + olderBar + olderRows
+                 : olderBar + olderRows + recent.map(x => row(x.e, x.r)).join(''))
+    + (recent.length || older.length ? '' : '<tr><td colspan="6" class="muted">No reports in this range</td></tr>');
+  if ($('#older-btn')) $('#older-btn').onclick = () => { showOlder = !showOlder; render(); };
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
 
