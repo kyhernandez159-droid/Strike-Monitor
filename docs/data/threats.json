@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T11:25:15Z",
+"updated":"2026-12-15T11:30:23Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -6196,6 +6196,71 @@
 ],
 "url":"https://t.me/kpszsu/105212",
 "text":"🏍 Реактивний БпЛА на Кривий Ріг з півдня."
+},
+{
+"t":"2026-12-15T11:26:42+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105213",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
+},
+{
+"t":"2026-12-15T11:26:42+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105213",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
+},
+{
+"t":"2026-12-15T11:29:16+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105214",
+"text":"🏍 Реактивний БпЛА на Миколаїв з півдня"
+},
+{
+"t":"2026-12-15T11:29:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105215",
+"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T11:29:56+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80965",
+"text":"Реактивний БпЛА на Миколаїв з півдня — ПС ЗСУ."
 }
 ]
 }
