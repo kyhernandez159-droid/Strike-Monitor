@@ -227,7 +227,7 @@ let showOlder = false;
 function thumbCell(r) {
   const kind = r.media === 'video' ? 'video' : r.media === 'photo' ? 'photo' : null;
   if (r.thumb) return `<a href="${r.url}" target="_blank" class="tw${kind === 'video' ? ' vid' : ''}"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(r.thumb)}" alt="${kind || 'preview'}"
-    onerror="this.parentNode.outerHTML='<span class=&quot;muted&quot;>${kind ? (kind === 'video' ? '🎥' : '📷') + ' ' + kind + ' (thumbnail expired, open post)' : 'preview expired'}</span>'"></a>`;
+    onerror="this.parentNode.outerHTML='<span class=&quot;muted&quot;>${kind ? (kind === 'video' ? '🎥' : '📷') + ' ' + kind + ' (thumbnail unavailable, open post)' : 'preview unavailable'}</span>'"></a>`;
   if (r.role === 'web') return '<span class="muted">web article</span>';
   if (kind) return `<span class="muted">${kind === 'video' ? '🎥 video' : '📷 photo'}<br>(no thumbnail yet)</span>`;
   return '<span class="muted">text only</span>';
