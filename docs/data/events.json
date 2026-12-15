@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:25:14Z",
+"updated":"2026-12-15T19:30:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11111,7 +11111,8 @@
 "text":"Померла 12-річна дівчинка, яка отримала опіки через влучання безпілотника у Річківській громаді. Цю інформацію Суспільному підтвердив Річківський сільський голова Микола Солодовник.\n\n14 грудня в обласній військовій адміністрації повідомляли, що дівчинка перебуває у вкрай важкому стані. Дрон влучив у приватний житловий будинок, через що здійнялася пожежа. Внаслідок атаки загинув51-річний чоловік — ",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/JDUYy_9vyi6aS3GQUUY7wnVDObOzNEXNS4QVezS_WloEhW0AqO47ZI452pRJyaQWkesd9au7r30Tf5I3-1XxjsDp8kXWhHyESL3-qkvHph6f19g59VYLQYKQj1A3hvmtDBut-31ZLsgvH0MUZCNlkt5mpW6zxQgtgZFJ7js-8wPM-FS_pBPd6vr9riN5Epb29q8Izx6ny_mABDD70CxPxwvCAhW1WQVPepfAAZdyd3m-cgPUVXJ9Lf-RfBGOOH8feb_dPNvfOQGyF07ANAOlEFxPSgT4dH4ZTeixGBbTF20rW9-gF6YwGvtDYf7wl2a2AME4lQ_g1YxZXzLmvdk5mQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/JDUYy_9vyi6aS3GQUUY7wnVDObOzNEXNS4QVezS_WloEhW0AqO47ZI452pRJyaQWkesd9au7r30Tf5I3-1XxjsDp8kXWhHyESL3-qkvHph6f19g59VYLQYKQj1A3hvmtDBut-31ZLsgvH0MUZCNlkt5mpW6zxQgtgZFJ7js-8wPM-FS_pBPd6vr9riN5Epb29q8Izx6ny_mABDD70CxPxwvCAhW1WQVPepfAAZdyd3m-cgPUVXJ9Lf-RfBGOOH8feb_dPNvfOQGyF07ANAOlEFxPSgT4dH4ZTeixGBbTF20rW9-gF6YwGvtDYf7wl2a2AME4lQ_g1YxZXzLmvdk5mQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49887"
 },
 {
 "ch":"suspilne.media",
@@ -11121,7 +11122,8 @@
 "text":"Померла 13-річна дівчинка, поранена через російський удар у Річківській громаді. Померла 13-річна дівчинка, яка отримала опіки через влучання безпілотника у Річківській громаді. Цю інформацію Суспільному підтвердив Річківський сільський голова Микола Солодовник",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/sumy/1465949-pomerla-12-ricna-divcinka-poranena-cerez-rosijskij-udar-u-rickivskij-gromadi/"
 }
 ],
 "district":null,
@@ -11215,7 +11217,7 @@
 {
 "id":"suspilnenews/81091/kyiv",
 "first_t":"2026-12-15T19:23:10+00:00",
-"last_t":"2026-12-15T19:24:10+00:00",
+"last_t":"2026-12-15T19:29:16+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -11256,6 +11258,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"kharkivlife",
+"id":163140,
+"t":"2026-12-15T19:29:16+00:00",
+"url":"https://t.me/kharkivlife/163140",
+"text":"🔞 Перші кадри з місця влучань ,балістики в Києві завантажили в резерв\n\n(суворо 18+!)\n\n[ДИВИТИСЯ КАДРИ]",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -11263,8 +11275,36 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":3
+"sources":4
 }
+},
+{
+"id":"suspilnesumy/49889/sumy",
+"first_t":"2026-12-15T19:27:58+00:00",
+"last_t":"2026-12-15T19:27:58+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49889,
+"t":"2026-12-15T19:27:58+00:00",
+"url":"https://t.me/suspilnesumy/49889",
+"text":"У Сумах чути вибух.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49889"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }

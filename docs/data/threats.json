@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:25:14Z",
+"updated":"2026-12-15T19:30:22Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -9599,6 +9599,45 @@
 ],
 "url":"https://t.me/kharkivlife/163135",
 "text":"БПЛА на Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T19:30:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105340",
+"text":"🏍 Запорізька область: реактивні БпЛА на Запоріжжя, Комишуваху, Оріхів"
+},
+{
+"t":"2026-12-15T19:30:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105340",
+"text":"🏍 Запорізька область: реактивні БпЛА на Запоріжжя, Комишуваху, Оріхів"
+},
+{
+"t":"2026-12-15T19:26:30+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163139",
+"text":"Ще один БПЛА через Циркуни на місто\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
