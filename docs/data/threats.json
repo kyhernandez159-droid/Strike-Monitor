@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T06:00:24Z",
+"updated":"2026-12-15T06:05:14Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3577,6 +3577,56 @@
 ],
 "url":"https://t.me/kharkivlife/163081",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-15T06:01:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204507",
+"text":"Ше один реактивний з півночі курсом на Федорівку"
+},
+{
+"t":"2026-12-15T06:02:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66167",
+"text":"Реактивні БпЛА в напрямку Запоріжжя, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-15T06:00:28+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105083",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
+},
+{
+"t":"2026-12-15T06:01:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105084",
+"text":"🏍 Реактивні БпЛА в напрямку Запоріжжя"
 }
 ]
 }
