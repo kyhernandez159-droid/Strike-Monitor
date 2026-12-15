@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204732,
-"operatyvnohlep":239463,
+"eyes_everywhere_ua":204737,
+"operatyvnohlep":239469,
 "info_zp":178782,
 "suspilnezaporizhzhya":66190,
 "yuzhny_front_ZOV":29061,
-"kpszsu":105217,
+"kpszsu":105218,
 "suspilnenews":81052,
 "astrapress":133970,
 "zoda_gov_ua":70002,
@@ -22,11 +22,11 @@
 "mod_russia":69914,
 "opershtab23":17346,
 "gusev_36":8198,
-"exilenova_plus":36041,
+"exilenova_plus":36043,
 "bazabazon":51711,
 "shot_shot":103176,
 "suspilne_kharkiv":108545,
-"kharkivlife":163093,
+"kharkivlife":163094,
 "ihor_terekhov":5192,
 "suspilnednipro":75557,
 "dnepr_operativ":119849,
@@ -38,9 +38,9 @@
 "suspilnemykolaiv":80967,
 "suspilnepoltava":56697,
 "poltavskaODA":78937,
-"suspilnecherkasy":77842,
+"suspilnecherkasy":77843,
 "suspilnekherson":85722,
-"suspilnelviv":30665,
+"suspilnelviv":30666,
 "belgorod01":106450,
 "kurskadm":114177,
 "ivan_fedorov_zp":49471,
@@ -111,8 +111,8 @@
 "first_t":"2026-12-15T11:23:08+00:00",
 "last_t":"2026-12-15T11:30:36Z",
 "event_ids":[
-"suspilnenews/81052/mykolaiv",
-"suspilnemykolaiv/80967/mykolaiv"
+"suspilnemykolaiv/80967/mykolaiv",
+"suspilnenews/81052/mykolaiv"
 ],
 "alerted_at":"2026-12-15T11:35:15Z",
 "updates_sent":[]
@@ -159,11 +159,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T11:35:15Z",
+"last_run":"2026-12-15T11:45:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-15T10:40:30Z",
+"firms_last":"2026-12-15T11:45:19Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
