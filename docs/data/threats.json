@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T10:40:30Z",
+"updated":"2026-12-15T10:45:18Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5977,6 +5977,58 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108543",
 "text":"Реактивні БпЛА на Коломак, Краснопавлівку — Повітряні сили"
+},
+{
+"t":"2026-12-15T10:43:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66186",
+"text":"Реактивний БпЛА над Запоріжжям, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-15T10:41:55+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105204",
+"text":"🏍 Реактивний БпЛА над Миколаєвом. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T10:42:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105205",
+"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-15T10:42:15+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/80961",
+"text":"Реактивний БпЛА на Миколаїв з південного сходу — ПС ЗСУ."
 }
 ]
 }
