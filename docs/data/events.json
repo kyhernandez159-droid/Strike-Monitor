@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T07:50:16Z",
+"updated":"2026-12-15T07:55:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -5407,6 +5407,33 @@
 "t":"2026-12-15T07:40:34Z",
 "url":"https://suspilne.media/chernihiv/1465551-na-misci-pozezi-viavili-tilo-colovika-u-selisi-nizinskogo-rajonu-goriv-budinok/",
 "text":"На місці пожежі виявили тіло чоловіка: у селищі Ніжинського району горів будинок. У селищі Юність Вертіївської громади, що на Чернігівщині, 14 грудня горів будинок. На місці пожежі виявили тіло чоловіка. Більше про це читайте далі",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1465559/lutsk",
+"first_t":"2026-12-15T07:55:48Z",
+"last_t":"2026-12-15T07:55:48Z",
+"place_key":"lutsk",
+"city":"Lutsk",
+"region":"Volyn",
+"country":"UA",
+"lat":50.747,
+"lon":25.325,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1465559,
+"t":"2026-12-15T07:55:48Z",
+"url":"https://suspilne.media/lutsk/1465559-u-lucku-ta-luckomu-rajoni-v-avarii-zaginuli-dvoe-pisohodiv/",
+"text":"У Луцьку та Луцькому районі в аварії загинули двоє пішоходів. Дві смертельні аварії сталися у Луцьку та Піддубцях. Під колесами автомобілів загинули 67-річні чоловік та жінка. Обидва переходили дорогу пішохідними переходами",
 "role":"web",
 "media":null,
 "thumb":null

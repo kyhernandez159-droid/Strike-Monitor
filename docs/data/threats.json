@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T07:50:16Z",
+"updated":"2026-12-15T07:55:21Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -4364,6 +4364,95 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75341",
 "text":"Новый реактивный на Очаков\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T07:50:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204574",
+"text":"Ще один реактивний зі сходу до Софіївки"
+},
+{
+"t":"2026-12-15T07:52:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66173",
+"text":"Реактивний БпЛА на Запоріжжя, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-15T07:50:04+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105126",
+"text":"🏍 Реактивний БпЛА з півночі Київщини на північ Житомирщини"
+},
+{
+"t":"2026-12-15T07:50:04+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105126",
+"text":"🏍 Реактивний БпЛА з півночі Київщини на північ Житомирщини"
+},
+{
+"t":"2026-12-15T07:52:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105127",
+"text":"🏍 Реактивний БпЛА на Запоріжжя"
+},
+{
+"t":"2026-12-15T07:54:42+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105128",
+"text":"🏍 Сумщина: реактивний БпЛА курсом на Вороніж"
+},
+{
+"t":"2026-12-15T07:54:26+00:00",
+"region":"Leningrad",
+"country":"RU",
+"city":null,
+"lat":59.8,
+"lon":30.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/133956",
+"text":"За 2026 год над Ленобластью сбили более 1700 БПЛА, — власти\n\nОб этом пишет «Интерфакс» со ссылкой на властей региона. Утверждается, что в Ленинградской области "
 }
 ]
 }
