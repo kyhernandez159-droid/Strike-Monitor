@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T05:40:17Z",
+"updated":"2026-12-15T05:45:16Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -3503,6 +3503,67 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/80951",
 "text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моряя повідомили у Повітряних силах ЗСУ."
+},
+{
+"t":"2026-12-15T05:39:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204486",
+"text":"Реактивний з півночі курсом на Славгород \nСлідкуємо"
+},
+{
+"t":"2026-12-15T05:42:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/204488",
+"text":"Реактивний від Славгорода курс Максимівка"
+},
+{
+"t":"2026-12-15T05:42:14+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105081",
+"text":"🏍 Черкащина: реактивний БпЛА курсом на Чигирин"
+},
+{
+"t":"2026-12-15T05:42:51+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105082",
+"text":"🏍 Волинь: реактивний БпЛА курсом на Маневичі"
+},
+{
+"t":"2026-12-15T05:42:48+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/77826",
+"text":"❗️Реактивний БпЛА курсом на Чигирин, повідомили у Повітряних силах."
 }
 ]
 }
