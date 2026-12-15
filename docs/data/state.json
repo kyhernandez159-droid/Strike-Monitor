@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":204277,
-"operatyvnohlep":239088,
+"eyes_everywhere_ua":204284,
+"operatyvnohlep":239093,
 "info_zp":178735,
 "suspilnezaporizhzhya":66159,
 "yuzhny_front_ZOV":29055,
-"kpszsu":105064,
+"kpszsu":105065,
 "suspilnenews":81037,
 "astrapress":133947,
 "zoda_gov_ua":69996,
@@ -29,7 +29,7 @@
 "kharkivlife":163077,
 "ihor_terekhov":5184,
 "suspilnednipro":75544,
-"dnepr_operativ":119824,
+"dnepr_operativ":119825,
 "vilkul":19079,
 "suspilneodesa":84712,
 "odesa_infoo":75304,
@@ -42,7 +42,9 @@
 "suspilnekherson":85715,
 "suspilnelviv":30655,
 "belgorod01":106435,
-"kurskadm":114158
+"kurskadm":114158,
+"ivan_fedorov_zp":49470,
+"prozaporizhzhia":5310
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -123,7 +125,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-15T01:50:15Z",
+"last_run":"2026-12-15T01:55:21Z",
 "errors":[],
 "firms_last":"2026-12-15T01:25:14Z",
 "archive_queue":[],
