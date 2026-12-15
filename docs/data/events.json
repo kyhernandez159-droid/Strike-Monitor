@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T09:30:24Z",
+"updated":"2026-12-15T09:35:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -5934,6 +5934,35 @@
 "url":"https://suspilne.media/culture/1465612-na-kiivsini-zgorila-cerkva-xix-stolitta-aka-pricina/",
 "text":"На Київщині згоріла церква XIX століття: яка причина. У Перемозі Броварського району згоріла дерев'яна церква XIX століття. За попередніми даними, пожежа сталася через нещасний випадок",
 "role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/49870/sumy",
+"first_t":"2026-12-15T09:31:44+00:00",
+"last_t":"2026-12-15T09:31:44+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49870,
+"t":"2026-12-15T09:31:44+00:00",
+"url":"https://t.me/suspilnesumy/49870",
+"text":"Війська РФ атакували Великочернеччинський старостат. Внаслідок влучання 2 КАБів пошкоджено 5 приватних садиб. Один з житлових будинків зруйнований повністю. Люди не постраждали, повідомили в МВА.",
+"role":"regional",
 "media":null,
 "thumb":null
 }
