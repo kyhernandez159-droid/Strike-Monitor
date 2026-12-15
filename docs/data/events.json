@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T19:35:14Z",
+"updated":"2026-12-15T19:40:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -11217,14 +11217,16 @@
 {
 "id":"suspilnenews/81091/kyiv",
 "first_t":"2026-12-15T19:23:10+00:00",
-"last_t":"2026-12-15T19:29:16+00:00",
+"last_t":"2026-12-15T19:35:54+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"civilian"
+],
 "weapons":[
 "missile"
 ],
@@ -11237,7 +11239,8 @@
 "text":"Вибухи в Києві, повідомляють наші кореспонденти. У столиці оголошена ракетна загроза.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81091"
 },
 {
 "ch":"monitorwarr",
@@ -11247,7 +11250,8 @@
 "text":"По балістичних цілях чисто. Пролунали вибухи в Києві.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/monitorwarr/44253"
 },
 {
 "ch":"vitaliy_klitschko",
@@ -11257,7 +11261,8 @@
 "text":"Вибухи в місті. Столиця під атакою балістики.\nПеребувайте в укриттях!",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8438"
 },
 {
 "ch":"kharkivlife",
@@ -11267,7 +11272,19 @@
 "text":"🔞 Перші кадри з місця влучань ,балістики в Києві завантажили в резерв\n\n(суворо 18+!)\n\n[ДИВИТИСЯ КАДРИ]",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163140"
+},
+{
+"ch":"truexanewsua",
+"id":150593,
+"t":"2026-12-15T19:35:54+00:00",
+"url":"https://t.me/truexanewsua/150593",
+"text":"🤯Горять автівки в районі зупинки громадського транспорту після атаки рф у Києві, – місцеві канали та ЗМІ.\n\nКличко уточнив, що це сталося внаслідок падіння уламків на проїжджу частину дороги, кіоски та автомобілі поруч. Попередньо, є постраждалі.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/mt9FfdyS4MCSgKeV1k66QO17o16qo5HpdRBPv_l8NJqjb7iZc6dEb5NKJw0f9rbUItOOW6d4DaznGGSr6gHkS-chrdXXvzknx3y7hZyt31mKCmOxDL01wErW_1WklmXUv3TxXUIukT8bG62yAS_qJFRI9x6-7sWKWZ-W-jY3HvOmn4nGpV6Q16BIWgo9oADJeo92rPreLU9i7436n_dAkHWT75Ty6peE1IPP0Wt3HMZbHnHwIqrJ_bmkeV5dPeU3WTFO0kQY7cuydKVO22R9wy8n-WdGI6V6BOpSH-gd5sQEbn3gRdvTV3kRSNBDCcQhtjmF20HhpeZ2ASLAOEBeEw",
+"archive":"https://web.archive.org/web/2/https://t.me/truexanewsua/150593"
 }
 ],
 "district":null,
@@ -11275,7 +11292,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":4
+"sources":5
 }
 },
 {
@@ -11305,6 +11322,38 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"vitaliy_klitschko/8439/kyiv",
+"first_t":"2026-12-15T19:38:47+00:00",
+"last_t":"2026-12-15T19:38:47+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8439,
+"t":"2026-12-15T19:38:47+00:00",
+"url":"https://t.me/vitaliy_klitschko/8439",
+"text":"В Оболонському районі падіння уламків на проїжджу частину дороги, кіоски та автомобілі поруч. \nПопередньо, є постраждалі.\nЕкстрені служби прямують на місце.",
+"role":"official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8439"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+]
+}
 }
 ]
 }

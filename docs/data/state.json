@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205126,
-"operatyvnohlep":239770,
+"eyes_everywhere_ua":205135,
+"operatyvnohlep":239776,
 "info_zp":178922,
 "suspilnezaporizhzhya":66218,
 "yuzhny_front_ZOV":29071,
@@ -11,19 +11,19 @@
 "zoda_gov_ua":70034,
 "synegubov":28639,
 "dnipropetrovskaODA":34029,
-"odeskaODA":23193,
+"odeskaODA":23201,
 "VA_Kyiv":23431,
 "chernigivskaODA":33338,
 "khersonskaODA":73547,
 "dsns_telegram":83263,
 "Ukrenergo":5744,
-"truexanewsua":150592,
+"truexanewsua":150593,
 "monitorwarr":44253,
 "mod_russia":69927,
 "opershtab23":17346,
 "gusev_36":8199,
 "exilenova_plus":36055,
-"bazabazon":51728,
+"bazabazon":51729,
 "shot_shot":103193,
 "suspilne_kharkiv":108581,
 "kharkivlife":163141,
@@ -33,7 +33,7 @@
 "vilkul":19089,
 "suspilneodesa":84754,
 "odesa_infoo":75968,
-"vitaliy_klitschko":8438,
+"vitaliy_klitschko":8439,
 "suspilnesumy":49889,
 "suspilnemykolaiv":81001,
 "suspilnepoltava":56727,
@@ -258,9 +258,19 @@
 ],
 "alerted_at":"2026-12-15T17:55:16Z",
 "updates_sent":[]
+},
+"UA|Kyiv city":{
+"first_t":"2026-12-15T19:23:10+00:00",
+"last_t":"2026-12-15T19:38:47Z",
+"event_ids":[
+"suspilnenews/81091/kyiv",
+"vitaliy_klitschko/8439/kyiv"
+],
+"alerted_at":"2026-12-15T19:40:19Z",
+"updates_sent":[]
 }
 },
-"last_run":"2026-12-15T19:35:14Z",
+"last_run":"2026-12-15T19:40:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -496,7 +506,13 @@
 "https://t.me/kharkivlife/163132":"https://web.archive.org/web/2/https://t.me/kharkivlife/163132",
 "https://t.me/suspilnesumy/49887":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49887",
 "https://suspilne.media/sumy/1465949-pomerla-12-ricna-divcinka-poranena-cerez-rosijskij-udar-u-rickivskij-gromadi/":"https://web.archive.org/web/2/https://suspilne.media/sumy/1465949-pomerla-12-ricna-divcinka-poranena-cerez-rosijskij-udar-u-rickivskij-gromadi/",
-"https://t.me/suspilnesumy/49889":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49889"
+"https://t.me/suspilnesumy/49889":"https://web.archive.org/web/2/https://t.me/suspilnesumy/49889",
+"https://t.me/suspilnenews/81091":"https://web.archive.org/web/2/https://t.me/suspilnenews/81091",
+"https://t.me/monitorwarr/44253":"https://web.archive.org/web/2/https://t.me/monitorwarr/44253",
+"https://t.me/vitaliy_klitschko/8438":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8438",
+"https://t.me/kharkivlife/163140":"https://web.archive.org/web/2/https://t.me/kharkivlife/163140",
+"https://t.me/truexanewsua/150593":"https://web.archive.org/web/2/https://t.me/truexanewsua/150593",
+"https://t.me/vitaliy_klitschko/8439":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8439"
 },
 "wave_last":"2026-12-15T17:25:15Z",
 "last_feed_ids":{
