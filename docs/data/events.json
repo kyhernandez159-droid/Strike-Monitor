@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T10:00:27Z",
+"updated":"2026-12-15T10:05:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -1588,7 +1588,7 @@
 "text":"На Полтавщині 33-річного чоловіка підозрюють у смертельному побитті батька \n\nУ селі Калайдинці Лубенської громади на Полтавщині виявили чоловіка без ознак життя. За підозрою у спричиненні йому смертельних тілесних ушкоджень затримали 33-річного сина загиблого.",
 "role":"regional",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/aSNX16jeGlmZnpxHU6i3mWWpXJsWLLaO5cJECVwOiS1M7yNL2tGR_MKV60GGdWP80iP0whTLOlSto8EZWvp__gzzKSobMMSU4QvD0NasBXkptcm-Pc-orDWSFXJMEG1IR124MwgMGrSxj2UxyhhNkWdmUKmVcSCvswRNJELHStDLi3mI0h3aahBtOADFYm2oJfwVEIVJ1jSTaE3m98hJWobsdhTKKdTi0t_Jmn3LVj3WFTrLTzFC5BRSRNjID8VbuMHVmSKcmH9TIAmrfOBbct0jIefLrkhkU4VUQg3JokBqo-7wDsJFoHZksAZukE16q7W2LkZMu4-PycFrdk930Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/qaxJ4_MG_6-4jWiPwAk78ONzblMMgHMJYzcjBdk-uNQRW1j3BCQMflg23Y8IXJ8eMvnIGuF9A3tOCUR57L9miLFJhjdRlbLf4chjJUmVia4ygKbm0jqYGsfEENi0vzH6JHDWThvkr9BmVLjMKdoYQLfNfrsoqnHeXUpFZZOxywPvpqE7tTy35lgs1zY96q6oo6K7LAckFyxci29IhTYeZUMSJvT90O_TcpLtgzXBGImKsRxQqtnNszQmA_XBMDQNujFdt-pfxSxivjodgYkhpT6tdUVev_7JWRT8D6d9YW2Ap2XreId0I-c0okdSqydKh5VzShGNCeldapAZR_XczA.jpg"
 }
 ],
 "confirm":{}
@@ -6000,6 +6000,34 @@
 "zoda_gov_ua"
 ]
 }
+},
+{
+"id":"dnepr_operativ/119842/region:Dnipropetrovsk",
+"first_t":"2026-12-15T10:04:34+00:00",
+"last_t":"2026-12-15T10:04:34+00:00",
+"place_key":"region:Dnipropetrovsk",
+"city":null,
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.3,
+"lon":35.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":119842,
+"t":"2026-12-15T10:04:34+00:00",
+"url":"https://t.me/dnepr_operativ/119842",
+"text":"⚠️ Смертельна ДТП на Дніпропетровщині: фура наїхала на жінку та протягнула її близько 100 метрів.\n\nАварія сталася в Авдотівці. За словами водія, жінка намагалася перебігти дорогу в невстановленому місці. Вона не подивилася в бік вантажівки, після чого фуру занесло на неї та відкинуло на узбіччя.\n\nЖінка загинула на місці. Обставини ДТП з’ясовує поліція.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/r2j0c5EQdxjjIoBThw2lRvBJIUhXi555FdbBfEbWFAIS6E2MXg467Q9Ilou7EJt4K0dxj6fiOPuyzlnBzzTFWVGCOA9xefSPnyrioPP--WNNZZvvePsdvxH1NR8a1ZrI-tgfCdMcUuJpDzSeNmiARfyC2fdwNLKcIWVXHAPF3ZMBT6I_ncmDHgj-kXVnDBNTPYI_gVtmMwL5tjiqQNIyyEgIVSPlgOtlnXpFAChUKz06TfnJjwou4OgbWy8jFXeiiluw2WJL9HxyF0oba2f67w4E0xPEAWGmno4s433vkI8F9aOgLIM45Q5fcQltwZuL__vOpH3M52my8yI30goPKQ",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119842"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
