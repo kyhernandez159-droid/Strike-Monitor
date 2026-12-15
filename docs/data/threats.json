@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T10:30:24Z",
+"updated":"2026-12-15T10:35:15Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -5888,6 +5888,30 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/75427",
 "text":"Очаків 1\nКордон 1\nВ морі 3, всі реактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-15T10:33:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105198",
+"text":"🏍 Реактивний БпЛА на Запоріжжя"
+},
+{
+"t":"2026-12-15T10:34:36+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/75434",
+"text":"В морі три реактивних✈️"
 }
 ]
 }
