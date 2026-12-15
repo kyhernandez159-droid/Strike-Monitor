@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T21:55:14Z",
+"updated":"2026-12-15T22:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -4253,7 +4253,7 @@
 "text":"‼️Семеро людей, у тому числі одна дитина, постраждали внаслідок ворожої атаки на Запоріжжя. \n\nросіяни ударили керованими авіабомбами по обласному центру. Є руйнування житла та нежитлових будівель. \n\nУсім постраждалим надається необхідна медична допомога.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/mQXTl1Hfa94KrTs7XJEPMyTdyaaqRJSS5I85RqEoybRPsWgNOh-GQLhNB9HEuLsaWzft_vVV8Q4Q7s1L4wMoosbOgllGgiPzXNuglKb1LRq1r7VFgBBqUgIYztVGAI3X9MxMRk0sZL0x_XiklN4aSpn3W41R2yA_V_LQV-4L6Rb-bVhnLbvTI60zhCdR8zsh2IqJ2ZzU9IlGo0usa7dMmHV4exak0se4nBpYRBTJHf3fE4gyfhEgRznuYQJdBleF7Zg2WsHdGJMLMev4fIfIS-8cuCFzdMjU-CbSV7NONWafzAwKBMGohWbPg1hdS2WRf-6EGDaIjcuncOSkU04peQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/sTSE7q2klH1sTFPrB4Q1e6U30Wt77lINdmHVpcU_9YGo8JLV8VMyMjv_SK2iGzqTqhz4TuEe5_oG7DSsY_1IILX1m0m5Gidkfb3z5z8ixYgrsH4fhyLES4dAoy_Sv25zW0R3PDfs5qALli177aqIuiAYBGb4rH7G_HWm0jfhu2UcdnJiA2sZsEWP5agxZRbclpqaMUQo1hT8UWQEEFfl9P74CwS2Cj4d4QQxQ52BRpQHACBPCbWn_wWTCAEnBiReprl6ZBL6F9yzVkQQRAiyhlO0lo4ERK9kv4D2j99QiGhjRf0NrlUAzeL_jykK5tq0vFpqAuA3RyMs4Z6bUEyw-w.jpg"
 }
 ],
 "confirm":{
@@ -12782,6 +12782,33 @@
 "url":"https://t.me/suspilnesumy/49893",
 "text":"Російська «Молнія» влучила в дах багатоквартирного житлового будинку у Ковпаківському районі Сум пізно увечері, повідомили у МВА.\n\nПопередньо пошкоджено скління вікон та балконних рам. \n\nЗа попередньою інформацією, без поранених.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/205307/zaporizhzhia",
+"first_t":"2026-12-15T21:58:08+00:00",
+"last_t":"2026-12-15T21:58:08+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":205307,
+"t":"2026-12-15T21:58:08+00:00",
+"url":"https://t.me/eyes_everywhere_ua/205307",
+"text":"Максимівка вибух, попередньо без фіксації/акустики",
+"role":"local",
 "media":null,
 "thumb":null
 }

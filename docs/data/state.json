@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205306,
-"operatyvnohlep":239889,
+"eyes_everywhere_ua":205307,
+"operatyvnohlep":239890,
 "info_zp":178941,
 "suspilnezaporizhzhya":66226,
 "yuzhny_front_ZOV":29071,
@@ -32,7 +32,7 @@
 "dnepr_operativ":119904,
 "vilkul":19089,
 "suspilneodesa":84756,
-"odesa_infoo":75971,
+"odesa_infoo":75973,
 "vitaliy_klitschko":8446,
 "suspilnesumy":49893,
 "suspilnemykolaiv":81009,
@@ -49,7 +49,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-15T05:48:26+00:00",
-"last_t":"2026-12-15T21:10:28Z",
+"last_t":"2026-12-15T21:58:08Z",
 "event_ids":[
 "ProZaporizhzhia/5320/zaporizhzhia",
 "dsns_telegram/83205/zaporizhzhia",
@@ -80,6 +80,7 @@
 "eyes_everywhere_ua/204997/zaporizhzhia",
 "eyes_everywhere_ua/205000/zaporizhzhia",
 "eyes_everywhere_ua/205006/zaporizhzhia",
+"eyes_everywhere_ua/205307/zaporizhzhia",
 "info_zp/178745/zaporizhzhia",
 "info_zp/178748/zaporizhzhia",
 "info_zp/178799/zaporizhzhia",
@@ -311,10 +312,8 @@
 ]
 }
 },
-"last_run":"2026-12-15T21:55:14Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-15T22:00:31Z",
+"errors":[],
 "firms_last":"2026-12-15T21:20:17Z",
 "archive_queue":[],
 "archived":{
