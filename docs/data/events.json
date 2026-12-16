@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T21:35:18Z",
+"updated":"2026-12-16T21:40:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57547,12 +57547,24 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Pfr0ymeI_XxVGPXlPuDJvPUcMsxchhF3QnX_Urh56xCG6XhTgcHAWiPbYdDJY5lfJBY4Sg0a0EkktQWrz8-eAvjf8V9Mj_9c-gwqv0I7Me3JrtovHwwqF4XXBgOeHTSke_HREuMVbN8x_6sKMUHWq4gBQwalzouEhZg88vRSGSFgUr2H-mVooljW0eh2NXRMK-e4z0dg9V0wa_eAvg_O0pu2-qWPQRmLkJpiBKdFF8njQ9XRbIG-XknYr_foIK1kJAucVv5GHK4EmpktBhXkNvtS8wmzL3PHHQMVWDK1FXk22lMXr-4mhNzJEenCLgxFuTIAV5sbK4kiWSrpakTCGA"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":206506,
+"t":"2026-12-16T21:38:50+00:00",
+"url":"https://t.me/eyes_everywhere_ua/206506",
+"text":"Наслідки атаки",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/EHZwG6KvNnIGFHHUQ_d3y-jj7V_E024g5cuf25cRiE9OjPNERq8JusRD8cTNje5Hc8agYdzT4-g8TygKuWAqIH7wwrMCzBDCktcXUCrYIjI0CaoNh8qDgFPCpm-5OgioxSt1taTDWa23lwAqj-nd_dtrXnvlqtRCEad-ISH9BtS64LmHKYe4wQuBUMIJ-uUkix9vj8okHcTsXQ9yfn6joiwCSfl1JXmX2FgXFkOIr4MlzpHcovliyzYcSFFHSMI2XS8ucrK1GAm_8JrqbYjmRrz3BbS53GCFsyDWmpKxoLf_wwLBYHTUxa_LKF4tfnK1bpR5pHHGtvl9iujDXSDTdg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"suspilne_kharkiv/108760/kharkiv",
