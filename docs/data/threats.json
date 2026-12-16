@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T21:25:14Z",
+"updated":"2026-12-16T21:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19735,6 +19735,20 @@
 ],
 "url":"https://t.me/kpszsu/105605",
 "text":"🏍 Реактивний БпЛА курсом на Дніпро з півдня."
+},
+{
+"t":"2026-12-16T21:28:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240905",
+"text":"«Молнія» на аеропорт від Наталівки"
 }
 ]
 }
