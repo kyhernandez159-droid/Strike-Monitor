@@ -277,6 +277,12 @@
       "lang": "en",
       "default_place": null,
       "note": "AMK Mapping (independent analyst): Su-34/35, Tu-22M3 flights and KAB/missile launches, in English. Warnings only."
+    },
+    {
+      "handle": "GeneralStaffZSU",
+      "role": "genstaff",
+      "default_place": null,
+      "note": "Ukraine General Staff: 08:00 report with daily clashes, air strikes, KABs, kamikaze drones, shelling"
     }
   ],
   "feeds": [

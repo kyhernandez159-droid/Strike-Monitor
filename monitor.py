@@ -30,6 +30,7 @@ from zoneinfo import ZoneInfo
 
 from frontline import fetch_frontline
 from geoconfirmed import fetch_geoconfirmed
+from genstaff import parse_genstaff
 from places import find_places_en, find_places, place_by_key, zp_district
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -829,6 +830,7 @@ def main():
         if "avn" not in t:
             t["avn"] = aviation_kind(t.get("text", ""))
     tallies = load("tallies.json", {})
+    genstaff_days = load("genstaff.json", {})
     last_ids = state.setdefault("last_ids", {})
     errors = []
     prev_run = state.get("last_run")
@@ -842,6 +844,12 @@ def main():
             errors.append(f"{h}: {e}")
             continue
         for p in posts:
+            if ch.get("role") == "genstaff":  # official daily counts, not strike reports
+                g = parse_genstaff(p["text"])
+                if g:
+                    g["url"] = f"https://t.me/{h}/{p['id']}"
+                    genstaff_days[g["date"]] = g
+                continue
             if ch.get("role") == "airforce":
                 tl = parse_tally(p["text"])
                 if tl:
@@ -898,7 +906,7 @@ def main():
 
     events = [e for e in events if now - parse_t(e["last_t"]) <= keep]
     events.sort(key=lambda e: e["first_t"])
-    threats = [t for t in threats if now - parse_t(t["t"]) <= timedelta(days=7)]
+    threats = [t for t in threats if now - parse_t(t["t"]) <= (keep if t.get("avn") else timedelta(days=7))]
 
     air = None
     # optional feeds
@@ -996,6 +1004,7 @@ def main():
     save("events.json", {"updated": iso(now), "events": events})
     save("threats.json", {"updated": iso(now), "threats": threats})
     save("tallies.json", dict(sorted(tallies.items())[-120:]))
+    save("genstaff.json", dict(sorted(genstaff_days.items())[-120:]))
     save("alerts.json", {"alerts": history[-500:]})
     for e in errors:
         print("WARN", e, file=sys.stderr)

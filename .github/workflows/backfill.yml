@@ -1,0 +1,30 @@
+name: backfill
+on:
+  workflow_dispatch:
+    inputs:
+      days: {description: "Days of impacts to backfill", required: false, default: "15"}
+      gs_days: {description: "Days of General Staff reports", required: false, default: "35"}
+permissions:
+  contents: write
+concurrency:
+  group: strike-monitor
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env: {DAYS: "${{ inputs.days }}", GS: "${{ inputs.gs_days }}"}
+        run: python tools/backfill.py "$DAYS" "$GS"
+      - run: |
+          git config user.name "strike-monitor"
+          git config user.email "strike-monitor@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "data: history backfill"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep 5; done
+          exit 1

@@ -364,5 +364,21 @@ class TestAviation(unittest.TestCase):
         self.assertEqual(find_places_en("back to Kursk Oblast")[0]["region"], "Kursk")
 
 
+class TestGenStaff(unittest.TestCase):
+    def test_parse(self):
+        from genstaff import parse_genstaff
+        t = ("Оперативна інформація станом на 08:00 15.12.2026 щодо відбиття російського вторгнення\n"
+             "Протягом минулої доби зафіксовано 152 бойові зіткнення.\n"
+             "Учора противник завдав 21 авіаційного удару, під час цих ударів скинув 65 керованих авіабомб. Крім того, "
+             "загарбники застосували 6210 дронів-камікадзе та здійснили 1612 обстрілів населених пунктів і позицій наших військ.\n"
+             "На Покровському напрямку наші оборонці зупинили 38 атак.\n"
+             "На Оріхівському напрямку минулої доби ворог штурмових дій не проводив.")
+        g = parse_genstaff(t)
+        self.assertEqual((g["date"], g["clashes"], g["airstrikes"], g["kabs"], g["drones"], g["shelling"]),
+                         ("2026-12-15", 152, 21, 65, 6210, 1612))
+        self.assertEqual(g["directions"], {"Pokrovsk": 38, "Orikhiv": 0})
+        self.assertIsNone(parse_genstaff("Оперативна інформація станом на 22:00 14.12.2026"))
+
+
 if __name__ == "__main__":
     unittest.main()
