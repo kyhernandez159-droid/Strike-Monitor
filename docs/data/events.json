@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T13:25:18Z",
+"updated":"2026-12-16T13:30:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -53115,7 +53115,7 @@
 "text":"Вибух автомобіля в Одесі кваліфікували як теракт та відкрили кримінальне провадження, повідомили в СБУ.",
 "role":"national",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/fxA_YBcTjAnWDGD8c0Esqq4f5QuSx96vU0P3spa23EunkouFmHEbiwlLMKo4oUz5U8szWD1ZXwCStjSAYysJq4uMYhXetK7nR3IuCbZl7wB4ehoIpf8cSCtnTd2lpsw2rtGDPlWzCUPAfCpz75nbCf6Wq_mrAT6UMRjcBX0aKdUFRCaQxNow0z_aD74dwVqXvovVCdD8Hed16CSlwqvq3YZ1LGqXOiXEWGQqz9kn3qPegqd0qzl8BK538LIrUKztQ56BMQbJEgOiSIIhuESFZBETb9gQix8RP1IRwWVt03uwWuusx2UWng1CcfPZjvDjksz5R6CFVK2spDzbQRVVhg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/HD4RcRdtsRgBp6_LVRIkXoXC8HashiSQ1pHybYPnj-Ola4NruoYYZUvP40AlgbhWeuWXxHxKZLtfScI9jd13b2A6yp6C0_SBiF1O9RjT5mWmiPCbRgSD4r50-dJG9CLIn3LcyUf4SJd_XN3VWmnX3KmDXlHFCu0U_fvXl9tvHT7pcyKM48fK1eq0hiMbZeBFcV0evz924WPwgtvrGijOm_oM8DiWC-cpo6pevSAJlSoTXVNOCcGTLMPyddt8Ki1itIRsD6jYSrDaJVRH0f2vYNTtaHq04V3HnD9ut9gDu_m-2f3BFIJWCJfD85cxpyGFopgxaO2v0iiCerMevlSj7Q.jpg"
 },
 {
 "ch":"suspilneodesa",
@@ -53164,7 +53164,7 @@
 "text":"Вибух автомобіля в Одесі кваліфікували як теракт та відкрили кримінальне провадження, повідомили в СБУ.",
 "role":"national",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/fxA_YBcTjAnWDGD8c0Esqq4f5QuSx96vU0P3spa23EunkouFmHEbiwlLMKo4oUz5U8szWD1ZXwCStjSAYysJq4uMYhXetK7nR3IuCbZl7wB4ehoIpf8cSCtnTd2lpsw2rtGDPlWzCUPAfCpz75nbCf6Wq_mrAT6UMRjcBX0aKdUFRCaQxNow0z_aD74dwVqXvovVCdD8Hed16CSlwqvq3YZ1LGqXOiXEWGQqz9kn3qPegqd0qzl8BK538LIrUKztQ56BMQbJEgOiSIIhuESFZBETb9gQix8RP1IRwWVt03uwWuusx2UWng1CcfPZjvDjksz5R6CFVK2spDzbQRVVhg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/HD4RcRdtsRgBp6_LVRIkXoXC8HashiSQ1pHybYPnj-Ola4NruoYYZUvP40AlgbhWeuWXxHxKZLtfScI9jd13b2A6yp6C0_SBiF1O9RjT5mWmiPCbRgSD4r50-dJG9CLIn3LcyUf4SJd_XN3VWmnX3KmDXlHFCu0U_fvXl9tvHT7pcyKM48fK1eq0hiMbZeBFcV0evz924WPwgtvrGijOm_oM8DiWC-cpo6pevSAJlSoTXVNOCcGTLMPyddt8Ki1itIRsD6jYSrDaJVRH0f2vYNTtaHq04V3HnD9ut9gDu_m-2f3BFIJWCJfD85cxpyGFopgxaO2v0iiCerMevlSj7Q.jpg"
 },
 {
 "ch":"suspilneodesa",
@@ -53354,7 +53354,7 @@
 {
 "id":"suspilne_kharkiv/108651/region:Kharkiv",
 "first_t":"2026-12-16T11:33:31+00:00",
-"last_t":"2026-12-16T11:33:31+00:00",
+"last_t":"2026-12-16T13:18:47Z",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -53364,7 +53364,9 @@
 "targets":[
 "transport"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilne_kharkiv",
@@ -53375,10 +53377,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1466276,
+"t":"2026-12-16T13:18:47Z",
+"url":"https://suspilne.media/kharkiv/1466276-rosijskij-dron-vdariv-po-centru-optovoi-torgivli-na-harkivsini-poraneni-tri-zinki/",
+"text":"Російський дрон вдарив по центру оптової торгівлі на Харківщині: поранені три жінки. Російський безпілотник вдень 16 грудня атакував центр оптової торгівлі у селі Затишшя Харківського району. Поранення дістали троє жінок",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"eyes_everywhere_ua/205823/zaporizhzhia",
@@ -54373,6 +54387,33 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/bTo1JCNi_47WLUduKRvyht1vkQSiXElqtZcSF-BqvmfbNjlsqhQhM1PAObuF60mEyvT-L7yGbNpWO7aZZ9B6Tut8inPRWePEVIxX9BzTqer8Xh2gREjbP63jq_Li0bMxN4_A21yytlEfcFJO3LB6NotYJhNbp9RFliKvSityG2lm56Ie6Qws_vs77CLJqtH6VsyRA-_mHQMcs3MfdSGMM9_fCXOnxUBYshSgy3XJmgeVTfN72zBKnVNhf3-KJO_4jeX_MV8wIZHVWHY3BgrCBD0Oj5-b8wKDuHq0gm1KU-Ip25pdORDm3NnJ4BkbarZgcXaQp6Bn91Rbw7sptjTqhQ.jpg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/240346/zaporizhzhia",
+"first_t":"2026-12-16T13:26:37+00:00",
+"last_t":"2026-12-16T13:26:37+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":240346,
+"t":"2026-12-16T13:26:37+00:00",
+"url":"https://t.me/operatyvnohlep/240346",
+"text":"І нова мразь з Міллєрово прилетіла, курс на Новогупалівку",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
