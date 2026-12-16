@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T20:20:18Z",
+"updated":"2026-12-16T20:25:13Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -56852,7 +56852,7 @@
 {
 "id":"operatyvnohlep/240725/zaporizhzhia",
 "first_t":"2026-12-16T19:23:15+00:00",
-"last_t":"2026-12-16T19:46:53+00:00",
+"last_t":"2026-12-16T20:19:35+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -56860,7 +56860,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -56881,11 +56883,21 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66280,
+"t":"2026-12-16T20:19:35+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66280",
+"text":"За уточненими даними, жінка загинула в автомобілі внаслідок атаки російського БпЛА на Дніпровський район Запоріжжя.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/sL6LwS6wdFcKQ8A-u66nO1sp6gT3_7QJCuxi2XUGcNCExYwsYO0hlH8oDAnYuyJMCFTs0Zs086rZlEWhGlnpU2xqlZ6Dr1lF2OJXbvZhOlKGy2r5gcAY3PLycQAaePAfPXw_0Gv95n4K2qHZZbhvmg1QAPqzUbRhogWomnt6i29nYotJKM8gsE6ARjH1_0ArVHnqfiHbEU3CdUAZB5p74ozGG_Ts3cBDNJO7LmnGZzg4PwA3NYsVsIR6etTUkC-A0_q8oIqF9gFaQlTIhA07SlViU1F9neCUgNyV5oFuF6sGCm9MTDB_XkzZ_IyEsZGrr3Ngns7BReEj0G6mLbmrzg.jpg"
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -56962,6 +56974,33 @@
 "url":"https://t.me/info_zp/179094",
 "text":"🤞 Вибухи в Мелітополі та Бердянську",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"astrapress/134109/region:Donetsk",
+"first_t":"2026-12-16T20:22:26+00:00",
+"last_t":"2026-12-16T20:22:26+00:00",
+"place_key":"region:Donetsk",
+"city":null,
+"region":"Donetsk",
+"country":"UA",
+"lat":48.2,
+"lon":37.7,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134109,
+"t":"2026-12-16T20:22:26+00:00",
+"url":"https://t.me/astrapress/134109",
+"text":"В «ДНР» в результате атаки ВСУ погибли шесть человек, еще шестеро, включая подростка, пострадали, — «глава» оккупированной части Донецкой области Денис Пушилин",
+"role":"russia",
 "media":null,
 "thumb":null
 }
