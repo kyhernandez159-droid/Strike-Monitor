@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T00:05:16Z",
+"updated":"2026-12-16T00:10:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12847,6 +12847,33 @@
 "t":"2026-12-15T23:59:38+00:00",
 "url":"https://t.me/suspilnenews/81108",
 "text":"У Кропивницькому чути звук вибуху, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnenews/81109/kropyvnytskyi",
+"first_t":"2026-12-16T00:05:06+00:00",
+"last_t":"2026-12-16T00:05:06+00:00",
+"place_key":"kropyvnytskyi",
+"city":"Kropyvnytskyi",
+"region":"Kirovohrad",
+"country":"UA",
+"lat":48.508,
+"lon":32.262,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81109,
+"t":"2026-12-16T00:05:06+00:00",
+"url":"https://t.me/suspilnenews/81109",
+"text":"У Кропивницькому пролунав повторний вибух, інформують наші журналісти.",
 "role":"national",
 "media":null,
 "thumb":null
