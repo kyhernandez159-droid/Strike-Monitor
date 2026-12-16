@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205650,
-"operatyvnohlep":240121,
-"info_zp":178974,
+"eyes_everywhere_ua":205660,
+"operatyvnohlep":240126,
+"info_zp":178977,
 "suspilnezaporizhzhya":66236,
 "yuzhny_front_ZOV":29071,
 "kpszsu":105483,
@@ -22,7 +22,7 @@
 "mod_russia":69935,
 "opershtab23":17346,
 "gusev_36":8215,
-"exilenova_plus":36070,
+"exilenova_plus":36072,
 "bazabazon":51742,
 "shot_shot":103208,
 "suspilne_kharkiv":108624,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T07:40:41Z",
+"last_t":"2026-12-16T08:08:09Z",
 "major":false,
 "why":[],
 "event_ids":[
@@ -62,6 +62,7 @@
 "eyes_everywhere_ua/205602/zaporizhzhia",
 "eyes_everywhere_ua/205608/zaporizhzhia",
 "eyes_everywhere_ua/205612/zaporizhzhia",
+"eyes_everywhere_ua/205659/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -227,9 +228,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T08:05:19Z",
+"last_run":"2026-12-16T08:10:24Z",
 "errors":[],
-"firms_last":"2026-12-16T07:10:18Z",
+"firms_last":"2026-12-16T08:10:24Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
