@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T19:25:16Z",
+"updated":"2026-12-16T19:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19110,6 +19110,34 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/240723",
 "text":"Загалом по реактивних \n\n1 ГЕС \n1 Острів \n1 аеропорт \n2 на Дніпрорудне"
+},
+{
+"t":"2026-12-16T19:28:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66279",
+"text":"Декілька реактивних БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-16T19:27:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105592",
+"text":"🏍 Декілька реактивних БпЛА над Запоріжжям."
 }
 ]
 }
