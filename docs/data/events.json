@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T11:05:16Z",
+"updated":"2026-12-16T11:10:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50074,7 +50074,7 @@
 "text":"У Кропивницькому внаслідок російської атаки дронами вночі 16 грудня загинули двоє людей, повідомив начальник ОВА Райкович. \n\nЇхні тіла рятувальники знайшли під час гасіння пожежі в житловому будинку, розповіла Суспільному речниця ДСНС Васильків.",
 "role":"national",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/VflXMpDFBC1PF3lqF9dAlvFvTUFbOAYIiDLRPkKLSbR-oXM4s7fs37NBCWewR4vIs_t0YMizqSsrubYRBVLS041-pyftWb_tzYnOWQoh3fcac99XyP83W7FeMGON9sszfO25i9_nvTb-K1jMYiPbIBOdbcamn27q0cRJLAkCv44MVMTTeFdBvTJQM4ZHjpmBR9bmn-ivViEYxjCQ8WnmVfrgFf_r6OoqdYEYs15sRxaBICb4T3vKtLiwjGGusJGaGhv-Byee60dyYes5swW-zyFemvPEwWEsmQxrPeM9DQ2xJ3WfM7i5jRhKfjNSay943NQp9Wq9AD38q7dngsZfXA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/U3CbyG4rOnhSANKegak-_KAG2k9bgzDATSmcDJYkJZlgjrSOvTSkifdvsakFiW0HNv5RCgBgbrEbB8SfbX-H3mT-MfHnASKJ10VPWWoytNrGJ7_SCbJeKhVlTQYfezYZUv9u71EwbfjUKABz3vYNbHqYf-wiUwHqJKAKDd3vhZL3Y-sJmVC38U0Ojrzc71F0OONrvghQWKSciUnpplr0TiYhRF9Bt0fuZV0Nz24ygkoNonhOKODSp9jnfh4GdMYCxqzHjc1rSsDDdsyNIkXt8dfpPmtHe64m6FvMNnK_AljuQX0ULjyox7N_vTmCLC5JDSqiZaWT6A0wsDCXfV3hMQ.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -52890,7 +52890,7 @@
 {
 "id":"operatyvnohlep/240230/zaporizhzhia",
 "first_t":"2026-12-16T11:04:35+00:00",
-"last_t":"2026-12-16T11:04:35+00:00",
+"last_t":"2026-12-16T11:05:48+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -52908,6 +52908,45 @@
 "t":"2026-12-16T11:04:35+00:00",
 "url":"https://t.me/operatyvnohlep/240230",
 "text":"Вибух на Пісках/Космосі від FPV",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":205788,
+"t":"2026-12-16T11:05:48+00:00",
+"url":"https://t.me/eyes_everywhere_ua/205788",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"operatyvnohlep/240231/zaporizhzhia",
+"first_t":"2026-12-16T11:07:29+00:00",
+"last_t":"2026-12-16T11:07:29+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":240231,
+"t":"2026-12-16T11:07:29+00:00",
+"url":"https://t.me/operatyvnohlep/240231",
+"text":"Ще вибух на Космосі",
 "role":"local",
 "media":null,
 "thumb":null
