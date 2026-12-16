@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205667,
-"operatyvnohlep":240130,
+"eyes_everywhere_ua":205672,
+"operatyvnohlep":240134,
 "info_zp":178979,
-"suspilnezaporizhzhya":66236,
+"suspilnezaporizhzhya":66240,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105483,
+"kpszsu":105485,
 "suspilnenews":81120,
 "astrapress":134038,
 "zoda_gov_ua":70044,
@@ -26,7 +26,7 @@
 "bazabazon":51742,
 "shot_shot":103208,
 "suspilne_kharkiv":108625,
-"kharkivlife":163213,
+"kharkivlife":163214,
 "ihor_terekhov":5205,
 "suspilnednipro":75602,
 "dnepr_operativ":119920,
@@ -44,7 +44,7 @@
 "belgorod01":106500,
 "kurskadm":114225,
 "ivan_fedorov_zp":49486,
-"prozaporizhzhia":5346,
+"prozaporizhzhia":5351,
 "AMK_Mapping":42048,
 "GeneralStaffZSU":43200
 },
@@ -230,7 +230,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T08:20:18Z",
+"last_run":"2026-12-16T08:25:15Z",
 "errors":[],
 "firms_last":"2026-12-16T08:10:24Z",
 "archive_queue":[],
@@ -534,7 +534,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1466060
+"suspilne.media":1466071
 },
 "frontline_last":"2026-12-16T03:05:30Z",
 "geoconfirmed_last":"2026-12-16T07:10:18Z",
