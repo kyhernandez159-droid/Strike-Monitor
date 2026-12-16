@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T20:55:13Z",
+"updated":"2026-12-16T21:00:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19623,6 +19623,48 @@
 ],
 "url":"https://t.me/kpszsu/105602",
 "text":"🏍🛵 Близько семи ударних БпЛА над Запоріжжям."
+},
+{
+"t":"2026-12-16T20:59:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/206437",
+"text":"Село Бабурка\nКар'єри\nЗначкове\n\nТомаківка західніше БпЛА"
+},
+{
+"t":"2026-12-16T20:57:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240860",
+"text":"Космічний/Шевченківський ще уважно по БпЛА!"
+},
+{
+"t":"2026-12-16T20:55:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105603",
+"text":"🏍 Реактивний БпЛА курсом на Харків з півночі."
 }
 ]
 }
