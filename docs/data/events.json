@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T13:00:45Z",
+"updated":"2026-12-16T13:05:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -53907,7 +53907,7 @@
 "text":"Від початку повномасштабного вторгнення армія РФ близько 90 разів атакувала комбінат «Запоріжсталь». Загинули 13 працівників, ще 39 дістали поранень, розповів в.о. генерального директора комбінату Тарас Шевченко.\n\nПісля серпневих обстрілів лише за місяць із підприємства звільнилися майже 300 працівників, переважно через загрозу повторних атак.\n\nВнаслідок російських ударів на комбінаті пошкоджено с",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/VxlwrKWYimOAeNI8GNuF_JaA1oEs4Mm9B2y35ZQ0GwR9Hc_kQsAiOFYYbloT8sS2KrVI7xUdVDlHhgK1Uma0v3BpNl0To1SijFwCapU5IKqFuhCwWwoY4CmMXPxkMcrsiXKkzqykD_6u_xALp01-5FbYsXARFE2JnyjPn_QSMczMwgYHbDpq_Q2J5jiTcSPPS9Me13sbdIVmAKVxvlL5DEyC2jBlBgdTkvfQZDU2edWw-yziN6JG18mFyEUWWEVZHJ8dVykAqIQXrU0WTbrBuSAQQps_t2EQRMUQHNCkTbB2HMivUVOOHcrVVIPxiHBOniaVcHEKZvqRSL6nsPL5Hw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/DughnsnMg_pg6q7eoSTcXfVPHhHEm7_D0YWgMYZ7Oyip3LTAgoFtz2Gv4ONtpf6qV1eVC0_WOQ7o-MasPIEKxmwRefLoLCd668HVKHfDEMziy7sj9FSHA4roeL1qef-uBF7Czs9IJZAxZe306JHh5MmQH39THmCGPqxi6yDf89__Vd7G95kvLfhNTgWwvpZaw3dZ8hdo4iRa1fUrVH2mqd2SjmNlTJ7zEfjszzByOwqw23vVGmzvaNQMvYJxfoarOk4_iGJnUejebpghAnbHgNrbO6GP0AxC6BkQriZgfylN-Fldcv-YUiO-83QR4meqZ7G1ntDPQ1PDW1AIh_0Z7w.jpg"
 },
 {
 "ch":"ProZaporizhzhia",
@@ -54016,6 +54016,17 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134062,
+"t":"2026-12-16T13:01:00+00:00",
+"url":"https://t.me/astrapress/134062",
+"text":"Три человека погибли в результате российской атаки на Харьков, — ОВА\n\nТакже известно о 23 пострадавших, среди них один ребенок. \n\nОдна из погибших — 85-летняя женщина. Ее достали из-под завалов на 9 этаже.",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn1.telesco.pe/file/b4Okq6gF8FKulOlNFH3G_FxcRwkudZG0eYVd5N4VxGnignO_IiqMarhMwShmcCERgZWOyq1qErn2_FmqxssJVkmiO2_rbad5ko80ploC5pOEtAfz3cyzrzsKguEYYxivpBiYlrUDDkulZs9cTqjp4KhsTa8wlbEx6yH-grNxALddIB-sVb13XiKaBJd4xyU_0WU6fflANQsszZjHGsC4CbO00JQtJu2kO1qFxJz8FVuXgLZ3vDMX3lQkb2Sglc7vXH-aHoF7oGwWT5sNhlqPKfnuyQR11rbwdhFZOdS9WdXh2qN-fSHbKaWAEUnXvvfvZ63ouKNv8sphr7uW_sw8Yw",
+"followup":true
 }
 ],
 "district":null,
@@ -54023,8 +54034,9 @@
 "official":[
 "synegubov"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"operatyvnohlep/240299/region:Dnipropetrovsk",
@@ -54108,6 +54120,60 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"suspilne_kharkiv/108677/kharkiv",
+"first_t":"2026-12-16T13:02:54+00:00",
+"last_t":"2026-12-16T13:03:45+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108677,
+"t":"2026-12-16T13:03:39+00:00",
+"url":"https://t.me/suspilne_kharkiv/108677",
+"text":"Один з ударів по Холодногірському району Харкова прийшовся по приватному будинку. Одна людина перебуває під завалами, ще двоє людей поранені або з гострою реакцією на стрес, повідомив міський голова Ігор Терехов",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"kharkivlife",
+"id":163243,
+"t":"2026-12-16T13:03:45+00:00",
+"url":"https://t.me/kharkivlife/163243",
+"text":"❗️Один з ударів по Холодногірському районі прийшовся по приватному будинку. Одна людина знаходиться під завалами, ще двоє людей постраждали, — Терехов \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"ihor_terekhov",
+"id":5219,
+"t":"2026-12-16T13:02:54+00:00",
+"url":"https://t.me/ihor_terekhov/5219",
+"text":"Один з ударів по Холодногірському районі прийшовся по приватному будинку. Одна людина знаходиться під завалами, ще двоє людей постраждали.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"ihor_terekhov"
+],
+"sources":3
+}
 }
 ]
 }
