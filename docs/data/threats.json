@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:15:17Z",
+"updated":"2026-12-16T06:20:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -14495,6 +14495,62 @@
 ],
 "url":"https://t.me/gusev_36/8215",
 "text":"Отбой опасности атаки БПЛА в регионе!"
+},
+{
+"t":"2026-12-16T06:16:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205536",
+"text":"Ланцет над Водосховищем"
+},
+{
+"t":"2026-12-16T06:17:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240048",
+"text":"Ударний БпЛА «Ланцет» висить над водосховищем"
+},
+{
+"t":"2026-12-16T06:18:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105461",
+"text":"🛵  Ударний БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-16T06:19:34+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105462",
+"text":"🏍 Реактивний БпЛА на Харків з півдня."
 }
 ]
 }

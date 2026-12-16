@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:15:17Z",
+"updated":"2026-12-16T06:20:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -49549,7 +49549,7 @@
 "text":"Внаслідок російської атаки на Київ, яка сталася 15 грудня, постраждали 20 людей, повідомили в КМВА. Серед поранених четверо дітей, семеро людей загинули.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/soNlIQWQR1g_KewJr8dd4TBjL-kjhhmpiTs39w3Oq2qjLZt9LMkED9_KZJk2LknRL4aqDYzMA2u-0cW0yJQPEnioW0ckhxOgiC3s9ykng5OC08NA1HtTlCiZ2-nEOTl8lzHNirLt-0LBs-0J9adiDLQ-jdXVktyvr_iXc5C8cxBCLqASjvuBIQ7T7Mb2A7VLz3yE79pet1z8xqNoFXRiw7pLF_-XhwhBA2gLRN4U4RgKTuDQSiNTS3hCxgLDUdproshGxWpeXoEQ1IX3Fy2KdUGs_oKa71pPyC_xfGO3mGvMdMramT2cOdB1p9rvf5ZhlHzxrg0y_lyXgs7GRjgWIw.jpg"
 }
 ],
 "district":null,
@@ -49720,13 +49720,27 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/cKiA8MH23lWNcTpff9Djuw3WPGEM6RG6yRgZOZ0YxuvPm_CSKhYZt-Y0X3VhZHqmW-0dBzP1t9QQU9ivhJnDf2IWDrNXshdY6jx2ynsSVEZKs0L3gQwFbwh5axeFZhMLyKn7fArZrpovtdgYDtD3AYeqeLNzn9JqEMtPyRXLc05uFuJWlOUyiQrz2ceTG1NNMX_5N5HE_rbu3DtMwJlxq-Q5Rb2kVEZfOqy1aIUZ7_D5ixYjxs_FNXDgRkG_Q1aNj0UZvbOtDI-J_X67brzAhuk1yLx2OOaMoCdVaPaXJWTtVnDZp6nGbFKwC8ty00DvEsRPaW1wLrBxb3z5qHn3ug.jpg",
 "followup":true
+},
+{
+"ch":"dsns_telegram",
+"id":83299,
+"t":"2026-12-16T06:19:16+00:00",
+"url":"https://t.me/dsns_telegram/83299",
+"text":"‼️ UPD: до 18 зросла кількість постраждалих внаслідок російських авіаударів по Запоріжжю 15 грудня. Серед них - двоє дітей.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/LMcfovuaWE1ltJLnv7VVFcWXsckZp1CXmsgqjMkldaYBf1d151rqQTmXGJP0vnkDv1G2kmiGR4ZPgcikbgnhfBDGnTfCxEtS6D6fEV7Z3TMCQbO7DJcyIv8VkYwt2ayP7CmbFEOCHikz4RnfNQ5FncVeTdTiXZXnUeYbKOy4FXN05JkyQI2CcHh3umzQK640FvK4MVuWJGdG5BifrhRkBAx9r209CjiGumgETe9va6vYlA9u189M31PIZxuhqFybIPMxSb9NXtIgTQ8-w2ziTiVmYgRIPeEe5ofDmlJ_N9t_EsPNE8YIIyyJp70c7uXCwYNQiuFu22Ehauv7OFP99g.jpg",
+"followup":true
 }
 ],
 "district":"Oleksandrivskyi",
 "confirm":{
-"sources":5
+"sources":6,
+"official":[
+"dsns_telegram"
+]
 },
-"followups":1
+"followups":2
 },
 {
 "id":"suspilnesumy/49894/region:Sumy",
