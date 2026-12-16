@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T00:40:17Z",
+"updated":"2026-12-16T00:45:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12895,6 +12895,38 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"astrapress/134013/zaporizhzhia",
+"first_t":"2026-12-16T00:41:51+00:00",
+"last_t":"2026-12-16T00:41:51+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential",
+"industry"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134013,
+"t":"2026-12-16T00:41:51+00:00",
+"url":"https://t.me/astrapress/134013",
+"text":"В Запорожье до 18 человек розросло количество пострадавших в результате российского удара КАБами по Вознесеновскому району, — ОВА\n\nСреди пострадавших двое детей. Ранее бывший руководитель ОВА Иван Федоров сообщал, что среди раненых — 14-летний подросток.\n\nВС РФ атаковали Запорожье корректируемыми авиационными бомбами с дня 15 декабря. Под атакой были Хортицкий, Шевченковский, Заводской и Вознесено",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/S-Csxf40bCWpiri7AZgbs1CzBu4hF2uyVhV-dyK-0F4w3iPn7yKzPPa53Ps8Dk-KI4m_Zt7T_FM_WXuafyqR5_xOAVi9iwu3wtkKjtThG15tD2vz8VVCmhfW3H6cq5s7aakEuweUAS-JS8OpTvg-uo5bneB3WfB12QK2rhrjFqex-2HV80L_CSnO6sCM3Nkzs6EhUf3i6PJXuUzTGGNz2VfHdxlwljUTM3h-AoIL34JskP44Yfv73Dz6XZWXvJ1leJ0L6IhrRb-mw02wROLOvuNgn4kYYDb9muCbFmlvE4t08GSrc5FgKYY-6U-7rgaMPoo4mUVBZhpBKnw6wfXhJg.jpg"
+}
+],
+"district":"Voznesenivskyi",
+"confirm":{}
 }
 ]
 }
