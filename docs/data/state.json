@@ -1,15 +1,15 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205733,
-"operatyvnohlep":240178,
+"eyes_everywhere_ua":205739,
+"operatyvnohlep":240182,
 "info_zp":178988,
 "suspilnezaporizhzhya":66241,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105495,
+"kpszsu":105496,
 "suspilnenews":81126,
 "astrapress":134044,
 "zoda_gov_ua":70044,
-"synegubov":28679,
+"synegubov":28680,
 "dnipropetrovskaODA":34034,
 "odeskaODA":23203,
 "VA_Kyiv":23448,
@@ -19,15 +19,15 @@
 "Ukrenergo":5745,
 "truexanewsua":150621,
 "monitorwarr":44260,
-"mod_russia":69938,
+"mod_russia":69939,
 "opershtab23":17346,
 "gusev_36":8215,
 "exilenova_plus":36080,
 "bazabazon":51749,
 "shot_shot":103213,
-"suspilne_kharkiv":108628,
-"kharkivlife":163218,
-"ihor_terekhov":5205,
+"suspilne_kharkiv":108631,
+"kharkivlife":163220,
+"ihor_terekhov":5208,
 "suspilnednipro":75602,
 "dnepr_operativ":119921,
 "vilkul":19090,
@@ -38,14 +38,14 @@
 "suspilnemykolaiv":81017,
 "suspilnepoltava":56732,
 "poltavskaODA":79083,
-"suspilnecherkasy":77913,
+"suspilnecherkasy":77914,
 "suspilnekherson":85738,
 "suspilnelviv":30716,
 "belgorod01":106508,
 "kurskadm":114226,
 "ivan_fedorov_zp":49486,
 "prozaporizhzhia":5351,
-"AMK_Mapping":42051,
+"AMK_Mapping":42053,
 "GeneralStaffZSU":43200
 },
 "series":{
@@ -109,7 +109,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T08:19:20Z",
+"last_t":"2026-12-16T09:28:08Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -121,6 +121,7 @@
 "suspilne_kharkiv/108617/kharkiv",
 "suspilne_kharkiv/108624/kharkiv",
 "suspilne_kharkiv/108625/kharkiv",
+"suspilne_kharkiv/108631/kharkiv",
 "suspilnenews/81117/kharkiv"
 ],
 "alerted_at":"2026-12-16T06:35:17Z",
@@ -237,8 +238,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T09:25:15Z",
-"errors":[],
+"last_run":"2026-12-16T09:30:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-16T09:15:18Z",
 "archive_queue":[],
 "archived":{

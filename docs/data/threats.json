@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T09:25:15Z",
+"updated":"2026-12-16T09:30:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15887,6 +15887,90 @@
 ],
 "url":"https://t.me/kharkivlife/163218",
 "text":"❗️Реактивним дроном ворог атакував Київський район. Наслідки уточнюємо, — Терехов \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T09:27:55+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240179",
+"text":"🏍 БпЛА на Августинівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-16T09:27:05+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105496",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
+},
+{
+"t":"2026-12-16T09:27:05+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105496",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
+},
+{
+"t":"2026-12-16T09:27:10+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/synegubov/28680",
+"text":"🔻Ворог атакував БпЛА Київський район Харкова. \n\nУточнюємо наслідки."
+},
+{
+"t":"2026-12-16T09:25:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108629",
+"text":"Реактивний дрон атакував Київський район Харкова. Наслідки уточнюються, повідомив міський голова Ігор Терехов"
+},
+{
+"t":"2026-12-16T09:25:00+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/ihor_terekhov/5206",
+"text":"Реактивним дроном ворог атакував Київський район. Наслідки уточнюємо."
 }
 ]
 }
