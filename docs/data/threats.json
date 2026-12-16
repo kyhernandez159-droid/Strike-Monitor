@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T22:55:15Z",
+"updated":"2026-12-16T23:00:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -20175,6 +20175,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/206544",
 "text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-16T22:55:34+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/240945",
+"text":"Виліз повз Василівку курсом на водосховище \n\nЩе 1 реактивний з Донеччини на Гуляйполе"
+},
+{
+"t":"2026-12-16T22:58:14+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105616",
+"text":"🏍 Харківщина:  Реактивний БпЛА курсом на Люботин."
 }
 ]
 }
