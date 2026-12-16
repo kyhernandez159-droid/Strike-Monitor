@@ -1,15 +1,15 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206068,
-"operatyvnohlep":240521,
-"info_zp":179046,
+"eyes_everywhere_ua":206074,
+"operatyvnohlep":240524,
+"info_zp":179050,
 "suspilnezaporizhzhya":66263,
 "yuzhny_front_ZOV":29076,
-"kpszsu":105570,
+"kpszsu":105571,
 "suspilnenews":81149,
-"astrapress":134083,
+"astrapress":134085,
 "zoda_gov_ua":70070,
-"synegubov":28722,
+"synegubov":28723,
 "dnipropetrovskaODA":34053,
 "odeskaODA":23213,
 "VA_Kyiv":23467,
@@ -31,7 +31,7 @@
 "suspilnednipro":75632,
 "dnepr_operativ":119951,
 "vilkul":19099,
-"suspilneodesa":84793,
+"suspilneodesa":84794,
 "odesa_infoo":76272,
 "vitaliy_klitschko":8447,
 "suspilnesumy":49921,
@@ -40,11 +40,11 @@
 "poltavskaODA":79152,
 "suspilnecherkasy":77937,
 "suspilnekherson":85746,
-"suspilnelviv":30740,
+"suspilnelviv":30741,
 "belgorod01":106533,
 "kurskadm":114244,
 "ivan_fedorov_zp":49487,
-"prozaporizhzhia":5361,
+"prozaporizhzhia":5363,
 "AMK_Mapping":42070,
 "GeneralStaffZSU":43209
 },
@@ -134,7 +134,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T14:45:50Z",
+"last_t":"2026-12-16T14:56:38Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -164,6 +164,7 @@
 "suspilne_kharkiv/108706/kharkiv",
 "suspilne_kharkiv/108708/kharkiv",
 "suspilne_kharkiv/108718/kharkiv",
+"suspilne_kharkiv/108719/kharkiv",
 "suspilnenews/81117/kharkiv",
 "synegubov/28685/kharkiv",
 "synegubov/28696/kharkiv",
@@ -283,10 +284,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T15:10:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-16T15:15:18Z",
+"errors":[],
 "firms_last":"2026-12-16T14:20:22Z",
 "archive_queue":[],
 "archived":{
@@ -619,10 +618,10 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1466347
+"suspilne.media":1466351
 },
 "frontline_last":"2026-12-16T15:10:19Z",
-"geoconfirmed_last":"2026-12-16T13:15:18Z",
+"geoconfirmed_last":"2026-12-16T15:15:18Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-16T08:00:00-05:00",
 "digest_last_sent":"2026-12-16T13:00:45Z",
