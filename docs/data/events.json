@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T05:35:13Z",
+"updated":"2026-12-16T05:40:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -49657,7 +49657,7 @@
 {
 "id":"info_zp/178946/zaporizhzhia",
 "first_t":"2026-12-16T05:15:49+00:00",
-"last_t":"2026-12-16T05:16:36+00:00",
+"last_t":"2026-12-16T05:36:00+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -49699,11 +49699,21 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/ProZaporizhzhia/5345"
+},
+{
+"ch":"astrapress",
+"id":134019,
+"t":"2026-12-16T05:36:00+00:00",
+"url":"https://t.me/astrapress/134019",
+"text":"Три человека пострадали в результате российского удара по Запорожью, — ОВА\n\n«Три человека ранены в результате вражеской атаки на Александровский район [города Запорожья]. Один из пострадавших находится в тяжелом состоянии. Всем оказана необходимая медицинская помощь», — сообщил и.о. главы Запорожской ОВА Михаил Семикин.",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Oleksandrivskyi",
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
@@ -49867,7 +49877,7 @@
 {
 "id":"dnipropetrovskaODA/34032/pavlohrad",
 "first_t":"2026-12-16T05:32:13+00:00",
-"last_t":"2026-12-16T05:34:06+00:00",
+"last_t":"2026-12-16T05:37:42+00:00",
 "place_key":"pavlohrad",
 "city":"Pavlohrad",
 "region":"Dnipropetrovsk",
@@ -49906,6 +49916,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/N4lJ8wyUFxIfXEMsWovtOwSz6Kf6ikPHFAZq6kCDL9kbgsWyzzcBHj8nAbf5Oy6-Id5rXpsAf6qST-ewsA6HzeBQQL8v9Uyx4zZ_5vNgLJuGavcJuCVW9eanvYL3onWXOE_uk-zeSjgg3hCjhY9kpFAC4NlDdl5W_knIseI05JXGeyWBm4XjzE-sgshyWYhtlniV3O91BaQ2w1TfLJnIbIQvYbNNVwN9vfqT_IeYCyI8ZunrbdDhsBYkUKWDBC39yJUooIGkifn_VAvH4TRjhMbu59uKA7GNoWh_Fqj3cpSAJm2M-jlgPHHv9-62WH1eZuBfR1FYt-mXuaCfz229wQ.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119911"
+},
+{
+"ch":"suspilnednipro",
+"id":75597,
+"t":"2026-12-16T05:37:42+00:00",
+"url":"https://t.me/suspilnednipro/75597",
+"text":"🔹Загинула людина через обстріл залізничної інфраструктури у Кам’янському районі в ніч проти 16 грудня. Били по П’ятихатській, Саксаганській громадах та Вільногірську. Також вибило вікна у п’ятиповерхівці й магазині.\n\n🔹На Нікопольщині пошкоджено школу, адміністративну будівлю, дитсадок, вантажівку та легковий автомобіль. У будинках вибило вікна.\n\n🔹Також під ударами перебував Павлоград.\n\nФото: Teleg",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/akLgH8Fki09Momm0z9TpZcwWwSKupx9kotMKvh5QruK3bzJleLIm8F5DaTvB9zefDH2UjrSy0RnhXPuF0-R1wO1aaHB0SEytAojcSaxVkqGzds2uQQvrXcxMc2NN0KFBDwOfHYNm7znLkNOk2kEApJcnFdF8RN5CjiIY6KomzZliG046zNGLAd-pF-Juh6Hj1QmmMPtKStV91aVsmY3S-ktfj-2pNs3xUJegTA-tFg9k5pk632wVgEXDmKQIamsz-PWV2EnxDJdpjVr0mmBA8GOO_B5TXjNEc83T5FBZPLTtl0Q1L33WqnUJkJ4jK5lWbKBA8FiE2E6FKB6I9I50Iw.jpg"
 }
 ],
 "district":null,
@@ -49913,7 +49933,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
