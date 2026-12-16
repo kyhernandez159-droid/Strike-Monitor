@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T20:50:17Z",
+"updated":"2026-12-16T20:55:13Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19555,6 +19555,74 @@
 ],
 "url":"https://t.me/monitorwarr/44271",
 "text":"Загроза балістики з Брянської області."
+},
+{
+"t":"2026-12-16T20:50:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/206418",
+"text":"Загроза балістики"
+},
+{
+"t":"2026-12-16T20:53:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/240856",
+"text":"+ реактивний зі сходу на Запоріжжя"
+},
+{
+"t":"2026-12-16T20:50:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/179097",
+"text":"❗ Загроза балістики"
+},
+{
+"t":"2026-12-16T20:54:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66287",
+"text":"Близько семи ударних БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-16T20:53:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105602",
+"text":"🏍🛵 Близько семи ударних БпЛА над Запоріжжям."
 }
 ]
 }

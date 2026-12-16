@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T20:50:17Z",
+"updated":"2026-12-16T20:55:13Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -40573,7 +40573,7 @@
 "text":"‼️Є поранені, виникли пожежі та руйнування будинків. Ймовірно, під завалами ще є постраждалі люди: росіяни вчергове атакували Запоріжжя. \n\nУсі наслідки ворожих ударів встановлюються",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/PPB6WwfRB9G-Ev7Q5l64mo4-zSOjpvoGEFTskDHKgWpfe8HZO2oahQEXQQw-NmVY8C1E4PGYsNEnOv8mmOSyZHcjEJ2q-w5JWaY99CWlyKnVbNgSwL4_Pg2cw1yZQDB7PZdlVrU-g6xz8icZk0ER-_rAlym7U005G8h_0mRdhJ0LQ8pVWBEUau_TTV0GOzrIU98wmZ9BiEbmIgZR0T2bDPXjfOCUQsE24YFMaaOG8cbSCuopSogk2HOcmOAegxToXagjvonfjuGW3_tYXtlcticop-dYBtN1uMJvDqiZez1GyT7O83WMRXLssAqCr2nKM9sZkxqg6otyima6uep9eA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/IX5nkmHhvELd1ehgfjndP8Rt9cKzlPMLkXH5qVsso3VbStMJvS-CV5INK637DBMfMuGZiNgV2zHlZbTLZ-RaEQmuBAiDT92vg5h0XccCABY39TV_9sbrxFklVc2aGDE0exhalkmQN9SbXMQxpu0WzSXIOCjpNMoshzB5IifX5VYt95UtQJ5nVTuNqarCsJWWmFgOpvLK-okpnacdvTN2PNC3VO1Mrm_6nCg6_jqRjEW6xlrRgspWwrUdfWVrVuQ3yMJR8_0q4pbxBOc_bAWcZB8tiw7370Nr3DFb3h-dlCrP2darGanQeN79Ke95vAR7wv5TdtCFWptUK45nbwo_RQ.jpg"
 },
 {
 "ch":"zoda_gov_ua",
@@ -56475,6 +56475,17 @@
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/gNIUNmXHGJqltx3WvhK5bfceTuxoXq5CPUSwJVSmE8BnSGwSw2ozEWm0WGE2MsL6tjXSWovcGpPlumJOw4izaLxMxdK5tpTasznZczszNtqz7T-98huHXUHXuPkOiRpYD0i5TlIWapqOUjPdk1A9_y9ezdm2hvBbUnWYN4oH2kdbkuYaPzR-uwAq8wvS5mFMBS2V_fQPmkk4ToceZoBQlD3TTQS408BSx48ms9jC4HWgf2ftTXZhkbk51mknvBxhHyynredeiAGMC7R7LBHXLqH5gYW_t_h7KIPq3SzHAK59ZabHPCuAeCbCEG6upR2Ou3NfIDv6_4BISfNWMYBc-g.jpg",
 "followup":true
+},
+{
+"ch":"suspilne.media",
+"id":1466485,
+"t":"2026-12-16T20:42:47Z",
+"url":"https://suspilne.media/kharkiv/1466485-pid-zavalami-se-mozut-buti-dvoe-ludej-naslidki-rosijskih-atak-na-harkiv-16-grudna/",
+"text":"Під завалами ще можуть бути двоє людей: наслідки російських атак на Харків 16 грудня. 16 грудня російські війська атакували Київський, Немишлянський, Холодногірський та Салтівський райони Харкова. Станом на 22:00 відомо про загиблих і поранених",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -56484,7 +56495,7 @@
 "dsns_telegram"
 ]
 },
-"followups":1
+"followups":2
 },
 {
 "id":"info_zp/179076/zaporizhzhia",
@@ -57096,7 +57107,7 @@
 {
 "id":"operatyvnohlep/240839/zaporizhzhia",
 "first_t":"2026-12-16T20:46:10+00:00",
-"last_t":"2026-12-16T20:46:14+00:00",
+"last_t":"2026-12-16T20:54:09+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -57104,7 +57115,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -57125,11 +57138,31 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":206427,
+"t":"2026-12-16T20:53:52+00:00",
+"url":"https://t.me/eyes_everywhere_ua/206427",
+"text":"Вибух від шахеда",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"info_zp",
+"id":179098,
+"t":"2026-12-16T20:54:09+00:00",
+"url":"https://t.me/info_zp/179098",
+"text":"🤬 Вибух",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":4
 }
 },
 {
