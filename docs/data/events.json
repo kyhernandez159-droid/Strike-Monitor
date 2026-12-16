@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T12:35:15Z",
+"updated":"2026-12-16T12:40:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50130,7 +50130,7 @@
 "text":"Вночі РФ атакувала критичну інфраструктуру селища Улянівка Миколаївської селищної громади. \n\nПошкоджені будинки та автотранспорт, відсутнє електропостачання. Про це повідомив Сергій Пасько, голова громади.",
 "role":"regional",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/okE-DoLCa_n9b0YKkheL213MbXZ9KiMDpEhj8rjtoucKMRMjU0oLjpPI6a0BopY7gbpadJpGWZvmGJ-sCDlr4GJ5glZjY2TW029KRkSu4ZCfHcZYVUKazVJX-s5qukdiMunkMfe4q51GLVRmFLqMUUpYVHLbASYEJtRq45By1etyUmg2Cuo5QW4OuvgmTyVv2-aeLB7ERHkMoHsvx4OKi49dxF6R91e4eXvTmSMSIHf_FGZ7s6xZ8MGjm_yJgRf4WnUXWEXNSw8zXDoDh--1XUAdo3XlTno0YxOqH1HNyToo4_-HfUjoM-LrJxBHTPVC0EqMPEvjhPNnGIz92K_UEg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/WBT__SnUNMXQ2zB7hbii5C7XMl8KImwsKomf3dnHQHyGf_iJdL-NzFBoDFUo3hMTV56FqI-F4AVIeuXf8LqnHuEscHuaOvy6vgqqIiFlgbACdXx8dShs2ii4GjU1CVIoDT9yX0OTAgOjnsFCeOIjs-YjSwf3AooQ4ZQnh8rynZhidEZhnFVyJiQBcrpBSHKYe6UZTS449vcLTyCJMfoj2pQys9pChet8hVFSvfuFrEi9oscoL4dJujHN6HEbI_n2FE1YI2nMh803KMxthcboKgb5i13pxXOmlkokysdRU1mNxOkkw-DBiHdHJptbVhGS0ce-Ki8DZtZ9pDFOkbh8eg.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -53975,6 +53975,35 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn1.telesco.pe/file/SSpHew5cSM-7WrhztrB1Ziyo3PHI8fxjQkYLvc1WQB_lGQVNyZ4TaqLAKfURZ9gfdq3rpj_FqqLwr4MpXTW1KlOLJPEgRADLr-rpyOzADWPcjD-S41lWUE_Nd8_PFTxbC3A2FjZn_nUMVrhZJ_iH_UBRrHaQ41v8c7xoTqw59NagxXDcFXKjR4IP9YJ99-pvZeWcdtcOq6i3DgKdHUrE6jqDp8knTLfD2hoVMNWQTh42SHhnqg9QO0cCil3RRO_dsNCjIexooS5-hEtA8fqDcOR3A-fUCXm1vnXfC8mdw0lwkvnRL6hpqhqMgpzv3ArQ7xqhz_d0AShX91Y0q6u0pQ"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/108674/kharkiv",
+"first_t":"2026-12-16T12:35:54+00:00",
+"last_t":"2026-12-16T12:35:54+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108674,
+"t":"2026-12-16T12:35:54+00:00",
+"url":"https://t.me/suspilne_kharkiv/108674",
+"text":"У квартирах, де сталося влучання в Немишлянському районі Харква, не було людей. Дві квартири майже зруйновані, пошкоджені ще 10 осель, розповів міський голова Ігор Терехов на місці влучання",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
