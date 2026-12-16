@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206224,
-"operatyvnohlep":240688,
-"info_zp":179080,
+"eyes_everywhere_ua":206230,
+"operatyvnohlep":240692,
+"info_zp":179081,
 "suspilnezaporizhzhya":66273,
 "yuzhny_front_ZOV":29085,
 "kpszsu":105589,
@@ -21,7 +21,7 @@
 "monitorwarr":44270,
 "mod_russia":69950,
 "opershtab23":17346,
-"gusev_36":8221,
+"gusev_36":8222,
 "exilenova_plus":36114,
 "bazabazon":51765,
 "shot_shot":103233,
@@ -318,9 +318,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T18:55:21Z",
+"last_run":"2026-12-16T19:00:24Z",
 "errors":[
-"send: <urlopen error [Errno 104] Connection reset by peer>"
+"suspilne.media: HTTP Error 403: Forbidden"
 ],
 "firms_last":"2026-12-16T18:35:13Z",
 "archive_queue":[],
@@ -667,8 +667,8 @@
 "frontline_last":"2026-12-16T15:10:19Z",
 "geoconfirmed_last":"2026-12-16T17:15:18Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-16T08:00:00-05:00",
-"digest_last_sent":"2026-12-16T13:00:45Z",
+"digest_slot":"2026-12-16T14:00:00-05:00",
+"digest_last_sent":"2026-12-16T19:00:24Z",
 "history_from":"2026-12-01T02:24:40Z",
 "followups_regrouped":true
 }
