@@ -1,10 +1,10 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206102,
-"operatyvnohlep":240553,
+"eyes_everywhere_ua":206108,
+"operatyvnohlep":240558,
 "info_zp":179055,
 "suspilnezaporizhzhya":66266,
-"yuzhny_front_ZOV":29076,
+"yuzhny_front_ZOV":29077,
 "kpszsu":105576,
 "suspilnenews":81151,
 "astrapress":134086,
@@ -35,14 +35,14 @@
 "odesa_infoo":76272,
 "vitaliy_klitschko":8447,
 "suspilnesumy":49922,
-"suspilnemykolaiv":81038,
+"suspilnemykolaiv":81039,
 "suspilnepoltava":56755,
 "poltavskaODA":79154,
 "suspilnecherkasy":77939,
 "suspilnekherson":85747,
-"suspilnelviv":30743,
+"suspilnelviv":30744,
 "belgorod01":106534,
-"kurskadm":114244,
+"kurskadm":114248,
 "ivan_fedorov_zp":49487,
 "prozaporizhzhia":5363,
 "AMK_Mapping":42070,
@@ -214,8 +214,8 @@
 "major":false,
 "why":[],
 "event_ids":[
-"suspilneodesa/84794/odesa",
-"odeskaODA/23223/region:Odesa"
+"odeskaODA/23223/region:Odesa",
+"suspilneodesa/84794/odesa"
 ],
 "alerted_at":"2026-12-16T16:00:26Z",
 "updates_sent":[]
@@ -294,7 +294,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T16:00:26Z",
+"last_run":"2026-12-16T16:05:15Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
