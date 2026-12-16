@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206108,
-"operatyvnohlep":240558,
+"eyes_everywhere_ua":206110,
+"operatyvnohlep":240564,
 "info_zp":179055,
 "suspilnezaporizhzhya":66266,
 "yuzhny_front_ZOV":29077,
@@ -40,7 +40,7 @@
 "poltavskaODA":79154,
 "suspilnecherkasy":77939,
 "suspilnekherson":85747,
-"suspilnelviv":30744,
+"suspilnelviv":30745,
 "belgorod01":106534,
 "kurskadm":114248,
 "ivan_fedorov_zp":49487,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T15:47:41Z",
+"last_t":"2026-12-16T16:05:15Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -106,6 +106,8 @@
 "operatyvnohlep/240542/zaporizhzhia",
 "operatyvnohlep/240544/zaporizhzhia",
 "operatyvnohlep/240550/zaporizhzhia",
+"operatyvnohlep/240559/zaporizhzhia",
+"operatyvnohlep/240560/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia"
 ],
 "alerted_at":"2026-12-16T05:20:25Z",
@@ -294,10 +296,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T16:05:15Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-16T16:10:37Z",
+"errors":[],
 "firms_last":"2026-12-16T15:25:15Z",
 "archive_queue":[],
 "archived":{
@@ -636,7 +636,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1466387
+"suspilne.media":1466394
 },
 "frontline_last":"2026-12-16T15:10:19Z",
 "geoconfirmed_last":"2026-12-16T15:15:18Z",
