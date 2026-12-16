@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T07:10:18Z",
+"updated":"2026-12-16T07:15:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15089,6 +15089,48 @@
 ],
 "url":"https://t.me/kharkivlife/163205",
 "text":"Ще ракети на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T07:10:53+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105476",
+"text":"🛵 БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-16T07:12:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150612",
+"text":"🤬 Харків під ракетною атакою: над містом здіймаються стовпи диму!\n\n🎥  Спеціальний репортаж з місця подій: https://t.me/+KVgI6jxox3I3NmZi"
+},
+{
+"t":"2026-12-16T07:11:32+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108616",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
 }
 ]
 }
