@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T12:45:19Z",
+"updated":"2026-12-16T12:50:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -53983,7 +53983,7 @@
 {
 "id":"suspilne_kharkiv/108674/kharkiv",
 "first_t":"2026-12-16T12:35:54+00:00",
-"last_t":"2026-12-16T12:35:54+00:00",
+"last_t":"2026-12-16T12:48:44+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -54004,10 +54004,25 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"synegubov",
+"id":28698,
+"t":"2026-12-16T12:48:44+00:00",
+"url":"https://t.me/synegubov/28698",
+"text":"▪️ Зафіксовано ворожі удари по Холодногірському району. \n\nЗʼясовуємо наслідки. \n\nУсі екстрені служби працюють в посиленому режимі.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"synegubov"
+],
+"sources":2
+}
 }
 ]
 }
