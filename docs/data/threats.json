@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T10:55:15Z",
+"updated":"2026-12-16T11:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -16675,6 +16675,34 @@
 ],
 "url":"https://t.me/kpszsu/105521",
 "text":"🛵 БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-16T10:54:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205783",
+"text":"БпЛА на Піски"
+},
+{
+"t":"2026-12-16T10:59:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240226",
+"text":"Піски – уважно по FPV"
 }
 ]
 }
