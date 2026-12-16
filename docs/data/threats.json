@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:40:15Z",
+"updated":"2026-12-16T06:45:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -14689,6 +14689,76 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108607",
 "text":"Ударний БпЛА на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-16T06:44:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240055",
+"text":"🏍 БпЛА на Вільнянськ"
+},
+{
+"t":"2026-12-16T06:43:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/178955",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі - ПС"
+},
+{
+"t":"2026-12-16T06:43:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66233",
+"text":"Реактивний БпЛА на Запоріжжя з півночі — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-16T06:42:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105468",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-16T06:44:54+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163199",
+"text":"1 БпЛА типу Молнія на Леся Сердюка\n\nХарків перебуваємо в укриттях\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:40:15Z",
+"updated":"2026-12-16T06:45:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50062,7 +50062,7 @@
 "text":"У Кропивницькому внаслідок російської атаки дронами вночі 16 грудня загинули двоє людей, повідомив начальник ОВА Райкович. \n\nЇхні тіла рятувальники знайшли під час гасіння пожежі в житловому будинку, розповіла Суспільному речниця ДСНС Васильків.",
 "role":"national",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/lqaVi_BpZqES_EiIxz_t7FwSTNZCFJPYV593vTZCCZwcW8FT2f5CDVvHPLnD4qWETtWzYMv6x39Ol7mHjvIJGEAKfGy-3GNP-yEOoaI09p_8MwodwHB7mgE1Bu-mJqiZ_d4ROUcWQrnrdOHuzSKDfAQMc6Na21buQAK-0pjhjAgqadYN0wkhbxtWuKJExmVmrxaZlkJ274LaHjkomsesD7MV654QtOR2Ctl1b_zx6GSUYYpJ1uEX_Si1JrOcKyCxq5O2xPBaGmQAAX475pptatJWxLWq5N1JzWUQ8Hqg8JR7ajYamxOOjM6zE3wSjflia2_pc-py1615XFdt7Of-rA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/VflXMpDFBC1PF3lqF9dAlvFvTUFbOAYIiDLRPkKLSbR-oXM4s7fs37NBCWewR4vIs_t0YMizqSsrubYRBVLS041-pyftWb_tzYnOWQoh3fcac99XyP83W7FeMGON9sszfO25i9_nvTb-K1jMYiPbIBOdbcamn27q0cRJLAkCv44MVMTTeFdBvTJQM4ZHjpmBR9bmn-ivViEYxjCQ8WnmVfrgFf_r6OoqdYEYs15sRxaBICb4T3vKtLiwjGGusJGaGhv-Byee60dyYes5swW-zyFemvPEwWEsmQxrPeM9DQ2xJ3WfM7i5jRhKfjNSay943NQp9Wq9AD38q7dngsZfXA.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -50289,12 +50289,27 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"synegubov",
+"id":28672,
+"t":"2026-12-16T06:42:36+00:00",
+"url":"https://t.me/synegubov/28672",
+"text":"🔻Ворог завдав ракетних ударів по Київському району Харкова. \n\nПеревіряємо наслідки.\n\nВсі екстрені служби працюють в посиленому режимі.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
-}
+"sources":4,
+"official":[
+"synegubov"
+]
+},
+"followups":1
 }
 ]
 }
