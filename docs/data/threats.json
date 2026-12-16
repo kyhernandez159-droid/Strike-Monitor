@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T18:40:16Z",
+"updated":"2026-12-16T18:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -18928,6 +18928,32 @@
 ],
 "url":"https://t.me/kharkivlife/163308",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T18:44:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/179079",
+"text":"❗ Реактивний над містом"
+},
+{
+"t":"2026-12-16T18:41:20+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8221",
+"text":"Отбой ракетной опасности в регионе!"
 }
 ]
 }
