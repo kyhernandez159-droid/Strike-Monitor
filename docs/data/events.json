@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T21:20:17Z",
+"updated":"2026-12-16T21:25:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57376,7 +57376,7 @@
 {
 "id":"zoda_gov_ua/70075/zaporizhzhia",
 "first_t":"2026-12-16T21:19:30+00:00",
-"last_t":"2026-12-16T21:19:44+00:00",
+"last_t":"2026-12-16T21:20:59+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -57405,6 +57405,47 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":206471,
+"t":"2026-12-16T21:20:59+00:00",
+"url":"https://t.me/eyes_everywhere_ua/206471",
+"text":"Ворог атакував Дніпровський район Запоріжжя.\n\nПоранення отримав 35-річний чоловік.\n\nЙому надають необхідну медичну допомогу.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"info_zp",
+"id":179102,
+"t":"2026-12-16T21:20:27+00:00",
+"url":"https://t.me/info_zp/179102",
+"text":"❗ Ворог атакував Дніпровський район Запоріжжя.\n\nПоранення отримав 35-річний чоловік, - ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66290,
+"t":"2026-12-16T21:20:25+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66290",
+"text":"35-річний чоловік дістав поранення внаслідок удару РФ по Дніпровському району Запоріжжя, повідомив Михайло Семікін. Йому надають необхідну медичну допомогу.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5374,
+"t":"2026-12-16T21:25:07+00:00",
+"url":"https://t.me/ProZaporizhzhia/5374",
+"text":"Наслідки атаки клятих росіян",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/uJL7Wdg0pD4RN_lQNMNjiYzBNNvLwXwXSgTsWKDlO0Gkgqr_0ulRGt3UeeahWfDnAXAEIgCT4w1NN-L7sCKBmNwo3YkltNCjCrOV8cBtQYbLo8AfbQ4YVzE98iUnWYyn_n0i3K9Vnb4lGLyDn2ONjCi5KSS0MGxvK60vQGlBjnJS_IB8LfnMNMKQBj2dUhojKhgDb8fcu1sj6v1H_qtW4LmlA5XwaDfpGcXvbYMtKy5HT7PB8OAslUIOE7AdMurTt-umV7SMwHjvXTclj8POLoGW3J61s0gLc8quqLrZywLxs04wOjQjURO66jp7UUt9m2MAdPpUu2gcmXJ3_pRlPQ.jpg",
+"followup":true
 }
 ],
 "district":"Dniprovskyi",
@@ -57412,8 +57453,9 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
-}
+"sources":5
+},
+"followups":1
 }
 ]
 }
