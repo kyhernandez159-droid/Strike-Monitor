@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T10:20:19Z",
+"updated":"2026-12-16T10:25:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -52333,7 +52333,7 @@
 "text":"Російські військові завдали ударів FPV-дронами на оптоволокні по Великочернеччинському та Стецьківському старостинських округах Сумської громади, повідомили в МВА. За попередніми даними, травмованих чи загиблих немає.\n\nУ Великочернеччинському старостаті удар FPV-дрона спрямували по зупинці громадського транспорту — людей на той момент там не було. У Стецьківському старостинському окрузі зафіксувал",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/mD0y1oLwz3S_4kkjOyEpkMru3pZkj-y5c8-69xmje7KG5xyiNEhUu2sk7tLjCQp1S41-Ya459R61kPW4z6yWrWe2k3cQ_-iJhXvFisr4h5CCuSBEVHPKnr6BjxEYFgmGXnsiJztKmXO-S8vzDmk2wYdz32--b5_srcLICeqb6fUYP9OXY1j8e8w_y4rUbhG7Wj88ekUPEcEQoycJIBI6Ng4OMhK0nb32hpqOpVvUq1gox2O9JI5QFj0YJButfcMordfp49DWcMYBSjqGEKzoXMIEMPEekh8aPbLoAznypQl3dQdCBG8V4q8nHQlsfLpazlZrZ-nC23udO6awh7O6CQ.jpg"
 }
 ],
 "district":null,
@@ -52342,7 +52342,7 @@
 {
 "id":"suspilne_kharkiv/108644/kharkiv",
 "first_t":"2026-12-16T10:14:27+00:00",
-"last_t":"2026-12-16T10:18:01+00:00",
+"last_t":"2026-12-16T10:21:47+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -52395,6 +52395,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81127,
+"t":"2026-12-16T10:21:47+00:00",
+"url":"https://t.me/suspilnenews/81127",
+"text":"У Харкові через російські удари дронами постраждали люди, пошкоджені житлові будинки, повідомили міський голова Терехов та начальник ОВА Синєгубов.\n\nАтакували Київський, Немишлянський та Салтівський райони. Відомо про двох постраждалих у Київському районі та поранених у Немишлянському. Їхню кількість уточнюють.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -52403,7 +52413,7 @@
 "ihor_terekhov",
 "synegubov"
 ],
-"sources":4
+"sources":5
 }
 },
 {
@@ -52517,6 +52527,33 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/DANY8sTc843si_CHMypNdiB2Nw_Kzo9NeyvXtIw7ueyUFb3yZlJJ55hcZGyabHzGwxDeEWhYw9RNkwSI2XPikjUCryr1zCgspSXxw9_mVgWWKI5_OE_Ux9PT4ZUfQXhEY8gMJL5CMVBRCMIsU_9nrrmhCP7r4gX0Tn1dcSBOtY1w1reDKnTqbtf5qY0oU3gfYyz36Onfg4u-WX9PqbhGyIZT8WaOK7yw-caZ1QICi1uBRa5lgaE3MTHg3uWNcOIuoi7UkwzfFwUY1MxU2hqCWSv--U6ZO3Q4oOLQP4vluUxSGVUMA56Q_NAqiuL85jSotvW8kwd-0YbC3A4au5hQXg.jpg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnenews/81128/kyiv",
+"first_t":"2026-12-16T10:24:28+00:00",
+"last_t":"2026-12-16T10:24:28+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81128,
+"t":"2026-12-16T10:24:28+00:00",
+"url":"https://t.me/suspilnenews/81128",
+"text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
