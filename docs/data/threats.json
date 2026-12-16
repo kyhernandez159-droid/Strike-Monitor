@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T15:15:18Z",
+"updated":"2026-12-16T15:20:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -18118,6 +18118,48 @@
 ],
 "url":"https://t.me/kpszsu/105571",
 "text":"🏍 Харківщина: Реактивні БпЛА на півдні, курс на Донеччину"
+},
+{
+"t":"2026-12-16T15:18:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66264",
+"text":"Запоріжжя: реактивний БпЛА в напрямку міста — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-16T15:15:13+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105572",
+"text":"🛵 Сумщина: БпЛА курсом на Тростянець"
+},
+{
+"t":"2026-12-16T15:17:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105573",
+"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
 }
 ]
 }
