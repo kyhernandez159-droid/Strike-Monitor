@@ -44,6 +44,16 @@ body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none;
 .grid { display: grid; gap: 12px; padding: 0 20px 20px; grid-template-columns: repeat(12, 1fr); }
 .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; min-width: 0; }
 .tiles { grid-column: span 12; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tiles-top { grid-column: span 12; display: grid; grid-template-columns: 1.25fr 1fr 1.25fr; gap: 12px; }
+@media (max-width: 1000px) { .tiles-top { grid-template-columns: 1fr; } }
+.int-row { display: flex; align-items: center; gap: 14px; margin: 6px 0; }
+.badge { font-weight: 700; font-size: 15px; padding: 6px 12px; border-radius: 8px; white-space: nowrap; border: 1px solid var(--border); }
+.spark { width: 150px; height: 40px; flex: 0 0 auto; margin-left: auto; }
+.last-list div { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--grid); font-size: 13px; }
+.last-list .ago { min-width: 92px; white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; }
+.last-list .fresh .ago { color: var(--critical); }
+.gs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 12px; margin-top: 6px; font-size: 13px; }
+.gs-grid b { font-size: 18px; font-variant-numeric: tabular-nums; display: block; }
 .tile .v { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .tile .l { color: var(--text-secondary); font-size: 12px; }
 #map { height: 460px; border-radius: 8px; }
@@ -108,6 +118,14 @@ a { color: #84b9f3; }
   </select>
 </div>
 <div class="grid">
+  <div class="tiles-top">
+    <div class="card tile" id="k-int"><div class="l" id="int-head">Intensity · selected range vs same hours, last 14 days</div>
+      <div class="int-row"><div class="badge" id="int-badge">–</div><div><div class="v" id="int-n">–</div><div class="l" id="int-sub"></div></div>
+        <svg id="int-spark" class="spark" viewBox="0 0 150 40" preserveAspectRatio="none" aria-label="Same window on each of the last 14 days"></svg></div>
+      <div class="l" id="int-regs"></div></div>
+    <div class="card tile" id="k-last"><div class="l">Last impacts reported (local / official channels)</div><div id="last-list" class="last-list">–</div></div>
+    <div class="card tile" id="k-gs"><div class="l" id="gs-head">Official daily picture (General Staff, countrywide)</div><div id="gs-body" class="gs-grid">–</div></div>
+  </div>
   <div class="tiles">
     <div class="card tile"><div class="v" id="t-imp">–</div><div class="l">Impact events reported</div></div>
     <div class="card tile"><div class="v" id="t-reg">–</div><div class="l">Regions hit</div></div>
@@ -115,7 +133,6 @@ a { color: #84b9f3; }
     <div class="card tile"><div class="v" id="t-thr">–</div><div class="l">Drone / missile tracks (Air Force + local)</div></div>
     <div class="card tile"><div class="v" id="t-af">–</div><div class="l" id="t-af-l">Last night: launched / downed (Air Force)</div></div>
     <div class="card tile"><div class="v" id="t-conf">–</div><div class="l">Events confirmed by an official channel</div></div>
-    <div class="card tile"><div class="v" id="t-fire">–</div><div class="l">Satellite fire detections (FIRMS)</div></div>
   </div>
 
   <div class="card map-card">
@@ -248,9 +265,10 @@ async function get(name, dflt) {
   try { const r = await fetch('data/' + name + '?t=' + Date.now()); return r.ok ? await r.json() : dflt; } catch { return dflt; }
 }
 async function load() {
-  [D.events, D.threats, D.tallies, D.fires, D.air, D.alerts, D.state] = await Promise.all([
+  [D.events, D.threats, D.tallies, D.fires, D.air, D.alerts, D.state, D.gs] = await Promise.all([
     get('events.json', {events: []}), get('threats.json', {threats: []}), get('tallies.json', {}),
-    get('fires.json', {points: []}), get('air_alerts.json', null), get('alerts.json', {alerts: []}), get('state.json', {})]);
+    get('fires.json', {points: []}), get('air_alerts.json', null), get('alerts.json', {alerts: []}), get('state.json', {}),
+    get('genstaff.json', {})]);
   render();
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
@@ -335,7 +353,9 @@ function render() {
   $('#t-city').textContent = Object.keys(cities).length;
   $('#t-thr').textContent = th.length;
   $('#t-conf').textContent = ev.filter(e => (e.confirm || {}).official).length + ' / ' + ev.length;
-  $('#t-fire').textContent = D.fires.updated ? fires.length : '–';
+  drawIntensity(since, until, inReg);
+  drawLast(inReg);
+  drawGS();
   const days = Object.keys(D.tallies).sort();
   if (days.length) {
     const t = D.tallies[days.at(-1)];
@@ -408,6 +428,81 @@ function render() {
     [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>
       <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td></tr>`).join('');
   drawCharts();
+}
+
+// ---------------- intensity, last impacts, official daily picture
+const TRIG = new Set(['local', 'official', 'airforce', 'russia_official']);
+const isTrig = e => e.reports.some(r => TRIG.has(r.role));
+const median = a => { const b = [...a].sort((x, y) => x - y), n = b.length; return n ? (n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2) : 0; };
+const LEVELS = [['Quiet', '▽', '#8b949e'], ['Normal', '●', '#c9d1d9'], ['Elevated', '▲', '#d29922'], ['High', '▲▲', css('--critical') || '#eb6263']];
+function level(cur, med) {
+  const m = Math.max(med, 1);
+  return cur <= 0.5 * med ? 0 : cur <= 1.5 * m ? 1 : cur <= 2.5 * m ? 2 : 3;
+}
+function drawIntensity(since, until, inReg) {
+  const end = Math.min(until, Date.now()), L = end - since, H = 3600e3;
+  const histFrom = D.state.history_from ? Date.parse(D.state.history_from) : Math.min(...D.events.events.map(e => Date.parse(e.first_t)));
+  const base = D.events.events.filter(e => isTrig(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district));
+  const cnt = (a, b, f = () => true) => base.filter(e => { const t = Date.parse(e.first_t); return t >= a && t < b && f(e); }).length;
+  const daily = L > 24 * H + 120e3;                   // up to 24 h: same hours of day; longer: per-day rate vs prior days
+  const shifts = [];
+  if (!daily) { for (let k = 1; k <= 14; k++) if (since - k * 24 * H >= histFrom) shifts.push(k * 24 * H); }
+  const nd = L / (24 * H), cur = cnt(since, end);
+  const win = s => daily ? [since - s, since - s + 24 * H] : [since - s, end - s];
+  if (daily) for (let k = 1; k <= 14; k++) if (since - k * 24 * H >= histFrom) shifts.push(k * 24 * H);
+  const counts = shifts.map(s => cnt(...win(s)));
+  $('#int-head').textContent = daily ? 'Intensity · daily rate vs the 14 days before this range' : 'Intensity · vs the same hours on each of the last 14 days';
+  const curN = daily ? cur / nd : cur;                  // compare like with like
+  $('#int-n').textContent = cur;
+  const span = daily ? (Math.round(nd * 10) / 10) + ' d' : Math.max(1, Math.round(L / H)) + ' h';
+  if (counts.length < 3) {
+    $('#int-badge').textContent = 'Baseline forming'; $('#int-badge').style.color = '#8b949e'; $('#int-badge').style.borderColor = '';
+    $('#int-sub').textContent = `impact events in ${span}; needs 3+ days of history before this window`;
+    $('#int-spark').innerHTML = ''; $('#int-regs').textContent = ''; return;
+  }
+  const med = median(counts), lv = level(curN, med), [name, icon, col] = LEVELS[lv];
+  const top = !daily && cur > Math.max(...counts) ? ' · most in ' + counts.length + ' days' : '';
+  const f1 = x => x.toFixed(x % 1 ? 1 : 0);
+  $('#int-badge').textContent = `${icon} ${name}`; $('#int-badge').style.color = col; $('#int-badge').style.borderColor = col;
+  $('#int-sub').textContent = daily
+    ? `impact events in ${span} · ${f1(curN)}/day vs normal ${f1(med)}/day (${(curN / Math.max(med, 1)).toFixed(1)}×)`
+    : `impact events in ${span} · same hours normally ${f1(med)} (${(cur / Math.max(med, 1)).toFixed(1)}×)${top}`;
+  // sparkline: oldest -> newest comparable windows, then the current one
+  const vals = [...counts].reverse().concat([daily ? Math.round(curN * 10) / 10 : cur]), mx = Math.max(...vals, 1), w = 150 / vals.length;
+  $('#int-spark').innerHTML = vals.map((v, i) => `<rect x="${i * w + 1}" y="${40 - 38 * v / mx}" width="${Math.max(1, w - 2)}" height="${38 * v / mx || 0.5}"
+    rx="1.5" fill="${i === vals.length - 1 ? col : '#4b5563'}"><title>${i === vals.length - 1 ? (daily ? 'Selected range, per day' : 'Now') : (vals.length - 1 - i) + ' day(s) ago'}: ${v}</title></rect>`).join('');
+  // regions most above their own normal for this window
+  if (!region) {
+    const regs = [...new Set(base.map(e => e.region))].map(r => {
+      const f = e => e.region === r, c = cnt(since, end, f), m = median(shifts.map(s => cnt(...win(s), f))) * (daily ? nd : 1);
+      return {r, c, m, lv: level(c, m)};
+    }).filter(x => x.c >= 2 && x.lv >= 2).sort((a, b) => b.c / Math.max(b.m, 1) - a.c / Math.max(a.m, 1)).slice(0, 3);
+    $('#int-regs').innerHTML = regs.length ? 'Above normal: ' + regs.map(x => `<a href="#" data-reg="${esc(x.r)}">${esc(x.r)}</a> ${x.c} vs ${x.m.toFixed(x.m % 1 ? 1 : 0)}`).join(' · ') : 'No region well above its normal';
+    $('#int-regs').querySelectorAll('a[data-reg]').forEach(a => a.onclick = ev => { ev.preventDefault(); selectRegion(a.dataset.reg); });
+  } else $('#int-regs').textContent = '';
+}
+function ago(t) { const m = Math.round((Date.now() - Date.parse(t)) / 60000);
+  return m < 60 ? m + ' min ago' : m < 48 * 60 ? Math.floor(m / 60) + ' h ' + (m % 60) + ' m ago' : Math.floor(m / 1440) + ' d ago'; }
+function drawLast(inReg) {
+  const last = D.events.events.filter(e => isTrig(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district))
+    .sort((a, b) => b.first_t.localeCompare(a.first_t)).slice(0, 4);
+  $('#last-list').innerHTML = last.length ? last.map(e => { const r = (e.reports.find(x => TRIG.has(x.role)) || e.reports[0]);
+    return `<div class="${Date.now() - Date.parse(e.first_t) < 3600e3 ? 'fresh' : ''}"><span class="ago">${ago(e.first_t)}</span>
+      <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span></span></div>`; }).join('')
+    : '<span class="muted">None for this filter</span>';
+}
+function drawGS() {
+  const days = Object.keys(D.gs || {}).sort();
+  if (!days.length) { $('#gs-body').textContent = 'Waiting for the first report'; return; }
+  const g = D.gs[days.at(-1)], prev = days.slice(-8, -1).map(d => D.gs[d]);
+  const F = [['kabs', 'KABs dropped'], ['airstrikes', 'Air strikes'], ['drones', 'Kamikaze drones'], ['shelling', 'Shelling attacks'], ['clashes', 'Combat clashes']];
+  const cell = ([k, lab]) => { const v = g[k]; if (v == null) return `<div><b>–</b>${lab}</div>`;
+    const vals = prev.map(x => x[k]).filter(x => x != null), a = vals.length ? vals.reduce((x, y) => x + y, 0) / vals.length : null;
+    const arr = a == null ? '' : v > a * 1.25 ? ' <span style="color:#d29922">▲</span>' : v < a * 0.75 ? ' <span style="color:#8b949e">▼</span>' : ' <span class="muted">•</span>';
+    return `<div title="7-day average ${a == null ? 'n/a' : Math.round(a)}"><b>${v.toLocaleString()}${arr}</b>${lab}</div>`; };
+  const dirs = Object.entries(g.directions || {}).sort((a, b) => b[1] - a[1]).filter(x => x[1] > 0).slice(0, 3);
+  $('#gs-head').innerHTML = `Official daily picture · General Staff, countrywide, report of ${g.date} (covers the previous day) · <a href="${g.url}" target="_blank">source</a>`;
+  $('#gs-body').innerHTML = F.map(cell).join('') + `<div><b style="font-size:13px">${dirs.map(d => esc(d[0]) + ' ' + d[1]).join(' · ') || '–'}</b>Most attacked directions</div>`;
 }
 
 function drawAvnChart(ev, th, since, until) {
