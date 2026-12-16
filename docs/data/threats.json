@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T13:40:19Z",
+"updated":"2026-12-16T13:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -17797,6 +17797,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/240374",
 "text":"«Молнії» над Гребним\n\nПіски/Космос – уважно!"
+},
+{
+"t":"2026-12-16T13:40:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205950",
+"text":"Невідомий БпЛА Піски"
+},
+{
+"t":"2026-12-16T13:42:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240379",
+"text":"FPV Піски"
+},
+{
+"t":"2026-12-16T13:40:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163256",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по Бандеролям/реактивним БпЛА 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
