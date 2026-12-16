@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T05:50:17Z",
+"updated":"2026-12-16T05:55:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -49709,12 +49709,24 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":205534,
+"t":"2026-12-16T05:53:10+00:00",
+"url":"https://t.me/eyes_everywhere_ua/205534",
+"text":"Наслідки ворожого удару по місту",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/cKiA8MH23lWNcTpff9Djuw3WPGEM6RG6yRgZOZ0YxuvPm_CSKhYZt-Y0X3VhZHqmW-0dBzP1t9QQU9ivhJnDf2IWDrNXshdY6jx2ynsSVEZKs0L3gQwFbwh5axeFZhMLyKn7fArZrpovtdgYDtD3AYeqeLNzn9JqEMtPyRXLc05uFuJWlOUyiQrz2ceTG1NNMX_5N5HE_rbu3DtMwJlxq-Q5Rb2kVEZfOqy1aIUZ7_D5ixYjxs_FNXDgRkG_Q1aNj0UZvbOtDI-J_X67brzAhuk1yLx2OOaMoCdVaPaXJWTtVnDZp6nGbFKwC8ty00DvEsRPaW1wLrBxb3z5qHn3ug.jpg",
+"followup":true
 }
 ],
 "district":"Oleksandrivskyi",
 "confirm":{
-"sources":4
-}
+"sources":5
+},
+"followups":1
 },
 {
 "id":"suspilnesumy/49894/region:Sumy",
