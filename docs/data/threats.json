@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T20:35:13Z",
+"updated":"2026-12-16T20:40:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19338,6 +19338,86 @@
 ],
 "url":"https://t.me/gusev_36/8226",
 "text":"Внимание! Аннинский и Таловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от"
+},
+{
+"t":"2026-12-16T20:35:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/206379",
+"text":"2 нових шахеда на Космос"
+},
+{
+"t":"2026-12-16T20:36:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/206381",
+"text":"Звич - звичайні шахеди"
+},
+{
+"t":"2026-12-16T20:39:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/206388",
+"text":"Піски/Космос укриття по звич шахедам"
+},
+{
+"t":"2026-12-16T20:34:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/240819",
+"text":"Реактивні\n\n1 Володимирівське \n1 малий \n1 ДД \n1 Заводи"
+},
+{
+"t":"2026-12-16T20:39:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/240825",
+"text":"Реактивні\n\nМостозагін \nЗелений \nЦентр"
+},
+{
+"t":"2026-12-16T20:36:34+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105597",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Ніжин."
 }
 ]
 }
