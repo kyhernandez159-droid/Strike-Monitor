@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T04:15:17Z",
+"updated":"2026-12-16T04:20:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -48669,7 +48669,7 @@
 {
 "id":"VA_Kyiv/23447/kyiv",
 "first_t":"2026-12-16T04:12:07+00:00",
-"last_t":"2026-12-16T04:12:07+00:00",
+"last_t":"2026-12-16T04:14:29+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -48689,13 +48689,24 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23447"
+},
+{
+"ch":"suspilnenews",
+"id":81113,
+"t":"2026-12-16T04:14:29+00:00",
+"url":"https://t.me/suspilnenews/81113",
+"text":"Внаслідок російської атаки на Київ, яка сталася 15 грудня, постраждали 20 людей, повідомили в КМВА. Серед поранених четверо дітей, семеро людей загинули.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "VA_Kyiv"
-]
+],
+"sources":2
 }
 }
 ]
