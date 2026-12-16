@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T11:00:28Z",
+"updated":"2026-12-16T11:05:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -16703,6 +16703,90 @@
 ],
 "url":"https://t.me/operatyvnohlep/240226",
 "text":"Піски – уважно по FPV"
+},
+{
+"t":"2026-12-16T11:02:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205785",
+"text":"Піски уважно по ФПВ/Молнії"
+},
+{
+"t":"2026-12-16T11:03:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240227",
+"text":"«Ланцет» біля Канівського, FPV над Матвіївкою"
+},
+{
+"t":"2026-12-16T11:03:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240228",
+"text":"Марʼївка знову під атакою FPV"
+},
+{
+"t":"2026-12-16T11:02:33+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105523",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Дунаївці."
+},
+{
+"t":"2026-12-16T11:04:33+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105524",
+"text":"🛵 БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-16T11:04:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108648",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
 }
 ]
 }
