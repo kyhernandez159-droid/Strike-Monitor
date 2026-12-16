@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T13:10:17Z",
+"updated":"2026-12-16T13:15:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50130,7 +50130,7 @@
 "text":"Вночі РФ атакувала критичну інфраструктуру селища Улянівка Миколаївської селищної громади. \n\nПошкоджені будинки та автотранспорт, відсутнє електропостачання. Про це повідомив Сергій Пасько, голова громади.",
 "role":"regional",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/WBT__SnUNMXQ2zB7hbii5C7XMl8KImwsKomf3dnHQHyGf_iJdL-NzFBoDFUo3hMTV56FqI-F4AVIeuXf8LqnHuEscHuaOvy6vgqqIiFlgbACdXx8dShs2ii4GjU1CVIoDT9yX0OTAgOjnsFCeOIjs-YjSwf3AooQ4ZQnh8rynZhidEZhnFVyJiQBcrpBSHKYe6UZTS449vcLTyCJMfoj2pQys9pChet8hVFSvfuFrEi9oscoL4dJujHN6HEbI_n2FE1YI2nMh803KMxthcboKgb5i13pxXOmlkokysdRU1mNxOkkw-DBiHdHJptbVhGS0ce-Ki8DZtZ9pDFOkbh8eg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/vY3YEqpQ7waSqdq29iwOOYAx-hM2hKq-lJM7H6O1-mDd857eyGIjtVtGB3AJtl_tws7cZkQZ7hNotfE7V6ThBaRKhSE_k7nytknZIRiEhIGQEIoOjlm_V14-LKOQlY4jKhnRFICLQ5NDDVQrazj7x2Syqa3jW2EH5t1UXnjRLSln5_x7FwUWFl9iSdNW0wZHXcaSHMllS8VnKB-w9vslaLzvQByBKotVk6s_Ign1g86StJ_jnUwE9pjcHgwsBGbgFPz6yMA8-BpI2lcZh248NguPOmkIPPOBEDXRrwdiZoCnxIpSs56BTnmdmmttEw_La7O-JF3qz9hwYRS9Wl_1cg.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -54210,7 +54210,9 @@
 "country":"UA",
 "lat":49.993,
 "lon":36.23,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -54219,6 +54221,50 @@
 "t":"2026-12-16T13:05:57+00:00",
 "url":"https://t.me/suspilne_kharkiv/108678",
 "text":"Вибух у Харкові",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"synegubov",
+"id":28700,
+"t":"2026-12-16T13:11:19+00:00",
+"url":"https://t.me/synegubov/28700",
+"text":"За уточненою інформацією, в Холодногірському районі влучання зафіксовано на території приватного домоволодіння з послідуючим загорянням приватного будинку.\n\nОдна людина постраждала.\n\nТриває ліквідація наслідків атаки.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"synegubov"
+],
+"sources":2
+},
+"followups":1
+},
+{
+"id":"suspilne_kharkiv/108680/kharkiv",
+"first_t":"2026-12-16T13:10:42+00:00",
+"last_t":"2026-12-16T13:10:42+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108680,
+"t":"2026-12-16T13:10:42+00:00",
+"url":"https://t.me/suspilne_kharkiv/108680",
+"text":"Троє жінок дістали поранень через удар РФ по селу Затишшя Харківського району близько 12:00, повідомили в облпрокуратурі",
 "role":"regional",
 "media":null,
 "thumb":null
