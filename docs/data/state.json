@@ -44,7 +44,8 @@
 "belgorod01":106483,
 "kurskadm":114207,
 "ivan_fedorov_zp":49485,
-"prozaporizhzhia":5342
+"prozaporizhzhia":5342,
+"AMK_Mapping":42029
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -312,7 +313,7 @@
 ]
 }
 },
-"last_run":"2026-12-16T01:45:16Z",
+"last_run":"2026-12-16T01:50:25Z",
 "errors":[],
 "firms_last":"2026-12-16T01:30:27Z",
 "archive_queue":[],
