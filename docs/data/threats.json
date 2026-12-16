@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T21:05:14Z",
+"updated":"2026-12-16T21:10:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19665,6 +19665,20 @@
 ],
 "url":"https://t.me/kpszsu/105603",
 "text":"🏍 Реактивний БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-16T21:10:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/206454",
+"text":"Відбій загрози балістики"
 }
 ]
 }
