@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T03:05:30Z",
+"updated":"2026-12-16T03:10:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -13703,6 +13703,34 @@
 ],
 "url":"https://t.me/kharkivlife/163182",
 "text":"Реактивний БпЛА курсом на Зміїв\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T03:09:48+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105438",
+"text":"🏍 Реактивний БпЛА на Харків зі сходу."
+},
+{
+"t":"2026-12-16T03:05:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163183",
+"text":"БПЛА на Основу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
