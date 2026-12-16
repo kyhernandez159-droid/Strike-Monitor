@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T09:10:18Z",
+"updated":"2026-12-16T09:15:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15775,6 +15775,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/240162",
 "text":"Піски – уважно по БпЛА"
+},
+{
+"t":"2026-12-16T09:14:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240169",
+"text":"🏍 БпЛА в бік Михайло-Лукашеве"
+},
+{
+"t":"2026-12-16T09:09:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105492",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-16T09:09:50+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105493",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Березну/Куликівку."
 }
 ]
 }
