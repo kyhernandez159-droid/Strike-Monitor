@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T00:25:13Z",
+"updated":"2026-12-16T00:30:23Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -11323,6 +11323,45 @@
 ],
 "url":"https://t.me/kpszsu/105410",
 "text":"🏍 Одещина: реактивний БпЛА курсом на Раухівку"
+},
+{
+"t":"2026-12-16T00:25:57+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105411",
+"text":"🏍 Чернігівщина: реактивний БпЛА на Бахмач"
+},
+{
+"t":"2026-12-16T00:29:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163164",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T00:29:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163165",
+"text":"БПЛА на Питомник\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
