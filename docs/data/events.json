@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:35:17Z",
+"updated":"2026-12-16T06:40:15Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50246,7 +50246,7 @@
 {
 "id":"suspilnenews/81117/kharkiv",
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T06:31:44+00:00",
+"last_t":"2026-12-16T06:37:05Z",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -50279,11 +50279,21 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163196"
+},
+{
+"ch":"suspilne.media",
+"id":1466017,
+"t":"2026-12-16T06:37:05Z",
+"url":"https://suspilne.media/kharkiv/1466017-rosiani-atakuvali-harkiv-raketami-so-vidomo/",
+"text":"Росіяни атакували Харків ракетами: що відомо. Двома ракетами росіяни атакували Київський район Харкова вранці 16 грудня, повідомив міський голова Ігор Терехов. Наслідки влучань уточнюють",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]

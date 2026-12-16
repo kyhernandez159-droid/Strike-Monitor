@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:35:17Z",
+"updated":"2026-12-16T06:40:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -14635,6 +14635,60 @@
 ],
 "url":"https://t.me/ihor_terekhov/5201",
 "text":"Двома ракетами ворог щойно атакував Київський район. Наслідки уточнюємо."
+},
+{
+"t":"2026-12-16T06:39:03+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205540",
+"text":"Реактивний на Сторчове з Дніпропетровщини"
+},
+{
+"t":"2026-12-16T06:37:17+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105465",
+"text":"🛵  Ударний БпЛА на Харків з півночі"
+},
+{
+"t":"2026-12-16T06:37:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105466",
+"text":"🛵  Ударний БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-16T06:37:50+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108607",
+"text":"Ударний БпЛА на Харків з півночі — Повітряні сили"
 }
 ]
 }
