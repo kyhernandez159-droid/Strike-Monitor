@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T17:51:16Z",
+"updated":"2026-12-16T17:55:15Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -56251,7 +56251,7 @@
 {
 "id":"info_zp/179072/zaporizhzhia",
 "first_t":"2026-12-16T17:49:23+00:00",
-"last_t":"2026-12-16T17:49:24+00:00",
+"last_t":"2026-12-16T17:50:54+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -56280,11 +56280,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":240618,
+"t":"2026-12-16T17:50:54+00:00",
+"url":"https://t.me/operatyvnohlep/240618",
+"text":"Вибух на правобережжі",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
