@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T08:55:13Z",
+"updated":"2026-12-16T09:00:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15651,6 +15651,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/240153",
 "text":"Космос/Піски – уважно по БпЛА «Молнія»"
+},
+{
+"t":"2026-12-16T08:57:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205703",
+"text":"Молнія Космос\nМолнія Новооленівка\nМолнія Калинівка"
+},
+{
+"t":"2026-12-16T08:59:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205704",
+"text":"Молнія Автовокзал\nМолнія Лежине\nМолнія Калинівка"
 }
 ]
 }
