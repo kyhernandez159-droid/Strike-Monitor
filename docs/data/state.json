@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206178,
-"operatyvnohlep":240649,
-"info_zp":179075,
+"eyes_everywhere_ua":206185,
+"operatyvnohlep":240657,
+"info_zp":179076,
 "suspilnezaporizhzhya":66272,
 "yuzhny_front_ZOV":29082,
 "kpszsu":105584,
@@ -21,24 +21,24 @@
 "monitorwarr":44270,
 "mod_russia":69949,
 "opershtab23":17346,
-"gusev_36":8218,
+"gusev_36":8219,
 "exilenova_plus":36114,
 "bazabazon":51765,
-"shot_shot":103230,
-"suspilne_kharkiv":108747,
-"kharkivlife":163299,
+"shot_shot":103233,
+"suspilne_kharkiv":108754,
+"kharkivlife":163300,
 "ihor_terekhov":5224,
 "suspilnednipro":75641,
 "dnepr_operativ":119964,
 "vilkul":19106,
-"suspilneodesa":84802,
+"suspilneodesa":84803,
 "odesa_infoo":76272,
 "vitaliy_klitschko":8447,
 "suspilnesumy":49923,
 "suspilnemykolaiv":81042,
 "suspilnepoltava":56763,
 "poltavskaODA":79161,
-"suspilnecherkasy":77952,
+"suspilnecherkasy":77953,
 "suspilnekherson":85747,
 "suspilnelviv":30757,
 "belgorod01":106540,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T17:59:12Z",
+"last_t":"2026-12-16T18:18:01Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -98,6 +98,7 @@
 "info_zp/179043/zaporizhzhia",
 "info_zp/179072/zaporizhzhia",
 "info_zp/179075/zaporizhzhia",
+"info_zp/179076/zaporizhzhia",
 "operatyvnohlep/240230/zaporizhzhia",
 "operatyvnohlep/240231/zaporizhzhia",
 "operatyvnohlep/240288/zaporizhzhia",
@@ -146,7 +147,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T15:39:40Z",
+"last_t":"2026-12-16T18:10:33Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -180,6 +181,7 @@
 "suspilne_kharkiv/108719/kharkiv",
 "suspilne_kharkiv/108732/kharkiv",
 "suspilne_kharkiv/108735/kharkiv",
+"suspilne_kharkiv/108747/kharkiv",
 "suspilnenews/81117/kharkiv",
 "synegubov/28685/kharkiv",
 "synegubov/28696/kharkiv",
@@ -314,8 +316,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T18:15:16Z",
-"errors":[],
+"last_run":"2026-12-16T18:20:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-16T17:30:30Z",
 "archive_queue":[],
 "archived":{
