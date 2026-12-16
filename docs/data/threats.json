@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T07:20:18Z",
+"updated":"2026-12-16T07:25:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15143,6 +15143,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/205595",
 "text":"Реактивний з Херсонщини на Дніпрорудне"
+},
+{
+"t":"2026-12-16T07:21:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205597",
+"text":"Виліз реактивний БпЛА Новосергіївка"
+},
+{
+"t":"2026-12-16T07:22:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240086",
+"text":"🏍 БпЛА від Новосергіївки на с.Бабурка"
 }
 ]
 }
