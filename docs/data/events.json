@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T13:50:18Z",
+"updated":"2026-12-16T13:55:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -43852,7 +43852,7 @@
 "text":"❗️Ворог атакував Запоріжжя. Зокрема, понівечив багатоповерхівку. Відомо про щонайменше 4 поранених. \nЇм надають медичну допомогу. \n\n#RUSSIAISATERRORISTSTATE",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Fv0XiMLvjqtyTGGjN70Satevr2tEIcWiilSgDS7WXk8end1NBrENFe-B0JSVNuV-48CTZIef0-j_jxWNVizsIF1JpKQ5IrUlxdp24tnbCVJkUJeQzA0Hu3Pau_YgENoy3xmHEJpDBVf1TiD4HLWNyojBvaLc0rebNgfidA_trGZcRaaY4rvfYS8cPNC9v4kw7Bx82oJe4OHAcevoO2ujODe2QUi1PzjLpW8WH8zRuCRA-A_7Sf2x6_UHxgtQokiT5UNOoEUjy6aVWhdEuGELVeR5p3bfX0qIv8vKZErQwBkCEc5mQaVTqTQgGvS9zXxJTfO_NX3SZ27M8_RqgLwaZg.jpg",
+"thumb":"https://cdn4.telesco.pe/file/tDPkMRE5GR_9G4nqLH5rvsXIWE-tl31LThIqKyduwyeupczyGrbbgPvwTdwJbE7NSW35H649G556kFM1jbJjSRDb59BvFTzTC-f1IEKxiZSrwdRhJdg85CCb8pa68NXlL3HpNeOFCmmWULGLRi3bSOkLLynVvkWrO8-aouXkDNOJLhMAfi2r26KY7HavvBbXLekHLbVwxOpetfQvTVNDUtiKzjoN8pR6-IbtnJfdh-PUnikIbqul8g9whnvXtMzMWGviGjca1nhFUlNfORRBJ0Y244o0lK3QRCidfUxvSdCWkmIhnUnDF1rHbgIKIr_j7NqK6xD2wlOygqIhwfV1rA.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/ivan_fedorov_zp/49472"
 }
 ],
@@ -54636,6 +54636,58 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"dnipropetrovskaODA/34052/dnipro",
+"first_t":"2026-12-16T13:51:09+00:00",
+"last_t":"2026-12-16T13:52:12+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"dnipropetrovskaODA",
+"id":34052,
+"t":"2026-12-16T13:51:09+00:00",
+"url":"https://t.me/dnipropetrovskaODA/34052",
+"text":"❗️Ворог атакував безпілотником Самарський район Дніпра. Виникла пожежа на території приватного домоволодіння. Зайнялася господарча споруда.\n\nІнформація про постраждалих уточнюється.",
+"role":"official",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnednipro",
+"id":75623,
+"t":"2026-12-16T13:52:12+00:00",
+"url":"https://t.me/suspilnednipro/75623",
+"text":"РФ атакувала безпілотником Самарський район Дніпра. Виникла пожежа на території приватного домоволодіння. Зайнялася господарча споруда.\n\nІнформацію про поранених уточнюють, написав очільник ОВА Ганжа.",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":119947,
+"t":"2026-12-16T13:51:32+00:00",
+"url":"https://t.me/dnepr_operativ/119947",
+"text":"❗️Ворог атакував безпілотником Самарський район Дніпра — ДніпроОВА \n\nВиникла пожежа на території приватного домоволодіння. Зайнялася господарча споруда.\n\nІнформація про постраждалих уточнюється.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dnipropetrovskaODA"
+],
+"sources":3
+}
 }
 ]
 }
