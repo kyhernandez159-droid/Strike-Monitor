@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206143,
-"operatyvnohlep":240603,
-"info_zp":179065,
+"eyes_everywhere_ua":206144,
+"operatyvnohlep":240607,
+"info_zp":179067,
 "suspilnezaporizhzhya":66268,
 "yuzhny_front_ZOV":29077,
 "kpszsu":105582,
@@ -11,7 +11,7 @@
 "zoda_gov_ua":70071,
 "synegubov":28728,
 "dnipropetrovskaODA":34061,
-"odeskaODA":23227,
+"odeskaODA":23237,
 "VA_Kyiv":23468,
 "chernigivskaODA":33392,
 "khersonskaODA":73605,
@@ -26,7 +26,7 @@
 "bazabazon":51765,
 "shot_shot":103230,
 "suspilne_kharkiv":108742,
-"kharkivlife":163294,
+"kharkivlife":163295,
 "ihor_terekhov":5224,
 "suspilnednipro":75641,
 "dnepr_operativ":119963,
@@ -37,8 +37,8 @@
 "suspilnesumy":49922,
 "suspilnemykolaiv":81042,
 "suspilnepoltava":56761,
-"poltavskaODA":79157,
-"suspilnecherkasy":77949,
+"poltavskaODA":79158,
+"suspilnecherkasy":77950,
 "suspilnekherson":85747,
 "suspilnelviv":30753,
 "belgorod01":106540,
@@ -46,12 +46,12 @@
 "ivan_fedorov_zp":49487,
 "prozaporizhzhia":5369,
 "AMK_Mapping":42070,
-"GeneralStaffZSU":43209
+"GeneralStaffZSU":43210
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T16:05:15Z",
+"last_t":"2026-12-16T17:26:03Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -86,6 +86,7 @@
 "eyes_everywhere_ua/206041/zaporizhzhia",
 "eyes_everywhere_ua/206044/zaporizhzhia",
 "eyes_everywhere_ua/206057/zaporizhzhia",
+"eyes_everywhere_ua/206144/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -311,9 +312,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T17:25:13Z",
+"last_run":"2026-12-16T17:30:30Z",
 "errors":[],
-"firms_last":"2026-12-16T16:30:20Z",
+"firms_last":"2026-12-16T17:30:30Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -652,7 +653,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1466427
+"suspilne.media":1466435
 },
 "frontline_last":"2026-12-16T15:10:19Z",
 "geoconfirmed_last":"2026-12-16T17:15:18Z",
