@@ -1,15 +1,15 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206040,
-"operatyvnohlep":240471,
-"info_zp":179043,
+"eyes_everywhere_ua":206046,
+"operatyvnohlep":240480,
+"info_zp":179044,
 "suspilnezaporizhzhya":66262,
 "yuzhny_front_ZOV":29075,
 "kpszsu":105566,
 "suspilnenews":81148,
 "astrapress":134083,
-"zoda_gov_ua":70068,
-"synegubov":28712,
+"zoda_gov_ua":70069,
+"synegubov":28722,
 "dnipropetrovskaODA":34053,
 "odeskaODA":23213,
 "VA_Kyiv":23466,
@@ -25,7 +25,7 @@
 "exilenova_plus":36102,
 "bazabazon":51762,
 "shot_shot":103224,
-"suspilne_kharkiv":108716,
+"suspilne_kharkiv":108717,
 "kharkivlife":163261,
 "ihor_terekhov":5222,
 "suspilnednipro":75632,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81034,
 "suspilnepoltava":56752,
 "poltavskaODA":79144,
-"suspilnecherkasy":77934,
+"suspilnecherkasy":77935,
 "suspilnekherson":85746,
 "suspilnelviv":30740,
 "belgorod01":106532,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T14:33:38Z",
+"last_t":"2026-12-16T14:42:24Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -83,6 +83,8 @@
 "eyes_everywhere_ua/205964/region:Zaporizhzhia",
 "eyes_everywhere_ua/205979/zaporizhzhia",
 "eyes_everywhere_ua/205982/zaporizhzhia",
+"eyes_everywhere_ua/206041/zaporizhzhia",
+"eyes_everywhere_ua/206044/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -130,7 +132,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T14:20:56Z",
+"last_t":"2026-12-16T14:22:13Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -157,6 +159,7 @@
 "suspilne_kharkiv/108678/kharkiv",
 "suspilne_kharkiv/108680/kharkiv",
 "suspilne_kharkiv/108682/kharkiv",
+"suspilne_kharkiv/108706/kharkiv",
 "suspilne_kharkiv/108708/kharkiv",
 "suspilnenews/81117/kharkiv",
 "synegubov/28685/kharkiv",
@@ -277,10 +280,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T14:40:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-16T14:45:26Z",
+"errors":[],
 "firms_last":"2026-12-16T14:20:22Z",
 "archive_queue":[],
 "archived":{
