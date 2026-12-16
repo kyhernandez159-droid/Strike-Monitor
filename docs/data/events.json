@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T19:15:18Z",
+"updated":"2026-12-16T19:20:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -56712,7 +56712,7 @@
 {
 "id":"suspilnepoltava/56766/region:Poltava",
 "first_t":"2026-12-16T18:52:40+00:00",
-"last_t":"2026-12-16T18:52:40+00:00",
+"last_t":"2026-12-16T18:59:36Z",
 "place_key":"region:Poltava",
 "city":null,
 "region":"Poltava",
@@ -56732,11 +56732,23 @@
 "text":"У Лубенському районі російський БпЛА влучив у автомобіль. Станом на зараз, відомо про двох загиблих. Інформація уточнюється. Про це повідомив начальник Полтавської ОВА Віталій Дяківнич.",
 "role":"regional",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/P66dtHWNXwVZpkWjt3D3trUX077U3Dz94lqAAME0nyB3D02gryot3m6NKE1lgWk0qInSlNWTPItVIw-ZfkCysryuD90W6bYtdv2hEK6dDPzhgOTip-EQt4M0ffqHB6nNMV1qMV6MI89z6mDlA1JlrDMjDbVh1BRpIpr7KXuUeHhtQS0ZBtZgGXOLG57M86HsaR_kZxgYdiB1PnXRje4ZhVTa3F1X6tkTe8aRSS_Sc7W207WIaPW3qQbVXhCE8Aup_CRXanqVUwmugmnGUgBPrBv5VowEgcPvwg9w6BDfUAsSOuiXmtPLlaqud2X_wIvokzuNG-ohLG7590WotGk1hQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/O_AYIo9ybQby68n_YCBj-nA9ClbYHgJtE0lV7MyGl_4Ro7Up2MG22vMOfGTUUvU7c1Ut9Y-73zGE2b5ltEiNhSuXdxd6T5fB9n8LKGaA1H-RKjF0bnc4T9ASUNPXdIJMpFUXfvrceMcvF3TpCDsFky3gEZu9A7qqH98i6kYWtQTRuanoo8KvcEZe17cfppYKqn3iyoTgPA-AY39rfzBAAP1Dz4Jsrf2hp_CHgv_rZeugKQgjCWbw8ypLdN9_XmIJKYQMegQt--YcU1WmjidF5nWbjt8w6iiuAl0UO5rf3_UchZzz5TXHLjnS1zhbYDGOGDYYJOW5biwEf9ma262Gnw.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1466466,
+"t":"2026-12-16T18:59:36Z",
+"url":"https://suspilne.media/poltava/1466466-na-poltavsini-rosijskij-bpla-vluciv-u-avtomobil-dvoe-zagiblih/",
+"text":"На Полтавщині російський БпЛА влучив у автомобіль: двоє людей загинуло. У Лубенському районі російський БпЛА влучив у автомобіль. Станом на зараз, відомо про двох загиблих. Інформація уточнюється. Про це повідомив начальник Полтавської ОВА Віталій Дяківнич у своєму Telegram-каналі. У Лубенському район",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"yuzhny_front_ZOV/29085/region:Kharkiv",
@@ -56807,6 +56819,35 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"info_zp/179088/zaporizhzhia",
+"first_t":"2026-12-16T19:17:01+00:00",
+"last_t":"2026-12-16T19:17:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":179088,
+"t":"2026-12-16T19:17:01+00:00",
+"url":"https://t.me/info_zp/179088",
+"text":"🤦 Відповідь очільниці міста на запитання депутата про недостатню допомогу Ремсервісу підприємцям, чиї приміщення постраждали внаслідок ворожих ударів.\n\nДо речі, ми писали, на вул. Героїв полку Азов досі не закрито вікна у під'їздах багатоповерхіки. Так у чому пздж?\n\nПС. Культура спілкування очільниці міста з депутатами - то вже окреме питання...\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Iplqh70GNSqQUC-NunObLO-E8Hv8czQazsGsZB7jM8bEysvj_jjXIK3nCIZ1WMGwW3QhKwJgQ5keyu7Vr2liGG4WcAbu0eb9RPCSasryflPnyeNrVjBzToQ_gwUPqhQDvPYk0U9c9o6ZlnzXVf4O-_FMcqD9Rt_p3UNbVH18pQvLjugG1P8-MwDn94sIG55NbLEOutnshmZ8YjFqT5nO-ksd8UXAQXCADSgVWLcGLvkfmun4Z40-ACHrOz3_pH_w6k-Pg75o6tyyVQQCxEyuSGiMEjsso5WvNWGvKwJSmvMtWw9lcJ94rl3MiDMZ5sScL9Boe1KDi5rSLyzM4Jq5pw"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
