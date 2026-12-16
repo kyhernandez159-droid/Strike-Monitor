@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T09:45:19Z",
+"updated":"2026-12-16T09:50:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -16039,6 +16039,100 @@
 ],
 "url":"https://t.me/kharkivlife/163221",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T09:47:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205754",
+"text":"Реактивний на Миколай-Поле\nРеактивний на Вільнянськ"
+},
+{
+"t":"2026-12-16T09:49:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205755",
+"text":"Виліз реактивний на Лежине"
+},
+{
+"t":"2026-12-16T09:48:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240190",
+"text":"Новий 🏍 БпЛА в бік Вільнянська"
+},
+{
+"t":"2026-12-16T09:48:22+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105497",
+"text":"🏍 Житомирщина: Реактивний БпЛА повз Народичі, курс західний."
+},
+{
+"t":"2026-12-16T09:48:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105498",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу та півночі."
+},
+{
+"t":"2026-12-16T09:49:21+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105499",
+"text":"🏍 Реактивний БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-16T09:50:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163222",
+"text":"1 реактивний БпЛА на Київський район"
 }
 ]
 }
