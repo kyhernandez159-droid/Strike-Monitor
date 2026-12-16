@@ -476,7 +476,7 @@ function drawIntensity(since, until, inReg) {
     const regs = [...new Set(base.map(e => e.region))].map(r => {
       const f = e => e.region === r, c = cnt(since, end, f), m = median(shifts.map(s => cnt(...win(s), f))) * (daily ? nd : 1);
       return {r, c, m, lv: level(c, m)};
-    }).filter(x => x.c >= 2 && x.lv >= 2).sort((a, b) => b.c / Math.max(b.m, 1) - a.c / Math.max(a.m, 1)).slice(0, 3);
+    }).filter(x => x.c >= (daily ? 5 : 3) && x.lv >= 2).sort((a, b) => b.c / Math.max(b.m, 1) - a.c / Math.max(a.m, 1)).slice(0, 3);
     $('#int-regs').innerHTML = regs.length ? 'Above normal: ' + regs.map(x => `<a href="#" data-reg="${esc(x.r)}">${esc(x.r)}</a> ${x.c} vs ${x.m.toFixed(x.m % 1 ? 1 : 0)}`).join(' · ') : 'No region well above its normal';
     $('#int-regs').querySelectorAll('a[data-reg]').forEach(a => a.onclick = ev => { ev.preventDefault(); selectRegion(a.dataset.reg); });
   } else $('#int-regs').textContent = '';
