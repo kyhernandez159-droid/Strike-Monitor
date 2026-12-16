@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206191,
-"operatyvnohlep":240665,
+"eyes_everywhere_ua":206197,
+"operatyvnohlep":240669,
 "info_zp":179078,
 "suspilnezaporizhzhya":66272,
 "yuzhny_front_ZOV":29082,
@@ -15,9 +15,9 @@
 "VA_Kyiv":23468,
 "chernigivskaODA":33392,
 "khersonskaODA":73605,
-"dsns_telegram":83332,
+"dsns_telegram":83342,
 "Ukrenergo":5747,
-"truexanewsua":150653,
+"truexanewsua":150654,
 "monitorwarr":44270,
 "mod_russia":69949,
 "opershtab23":17346,
@@ -37,10 +37,10 @@
 "suspilnesumy":49923,
 "suspilnemykolaiv":81042,
 "suspilnepoltava":56764,
-"poltavskaODA":79168,
+"poltavskaODA":79169,
 "suspilnecherkasy":77953,
 "suspilnekherson":85747,
-"suspilnelviv":30757,
+"suspilnelviv":30758,
 "belgorod01":106540,
 "kurskadm":114249,
 "ivan_fedorov_zp":49487,
@@ -318,7 +318,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T18:25:17Z",
+"last_run":"2026-12-16T18:30:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],

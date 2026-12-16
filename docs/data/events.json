@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T18:25:17Z",
+"updated":"2026-12-16T18:30:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -56399,7 +56399,7 @@
 {
 "id":"suspilne_kharkiv/108747/kharkiv",
 "first_t":"2026-12-16T18:10:33+00:00",
-"last_t":"2026-12-16T18:16:36+00:00",
+"last_t":"2026-12-16T18:25:43+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -56432,11 +56432,24 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Dn4-xMLQou_Mm02Mk7PlXSWQNv2djPmiais_yx--rIyBsvqnOfUptTnQdtPosALBaysdyD5qits9g5J41N31QH7m2jb9zLHM74QcdZdETcJ8bAiF_1urrXnBuaRIQmRpRDkySNPkiFjPXNMARZHjYWLtt5YN_G_NvuUpI93MAHwYNXZwNtgnk-F1X2doQCg0jDo7E0pMlJJs3yF1AIjS3CYJNUUgFMVKlF2THdqRD-bJ6TQr-6S8yt2u09MUHY5dlxUqDBsJWto7cxJwVUyP2KJwMsTqpUsHyvgbtAnP5vtnHx3mYmZhvfz2_w1IyqIoNnDYOtQeSUAXQJAE37ORXA.jpg"
+},
+{
+"ch":"dsns_telegram",
+"id":83342,
+"t":"2026-12-16T18:25:43+00:00",
+"url":"https://t.me/dsns_telegram/83342",
+"text":"#Харків: внаслідок російської атаки виникла пожежа на території ринку\n\nУ Київському районі міста внаслідок удару реактивного БпЛА загорілися торговельні павільйони та автомобіль. Площа пожежі — 300 кв. м. Також пошкоджено інші торговельні об’єкти.\n\nЗа попередньою інформацією, загиблих і постраждалих немає.\n\nНа місці працюють підрозділи ДСНС.",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/dB9eTkhQXZXWiwU-kPLt9aOQMLuUo0_Co4n78YTg_vs-jQsRR_UzzVvLINL7MJtNtYoB3xv4slI0dc3OXwDQMbgHRWq5QBl0Jdp4i8KLBzuYc99wPXk2ot1tC34UyAdJ0GTatovEvLa0IX_lEw9SymOPKW-EGKtlGb86ecKCROd3FtWGYa1WYtz_RFFuxDjQqhsNf81KiuurDIQj18IOcf8tPNNWfJ7ys-3FxtH2-wvpXmA3XpoQkEVGGT87IAVPwtzDharE__c7U5jt_Y5D5IwadS67aXaS66IjfWN4bTqEn6yhY4py4uU_lohoSnTLNZHPM4g4Jftykb8yMCZnPg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"dsns_telegram"
+]
 }
 },
 {
