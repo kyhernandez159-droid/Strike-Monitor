@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T22:00:30Z",
+"updated":"2026-12-16T22:05:13Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -19983,6 +19983,20 @@
 ],
 "url":"https://t.me/kharkivlife/163314",
 "text":"БПЛА на Безлюдівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T22:05:04+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163316",
+"text":"Реактивний БПЛА на Бірки\n\nСтежити за цілями в режимі онлайн ➡️ radar.kharkiv"
 }
 ]
 }
