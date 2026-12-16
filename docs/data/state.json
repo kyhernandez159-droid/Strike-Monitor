@@ -1,23 +1,23 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205771,
-"operatyvnohlep":240205,
-"info_zp":178991,
+"eyes_everywhere_ua":205777,
+"operatyvnohlep":240213,
+"info_zp":178992,
 "suspilnezaporizhzhya":66247,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105505,
+"kpszsu":105507,
 "suspilnenews":81126,
-"astrapress":134047,
+"astrapress":134048,
 "zoda_gov_ua":70045,
-"synegubov":28682,
+"synegubov":28683,
 "dnipropetrovskaODA":34034,
 "odeskaODA":23204,
 "VA_Kyiv":23449,
 "chernigivskaODA":33340,
 "khersonskaODA":73574,
-"dsns_telegram":83306,
+"dsns_telegram":83307,
 "Ukrenergo":5745,
-"truexanewsua":150623,
+"truexanewsua":150624,
 "monitorwarr":44260,
 "mod_russia":69939,
 "opershtab23":17346,
@@ -25,11 +25,11 @@
 "exilenova_plus":36083,
 "bazabazon":51750,
 "shot_shot":103216,
-"suspilne_kharkiv":108640,
+"suspilne_kharkiv":108643,
 "kharkivlife":163226,
-"ihor_terekhov":5212,
+"ihor_terekhov":5214,
 "suspilnednipro":75603,
-"dnepr_operativ":119924,
+"dnepr_operativ":119927,
 "vilkul":19090,
 "suspilneodesa":84767,
 "odesa_infoo":76013,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T08:59:01Z",
+"last_t":"2026-12-16T10:07:18Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -66,6 +66,7 @@
 "eyes_everywhere_ua/205612/zaporizhzhia",
 "eyes_everywhere_ua/205659/zaporizhzhia",
 "eyes_everywhere_ua/205701/zaporizhzhia",
+"eyes_everywhere_ua/205777/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -109,7 +110,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T10:01:05Z",
+"last_t":"2026-12-16T10:07:39Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -127,6 +128,7 @@
 "suspilne_kharkiv/108631/kharkiv",
 "suspilne_kharkiv/108637/kharkiv",
 "suspilne_kharkiv/108640/kharkiv",
+"suspilne_kharkiv/108642/kharkiv",
 "suspilnenews/81117/kharkiv"
 ],
 "alerted_at":"2026-12-16T06:35:17Z",
@@ -243,8 +245,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T10:05:16Z",
-"errors":[],
+"last_run":"2026-12-16T10:10:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-16T09:15:18Z",
 "archive_queue":[],
 "archived":{
