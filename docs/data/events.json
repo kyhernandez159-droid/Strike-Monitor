@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T00:10:16Z",
+"updated":"2026-12-16T00:15:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -12857,7 +12857,7 @@
 },
 {
 "id":"suspilnenews/81109/kropyvnytskyi",
-"first_t":"2026-12-16T00:05:06+00:00",
+"first_t":"2026-12-16T00:02:02Z",
 "last_t":"2026-12-16T00:05:06+00:00",
 "place_key":"kropyvnytskyi",
 "city":"Kropyvnytskyi",
@@ -12866,7 +12866,9 @@
 "lat":48.508,
 "lon":32.262,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnenews",
@@ -12877,10 +12879,22 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1465992,
+"t":"2026-12-16T00:02:02Z",
+"url":"https://suspilne.media/kropyvnytskiy/1465992-u-kropivnickomu-bulo-cuti-vibuh-3/",
+"text":"16 грудня вночі в Кропивницькому було чути звуки вибухів. 16 грудня у Кропивницькому було чути вибух. До цього в Telegram-каналі Повітряних сил попереджали про реактивний дрон на місто з півдня",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
