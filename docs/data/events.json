@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T21:10:18Z",
+"updated":"2026-12-16T21:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57290,7 +57290,7 @@
 {
 "id":"eyes_everywhere_ua/206449/zaporizhzhia",
 "first_t":"2026-12-16T21:07:58+00:00",
-"last_t":"2026-12-16T21:08:32+00:00",
+"last_t":"2026-12-16T21:09:39+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -57341,6 +57341,27 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179101,
+"t":"2026-12-16T21:14:20+00:00",
+"url":"https://t.me/info_zp/179101",
+"text":"😭 Наслідки ворожої атаки на Запоріжжя\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/lFRz42N1vWVCaYlR9x1tECT1gBM3NjiPgXf_UCBeMlNjk0gadbjjya8eRpl_221vF-bNPo35V03VgIt20vzARjhqzzVldGaxIkk9sX1QeatZBCQlG1qSsW4ZhNpyiibucrniRgGUduIwQiaKYbmEOI3m2-FPtw9x5giE586jMyfUYIR3yI2CLkVJX6MMwADKNDW0i-GS7PCKDYrq5KLWiqABliWmf34y650G2KX_m9ZB1ziPMkGyjlwZj7OaA1dyy6abCnFMcsECc4xIi2zZxptFGtkumHE_yI6G-p01pzTsLotHsu1ELmAXwAe44ld5oxFgbqAGyDm5saHNdwypxw",
+"followup":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66289,
+"t":"2026-12-16T21:09:39+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66289",
+"text":"Жінка дістала поранення внаслідок російської атаки на Космічний район Запоріжжя. Наразі вона перебуває під завалами, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nВнаслідок удару пошкоджено п'ятиповерховий житловий будинок. Наслідки атаки уточнюють.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -57348,8 +57369,9 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
-}
+"sources":5
+},
+"followups":1
 }
 ]
 }
