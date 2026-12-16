@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T03:35:19Z",
+"updated":"2026-12-16T03:40:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -13815,6 +13815,76 @@
 ],
 "url":"https://t.me/kharkivlife/163186",
 "text":"Реактивний БпЛА курсом на Зміїв\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T03:36:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105443",
+"text":"🏍 Реактивні БпЛА на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-16T03:37:24+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105444",
+"text":"🏍 Реактивний БпЛА на Харків з півдня."
+},
+{
+"t":"2026-12-16T03:38:40+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnenews/81112",
+"text":"Головні тези Трампа з пресконференції за підсумками саміту G20:\n\n🔹 Трамп вважає, що Путін хоче укласти угоду, а Зеленський — ні. Американський президент пов'язу"
+},
+{
+"t":"2026-12-16T03:38:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnenews/81112",
+"text":"Головні тези Трампа з пресконференції за підсумками саміту G20:\n\n🔹 Трамп вважає, що Путін хоче укласти угоду, а Зеленський — ні. Американський президент пов'язу"
+},
+{
+"t":"2026-12-16T03:37:54+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163187",
+"text":"БПЛА на Буди\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
