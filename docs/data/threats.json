@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T09:40:16Z",
+"updated":"2026-12-16T09:45:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15999,6 +15999,46 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/205744",
 "text":"Реактивний БпЛА Новофедорівка курс Любомирівка"
+},
+{
+"t":"2026-12-16T09:43:51+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205749",
+"text":"Ще один реактивний з Дніпропетровщини на Новоіванківку"
+},
+{
+"t":"2026-12-16T09:40:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240186",
+"text":"🏍 БпЛА на Михайло-Лукашеве"
+},
+{
+"t":"2026-12-16T09:40:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163221",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
