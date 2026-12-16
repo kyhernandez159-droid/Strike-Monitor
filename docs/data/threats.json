@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T09:15:18Z",
+"updated":"2026-12-16T09:20:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15817,6 +15817,62 @@
 ],
 "url":"https://t.me/kpszsu/105493",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Березну/Куликівку."
+},
+{
+"t":"2026-12-16T09:16:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/205727",
+"text":"Невідомий БПЛА на Нове Запоріжжя\nНевідомий БпЛА південніше села Бабурка"
+},
+{
+"t":"2026-12-16T09:17:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240171",
+"text":"БпЛА на Мостозагін"
+},
+{
+"t":"2026-12-16T09:16:13+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105494",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Ніжин."
+},
+{
+"t":"2026-12-16T09:19:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105495",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
 }
 ]
 }
