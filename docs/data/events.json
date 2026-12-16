@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T15:50:24Z",
+"updated":"2026-12-16T15:55:15Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -55371,7 +55371,7 @@
 {
 "id":"suspilneodesa/84794/odesa",
 "first_t":"2026-12-16T15:13:48+00:00",
-"last_t":"2026-12-16T15:13:48+00:00",
+"last_t":"2026-12-16T15:52:16+00:00",
 "place_key":"odesa",
 "city":"Odesa",
 "region":"Odesa",
@@ -55379,6 +55379,7 @@
 "lat":46.482,
 "lon":30.723,
 "targets":[
+"oil & gas",
 "residential"
 ],
 "weapons":[
@@ -55416,11 +55417,24 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/TS_oMQrGxRrA6MXYCkmj77t2-pZBU3e8AjCWP0lWon2j1uk4hLqhttEkgLbF8VMUdbJ0DLkKrmFK8l3fxKaffziCOt_tNJiH0DQgZY6Rhuo4WdXG-AbOBnn0KdMBYOGnGp1IhCMW7SV-wWxhE1jwIGlEVE8ICqCPPTS2Wi7uxaRmogVUwiJgBstng7YxoDVRW-zVvefswMXyrrceUrpqNkSQ4PmW7kHieBOXksa33tEuEFXoTCodlrVDjbLfbao24Uc_RsV2qCeoCOf5Ld5IGqwlHYJLOcxeEEdSBNqwOX-b0ixO7TzW3dP-0mYc9ZhUhSMEgdst_ox1NeLXoZPaeQ",
 "followup":true
+},
+{
+"ch":"dsns_telegram",
+"id":83332,
+"t":"2026-12-16T15:52:16+00:00",
+"url":"https://t.me/dsns_telegram/83332",
+"text":"#Одещина: росія атакувала цивільну інфраструктуру, є постраждалі!\n \nПід ворожий удар потрапив житловий сектор. В Одесі пошкоджений житловий будинок в центрі міста, внаслідок чого виникла пожежа на площі 1000 кв. м. Вогнеборці оперативно її ліквідували.\n\nУ Білгороді-Дністровському внаслідок влучання зруйнована літня кухня та пошкоджений житловий будинок, виникла пожежа. Попередньо, без постраждалих",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/jKjsNa7vvnc7nbuaD2eg_VBmEEj9G_W1RFLG_Q_pd-95uiZv1_6a3shvOkVwYbDpHWnqScwaHHGVI130awIzkudcJLbhCTAP5-d9rARb1du6i9kXH5-K7rZkI9iLxokAeL36mN0LKmwkem-oe2WUob1UlO1664ImvNiU4MaubxQXy9bbM9OCDjGWnlNyQf23YhBOacZHgRiTC1S4C8a15zh7um6hgCmceu458SWX5_Y_zoOdBlnBbuhf-3iaLeH_jXZN9uxoW5obpMNGEGzgl4H25zw2-grsy4gl6tBQOdj75JKc0kpJJnJ2rJjB77Qon8_H-4k9E20eL1n_m0wKLQ"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"dsns_telegram"
+]
 },
 "followups":2
 },
@@ -55736,6 +55750,33 @@
 "role":"local",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/49922/sumy",
+"first_t":"2026-12-16T15:50:57+00:00",
+"last_t":"2026-12-16T15:50:57+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49922,
+"t":"2026-12-16T15:50:57+00:00",
+"url":"https://t.me/suspilnesumy/49922",
+"text":"Жителі Улянівки розповіли про нічний авіаудар по селищу.",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/G3dtUo3g5Q8sXSQg82nmGyreUFPi6Rmwxgtuiph49-94D6T0_tO3jCiBwKw2dacIeGU3Xkw81uJTPAWQTn0XSJCanjZh6hASo-r1jQDB5YyXP7i98pelvpKQfRsATeLeU-B9R6SpzrBzEeINJx3fB_IiYtnEZ0FjjHcz_AklSk2QHWOs1atk7HxFKhk2-5GhA1JYsm6kQPUW4Rk29-kLsCr2C-ToPemZhbfj_wmraESWY0NZtXlu7xIVO3ZDoyWQqLdHqrPRmqZ3AWLczf7CmhXyBMBc7TtftKF5iC7aYpq7sZFfdq_uvib5uLpMZ-A9ZHmbhgOL6u7QgoIobigWBg"
 }
 ],
 "district":null,

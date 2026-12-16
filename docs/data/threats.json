@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T15:50:24Z",
+"updated":"2026-12-16T15:55:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -18315,6 +18315,34 @@
 ],
 "url":"https://t.me/kharkivlife/163281",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T15:51:42+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163288",
+"text":"1 БпЛА типу Молнія на Чайківку\n\nupd: На Олексіївку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T15:53:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163289",
+"text":"FPV над 602 м-ном\n\nХарків бути уважними, стежити за небом та перебувати в укриттях за можливості.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
