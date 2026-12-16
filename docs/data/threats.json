@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T18:50:22Z",
+"updated":"2026-12-16T18:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -18954,6 +18954,56 @@
 ],
 "url":"https://t.me/gusev_36/8221",
 "text":"Отбой ракетной опасности в регионе!"
+},
+{
+"t":"2026-12-16T18:52:27+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206222",
+"text":"Реактивний від Дніпрорудне курсом на русло.\n\nРеактивний з Донеччини курсує в бік ТОТ Запорізька."
+},
+{
+"t":"2026-12-16T18:52:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206222",
+"text":"Реактивний від Дніпрорудне курсом на русло.\n\nРеактивний з Донеччини курсує в бік ТОТ Запорізька."
+},
+{
+"t":"2026-12-16T18:52:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206224",
+"text":"+ реактивний від ТОТ Веселе в напрямку Дніпрорудне"
+},
+{
+"t":"2026-12-16T18:53:52+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105589",
+"text":"🏍 Житомирщина: реактивний БпЛА курсом на Коростень"
 }
 ]
 }
