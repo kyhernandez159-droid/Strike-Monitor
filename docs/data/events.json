@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T06:00:25Z",
+"updated":"2026-12-16T06:05:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -49910,7 +49910,7 @@
 {
 "id":"dnipropetrovskaODA/34032/pavlohrad",
 "first_t":"2026-12-16T05:32:13+00:00",
-"last_t":"2026-12-16T05:43:00+00:00",
+"last_t":"2026-12-16T05:50:10Z",
 "place_key":"pavlohrad",
 "city":"Pavlohrad",
 "region":"Dnipropetrovsk",
@@ -49969,6 +49969,16 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/tgzFoH0blS-LGLXp6h2FfVngZIwqC6Hmfzl4ume4kGOsikzeawcykO9dbjtG7qTAuVPiOxDhyw1JHwmGNfZAsqt9R3rM09pNEokXXM_JKex7namyBVJn7Zk4QLzcp-ntJkLi2GGu7CXVL1e7FjfYLMjZWh6vjKJeJhGEx_nwL6lVqj63YARwKwYdXhL3LBImT9c4sUhpAh9ac7Tehz7sRBF2395u1Akb_b_KlFYsjLTrQuH7GrnTHyIJjJ-XmPxqn0BvLhPdOQk2-DIsW474sV1rABywv-17Ec0BiZOFnrMKFGdg0ZVTNA52g6UsKaBy-2KIJlWvMgyOLqKENcPUHA.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1466005,
+"t":"2026-12-16T05:50:10Z",
+"url":"https://suspilne.media/dnipro/1466005-zaginula-ludina-poskodzeno-zaliznicnu-j-civilnu-infrastrukturu-rf-atakuvala-tri-rajoni-dnipropetrovsini/",
+"text":"Загинула людина, пошкоджено залізничну й цивільну інфраструктуру: РФ атакувала три райони Дніпропетровщини. У ніч проти 16 грудня російські війська атакували Кам'янський, Нікопольський райони Дніпропетровщини та Павлоград. Пошкоджено залізничну інфраструктуру, будинки, авто, дитсадок. Унаслідок обстрілів загинула людина",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -49976,7 +49986,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":4
+"sources":5
 }
 },
 {
@@ -50039,10 +50049,24 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/lqaVi_BpZqES_EiIxz_t7FwSTNZCFJPYV593vTZCCZwcW8FT2f5CDVvHPLnD4qWETtWzYMv6x39Ol7mHjvIJGEAKfGy-3GNP-yEOoaI09p_8MwodwHB7mgE1Bu-mJqiZ_d4ROUcWQrnrdOHuzSKDfAQMc6Na21buQAK-0pjhjAgqadYN0wkhbxtWuKJExmVmrxaZlkJ274LaHjkomsesD7MV654QtOR2Ctl1b_zx6GSUYYpJ1uEX_Si1JrOcKyCxq5O2xPBaGmQAAX475pptatJWxLWq5N1JzWUQ8Hqg8JR7ajYamxOOjM6zE3wSjflia2_pc-py1615XFdt7Of-rA.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1466007,
+"t":"2026-12-16T05:59:38Z",
+"url":"https://suspilne.media/kropyvnytskiy/1466007-zaginuli-dvoe-ludej-naslidki-nicnoi-ataki-na-kropivnickij/",
+"text":"Загинули двоє людей: наслідки нічної атаки на Кропивницький. 16 грудня в Кропивницькому внаслідок нічної дронової атаки загинули двоє людей. Про це повідомив в Facebook начальник Кіровоградської ОВА Андрій Райкович",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
