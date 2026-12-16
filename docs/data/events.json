@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T11:55:14Z",
+"updated":"2026-12-16T12:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -53449,7 +53449,7 @@
 {
 "id":"suspilne_kharkiv/108653/kharkiv",
 "first_t":"2026-12-16T11:51:50+00:00",
-"last_t":"2026-12-16T11:53:34+00:00",
+"last_t":"2026-12-16T11:57:56+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -53484,11 +53484,24 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/a8FIWekJTRYC5t-mHUJrKIeoQVWSk5JjGqp2BG0oaRq93fZPRjtNw-dp70YbT3pilG43z1Ej1QBIvYX5pS1Unb1wmhyXMzV3I5IoCFPIYRBblUqZRxhNPIf3Ah2aZoqvss33EK2Pa26qaqZmGcToNVFP0xyhDizg2yQUpmMIZFnv1JnIAfK83zlVrZvwiMcOO6-X8XokFF_eLx2ZEb0p1ObqhLyOrajOhkd_REfmW3wPSTngR6s8qyZQ-6ZsC88tHZgISyh2xk4l3vwD5xaQ4gWrPa5cMoPlmoux5I4f8fTrNKvFz8P7_WKSqyPn_XDYjXu131fCReOtTtSsRJibYQ"
+},
+{
+"ch":"synegubov",
+"id":28687,
+"t":"2026-12-16T11:57:56+00:00",
+"url":"https://t.me/synegubov/28687",
+"text":"🔻Від самого ранку Харків перебуває під ударами ворога.\n\n▪️Перші влучання зафіксували в Київському районі, кілька ракет вдарили по промисловій зоні. Серйозно пошкоджено цивільне виробниче підприємство.\n\nЗа попередньою інформацією, четверо людей опинилися під завалами. Одну людину деблокували, на жаль, без ознак життя. Ще троє залишаються під завалами, їхній стан наразі невідомий. \n\nТакож відомо про",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/VWaut9RajCkzMfuB9bQfd2AQcJKioKdvQK4wirSsHm7frY5UO1CePDu8bJkmBvW89GUdo4-ClTK8s-6E9MW1dCWbNVMWYzJYrreH-AA8QIgjV1LJokKj-j2DFeMILJXSQbyiVLcIjrpRL-uAI8J-dJ6XiMYHQKsT4OV9ospkyglFuzwPG3WY0YSbajCXdIa9DACctgY8BlPhcaUvcfBqeXXy8wJdpqrxUv3NLN7an4z6VbJn_rhX2tDLR-2YdHV87wQ6yKpcu-kJdQSXTdvXhaQ0BcoJeH6uIThzK0gE3DUc4ulqGyTkJoZSiCwmQu4b6XG27ozWJLuRm9z755wcmQ"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"synegubov"
+]
 }
 },
 {
