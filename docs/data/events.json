@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T07:55:13Z",
+"updated":"2026-12-16T08:00:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50977,7 +50977,7 @@
 {
 "id":"eyes_everywhere_ua/205612/zaporizhzhia",
 "first_t":"2026-12-16T07:40:41+00:00",
-"last_t":"2026-12-16T07:45:59+00:00",
+"last_t":"2026-12-16T07:59:30+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -51036,6 +51036,16 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/uUYWrAGptQny6MQXi2ZFea0Y1Bo3WAleKg-OaK2Hb5po5-c-XL4F1qSspqVGgeOaLMA2FLDsxY2N6tjAnU5h6KFvZ13GE9JE5n8kj5r1gv6qt-yTs2hTHHbKNQgy_qtffB4Cc3g3SaPi2tNqzOMZUlsy7Qcm0HdeeUtiwCVeFTXfUaSxZ2fJWvvlmPTspCXmvG9k2ga5y23p_u1hi0LPPAJkV3S7AGPrSzUKXHNPuWgb0jjrVcy21zKhFdmuSKZFNp1etJYSAlBevkrWo_FW_1cT-5_AQkv_XE6GG6I6C4XhuTZqaKowCeZ49BtHgBjPRQgqozHnNbuA-15w-yImGQ.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66236,
+"t":"2026-12-16T07:59:30+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66236",
+"text":"Чоловік дістав поранення внаслідок удару РФ по Шевченківському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін. \n\nЧоловіку надають медичну допомогу.\n\nФото: Telegram/ЗОВА",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nsmzCsY30W5V2xxbpiAD548niXg5B_R-VNO--58rGaO68GsGASbtHf3wxbB7Apq5PVg_AS1KhzAT_J4TosF8aErzH8RCXCLz6votIoJoM8w7sVSjCt4d6GMzM4Da7n04ZeiDbQkRlnPKa1WxalhOIWp2WIYSWyTJQgOsgcMhrdpnbDtUhsxfk9uPQ7dzpe8-dcFMKbhddIflTWypkhQtao5nEWQQrumWT7egewz5UkqOCOtFTDH_KVLtsJ_OvZdHUF3JZsu19YIODbf0VcZqoXVk2LlnoU0HFKeHQlBA9KQAaJOyF1BB4drb7QZLbu9dso5iMkU2XTo9hz0oZAZT2g.jpg"
 }
 ],
 "district":"Shevchenkivskyi",
@@ -51043,7 +51053,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":5
+"sources":6
 }
 },
 {
