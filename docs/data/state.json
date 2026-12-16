@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205777,
+"eyes_everywhere_ua":205778,
 "operatyvnohlep":240213,
 "info_zp":178992,
 "suspilnezaporizhzhya":66247,
@@ -23,25 +23,25 @@
 "opershtab23":17346,
 "gusev_36":8215,
 "exilenova_plus":36083,
-"bazabazon":51750,
+"bazabazon":51751,
 "shot_shot":103216,
-"suspilne_kharkiv":108643,
-"kharkivlife":163226,
-"ihor_terekhov":5214,
+"suspilne_kharkiv":108644,
+"kharkivlife":163228,
+"ihor_terekhov":5215,
 "suspilnednipro":75603,
 "dnepr_operativ":119927,
 "vilkul":19090,
 "suspilneodesa":84767,
 "odesa_infoo":76013,
 "vitaliy_klitschko":8446,
-"suspilnesumy":49903,
+"suspilnesumy":49904,
 "suspilnemykolaiv":81017,
 "suspilnepoltava":56732,
 "poltavskaODA":79086,
 "suspilnecherkasy":77914,
 "suspilnekherson":85738,
 "suspilnelviv":30718,
-"belgorod01":106508,
+"belgorod01":106509,
 "kurskadm":114226,
 "ivan_fedorov_zp":49486,
 "prozaporizhzhia":5352,
@@ -110,7 +110,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T10:07:39Z",
+"last_t":"2026-12-16T10:14:27Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -129,6 +129,7 @@
 "suspilne_kharkiv/108637/kharkiv",
 "suspilne_kharkiv/108640/kharkiv",
 "suspilne_kharkiv/108642/kharkiv",
+"suspilne_kharkiv/108644/kharkiv",
 "suspilnenews/81117/kharkiv"
 ],
 "alerted_at":"2026-12-16T06:35:17Z",
@@ -245,11 +246,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T10:10:18Z",
+"last_run":"2026-12-16T10:15:18Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-16T09:15:18Z",
+"firms_last":"2026-12-16T10:15:18Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
