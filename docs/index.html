@@ -70,6 +70,8 @@ td.n { text-align: right; }
 a { color: #84b9f3; }
 .legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin-top: 8px; flex-wrap: wrap; }
 .legend label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.tri { font-size: 11px; line-height: 1; }
+.avn-ic { font-size: 14px; line-height: 14px; text-align: center; text-shadow: 0 0 2px #000, 0 0 2px #000; }
 .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .feed { max-height: 520px; overflow: auto; }
 .bar { height: 8px; border-radius: 4px; background: var(--series-2); }
@@ -122,6 +124,8 @@ a { color: #84b9f3; }
     <div class="legend">
       <label><input type="checkbox" id="l-imp" checked><span class="sw" style="background:var(--series-2)"></span>Impacts (size = reports)</label>
       <label><input type="checkbox" id="l-thr"><span class="sw" style="background:var(--series-1)"></span>Drone / missile tracks</label>
+      <label><input type="checkbox" id="l-avn" checked><span class="tri" style="color:#a371f7">▲</span>Aviation warnings:
+        <span class="tri" style="color:#a371f7">▲</span>KAB launch <span class="tri" style="color:#c48a1c">▲</span>tactical aviation <span class="tri" style="color:#db61a2">▲</span>bombers / MiG-31</label>
       <label><input type="checkbox" id="l-fire"><span class="sw" style="background:var(--series-3)"></span>FIRMS fires</label>
       <label><input type="checkbox" id="l-front" checked><span class="sw" style="background:#A52714;border-radius:1px;height:3px;width:14px"></span>Frontline (<a href="https://uacontrolmap.com" target="_blank">UA Control Map</a>) <span id="front-upd"></span></label>
       <label><input type="checkbox" id="l-gc" checked><span class="sw" style="background:transparent;border:2px solid #E00000"></span>Already geolocated (<a href="https://geoconfirmed.org/ukraine" target="_blank">GeoConfirmed</a>), last
@@ -142,6 +146,9 @@ a { color: #84b9f3; }
 
   <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
     <div class="muted" style="font-size:12px">Source: Air Force morning summaries. Drones only where missile count is not given.</div></div>
+  <div class="card full"><h2>Aviation warnings vs. impacts <span class="muted" id="avn-scope"></span></h2>
+    <div class="chart-box"><canvas id="c-avn"></canvas></div>
+    <div class="muted" style="font-size:12px">Warnings: Air Force, local channels and AMK Mapping posts about KAB launches, tactical aviation and bombers. Impacts: impact events in the same filter.</div></div>
   <div class="card half"><h2>Impact events per day <span class="muted" id="per-day-scope"></span></h2><div class="chart-box"><canvas id="c-imp"></canvas></div></div>
 
   <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
@@ -164,7 +171,19 @@ const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
 const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
   {attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 19});
 L.control.layers({'OpenStreetMap': osm, 'Satellite (Esri)': sat}, null, {position: 'topright'}).addTo(map);
-const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup(), front: L.layerGroup().addTo(map), gc: L.layerGroup().addTo(map)};
+const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup(), front: L.layerGroup().addTo(map), gc: L.layerGroup().addTo(map), avn: L.layerGroup().addTo(map)};
+const AVN = {kab_launch: ['KAB launch', '#a371f7'], tactical: ['Tactical aviation', '#c48a1c'], strategic: ['Bombers / MiG-31', '#db61a2']};
+function avnBefore(e, mins = 45) {  // latest aviation warning in the same region shortly before the impact
+  const t0 = Date.parse(e.first_t);
+  let best = null;
+  for (const t of D.threats.threats) {
+    if (!t.avn || t.avn === 'strategic' || t.region !== e.region) continue;
+    const dt = (t0 - Date.parse(t.t)) / 60000;
+    if (dt >= 0 && dt <= mins && (!best || Date.parse(t.t) > Date.parse(best.t))) best = t;
+  }
+  return best ? {...best, minsBefore: Math.round((t0 - Date.parse(best.t)) / 60000)} : null;
+}
+const avnNote = e => { const w = avnBefore(e); return w ? `✈ ${AVN[w.avn][0]} warned ${kyiv(w.t)} Kyiv (${w.minsBefore} min before)` : ''; };
 map.attributionControl.addAttribution('Frontline: Project Owl / <a href="https://uacontrolmap.com">UA Control Map</a>');
 fetch('data/frontline.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(fc => {
   if (!fc) return;
@@ -222,7 +241,7 @@ function inRegionPoly(lat, lon) {
     if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) c = !c; } return c; };
   return geo.features.some(f => f.properties.region === region && f.geometry.coordinates.some(poly => pip(poly[0])));
 }
-[['l-imp','imp'],['l-thr','thr'],['l-fire','fire'],['l-front','front'],['l-gc','gc']].forEach(([id,k]) =>
+[['l-imp','imp'],['l-thr','thr'],['l-fire','fire'],['l-front','front'],['l-gc','gc'],['l-avn','avn']].forEach(([id,k]) =>
   $('#'+id).addEventListener('change', e => e.target.checked ? layers[k].addTo(map) : map.removeLayer(layers[k])));
 
 async function get(name, dflt) {
@@ -237,7 +256,7 @@ async function load() {
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
 const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
-      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}</td></tr>
+      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}${avnNote(e) ? '<br><span class="muted">' + esc(avnNote(e)) + '</span>' : ''}</td></tr>
       <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt" data-k="${esc(r.url)}">${rtHtml(r)}</div></div></td>`;
 let showOlder = false;
 // ---- translation (Impact reports only). Chrome/Edge desktop: built-in on-device Translator API; elsewhere: Google Translate links.
@@ -347,12 +366,19 @@ function render() {
       : 'No active alerts.';
   }
 
-  layers.imp.clearLayers(); layers.thr.clearLayers(); layers.fire.clearLayers();
+  layers.imp.clearLayers(); layers.thr.clearLayers(); layers.fire.clearLayers(); layers.avn.clearLayers();
+  th.filter(t => t.avn && AVN[t.avn]).forEach(t => L.marker([t.lat, t.lon], {icon: L.divIcon({className: 'avn-ic',
+      html: `<span style="color:${AVN[t.avn][1]}">▲</span>`, iconSize: [14, 14]})})
+    .bindTooltip(`${AVN[t.avn][0]} · ${esc(t.city || t.region)} · ${fmt(t.t)}<br>${esc(t.text.slice(0, 120))}`)
+    .bindPopup(`<b>${AVN[t.avn][0]}</b> ${fmt(t.t)} (${kyiv(t.t)} Kyiv)<br><a href="${t.url}" target="_blank">${esc(t.url.replace('https://t.me/', ''))}</a><br>${esc(t.text)}`)
+    .addTo(layers.avn));
+  drawAvnChart(ev, th, since, until);
   ev.forEach(e => L.circleMarker([e.lat, e.lon], {radius: 5 + Math.min(10, 2 * e.reports.length), color: css('--surface-1'), weight: 2,
       fillColor: css('--series-2'), fillOpacity: .85})
     .bindTooltip(`${esc(e.city || e.region)}: ${fmt(e.first_t)}<br>${e.reports.length} report(s)${conf(e.confirm) ? '<br>' + conf(e.confirm) : ''}${e.targets.length ? '<br>Targets: ' + esc(e.targets.join(', ')) : ''}`)
     .bindPopup(() => { const g = gcNear(e.lat, e.lon, e.first_t);
       return e.reports.map(r => `<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a> ${esc(r.text.slice(0, 120))}`).join('<br>')
+        + (avnNote(e) ? `<br><b>${esc(avnNote(e))}</b>` : '')
         + `<br><i>GeoConfirmed points within 5 km since ${e.first_t.slice(0, 10)}: ${g}${g ? ' (check before working it)' : ''}</i>`; })
     .addTo(layers.imp));
   th.forEach(t => L.circleMarker([t.lat, t.lon], {radius: 5, color: css('--surface-1'), weight: 2, fillColor: css('--series-1'), fillOpacity: .7})
@@ -382,6 +408,26 @@ function render() {
     [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>
       <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td></tr>`).join('');
   drawCharts();
+}
+
+function drawAvnChart(ev, th, since, until) {
+  const end = Math.min(until, Date.now()), span = end - since;
+  const step = span <= 72 * 3600e3 ? 3600e3 : 86400e3;
+  const n = Math.max(1, Math.ceil(span / step)), labels = [], warn = Array(n).fill(0), kab = Array(n).fill(0), imp = Array(n).fill(0);
+  for (let i = 0; i < n; i++) { const d = new Date(since + i * step);
+    labels.push(step === 3600e3 ? d.toLocaleString([], {day: 'numeric', hour: '2-digit'}) : d.toLocaleDateString([], {month: 'short', day: 'numeric'})); }
+  const bin = t => Math.floor((Date.parse(t) - since) / step);
+  th.filter(t => t.avn && t.avn !== 'strategic').forEach(t => { const i = bin(t.t); if (i >= 0 && i < n) warn[i]++; });
+  ev.forEach(e => { const i = bin(e.first_t); if (i < 0 || i >= n) return; imp[i]++; if ((e.weapons || []).includes('glide bomb')) kab[i]++; });
+  $('#avn-scope').textContent = (region ? '· ' + region + ' ' : '') + '· per ' + (step === 3600e3 ? 'hour' : 'day') + ' (your time)';
+  charts.avn?.destroy();
+  charts.avn = new Chart($('#c-avn'), {type: 'bar', data: {labels, datasets: [
+      {label: 'Aviation warnings (KAB launch + tactical)', data: warn, backgroundColor: '#a371f7', borderRadius: 4, borderSkipped: 'start'},
+      {label: 'Impact events', data: imp, backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'},
+      {label: 'of which KAB mentioned', data: kab, type: 'line', borderColor: '#e8e8e8', backgroundColor: '#e8e8e8', borderWidth: 2, pointRadius: 2, tension: 0}]},
+    options: {responsive: true, maintainAspectRatio: false, interaction: {mode: 'index', intersect: false},
+      scales: {x: {grid: {display: false}, ticks: {maxTicksLimit: 16}}, y: {beginAtZero: true, ticks: {precision: 0}}},
+      plugins: {legend: {position: 'top', align: 'start'}}}});
 }
 
 function drawCharts() {

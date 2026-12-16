@@ -349,5 +349,20 @@ class TestTightAlerts(unittest.TestCase):
         self.assertEqual(m.detect(events, {}, CFG, datetime(2026, 12, 15, 15, 25, tzinfo=timezone.utc)), [])
 
 
+class TestAviation(unittest.TestCase):
+    def test_kinds(self):
+        self.assertEqual(m.aviation_kind("Пуски КАБ з-під Пришибу !"), "kab_launch")
+        self.assertEqual(m.aviation_kind("Активність тактичної авіації на південному напрямку"), "tactical")
+        self.assertEqual(m.aviation_kind("Зліт Ту-95 з Оленьї"), "strategic")
+        self.assertIsNone(m.aviation_kind("Будинок, в який влучив КАБ"))
+        self.assertEqual(m.classify("The Su-35 is flying east again, back to Kursk Oblast.", "aviation"), "threat")
+        self.assertIsNone(m.classify("Map update for the Pokrovsk direction", "aviation"))
+
+    def test_english_places(self):
+        from places import find_places_en
+        self.assertEqual([p["key"] for p in find_places_en("Su-34s launching glide bombs toward Kramatorsk")], ["kramatorsk"])
+        self.assertEqual(find_places_en("back to Kursk Oblast")[0]["region"], "Kursk")
+
+
 if __name__ == "__main__":
     unittest.main()

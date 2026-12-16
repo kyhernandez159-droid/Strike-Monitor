@@ -208,6 +208,25 @@ def find_places(text):
     return out
 
 
+_EN_CITY = [(c, re.compile(r"\b" + re.escape(c[1].lower()) + r"\b")) for c in CITIES if not c[0].endswith("_zp")]
+_EN_REGION = [(r, re.compile(r"\b" + re.escape(r[1].lower()) + r"\b(?:\s+(?:oblast|region|krai|republic))")) for r in REGIONS]
+
+
+def find_places_en(text):
+    """English place names (for English-language channels). Cities first, then '<Name> Oblast/Region'."""
+    t = text.lower()
+    hits = [(m.start(), _place(c[2], c[3], c[4], c[5], city=c[1], key=c[0])) for c, rx in _EN_CITY for m in [rx.search(t)] if m]
+    regs = {h[1]["region"] for h in hits}
+    hits += [(m.start(), _place(r[0], r[1], r[2], r[3])) for r, rx in _EN_REGION if r[1] not in regs for m in [rx.search(t)] if m]
+    hits.sort(key=lambda h: h[0])
+    seen, out = set(), []
+    for _, pl in hits:
+        if pl["key"] not in seen:
+            seen.add(pl["key"])
+            out.append(pl)
+    return out
+
+
 def place_by_key(key):
     c = BY_KEY.get(key)
     return _place(c[2], c[3], c[4], c[5], city=c[1], key=c[0]) if c else None

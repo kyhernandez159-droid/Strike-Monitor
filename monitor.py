@@ -30,7 +30,7 @@ from zoneinfo import ZoneInfo
 
 from frontline import fetch_frontline
 from geoconfirmed import fetch_geoconfirmed
-from places import find_places, place_by_key, zp_district
+from places import find_places_en, find_places, place_by_key, zp_district
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "docs", "data")
@@ -89,6 +89,8 @@ def classify(text, role):
         return None
     impact = bool(IMPACT_RX.search(t))
     threat = bool(THREAT_RX.search(t))
+    if role == "aviation":  # flight trackers: warnings only, never impacts
+        return "threat" if aviation_kind(t) else None
     if role == "airforce":
         # Air Force posts are tracks ("БпЛА на Харків") and tallies, not impact reports.
         return "threat" if threat else None
@@ -96,6 +98,30 @@ def classify(text, role):
         return "impact"
     if threat:
         return "threat"
+    return None
+
+
+# Aviation warnings: launches of guided bombs, tactical aviation activity, strategic bombers / MiG-31K.
+AVIATION = [
+    ("kab_launch", r"пуск\w* каб|скид\w* каб|\bкаб\w* (?:на|в напрямку|курсом|по)\b|каб\w* з-під|запуск\w* каб|пуски кабов|\bкабы?\b на"
+                   r"|glide[- ]?bombs?|\bkabs?\b|guided bombs?"),
+    ("tactical",   r"тактичн\w* авіац|тактическ\w* авиац|активн\w* (?:ворожої )?авіац|\bсу-(?:34|35|30|25|24)\b|\bsu-(?:34|35|30|25|24)s?\b"
+                   r"|tactical aviation"),
+    ("strategic",  r"\bту-(?:95|22|160)|\btu-(?:95|22|160)|\bміг-31|\bмиг-31|\bmig-31|стратегічн\w* авіац|стратегическ\w* авиац"
+                   r"|strategic (?:aviation|bombers?)"),
+]
+AVIATION = [(n, re.compile(r)) for n, r in AVIATION]
+AFTERMATH_RX = re.compile(r"влуч|наслідк|упав|впав|відео з місця|з місця удару|будинок, в який|hit (?:a|the)|aftermath")
+
+
+def aviation_kind(text):
+    """'kab_launch' / 'tactical' / 'strategic' for a launch or activity warning, else None."""
+    t = text.lower()
+    if AFTERMATH_RX.search(t):
+        return None
+    for name, rx in AVIATION:
+        if rx.search(t):
+            return name
     return None
 
 
@@ -799,6 +825,9 @@ def main():
     state = load("state.json", {})
     events = load("events.json", {"events": []})["events"]
     threats = load("threats.json", {"threats": []})["threats"]
+    for t in threats:  # tag older warnings too
+        if "avn" not in t:
+            t["avn"] = aviation_kind(t.get("text", ""))
     tallies = load("tallies.json", {})
     last_ids = state.setdefault("last_ids", {})
     errors = []
@@ -828,9 +857,11 @@ def main():
                 add_to_events(events, rep, cfg["series"]["merge_minutes"],
                               cfg["series"].get("merge_minutes_news", 45))
             else:
-                for pl in rep["places"][:2]:
+                places = rep["places"] or (find_places_en(p["text"]) if ch.get("lang") == "en" else [])
+                avn = aviation_kind(p["text"])
+                for pl in places[:2]:
                     threats.append({"t": rep["t"], "region": pl["region"], "country": pl["country"],
-                                    "city": pl["city"], "lat": pl["lat"], "lon": pl["lon"],
+                                    "city": pl["city"], "lat": pl["lat"], "lon": pl["lon"], "avn": avn,
                                     "weapons": rep["weapons"], "url": rep["url"], "text": rep["text"][:160]})
         if posts:
             last_ids[h] = max(p["id"] for p in posts)

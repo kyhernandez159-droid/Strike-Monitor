@@ -270,6 +270,13 @@
       "role": "russia_official",
       "default_place": "kursk",
       "note": "Kursk oblast administration"
+    },
+    {
+      "handle": "AMK_Mapping",
+      "role": "aviation",
+      "lang": "en",
+      "default_place": null,
+      "note": "AMK Mapping (independent analyst): Su-34/35, Tu-22M3 flights and KAB/missile launches, in English. Warnings only."
     }
   ],
   "feeds": [
