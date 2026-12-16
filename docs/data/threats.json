@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T07:30:21Z",
+"updated":"2026-12-16T07:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15199,6 +15199,20 @@
 ],
 "url":"https://t.me/kpszsu/105478",
 "text":"🏍 Сумщина: Реактивний БпЛА курсом на Недригайлів."
+},
+{
+"t":"2026-12-16T07:33:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240091",
+"text":"🏍 БпЛА на Хортицький від Мар'ївки"
 }
 ]
 }

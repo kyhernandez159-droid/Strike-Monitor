@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T07:30:21Z",
+"updated":"2026-12-16T07:35:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -50875,8 +50875,12 @@
 "country":"UA",
 "lat":49.993,
 "lon":36.23,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
+"drone",
+"glide bomb",
 "missile"
 ],
 "reports":[
@@ -50899,12 +50903,35 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134035,
+"t":"2026-12-16T07:30:06+00:00",
+"url":"https://t.me/astrapress/134035",
+"text":"Россия атаковала Харьков четырьмя ракетами, горят два здания, из-под завалов достали одного человека, — ОВА\n\n«Предварительно, враг атаковал Киевский район Харькова четырьмя ракетами. На одном из мест попадания человека удалось извлечь из-под завалов. В результате ударов горят два здания и автомобиль, поврежден еще один автомобиль. Все наши профильные службы работают в усиленном режиме», — сообщил ",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/jesmbWwC6X0DkltS6EmiNfltqSjg9iGcfygUNJWzNPLQOr7yxPdQaHJwYMzT73lvzUMYWs3815pcDEdEBKZIQEzuXKTNkjrOLaC7LQjp1Sl0rmzIYEnRD90_SyWrTD1vxV9eUM4BjdJjWM07b65EHrydl3I7gp6ignRCVPpcvnQU-Z3tPzckA4zj_nzJghep_eQzQJr-bTk2BdYTUhNpKt_wyyPGTJ1UQtuegNXR-YEGAI099faVB4RMPAfb90CiEMZXPxbxN0oJGb6u19OXrzP6OpIKFR5Ql-9b1C3yISUsf5wvj71haGngVsEZdZoE0_1tvnv4OUWi4YuyuOmDQA",
+"followup":true
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108619,
+"t":"2026-12-16T07:34:27+00:00",
+"url":"https://t.me/suspilne_kharkiv/108619",
+"text":"Наслідки нічних ударів по Київському району Харкова показали в Харківській облпрокуратурі. \n\nЗа її даними, російський дрон, попередньо, типу «Молнія», влучив у балкон квартири на 10-му поверсі: була поранена 49-річна жінка, пошкоджень зазнало скління прилеглих квартир.\n\nВнаслідок ударів КАБами поранень зазнали 31-річна жінка та двоє дітей — шестирічний хлопчик та 12-річна дівчинка, були пошкоджені",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/T8DmCd_Gw20HRRoLpkf12C_Ubgt-B6-PuaQzctfa4qQsgtiTDX3bTcdx6Rlxubg0_7jttY7skk4SUsYl4qKfbYbJ3_6LSO0PXpKSfep7sbaFCfzkszauzhqWCJRgdMMl-z183bJCjJ9rQT6P3e6OpZS5dLcGBr_f6wwRrWUVLgA_6mK-8IuyBlnWtMs8DMt6hr1XGAkIpa_eP1fapE_Za1NzH86VwVDydtMeB6n512JpPKohgxLVoP639hIa5X96HzN__ISLh4RjvGqzGdNJ_j5BoXevWRlfxg17ISGROSSzrUpy_qpuyiMoyzojqHuzsmiliC769y9jRcqL91GvJA.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":2
 }
 ]
 }
