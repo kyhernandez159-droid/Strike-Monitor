@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T19:45:21Z",
+"updated":"2026-12-16T19:50:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -56852,7 +56852,7 @@
 {
 "id":"operatyvnohlep/240725/zaporizhzhia",
 "first_t":"2026-12-16T19:23:15+00:00",
-"last_t":"2026-12-16T19:23:15+00:00",
+"last_t":"2026-12-16T19:46:53+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -56869,6 +56869,45 @@
 "url":"https://t.me/operatyvnohlep/240725",
 "text":"Був вибух",
 "role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"astrapress",
+"id":134101,
+"t":"2026-12-16T19:46:53+00:00",
+"url":"https://t.me/astrapress/134101",
+"text":"Российская армия атаковала Днепровский район Запорожья. Погибла женщина, — ОВА\n\nРанее и.о. главы ОВА Михаил Семикин сообщал об атаке на Запорожский район: погибла 10-летнюю девочку, также пострадала ее 45-летняя мать.",
+"role":"russia",
+"media":null,
+"thumb":null
+}
+],
+"district":"Dniprovskyi",
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"astrapress/134102/region:Poltava",
+"first_t":"2026-12-16T19:48:06+00:00",
+"last_t":"2026-12-16T19:48:06+00:00",
+"place_key":"region:Poltava",
+"city":null,
+"region":"Poltava",
+"country":"UA",
+"lat":49.6,
+"lon":34.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134102,
+"t":"2026-12-16T19:48:06+00:00",
+"url":"https://t.me/astrapress/134102",
+"text":"Два человека погибли в Полтавской области в результате атаки российского беспилотника на автомобиль, — ОВА",
+"role":"russia",
 "media":null,
 "thumb":null
 }
