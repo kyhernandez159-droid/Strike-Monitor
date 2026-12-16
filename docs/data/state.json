@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205624,
-"operatyvnohlep":240106,
+"eyes_everywhere_ua":205630,
+"operatyvnohlep":240107,
 "info_zp":178966,
 "suspilnezaporizhzhya":66235,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105482,
+"kpszsu":105483,
 "suspilnenews":81120,
 "astrapress":134036,
 "zoda_gov_ua":70039,
@@ -25,23 +25,23 @@
 "exilenova_plus":36070,
 "bazabazon":51740,
 "shot_shot":103207,
-"suspilne_kharkiv":108623,
-"kharkivlife":163210,
-"ihor_terekhov":5203,
+"suspilne_kharkiv":108624,
+"kharkivlife":163212,
+"ihor_terekhov":5204,
 "suspilnednipro":75599,
-"dnepr_operativ":119919,
+"dnepr_operativ":119920,
 "vilkul":19090,
-"suspilneodesa":84760,
+"suspilneodesa":84761,
 "odesa_infoo":76003,
 "vitaliy_klitschko":8446,
 "suspilnesumy":49899,
 "suspilnemykolaiv":81015,
 "suspilnepoltava":56731,
-"poltavskaODA":79073,
+"poltavskaODA":79075,
 "suspilnecherkasy":77909,
 "suspilnekherson":85738,
 "suspilnelviv":30710,
-"belgorod01":106496,
+"belgorod01":106500,
 "kurskadm":114219,
 "ivan_fedorov_zp":49486,
 "prozaporizhzhia":5346,
@@ -101,7 +101,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-16T06:30:19+00:00",
-"last_t":"2026-12-16T07:26:47Z",
+"last_t":"2026-12-16T07:52:43Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kharkiv"
@@ -110,6 +110,7 @@
 "kharkivlife/163204/kharkiv",
 "suspilne_kharkiv/108611/kharkiv",
 "suspilne_kharkiv/108617/kharkiv",
+"suspilne_kharkiv/108624/kharkiv",
 "suspilnenews/81117/kharkiv"
 ],
 "alerted_at":"2026-12-16T06:35:17Z",
@@ -226,8 +227,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T07:50:16Z",
-"errors":[],
+"last_run":"2026-12-16T07:55:13Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-16T07:10:18Z",
 "archive_queue":[],
 "archived":{
