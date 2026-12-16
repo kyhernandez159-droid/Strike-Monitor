@@ -273,7 +273,7 @@ async function load() {
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
-const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}${r.followup ? '<br><span class="muted" title="Aftermath or update about a strike already reported here, not a new strike">↪ follow-up</span>' : ''}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}${avnNote(e) ? '<br><span class="muted">' + esc(avnNote(e)) + '</span>' : ''}</td></tr>
       <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt" data-k="${esc(r.url)}">${rtHtml(r)}</div></div></td>`;
 let showOlder = false;
@@ -488,7 +488,7 @@ function drawLast(inReg) {
     .sort((a, b) => b.first_t.localeCompare(a.first_t)).slice(0, 4);
   $('#last-list').innerHTML = last.length ? last.map(e => { const r = (e.reports.find(x => TRIG.has(x.role)) || e.reports[0]);
     return `<div class="${Date.now() - Date.parse(e.first_t) < 3600e3 ? 'fresh' : ''}"><span class="ago">${ago(e.first_t)}</span>
-      <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span></span></div>`; }).join('')
+      <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${e.followups ? ' (' + e.followups + ' follow-up)' : ''}${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span></span></div>`; }).join('')
     : '<span class="muted">None for this filter</span>';
 }
 function drawGS() {

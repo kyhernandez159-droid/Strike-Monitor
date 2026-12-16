@@ -382,3 +382,24 @@ class TestGenStaff(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFollowups(unittest.TestCase):
+    def test_detect(self):
+        self.assertTrue(m.is_followup("Ще наслідки атаки по центру Запоріжжя"))
+        self.assertTrue(m.is_followup("Кількість поранених зросла до 11 людей."))
+        self.assertFalse(m.is_followup("Внаслідок удару пошкоджено будинок"))
+        self.assertFalse(m.is_followup("Удар по Салтівському району. Наслідки ураження уточнюємо."))
+        self.assertFalse(m.is_followup("Профільні служби усувають наслідки."))
+
+    def test_attach(self):
+        pl = {"key": "zaporizhzhia", "city": "Zaporizhzhia", "region": "Zaporizhzhia", "country": "UA", "lat": 0, "lon": 0}
+        base = {"places": [pl], "targets": [], "weapons": [], "role": "local", "media": None, "thumb": None}
+        ev = []
+        m.add_to_events(ev, dict(base, ch="a", id=1, t="2026-12-15T14:32:00Z", url="u1", text="Вибух"), 5)
+        m.add_to_events(ev, dict(base, ch="a", id=2, t="2026-12-15T15:20:00Z", url="u2", text="Ще наслідки атаки"), 5)
+        self.assertEqual(len(ev), 1)
+        self.assertEqual(ev[0]["last_t"], "2026-12-15T14:32:00Z")
+        self.assertTrue(ev[0]["reports"][1]["followup"])
+        m.add_to_events(ev, dict(base, ch="a", id=3, t="2026-12-15T15:40:00Z", url="u3", text="Вибух"), 5)
+        self.assertEqual(len(ev), 2)

@@ -294,7 +294,56 @@ def report_from_post(post, ch_cfg, kind):
 
 
 FAST_ROLES = {"local"}
+# Follow-up posts about a strike that was already reported: aftermath photos, clarified details,
+# a rising casualty toll, rescue work. "внаслідок" ("as a result of") also contains "наслідк", so it is excluded.
+FOLLOWUP_RX = re.compile(
+    r"(?<!в)наслідк|последстви|уточнено|уточнили|уточнення|оновлено|оновлення|обновлено|обновление|\bupd\b|"
+    r"(?:кількість|число)\s+\w+\s+(?:зросл|збільшил|возросл|выросл|увеличил)|зросл[аио]\s+до|возросл[оа]\s+до|выросл[оа]\s+до|"
+    r"рятувальн\w*\s+(?:завершил|продовжу|працюють)|спасател\w*\s+(?:завершил|продолжа|работают)|"
+    r"розбор\w*\s+завал|разбор\w*\s+завал|з-під завал|из-под завал|"
+    r"пожеж\w*\s+(?:ліквідовано|ліквідували|загасили)|(?:ліквідовано|загасили)\s+пожеж|пожар\w*\s+(?:ликвидир|потушен)|"
+    r"\bupdate\b|aftermath|death toll (?:rises|rose|has risen)",
+    re.I | re.M)
+FOLLOWUP_HOURS = 6
+
+
+# First reports often say "consequences are being clarified"; that is not a follow-up.
+PENDING_RX = re.compile(r"[^.!?\n]*(?:уточню|уточня|з.ясову|встановлю|выясня|устанавлива|(?:усува|ліквіду|ліквідац|устраня|ликвидир|ликвидац)\w*\s+(?:наслідк|последстви))[^.!?\n]*", re.I)
+
+
+def is_followup(text):
+    return bool(FOLLOWUP_RX.search(PENDING_RX.sub(" ", text or "")))
 WEB_MERGE_MIN = 180  # website articles trail Telegram by up to a few hours
+
+
+def regroup_followups(events, merge_min, merge_news_min=45):
+    """One-off: rebuild stored events so follow-up posts join the strike they describe."""
+    old = {r["url"]: e for e in events for r in e["reports"]}
+    reps, seen = [], set()
+    for e in events:
+        pl = {k: e[k] for k in ("city", "region", "country", "lat", "lon")} | {"key": e["place_key"]}
+        for r in e["reports"]:
+            if (r["url"], pl["key"]) in seen:
+                continue
+            seen.add((r["url"], pl["key"]))
+            reps.append(dict(r, places=[pl], targets=e["targets"], weapons=e["weapons"], district=e.get("district")))
+    reps.sort(key=lambda r: r["t"])
+    out = []
+    for r in reps:
+        add_to_events(out, r, merge_min, merge_news_min)
+    for e in out:  # keep confirmations that can't be recomputed later (air-raid alert, FIRMS)
+        c = {}
+        for r in e["reports"]:
+            for k, v in (old[r["url"]].get("confirm") or {}).items():
+                if k in ("air_alert", "firms"):
+                    c[k] = c.get(k) or v
+        e["confirm"] = c
+        chans = {r["ch"] for r in e["reports"]}
+        if any(r.get("role") in OFFICIAL_ROLES for r in e["reports"]):
+            c["official"] = sorted({r["ch"] for r in e["reports"] if r.get("role") in OFFICIAL_ROLES})
+        if len(chans) >= 2:
+            c["sources"] = len(chans)
+    return out
 
 
 def add_to_events(events, rep, merge_min, merge_news_min=45):
@@ -305,8 +354,24 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
     a non-local channel merges within merge_news_min.
     """
     t = parse_t(rep["t"])
+    fu = is_followup(rep.get("text"))
     for pl in rep["places"]:
         hit = None
+        if fu:
+            # attach to the latest earlier event at this place within FOLLOWUP_HOURS, any channel
+            for ev in reversed(events):
+                if ev["place_key"] == pl["key"] and timedelta(0) <= t - parse_t(ev["first_t"]) <= timedelta(hours=FOLLOWUP_HOURS):
+                    hit = ev
+                    break
+            if hit:
+                r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media", "thumb")}
+                r["followup"] = True
+                if r["url"] not in {x["url"] for x in hit["reports"]}:
+                    hit["reports"].append(r)
+                    hit["followups"] = hit.get("followups", 0) + 1
+                    hit["targets"] = sorted(set(hit["targets"]) | set(rep["targets"]))
+                    hit["weapons"] = sorted(set(hit["weapons"]) | set(rep["weapons"]))
+                continue  # never a new strike, never extends the event's time window
         for ev in reversed(events):
             if ev["place_key"] != pl["key"]:
                 continue
@@ -825,6 +890,11 @@ def main():
     keep = timedelta(days=cfg.get("keep_days", 30))
     state = load("state.json", {})
     events = load("events.json", {"events": []})["events"]
+    if not state.get("followups_regrouped"):
+        n0 = len(events)
+        events = regroup_followups(events, cfg["series"]["merge_minutes"], cfg["series"].get("merge_minutes_news", 45))
+        state["followups_regrouped"] = True
+        print(f"regrouped follow-up posts: {n0} -> {len(events)} events")
     threats = load("threats.json", {"threats": []})["threats"]
     for t in threats:  # tag older warnings too
         if "avn" not in t:
