@@ -1,24 +1,24 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206402,
-"operatyvnohlep":240835,
+"eyes_everywhere_ua":206415,
+"operatyvnohlep":240850,
 "info_zp":179096,
-"suspilnezaporizhzhya":66284,
+"suspilnezaporizhzhya":66285,
 "yuzhny_front_ZOV":29085,
-"kpszsu":105599,
+"kpszsu":105600,
 "suspilnenews":81167,
 "astrapress":134110,
 "zoda_gov_ua":70073,
 "synegubov":28729,
 "dnipropetrovskaODA":34061,
 "odeskaODA":23237,
-"VA_Kyiv":23469,
+"VA_Kyiv":23470,
 "chernigivskaODA":33392,
 "khersonskaODA":73605,
 "dsns_telegram":83363,
 "Ukrenergo":5747,
-"truexanewsua":150667,
-"monitorwarr":44270,
+"truexanewsua":150668,
+"monitorwarr":44271,
 "mod_russia":69951,
 "opershtab23":17346,
 "gusev_36":8226,
@@ -34,7 +34,7 @@
 "suspilneodesa":84807,
 "odesa_infoo":76274,
 "vitaliy_klitschko":8447,
-"suspilnesumy":49926,
+"suspilnesumy":49928,
 "suspilnemykolaiv":81044,
 "suspilnepoltava":56766,
 "poltavskaODA":79175,
@@ -44,14 +44,14 @@
 "belgorod01":106545,
 "kurskadm":114249,
 "ivan_fedorov_zp":49487,
-"prozaporizhzhia":5370,
+"prozaporizhzhia":5371,
 "AMK_Mapping":42070,
 "GeneralStaffZSU":43217
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-16T20:38:49Z",
+"last_t":"2026-12-16T20:46:10Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -120,6 +120,7 @@
 "operatyvnohlep/240559/zaporizhzhia",
 "operatyvnohlep/240560/zaporizhzhia",
 "operatyvnohlep/240725/zaporizhzhia",
+"operatyvnohlep/240839/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia"
 ],
@@ -323,7 +324,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T20:45:20Z",
+"last_run":"2026-12-16T20:50:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
