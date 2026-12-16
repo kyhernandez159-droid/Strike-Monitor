@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T00:45:18Z",
+"updated":"2026-12-16T00:50:17Z",
 "threats":[
 {
 "t":"2026-12-14T18:11:19+00:00",
@@ -11427,6 +11427,32 @@
 ],
 "url":"https://t.me/kpszsu/105415",
 "text":"🏍 Одещина: ще реактивний БпЛА курсом на Раухівку"
+},
+{
+"t":"2026-12-16T00:47:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/239916",
+"text":"Без фіксації по цим БпЛА \n\nВ області чисто"
+},
+{
+"t":"2026-12-16T00:49:34+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105416",
+"text":"🏍 Сумщина: реактивний БпЛА на Білопілля"
 }
 ]
 }
