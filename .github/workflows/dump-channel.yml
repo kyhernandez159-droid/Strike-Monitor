@@ -1,0 +1,16 @@
+name: dump-channel
+on:
+  workflow_dispatch:
+    inputs:
+      handle: {description: "Telegram handle", required: true}
+      query: {description: "Search text (or -)", required: false, default: "-"}
+      n: {description: "How many posts", required: false, default: "5"}
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env: {H: "${{ inputs.handle }}", Q: "${{ inputs.query }}", N: "${{ inputs.n }}"}
+        run: python tools/dump_channel.py "$H" "$Q" "$N"
