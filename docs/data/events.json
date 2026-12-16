@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T10:40:18Z",
+"updated":"2026-12-16T10:45:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -52468,14 +52468,16 @@
 {
 "id":"eyes_everywhere_ua/205781/region:Zaporizhzhia",
 "first_t":"2026-12-16T10:16:14+00:00",
-"last_t":"2026-12-16T10:18:52+00:00",
+"last_t":"2026-12-16T10:43:02+00:00",
 "place_key":"region:Zaporizhzhia",
 "city":null,
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.5,
 "lon":35.5,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -52507,6 +52509,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179000,
+"t":"2026-12-16T10:43:02+00:00",
+"url":"https://t.me/info_zp/179000",
+"text":"🤬 56-річний чоловік загинув від російської атаки на село Марʼївка Запорізького району. \nВорог вдарив по приватному будинку, — ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -52514,7 +52526,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 },
 {
@@ -52679,7 +52691,7 @@
 {
 "id":"suspilnepoltava/56733/kremenchuk",
 "first_t":"2026-12-16T10:36:46+00:00",
-"last_t":"2026-12-16T10:36:46+00:00",
+"last_t":"2026-12-16T10:43:32+00:00",
 "place_key":"kremenchuk",
 "city":"Kremenchuk",
 "region":"Poltava",
@@ -52702,10 +52714,25 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"poltavskaoda",
+"id":79088,
+"t":"2026-12-16T10:43:32+00:00",
+"url":"https://t.me/poltavskaoda/79088",
+"text":"❗️У Кременчуці зафіксовано падіння ворожого БпЛА на відкритій місцевості. Вибуховою хвилею пошкоджено скління вікон навчального закладу. Діти не постраждали. Також зафіксовані пошкодження вікон прилеглих будинків. Станом на зараз, звернень до екстрених служб щодо травмованих не надходило. Інформація уточнюється.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"poltavskaoda"
+],
+"sources":2
+}
 },
 {
 "id":"suspilnesumy/49905/region:Sumy",
