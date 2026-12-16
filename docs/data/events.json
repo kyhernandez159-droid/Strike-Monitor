@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T21:50:16Z",
+"updated":"2026-12-16T21:55:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57645,10 +57645,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":206522,
+"t":"2026-12-16T21:50:47+00:00",
+"url":"https://t.me/eyes_everywhere_ua/206522",
+"text":"Ще наслідки атаки ворога",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/dtI70rKXVIUGzeXJApG0U_JAFQFFZbviXS0nvZFAUi9ZVau3Bin3bW7m4P1C8jiubLsN5QtDp2uuW_QNfwVUyu-LKfbCipBNqYUnhY7U9ljSi-r2ETCCtVqtlcH3Xo3Jl1Pd7FaD0FGxheABj1KcOhOMgEcELkauxetYtdZHCIX6TuRN73BlUCdh96Mu6HWQFXJK5XXwwyPwL6MsQrRlk6O4TU7gP6-OZWy0B_dVuA5lSu0pyHW_ERmz46rCPZAiIyYW22KuBr31Iv1Vk6x2C04-46lYJ2LUKLmdi0uyMUQ2Ew4qkpm0_nTmr9ZIzE98C7JvWffraoxFVQIp5RGObg",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 }
 ]
 }
