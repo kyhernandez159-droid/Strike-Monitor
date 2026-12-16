@@ -26,7 +26,7 @@
 "bazabazon":51730,
 "shot_shot":103202,
 "suspilne_kharkiv":108602,
-"kharkivlife":163188,
+"kharkivlife":163189,
 "ihor_terekhov":5200,
 "suspilnednipro":75594,
 "dnepr_operativ":119910,
@@ -304,8 +304,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T04:20:23Z",
-"errors":[],
+"last_run":"2026-12-16T04:21:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-16T04:10:16Z",
 "archive_queue":[],
 "archived":{
@@ -602,5 +604,6 @@
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-15T20:00:00-05:00",
 "digest_last_sent":"2026-12-16T01:00:24Z",
-"history_from":"2026-12-01T02:24:40Z"
+"history_from":"2026-12-01T02:24:40Z",
+"followups_regrouped":true
 }
