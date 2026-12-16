@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T12:15:18Z",
+"updated":"2026-12-16T12:20:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -17103,6 +17103,32 @@
 ],
 "url":"https://t.me/operatyvnohlep/240270",
 "text":"Акустика FPV Космос"
+},
+{
+"t":"2026-12-16T12:19:50+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163237",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T12:17:51+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76056",
+"text":"Санжейка близько 1 реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
