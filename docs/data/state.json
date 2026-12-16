@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205885,
-"operatyvnohlep":240297,
+"eyes_everywhere_ua":205888,
+"operatyvnohlep":240300,
 "info_zp":179016,
 "suspilnezaporizhzhya":66251,
 "yuzhny_front_ZOV":29073,
@@ -14,8 +14,8 @@
 "odeskaODA":23204,
 "VA_Kyiv":23453,
 "chernigivskaODA":33342,
-"khersonskaODA":73583,
-"dsns_telegram":83313,
+"khersonskaODA":73590,
+"dsns_telegram":83314,
 "Ukrenergo":5746,
 "truexanewsua":150638,
 "monitorwarr":44262,
@@ -25,22 +25,22 @@
 "exilenova_plus":36097,
 "bazabazon":51759,
 "shot_shot":103221,
-"suspilne_kharkiv":108675,
+"suspilne_kharkiv":108676,
 "kharkivlife":163242,
 "ihor_terekhov":5218,
 "suspilnednipro":75611,
 "dnepr_operativ":119934,
 "vilkul":19091,
 "suspilneodesa":84778,
-"odesa_infoo":76139,
+"odesa_infoo":76141,
 "vitaliy_klitschko":8447,
 "suspilnesumy":49909,
 "suspilnemykolaiv":81021,
 "suspilnepoltava":56737,
 "poltavskaODA":79112,
-"suspilnecherkasy":77921,
+"suspilnecherkasy":77922,
 "suspilnekherson":85740,
-"suspilnelviv":30722,
+"suspilnelviv":30723,
 "belgorod01":106519,
 "kurskadm":114233,
 "ivan_fedorov_zp":49486,
@@ -93,21 +93,15 @@
 ]
 },
 "UA|Dnipropetrovsk":{
-"first_t":"2026-12-16T05:32:13+00:00",
-"last_t":"2026-12-16T05:32:13Z",
-"major":true,
-"why":[
-"deaths reported",
-"missile / ballistic strike on Dnipro",
-"missile / ballistic strike on Nikopol",
-"missile / ballistic strike on Pavlohrad"
-],
+"first_t":"2026-12-16T11:30:49+00:00",
+"last_t":"2026-12-16T12:52:57Z",
+"major":false,
+"why":[],
 "event_ids":[
-"dnipropetrovskaODA/34032/dnipro",
-"dnipropetrovskaODA/34032/nikopol",
-"dnipropetrovskaODA/34032/pavlohrad"
+"suspilnednipro/75611/dnipro",
+"operatyvnohlep/240299/region:Dnipropetrovsk"
 ],
-"alerted_at":"2026-12-16T05:35:13Z",
+"alerted_at":"2026-12-16T12:55:15Z",
 "updates_sent":[]
 },
 "UA|Sumy":{
@@ -265,7 +259,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-16T12:50:26Z",
+"last_run":"2026-12-16T12:55:15Z",
 "errors":[],
 "firms_last":"2026-12-16T12:20:18Z",
 "archive_queue":[],
@@ -592,11 +586,14 @@
 "https://t.me/eyes_everywhere_ua/205701":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/205701",
 "https://t.me/operatyvnohlep/240152":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/240152",
 "https://t.me/info_zp/178983":"https://web.archive.org/web/2/https://t.me/info_zp/178983",
-"https://t.me/dsns_telegram/83313":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83313"
+"https://t.me/dsns_telegram/83313":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83313",
+"https://t.me/suspilnednipro/75611":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75611",
+"https://t.me/dnepr_operativ/119932":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/119932",
+"https://t.me/operatyvnohlep/240299":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/240299"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1466259
+"suspilne.media":1466261
 },
 "frontline_last":"2026-12-16T09:10:18Z",
 "geoconfirmed_last":"2026-12-16T11:10:21Z",
