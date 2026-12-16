@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T07:35:21Z",
+"updated":"2026-12-16T07:40:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -15213,6 +15213,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/240091",
 "text":"🏍 БпЛА на Хортицький від Мар'ївки"
+},
+{
+"t":"2026-12-16T07:36:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240093",
+"text":"🏍 БпЛА на Малокатеринівку з водосховища"
+},
+{
+"t":"2026-12-16T07:36:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105480",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
