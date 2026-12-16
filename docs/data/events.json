@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T17:49:53Z",
+"updated":"2026-12-16T17:51:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -46829,7 +46829,7 @@
 "text":"🇷🇺🇺🇦Обрезая логистику: в Запорожье продолжаются одиночные прилеты \"Гераней\" по мостам - на видео удар по Вантовому мосту. \n\nПодпишитесь на Южный фронт|\nПредложить новость",
 "role":"claims",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/LZxwrouOavabKZs7kEBxEqKdUhis8clXDBRBGPF8wHuBgQxWFDZVZX_41Wj3I5DAEQULLWydLr6tUzzJDOv-Omr02eV5Y86I0dBv1R_QTDBSo8cTQFWtnhyokbcUPXhWd50rrZ7lN8Dl_fNn7zR7poyVpBaoz6CEhfp6DMmajHrzEcbf8jN_gRxDysaCBPPmaik-0xLzJiNPTjr4hmOwY9dKdO0D66Q5TpPYt4NC23sTKWZ4CrzwYC8d_j-3I6fO_E54wmYI7JXuEnuMxUtFy1naxcMHBzn_PD4zLwDQFWxmJX8gQw48LmWfIUwTHsiJ2Yw0Y74i9DOlBzUkbLItHw"
+"thumb":"https://cdn4.telesco.pe/file/Lnc9CvnaEFKx42Dd4ya0Znk31gXGIjRooZ2-doV5WEUs6Ef0azk98DlyS_G-iN3eqVbSdex8JkSN6bTBURcaL1hZE-Akec4fmumfbd0ztJsq0B4VC6AsYkWqIiWX7ijL8fq8gelhvSk7bCqnIuYTlzArVGJ-2NyHZQjzqaBWPQHaVsQeg6tEG89jATsFBdOFixnMZSUSJ6ZsRIWQ6JfisGnmISYCdVNQ3vVsFnAOKjRShy2Lq9t_b-CAgHpiiMOFfskFcbeyGrVQiSmI13k2rAyC8vIC1OiRnxjQuW0LsR8qEugpP3sY1mhtJlMR_sg3bTqJYUnMx_9XUQsL_FW8qA"
 }
 ],
 "district":"Voznesenivskyi",
@@ -56251,7 +56251,7 @@
 {
 "id":"info_zp/179072/zaporizhzhia",
 "first_t":"2026-12-16T17:49:23+00:00",
-"last_t":"2026-12-16T17:49:23+00:00",
+"last_t":"2026-12-16T17:49:24+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -56270,10 +56270,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":206156,
+"t":"2026-12-16T17:49:24+00:00",
+"url":"https://t.me/eyes_everywhere_ua/206156",
+"text":"Був вибух",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
