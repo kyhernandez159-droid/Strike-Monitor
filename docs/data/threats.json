@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T13:35:14Z",
+"updated":"2026-12-16T13:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -17771,6 +17771,32 @@
 ],
 "url":"https://t.me/kpszsu/105552",
 "text":"🏍 Запоріжжя: реактивні БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-16T13:35:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/240367",
+"text":"Новий реактивний з Донецька на Терсянку"
+},
+{
+"t":"2026-12-16T13:39:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/240374",
+"text":"«Молнії» над Гребним\n\nПіски/Космос – уважно!"
 }
 ]
 }
