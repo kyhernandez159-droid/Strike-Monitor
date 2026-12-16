@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T14:00:27Z",
+"updated":"2026-12-16T14:05:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -54341,6 +54341,17 @@
 "role":"official",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Ubk5zbwt9Vbp9MDVh8vcfImZM1MM_tqKKXCDDrDRI_-nz825gX5IeudPr9ctpH76nz_9UnB-rIIxrriEzdvgzVdFEOeQbZX8lVtBGSoU3-937E20KlW9k-doISPIxsQR1AiWltafVML4_UqfHtqjnSXzVYV873Zi7bz1IA1ZC7z8xDn4UoSIpMYZ7PwOvSGbPEODqpQEC3WFt-OJF1gvys4-XK1piv5tqThnB23JpRKWPtvxZy_NyalerNrmpk9bk5FTtJ2DJL1zpfhAr98b5ZjmPJ2KdaQ2hCDNunQBevjE8fjnozbYIZbJA8ChoWnJbz5CC_jKqk2IIUC7pqXfGw"
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108697,
+"t":"2026-12-16T14:04:29+00:00",
+"url":"https://t.me/suspilne_kharkiv/108697",
+"text":"Наслідки влучання РФ у Салтівському районі Харкова\n\nФото: Олександр Манченко/Telegram",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/c5GhW8FNj7Ejgh1IQkaLloCS7jNSu7AGa0UJ7UUl4Pbdf_tOT6OZl4i1Sphd1xlGgmdGpI5m9A2Xv5H9-NsA4u4Taf_-_qyzOGAp5aeYqAwKvo8EYMyvbFpGjKuuenUyfgFvXHc8jWkK_rzrp9UxUwM0vZRI8sV2Ew-wlOMSr9gOeTDBTvs7Z8g0mDcVlKHxLbE0dlKo6bs2TiTwUHRpr3WdK6DuhxvHzvxCo8shhRe6jzndnTFNBgfoJUkLHcjaTUizw66G2nB6ozJO-N9R7v-4k-bzuM9-VYVFyXwT39oNXb73fmK0bAAeKNYfFO_PJFE6zM8pRQ-pfF8lRlhTlg.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -54349,7 +54360,8 @@
 "dsns_telegram"
 ],
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"operatyvnohlep/240336/zaporizhzhia",
