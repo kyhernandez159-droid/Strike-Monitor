@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T04:10:16Z",
+"updated":"2026-12-16T04:15:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -48663,6 +48663,38 @@
 "confirm":{
 "official":[
 "gusev_36"
+]
+}
+},
+{
+"id":"VA_Kyiv/23447/kyiv",
+"first_t":"2026-12-16T04:12:07+00:00",
+"last_t":"2026-12-16T04:12:07+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"VA_Kyiv",
+"id":23447,
+"t":"2026-12-16T04:12:07+00:00",
+"url":"https://t.me/VA_Kyiv/23447",
+"text":"Унаслідок вчорашньої ворожої атаки постраждало 20 осіб, з яких 4 дитини.\n\nНа жаль, загинуло 7 осіб. Висловлюємо співчуття рідним та близьким.",
+"role":"official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23447"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"VA_Kyiv"
 ]
 }
 }

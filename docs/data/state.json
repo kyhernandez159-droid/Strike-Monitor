@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":205368,
-"operatyvnohlep":239950,
+"eyes_everywhere_ua":205372,
+"operatyvnohlep":239953,
 "info_zp":178941,
-"suspilnezaporizhzhya":66226,
+"suspilnezaporizhzhya":66228,
 "yuzhny_front_ZOV":29071,
-"kpszsu":105447,
+"kpszsu":105448,
 "suspilnenews":81112,
 "astrapress":134016,
 "zoda_gov_ua":70035,
 "synegubov":28671,
 "dnipropetrovskaODA":34030,
 "odeskaODA":23202,
-"VA_Kyiv":23446,
+"VA_Kyiv":23447,
 "chernigivskaODA":33338,
 "khersonskaODA":73561,
 "dsns_telegram":83283,
@@ -26,10 +26,10 @@
 "bazabazon":51730,
 "shot_shot":103202,
 "suspilne_kharkiv":108602,
-"kharkivlife":163187,
+"kharkivlife":163188,
 "ihor_terekhov":5200,
 "suspilnednipro":75594,
-"dnepr_operativ":119909,
+"dnepr_operativ":119910,
 "vilkul":19089,
 "suspilneodesa":84756,
 "odesa_infoo":76002,
@@ -291,31 +291,23 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-15T19:23:10+00:00",
-"last_t":"2026-12-15T21:01:22Z",
-"event_ids":[
-"VA_Kyiv/23434/kyiv",
-"VA_Kyiv/23437/kyiv",
-"suspilnenews/81091/kyiv",
-"vitaliy_klitschko/8439/kyiv",
-"vitaliy_klitschko/8440/kyiv",
-"vitaliy_klitschko/8441/kyiv",
-"vitaliy_klitschko/8443/kyiv",
-"vitaliy_klitschko/8445/kyiv"
-],
-"alerted_at":"2026-12-15T19:40:19Z",
-"updates_sent":[
-5
-],
+"first_t":"2026-12-16T04:12:07+00:00",
+"last_t":"2026-12-16T04:12:07Z",
 "major":true,
 "why":[
-"deaths reported",
-"missile / ballistic strike on Kyiv"
-]
+"deaths reported"
+],
+"event_ids":[
+"VA_Kyiv/23447/kyiv"
+],
+"alerted_at":"2026-12-16T04:15:17Z",
+"updates_sent":[]
 }
 },
-"last_run":"2026-12-16T04:10:16Z",
-"errors":[],
+"last_run":"2026-12-16T04:15:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-16T04:10:16Z",
 "archive_queue":[],
 "archived":{
@@ -600,7 +592,8 @@
 "https://t.me/astrapress/133999":"https://web.archive.org/web/20261215203135/https://t.me/astrapress/133999",
 "https://t.me/suspilnecherkasy/77888":"https://web.archive.org/web/2/https://t.me/suspilnecherkasy/77888",
 "https://t.me/operatyvnohlep/239824":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/239824",
-"https://t.me/suspilnezaporizhzhya/66219":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66219"
+"https://t.me/suspilnezaporizhzhya/66219":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66219",
+"https://t.me/VA_Kyiv/23447":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23447"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
