@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T22:40:22Z",
+"updated":"2026-12-16T22:45:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57684,6 +57684,33 @@
 "url":"https://t.me/suspilnesumy/49930",
 "text":"У лікарні померла жінка, яка разом із онуком була тяжко поранена внаслідок російської атаки на Глухів 14 листопада.  \n\nЗа інформацією голови ОВА Олега Григорова, жінку госпіталізували до лікарні в Києві. Майже місяць медики боролися за її життя. Але врятувати жінку не вдалося. Їй було 54 роки.\n\n9-річний онук жінки продовжує лікування, йдеться в повідомленні.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/206534/zaporizhzhia",
+"first_t":"2026-12-16T22:41:43+00:00",
+"last_t":"2026-12-16T22:41:43+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":206534,
+"t":"2026-12-16T22:41:43+00:00",
+"url":"https://t.me/eyes_everywhere_ua/206534",
+"text":"Вибух у місті, попередньо без фіксації/акустики",
+"role":"local",
 "media":null,
 "thumb":null
 }
