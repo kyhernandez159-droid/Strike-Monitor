@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T05:40:16Z",
+"updated":"2026-12-16T05:45:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -14357,6 +14357,46 @@
 ],
 "url":"https://t.me/kharkivlife/163190",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T05:42:36+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/205531",
+"text":"Реактивний Вищетарасівка (Дніпропетровщина) курс Томаківка \nСлідкуємо"
+},
+{
+"t":"2026-12-16T05:40:49+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163191",
+"text":"БПЛА на Золочів\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-16T05:42:56+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163192",
+"text":"Реактивний БпЛА курсом на Козачу Лопань\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
