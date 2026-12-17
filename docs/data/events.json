@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T07:30:21Z",
+"updated":"2026-12-17T07:35:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58239,7 +58239,7 @@
 {
 "id":"astrapress/134127/ryazan",
 "first_t":"2026-12-17T04:47:12+00:00",
-"last_t":"2026-12-17T04:47:12+00:00",
+"last_t":"2026-12-17T07:30:48Z",
 "place_key":"ryazan",
 "city":"Ryazan",
 "region":"Ryazan",
@@ -58248,6 +58248,7 @@
 "lon":39.736,
 "targets":[
 "energy",
+"industry",
 "oil & gas",
 "residential",
 "transport"
@@ -58265,10 +58266,22 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/cHJBvlYEEZTTyYUhrKvDTMjlFRi-ezGnKSSuIGGM4hhpD7ld6S23z625t6ERHYjOIvblq-fh3ew7Cpf95gBAtPAVl2c6UY6EXivUVfLdNPYRchRcfT4lTHm-ixV5ik-PKEr1Ajf4dukJalAqeLyxvYeiWkmKYZ3WHDkzZH_dJ4MN8CG3zmyrXoS597WVppv1MMDP915DxuIY63As84U8HIKHUQ8zjjeANnbmSvPTf4p8HmTeX3pzzw0ARPeotf7hEN0flrOypmrp5NshjmbgjRB9VOAQoOYxffZIcOUtjnEPEddSIKdpkWCDkPwfYVrW31yZbFWPI7iZI52ZXq58bQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1466547,
+"t":"2026-12-17T07:30:48Z",
+"url":"https://suspilne.media/1466547-u-rosijskij-razani-droni-atakuvali-misto-jmovirno-urazena-zaliznicna-pidstancia-astra/",
+"text":"У російській Рязані дрони атакували місто, ймовірно, уражена залізнична підстанція — ASTRA. У ніч проти 17 грудня безпілотники атакували російську Рязань. За даними видання ASTRA, ймовірно, уражена залізнична підстанція. Місцева влада повідомила про пожежу на промисловому підприємстві та п'ятьох постраждалих",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"ihor_terekhov/5226/kharkiv",
@@ -58341,6 +58354,17 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/AAVe-lfGZ35ajxFvenJ3bQX1J7F4s2jigyedgjYgL5u0moXoIsAV-3d2kt1ZkHYMTsh-uzIO_adWKgUcZnl_bx4nAVoR5GZ0tdeko1FfR0qLcUYPROrwk8qgQYSj8rtv8KPGA5iOVDJXX08sqj_p8TWBCoFTJQel5-zSTlpdc3nXn7Bi8sQxb-4i7qVSiQPnPnDy7VbFKbEw_LKGMIMz3zl0Ao5BMgVx4DPYy37oPwklD4kyVDs0-dznUnzXDMwwUn8S_S66nV8MLTd_yOsR6tdlYov6ZJd5tVnoXsw_jHhVSbNgzcSKppSKGZBvEL526e78Xc-MKvqbGgBqf4Aanw",
 "followup":true
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108767,
+"t":"2026-12-17T07:30:59+00:00",
+"url":"https://t.me/suspilne_kharkiv/108767",
+"text":"З-під завалів рятувальники деблокували тіло чоловіка, який загинув через російський удар по підприємству у Київському районі Харкова 16 грудня, повідомив очільник ОВА Олег Синєгубов",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -58351,7 +58375,7 @@
 ],
 "sources":4
 },
-"followups":3
+"followups":4
 },
 {
 "id":"belgorod01/106549/belgorod",
