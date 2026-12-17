@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:35:17Z",
+"updated":"2026-12-17T06:40:38Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58280,9 +58280,13 @@
 "country":"UA",
 "lat":49.993,
 "lon":36.23,
-"targets":[],
+"targets":[
+"civilian",
+"industry"
+],
 "weapons":[
-"drone"
+"drone",
+"missile"
 ],
 "reports":[
 {
@@ -58304,6 +58308,28 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108763,
+"t":"2026-12-17T06:38:21+00:00",
+"url":"https://t.me/suspilne_kharkiv/108763",
+"text":"Рятувальники деблокували з-під завалів живого чоловіка, який провів там понад 21 годину після удару по підприємству у Київському району Харкова, його шпиталізували до лікарні, повідомили в ДСНС  \n\nВідео: ДСНС Харківщини",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/miZ1pkc6KsbQzEIJrJ4BsCJXfqASfEwxQeUgFVAfVk9FX10jjWJLtu0N-TkHL2NLsWioQBw_SD8_RVkXEJu7hPhcfZJ-oh_F5NQ5n0XDd7wn3Gxg0bl4k6hp4RIGNzy15TOaI619bRXaVLnLQppCgKKWyeYtl4dqAWVOEeZI0m9NsNOyFCG29kTuDrIWr3pQOmON89N4N3wFKWR1igXnT3SMHtjTLUwS2cpAW45ecgY8kn3GrTlyCwLwkHhwkEKuwyxc1QA_Y-J6EDALE-6IC1B3UHyLKhw0steuzgpujrGi057fjwvWmCHLxCmJ8_a3okko8rLHQK7AwDGvTGOL0w",
+"followup":true
+},
+{
+"ch":"kharkivlife",
+"id":163375,
+"t":"2026-12-17T06:35:20+00:00",
+"url":"https://t.me/kharkivlife/163375",
+"text":"❗️У Харкові чоловіка врятували з-під завалів після понад 21 години\n\nЧоловіка деблокували з-під бетонних конструкцій зруйнованої ракетним ударом будівлі на території підприємства. Він перебував на глибині 5 метрів та був госпіталізований.\n\nВнаслідок удару 2 людини загинули, 2 врятовано, ще 9 постраждали. \n\nПошуково-рятувальні роботи тривають.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/FYCIXtrXHj8IfSD4pNhYx-CrPGsSo9nHZvZpA-1e7i2yztBGNVup4wJLQk9wwQq3O52MiY6vv-VtdZi07-Vezv-GInzTusdJ8Z62cLE5lWTRiUxVDRtlVksqoZ5qav2FFNQN0IpNtrGctWk4aipcWOqPaURh_Ge6Dm5r-7HrN4xtEPFCxrfndh8JYLmM9zZmKKujKlJrdyyACGQZu9ibkaD3ecUcbuDB6GzLJvXxoqNg7fjMU2mhToxc7yJ4Ko2mpo1LFsa9ZX8GhyaAkWFGp0QAdtp0wPNygmF13cr71vasYwivkv1h4lZE9LLvJtGkKXeNiQe5qs5IjE493d0CXw",
+"followup":true
 }
 ],
 "district":null,
@@ -58311,8 +58337,9 @@
 "official":[
 "ihor_terekhov"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":2
 },
 {
 "id":"belgorod01/106549/belgorod",
