@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T21:55:19Z",
+"updated":"2026-12-17T22:00:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27295,6 +27295,48 @@
 ],
 "url":"https://t.me/kharkivlife/163447",
 "text":"Реактивний БпЛА курсом на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T21:57:52+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105805",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
+},
+{
+"t":"2026-12-17T21:57:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105805",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
+},
+{
+"t":"2026-12-17T21:56:34+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163448",
+"text":"БПЛА на Дергачі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
