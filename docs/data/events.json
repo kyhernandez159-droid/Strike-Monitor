@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T21:25:17Z",
+"updated":"2026-12-17T21:30:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -40708,7 +40708,7 @@
 "text":"‼️Семеро людей, у тому числі одна дитина, постраждали внаслідок ворожої атаки на Запоріжжя. \n\nросіяни ударили керованими авіабомбами по обласному центру. Є руйнування житла та нежитлових будівель. \n\nУсім постраждалим надається необхідна медична допомога.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/hSMb5URL2QqnxXnpx9kwH4f6xaYWmI2OAmZ9U0JHcytzFjFcK4K9qw2hwLXTEa4H7rGd3Letgt2HGvymfHlA2UpT3XW9jKqzsP13loKom2kQkPKzEI09K1hF9IeS12n9YmGShL8lBciYO8S0KU9qYkd41PANBNgbhZR4aw_l5XGh86EAOxQEKwdxh_ThpUMvbtBrTTklsp_dtc-SJn0Vkw8z4RLamG8XiKVuef5qRhk6Do7bAzkN4doYBgeH3rQ0Dx0B5D71mxbDCcUh3ZjZTDImJixySgbVIUWGAtM-AUGROuNnSXdKxtUPL6kjqo9h4AsP2eMyUY-YC4zC50dzAA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/P45Zn-u_CSJzaIT9gi9jdeSw5SYwqBBM7YALLf5ZO27Ds_RWTAvpniinpDaAoXuET4hM-NBbRNixWpoClZqsgKZX8FL0mLQP8LnKc9pDOCX929bBgbbhtRvVCaVfy18Ox3zo3oUig8rRK4QGXHGBYZWaY3Jjq5P2GsW7_DOa8SffjaGwtpV_loUyUhifxDdXhadH8atygY-npEVkDFki6yTk5lTbXwMEdsmqwIpIki_lUzj_AMtOj4yQlx5V4AkoLxB_UsqeOny3Ip_JyAAzcKeuixshPi-EG4-_S8JowPthKbodYFflJCiS_F_Piy6Wp4LpQ9uCbW4tBVS7DbhEkg.jpg"
 }
 ],
 "district":null,
@@ -64144,6 +64144,45 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/hnnCNwOH60EtlbeUivfOdAkvdUUc7TXUrieJv-k4mWcEc6Eutc7twfvY6RoM6MkGLgzeG4fB-hpFqJAk61OJfI2u3kuTcPAzhbgZdfFupZTcG8QVHo18Dwf3sWWj025y3D_T5ikYh0IzuCVj4_WTRthEemw8SmzzQd4CcfYESKne3YTLgwfHl7U9OqdSv4mS2nQGojcQfm6gZvZQ49abrLsPukO0uG-UAhKcj9v-O9216Fa_liWR46Aq-ljoLYuaMwwCkTaY4byRr_b_nVh_2as-vg1z77AY4VpzoswlMX7JxNaOyxz_DSOA7sj6ZrD8wMi7hmwxc1mEV1WZ9ODI8Q"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnednipro/75699/dnipro",
+"first_t":"2026-12-17T21:28:11+00:00",
+"last_t":"2026-12-17T21:28:58+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnednipro",
+"id":75699,
+"t":"2026-12-17T21:28:58+00:00",
+"url":"https://t.me/suspilnednipro/75699",
+"text":"У Дніпрі знову пролунав вибух.",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120050,
+"t":"2026-12-17T21:28:11+00:00",
+"url":"https://t.me/dnepr_operativ/120050",
+"text":"💥Вибух у Дніпрі",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
