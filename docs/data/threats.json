@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T22:25:13Z",
+"updated":"2026-12-17T22:30:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27407,6 +27407,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208242",
 "text":"БПЛА на Терсянку з півдня \nБПЛА на Підгірне з півдня"
+},
+{
+"t":"2026-12-17T22:25:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208244",
+"text":"Пуск КАБ з під Гуляйполя вектор Барвінівка"
+},
+{
+"t":"2026-12-17T22:27:07+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Lozova",
+"lat":48.889,
+"lon":36.317,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163451",
+"text":"Реактивний БпЛА курсом на Близнюки\nРеактивний БпЛА курсом на Лозову\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
