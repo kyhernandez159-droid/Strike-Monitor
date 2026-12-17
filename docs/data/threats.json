@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:25:13Z",
+"updated":"2026-12-17T06:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22793,6 +22793,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/207003",
 "text":"Ще один реактивний до Малокатеринівки з русла"
+},
+{
+"t":"2026-12-17T06:25:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/207016",
+"text":"Загальна картина по реактивним\n\n1курс на ГЕС \n1 над руслом \n1 від Приморське на Канівське"
+},
+{
+"t":"2026-12-17T06:27:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105694",
+"text":"🏍  Реактивні БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
