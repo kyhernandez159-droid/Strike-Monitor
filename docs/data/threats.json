@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T18:35:15Z",
+"updated":"2026-12-17T18:40:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26379,6 +26379,20 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/242000",
 "text":"Нова гидота реактивна з Орла на Славгород"
+},
+{
+"t":"2026-12-17T18:35:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242012",
+"text":"«Молнія» на Степне"
 }
 ]
 }
