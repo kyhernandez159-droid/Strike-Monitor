@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:45:16Z",
+"updated":"2026-12-17T06:50:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58330,16 +58330,28 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/FYCIXtrXHj8IfSD4pNhYx-CrPGsSo9nHZvZpA-1e7i2yztBGNVup4wJLQk9wwQq3O52MiY6vv-VtdZi07-Vezv-GInzTusdJ8Z62cLE5lWTRiUxVDRtlVksqoZ5qav2FFNQN0IpNtrGctWk4aipcWOqPaURh_Ge6Dm5r-7HrN4xtEPFCxrfndh8JYLmM9zZmKKujKlJrdyyACGQZu9ibkaD3ecUcbuDB6GzLJvXxoqNg7fjMU2mhToxc7yJ4Ko2mpo1LFsa9ZX8GhyaAkWFGp0QAdtp0wPNygmF13cr71vasYwivkv1h4lZE9LLvJtGkKXeNiQe5qs5IjE493d0CXw",
 "followup":true
+},
+{
+"ch":"dsns_telegram",
+"id":83383,
+"t":"2026-12-17T06:49:01+00:00",
+"url":"https://t.me/dsns_telegram/83383",
+"text":"#Харків: рятувальники врятували чоловіка, який понад 21 годину перебував під завалами\n\nСьогодні вранці надзвичайники деблокували чоловіка з-під завалів виробничо-складської будівлі, зруйнованої внаслідок російського ракетного удару.\n\nЧоловік перебував під бетонними конструкціями на глибині 5 метрів. Його госпіталізували.\n\nЗа уточненими даними, внаслідок російської атаки загинули двоє людей, двох —",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/AAVe-lfGZ35ajxFvenJ3bQX1J7F4s2jigyedgjYgL5u0moXoIsAV-3d2kt1ZkHYMTsh-uzIO_adWKgUcZnl_bx4nAVoR5GZ0tdeko1FfR0qLcUYPROrwk8qgQYSj8rtv8KPGA5iOVDJXX08sqj_p8TWBCoFTJQel5-zSTlpdc3nXn7Bi8sQxb-4i7qVSiQPnPnDy7VbFKbEw_LKGMIMz3zl0Ao5BMgVx4DPYy37oPwklD4kyVDs0-dznUnzXDMwwUn8S_S66nV8MLTd_yOsR6tdlYov6ZJd5tVnoXsw_jHhVSbNgzcSKppSKGZBvEL526e78Xc-MKvqbGgBqf4Aanw",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "official":[
+"dsns_telegram",
 "ihor_terekhov"
 ],
-"sources":3
+"sources":4
 },
-"followups":2
+"followups":3
 },
 {
 "id":"belgorod01/106549/belgorod",
