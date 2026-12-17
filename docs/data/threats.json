@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T13:30:24Z",
+"updated":"2026-12-17T13:35:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25170,6 +25170,49 @@
 ],
 "url":"https://t.me/info_zp/179211",
 "text":"❗️Загроза КАБ для області"
+},
+{
+"t":"2026-12-17T13:34:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241608",
+"text":"FPV над Космосом"
+},
+{
+"t":"2026-12-17T13:32:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/info_zp/179214",
+"text":"🤡 Панятна?? \n\nВбивати людей в автобусах та будинках — норм, бити по містах ракетами, бомбами та дронами 24/7— норм, красти дітей, катувати дорослих — норм. А ос"
+},
+{
+"t":"2026-12-17T13:32:05+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105749",
+"text":"🏍 Донеччина: реактивний БпЛА на Слов'янськ"
 }
 ]
 }

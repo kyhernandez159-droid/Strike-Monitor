@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T13:30:24Z",
+"updated":"2026-12-17T13:35:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -61428,6 +61428,48 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"astrapress/134173/kyiv",
+"first_t":"2026-12-17T13:31:07+00:00",
+"last_t":"2026-12-17T13:34:25+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"civilian",
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134173,
+"t":"2026-12-17T13:31:07+00:00",
+"url":"https://t.me/astrapress/134173",
+"text":"В Киеве в результате российского обстрела поврежден офис Украинской Премьер-лиги\n\n«Уже пятый сезон подряд украинский футбол, как и вся страна, продолжает жить в условиях полномасштабной войны. Россия разрушает стадионы, тренировочные базы и детские спортивные школы. Погибают люди, которые играли в футбол, работали в этой сфере и были преданы спорту. Теперь в список объектов, пострадавших от россий",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/ZHlS6mUbmGJd7ME3PlhDjHRExcmnxTDx7YE3gNWuGfr84uYGBFe2D_wVjhRKOnlyw55Mrxpf16jVV1nSc8TWim_I-hF3E_YTdhZWVlswbP0A8Ox-2Tk6OyARoO68V8Kqh3yTqpCggKDnavCDfu8iaTYXcXAXtLchvwor-vOsr_rQTcv7gX1VwZ2NQbm_K8EWKQKsl_ds6PfAmeBzVNat1yrf7XJKGPxBZddXOTl70fvx5ncduufLzmXHGagWzNSdXg0sJtMEyQZ8ua7c8F56KUpuoNkoX_spPeUXkNadCnSIP_-2B9-qQmrclXd5mrej3WmnxtDMThQV0Pz0_BWvzA.jpg"
+},
+{
+"ch":"truexanewsua",
+"id":150694,
+"t":"2026-12-17T13:34:25+00:00",
+"url":"https://t.me/truexanewsua/150694",
+"text":"Рінат Ахметов зустрівся в Києві з Яною Степаненко та Олександрою Паскаль і привітав їх зі святами.\n\nЗасновник Фонду та президент ФК «Шахтар» запросив у гості дівчат та їхніх мам, побажав їм успіхів і нових досягнень та вручив подарунки.\n\n«Яна та Саша є символом мужності, стійкості та української краси. Для мене велика честь зустрітися з ними й сказати їм величезне “спасибі”. Я завжди допомагатиму ",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Dxk7eaXs2iDG2P84ZEFv2NDiqYEg76K19HF1qvZX9K39-_m8uEw_0EuReMUz66Q85hRhL5l1Aftk7z-mI5QgGK_qGD6thenO6kmI5p0KN9H2kf7xq9SmXrJOVkSaJHTZ93PiMwSyvi9SDHsvzWbC9IeELMdCQ9YI0g-qClHWrMPJNU_MwiWMbkxE66GFRKk2pJEkxWiQCVDwtRHr5FwQgFKDaSiWjhe1lAfXY9JkPfRJ6q2jWzeRhsxJ591M6vlV1pXSTlTNgOAZtF3FnbgMs1UrvQmSUN5QXiUMYORQ6zOEGN58_qJMgwdlEatqfGWEqXsnYtslAMHUm4M_H5A7UA.jpg"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
 }
 ]
 }
