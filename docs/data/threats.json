@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T05:30:20Z",
+"updated":"2026-12-17T05:35:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22421,6 +22421,20 @@
 ],
 "url":"https://t.me/kharkivlife/163365",
 "text":"БПЛА на Андріївку"
+},
+{
+"t":"2026-12-17T05:34:17+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163366",
+"text":"БПЛА на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
