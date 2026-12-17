@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":208155,
-"operatyvnohlep":242205,
+"operatyvnohlep":242206,
 "info_zp":179276,
 "suspilnezaporizhzhya":66340,
 "yuzhny_front_ZOV":29104,
@@ -28,9 +28,9 @@
 "suspilne_kharkiv":108813,
 "kharkivlife":163440,
 "ihor_terekhov":5226,
-"suspilnednipro":75695,
-"dnepr_operativ":120046,
-"vilkul":19134,
+"suspilnednipro":75698,
+"dnepr_operativ":120047,
+"vilkul":19135,
 "suspilneodesa":84832,
 "odesa_infoo":76652,
 "vitaliy_klitschko":8458,
@@ -44,7 +44,7 @@
 "belgorod01":106596,
 "kurskadm":114298,
 "ivan_fedorov_zp":49488,
-"prozaporizhzhia":5435,
+"prozaporizhzhia":5436,
 "AMK_Mapping":42092,
 "GeneralStaffZSU":43223
 },
@@ -223,7 +223,7 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-17T16:31:42+00:00",
-"last_t":"2026-12-17T21:09:09Z",
+"last_t":"2026-12-17T21:16:21Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -237,7 +237,8 @@
 "suspilnednipro/75678/dnipro",
 "suspilnednipro/75680/dnipro",
 "suspilnednipro/75693/dnipro",
-"suspilnednipro/75695/dnipro"
+"suspilnednipro/75695/dnipro",
+"suspilnednipro/75696/dnipro"
 ],
 "alerted_at":"2026-12-17T16:35:21Z",
 "updates_sent":[]
@@ -403,10 +404,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T21:15:16Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-17T21:20:17Z",
+"errors":[],
 "firms_last":"2026-12-17T20:35:14Z",
 "archive_queue":[],
 "archived":{
