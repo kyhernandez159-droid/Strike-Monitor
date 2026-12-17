@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T13:20:19Z",
+"updated":"2026-12-17T13:25:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25114,6 +25114,62 @@
 ],
 "url":"https://t.me/kharkivlife/163417",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T13:21:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/207530",
+"text":"Ракета із заходу на Запоріжжя"
+},
+{
+"t":"2026-12-17T13:22:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207532",
+"text":"Пуски КАБ курсом на Комишуваху."
+},
+{
+"t":"2026-12-17T13:24:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/207537",
+"text":"Ще повз Хортицький на мости ракета"
+},
+{
+"t":"2026-12-17T13:22:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179211",
+"text":"❗️Загроза КАБ для області"
 }
 ]
 }
