@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T01:00:29Z",
+"updated":"2026-12-17T01:05:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57801,16 +57801,27 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilnenews",
+"id":81173,
+"t":"2026-12-17T01:02:33+00:00",
+"url":"https://t.me/suspilnenews/81173",
+"text":"Кількість поранених у Космічному районі Запоріжжя зросла до 15 людей, повідомив очільник ОВА Семікін.\nСеред них — одна дитина, вісім жінок та шестеро чоловіків. \n\nТакож внаслідок російської атаки по Шевченківському району міста поранення отримали ще двоє людей — чоловік та жінка.",
+"role":"national",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":3,
+"sources":4,
 "official":[
 "zoda_gov_ua"
 ]
 },
-"followups":2
+"followups":3
 }
 ]
 }
