@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T13:50:16Z",
+"updated":"2026-12-17T13:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25283,6 +25283,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81066",
 "text":"Реактивний БпЛА на південь Миколаївської області з акваторії Чорного моря — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-17T13:53:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207556",
+"text":"Фпв руслом на розумівку"
+},
+{
+"t":"2026-12-17T13:51:37+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105753",
+"text":"🏍 Харківщина: реактивний БпЛА курсом на Балаклію, Савинці"
+},
+{
+"t":"2026-12-17T13:52:22+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108798",
+"text":"Реактивний БпЛА курсом на Балаклію, Савинці — Повітряні сили"
 }
 ]
 }
