@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T11:50:18Z",
+"updated":"2026-12-17T11:55:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24442,6 +24442,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/241470",
 "text":"1 КАБ на Листівку\n2 КАБа на Новотроїцьке/Новоіванівку"
+},
+{
+"t":"2026-12-17T11:53:12+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/105731",
+"text":"🚀Миколаївщина: ракета курсом на Новий Буг."
+},
+{
+"t":"2026-12-17T11:53:44+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnemykolaiv/81057",
+"text":"Миколаївщина: ракета курсом на Новий Буг — ПС ЗСУ"
+},
+{
+"t":"2026-12-17T11:54:49+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/77985",
+"text":"❗️Про ракетну загрозу, повідомили в Повітряних силах."
 }
 ]
 }
