@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:30:28Z",
+"updated":"2026-12-17T06:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22819,6 +22819,46 @@
 ],
 "url":"https://t.me/kpszsu/105694",
 "text":"🏍  Реактивні БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-17T06:31:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/207026",
+"text":"По реактивних локаційно наразі чисто"
+},
+{
+"t":"2026-12-17T06:31:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207027",
+"text":"БпЛА Молнія Мар'ївка"
+},
+{
+"t":"2026-12-17T06:29:54+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/105697",
+"text":"💣 КАБ на Суми!"
 }
 ]
 }

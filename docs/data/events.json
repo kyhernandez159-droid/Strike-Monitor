@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:30:28Z",
+"updated":"2026-12-17T06:35:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58522,7 +58522,7 @@
 {
 "id":"suspilnemykolaiv/81047/region:Mykolaiv",
 "first_t":"2026-12-17T06:07:05+00:00",
-"last_t":"2026-12-17T06:07:05+00:00",
+"last_t":"2026-12-17T06:33:32Z",
 "place_key":"region:Mykolaiv",
 "city":null,
 "region":"Mykolaiv",
@@ -58543,10 +58543,22 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/HqVk2aAPRlPQouu3VtsDKWA29LrqFlXICvJaWL0EQiWNgBPvAa0V5FD1-ozdtz136OWWXlYFe6wRIE1P6cgFQvle6XxJjeL1BBPKNGblAhOJqi1euDTkML-JCFD7j2sz92tfqzUXhJYSLpknUZARds8Hfk5h5xJ8uCEw2AsJ3rbzl4IM5tCcOF5KwsPu4Sgpth6VcfLVZxoEkKKcpSEeJymj6D0Xq8izKfkhvz_uPCacimiON_3DpXof-LAEnZpjM4AGxct-nmMeKCjGvYW-iHKqUkzh4uAMkGNPeWjAIxTQ34e_BLf5UIOSaRit4Ow2vzcnbBWGTTXikX0FK-TSRA.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1466526,
+"t":"2026-12-17T06:33:32Z",
+"url":"https://suspilne.media/mykolaiv/1466526-rosijskij-bpla-poskodiv-zapovidnik-na-mikolaivsini/",
+"text":"Російський БпЛА пошкодив заповідник на Миколаївщині. Армія РФ 16 грудня атакувала БпЛА Куцурубську громаду. Унаслідок цього у Парутиному пошкоджено будівлі заповідника, повідомили в ОВА. Поранених немає",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"kurskadm/114268/region:Kursk",
