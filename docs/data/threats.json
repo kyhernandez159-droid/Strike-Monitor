@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T22:30:22Z",
+"updated":"2026-12-17T22:35:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27435,6 +27435,34 @@
 ],
 "url":"https://t.me/kharkivlife/163451",
 "text":"Реактивний БпЛА курсом на Близнюки\nРеактивний БпЛА курсом на Лозову\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T22:31:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208247",
+"text":"БПЛА Кушугум"
+},
+{
+"t":"2026-12-17T22:32:40+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242282",
+"text":"3 реактивні БпЛА з Міллєрово через Дніпропетровщину курсом до нашої області"
 }
 ]
 }
