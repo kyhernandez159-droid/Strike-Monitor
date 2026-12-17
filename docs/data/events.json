@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T08:35:14Z",
+"updated":"2026-12-17T08:40:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58295,7 +58295,9 @@
 "lon":36.23,
 "targets":[
 "civilian",
-"industry"
+"commercial",
+"industry",
+"residential"
 ],
 "weapons":[
 "drone",
@@ -58376,6 +58378,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/h23j_VTaNehLJJAnEFiJ6O_QIUt5Hck9ur9u9o2UQRJy_iZmLzGcSuKANQYkvaOG_UANF4potJ2mOeR2xx9_FwLFZ0OIWgr_F9wclZx2q3Pvr1b4BO0MYVXOryrrsgZMQjAheKRXDYgIosV4joN-FAjXwGzrsOldQFYRDQIFZxB1X7A-ASATpjevluvISezqRjOzNciNoQWoZk9eyrM6G6TPerdL_iGa78O2ZVOtKQjvdHTAfJHk0hPABFw-VLDl2nFLqM1Y42wmidHVjeHV_6tyZAADXtd5hAUwaVBCDBSaUKqaG7Xw5s_uI90P1uIzd9MiBwsygEbgUQt9f4lt_A.jpg",
 "followup":true
+},
+{
+"ch":"suspilnekherson",
+"id":85755,
+"t":"2026-12-17T08:39:14+00:00",
+"url":"https://t.me/suspilnekherson/85755",
+"text":"Загинули чотири людини, ще 40 постраждали, серед яких – діти: поліція документує наслідки збройної агресії РФ на Харківщині\n\nВнаслідок ворожих ударів у місті Харків пошкоджено багатоквартирні та приватні будинки, господарчі споруди, адмінбудівлю, цивільне підприємство, нежитлову будівлю, торговельні павільйони, торговий центр і автомобілі. Загинули чотири людини. Ще 36 людей, серед яких троє дітей",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vsfMXSC4UU3tSDaR0jClJxzvlJ-ysrvmKcWCu5pbLSUisI8Nl0cAC2dDg6jT8eSnxyvPdAiWni7hqdxxWQ_rgR1-Wo5Og2L-Jk-aayOayl97g6PkatoLdiNP2cTLa2dE--p8a8sF-27dYPOoA7ghAyF6PvGxYLC8aY_mkVaShET8pqJoqAg6qVqAY3laVzw-_4nNiu4G2wmcp3f4IUwcq-F0K0uILaNuKm1FyMrfqzfDitUfpzi1HJjaqZ2TlUj2pPWUPQ-L9UewMGi1IMX7OFdlB9t2IIdLVM1bE6DbzLc5VDyiVj3rG88DhQlznBGaHHDtqoOSgENdFFm7gEASKg.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -58384,9 +58397,9 @@
 "dsns_telegram",
 "ihor_terekhov"
 ],
-"sources":4
+"sources":5
 },
-"followups":5
+"followups":6
 },
 {
 "id":"belgorod01/106549/belgorod",
