@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T12:55:19Z",
+"updated":"2026-12-17T13:00:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24912,6 +24912,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/241550",
 "text":"«Молнія» над Новослобідкою"
+},
+{
+"t":"2026-12-17T12:57:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207484",
+"text":"Пуски КАБ з-під Михайлівки !\n\nКурс Запоріжжя"
+},
+{
+"t":"2026-12-17T12:57:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179196",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-17T12:55:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105744",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя"
+},
+{
+"t":"2026-12-17T13:00:13+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56780",
+"text":"Програму підтримки виробників БпЛА продовжать на 2027 рік: фінансування не зміниться \n\n18 грудня під час сесії Полтавської міської ради депутати планують ухвали"
 }
 ]
 }
