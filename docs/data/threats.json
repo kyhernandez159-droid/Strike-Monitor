@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T16:15:23Z",
+"updated":"2026-12-17T16:20:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25825,6 +25825,20 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/207717",
 "text":"Реактивний через околиці Степне на Космос"
+},
+{
+"t":"2026-12-17T16:17:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207745",
+"text":"Група КАБ на Комишуваху \n\nТа ще група КАБ на Таврійське"
 }
 ]
 }

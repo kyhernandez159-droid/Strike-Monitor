@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":207738,
-"operatyvnohlep":241797,
+"eyes_everywhere_ua":207746,
+"operatyvnohlep":241807,
 "info_zp":179236,
 "suspilnezaporizhzhya":66317,
 "yuzhny_front_ZOV":29103,
@@ -19,7 +19,7 @@
 "Ukrenergo":5748,
 "truexanewsua":150704,
 "monitorwarr":44274,
-"mod_russia":69994,
+"mod_russia":69997,
 "opershtab23":17346,
 "gusev_36":8235,
 "exilenova_plus":36129,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-17T16:11:50Z",
+"last_t":"2026-12-17T16:16:27Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -186,6 +186,7 @@
 "operatyvnohlep/241778/zaporizhzhia",
 "operatyvnohlep/241782/zaporizhzhia",
 "operatyvnohlep/241788/zaporizhzhia",
+"operatyvnohlep/241801/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "suspilnezaporizhzhya/66294/zaporizhzhia",
@@ -376,10 +377,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T16:15:23Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-17T16:20:18Z",
+"errors":[],
 "firms_last":"2026-12-17T15:20:22Z",
 "archive_queue":[],
 "archived":{
@@ -732,7 +731,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1466892
+"suspilne.media":1466902
 },
 "frontline_last":"2026-12-17T15:20:22Z",
 "geoconfirmed_last":"2026-12-17T15:35:14Z",
