@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206824,
-"operatyvnohlep":241125,
+"eyes_everywhere_ua":206839,
+"operatyvnohlep":241136,
 "info_zp":179103,
-"suspilnezaporizhzhya":66293,
+"suspilnezaporizhzhya":66294,
 "yuzhny_front_ZOV":29085,
-"kpszsu":105685,
+"kpszsu":105686,
 "suspilnenews":81176,
 "astrapress":134125,
 "zoda_gov_ua":70079,
@@ -25,8 +25,8 @@
 "exilenova_plus":36116,
 "bazabazon":51765,
 "shot_shot":103235,
-"suspilne_kharkiv":108760,
-"kharkivlife":163355,
+"suspilne_kharkiv":108761,
+"kharkivlife":163356,
 "ihor_terekhov":5225,
 "suspilnednipro":75644,
 "dnepr_operativ":119978,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-17T04:24:31Z",
+"last_t":"2026-12-17T04:31:20Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -136,6 +136,7 @@
 "operatyvnohlep/241101/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
+"suspilnezaporizhzhya/66294/zaporizhzhia",
 "zoda_gov_ua/70075/zaporizhzhia"
 ],
 "alerted_at":"2026-12-16T05:20:25Z",
@@ -305,7 +306,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T04:30:22Z",
+"last_run":"2026-12-17T04:35:20Z",
 "errors":[],
 "firms_last":"2026-12-17T03:50:16Z",
 "archive_queue":[],

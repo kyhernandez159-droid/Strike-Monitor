@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T04:30:22Z",
+"updated":"2026-12-17T04:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22229,6 +22229,46 @@
 ],
 "url":"https://t.me/kpszsu/105685",
 "text":"🛵 Київщина: БпЛА на Макарів"
+},
+{
+"t":"2026-12-17T04:30:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206827",
+"text":"Виліз новий реактивний від Біленького курс Мар'ївка"
+},
+{
+"t":"2026-12-17T04:34:59+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105686",
+"text":"🏍 Харків: реактивний БпЛА з півдня"
+},
+{
+"t":"2026-12-17T04:34:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163356",
+"text":"БПЛА на Бабаї\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
