@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T18:40:24Z",
+"updated":"2026-12-17T18:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26393,6 +26393,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/242012",
 "text":"«Молнія» на Степне"
+},
+{
+"t":"2026-12-17T18:43:55+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105786",
+"text":"🛵 Одещина: ударний БпЛА курсом на Південне/Чорноморське"
+},
+{
+"t":"2026-12-17T18:44:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105787",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
