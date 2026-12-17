@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T20:10:16Z",
+"updated":"2026-12-17T20:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26733,6 +26733,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/242131",
 "text":"Далі на Кічкас \n\n«Молнія» над Кушугумом і бік Балабиного"
+},
+{
+"t":"2026-12-17T20:09:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208084",
+"text":"Невстановлений БпЛА Балабине"
+},
+{
+"t":"2026-12-17T20:14:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242142",
+"text":"БпЛА над Старим Містом акустично"
 }
 ]
 }
