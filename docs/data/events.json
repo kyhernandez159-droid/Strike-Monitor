@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T00:35:16Z",
+"updated":"2026-12-17T00:40:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57779,12 +57779,27 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"zoda_gov_ua",
+"id":70078,
+"t":"2026-12-17T00:39:31+00:00",
+"url":"https://t.me/zoda_gov_ua/70078",
+"text":"Кількість поранених у Космічному районі зросла до 15.\n\nСеред них — одна дитина, вісім жінок та шестеро чоловіків.\n\nТакож внаслідок ворожої атаки по Шевченківському району поранення отримали ще двоє людей — чоловік та жінка.\n\nЇм надають необхідну медичну допомогу.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3,
+"official":[
+"zoda_gov_ua"
+]
+},
+"followups":1
 }
 ]
 }
