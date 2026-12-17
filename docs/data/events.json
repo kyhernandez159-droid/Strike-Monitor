@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T18:00:33Z",
+"updated":"2026-12-17T18:05:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -63015,7 +63015,7 @@
 {
 "id":"operatyvnohlep/241964/zaporizhzhia",
 "first_t":"2026-12-17T17:58:58+00:00",
-"last_t":"2026-12-17T17:58:58+00:00",
+"last_t":"2026-12-17T18:02:41+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -63034,10 +63034,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66330,
+"t":"2026-12-17T18:02:41+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66330",
+"text":"«Вона була дуже добра, хороша і світла людина. Молода, чуйна. Мені дуже шкода, що такі люди так рано від нас йдуть...»\n\nУ Запоріжжі попрощалися з 39-річною метеорологинею Тетяною Риженковою, котра загинула внаслідок російського удару по муніципальному автобусу  11 грудня. Понад 17 років жінка пропрацювала в гідрометеорологічній службі. У Тетяни залишився 15-річний син Ярослав, якого вона виховувал",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/dOpvoNs__0E4N3oZmNcio2DhvbQ52E2CboB5rIIShxBm1Yamf-1w7RbO9hvXIRndHkQWp8LwUPnq2Ojx1O_lCLakxu246ZTmVKnt4qMH8-4NqUfP1Sw5ukgQYDwBcdgzFfmny4EuIBX9KrXuStVcJY0x-z1kStHW3uvzHYpdLFit-ft4KSrlEQP7jAu39M_mKw2uk9UgaGYVVwklGNt98SQ50xyXwcG3LhejnRVSx_T0uORUIeSh-YTv5-8td-Z3ozm_U2lnExF1m4cRxj7hjYlMBGOkWOtwFifUO2P6Hg9Vv04IZEEneLYf7s3gCHL-SZfayq6C1w0OQqMcAo9kIA.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
