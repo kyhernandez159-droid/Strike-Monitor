@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T23:50:22Z",
+"updated":"2026-12-17T23:55:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27747,6 +27747,46 @@
 ],
 "url":"https://t.me/kharkivlife/163457",
 "text":"Реактивний БпЛА курсом на Краснопавлівку\nРеактивний БпЛА курсом на Богодухів\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T23:53:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/242327",
+"text":"Реактивний на Новогупалівку з півночі"
+},
+{
+"t":"2026-12-17T23:52:32+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163458",
+"text":"Реактивний БпЛА курсом на Берестин\nРеактивний БпЛА курсом на Кегичівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T23:53:59+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163459",
+"text":"Реактивний БпЛА курсом на Златопіль\nРеактивний БпЛА курсом на Богодухів\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
