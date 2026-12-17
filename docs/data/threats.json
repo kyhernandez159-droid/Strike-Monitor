@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T05:10:18Z",
+"updated":"2026-12-17T05:15:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22379,6 +22379,20 @@
 ],
 "url":"https://t.me/kharkivlife/163363",
 "text":"БПЛА на Васищеве\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T05:14:53+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241186",
+"text":"Там з Донеччини ще 1 🏍 БпЛА на Токмак"
 }
 ]
 }
