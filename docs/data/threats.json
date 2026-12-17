@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T10:40:26Z",
+"updated":"2026-12-17T10:45:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24101,6 +24101,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/241407",
 "text":"Додатково БпЛА Локаційно біля Шевчіка"
+},
+{
+"t":"2026-12-17T10:42:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207283",
+"text":"Невідомий БпЛА над Шевчіком, маневрує"
+},
+{
+"t":"2026-12-17T10:42:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241414",
+"text":"Ще 1 🏍 БпЛА від Вільнянська на Шевчік"
 }
 ]
 }
