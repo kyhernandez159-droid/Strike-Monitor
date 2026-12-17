@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T13:05:15Z",
+"updated":"2026-12-17T13:10:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25008,6 +25008,32 @@
 ],
 "url":"https://t.me/info_zp/179200",
 "text":"❗️Запоріжжя, уважно через КАБ"
+},
+{
+"t":"2026-12-17T13:05:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207499",
+"text":"Пуски КАБ курсом на Розумівку"
+},
+{
+"t":"2026-12-17T13:06:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[],
+"url":"https://t.me/info_zp/179202",
+"text":"❗ Реактивний над містом\nКАБи в напрямку Запоріжжя"
 }
 ]
 }
