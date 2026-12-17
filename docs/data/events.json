@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T18:55:14Z",
+"updated":"2026-12-17T19:00:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -63227,7 +63227,7 @@
 {
 "id":"eyes_everywhere_ua/207976/zaporizhzhia",
 "first_t":"2026-12-17T18:51:08+00:00",
-"last_t":"2026-12-17T18:51:56+00:00",
+"last_t":"2026-12-17T18:56:36+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -63266,11 +63266,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66334,
+"t":"2026-12-17T18:56:36+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66334",
+"text":"«Ми пам'ятаємо Наталю спокійною, щирою, доброзичливою людиною. Талановитою артисткою, яка любила свою професію...»\n\nВнаслідок російського обстрілу Запоріжжя 16 грудня загинула артистка балету Наталя Коробочка. В неї залився чоловік та донька.\n\nСцені та професії артистка присвятила 20 років. У Запоріжжі працювала з 2020 року — спочатку в муніципальному театрі танцю, а з 2023-го виступала у Театрі Т",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/uGJ1DPsFOc7ACZYUMS-gWHI_haBrL7699EL-JsD8Agg_GOgnSeU6pUCwOjbEAKmx4KZ8jbTptB5mj_uB4y_pZU7Z5HcTmR-EzvMWLwwNVobG4mTcNkqkQZgDWoQQLz52yzw78hlfnqHaQmxLTSkA-kokJasSKFQtcwaWiMlsVc2mIkXHx3BYsbWPk0QwkN3ZUSef6Spli-V-DKAN6z3Yqvz7J1LZlc7O2rcQzWa5R0EJ3ko8-_q-ArZ7FumS85Lv6xdlJVuX1rF1mA_4G2uotCx4DtQoRIvjfpeUsHV-98F6y8llNF2hccO4hconekQwTD0SetdxVU7ZMCFcE5Hpfw.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
