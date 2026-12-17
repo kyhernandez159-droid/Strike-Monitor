@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T15:50:25Z",
+"updated":"2026-12-17T15:55:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25757,6 +25757,62 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207686",
 "text":"Група КАБ від ТОТ Успенівка на Новомиколаївку"
+},
+{
+"t":"2026-12-17T15:50:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207693",
+"text":"Пуски КАБ з-під Пришибу курсом на Запоріжжя !"
+},
+{
+"t":"2026-12-17T15:54:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207704",
+"text":"Вектор КАБ Мостозагін !"
+},
+{
+"t":"2026-12-17T15:50:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179230",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-17T15:52:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105771",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
