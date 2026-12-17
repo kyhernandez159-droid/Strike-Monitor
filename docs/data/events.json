@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T10:10:17Z",
+"updated":"2026-12-17T10:15:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -52690,7 +52690,7 @@
 "text":"Наразі найскладніша ситуація - у житловій багатоповерхівці, де внаслідок удару реактивного «шахеда» сталося часткове обвалення верхніх поверхів.\n\nНа всіх місцях влучань працюють рятувальники та екстрені служби. Усі зусилля зараз спрямовані на найважливіше - врятувати якомога більше людських життів.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/cYp1nemaOLSacGwZNg1wGCMpRgZNLJN7g8FVh3zIDxP-4hfRGP9gvaytMnlC2_Qc4YRgfnqBS26jRSDmPtmUa2Oz9qPB7EqitLOJVeKAqZK1pmcs-Hs5b9HMVDhS-WZynIWk7ocwOrhxS05a_FGgGN38gHtEsmfNPF43grG0nXgEbEpsDrj4ARg88yfJdVUMRRpSexME4k8waTuSreDx0wk9xAYdS_adTxrohIfWuOxdGbPQ-9k03t9HIoISJt0EzhmU-IdKI3qC_cetan-06GmqVT9K1j2JLwOT_xk-2dD9rw_BEA-EZZ_A5XFb6_eMl0aM1cWoTiwvJKPJlKuf-A.jpg"
+"thumb":"https://cdn4.telesco.pe/file/S-H6-UQ-rTpN9yAyXQ3Gk0CnZw-_X5EjPk3tjAFhdPqAx16qbfdRAw2Sn8K3zfEeP8acb9DsX7sF2C4orlKOhkfmOBnhlawa0VCiQLgmIh57rnDYBA4pEE0mEQh7-AqBZVZ18PWQwB6JmLnxFufXT1eEb8szzdrnL0LYSbHmK1FkhJBsbmk0vmOyFVkluCigkV50YfPu3sZJ9CMcBv76ToOae6RLC3KwZrcQRRryZZxiC2vyo4-fKWyLvdcn83fbrsWInlvoR1hNZ5zX4jJWgIqvcF_YZkBaZQjan10U5a00yt0X9cjqZ19P0mbf1UOkPUwW3k3vqH94vOOm4SREfQ.jpg"
 },
 {
 "ch":"astrapress",
@@ -59733,7 +59733,7 @@
 {
 "id":"eyes_everywhere_ua/207229/zaporizhzhia",
 "first_t":"2026-12-17T10:06:39+00:00",
-"last_t":"2026-12-17T10:07:58+00:00",
+"last_t":"2026-12-17T10:10:27+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -59772,6 +59772,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66299,
+"t":"2026-12-17T10:10:27+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66299",
+"text":"26-річний чоловік дістав поранень внаслідок удару РФ по відкритій ділянці місцевості в Хортицькому районі Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Khortytskyi",
@@ -59779,7 +59789,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
