@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T19:45:18Z",
+"updated":"2026-12-17T19:50:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26653,6 +26653,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/208036",
 "text":"Новий реактивний від Енергодару на русло"
+},
+{
+"t":"2026-12-17T19:44:55+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208046",
+"text":"Новий реактивний з Дніпропетровщини курс до Новофедорівки"
+},
+{
+"t":"2026-12-17T19:49:44+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242107",
+"text":"Бензинові «Шахеди» полетіли атакувати Херсон"
 }
 ]
 }
