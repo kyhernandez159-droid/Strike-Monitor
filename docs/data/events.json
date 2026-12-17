@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T12:50:17Z",
+"updated":"2026-12-17T12:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -61031,12 +61031,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5422,
+"t":"2026-12-17T12:50:00+00:00",
+"url":"https://t.me/ProZaporizhzhia/5422",
+"text":"Наслідки атаки росіян на правобережжі\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/IXtNlCgPw-OItyKFdnnP_35YcY5FXxSkSwDoM7yO-sxfyw0DAZJ0Ti738tocvqZK8QTCKGSN6E43sxV1LkoKUTNCvuvPwYjM4krz3JrF7BdbXJ5kmEWR-koHGWHkpY440TcyPUyiJYWf0ZbhZN3-BZvxJBoa9KdTn_w9pXA19M4Ms6wnzQ1AOmjHKOeWuWKkJuhT9FTVklwtpAvMiOtcrJW5HQyDXqRilwyDRsIEazYO-ZQSut7bFi2MaV6MYIoI979MjFSiLaUU7hkQdbTk7MC5tjyIiXuaI9YFjpAsl39PqYp6PHm1_aBxwJSxgsdPnGimS_cGmmeInFplQ_m7BQ.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 }
 ]
 }
