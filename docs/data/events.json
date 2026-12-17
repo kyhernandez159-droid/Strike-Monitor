@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:40:38Z",
+"updated":"2026-12-17T06:45:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58638,6 +58638,37 @@
 "url":"https://t.me/info_zp/179121",
 "text":"❗ Вибух",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/77972/cherkasy",
+"first_t":"2026-12-17T06:42:51+00:00",
+"last_t":"2026-12-17T06:42:51+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[
+"military"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":77972,
+"t":"2026-12-17T06:42:51+00:00",
+"url":"https://t.me/suspilnecherkasy/77972",
+"text":"Вночі Росія атакувала Україну 152 безпілотниками. ППО знешкодила 105 дронів. Але є влучання на 19 локаціях, а падіння уламків — на восьми, повідомляють Повітряні сили ЗСУ.",
+"role":"regional",
 "media":null,
 "thumb":null
 }
