@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":206781,
-"operatyvnohlep":241099,
+"eyes_everywhere_ua":206789,
+"operatyvnohlep":241102,
 "info_zp":179103,
 "suspilnezaporizhzhya":66293,
 "yuzhny_front_ZOV":29085,
-"kpszsu":105674,
-"suspilnenews":81174,
+"kpszsu":105675,
+"suspilnenews":81175,
 "astrapress":134122,
 "zoda_gov_ua":70079,
 "synegubov":28729,
@@ -14,7 +14,7 @@
 "odeskaODA":23237,
 "VA_Kyiv":23473,
 "chernigivskaODA":33392,
-"khersonskaODA":73609,
+"khersonskaODA":73614,
 "dsns_telegram":83367,
 "Ukrenergo":5747,
 "truexanewsua":150669,
@@ -26,7 +26,7 @@
 "bazabazon":51765,
 "shot_shot":103235,
 "suspilne_kharkiv":108760,
-"kharkivlife":163349,
+"kharkivlife":163350,
 "ihor_terekhov":5225,
 "suspilnednipro":75644,
 "dnepr_operativ":119977,
@@ -39,19 +39,19 @@
 "suspilnepoltava":56766,
 "poltavskaODA":79195,
 "suspilnecherkasy":77967,
-"suspilnekherson":85749,
+"suspilnekherson":85750,
 "suspilnelviv":30765,
 "belgorod01":106545,
 "kurskadm":114249,
 "ivan_fedorov_zp":49487,
 "prozaporizhzhia":5380,
-"AMK_Mapping":42076,
+"AMK_Mapping":42082,
 "GeneralStaffZSU":43217
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-17T02:13:50Z",
+"last_t":"2026-12-17T03:18:31Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -131,6 +131,7 @@
 "operatyvnohlep/240725/zaporizhzhia",
 "operatyvnohlep/240839/zaporizhzhia",
 "operatyvnohlep/240861/zaporizhzhia",
+"operatyvnohlep/241101/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "zoda_gov_ua/70075/zaporizhzhia"
@@ -302,7 +303,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T03:15:40Z",
+"last_run":"2026-12-17T03:20:17Z",
 "errors":[],
 "firms_last":"2026-12-17T02:45:23Z",
 "archive_queue":[],
@@ -650,7 +651,7 @@
 "suspilne.media":1466503
 },
 "frontline_last":"2026-12-17T03:15:40Z",
-"geoconfirmed_last":"2026-12-17T01:20:17Z",
+"geoconfirmed_last":"2026-12-17T03:20:17Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-16T20:00:00-05:00",
 "digest_last_sent":"2026-12-17T01:00:29Z",
