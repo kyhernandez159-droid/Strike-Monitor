@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T10:26:37Z",
+"updated":"2026-12-17T10:30:44Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -23977,6 +23977,74 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108781",
 "text":"Реактивний БпЛА на Харків зі сходу — Повітряні сили"
+},
+{
+"t":"2026-12-17T10:28:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/207242",
+"text":"1 Спасівка.\n1 Тернувате.\n1 Велика Новосілка.\n\nРеактивні."
+},
+{
+"t":"2026-12-17T10:26:46+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241387",
+"text":"🏍 БпЛА на Підгірне летить станом на зараз\nЩе 2 🏍 БпЛА з Донеччини в нашу область залітають"
+},
+{
+"t":"2026-12-17T10:29:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241391",
+"text":"Додатково 🏍 БпЛА на Запоріжжя від Комишувахи летить"
+},
+{
+"t":"2026-12-17T10:28:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105719",
+"text":"🏍 Реактивні БпЛА на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-17T10:28:02+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8231",
+"text":"Отбой ракетной опасности в регионе!"
 }
 ]
 }
