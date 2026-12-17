@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T14:05:15Z",
+"updated":"2026-12-17T14:10:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -61441,7 +61441,7 @@
 {
 "id":"suspilne_kharkiv/108796/region:Kharkiv",
 "first_t":"2026-12-17T13:25:32+00:00",
-"last_t":"2026-12-17T13:25:32+00:00",
+"last_t":"2026-12-17T14:07:41+00:00",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -61462,10 +61462,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"kharkivlife",
+"id":163418,
+"t":"2026-12-17T14:07:41+00:00",
+"url":"https://t.me/kharkivlife/163418",
+"text":"⚡️Учора росіяни атакували газовидобувний об’єкт Нафтогазу на Харківщині, — прес-служба\n\nВнаслідок удару сталась пожежа, яку гасили всю ніч. Обійшлось без постраждалих. Роботу об’єкта призупинено, фахівці оцінюють масштаби руйнувань.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/SP8z5uhhAAIz7KYQM_DKuB5Qcyx3hNtgF2wcbufdqtFWUjwIerQxsjrvKtVteJUqrK8gXJBjUJwNhq_3FEM9igZGXl_U5uP1FvudSYKfb1f9u_FqQrpvfzK3GSYew86I3wG_DXyC_iXQELL61ngfhjCKyUmttHW2btbi-YyDf-62L2KM_pOK9anA0hmx6qdlrRGThE1KXUYeE0SjCpuTgt3M7dHmM_HdWvROOe05_1cxbgzRcosPH1c_pvte2VErqhdqjBUeLDFgk8OsQ1oLJ1RS2mrsMEInx7inpXL6gRSHiGkteArJ_wmoaEtA14mfd1nmeJcM0gyObjLLjHtSIA.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"astrapress/134173/kyiv",
