@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T03:30:58Z",
+"updated":"2026-12-17T03:35:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -21915,6 +21915,32 @@
 ],
 "url":"https://t.me/kharkivlife/163350",
 "text":"БПЛА на Нове/Питомник\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T03:30:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/206791",
+"text":"Наразі без фіксації цілей, але до відбою балістики уважно \nА ми слідкуємо 🫡"
+},
+{
+"t":"2026-12-17T03:33:38+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206792",
+"text":"Реактивний з Дніпропетровщини на Солоне"
 }
 ]
 }
