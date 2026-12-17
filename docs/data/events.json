@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T11:20:16Z",
+"updated":"2026-12-17T11:25:15Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -60361,7 +60361,7 @@
 {
 "id":"eyes_everywhere_ua/207320/zaporizhzhia",
 "first_t":"2026-12-17T11:17:04+00:00",
-"last_t":"2026-12-17T11:17:30+00:00",
+"last_t":"2026-12-17T11:20:20+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -60402,6 +60402,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Fyji3vRjJ6zsFtujs1wL4uPlvz9D6ELOQnnEwGTUohU5AGgAr58zellbjnXiIlxteTY7AzqCnCJGiK_VKodzBSBmfaS5QeaQhiqbwciwp8mEH4Pim-BbhbQpuHpMAr3RcfCETMW1WwQEh04U8erMZEd6nuDjm0A-kv-nd-3t5TXPjppLF6FtiTOJxAreWC0JJdVukoIRwr-eYOQsBVDt1uhameoADRmhh4Exa8eO7I8e2q-24ekNTouiChXOs_G5UBBGyn4KaDNJ0pVa8e6kGJC4qQEOf-CmaXaGTSfoaQ-sJ2vbm46_epewmdOLo2x2lVTfuPTQ3NiFb4aV8B9pfA.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66301,
+"t":"2026-12-17T11:20:20+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66301",
+"text":"Одна людина дістала поранень внаслідок атаки РФ по житловому сектору Вознесенівського району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/LELmNp-9t8yfCy5BOMy_GLmblzS_vSL0FJk8h3Y5RgGPGLFwEeUwYVzdoKkCoVba7eeoCUhzpCrQoodYXDpVJv8yPbnM-QD5y8R-uMC51nDydj6NpPeRCwSreMix4US25YdADC7WBKiq_swCGxJSjA1_1PdDQ75szJ8qv21qXzZ4iMhqy9byOP4-wfoMnJE5dtu2YI4-r-QWsTwgQwGPo0VM1AJ9MAPB19qQL9rq4BCVa6uWY-c-opO_DNFjtFM136oMllbe-ORSBSytSBJF7m5aKI2CdfFxVsj94Vaxl8uVbRruy2tiy_b_-5DLgRt1kE8Rti2q9LlkEuubyIMU_w.jpg"
 }
 ],
 "district":"Voznesenivskyi",
@@ -60409,7 +60419,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
