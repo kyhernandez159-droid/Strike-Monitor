@@ -21,12 +21,12 @@
 "monitorwarr":44271,
 "mod_russia":69963,
 "opershtab23":17346,
-"gusev_36":8228,
+"gusev_36":8229,
 "exilenova_plus":36116,
 "bazabazon":51765,
 "shot_shot":103235,
 "suspilne_kharkiv":108760,
-"kharkivlife":163352,
+"kharkivlife":163353,
 "ihor_terekhov":5225,
 "suspilnednipro":75644,
 "dnepr_operativ":119978,
@@ -304,8 +304,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T04:10:25Z",
-"errors":[],
+"last_run":"2026-12-17T04:15:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-17T03:50:16Z",
 "archive_queue":[],
 "archived":{
