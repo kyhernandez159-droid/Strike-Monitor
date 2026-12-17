@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T16:25:19Z",
+"updated":"2026-12-17T16:30:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25909,6 +25909,34 @@
 ],
 "url":"https://t.me/info_zp/179238",
 "text":"❗ Загроза КАБ знову"
+},
+{
+"t":"2026-12-17T16:26:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207763",
+"text":"Оченята, 4.5.0, крім КАБ та Реактив."
+},
+{
+"t":"2026-12-17T16:28:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207770",
+"text":"Піски уважно по КАБ"
 }
 ]
 }
