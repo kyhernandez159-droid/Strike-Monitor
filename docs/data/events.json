@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T08:15:23Z",
+"updated":"2026-12-17T08:20:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -59124,6 +59124,37 @@
 "khersonskaODA"
 ]
 }
+},
+{
+"id":"suspilnesumy/49934/region:Sumy",
+"first_t":"2026-12-17T08:16:39+00:00",
+"last_t":"2026-12-17T08:16:39+00:00",
+"place_key":"region:Sumy",
+"city":null,
+"region":"Sumy",
+"country":"UA",
+"lat":50.9,
+"lon":34.0,
+"targets":[
+"residential"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49934,
+"t":"2026-12-17T08:16:39+00:00",
+"url":"https://t.me/suspilnesumy/49934",
+"text":"Дві керовані авіабомби росіяни скинули на Великочернеччинський старостат Сумської громади сьогодні вранці. Під ударом опинився приватний житловий сектор, повідомили в МВА.\n\nУнаслідок влучань пошкоджені вісім домогосподарств. Попередньо, люди не постраждали. Наслідки обстрілу встановлюють.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
