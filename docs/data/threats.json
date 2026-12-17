@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T02:30:27Z",
+"updated":"2026-12-17T02:35:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -21625,6 +21625,48 @@
 ],
 "url":"https://t.me/kpszsu/105664",
 "text":"🏍 Чернігівщина: реактивний БпЛА курсом на Сновськ/Березну"
+},
+{
+"t":"2026-12-17T02:30:45+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105665",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Куликівку/Олишівку"
+},
+{
+"t":"2026-12-17T02:32:09+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105666",
+"text":"🏍 Реактивний БпЛА на Житомирщині, курс  н.п.Баранівка"
+},
+{
+"t":"2026-12-17T02:29:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163344",
+"text":"БПЛА на Аеропорт\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
