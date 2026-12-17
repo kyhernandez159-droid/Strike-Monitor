@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T02:15:17Z",
+"updated":"2026-12-17T02:20:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -21485,6 +21485,76 @@
 ],
 "url":"https://t.me/kharkivlife/163338",
 "text":"БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T02:15:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/206727",
+"text":"Відбій балістики"
+},
+{
+"t":"2026-12-17T02:16:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/206728",
+"text":"Піски уважно по Молнії"
+},
+{
+"t":"2026-12-17T02:16:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241064",
+"text":"Піски – уважно по FPV/«Молніії»"
+},
+{
+"t":"2026-12-17T02:15:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105661",
+"text":"🏍 Харків: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-17T02:19:57+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8227",
+"text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
 }
 ]
 }
