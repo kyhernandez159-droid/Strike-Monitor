@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T07:50:15Z",
+"updated":"2026-12-17T07:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58365,6 +58365,17 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108768,
+"t":"2026-12-17T07:52:34+00:00",
+"url":"https://t.me/suspilne_kharkiv/108768",
+"text":"57-річний чоловік, якого врятували з-під завалів у Київському районі Харкова, де він провів понад 21 годину після російського влучання, шпиталізований у тяжкому стані, розказав Суспільному директор облцентру екстреної меддопомоги Віктор Забашта.\n\nЩо відомо про поранення чоловіка — читайте\n\nЗагалом внаслідок цього влучання загинуло троє людей — чоловіки 35, 40 і 60 років. Поранень зазнали восьмеро ",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/h23j_VTaNehLJJAnEFiJ6O_QIUt5Hck9ur9u9o2UQRJy_iZmLzGcSuKANQYkvaOG_UANF4potJ2mOeR2xx9_FwLFZ0OIWgr_F9wclZx2q3Pvr1b4BO0MYVXOryrrsgZMQjAheKRXDYgIosV4joN-FAjXwGzrsOldQFYRDQIFZxB1X7A-ASATpjevluvISezqRjOzNciNoQWoZk9eyrM6G6TPerdL_iGa78O2ZVOtKQjvdHTAfJHk0hPABFw-VLDl2nFLqM1Y42wmidHVjeHV_6tyZAADXtd5hAUwaVBCDBSaUKqaG7Xw5s_uI90P1uIzd9MiBwsygEbgUQt9f4lt_A.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -58375,7 +58386,7 @@
 ],
 "sources":4
 },
-"followups":4
+"followups":5
 },
 {
 "id":"belgorod01/106549/belgorod",
