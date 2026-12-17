@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T23:35:13Z",
+"updated":"2026-12-17T23:40:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27691,6 +27691,34 @@
 "weapons":[],
 "url":"https://t.me/kpszsu/105813",
 "text":"🏍 Вінниччина: Реактивний БпПЛА курсом на Теплик."
+},
+{
+"t":"2026-12-17T23:37:09+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105814",
+"text":"🏍 Реактивний БпЛА у напрямку Дніпра зі сходу"
+},
+{
+"t":"2026-12-17T23:37:56+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163456",
+"text":"Реактивний БпЛА курсом на Краснопавлівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
