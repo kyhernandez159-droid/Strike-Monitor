@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T08:25:14Z",
+"updated":"2026-12-17T08:30:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -59186,7 +59186,7 @@
 {
 "id":"eyes_everywhere_ua/207160/zaporizhzhia",
 "first_t":"2026-12-17T08:23:50+00:00",
-"last_t":"2026-12-17T08:24:29+00:00",
+"last_t":"2026-12-17T08:25:47+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -59215,6 +59215,36 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":241334,
+"t":"2026-12-17T08:25:47+00:00",
+"url":"https://t.me/operatyvnohlep/241334",
+"text":"80-річну жінку поранено внаслідок ворожої атаки у Шевченківському районі Запоріжжя – ЗОВА\n\nПостраждала отримала вибухові травми середньої тяжкості\n\n@prozaporizhzhia",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"info_zp",
+"id":179146,
+"t":"2026-12-17T08:24:51+00:00",
+"url":"https://t.me/info_zp/179146",
+"text":"❗️80-річну жінку поранено внаслідок ворожої атаки у Шевченківському районі Запоріжжя. \n\nПостраждала отримала вибухові травми середньої тяжкості, — ЗОВА",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5383,
+"t":"2026-12-17T08:25:44+00:00",
+"url":"https://t.me/ProZaporizhzhia/5383",
+"text":"80-річну жінку поранено внаслідок ворожої атаки у Шевченківському районі Запоріжжя – ЗОВА\n\nПостраждала отримала вибухові травми середньої тяжкості\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Shevchenkivskyi",
@@ -59222,7 +59252,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":5
 }
 }
 ]
