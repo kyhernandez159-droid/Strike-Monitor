@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T19:10:23Z",
+"updated":"2026-12-17T19:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26505,6 +26505,62 @@
 ],
 "url":"https://t.me/kpszsu/105790",
 "text":"🏍 Реактивні БпЛА курсом на Дніпро зі сходу."
+},
+{
+"t":"2026-12-17T19:12:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242065",
+"text":"FPV над Мар'ївкою"
+},
+{
+"t":"2026-12-17T19:14:03+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105792",
+"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Кременчук."
+},
+{
+"t":"2026-12-17T19:11:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/76550",
+"text":"Затока Сергіївка реактивний шахед\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-17T19:14:52+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56786",
+"text":"Реактивний БпЛА курсом на Кременчук. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
