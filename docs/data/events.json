@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T11:55:15Z",
+"updated":"2026-12-17T12:00:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -59386,7 +59386,7 @@
 {
 "id":"suspilne_kharkiv/108776/region:Kharkiv",
 "first_t":"2026-12-17T08:47:47+00:00",
-"last_t":"2026-12-17T09:00:36+00:00",
+"last_t":"2026-12-17T11:59:44Z",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -59417,6 +59417,16 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/LZ6zp727_CGoqGx1E4JHvyoou2vcA6rRLZGtgHnm4QLyNP4_iKGy9TWwyGfu92VvCEosNS-9s2DZzgRNwCLmZvsiyA9kprvzTK7pATlZq7vyhw9O6Dqxcnvc4x1Xpc0L59ASb_47AVRIsebo-cNYK25ujNxDW7Ts6Jn4-tVr2E3ufTkOXo5J4wGew1ZhJreoFsdYFfePPTo_AZlsGftQwy_5YhqCsK6MkrQfcBdGpuGFtwg-T4n9RW6SfHTPbuaRuLN-CbE2m3X8CHmYVEgMasbihVeQlqAzg2_OgqKfFFZLnss8ldGLKdUGtrr90OeklkHF9ok2wrgWw1cZimBYMQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1466733,
+"t":"2026-12-17T11:59:44Z",
+"url":"https://suspilne.media/kharkiv/1466733-u-ploskomu-na-harkivsini-zaginuv-litnij-colovik-se-odin-zaznav-poranen-rosia-vdarila-po-avtivci/",
+"text":"У Плоскому на Харківщині загинув літній чоловік, ще один — зазнав поранень: Росія вдарила по автівці. У селі Плоскому 17 грудня внаслідок атаки БпЛА на авто загинула людина, є поранений. Про це повідомили в облпрокуратурі. За даними слідства, удар стався близько 12:00. Безпілотник влучив у цивільне авто. Загинув 86-річний чоловік.",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -59424,7 +59434,7 @@
 "official":[
 "synegubov"
 ],
-"sources":2
+"sources":3
 }
 },
 {
@@ -59697,7 +59707,8 @@
 "text":"⚠️ У Харкові триває ліквідація наслідків ворожих обстрілів.\n\nОдразу після обстрілів поруч із підрозділами ДСНС, правоохоронцями та медиками на місцях влучань розгорнули безперервну роботу комунальні служби та гуманітарні організації. \n\n☑️ Фахівці надають мешканцям будівельні матеріали для закриття вибитих вікон і проведення першочергових ремонтних робіт. \n\n☑️ Забезпечують гуманітарну допомогу, юри",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/rrmYdtdRP4eNKEZtTyeyeF_WDmrJEBo2lkLtl9Di4ppZQIj4LhO3yglB6k14n6zkj49xry0oUxFeP3niJP2kS7g6kvHKC0-a42Gjqw81Q_FvxhilspUhFJXijWud1smOkIQzyFaFLWRhIyCcQKA9uLqBZC93-YFvrZsNgpePKxFlHrbHNTVDeKQGax6fV-3bYscMMXOQnI-2yvTtNBhe4UKj04Q-bgTlk6KjiAUwAv5acXBhU_0iB2rnxVEZX0Vj1VUQCruyMgs3u7osPhTOcl7ywBUtvW-oHSO-zvaZ_FQJzOReuXK8Ys_ps-bs3qNr2-mlnY_BrTwT78mbTmIdCQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/rrmYdtdRP4eNKEZtTyeyeF_WDmrJEBo2lkLtl9Di4ppZQIj4LhO3yglB6k14n6zkj49xry0oUxFeP3niJP2kS7g6kvHKC0-a42Gjqw81Q_FvxhilspUhFJXijWud1smOkIQzyFaFLWRhIyCcQKA9uLqBZC93-YFvrZsNgpePKxFlHrbHNTVDeKQGax6fV-3bYscMMXOQnI-2yvTtNBhe4UKj04Q-bgTlk6KjiAUwAv5acXBhU_0iB2rnxVEZX0Vj1VUQCruyMgs3u7osPhTOcl7ywBUtvW-oHSO-zvaZ_FQJzOReuXK8Ys_ps-bs3qNr2-mlnY_BrTwT78mbTmIdCQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/synegubov/28743"
 },
 {
 "ch":"astrapress",
@@ -59708,7 +59719,8 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/sqOVxupCvHCsqBPktxielZYDkesERPAdrJdU-a_RfS9vj85vzJAOWLCBbKcqbQuqtvFF7rlVRYsqc5uTDWBhkfoktsSCLRQtYkx-q1QGQTcIvap3wXXgYG_v0SXBFMPCPHHEXxNotYzENzuMK-keJ2nBp0epJtcITmHZu5GS8p4RJ5Bue4nGl6DtPAiDCgEatnI1kBo3-fAz1YhgTFNvSqy3vArEWaxRqU_ktna1NqhG8kwVU1_AL35rar1H6Y1JUcHp1FsOEyRp3vC4ud5X1dW7Kai9bmvePixKO75GZHKriN8E9R_N9Ny-rTQ3Kejsp0uYv2xABOgSFL7oNDv_Xg.jpg",
-"followup":true
+"followup":true,
+"archive":"https://web.archive.org/web/20261217103104/https://t.me/astrapress/134152"
 },
 {
 "ch":"suspilne_kharkiv",
@@ -59719,7 +59731,8 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Mh3_zySPcR4sNd9LTY_j31ODxzIKfWKh2qWQo93pNHpThM9vKFLCr47oAOu10zsfJD2RkylbIhUnbyUPG4Lgpcz3I65cwpc7cGkMr-Rb7ShnH3SIeK5sV7NJEq9qyGWtY6mPdqdp1FtOxzdcDyC8opzhWBtm7cwb4GWH7EtLur-LuDR6y1lmNZKkNVbLALHGYUGExOhl_wa-8TAbXbKSBsuRG8AQMlWbZgp4NqIDFgd4n-hAkRpEvXVyomyNrkdWy2K8tCcsCOFwf904tCTbKTpmnaO8kbm8Rrne93xiB12CdOxILSG2_sNLixvHeZa8uvkbJjWCka9E8JgKfFzSpg",
-"followup":true
+"followup":true,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108780"
 },
 {
 "ch":"suspilne.media",
@@ -59729,7 +59742,8 @@
 "text":"На ринку «Барабашово» у Харкові знищені 20 торговельних павільйонів. Ще близько 20 точок продажу зазнали пошкоджень через удар РФ по Барабашово в Харкові 16 грудня 2026 року, розповіла речниця Олена Клименко, читайте",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/kharkiv/1466678-na-rinku-barabasovo-u-harkovi-zniseni-20-torgovelnih-paviljoniv/"
 },
 {
 "ch":"suspilne_kharkiv",
@@ -59740,7 +59754,8 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/tSokSlXZrX-0usDy8JmRDzNIV-JwHX1fF_fik811_HM0xfJRUU4w-SoPmzlq8Y_SGjyIPoOsVxHCYUdOX1jVCWkZYrBdMnP8H_G_7i2Fpe6r-4CTGWr6-Sq0f4M1q_Kyya_lrENOdyEu_yAM8pEJrAOs6MGe_8DnnRDcujxiGXmZfS8h2tvK6PiNOgxNpN3NjV68mqTnHJZ1Xix0TemHlUDVjMx-P6j8wVh8SlWF8VCepmMkSpRhqMmAkuLJkBevVSY7e8tk70B1Wc_EqvdP7HVmudlwMZ0rTORPqtc2bARNp7J-q95ySXsos3fI63Hj907r1qrFub6ubog0-AEmzg.jpg",
-"followup":true
+"followup":true,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108784"
 }
 ],
 "district":null,
@@ -60657,6 +60672,48 @@
 "district":null,
 "confirm":{
 "sources":3
+}
+},
+{
+"id":"suspilne_kharkiv/108787/kharkiv",
+"first_t":"2026-12-17T11:57:53+00:00",
+"last_t":"2026-12-17T11:59:50+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108787,
+"t":"2026-12-17T11:59:50+00:00",
+"url":"https://t.me/suspilne_kharkiv/108787",
+"text":"Загинув 86-річний чоловік, ще один 66-річний чоловік зазнав вибухового поранення внаслідок удару російського дрона по цивільній автівці у селі Плоскому Куп’янського району, повідомили в Харківській облпрокуратурі",
+"role":"regional",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108787"
+},
+{
+"ch":"kharkivlife",
+"id":163407,
+"t":"2026-12-17T11:57:53+00:00",
+"url":"https://t.me/kharkivlife/163407",
+"text":"🤯 Відео сьогоднішнього удару по Жукам\n\n🤫 побачили якусь подію – скоріш надсилайте нам в бот, опублікуємо @kharkiv_lifebot\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/M-Kz7ZXl6udML2ADVgYD2_ZkC0Vif6eDzm4Gxq0k_NIn3bSKS3iOpjabkBxfLNdrqpyEO1t0z7x1NgAWYmHnuKKfucF9eS-4tkUxgir93SJk-jZiptCXw3dTCPy67kJpfOHrYt-mc5r49-qz8r-4WV-UiNUsqP5MO8lxB8BJvKIr8iOk5GCokdRFI6x59WN_T6VtCCX9nEq95LnJ9fbnUdOeETMkviowJjYOmynlvURa5k8qdZuHjIu_sVcRzYurmW2GzcJqlJll1yUiLt68AkLzbtq_yOGqDBP81SjNsZ1oSmOmyCwqUP58Zns255McxRnpq6cekVKYsO-sm1d-_A"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
 }
 }
 ]
