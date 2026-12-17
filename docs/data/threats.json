@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T11:40:17Z",
+"updated":"2026-12-17T11:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24386,6 +24386,34 @@
 ],
 "url":"https://t.me/kpszsu/105728",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Іванків з півночі"
+},
+{
+"t":"2026-12-17T11:43:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207369",
+"text":"Пуски КАБ курсом на Тернувате"
+},
+{
+"t":"2026-12-17T11:43:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105729",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півдня"
 }
 ]
 }
