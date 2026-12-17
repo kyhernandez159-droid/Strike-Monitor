@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T11:45:22Z",
+"updated":"2026-12-17T11:50:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24414,6 +24414,34 @@
 ],
 "url":"https://t.me/kpszsu/105729",
 "text":"🏍 Реактивний БпЛА на Запоріжжя з півдня"
+},
+{
+"t":"2026-12-17T11:49:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207380",
+"text":"Пуски КАБ курсом на Оріхів"
+},
+{
+"t":"2026-12-17T11:48:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/241470",
+"text":"1 КАБ на Листівку\n2 КАБа на Новотроїцьке/Новоіванівку"
 }
 ]
 }
