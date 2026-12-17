@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":207621,
-"operatyvnohlep":241684,
+"eyes_everywhere_ua":207629,
+"operatyvnohlep":241694,
 "info_zp":179223,
 "suspilnezaporizhzhya":66315,
 "yuzhny_front_ZOV":29103,
@@ -14,7 +14,7 @@
 "odeskaODA":23241,
 "VA_Kyiv":23481,
 "chernigivskaODA":33396,
-"khersonskaODA":73696,
+"khersonskaODA":73697,
 "dsns_telegram":83415,
 "Ukrenergo":5748,
 "truexanewsua":150701,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":77990,
 "suspilnekherson":85773,
 "suspilnelviv":30785,
-"belgorod01":106571,
+"belgorod01":106574,
 "kurskadm":114297,
 "ivan_fedorov_zp":49488,
 "prozaporizhzhia":5430,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-17T15:06:18Z",
+"last_t":"2026-12-17T15:12:57Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -129,6 +129,7 @@
 "eyes_everywhere_ua/207535/zaporizhzhia",
 "eyes_everywhere_ua/207538/zaporizhzhia",
 "eyes_everywhere_ua/207616/zaporizhzhia",
+"eyes_everywhere_ua/207625/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -171,6 +172,8 @@
 "operatyvnohlep/241583/zaporizhzhia",
 "operatyvnohlep/241600/zaporizhzhia",
 "operatyvnohlep/241602/zaporizhzhia",
+"operatyvnohlep/241688/zaporizhzhia",
+"operatyvnohlep/241690/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "suspilnezaporizhzhya/66294/zaporizhzhia",
@@ -361,7 +364,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T15:10:35Z",
+"last_run":"2026-12-17T15:15:25Z",
 "errors":[],
 "firms_last":"2026-12-17T14:15:39Z",
 "archive_queue":[],

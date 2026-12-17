@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T15:10:35Z",
+"updated":"2026-12-17T15:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25603,6 +25603,20 @@
 ],
 "url":"https://t.me/kpszsu/105767",
 "text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-17T15:14:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207629",
+"text":"Дубовка Молнія"
 }
 ]
 }
