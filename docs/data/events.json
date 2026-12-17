@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T14:40:17Z",
+"updated":"2026-12-17T14:45:43Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -61611,6 +61611,39 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"dsns_telegram/83415/kyiv",
+"first_t":"2026-12-17T14:44:13+00:00",
+"last_t":"2026-12-17T14:44:13+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":83415,
+"t":"2026-12-17T14:44:13+00:00",
+"url":"https://t.me/dsns_telegram/83415",
+"text":"💥Вибух. Розбите скло. Пил.\n17 червня 2025 року російська атака на Київ за лічені секунди змінила життя Оксани та її родини. Вони вижили, але опинилися заблокованими у власній квартирі.\n\nПро що думають люди в цей момент? Про що говорять очікуванні допомоги? І як знайти в собі сили не втрачати надію, коли довкола все руйнується?\n\nІсторія однієї родини. Випробування страхом, очікуванням і невідомістю",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/d0ZGWaIZISM4m8LqIBYivHP8bKT0D41J8jXYxORX4zY9xllExc6A-t0SZ6Z8zR_j-SwTrPQ3RVTQHkMC1qAmB-qx1lnKi1UxIYa4mdJv57rTu9lIKMfrfg_vV1U-sHJ-5d-dADMUMDPpncu45HHW3c3Sh5h99uzCloiGtVFJyxQimeRmpi5tK6OjqHMEY1zzmK3BHdMnsP04NW-o3vA5JVj-ZhO8E3VWhZPfa4AZxNzIwCQZ22JEle9kA0SRvoC75scKyob05Ss8l_02e_TTXyPoWNR_XyE7rCsPiX2T2dRaacGQSfMW168i7Wg79yWlI8pZ11Ui7AXfdrzcGH7Q1w"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
+}
 }
 ]
 }
