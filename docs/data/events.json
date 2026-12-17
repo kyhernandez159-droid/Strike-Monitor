@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T10:50:20Z",
+"updated":"2026-12-17T10:55:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -60184,6 +60184,37 @@
 "url":"https://t.me/dnepr_operativ/119997",
 "text":"💥У передмісті Дніпра було чутно вибух",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1466690/region:Kherson",
+"first_t":"2026-12-17T10:56:08Z",
+"last_t":"2026-12-17T10:56:08Z",
+"place_key":"region:Kherson",
+"city":null,
+"region":"Kherson",
+"country":"UA",
+"lat":46.8,
+"lon":33.3,
+"targets":[
+"civilian"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1466690,
+"t":"2026-12-17T10:56:08Z",
+"url":"https://suspilne.media/kherson/1466690-rosijskij-dron-atakuvav-postovij-avtomobil-u-visokomu-na-hersonsini-e-poraneni/",
+"text":"Російський дрон атакував поштовий автомобіль у Високому на Херсонщині: є поранені. Російські військові 17 грудня дроном атакували поштовий автомобіль у селі Високе на Херсонщині. Поранені працівник і працівниця установи. Вони у лікарні",
+"role":"web",
 "media":null,
 "thumb":null
 }
