@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T02:00:30Z",
+"updated":"2026-12-17T02:05:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -21279,6 +21279,76 @@
 ],
 "url":"https://t.me/kharkivlife/163336",
 "text":"Загроза балістики з Бєлгорода\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T02:04:00+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/241058",
+"text":"Балістика на Полтавщині курсом на Черкащину"
+},
+{
+"t":"2026-12-17T02:04:00+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/241058",
+"text":"Балістика на Полтавщині курсом на Черкащину"
+},
+{
+"t":"2026-12-17T02:03:28+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/105655",
+"text":"🚀Балістична ракета на Полтавщині, курс Черкаси"
+},
+{
+"t":"2026-12-17T02:03:28+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/105655",
+"text":"🚀Балістична ракета на Полтавщині, курс Черкаси"
+},
+{
+"t":"2026-12-17T02:04:10+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/163337",
+"text":"Балістика на Полтавщину\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }

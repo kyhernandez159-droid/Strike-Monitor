@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T02:00:30Z",
+"updated":"2026-12-17T02:05:14Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -57877,16 +57877,27 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5380,
+"t":"2026-12-17T02:03:23+00:00",
+"url":"https://t.me/ProZaporizhzhia/5380",
+"text":"Кількість поранених унаслідок ворожої атаки зросла до 23. Серед них - двоє дітей, 10 жінок та 11 чоловіків – ОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":"Shevchenkivskyi",
 "confirm":{
-"sources":3,
+"sources":4,
 "official":[
 "zoda_gov_ua"
 ]
 },
-"followups":2
+"followups":3
 }
 ]
 }
