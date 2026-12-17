@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":207704,
-"operatyvnohlep":241750,
-"info_zp":179233,
+"eyes_everywhere_ua":207711,
+"operatyvnohlep":241759,
+"info_zp":179236,
 "suspilnezaporizhzhya":66317,
 "yuzhny_front_ZOV":29103,
-"kpszsu":105771,
+"kpszsu":105772,
 "suspilnenews":81206,
 "astrapress":134189,
 "zoda_gov_ua":70113,
@@ -15,11 +15,11 @@
 "VA_Kyiv":23481,
 "chernigivskaODA":33396,
 "khersonskaODA":73707,
-"dsns_telegram":83416,
+"dsns_telegram":83420,
 "Ukrenergo":5748,
-"truexanewsua":150703,
+"truexanewsua":150704,
 "monitorwarr":44274,
-"mod_russia":69978,
+"mod_russia":69983,
 "opershtab23":17346,
 "gusev_36":8235,
 "exilenova_plus":36129,
@@ -29,14 +29,14 @@
 "kharkivlife":163422,
 "ihor_terekhov":5226,
 "suspilnednipro":75668,
-"dnepr_operativ":120018,
-"vilkul":19116,
+"dnepr_operativ":120019,
+"vilkul":19126,
 "suspilneodesa":84825,
 "odesa_infoo":76538,
 "vitaliy_klitschko":8458,
 "suspilnesumy":49938,
 "suspilnemykolaiv":81070,
-"suspilnepoltava":56782,
+"suspilnepoltava":56783,
 "poltavskaODA":79230,
 "suspilnecherkasy":77992,
 "suspilnekherson":85773,
@@ -44,14 +44,14 @@
 "belgorod01":106575,
 "kurskadm":114297,
 "ivan_fedorov_zp":49488,
-"prozaporizhzhia":5431,
+"prozaporizhzhia":5432,
 "AMK_Mapping":42092,
 "GeneralStaffZSU":43222
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-17T15:40:44Z",
+"last_t":"2026-12-17T15:56:23Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -180,6 +180,7 @@
 "operatyvnohlep/241715/zaporizhzhia",
 "operatyvnohlep/241718/zaporizhzhia",
 "operatyvnohlep/241720/zaporizhzhia",
+"operatyvnohlep/241756/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "suspilnezaporizhzhya/66294/zaporizhzhia",
@@ -370,8 +371,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T15:55:14Z",
-"errors":[],
+"last_run":"2026-12-17T16:00:32Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-17T15:20:22Z",
 "archive_queue":[],
 "archived":{
