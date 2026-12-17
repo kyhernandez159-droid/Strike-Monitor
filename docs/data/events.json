@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T13:10:16Z",
+"updated":"2026-12-17T13:15:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -61131,7 +61131,7 @@
 {
 "id":"operatyvnohlep/241583/zaporizhzhia",
 "first_t":"2026-12-17T13:06:20+00:00",
-"last_t":"2026-12-17T13:10:01+00:00",
+"last_t":"2026-12-17T13:14:02+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -61141,7 +61141,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -61192,6 +61194,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/vSnCAaPHQmNmpnITTDRnIi5RGh-eQgE39Hh3_s_fh8yNQGk6BZWEMDXPaAp6FD0OKc5cUltwXyvizuivgSkG8w5tmrKimdmGCuOIrdT4zIlQJcZeYEWo66L6K8mYbrNBQmiTZXaA3St2Vfv4gg9wejSllVIy3TX0mCqBhEG-y0tsweNCY8cN2Ri0ettXfjfPCVHs6OaDnl0Q9Yvyek9WK_zUt1h9Be8nJEtruquxo54jtNO6h5YbNPEsYHR-mhMQpenu-yOZl_jy2kWMAEWF8eIw3-mYRIQbwrR4aO3UcO_NbWQcgSE-SRLxwbkk5GBZspjInIFC1ZB8bgbsG8qwHA.jpg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":207520,
+"t":"2026-12-17T13:14:02+00:00",
+"url":"https://t.me/eyes_everywhere_ua/207520",
+"text":"Оченята, ваша інформація може бути дуже важливою!\n\nПобачили ворожий дрон, стали свідками вибуху, помітили пожежу чи зафіксували щось незвичне? Маєте фото або відео події?\n\n📩 Надсилайте інформацію в наш бот: @Eyes88UA_bot\n\nКожне ваше повідомлення ми переглядаємо та перевіряємо. Навіть деталь, яка здається вам незначною, може допомогти встановити обставини події або вчасно попередити інших про небез",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
@@ -61199,7 +61211,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":5
+"sources":6
 }
 }
 ]
