@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T03:50:16Z",
+"updated":"2026-12-17T03:55:12Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22049,6 +22049,46 @@
 ],
 "url":"https://t.me/kpszsu/105680",
 "text":"🛵 Суми: БпЛА з півночі"
+},
+{
+"t":"2026-12-17T03:52:16+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206810",
+"text":"Реактивний з Донеччини на Покровське"
+},
+{
+"t":"2026-12-17T03:54:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/206812",
+"text":"Відбій балістики"
+},
+{
+"t":"2026-12-17T03:51:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241116",
+"text":"Новий 🏍 БпЛА курсом на Пологи/Токмак з Донецька"
 }
 ]
 }
