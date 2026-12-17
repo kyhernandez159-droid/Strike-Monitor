@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T22:20:19Z",
+"updated":"2026-12-17T22:25:13Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27393,6 +27393,20 @@
 ],
 "url":"https://t.me/kharkivlife/163450",
 "text":"Загроза балістики з Криму\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T22:21:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208242",
+"text":"БПЛА на Терсянку з півдня \nБПЛА на Підгірне з півдня"
 }
 ]
 }
