@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T12:10:20Z",
+"updated":"2026-12-17T12:15:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -23367,7 +23367,7 @@
 "text":"Из-за атаки БПЛА в ночь с 8 на 9 декабря в Динском районе повреждены 12 частных домовладений\n\nВ домах повреждены кровли и остекление. В муниципалитете завершают работу комиссии по оценке ущерба. Сотрудники муниципальной службы спасения помогают жильцам пострадавших домов закрывать окна и расчищать дворы от обломков.\n\nВ медучреждения Краснодара перевели еще двоих пострадавших при атаке БПЛА на Динс",
 "role":"russia_official",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/DbKYibVR4ZMp0_AVKO2vO1MbEwYRUalCGPrZBAK1QUBtFSYK9Epj_e0QNbsw6WpY2OTNuPNoN6cjJpf_8j-jVDuHW1tu-5shNrH-xF5Erwaobx1vhJwcYOt1BFfvzo6BLEliZDKIUAykS8CHMYu7ipZVpeZ9Wkk5zTrqifzW0qAE7Mzi-0iSMDp-W8xchiiyPlJ6zu7p3mekECKjEGugOMCoyrUWpyNoItVu3s_bEj7f4RLRnzjd2v8dQLdDe1qVBwtYtJbddocT98Wy7VIfEKEwexHgt7Iy9sBpqqN8w3cCpGZyHjDF-Vm5z0UmJVUTkq9o2HLqq_eCE9UzOkCXnQ"
+"thumb":"https://cdn4.telesco.pe/file/TuQWkhB-ej9dcPpxrFs6HJ0vJvIARgBMLAqSh3FY3KSUxx-clNQMbQuCGum6S2HmYEH113SuYMa29gmC7lwP_UpzRS9pUzaaNk9aaCOxasG5Q5GOlws0VlJXKbdj7dBUlwpZj10087k6HAaXfadoempO9pdmg8--D8CJ-CtAnR-r7JApEZKhmO8Yp8vSeeBpTTV0zrJ2bmLsp9T0V94-zfQAOxYQOCGmqQFjKHlYALjhmi0SzPqq-q1YqNUiILlJBveCb2NfdYvE3HSlXe2yuIWVQftWV3oz6ksAP0d_hh73LEnoVLn4a_MwX9uCiCw1nEJBzhgSqKIMvlc_b9906w"
 }
 ],
 "district":null,
@@ -60628,14 +60628,16 @@
 {
 "id":"eyes_everywhere_ua/207386/zaporizhzhia",
 "first_t":"2026-12-17T11:51:30+00:00",
-"last_t":"2026-12-17T12:05:02+00:00",
+"last_t":"2026-12-17T12:15:12+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"civilian"
+],
 "weapons":[],
 "reports":[
 {
@@ -60677,12 +60679,65 @@
 "role":"claims",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Lmgeium8ALJ7ivjmy2uKNzfIVPNIPJzY1sUDD2orJlAYSUVayFI_ARFbmBlooc0CDZb_Vmx8RWWT8nOrLLHX4ocVqrab7svncrUAPxNK1SCHXBAFAwnMU1HSQs5Njs3ok8im2wh0c54capmMggZOOO8SzjDj72HnxRFjMJdoU-6nOHHZHuTDCf3pkuMLmgLBXj_mg1_epGPVWlKlwDEl_7MW3KFmozdV59zRwtXYTz7IyfvugG7IwJOAPIkt0b_nv-lfIEeZFzPDS2R8-8UU1rBne0JDlkyAmA9bbOLXRQVTedHodmLEdJnBnLshRNpA5bvpx0XBsRC-NruWiRLLEw"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":207424,
+"t":"2026-12-17T12:13:02+00:00",
+"url":"https://t.me/eyes_everywhere_ua/207424",
+"text":"Ще наслідки атаки руслі по дитсадку.",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/DpNjp7_s9BmFayIkZvurkF0-3FHowuOFxS1SrzdQj9dEQMYITGPGnsO_WcOce7JtpnUuAUtN3vm0byNbs9fZ0OFdkv1EMv5K_OX4-QRFn5WfqzRbd0cKBGeXtmxBZqhQN1h5zhFYyzbA8QkHlfSOK3Cf8SphwF0VOmEVUlcIWPQdhZgpy0e8EczX-xdyr9bUDBVtBleIWSP3jlrorDDC2AWcUpU4PPBTG6fvqf1tbSnKaBKLcrJEZB4DC7XMFLbgLvb8vF1SyEPB7pFFBp7p3gDtIDrhD4SEvH9m1WD-i6IV0au8T7s8KDhVsLUwepvrc3HkpUw6bMycJK6G9uFHcA",
+"followup":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66302,
+"t":"2026-12-17T12:09:42+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66302",
+"text":"До п'яти зросла кількість поранених внаслідок атаки РФ по Вознесенівському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/hBJDmQJsd5_JY0OytlJVC6eZcr4r2oET8kvcRWpSUmYCtJqUrPNqgBdjaR7fGwRL34u9KJkduNN8vIhaNB9Q11HmZAzxmvb_kfXR-zfJJGgS_OMnMVRTTujrfbB8TcqJ9ubpxZWKB0ExK8hZ2oCcU1v54Gf_sDe5T4pNPu5mj2l12_q7kPUCqkinelxuD9baysY5HNx41FIrgsWwaqJIBXZzuw6Lly-ArO0377P_0DavkP12BUiIk2t-Vi7QFktYFptnxQs-Aef0hxJ5ZfYY689MMsvpOFHXA2TfAU_3HnWBzjKp2O894S7MRYG3DE_dZR7FDp5LIvbNksUsT5zYTg.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81193,
+"t":"2026-12-17T12:10:04+00:00",
+"url":"https://t.me/suspilnenews/81193",
+"text":"До п'яти зросла кількість поранених внаслідок атаки РФ по Вознесенівському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/FuQm_eKUPl7dUijwcqs8hho-lFB61q2wCrCQNJj9n40GZg2hXConqNejnX4x0sPs_Bq-FhCqUiWmUReemhanYEXNmtZi8vnuh8KX6QEW5OrfC_w4xX086aYAVOYI-4H0eT_SVlPwiaarDIYwbVmP6BaNEaIJZIn71z-HajvvF3uy8rYNHXtG3LBr5As9cEA6jQ6qJNcrq2-BNWJxCQiHsFHE-DWGgKXA-B1s-5kIUEIyy-8dkdJyYHvw6X1RDeuhqaHdcYKFMUVW5Mdm9KsXZnVN2eDa0CW4O-x2gXB2hK2w9Ahrd8f2bSnEvwQ7i3dgIo8oTaRX_2v2ESf9ZFGgew.jpg"
+},
+{
+"ch":"astrapress",
+"id":134162,
+"t":"2026-12-17T12:15:12+00:00",
+"url":"https://t.me/astrapress/134162",
+"text":"До трех возросло число пострадавших при атаке ВС РФ на Вознесеновский район Запорожья, — ОВА\n\nРанее сообщалось об одном пострадавшем в этом районе и еще троих — в других районах города.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YNYMyhYaHnf-DklFH83OqgW0_Y8R9CXFJdSn_TtiNeiEDTQJn5LmZMGS8l3vVqFM3-U8dBWOUUt7hMpkym0LabKybVna1RIjY2aDYkxZKYz6Ulrtv5zsBlaCZzpdQj2uiFX_nZ90YU2Yj0uo_hpTlWlFM56XhzSucdpl4Uo_cedsZ7UUei-7VaDLGjMlebxIITL5Uhnbrq4Hk6Yyw4cUWhk9t2R0EP7mTYNR95_pSnWazzTmXfcn9nDBlmwXBpsoh3t83rn85uUwCQSReo8bWYalp53jiI2R4Z7v3NCiFndJiaTYgP9qMg58NOmATTsQggCrDAuFp_o2tbv6n6aa3A.jpg"
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5416,
+"t":"2026-12-17T12:14:26+00:00",
+"url":"https://t.me/ProZaporizhzhia/5416",
+"text":"Ще наслідки атаки росіян на дитячий садок",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/I2sa5sfH44fYc_QDp5U4D59hIhe0HnLMB0q5RvlQ7F68r5Ql-p33jWwshqR7Ax3mR1ggQQbfqJTENdtYbD0TS0iRqmXrD28N1X0o6oN_WJo3Yw_dTRqX0JfnJD8GKEzXK2YQtlPteax_0wcEoE6oCXGX_B8k3_hkslX1knqbUiFyCt0lGin8fqAzTcF7KTkqFG-I8W8X82874dPk5Bu6kl4IplbllGdPlQioEucSG_hsszcYOuMdzgEk5OULB8ZPziikaHTnceIQyohPt3wtC0qT4kiNSZHpXF2yQ3BGOKKlq5GrOmInJtph8z2n6Wo4b51V_ESuT0-YosoYpJ0M7Q.jpg",
+"followup":true
 }
 ],
-"district":null,
+"district":"Voznesenivskyi",
 "confirm":{
-"sources":4
-}
+"sources":8
+},
+"followups":2
 },
 {
 "id":"suspilne_kharkiv/108787/kharkiv",
