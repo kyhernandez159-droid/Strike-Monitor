@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T00:05:13Z",
+"updated":"2026-12-17T00:10:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -20627,6 +20627,96 @@
 ],
 "url":"https://t.me/kharkivlife/163322",
 "text":"БПЛА на Мерефу"
+},
+{
+"t":"2026-12-17T00:06:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/206620",
+"text":"БпЛА повз Купріянівку на Бекарівку"
+},
+{
+"t":"2026-12-17T00:07:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206621",
+"text":"Реактивний руслом на Біленьке"
+},
+{
+"t":"2026-12-17T00:05:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105632",
+"text":"🛵 БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-17T00:09:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163323",
+"text":"Реактивний БПЛА на Зміїв\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T00:05:42+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76396",
+"text":"На цю хвилину У нас загроза по трьом реактивним \nСаврань 1\nЧервоне Каховка 1\nОнорівка. Нейкове 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-17T00:07:47+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76398",
+"text":"Новий реактивний Очаків\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-17T00:10:00+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76402",
+"text":"НАГАДУВАННЯ ВСІ РЕАКТИВНІ\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
