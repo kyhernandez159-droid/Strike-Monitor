@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T06:10:20Z",
+"updated":"2026-12-17T06:15:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22701,6 +22701,46 @@
 ],
 "url":"https://t.me/operatyvnohlep/241221",
 "text":"По 🏍 БпЛА на Вільнянськ та Розумівку/НХ"
+},
+{
+"t":"2026-12-17T06:11:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206987",
+"text":"Виліз реактивний від Василівки курсом до Лисогірки"
+},
+{
+"t":"2026-12-17T06:11:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105692",
+"text":"🏍 Одеса: реактивний БпЛА з півночі"
+},
+{
+"t":"2026-12-17T06:15:21+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84810",
+"text":"❗️Реактивний БпЛА з півночі у напрямку Одеси — Повітряні сили."
 }
 ]
 }
