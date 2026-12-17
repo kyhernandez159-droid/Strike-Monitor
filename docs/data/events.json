@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T12:25:15Z",
+"updated":"2026-12-17T12:30:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -60909,7 +60909,7 @@
 {
 "id":"eyes_everywhere_ua/207432/zaporizhzhia",
 "first_t":"2026-12-17T12:21:42+00:00",
-"last_t":"2026-12-17T12:21:42+00:00",
+"last_t":"2026-12-17T12:25:09+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -60928,10 +60928,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66306,
+"t":"2026-12-17T12:25:09+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66306",
+"text":"За оновленими даними, шестеро людей поранені внаслідок атаки РФ по Вознесенівському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
-"district":null,
-"confirm":{}
+"district":"Voznesenivskyi",
+"confirm":{
+"sources":2
+}
 }
 ]
 }
