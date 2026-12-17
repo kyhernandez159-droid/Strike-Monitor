@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T15:15:25Z",
+"updated":"2026-12-17T15:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -25617,6 +25617,90 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207629",
 "text":"Дубовка Молнія"
+},
+{
+"t":"2026-12-17T15:15:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207630",
+"text":"Арковий\nДубовка Молнія\nНовотаврійське\nМалокатеринівка"
+},
+{
+"t":"2026-12-17T15:17:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207632",
+"text":"Село Бабурка на острів\nХортицький на село Бабурка\n\nДубовка Молнія\n\nЮльївка реактив"
+},
+{
+"t":"2026-12-17T15:17:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207633",
+"text":"Молнія зникла"
+},
+{
+"t":"2026-12-17T15:20:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207638",
+"text":"На Пісках виявили ворожу ФПВ, поліція працює на місці."
+},
+{
+"t":"2026-12-17T15:20:01+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilne_kharkiv/108803",
+"text":"Після втрати торгового місця на ринку в Дружківці та зруйнованого російською ракетою ресторану в Краматорську підприємці відновлюють бізнес у Харкові, а пересел"
+},
+{
+"t":"2026-12-17T15:20:01+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilne_kharkiv/108803",
+"text":"Після втрати торгового місця на ринку в Дружківці та зруйнованого російською ракетою ресторану в Краматорську підприємці відновлюють бізнес у Харкові, а пересел"
 }
 ]
 }
