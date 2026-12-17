@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T12:45:19Z",
+"updated":"2026-12-17T12:50:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24828,6 +24828,62 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81064",
 "text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-17T12:47:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207466",
+"text":"БпЛА біля Долинського, невідомий\n\nТа біля Листівки.\n\nЗа ними погоня."
+},
+{
+"t":"2026-12-17T12:49:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/207467",
+"text":"Загроза КАБ актуальна."
+},
+{
+"t":"2026-12-17T12:49:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207469",
+"text":"Піски з боку гребного уважно по ФПВ"
+},
+{
+"t":"2026-12-17T12:47:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241549",
+"text":"Чисто \n\nЛокаційно наразі тільки «Молнія» біля Долинського"
 }
 ]
 }
