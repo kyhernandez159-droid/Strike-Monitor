@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T19:30:28Z",
+"updated":"2026-12-17T19:35:15Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -63459,7 +63459,7 @@
 {
 "id":"eyes_everywhere_ua/208030/zaporizhzhia",
 "first_t":"2026-12-17T19:26:53+00:00",
-"last_t":"2026-12-17T19:26:53+00:00",
+"last_t":"2026-12-17T19:31:17+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -63467,7 +63467,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -63478,10 +63480,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66335,
+"t":"2026-12-17T19:31:17+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66335",
+"text":"Тетяна Завада, дружина загиблого Героя України Богдана Завади, дістала важких травм внаслідок атаки російського FPV-дрона по автівці в Степному вчора, 16 грудня.\n\nЇї 10-річна донька Амелія загинула, повідомили Суспільному в 15 БрОП НГУ ім. Героя України лейтенанта Богдана Завади «Кара-Даг».",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/T1OBJvUACk5WOgIEJ5lTBXejR1cewMcz_-_Xwu-25sic_f7mO_sEs90Z_Tx-1eQWeJn5CsoKbxsQvZ0OW9HQGiHPhg8Pv2159SUSR0op73BW5HTn9m3qVCsm0pts42RmEKGRocnGFD_H5kV1TteTbaiqjlylfr-M-B7IIJ3ZGkIEBnJTbcjk7Zv7JtGgcX6ScovrnoAI6Y33PbmPA8wKtSkso6zMDWgQ90QnoyvG5GN0jI3rwr26OmfedjLjp1FcCwZS4vj0FD2YZ50wit4rkeKQwz1Tdazhe5pjXGn9TQrpb2-8-S5uAsgpSUEIQReQFMAVpIAW9T1dE1u2nVMSeA.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T19:30:28Z",
+"updated":"2026-12-17T19:35:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26575,6 +26575,72 @@
 ],
 "url":"https://t.me/kharkivlife/163436",
 "text":"1 реактивний БпЛА над Харковом вектор Немишля \n\nВ укриттях\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T19:32:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208033",
+"text":"Виліз реактивний від Дубовки на Острів"
+},
+{
+"t":"2026-12-17T19:32:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242090",
+"text":"БпЛА над Дубовкою"
+},
+{
+"t":"2026-12-17T19:32:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/242091",
+"text":"На Острів \n\nЙмовірно реактивний"
+},
+{
+"t":"2026-12-17T19:34:00+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105793",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Звенигородку."
+},
+{
+"t":"2026-12-17T19:34:35+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/77997",
+"text":"Реактивний БпЛА курсом на Звенигородку, повідомили у Повітряних силах."
 }
 ]
 }
