@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T10:20:18Z",
+"updated":"2026-12-17T10:25:30Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -59795,7 +59795,7 @@
 {
 "id":"eyes_everywhere_ua/207235/zaporizhzhia",
 "first_t":"2026-12-17T10:17:05+00:00",
-"last_t":"2026-12-17T10:20:01+00:00",
+"last_t":"2026-12-17T10:23:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -59824,6 +59824,46 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":241386,
+"t":"2026-12-17T10:21:33+00:00",
+"url":"https://t.me/operatyvnohlep/241386",
+"text":"67-річну жінку поранено через російську атаку на Запоріжжя. Удар прийшовся по Хортицькому району – ЗОВА\n\n@prozaporizhzhia",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"info_zp",
+"id":179160,
+"t":"2026-12-17T10:23:01+00:00",
+"url":"https://t.me/info_zp/179160",
+"text":"❤️‍🩹 67-річну жінку та 26-річного чоловіка поранено внаслідок російських атак на Хортицький район Запоріжжя, — ЗОВА.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66300,
+"t":"2026-12-17T10:22:55+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66300",
+"text":"67-річна жінка поранена внаслідок чергової атаки РФ по Хортицькому району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5388,
+"t":"2026-12-17T10:20:41+00:00",
+"url":"https://t.me/ProZaporizhzhia/5388",
+"text":"67-річну жінку поранено через російську атаку на Запоріжжя. Удар прийшовся по Хортицькому району – ЗОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Khortytskyi",
@@ -59831,7 +59871,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":6
 }
 }
 ]
