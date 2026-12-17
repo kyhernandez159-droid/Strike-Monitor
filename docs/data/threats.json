@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T05:55:15Z",
+"updated":"2026-12-17T06:00:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -22543,6 +22543,58 @@
 ],
 "url":"https://t.me/kharkivlife/163368",
 "text":"1 БпЛА на Ізюм/Донеччину"
+},
+{
+"t":"2026-12-17T05:54:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206958",
+"text":"1 реактивний до Червонодніпровки \n1 реактивний на ТОТ Веселе"
+},
+{
+"t":"2026-12-17T05:55:57+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206959",
+"text":"Новий реактивний до Новофедорівки з Дніпропетровщини"
+},
+{
+"t":"2026-12-17T05:58:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241213",
+"text":"🏍 БпЛА на Балабине з Півдня"
+},
+{
+"t":"2026-12-17T05:59:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241215",
+"text":"Ще 🏍 БпЛА на Бекарівку"
 }
 ]
 }
