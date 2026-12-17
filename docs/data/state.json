@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208026,
-"operatyvnohlep":242079,
+"eyes_everywhere_ua":208032,
+"operatyvnohlep":242088,
 "info_zp":179268,
 "suspilnezaporizhzhya":66334,
 "yuzhny_front_ZOV":29104,
 "kpszsu":105792,
-"suspilnenews":81214,
+"suspilnenews":81215,
 "astrapress":134211,
 "zoda_gov_ua":70123,
 "synegubov":28768,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-17T19:13:01Z",
+"last_t":"2026-12-17T19:26:53Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -142,6 +142,7 @@
 "eyes_everywhere_ua/207906/zaporizhzhia",
 "eyes_everywhere_ua/207915/zaporizhzhia",
 "eyes_everywhere_ua/207976/zaporizhzhia",
+"eyes_everywhere_ua/208030/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -249,8 +250,8 @@
 "major":false,
 "why":[],
 "event_ids":[
-"synegubov/28767/kharkiv",
-"dsns_telegram/83427/region:Kharkiv"
+"dsns_telegram/83427/region:Kharkiv",
+"synegubov/28767/kharkiv"
 ],
 "alerted_at":"2026-12-17T19:25:13Z",
 "updates_sent":[]
@@ -393,9 +394,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T19:25:13Z",
+"last_run":"2026-12-17T19:30:28Z",
 "errors":[],
-"firms_last":"2026-12-17T18:30:23Z",
+"firms_last":"2026-12-17T19:30:28Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
