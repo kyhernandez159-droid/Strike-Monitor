@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T20:55:15Z",
+"updated":"2026-12-17T21:00:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -26895,6 +26895,90 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/208144",
 "text":"Реактивний до Червонодніпровки з ТОТ"
+},
+{
+"t":"2026-12-17T20:57:43+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/208147",
+"text":"Загроза балістики з Криму"
+},
+{
+"t":"2026-12-17T20:56:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/242191",
+"text":"Загроза балістики з району Керчі"
+},
+{
+"t":"2026-12-17T20:57:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/179274",
+"text":"❗ Загроза балістики"
+},
+{
+"t":"2026-12-17T20:59:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105799",
+"text":"🏍 Група реактивних БпЛА в напрямку Кривого Рогу"
+},
+{
+"t":"2026-12-17T20:58:54+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44275",
+"text":"Загроза балістики з Криму. \nПопередній вектор у бік Дніпропетровщини."
+},
+{
+"t":"2026-12-17T20:58:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44275",
+"text":"Загроза балістики з Криму. \nПопередній вектор у бік Дніпропетровщини."
 }
 ]
 }

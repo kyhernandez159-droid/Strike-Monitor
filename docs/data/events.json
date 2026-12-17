@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T20:55:15Z",
+"updated":"2026-12-17T21:00:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -63860,7 +63860,7 @@
 {
 "id":"suspilnednipro/75693/dnipro",
 "first_t":"2026-12-17T20:52:31+00:00",
-"last_t":"2026-12-17T20:52:31+00:00",
+"last_t":"2026-12-17T20:58:13+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -63881,10 +63881,22 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/F2ETErn0UeqMRT8R7N7vXPzW_VVfylasOZUddu3p9VqEh1S_9r0tt6K9MzL2UxMV5EHrsMUIf_cchy1SbXf6dprUfjmNPTjZmjCuAnZf-Qj4GA9v0nGK98KWIqvltXYPS3NfZLs6Rs-WtjZEK7h8qw2jRGK3WHMli5DCsTKFgPHTue0Fm_Pr9Limnj-h-rrhU_PQnvGYQ94w1Pb-YKfSuSnRGXLXITpPXZ9rQUi3x8SrGRMRxT6hnrtKVQ6BhqXGwkSVHLbV1mPjORNIsnEMqN45FTgMxOiZapddeJRrDTpG2HiRAiuLXZkxOjnVi2OgAUsV80P5wVSMwK32vnsV4A"
+},
+{
+"ch":"dnepr_operativ",
+"id":120045,
+"t":"2026-12-17T20:58:13+00:00",
+"url":"https://t.me/dnepr_operativ/120045",
+"text":"❗️Щонайменше троє людей отримали поранення під час атаки на Дніпро. - ДніпроОВА \n\nЧоловіка та жінку госпіталізували до лікарні, ще одному постраждалому допомогу надали на місці.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/QbKAfEyL57Okzslvz3fY2Un_g7ziFVjQKnpUCHdM5Q6Fa6RyEDJtWI8gN4IcjSeCA5_sZljZOQXi_d7107Stn_lVzqdVGFHXpgrvzEwOtBaeGhaGV7JYMtPFiuph8a1b0SU25aDeRTu-TS2ViL5SCee7sBZOkcRyd_28c3pEu4L3-IB-n64PUNLGl3MPiyKc9AxC6IVDWZ6V3wAp07sZYTFoV_04hML12sFeCjo6yJfLgqP9jlGXlpuCTgONHQjZMT-gT0prw9ULTrg86NDPkefcwj8I0ZvI_fgejhlxNhxl8fhzmcsOF2muTEtmzlFCTz_NIJV4s3471Ez5JBmqpw.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
