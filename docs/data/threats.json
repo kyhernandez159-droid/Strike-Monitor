@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T03:35:23Z",
+"updated":"2026-12-17T03:40:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -21941,6 +21941,74 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/206792",
 "text":"Реактивний з Дніпропетровщини на Солоне"
+},
+{
+"t":"2026-12-17T03:39:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/206798",
+"text":"Реактивний з Дніпропетровщини на Привітне"
+},
+{
+"t":"2026-12-17T03:35:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241103",
+"text":"🏍 БпЛА від Солоне в бік Вільнянська"
+},
+{
+"t":"2026-12-17T03:36:30+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105677",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Сновськ, курс Седнів"
+},
+{
+"t":"2026-12-17T03:38:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105678",
+"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста зі сходу"
+},
+{
+"t":"2026-12-17T03:36:01+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/69963",
+"text":"Точечная работа 🎯\n\nРасчеты дронов «Молния-2» группировки «Север» сожгли опорники и пункты управления БПЛА противника в Сумской области.\n\n🔹 Канал Минобороны Росс"
 }
 ]
 }
