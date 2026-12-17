@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208187,
-"operatyvnohlep":242232,
+"eyes_everywhere_ua":208197,
+"operatyvnohlep":242240,
 "info_zp":179277,
 "suspilnezaporizhzhya":66340,
 "yuzhny_front_ZOV":29104,
@@ -26,13 +26,13 @@
 "bazabazon":51795,
 "shot_shot":103268,
 "suspilne_kharkiv":108813,
-"kharkivlife":163444,
+"kharkivlife":163446,
 "ihor_terekhov":5226,
-"suspilnednipro":75700,
-"dnepr_operativ":120050,
+"suspilnednipro":75703,
+"dnepr_operativ":120051,
 "vilkul":19135,
 "suspilneodesa":84832,
-"odesa_infoo":76652,
+"odesa_infoo":76653,
 "vitaliy_klitschko":8458,
 "suspilnesumy":49942,
 "suspilnemykolaiv":81080,
@@ -224,7 +224,7 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-17T16:31:42+00:00",
-"last_t":"2026-12-17T21:28:11Z",
+"last_t":"2026-12-17T21:45:59Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -240,7 +240,8 @@
 "suspilnednipro/75693/dnipro",
 "suspilnednipro/75695/dnipro",
 "suspilnednipro/75696/dnipro",
-"suspilnednipro/75699/dnipro"
+"suspilnednipro/75699/dnipro",
+"suspilnednipro/75703/dnipro"
 ],
 "alerted_at":"2026-12-17T16:35:21Z",
 "updates_sent":[]
@@ -406,7 +407,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-17T21:45:22Z",
+"last_run":"2026-12-17T21:50:18Z",
 "errors":[],
 "firms_last":"2026-12-17T21:35:15Z",
 "archive_queue":[],
