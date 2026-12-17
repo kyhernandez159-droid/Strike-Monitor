@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T04:50:16Z",
+"updated":"2026-12-17T04:55:13Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -58259,7 +58259,7 @@
 {
 "id":"ihor_terekhov/5226/kharkiv",
 "first_t":"2026-12-17T04:50:05+00:00",
-"last_t":"2026-12-17T04:50:05+00:00",
+"last_t":"2026-12-17T04:50:20+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -58280,13 +58280,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"kharkivlife",
+"id":163360,
+"t":"2026-12-17T04:50:20+00:00",
+"url":"https://t.me/kharkivlife/163360",
+"text":"Ще один удар по Новобаварському району завдав ворог реактивним БПЛА. Наслідки уточнюємо.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "ihor_terekhov"
-]
+],
+"sources":2
 }
 }
 ]
