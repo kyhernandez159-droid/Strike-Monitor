@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T15:35:14Z",
+"updated":"2026-12-17T15:40:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -61981,7 +61981,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -62002,12 +62004,27 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83416,
+"t":"2026-12-17T15:39:02+00:00",
+"url":"https://t.me/dsns_telegram/83416",
+"text":"#Запоріжжя: 5 рятувальників отримали поранення різного ступеня тяжкості внаслідок повторного російського удару БпЛА\n\nВдень 17 грудня ворог цілеспрямовано атакував безпілотником надзвичайників, які прибули на місце попереднього обстрілу ліквідовувати його наслідки. Наразі усі постраждалі госпіталізовані, їм надають необхідну допомогу.\n\n❗️російські війська знову атакують тих, хто рятує життя. Та поп",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YbRIoBswuWrCX5R8JVwv9vfAiVPmH5WwyTJA8aoOrOeNNfpe_aBJItjl9_oA9FW_mnxF075gzsRyqVZFwLyC6I9cOuYKZ1Ix7hBpi7xIIIkBe2jqA1oeZk7bBa6WPGV4YggpiT7qOR1Rx4WqEQATrO8xVWU0vtwr3x_xe31EQumry4_7B402YEz5Yg6fM65-TnGxXAjHihJmcQaHQhs5Ow8W5-xBx9QMK2Nb2qR6QG09yGc3rEYgGDoco8jpjbXjjUOxO2leuZBlYJ_ygjbRVDyiyUb86ip7geHooEb76DNV6lo8D_0mwygI3HIamiCTDjLXeXVohxwzvCp37JoaEg.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3,
+"official":[
+"dsns_telegram"
+]
+},
+"followups":1
 }
 ]
 }
