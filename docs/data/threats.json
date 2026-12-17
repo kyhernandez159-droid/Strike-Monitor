@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T02:20:16Z",
+"updated":"2026-12-17T02:25:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -21555,6 +21555,62 @@
 ],
 "url":"https://t.me/gusev_36/8227",
 "text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
+},
+{
+"t":"2026-12-17T02:23:45+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105663",
+"text":"🏍 Житомирщина: реактивний БпЛА повз Озерне, курс західний"
+},
+{
+"t":"2026-12-17T02:20:12+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163339",
+"text":"БПЛА на Нову Баварію\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T02:21:59+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163340",
+"text":"БПЛА на Безлюдівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T02:23:23+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163341",
+"text":"БПЛА на Безлюдівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
