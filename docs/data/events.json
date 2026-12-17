@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T19:20:22Z",
+"updated":"2026-12-17T19:25:13Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -62714,7 +62714,8 @@
 "text":"🔻На жаль, увечері помер ще один постраждалий внаслідок вчорашньої атаки ворога на Харків. \n\nЦе 57-річний чоловік, якого деблокували сьогодні вранці. Він перебував у важкому стані. \n\nЛікарі до останнього боролися за його життя, але травми виявилися надто серйозними. \n\nЩирі співчуття рідним і близьким.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/synegubov/28767"
 },
 {
 "ch":"suspilne_kharkiv",
@@ -62725,7 +62726,8 @@
 "role":"regional",
 "media":null,
 "thumb":null,
-"followup":true
+"followup":true,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108807"
 }
 ],
 "district":null,
@@ -63421,6 +63423,38 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"dsns_telegram/83427/region:Kharkiv",
+"first_t":"2026-12-17T19:20:43+00:00",
+"last_t":"2026-12-17T19:20:43+00:00",
+"place_key":"region:Kharkiv",
+"city":null,
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.6,
+"lon":36.5,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":83427,
+"t":"2026-12-17T19:20:43+00:00",
+"url":"https://t.me/dsns_telegram/83427",
+"text":"На Харківщині зустрівся з рятувальниками ДСНС. Регіон живе під російськими обстрілами, і щодня ці люди першими виїжджають на виклики, гасять пожежі, розбирають завали, рятують людей. Працюють на межі сил, часто без відпочинку, бо від їхньої швидкості залежить чиєсь життя.\n\nДякую рятувальникам, медикам і всім, хто цілодобово чергує та дбає про безпеку Харківщини.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/eHvAQLyvvf_XF34xHgjvHrZJa6jmPo3EYj1tuTRMpf0wW4TEI7O86iWZgdTdCzSiyYfiu9P0-CENoccXtqNiCWHph-pmxucWd2t28-wDRU2tRI-MlD3gzOZ6yFV0euyPWRjjZnhJFpulftuX4U1XUw1mFSBKQ005TCXdj9SK86PAWHOAkIuLID3nG4-ulPzEsFLEvHQfBDQkMoX4Aqs8VNWu-KNSYpDyqr3229r13uU4f_sUKCNBId6fuDeTIMJusmpIDx37WlMYIUuxdEk4o2Xkj2oUuTEHMAHBwn5A1VTQGg_PlNqyaJjqw1RseZG9MCR_U8CTEY-TfmypfliAkQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83427"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
+}
 }
 ]
 }
