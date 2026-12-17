@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T18:05:14Z",
+"updated":"2026-12-17T18:10:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -63015,7 +63015,7 @@
 {
 "id":"operatyvnohlep/241964/zaporizhzhia",
 "first_t":"2026-12-17T17:58:58+00:00",
-"last_t":"2026-12-17T18:02:41+00:00",
+"last_t":"2026-12-17T18:09:16+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -63044,11 +63044,24 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/dOpvoNs__0E4N3oZmNcio2DhvbQ52E2CboB5rIIShxBm1Yamf-1w7RbO9hvXIRndHkQWp8LwUPnq2Ojx1O_lCLakxu246ZTmVKnt4qMH8-4NqUfP1Sw5ukgQYDwBcdgzFfmny4EuIBX9KrXuStVcJY0x-z1kStHW3uvzHYpdLFit-ft4KSrlEQP7jAu39M_mKw2uk9UgaGYVVwklGNt98SQ50xyXwcG3LhejnRVSx_T0uORUIeSh-YTv5-8td-Z3ozm_U2lnExF1m4cRxj7hjYlMBGOkWOtwFifUO2P6Hg9Vv04IZEEneLYf7s3gCHL-SZfayq6C1w0OQqMcAo9kIA.jpg"
+},
+{
+"ch":"zoda_gov_ua",
+"id":70122,
+"t":"2026-12-17T18:09:16+00:00",
+"url":"https://t.me/zoda_gov_ua/70122",
+"text":"Так виглядає місце цинічної російської атаки по транспорту. По людях. \n\nСтоло відомо, що другий поранений – 21-річний чоловік.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/XmwwYsnQXTgfUtwsR3Us7z8OBkSQu52PjjBFibIq3LZVL7zq1BeTeHaGwW12RDSFU69-Q2-myrWnR4h82DuBAm1ctNu7O7CmEYFHurs4PmVJViaY1aDPzDpePTgdLs1Z4U7g63vQ6PPh2BSdoxzSn2fmLIT2_s559wdNhIIa94qv_Y8TP3fjct4hYv7jr0QdivcW-5j4pVzDDYQUxsRMg_lUAaKmGX-InTExVT8JLAd6tuUu2OcRQX-Cl4N-OU1L3etPigqgfk9DHQe1x3Oh_mK_iAxnaqXVevdGKl91RksPduuX9W7vtso0HU1QPNHEzNFjLwWuYjV-B3qAXdUdzw.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"zoda_gov_ua"
+]
 }
 }
 ]
