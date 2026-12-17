@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T12:40:18Z",
+"updated":"2026-12-17T12:45:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -24744,6 +24744,90 @@
 ],
 "url":"https://t.me/kpszsu/105741",
 "text":"🏍 Реактивний БпЛА курсом на Житомир."
+},
+{
+"t":"2026-12-17T12:44:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/207459",
+"text":"БпЛА невідомий ударний маневрує біля Новослобідки.\n\nРеактив з ТОТ на Вищетарасівку."
+},
+{
+"t":"2026-12-17T12:40:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241532",
+"text":"Реактив Острів\n«Молнія» на НХ"
+},
+{
+"t":"2026-12-17T12:41:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241535",
+"text":"«Молнія» Островом на Дубовку"
+},
+{
+"t":"2026-12-17T12:41:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241536",
+"text":"Марʼївка під атакою FPV"
+},
+{
+"t":"2026-12-17T12:43:22+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105742",
+"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Очаків з акваторії Чорного моря"
+},
+{
+"t":"2026-12-17T12:44:13+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81064",
+"text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — Повітряні сили ЗСУ"
 }
 ]
 }
