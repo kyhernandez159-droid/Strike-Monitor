@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T08:05:14Z",
+"updated":"2026-12-17T08:10:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -23249,6 +23249,44 @@
 ],
 "url":"https://t.me/kpszsu/105705",
 "text":"🏍 Реактивний БпЛА курсом на Рівне."
+},
+{
+"t":"2026-12-17T08:05:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/207128",
+"text":"Виліз ще один реактивний курс Новослобідка"
+},
+{
+"t":"2026-12-17T08:10:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/207140",
+"text":"Новий реактивний на Сторчове"
+},
+{
+"t":"2026-12-17T08:05:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/241311",
+"text":"Новослобідка/Хортицький – новий 🏍 БпЛА"
 }
 ]
 }
