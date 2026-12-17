@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T22:35:14Z",
+"updated":"2026-12-17T22:40:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -27463,6 +27463,44 @@
 ],
 "url":"https://t.me/operatyvnohlep/242282",
 "text":"3 реактивні БпЛА з Міллєрово через Дніпропетровщину курсом до нашої області"
+},
+{
+"t":"2026-12-17T22:35:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163452",
+"text":"Реактивний БпЛА курсом на Близнюки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-17T22:37:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76658",
+"text":"Затока реактивний залітає"
+},
+{
+"t":"2026-12-17T22:39:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76660",
+"text":"Бугаз /Затока реактивний 1 обережно"
 }
 ]
 }
