@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T13:00:31Z",
+"updated":"2026-12-18T13:05:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67489,7 +67489,7 @@
 {
 "id":"eyes_everywhere_ua/208921/zaporizhzhia",
 "first_t":"2026-12-18T12:57:32+00:00",
-"last_t":"2026-12-18T12:59:21+00:00",
+"last_t":"2026-12-18T13:00:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -67540,6 +67540,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134266,
+"t":"2026-12-18T13:00:23+00:00",
+"url":"https://t.me/astrapress/134266",
+"text":"69-летний мужчина ранен в результате российского удара по Днепровскому району Запорожья, — ОВА\n\nВС РФ нанесли удар по территории вблизи жилого комплекса. Взрывной волной и осколками повреждены четыре припаркованных автомобиля.",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
@@ -67547,7 +67557,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 },
 {
