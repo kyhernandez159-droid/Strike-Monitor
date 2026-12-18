@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:30:25Z",
+"updated":"2026-12-18T21:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69505,7 +69505,7 @@
 {
 "id":"dnepr_operativ/120121/dnipro",
 "first_t":"2026-12-18T21:14:00+00:00",
-"last_t":"2026-12-18T21:14:00+00:00",
+"last_t":"2026-12-18T21:35:09+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -69513,8 +69513,8 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -69527,10 +69527,22 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/g0L-BIIky-maDY-9I2ualBA605z2W_PxYQTA-BAqX1RUxYzE8t_hTZeUXOwAuSTWPKM7qi9Bhq3a0zPccYyaHX29N4XTIZUqGwYlRnmx28065HUuoODlGF4rgrN4qgo_dSKQQ8YPuw90AvA7Jq8d8igSaEBTxs2cDBETl1c1l0Y3B6qND5VNrfrNpY_G31YOj3FZCIaPY9Ya4NMtCgddyybgRyuKbOA9qareQFk5DZtN3nS26pe3B7IEbG1iR_b3RtXv11DmRaMrvU7ddOoj-QKq9Iqbxz2GZQjRIJIQeOReMz77rTujo7FrsVlc9dUTXwCD2641bevXR1YSrchK2A.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75779,
+"t":"2026-12-18T21:35:09+00:00",
+"url":"https://t.me/suspilnednipro/75779",
+"text":"У Дніпрі чутно звуки вибухів",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"eyes_everywhere_ua/209645/zaporizhzhia",
