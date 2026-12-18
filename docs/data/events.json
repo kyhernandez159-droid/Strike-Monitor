@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T09:55:19Z",
+"updated":"2026-12-18T10:00:29Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -52690,7 +52690,7 @@
 "text":"Наразі найскладніша ситуація - у житловій багатоповерхівці, де внаслідок удару реактивного «шахеда» сталося часткове обвалення верхніх поверхів.\n\nНа всіх місцях влучань працюють рятувальники та екстрені служби. Усі зусилля зараз спрямовані на найважливіше - врятувати якомога більше людських життів.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/S-H6-UQ-rTpN9yAyXQ3Gk0CnZw-_X5EjPk3tjAFhdPqAx16qbfdRAw2Sn8K3zfEeP8acb9DsX7sF2C4orlKOhkfmOBnhlawa0VCiQLgmIh57rnDYBA4pEE0mEQh7-AqBZVZ18PWQwB6JmLnxFufXT1eEb8szzdrnL0LYSbHmK1FkhJBsbmk0vmOyFVkluCigkV50YfPu3sZJ9CMcBv76ToOae6RLC3KwZrcQRRryZZxiC2vyo4-fKWyLvdcn83fbrsWInlvoR1hNZ5zX4jJWgIqvcF_YZkBaZQjan10U5a00yt0X9cjqZ19P0mbf1UOkPUwW3k3vqH94vOOm4SREfQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/ufo_DxTzSxe3T8jTIDV3btao2PDQ-SVRFlGD-41FJBnoEjkrO2qbtNEEO-KWuYKXIZGAFS1Yun3EJOBDBZXwogYAkrdDeDXTwwtKbOa8JHFow5W7Vciv_78Ke-qCX8LXkwg9umzsEu9sGpjZON7qppF6JSXVt8UrKbpzONIs00SXSNfNAaA13S12gWTN2S281wDFB6-YIKTtgruilT2jcwMU4-96PWQBFmhqZlIjK2O1ofK6t9ABtaGo5mrgjyN1kYL7no68ejvqHdiZAy2kA4oeHU-qMBlE7bi08ekmpKh3gw6LTe_YPw69hUESthsw9NH11D8JGv-W8IHaUs3S3w.jpg"
 },
 {
 "ch":"astrapress",
@@ -66588,7 +66588,7 @@
 {
 "id":"info_zp/179324/zaporizhzhia",
 "first_t":"2026-12-18T09:55:01+00:00",
-"last_t":"2026-12-18T09:55:01+00:00",
+"last_t":"2026-12-18T09:55:20+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -66605,6 +66605,47 @@
 "url":"https://t.me/info_zp/179324",
 "text":"вибух",
 "role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":208712,
+"t":"2026-12-18T09:55:20+00:00",
+"url":"https://t.me/eyes_everywhere_ua/208712",
+"text":"Був вибух",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilne_kharkiv/108834/kharkiv",
+"first_t":"2026-12-18T10:00:04+00:00",
+"last_t":"2026-12-18T10:00:04+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108834,
+"t":"2026-12-18T10:00:04+00:00",
+"url":"https://t.me/suspilne_kharkiv/108834",
+"text":"43-річний чоловік зазнав поранень через російський удар по Новобаварському району Харкова. За даними очільника ОВА Олега Синєгубова, внаслідок удару також були пошкоджені два приватні будинки та автомобіль",
+"role":"regional",
 "media":null,
 "thumb":null
 }
