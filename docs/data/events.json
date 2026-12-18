@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:20:38Z",
+"updated":"2026-12-18T22:25:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69817,7 +69817,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -69829,10 +69831,49 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/pyE39tu_5PmLEFqc48OXsLHSPjX0Lad35byDSqItojZRTH4wSjmnMwaH1Pt4XSXVDZz2VjZ8A0KKqPT8fmcjw5p1Nms0Qnw1oup56g6DubJbqdOh3VfJ4uohBnFLKAQY5p91z00-QHP7Ca3d-o2sosCvR1trVzh0eIBdHmupUOPiTnlNY-DPi-VxHJpe-allqogwu-m0j7cFluJn2l-5GhMiOMwuBb-WUpe0taLP2qI1Itp5ADvfjMD0AnqZGVfd3G3xRN6tvt31oNqKNimt0qRQd3tLUg4UuEHby12lJY7ueX211TWgKk5Ol04IyckvYHZzs6CPTu_4VGD2_h7nRA.jpg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":209707,
+"t":"2026-12-18T22:24:13+00:00",
+"url":"https://t.me/eyes_everywhere_ua/209707",
+"text":"Наслідки атаки по багатоповерхівці Запоріжжі",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/E4WtAo7sQoBO4mL2EfaUE03K2D_v-FgUnpBoPYLprAtaq6kK8hLJt9jI0ekqBixUfBgVbJaOst7iTBNVY3p_RFHsyMD6AiH35_XL4G4xC37aJpK578kNZiHAzVglULC7ufgyKvNOmJMzdpPUTkgsv0cv340Brk8cu37KgBJ9eWV54Kf9hVzM6nkGXcN09qnds9842TJ4G9q2cyNBGQuiePzfUYGLEgq7zI18cEk47-ybiG6rHi5Wzx434WFbovGsvXYaR7jdJiEJe5jyLKtcTiK_WpulBLGS9x6J4cP3iAUG3ZmwVN6UJm-nzPZifQBfvY35-kAACtp9D311ZjX_6w",
+"followup":true
+},
+{
+"ch":"ivan_fedorov_zp",
+"id":49491,
+"t":"2026-12-18T22:21:10+00:00",
+"url":"https://t.me/ivan_fedorov_zp/49491",
+"text":"‼️Наслідки ворожої атаки на Запоріжжя\n\n#russiaisaterroriststate",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ga20oExxQyWrintbf4oQZZiCOb3K0Rm7FAo39In4fUzgbB_N8f6sALi2lbmLLhCNFmlXTx8TgMuZEGoIOPvcbA4htguT-1O7eCSqrDdjXlQrKl2lhTDGj5ah5-7jWSXZP3aVOU473c2XM4teZBM7L70jlvmHf877DsESeWY_JJUD0uCzXFPUvDd2n80RmlQfiEIpZ20S0wjlE67QHPwS8n3AqTqcHUUCjkwajCqWc_5DTwbgVBwl1TYGfoUYqqpsILMK0uxxN3gQtB_fNQGXbSO7Je5QVQWxJVCETOZ4bJEQwqGQzrGmXvNCpo4hPKxfZbvB8Mks-mesp6w0gvMc-g.jpg",
+"followup":true
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5462,
+"t":"2026-12-18T22:22:44+00:00",
+"url":"https://t.me/ProZaporizhzhia/5462",
+"text":"Ще наслідки ворожого удару по Запоріжжю",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/R6iepTwt0Jqw328qTqkNKa2FjJt2XCFuC_WnvUqxD7hb7i7BR3kx5Lk0eoE06nm7RNrz1OUD6TGLDRNcrzUH6-oK0C43oZan1FnsrOkGRYrpUPk0qBHYx1ciQ_DNdDcdGKolxa4F-nC3rXdoWHxmH34CEpoJf0_W776NQPCGtQsRjfBfVCAq79jzL2_Mqw0L3Pxnfp9efOjbQiJFHCqIrbiPOEfdw6MOoYSfKmVGxGJ09Fxljnx_oyrdpc5aWueBvF1suyZseDA486U5VTNKxT9RdZ57g0DtfUHBOiokziRhG0zc4kPuQ8UzS-4Qo3sIdHA1uFJJZgN2yqM-DVce2w.jpg",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{
+"official":[
+"ivan_fedorov_zp"
+],
+"sources":4
+},
+"followups":3
 },
 {
 "id":"astrapress/134306/rostov",
@@ -69855,7 +69896,7 @@
 "text":"Ростов-на-Дону под масштабной атакой. Очевидцы публикуют кадры со вспышками, звуками сирены и взрывов. РСЧС сообщили о беспилотной опасности в городе.\n\n📸 Прислать фото/видео/информацию: @helloastrabot\nМы заботимся о вашей конфиденциальности и безопасности, и никогда не публикуем видео и фото, которые могут вам навредить.",
 "role":"russia",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/oTPSsVizqALeVh-WHeoBcG3EreehlFN5M0VhroH2zyx8UhaU0VXg-XcSK0OyXj6Dgiv-ReOo4Krda11l2S5Rk6t_MVOEy5NVeLYEpHt3loXhECrgax8rer6V6tBI19TUSSVoNl1z8A4-6CdceoeElw6jhXf56_eEGnZyd9-3mpwMJtswbTwu86rWDlMI3gmrC4m9EVoHtKyM82Tw7BbjSiaXh2iW7XreB_vIn0i5WFMNc_nCv5uLnA_BgwmN3Yjyg61J1tyGhw8RGXZk7kQpga13SkxazGPEzrrgVbLAxsJx7uSSrwWp2RqmuHicUgZ-ppjY6DmHU8lCCwmnJAM6HA"
+"thumb":"https://cdn4.telesco.pe/file/MEEH6xfyxjyqN6hJV4jfy-epQ4JmvDwXfydRjnK5TMyMbqJTtD_COgbhw6Tvb5a5YQVsk3fo7BUrSlVfcnERLo8MgFpk3AJ77OT1Ixag4J30ZWN-9U3BLens1vBhxACD79Oe_90A6YbvJCzw6wJLCih_EfYAuymH89bWb3AFqcYueMCE1OhsjnxK_Ne1SV3grXXcYtmUrSKHgcUGmQv_OKwjt1Yhju-pIE9dNB4bhZtL4pF7hqsa27CXFryyA72JsAox1ONoWMnbteTiuGjO_Fb8G0QB9kK9-0HJlL479IvZhB0rB7Yvuuwedw5nfx022XY4QBhXAuLx_qTRkCmV8Q"
 }
 ],
 "district":null,

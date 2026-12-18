@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:20:38Z",
+"updated":"2026-12-18T22:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38971,6 +38971,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/209698",
 "text":"Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-18T22:23:16+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209705",
+"text":"Пуск КАБ з Донеччини на Новомиколаївку"
+},
+{
+"t":"2026-12-18T22:23:02+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Fastiv",
+"lat":50.076,
+"lon":29.918,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106159",
+"text":"🏍 Київщина: реактивний БпЛА на Фастів зі сходу."
 }
 ]
 }
