@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:00:24Z",
+"updated":"2026-12-18T07:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30467,6 +30467,62 @@
 ],
 "url":"https://t.me/kharkivlife/163481",
 "text":"Молнія на Дергачі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T07:04:26+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105900",
+"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Нову Борову."
+},
+{
+"t":"2026-12-18T07:04:26+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105900",
+"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Нову Борову."
+},
+{
+"t":"2026-12-18T07:05:11+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105901",
+"text":"🏍🛵 БпЛА на Харків з півночі та півдня."
+},
+{
+"t":"2026-12-18T07:05:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108823",
+"text":"БпЛА на Харків з півночі та півдня — Повітряні сили"
 }
 ]
 }
