@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:00:49Z",
+"updated":"2026-12-18T22:05:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69681,7 +69681,7 @@
 {
 "id":"eyes_everywhere_ua/209672/zaporizhzhia",
 "first_t":"2026-12-18T21:48:39+00:00",
-"last_t":"2026-12-18T21:53:38+00:00",
+"last_t":"2026-12-18T22:04:58+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -69773,6 +69773,16 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/UAg2VQzJspYDbxj5Aqp_IxbRCqRPtQPIO4ResPtX6ZAv8IaPgf7ahVrR9YVZoSYH6YMRjLA0zEJkPJQVFiiXI724HeQGOZEPRivatlYWzXANul-t40p_kuvfiRLqlf_04qfzoCrzOwniFtVfh56pSS2QspIRULwvacRyisIdEpo81aGsm3Xx4eGG83DFYNosQjKQ4VyFHEH7YokOMYYoXi0VmhDO32hpC3wiVJOF8dDRx91fnyipK4e20jmK4_ZxW_D7P3ZXGk9S0YtEzW5Ag9iCNu3R91wkn8oWF74OnBH1NDmiDb3_o7ceyREoHR1lA1P5YMJX4TKzUedEbHzFtQ.jpg"
+},
+{
+"ch":"info_zp",
+"id":179429,
+"t":"2026-12-18T22:04:58+00:00",
+"url":"https://t.me/info_zp/179429",
+"text":"❗ Вибух",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -69781,7 +69791,7 @@
 "ivan_fedorov_zp",
 "zoda_gov_ua"
 ],
-"sources":7
+"sources":8
 },
 "followups":1
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:00:49Z",
+"updated":"2026-12-18T22:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38821,6 +38821,60 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/209680",
 "text":"Реактивний повертається з Дніпропетровщини на Солоне"
+},
+{
+"t":"2026-12-18T22:01:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209683",
+"text":"Реактивний на Балабине"
+},
+{
+"t":"2026-12-18T22:03:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66418",
+"text":"Реактивні БпЛА на Запоріжжя з півдня, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-18T22:02:06+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106153",
+"text":"🏍 Реактивний БпЛА на Рівне зі сходу."
+},
+{
+"t":"2026-12-18T22:02:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106154",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
 }
 ]
 }
