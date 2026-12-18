@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:20:21Z",
+"updated":"2026-12-18T21:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38405,6 +38405,72 @@
 ],
 "url":"https://t.me/kpszsu/106145",
 "text":"Одещина: \n🏍 Реактивний БпЛА на Красносілку, Одесу з півночі."
+},
+{
+"t":"2026-12-18T21:21:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209634",
+"text":"БпЛА від Обласної на Мокрянку"
+},
+{
+"t":"2026-12-18T21:21:33+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209635",
+"text":"Реактивний з Дніпропетровщини на Солоне"
+},
+{
+"t":"2026-12-18T21:21:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209636",
+"text":"Молнія далі на Заводи"
+},
+{
+"t":"2026-12-18T21:22:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209637",
+"text":"Реактивний над Островом"
+},
+{
+"t":"2026-12-18T21:20:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243333",
+"text":"⚠️ кар'єри \n «Молнія» над Лівим"
 }
 ]
 }
