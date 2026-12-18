@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:40:21Z",
+"updated":"2026-12-18T21:45:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69613,7 +69613,48 @@
 {
 "id":"dnepr_operativ/120128/dnipro",
 "first_t":"2026-12-18T21:36:41+00:00",
-"last_t":"2026-12-18T21:36:41+00:00",
+"last_t":"2026-12-18T21:40:39+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":120128,
+"t":"2026-12-18T21:36:41+00:00",
+"url":"https://t.me/dnepr_operativ/120128",
+"text":"💥Ще один вибух",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnednipro",
+"id":75781,
+"t":"2026-12-18T21:40:39+00:00",
+"url":"https://t.me/suspilnednipro/75781",
+"text":"Поблизу місця вибуху у кількох будівлях і житлових будинках вибиті вікна, повідомляють кореспонденти Суспільного",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/WFE72SwKvVv9BvvJ1b_0Am7U7G1UNV1olD3wCAwxZrKyBFnG0psxLtk0X6X0uu89IazdjbiDPnd0HX6owiV4K4hMbJpMH6bVxSphbLW0V9z9VhMo9dTGe83evWqjab6c6y0RraqexBaa9S-BzoAfWvWATcn-JiM7DjNJuoUyyZWktzB0uu_UiWFQ2XoOCsan82tyWGbwdlbvnx5yobUcMZwnZeyBjEIUUdCnNctH56w26yo6647WfjIEMREx03qjMfw_526Emp_MeqnkMdmpwHuksxbuaaih2pnfTZUNN9pf8DwpFzd7ae3J2CokPditXm5LNoKjSXjKefFYBCsgPg"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnednipro/75782/dnipro",
+"first_t":"2026-12-18T21:41:46+00:00",
+"last_t":"2026-12-18T21:41:46+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -69624,12 +69665,12 @@
 "weapons":[],
 "reports":[
 {
-"ch":"dnepr_operativ",
-"id":120128,
-"t":"2026-12-18T21:36:41+00:00",
-"url":"https://t.me/dnepr_operativ/120128",
-"text":"💥Ще один вибух",
-"role":"local",
+"ch":"suspilnednipro",
+"id":75782,
+"t":"2026-12-18T21:41:46+00:00",
+"url":"https://t.me/suspilnednipro/75782",
+"text":"У Дніпрі пролунали вибухи",
+"role":"regional",
 "media":null,
 "thumb":null
 }
