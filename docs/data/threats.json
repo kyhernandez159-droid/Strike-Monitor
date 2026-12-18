@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T12:30:27Z",
+"updated":"2026-12-18T12:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -33836,6 +33836,76 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/208860",
 "text":"В Запорізькій області чи чорних дир наставили, чи незрозуміло що.\n\nРеактивні просто зникають в області 😄"
+},
+{
+"t":"2026-12-18T12:31:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208866",
+"text":"Ймовірно Герань-5 К5-К"
+},
+{
+"t":"2026-12-18T12:31:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208868",
+"text":"Полуторка ФПВ по трасі в бік космосу"
+},
+{
+"t":"2026-12-18T12:33:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208871",
+"text":"Уважно. ФПВ залітає по трасі на космос з кільця\nвздовж космічної летить\nаТБ на кт Космос"
+},
+{
+"t":"2026-12-18T12:34:19+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106008",
+"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
+},
+{
+"t":"2026-12-18T12:34:19+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106008",
+"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
 }
 ]
 }
