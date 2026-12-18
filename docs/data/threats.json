@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T16:55:18Z",
+"updated":"2026-12-18T17:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -35909,6 +35909,86 @@
 ],
 "url":"https://t.me/kpszsu/106073",
 "text":"🏍 Реактивний БпЛА на півночі Рівненщини, курс на н.п.Деражне."
+},
+{
+"t":"2026-12-18T16:56:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242983",
+"text":"1 «Молнія» Богатирівка\n1 реактив досі над руслом біля Біленького"
+},
+{
+"t":"2026-12-18T16:59:27+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/242984",
+"text":"На Дніпропетровщині 2 реактивних дебіла з Орла\n\nСлідкуємо"
+},
+{
+"t":"2026-12-18T16:59:27+00:00",
+"region":"Oryol",
+"country":"RU",
+"city":"Oryol",
+"lat":52.968,
+"lon":36.069,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/242984",
+"text":"На Дніпропетровщині 2 реактивних дебіла з Орла\n\nСлідкуємо"
+},
+{
+"t":"2026-12-18T16:55:32+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106074",
+"text":"🏍 Реактивний БпЛА на півдні Вінниччини, курс на н.п.Вапнярка."
+},
+{
+"t":"2026-12-18T16:56:19+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106075",
+"text":"🏍 Реактивний БпЛА на Синельникове на Дніпропетровщині з півночі."
+},
+{
+"t":"2026-12-18T16:57:34+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Starokostiantyniv",
+"lat":49.756,
+"lon":27.209,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106076",
+"text":"🏍 Реактивний БпЛА на заході Хмельниччини, курс на Старокостянтинів."
 }
 ]
 }
