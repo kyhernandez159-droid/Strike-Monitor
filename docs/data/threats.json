@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T19:25:18Z",
+"updated":"2026-12-18T19:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36535,6 +36535,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/243161",
 "text":"Борт на пускові КАБ по Оріхівщині"
+},
+{
+"t":"2026-12-18T19:26:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209428",
+"text":"Пуски КАБ курсом на Оріхів."
+},
+{
+"t":"2026-12-18T19:29:40+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106096",
+"text":"Кіровоградщина: \n🏍 Реактивний БпЛА на Новоукраїнку зі сходу."
 }
 ]
 }
