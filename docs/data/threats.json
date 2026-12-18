@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T15:25:18Z",
+"updated":"2026-12-18T15:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -35215,6 +35215,48 @@
 ],
 "url":"https://t.me/kpszsu/106049",
 "text":"🏍 Реактивні БпЛА у південно-західний район Київщини з Черкащини."
+},
+{
+"t":"2026-12-18T15:27:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66393",
+"text":"Реактивний БпЛА курсом на Запоріжжя з півночі — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T15:27:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106050",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-18T15:28:35+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106051",
+"text":"🏍 Реактивні БпЛА на Нові Білокоровичі та Ємільчине на Житомирщині."
 }
 ]
 }
