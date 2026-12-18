@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T12:15:19Z",
+"updated":"2026-12-18T12:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -33728,6 +33728,60 @@
 ],
 "url":"https://t.me/kpszsu/106005",
 "text":"🏍🛵 БпЛА на Запоріжжя з півдня та сходу."
+},
+{
+"t":"2026-12-18T12:14:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208816",
+"text":"по КАБ в області\n\nСофіївка\nВікторівка"
+},
+{
+"t":"2026-12-18T12:17:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208824",
+"text":"Герань-5 К5-К"
+},
+{
+"t":"2026-12-18T12:17:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208826",
+"text":"Пуск КАБ напрямок Комишуваха"
+},
+{
+"t":"2026-12-18T12:19:31+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208833",
+"text":"Ще реактивний з Луганська в напрямку Дніпропетровщини\n\nКурс на попередніх реактивів схожий"
 }
 ]
 }
