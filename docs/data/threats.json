@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T20:15:44Z",
+"updated":"2026-12-18T20:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -37343,6 +37343,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81121",
 "text":"Група реактивних БпЛА з Херсонщини курсом на Миколаїв — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-18T20:17:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209531",
+"text":"Пуски КАБ з-під ТОТ Малинівки на Новомиколаївку"
+},
+{
+"t":"2026-12-18T20:17:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/243238",
+"text":"Пуск КАБ на Терсянку/сусідів"
+},
+{
+"t":"2026-12-18T20:18:12+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106115",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
+},
+{
+"t":"2026-12-18T20:18:12+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106115",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
+},
+{
+"t":"2026-12-18T20:17:24+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163532",
+"text":"БпЛА на Ізюм\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
