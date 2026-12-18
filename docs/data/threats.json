@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:15:41Z",
+"updated":"2026-12-18T21:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38335,6 +38335,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81134",
 "text":"Реактивний БпЛА на Миколаївщину/Одещину з Чорного моря — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-18T21:16:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243327",
+"text":"«Молнія» на Житломасив"
+},
+{
+"t":"2026-12-18T21:16:30+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106143",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T21:16:30+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106143",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T21:18:15+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106144",
+"text":"🏍 Група реактивних БпЛА на Дніпро зі сходу."
+},
+{
+"t":"2026-12-18T21:19:11+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106145",
+"text":"Одещина: \n🏍 Реактивний БпЛА на Красносілку, Одесу з півночі."
 }
 ]
 }
