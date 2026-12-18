@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T02:00:37Z",
+"updated":"2026-12-18T02:05:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -28149,6 +28149,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208379",
 "text":"КАБ на Комишуваху повз ЛБЗ"
+},
+{
+"t":"2026-12-18T02:03:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208398",
+"text":"Молнія від Полуторки на Космос"
+},
+{
+"t":"2026-12-18T02:04:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208399",
+"text":"Пуск КАБ з під Токмаку вектор на русло"
+},
+{
+"t":"2026-12-18T02:04:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242410",
+"text":"«Молнія» повз Балабине на Космос"
 }
 ]
 }
