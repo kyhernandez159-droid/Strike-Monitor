@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T10:15:22Z",
+"updated":"2026-12-18T10:20:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66617,12 +66617,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":208734,
+"t":"2026-12-18T10:16:06+00:00",
+"url":"https://t.me/eyes_everywhere_ua/208734",
+"text":"Наслідки атаки русні",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nQoi6wL5QglCnol1dqjIpzLnPTVmpJVvD7EEYM9pgtPdGIyx5PPD4aKsfk_E6IRFNwgzRyvsNplrjygpURtfLUs5ugzfjKx_Ur4g5Mf3-rGIHztfNoEDu21jMMonBGqWBl0--Bp0_En-kPP6PaTXcVv9BZiw-6S7FDwbnr-whS8zi0ojZx9dAAq3sDEe3jtbNE3_v_noaTzeFsTPQLb7tJRikqJ_i4cWLs-uwOBCWChkdSY4oRCyMe1GQmUQVr4jfWwPumdGBOxE1pqzbYzPYzGTsAVgpLq8hEpM5V1bvFiakSUSgQ3Xj488l5jaKFe7X6wrprXLbvep2VqCxJo99g.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"suspilne_kharkiv/108834/kharkiv",
