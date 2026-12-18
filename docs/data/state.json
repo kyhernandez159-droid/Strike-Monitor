@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208573,
-"operatyvnohlep":242573,
+"eyes_everywhere_ua":208578,
+"operatyvnohlep":242575,
 "info_zp":179292,
 "suspilnezaporizhzhya":66348,
 "yuzhny_front_ZOV":29104,
@@ -29,16 +29,16 @@
 "kharkivlife":163479,
 "ihor_terekhov":5226,
 "suspilnednipro":75713,
-"dnepr_operativ":120075,
+"dnepr_operativ":120077,
 "vilkul":19136,
 "suspilneodesa":84835,
 "odesa_infoo":76980,
 "vitaliy_klitschko":8458,
 "suspilnesumy":49944,
 "suspilnemykolaiv":81088,
-"suspilnepoltava":56788,
+"suspilnepoltava":56789,
 "poltavskaODA":79260,
-"suspilnecherkasy":78010,
+"suspilnecherkasy":78011,
 "suspilnekherson":85780,
 "suspilnelviv":30797,
 "belgorod01":106603,
@@ -46,7 +46,7 @@
 "ivan_fedorov_zp":49489,
 "prozaporizhzhia":5439,
 "AMK_Mapping":42124,
-"GeneralStaffZSU":43224
+"GeneralStaffZSU":43225
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -232,12 +232,13 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-18T05:01:22+00:00",
-"last_t":"2026-12-18T06:36:18Z",
+"last_t":"2026-12-18T06:44:14Z",
 "major":false,
 "why":[],
 "event_ids":[
 "dnepr_operativ/120067/dnipro",
 "dnepr_operativ/120075/dnipro",
+"dnepr_operativ/120077/dnipro",
 "dnipropetrovskaODA/34107/dnipro",
 "dnipropetrovskaODA/34107/nikopol",
 "dnipropetrovskaODA/34107/pavlohrad",
@@ -407,10 +408,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T06:40:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-18T06:45:23Z",
+"errors":[],
 "firms_last":"2026-12-18T05:55:18Z",
 "archive_queue":[],
 "archived":{
@@ -771,7 +770,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467007
+"suspilne.media":1467013
 },
 "frontline_last":"2026-12-18T03:25:30Z",
 "geoconfirmed_last":"2026-12-18T05:50:20Z",
