@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T14:10:21Z",
+"updated":"2026-12-18T14:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -34474,6 +34474,60 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66387",
 "text":"Російську реактивну систему залпового вогню  БМ-27 «Ураган» уразили оператори 413-го полку Сил безпілотних систем «Рейд» на тимчасово окупованій території Запор"
+},
+{
+"t":"2026-12-18T14:11:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/242896",
+"text":"Ударник Осіпок, не реактивний"
+},
+{
+"t":"2026-12-18T14:12:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66388",
+"text":"БпЛА над Запоріжжям! — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T14:11:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106034",
+"text":"🏍🛵 БпЛА над Запоріжжям!"
+},
+{
+"t":"2026-12-18T14:13:06+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106035",
+"text":"🏍 Реактивний БпЛА на Ржищів з північно-східного напрямку на Київщині."
 }
 ]
 }
