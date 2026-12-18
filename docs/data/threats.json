@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T11:10:21Z",
+"updated":"2026-12-18T11:15:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -33273,6 +33273,62 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/77143",
 "text":"Реактивні пускають, інтервал 5-10 хвилин ,тож це скоріш за все на цілий день⚠️"
+},
+{
+"t":"2026-12-18T11:11:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208784",
+"text":"Маяк фпв"
+},
+{
+"t":"2026-12-18T11:12:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208785",
+"text":"на бш пішла \n\nймовірно КВС (Фпв в кільці)"
+},
+{
+"t":"2026-12-18T11:10:49+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105992",
+"text":"🏍 Реактивний БпЛА в напрямку Вапнярки з півдня на Вінниччині."
+},
+{
+"t":"2026-12-18T11:13:43+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105993",
+"text":"🛵 БпЛА на південь Одещини з моря."
 }
 ]
 }
