@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T11:30:25Z",
+"updated":"2026-12-18T11:35:15Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66944,7 +66944,7 @@
 {
 "id":"info_zp/179356/zaporizhzhia",
 "first_t":"2026-12-18T11:24:23+00:00",
-"last_t":"2026-12-18T11:25:57+00:00",
+"last_t":"2026-12-18T11:32:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -66952,6 +66952,7 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
+"civilian",
 "residential"
 ],
 "weapons":[],
@@ -66995,6 +66996,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/HHeQG8aNWz4JGZ7NDcSh7iIE_AEdEIyA15oE_abTgwFoU2Vodk3hNNAkEeipDGQwW9CMzouN34RtHQOgrLRDlyNrt7sIfv9xucKCrW0pZGDbUQ2tK15csjzqf2EWh2NuZLU1F-yUOPmaQWhAoQD9Ur5-YK1bV99zST-QCb1edEMhJQXYlYRdZlqgYxuirUesR6h2b83v6m9kPql1JkpZpFVSGj3k3mfVC6Q29uwRpDJvFIB96Ltt5HR_Eado2Tm9pNCxnQBHXxXwMOYxH38ZuA4n7kKwiumCDVMbymTnFNWF0UDgQ7tRj_2k3jpk74FC956OGfZaxL5D-G3-bg8Scg.jpg"
+},
+{
+"ch":"astrapress",
+"id":134259,
+"t":"2026-12-18T11:32:23+00:00",
+"url":"https://t.me/astrapress/134259",
+"text":"Два человека ранены в результате удара ВС РФ в Запорожье, — ОВА\n\n«Два человека — мужчина и 75-летняя женщина — ранены в результате очередной атаки врага на Днепровский район Запорожья. Удар пришелся по частному сектору. Поврежден дом», — сообщил исполняющий обязанности руководителя Запорожской областной военной администрации Михаил Семикин.\n\nВ ГСЧС сообщили, что в том же Днепровском районе сегодня",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ZEeGG47XUbT3SsHT3ZcUonvEDOwDGCJJWu6xolCXnTXl-FfloMQM3k_BHVtBB_k6dRkOIQ2C8LopkaYpa0Kr5G0AlmqC8TySsh2dyrtQ6yLPCB74cnBAWjZXhkuwtcxNKqpsX82XKr0f2Px4wXYGenzMSKURAug2PkeSxhJcIxsj5q3mwbFwC7DaMHRSu1bRugSYoRBtJYY5O61ntvpbUS0XKwqR3Kf9JXUXWQcRgO4zy1CXgOzIrjQuUwQmvItPuWKwhq4IaiJ195sEhr0YNPqgJRrfjgZPoaszlkX8g9zEqAhaPAQH4qEar72qJ_1AZDPF236TRaGg4t-9bDkG9Q.jpg"
 }
 ],
 "district":"Dniprovskyi",
@@ -67002,7 +67013,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]
