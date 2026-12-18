@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T02:45:23Z",
+"updated":"2026-12-18T02:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -28495,6 +28495,48 @@
 ],
 "url":"https://t.me/kpszsu/105835",
 "text":"🏍 Миколаївщина:   реактивні БпЛА на південь області з акваторії Чорного моря"
+},
+{
+"t":"2026-12-18T02:48:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242425",
+"text":"БпЛА на Піски з півдня"
+},
+{
+"t":"2026-12-18T02:50:02+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105836",
+"text":"🏍 Житомирщина: реактивні БпЛА повз Овруч, Сарни курсом на Рівненщину"
+},
+{
+"t":"2026-12-18T02:50:02+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105836",
+"text":"🏍 Житомирщина: реактивні БпЛА повз Овруч, Сарни курсом на Рівненщину"
 }
 ]
 }
