@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:10:23Z",
+"updated":"2026-12-18T21:15:41Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -40708,7 +40708,7 @@
 "text":"‼️Семеро людей, у тому числі одна дитина, постраждали внаслідок ворожої атаки на Запоріжжя. \n\nросіяни ударили керованими авіабомбами по обласному центру. Є руйнування житла та нежитлових будівель. \n\nУсім постраждалим надається необхідна медична допомога.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/P45Zn-u_CSJzaIT9gi9jdeSw5SYwqBBM7YALLf5ZO27Ds_RWTAvpniinpDaAoXuET4hM-NBbRNixWpoClZqsgKZX8FL0mLQP8LnKc9pDOCX929bBgbbhtRvVCaVfy18Ox3zo3oUig8rRK4QGXHGBYZWaY3Jjq5P2GsW7_DOa8SffjaGwtpV_loUyUhifxDdXhadH8atygY-npEVkDFki6yTk5lTbXwMEdsmqwIpIki_lUzj_AMtOj4yQlx5V4AkoLxB_UsqeOny3Ip_JyAAzcKeuixshPi-EG4-_S8JowPthKbodYFflJCiS_F_Piy6Wp4LpQ9uCbW4tBVS7DbhEkg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Dx_vEi74ul9xzYu2_OrBtYglW6OD5zsS0Xm0NobVAswZsie1F_YaFe4_j6CiJ8he0ZqiQRxgtbL3ECzT6hHnBzJw8s_vn3FjtVYiti2upfD7sRNvSKv27qzaFfnben8slMZX4gxLSG2V-3h5iC8QOy95Z4IZekey7kdVGDW1lYRkPWwgaBIt-bIcl6q-tWFmw6jqGMgZjpizhbXHZbOVy91blLZuNFkLvzaX7F8ZhAdbQVi5vvEx_GIzqOcKZUYFuP_GOS0sCcOxjS4xixVbCr4-5zhwROgAeVv1xblG-eeYMaswSQTk1tSiIQszXRuklQ7wMUubeZ7ykTC0aN5CEw.jpg"
 }
 ],
 "district":null,
@@ -69497,6 +69497,36 @@
 "role":"national",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"dnepr_operativ/120121/dnipro",
+"first_t":"2026-12-18T21:14:00+00:00",
+"last_t":"2026-12-18T21:14:00+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[
+"residential",
+"civilian"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":120121,
+"t":"2026-12-18T21:14:00+00:00",
+"url":"https://t.me/dnepr_operativ/120121",
+"text":"Після чергових ударів по середмістю постраждали 100-й ліцей та корпус Мистецько-художнього коледжу культури. \n\nЗачепило навіть двері дитячої батутної школи. У деяких прилеглих багатоповерхівках також повилітали вікна. \n\nОбстеження тривають.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/g0L-BIIky-maDY-9I2ualBA605z2W_PxYQTA-BAqX1RUxYzE8t_hTZeUXOwAuSTWPKM7qi9Bhq3a0zPccYyaHX29N4XTIZUqGwYlRnmx28065HUuoODlGF4rgrN4qgo_dSKQQ8YPuw90AvA7Jq8d8igSaEBTxs2cDBETl1c1l0Y3B6qND5VNrfrNpY_G31YOj3FZCIaPY9Ya4NMtCgddyybgRyuKbOA9qareQFk5DZtN3nS26pe3B7IEbG1iR_b3RtXv11DmRaMrvU7ddOoj-QKq9Iqbxz2GZQjRIJIQeOReMz77rTujo7FrsVlc9dUTXwCD2641bevXR1YSrchK2A.jpg"
 }
 ],
 "district":null,
