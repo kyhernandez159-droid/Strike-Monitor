@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T20:10:20Z",
+"updated":"2026-12-18T20:15:44Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69065,11 +69065,21 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/BxM9k2_ZG_0oG6q_ibPBH7CoB0pLEjSxGN5U7lrLnm-kbDU_Nn92Sa0A0T8TELAlY5b0KcTvgIkaU0-k8OHZwUpkLZAR5OQJELBPVYQMFnRv3-WMDFy-_7bPS2pplp1dP1gRwdTLscOCw2H1LDvXNuA9mcrl1pcpzdv6LKINexdvldaAgGR03r6a3u9zNuz_wqOomb28xFuMS3rxsinCiVnLjRoWGn4B74wq4PL9euQSmIi__7ayY5CwlWXKhSh_AI3K8MzZgrGIznpyS4vpkvfgVB0BhbpzIsxBXCsA628Om9-luI3elrbTQabxxT8ClvhQjdJaX3q7fVQkBzXJTg.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1467454,
+"t":"2026-12-18T19:52:02Z",
+"url":"https://suspilne.media/dnipro/1467454-cerez-ataku-rf-po-centru-dnipra-poraneno-dvoe-ludej-poskodzeno-korpus-koledzu/",
+"text":"Через атаку РФ по центру Дніпра поранено двоє людей, пошкоджено корпус коледжу. Ввечері 18 грудня війська РФ атакували Дніпро, внаслідок чого пошкоджено корпус коледжу, є поранені. У стані середньої тяжкості до лікарні доставили 17-річного хлопця та 48-річного чоловіка",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -69119,6 +69129,33 @@
 "url":"https://t.me/info_zp/179421",
 "text":"❗ Вибухи",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnemykolaiv/81123/mykolaiv",
+"first_t":"2026-12-18T20:14:08+00:00",
+"last_t":"2026-12-18T20:14:08+00:00",
+"place_key":"mykolaiv",
+"city":"Mykolaiv",
+"region":"Mykolaiv",
+"country":"UA",
+"lat":46.975,
+"lon":31.995,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnemykolaiv",
+"id":81123,
+"t":"2026-12-18T20:14:08+00:00",
+"url":"https://t.me/suspilnemykolaiv/81123",
+"text":"Вибух було чутно у Миколаєві, повідомляють кореспонденти Суспільного.",
+"role":"regional",
 "media":null,
 "thumb":null
 }
