@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T19:50:42Z",
+"updated":"2026-12-18T19:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -68973,7 +68973,7 @@
 "text":"Двоє людей постраждали через ворожу атаку.\n\nУ стані середньої тяжкості до лікарні доставили 17-річного хлопця та 48-річного чоловіка.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/KGuTYpmWEm939t15KFVhKNs8nNEwPRuhBjtNUcGjXUfBv5F1q24qOLZciCpwIBHcdS21GBRy0QvpD95ovqgm9WQtZyNSz0gR0IHlqh8ZFqVopr7cVxnovCfFUNQ9nljj1muVXz2axTlyu9Bvur_V0dMVOAKnqaWLfrNZ_N0wTBDo2ZJ0spE80lBXfrG6xJbxImYAfnuadLe0W2IAVOG-vx6JHHsShKMRu4-ZvU3FrMCvA8u2D-lB3ZqnqMuROQfBAtjjZZv5qsyhZuInZ2nJCwnGZXvfiUYs0i7Ds-cPPHFYIVrq1K-69jedi48QEC_4vCoOSv-t6b666zV8_6KS6g.jpg"
 }
 ],
 "district":null,
@@ -68987,7 +68987,7 @@
 {
 "id":"suspilne.media/1467448/zhytomyr",
 "first_t":"2026-12-18T19:41:10Z",
-"last_t":"2026-12-18T19:41:10Z",
+"last_t":"2026-12-18T19:54:36+00:00",
 "place_key":"zhytomyr",
 "city":"Zhytomyr",
 "region":"Zhytomyr",
@@ -68995,8 +68995,8 @@
 "lat":50.254,
 "lon":28.658,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[
 "drone"
@@ -69011,10 +69011,25 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83502,
+"t":"2026-12-18T19:54:36+00:00",
+"url":"https://t.me/dsns_telegram/83502",
+"text":"❗Під час ліквідації наслідків чергової російської атаки у Житомирі надзвичайники врятували та надали допомогу чотирьом людям, серед яких – дитина!\n\nУсіх постраждалих медики госпіталізували.\n\nВнаслідок ворожої атаки знищені два приватні житлові будинки та пошкоджена господарча споруда. Виникла пожежа.\n\nРятувальники провели пошуково-рятувальні роботи та ліквідували пожежу. Піротехніки обстежили тери",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/lj6saEUNzu8kSV36o8xFuJ4AB0pUHiZm8b6aTBgwMuj7-lW8ngG0KqpuEIuMC3fRtmv_xM3AH9En2-L05iM2BB52fvJL2FYEPZccWTqxIPcGd_ITB4vPR3zyDM-duNE-8n_0lIqp0Gkwq5qOwnCEjtm05HlkFxWpHrDtMxkpg8f8UKNvoza_Za60YGM-OJVOdO13F3KsQ9b3l5b_NHAR52lFzaxak85PKSAuDYPX5Eb7q7Axsy__pasgjxw4KymVFk16ttSZ85Y2n8gn71Q9wb_JHScd5fzNgcj4Rgd3cHf_SoUjZYMPiP7oVB0uem6YzAvNIgVXWJC3SDoMqIVO9g"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+}
 },
 {
 "id":"suspilnednipro/75772/dnipro",
