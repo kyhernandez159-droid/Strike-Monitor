@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T18:05:40Z",
+"updated":"2026-12-18T18:10:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -68250,7 +68250,8 @@
 "text":"Бьем на поражение ⚔️\n\nРасчет «Мсты-Б» из состава 80-го гвардейского танкового полка группировки «Центр» накрыл группу пехоты ВСУ на Днепропетровском направлении.\n\n🔹 Канал Минобороны России в MAКС – источник мощных новостей",
 "role":"russia_official",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/jx_qGFfF3vTWqMr2fS7XimK-no9ADXkZtRmbiPK3xWT4RTPd8eO8Ia5HFZtyVnHQTaIkSkS97e32MPK-wN29yjzfkCWdK92fF3mDReIqHbEDEgYin8T3eS9nUnUOtnJobjFiL3kdeyGZiPOYJyYovM0AH8r3x12kK4KhVCNYE0v8fUo_yjJWoINZas2cPyM-CHwKcbYA658CChI0BDTLYCHAjznttbJeOToEwo9i3gAhvgNg88g10Z8ocbZV7k0x6ea6JpLYBM_90_PDNRzxhYgsc0Nf2Mu4_7phfRoVlXvYxaqSMe_oy3TbpmyfrcKDWtXJYPsuJ-WCTmCxrNhCCw"
+"thumb":"https://cdn4.telesco.pe/file/jx_qGFfF3vTWqMr2fS7XimK-no9ADXkZtRmbiPK3xWT4RTPd8eO8Ia5HFZtyVnHQTaIkSkS97e32MPK-wN29yjzfkCWdK92fF3mDReIqHbEDEgYin8T3eS9nUnUOtnJobjFiL3kdeyGZiPOYJyYovM0AH8r3x12kK4KhVCNYE0v8fUo_yjJWoINZas2cPyM-CHwKcbYA658CChI0BDTLYCHAjznttbJeOToEwo9i3gAhvgNg88g10Z8ocbZV7k0x6ea6JpLYBM_90_PDNRzxhYgsc0Nf2Mu4_7phfRoVlXvYxaqSMe_oy3TbpmyfrcKDWtXJYPsuJ-WCTmCxrNhCCw",
+"archive":"https://web.archive.org/web/2/https://t.me/mod_russia/70082"
 },
 {
 "ch":"suspilne.media",
@@ -68260,7 +68261,8 @@
 "text":"35 ударів РФ по Дніпропетровщині: пошкоджені енергооб'єкт, підприємство, автобус. Упродовж 18 грудня війська РФ завдали 35 ударів по території Дніпропетровщини. Застосували артилерію, безпілотники та десятки FPV-дронів",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/dnipro/1467406-35-udariv-rf-po-dnipropetrovsini-poskodzeni-energoobekt-pidpriemstvo-avtobus/"
 }
 ],
 "district":null,
@@ -68707,6 +68709,49 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"suspilnednipro/75762/dnipro",
+"first_t":"2026-12-18T18:09:32+00:00",
+"last_t":"2026-12-18T18:09:40+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnednipro",
+"id":75762,
+"t":"2026-12-18T18:09:40+00:00",
+"url":"https://t.me/suspilnednipro/75762",
+"text":"У Дніпрі чути вибухи\n\nУ Повітряних силах ЗСУ попереджали про рух реактивного БпЛА в напрямку міста",
+"role":"regional",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75762"
+},
+{
+"ch":"dnepr_operativ",
+"id":120109,
+"t":"2026-12-18T18:09:32+00:00",
+"url":"https://t.me/dnepr_operativ/120109",
+"text":"💥Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120109"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
 }
 ]
 }
