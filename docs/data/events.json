@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T15:00:55Z",
+"updated":"2026-12-18T15:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -44975,7 +44975,7 @@
 "text":"❗️Внаслідок ворожої атаки у постраждалих діагностовано вибухові травми, множинні осколкові поранення обличчя, голови, кінцівок і тулуба, а також черепно-мозкові травми та контузії. \n\nВсім надають необхідну медичну допомогу.\n\n~\n\nІван Федоров \nРада Оборони Запорізької області",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/ZozJrELFBIjpVBtcVZ0_KFtLNx5gMPNo5bNSLQx89PUTuMmKv2Nd6jax3TZT4Hce0lzLztqr_ofKL88pXUY5TvM0jwuu7iQfg-CBLliiWrS7o9F2B1r4sQ1-iJ-0yh7MqiS_Ds6tv2QnkMspAqO0x-pwuARbrnhJqNBEf-AGTm5VCroMPd3O1KnB5RujDeP1r2P9OxpvnYu5IV4xzJEiXD6STBrFGk1m1rCUA6Wp_fFAwVXz_fLRtweFjtpgZPksFCMjtSA_yBCQNvO_kEvm7wCxc-sM-bPurE6sC5gDSnpYKqZW2Lff_73OmlC_1-xTEFSLNE6LewrJweGbKGKr1Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/NwinMtZR_HqEHlpY_0qaAOMXG92u7CrSNo-QJ0lmge6S21zCY16VggxqKWKiN-zn2d5Z7QXyKVqqoJ1A6A9GZnkuSqKe1bjrs9a0ChAEiHu2IJu4S8HCvd1iBHr7Pm191Xu3exH_xxlndMJ8zvumV-NsUBQGpwwX997qJWfxLn2S8cNuOGLt00qXQ9GONZ1WVu3jf23QdUZf7YxNa54cK2FVS34jeO4Y9K55_Bd1JKt70at33yVvbRk8QE2vHWtsfIW9Y1O8U3tT4dFrDPVh_r8wx0oLeB5BmG-e2-VXxYO9gL9LR2ti4YZ2oGKLzL80p8nYITK_guyds8pzx0btKQ.jpg"
 },
 {
 "ch":"odeskaODA",
@@ -67930,7 +67930,7 @@
 {
 "id":"info_zp/179387/zaporizhzhia",
 "first_t":"2026-12-18T14:51:08+00:00",
-"last_t":"2026-12-18T14:52:51+00:00",
+"last_t":"2026-12-18T15:03:58+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -67979,6 +67979,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":209129,
+"t":"2026-12-18T15:03:58+00:00",
+"url":"https://t.me/eyes_everywhere_ua/209129",
+"text":"Вкотре за сьогодні росіяни атакували Дніпровський район Запоріжжя. \n\nПоранено 61-річну жінку. Медики надають усю необхідну допомогу.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
@@ -67986,7 +67996,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]
