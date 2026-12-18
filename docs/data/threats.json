@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T06:55:17Z",
+"updated":"2026-12-18T07:00:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30413,6 +30413,60 @@
 ],
 "url":"https://t.me/kpszsu/105896",
 "text":"🛵 Київщина - ударні БпЛА повз Володарку, курсом на захід"
+},
+{
+"t":"2026-12-18T06:57:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208591",
+"text":"Реактивний кружляє"
+},
+{
+"t":"2026-12-18T06:56:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242582",
+"text":"БпЛА «Молнія» Космос"
+},
+{
+"t":"2026-12-18T06:54:34+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105897",
+"text":"🏍 Реактивний БпЛА на заході від Білої Церкви, курс на північ."
+},
+{
+"t":"2026-12-18T06:57:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163481",
+"text":"Молнія на Дергачі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
