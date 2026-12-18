@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T10:20:20Z",
+"updated":"2026-12-18T10:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -32759,6 +32759,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/242672",
 "text":"🏍 БпЛА курсом на Новоолександрівку"
+},
+{
+"t":"2026-12-18T10:23:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208742",
+"text":"Пуски КАБ курсом на Малокатеринівку."
+},
+{
+"t":"2026-12-18T10:23:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/242674",
+"text":"Пуски КАБ вектором на Малокатеринівку/Кушугум"
+},
+{
+"t":"2026-12-18T10:23:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179333",
+"text":"❗️Загроза КАБ — уважно!"
+},
+{
+"t":"2026-12-18T10:20:18+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105980",
+"text":"🏍 Реактивні БпЛА на Житомирщині:\n- з півдня курсом на Малин;\n- на сході від Коростеня, курс на Іршанськ."
 }
 ]
 }
