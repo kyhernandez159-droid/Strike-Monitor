@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T05:55:18Z",
+"updated":"2026-12-18T06:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30057,6 +30057,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/76967",
 "text":"Нагадування два реактивних Подільський район\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-18T05:58:21+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105884",
+"text":"🏍Київщина реактивний БпЛА повз Козин на Київ"
+},
+{
+"t":"2026-12-18T05:58:21+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105884",
+"text":"🏍Київщина реактивний БпЛА повз Козин на Київ"
+},
+{
+"t":"2026-12-18T05:59:30+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105885",
+"text":"🏍 Київ: реактивний БпЛА на Бортничі"
+},
+{
+"t":"2026-12-18T05:59:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76978",
+"text":"Савранське другий реактивний вилітає\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
