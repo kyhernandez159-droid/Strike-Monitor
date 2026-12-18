@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T08:40:18Z",
+"updated":"2026-12-18T08:45:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -65935,7 +65935,9 @@
 "country":"UA",
 "lat":46.975,
 "lon":31.995,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -65957,12 +65959,24 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnemykolaiv",
+"id":81098,
+"t":"2026-12-18T08:41:44+00:00",
+"url":"https://t.me/suspilnemykolaiv/81098",
+"text":"На фото — наслідки російської атаки, через яку пошкоджені багатоквартирні і приватні будинки в одному з районів Миколаєва. \n\nНа місцях працюють комунальники, які ліквідовують наслідки обстрілу.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/VmaSHz5wIKbTgNSddbfDBmdWRUOsoPDUpZnl4ybHhCOv8JN9q5sg51Ac-V3DWtXCnDAavxw1gmOgrvs1ErfsKCHwltJOQe1PZcPNXAhyR_IQiNVL5GIvgUMGKztqdqWjLdAKjZXn4w3h6sPiE_eLDkFjXiPZAYZzffEvsJWzgsyLk68Jsuvkmu0Es5It338no3Oli0V-yg3o8QWhG0Y0ROKuFVQq45UKwRa61aUypnkk6Pc4tBzrmcnPNyIFPNtfH55QELDxt4GBCXZt7ARdcA4mGP7Ryc54fm449zKIpdrjl2joMKOYQ3PZqgHocQ0c4drEfdNK8OJpP_tnfwv_KA.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"eyes_everywhere_ua/208634/zaporizhzhia",
