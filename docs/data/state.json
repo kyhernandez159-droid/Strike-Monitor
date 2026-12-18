@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":209778,
-"operatyvnohlep":243420,
+"eyes_everywhere_ua":209779,
+"operatyvnohlep":243421,
 "info_zp":179430,
 "suspilnezaporizhzhya":66419,
 "yuzhny_front_ZOV":29113,
 "kpszsu":106170,
 "suspilnenews":81254,
 "astrapress":134309,
-"zoda_gov_ua":70154,
+"zoda_gov_ua":70155,
 "synegubov":28787,
 "dnipropetrovskaODA":34149,
 "odeskaODA":23266,
@@ -26,8 +26,8 @@
 "bazabazon":51822,
 "shot_shot":103312,
 "suspilne_kharkiv":108876,
-"kharkivlife":163548,
-"ihor_terekhov":5229,
+"kharkivlife":163551,
+"ihor_terekhov":5230,
 "suspilnednipro":75785,
 "dnepr_operativ":120129,
 "vilkul":19154,
@@ -44,14 +44,14 @@
 "belgorod01":106658,
 "kurskadm":114365,
 "ivan_fedorov_zp":49494,
-"prozaporizhzhia":5469,
+"prozaporizhzhia":5470,
 "AMK_Mapping":42164,
 "GeneralStaffZSU":43230
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-18T22:47:19Z",
+"last_t":"2026-12-18T23:25:49Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -172,6 +172,7 @@
 "eyes_everywhere_ua/209672/zaporizhzhia",
 "eyes_everywhere_ua/209722/zaporizhzhia",
 "eyes_everywhere_ua/209752/zaporizhzhia",
+"eyes_everywhere_ua/209779/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -315,10 +316,11 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-18T22:40:48+00:00",
-"last_t":"2026-12-18T23:24:43Z",
+"last_t":"2026-12-18T23:26:56Z",
 "major":false,
 "why":[],
 "event_ids":[
+"kharkivlife/163551/kharkiv",
 "suspilne_kharkiv/108868/kharkiv",
 "suspilne_kharkiv/108869/kharkiv",
 "suspilne_kharkiv/108876/kharkiv"
@@ -463,7 +465,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T23:25:18Z",
+"last_run":"2026-12-18T23:30:42Z",
 "errors":[],
 "firms_last":"2026-12-18T22:40:22Z",
 "archive_queue":[],
@@ -834,7 +836,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467469
+"suspilne.media":1467472
 },
 "frontline_last":"2026-12-18T21:40:21Z",
 "geoconfirmed_last":"2026-12-18T22:10:20Z",
