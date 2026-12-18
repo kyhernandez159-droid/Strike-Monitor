@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":209147,
-"operatyvnohlep":242946,
-"info_zp":179391,
+"eyes_everywhere_ua":209153,
+"operatyvnohlep":242953,
+"info_zp":179393,
 "suspilnezaporizhzhya":66393,
 "yuzhny_front_ZOV":29111,
 "kpszsu":106052,
@@ -24,8 +24,8 @@
 "gusev_36":8237,
 "exilenova_plus":36144,
 "bazabazon":51820,
-"shot_shot":103293,
-"suspilne_kharkiv":108851,
+"shot_shot":103294,
+"suspilne_kharkiv":108852,
 "kharkivlife":163511,
 "ihor_terekhov":5226,
 "suspilnednipro":75749,
@@ -36,7 +36,7 @@
 "vitaliy_klitschko":8463,
 "suspilnesumy":49947,
 "suspilnemykolaiv":81114,
-"suspilnepoltava":56803,
+"suspilnepoltava":56804,
 "poltavskaODA":79346,
 "suspilnecherkasy":78036,
 "suspilnekherson":85794,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-18T15:14:02Z",
+"last_t":"2026-12-18T15:31:13Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -254,6 +254,7 @@
 "operatyvnohlep/242877/zaporizhzhia",
 "operatyvnohlep/242893/zaporizhzhia",
 "operatyvnohlep/242900/zaporizhzhia",
+"operatyvnohlep/242949/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "suspilnezaporizhzhya/66294/zaporizhzhia",
@@ -447,7 +448,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T15:30:26Z",
+"last_run":"2026-12-18T15:35:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -813,7 +814,7 @@
 "last_feed_ids":{
 "suspilne.media":1467361
 },
-"frontline_last":"2026-12-18T09:30:29Z",
+"frontline_last":"2026-12-18T15:35:21Z",
 "geoconfirmed_last":"2026-12-18T14:05:20Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-18T08:00:00-05:00",
