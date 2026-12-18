@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:35:20Z",
+"updated":"2026-12-18T21:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38609,6 +38609,86 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81135",
 "text":"Реактивний БпЛА на Миколаївщину з півдня — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-18T21:36:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209662",
+"text":"Реактивний на Тарасівку"
+},
+{
+"t":"2026-12-18T21:37:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209664",
+"text":"ФПВ Розумівка"
+},
+{
+"t":"2026-12-18T21:37:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209665",
+"text":"БпЛА з русла на Малокатеринівку, може бути Реактив"
+},
+{
+"t":"2026-12-18T21:34:46+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243349",
+"text":"Цей на Дніпропетровщину \n\nВиліз реактивний від Бекарівки на Оленівку"
+},
+{
+"t":"2026-12-18T21:39:24+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106149",
+"text":"🏍 Реактивний БпЛА з півдня Чернігівщини - на Київщину, курсом на Переяслав."
+},
+{
+"t":"2026-12-18T21:39:24+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106149",
+"text":"🏍 Реактивний БпЛА з півдня Чернігівщини - на Київщину, курсом на Переяслав."
 }
 ]
 }
