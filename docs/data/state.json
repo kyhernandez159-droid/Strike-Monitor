@@ -45,7 +45,7 @@
 "kurskadm":114298,
 "ivan_fedorov_zp":49488,
 "prozaporizhzhia":5437,
-"AMK_Mapping":42101,
+"AMK_Mapping":42104,
 "GeneralStaffZSU":43223
 },
 "series":{
@@ -413,8 +413,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T02:25:16Z",
-"errors":[],
+"last_run":"2026-12-18T02:30:20Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-18T01:50:20Z",
 "archive_queue":[],
 "archived":{
