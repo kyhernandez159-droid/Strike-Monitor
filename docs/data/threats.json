@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T23:00:29Z",
+"updated":"2026-12-18T23:05:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -39361,6 +39361,48 @@
 ],
 "url":"https://t.me/kharkivlife/163543",
 "text":"Шахед упав між будинками\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T23:03:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209770",
+"text":"Молнія від Юліївки на Шевченківське"
+},
+{
+"t":"2026-12-18T23:03:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243416",
+"text":"«Молнія» на Шевченківське з півдня"
+},
+{
+"t":"2026-12-18T23:01:18+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8243",
+"text":"Внимание! Россошанский и Ольховатский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойд"
 }
 ]
 }
