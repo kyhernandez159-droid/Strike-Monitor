@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T23:10:23Z",
+"updated":"2026-12-18T23:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -70041,10 +70041,24 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/FG8pQox4l5kmKFkSmQYKSD4C0FwjbMm80ca0iG4f-B2gtfMqB_dhNGfvKoZFEymiO0fCZlmqCYgK16Zd75k2VXfLk-XvbTarOEriX5JZwcFfUMa-RPLgpREZszFVg7f328ahRxefSlVCZ39yeMCLroI5wux45mQ8x_RjAVaqWtrBEss36Ny2jkN6GF2oiqq3hIa6rXJYk5ovPizlctEdVhWznI6xF1hahpQAgCePkMxBFl7dgn-rt-YMReOu4ur3XUd2DOOL-0zpIdxE-IqPWxpDt8UF3b_01nuwg1_uY3L2KURP1E-Ox6C6svDlATVlPB4fxhsM88sfA9NnJQsWFg"
+},
+{
+"ch":"suspilne.media",
+"id":1467469,
+"t":"2026-12-18T23:10:38Z",
+"url":"https://suspilne.media/dnipro/1467469-u-dnipri-poskodzenij-navcalnij-zaklad-vnaslidok-ataki-rf/",
+"text":"У Дніпрі пошкоджений навчальний заклад внаслідок атаки РФ. У Дніпрі внаслідок російської атаки пошкоджений один із ліцеїв. У будівлі вибило вікна та двері, пошкодило техніку й особисті речі учнів. Працівники закладу приїхали прибирати наслідки обстрілу.",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilne_kharkiv/108868/kharkiv",

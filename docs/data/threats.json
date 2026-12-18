@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T23:10:23Z",
+"updated":"2026-12-18T23:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -39443,6 +39443,60 @@
 ],
 "url":"https://t.me/kpszsu/106165",
 "text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
+},
+{
+"t":"2026-12-18T23:12:15+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209774",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-18T23:14:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209775",
+"text":"БпЛА повз Біленьке на Матвіївку"
+},
+{
+"t":"2026-12-18T23:12:33+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163545",
+"text":"Шахед на ХТЗ\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T23:15:24+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163546",
+"text":"Шахед на Салтівське Шосе"
 }
 ]
 }
