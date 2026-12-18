@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:45:40Z",
+"updated":"2026-12-18T07:50:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -31069,6 +31069,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81093",
 "text":"Група реактивних БпЛА рухається на Миколаївщину з півдня, повідомили у Повітряних силах ЗСУ."
+},
+{
+"t":"2026-12-18T07:47:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208608",
+"text":"Реактивний БпЛА від Покровське до Барвінівки"
+},
+{
+"t":"2026-12-18T07:47:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208610",
+"text":"Пуск КАБ з під Пришибу вектором на русло"
+},
+{
+"t":"2026-12-18T07:45:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179302",
+"text":"❗️Запоріжжя, уважно через КАБ"
+},
+{
+"t":"2026-12-18T07:47:44+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105927",
+"text":"🏍 Група реактивних БпЛА на Миколаїв з півдня."
+},
+{
+"t":"2026-12-18T07:49:02+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105928",
+"text":"Волинь:\n🏍 БпЛА на Володимир."
 }
 ]
 }
