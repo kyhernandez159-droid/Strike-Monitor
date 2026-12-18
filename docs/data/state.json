@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208463,
-"operatyvnohlep":242507,
-"info_zp":179284,
+"eyes_everywhere_ua":208469,
+"operatyvnohlep":242509,
+"info_zp":179285,
 "suspilnezaporizhzhya":66344,
 "yuzhny_front_ZOV":29104,
-"kpszsu":105872,
+"kpszsu":105874,
 "suspilnenews":81221,
 "astrapress":134231,
 "zoda_gov_ua":70123,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120063,
 "vilkul":19135,
 "suspilneodesa":84833,
-"odesa_infoo":76923,
+"odesa_infoo":76932,
 "vitaliy_klitschko":8458,
 "suspilnesumy":49943,
 "suspilnemykolaiv":81084,
@@ -45,7 +45,7 @@
 "kurskadm":114299,
 "ivan_fedorov_zp":49489,
 "prozaporizhzhia":5438,
-"AMK_Mapping":42115,
+"AMK_Mapping":42124,
 "GeneralStaffZSU":43224
 },
 "series":{
@@ -236,10 +236,10 @@
 "major":false,
 "why":[],
 "event_ids":[
-"operatyvnohlep/242486/region:Dnipropetrovsk",
 "dnipropetrovskaODA/34107/dnipro",
 "dnipropetrovskaODA/34107/nikopol",
-"dnipropetrovskaODA/34107/pavlohrad"
+"dnipropetrovskaODA/34107/pavlohrad",
+"operatyvnohlep/242486/region:Dnipropetrovsk"
 ],
 "alerted_at":"2026-12-18T05:30:24Z",
 "updates_sent":[]
@@ -405,8 +405,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T05:30:24Z",
-"errors":[],
+"last_run":"2026-12-18T05:35:13Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-18T04:50:27Z",
 "archive_queue":[],
 "archived":{
