@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T20:40:23Z",
+"updated":"2026-12-18T20:44:01Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69396,7 +69396,7 @@
 {
 "id":"suspilnemykolaiv/81132/mykolaiv",
 "first_t":"2026-12-18T20:35:59+00:00",
-"last_t":"2026-12-18T20:35:59+00:00",
+"last_t":"2026-12-18T20:40:13Z",
 "place_key":"mykolaiv",
 "city":"Mykolaiv",
 "region":"Mykolaiv",
@@ -69404,7 +69404,9 @@
 "lat":46.975,
 "lon":31.995,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnemykolaiv",
@@ -69415,10 +69417,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467460,
+"t":"2026-12-18T20:40:13Z",
+"url":"https://suspilne.media/mykolaiv/1467460-zagroza-droniv-rf-u-mikolaevi-bulo-cutno-vibuhi-3/",
+"text":"Загроза дронів РФ: у Миколаєві було чутно вибухи. Ввечері 18 грудня у Миколаєві було чутно вибухи. У Повітряних силах попереджали про загрозу російських ударних дронів. Вибухи чули кореспонденти Суспільного . Хроніка подій Повітряну тривогу в Миколаївському районі оголосили о 22:",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnednipro/75777/dnipro",
