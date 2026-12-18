@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208537,
-"operatyvnohlep":242551,
+"eyes_everywhere_ua":208547,
+"operatyvnohlep":242557,
 "info_zp":179291,
 "suspilnezaporizhzhya":66348,
 "yuzhny_front_ZOV":29104,
@@ -12,7 +12,7 @@
 "synegubov":28768,
 "dnipropetrovskaODA":34108,
 "odeskaODA":23250,
-"VA_Kyiv":23485,
+"VA_Kyiv":23486,
 "chernigivskaODA":33396,
 "khersonskaODA":73745,
 "dsns_telegram":83433,
@@ -26,7 +26,7 @@
 "bazabazon":51799,
 "shot_shot":103274,
 "suspilne_kharkiv":108820,
-"kharkivlife":163477,
+"kharkivlife":163478,
 "ihor_terekhov":5226,
 "suspilnednipro":75712,
 "dnepr_operativ":120067,
@@ -42,7 +42,7 @@
 "suspilnekherson":85780,
 "suspilnelviv":30796,
 "belgorod01":106603,
-"kurskadm":114299,
+"kurskadm":114300,
 "ivan_fedorov_zp":49489,
 "prozaporizhzhia":5439,
 "AMK_Mapping":42124,
@@ -393,21 +393,20 @@
 "updates_sent":[]
 },
 "RU|Kursk":{
-"first_t":"2026-12-17T06:19:26+00:00",
-"last_t":"2026-12-17T09:12:45Z",
+"first_t":"2026-12-18T06:17:01+00:00",
+"last_t":"2026-12-18T06:17:01Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"kurskadm/114268/region:Kursk",
-"kurskadm/114276/kursk"
+"kurskadm/114300/region:Kursk"
 ],
-"alerted_at":"2026-12-17T09:15:17Z",
+"alerted_at":"2026-12-18T06:20:22Z",
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T06:15:42Z",
+"last_run":"2026-12-18T06:20:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -766,7 +765,8 @@
 "https://t.me/suspilne_kharkiv/108807":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108807",
 "https://t.me/dsns_telegram/83427":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83427",
 "https://t.me/operatyvnohlep/242486":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/242486",
-"https://t.me/dnipropetrovskaODA/34107":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34107"
+"https://t.me/dnipropetrovskaODA/34107":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34107",
+"https://t.me/kurskadm/114300":"https://web.archive.org/web/2/https://t.me/kurskadm/114300"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{

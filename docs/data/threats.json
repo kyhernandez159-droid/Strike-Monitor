@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T06:15:42Z",
+"updated":"2026-12-18T06:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30207,6 +30207,32 @@
 ],
 "url":"https://t.me/kpszsu/105888",
 "text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
+},
+{
+"t":"2026-12-18T06:17:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208540",
+"text":"Новий реактивний до Софіївки зі сходу"
+},
+{
+"t":"2026-12-18T06:19:21+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242557",
+"text":"🏍 БпЛА з Дніпропетровщини повернувся і летить на Михайлівку"
 }
 ]
 }
