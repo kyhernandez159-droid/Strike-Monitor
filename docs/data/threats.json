@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T20:45:22Z",
+"updated":"2026-12-18T20:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -37699,6 +37699,34 @@
 ],
 "url":"https://t.me/kpszsu/106125",
 "text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
+},
+{
+"t":"2026-12-18T20:48:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209588",
+"text":"КАБ повз Тернувате на Новомиколаївку"
+},
+{
+"t":"2026-12-18T20:49:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/243288",
+"text":"Група КАБ на Новомиколаївку/сусідів"
 }
 ]
 }
