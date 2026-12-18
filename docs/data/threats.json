@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T16:10:24Z",
+"updated":"2026-12-18T16:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -35453,6 +35453,48 @@
 ],
 "url":"https://t.me/kharkivlife/163512",
 "text":"БпЛА на Барвінкове\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T16:14:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66395",
+"text":"БпЛА на Запоріжжя з півдня — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T16:13:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106062",
+"text":"🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-18T16:14:37+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106063",
+"text":"🏍 Реактивний БпЛА на сході Київщини, повз Ржищів в напрямку Білої Церкви."
 }
 ]
 }
