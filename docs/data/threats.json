@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T08:00:27Z",
+"updated":"2026-12-18T08:05:13Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -31333,6 +31333,130 @@
 ],
 "url":"https://t.me/suspilnelviv/30802",
 "text":"Реактивний БпЛА курсом на Кам’янку-Бузьку з півночі, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-18T08:03:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208636",
+"text":"Виліз реактивний Комишуваха"
+},
+{
+"t":"2026-12-18T08:01:02+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105934",
+"text":"🏍 Група реактивних БпЛА на Миколаївщину з півдня."
+},
+{
+"t":"2026-12-18T08:02:46+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105935",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Вишгород."
+},
+{
+"t":"2026-12-18T08:02:46+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105935",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Вишгород."
+},
+{
+"t":"2026-12-18T08:03:44+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105936",
+"text":"🏍 Група реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки."
+},
+{
+"t":"2026-12-18T08:03:44+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105936",
+"text":"🏍 Група реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки."
+},
+{
+"t":"2026-12-18T08:02:46+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23488",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-18T08:04:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/76986",
+"text":"Висота дрона 5300\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-18T08:02:16+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81095",
+"text":"Група реактивних БпЛА на Миколаївщину з півдня — Повітряні сили ЗСУ."
 }
 ]
 }
