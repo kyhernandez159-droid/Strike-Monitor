@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":209153,
+"eyes_everywhere_ua":209154,
 "operatyvnohlep":242953,
 "info_zp":179393,
 "suspilnezaporizhzhya":66393,
 "yuzhny_front_ZOV":29111,
-"kpszsu":106052,
-"suspilnenews":81240,
+"kpszsu":106054,
+"suspilnenews":81241,
 "astrapress":134275,
 "zoda_gov_ua":70145,
 "synegubov":28785,
 "dnipropetrovskaODA":34138,
 "odeskaODA":23265,
-"VA_Kyiv":23492,
+"VA_Kyiv":23493,
 "chernigivskaODA":33410,
 "khersonskaODA":73780,
 "dsns_telegram":83494,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120103,
 "vilkul":19146,
 "suspilneodesa":84853,
-"odesa_infoo":77176,
+"odesa_infoo":77178,
 "vitaliy_klitschko":8463,
 "suspilnesumy":49947,
 "suspilnemykolaiv":81114,
@@ -40,7 +40,7 @@
 "poltavskaODA":79346,
 "suspilnecherkasy":78036,
 "suspilnekherson":85794,
-"suspilnelviv":30816,
+"suspilnelviv":30817,
 "belgorod01":106644,
 "kurskadm":114355,
 "ivan_fedorov_zp":49489,
@@ -448,7 +448,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T15:35:21Z",
+"last_run":"2026-12-18T15:40:25Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
