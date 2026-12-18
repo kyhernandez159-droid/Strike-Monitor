@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T06:30:41Z",
+"updated":"2026-12-18T06:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30289,6 +30289,34 @@
 ],
 "url":"https://t.me/kpszsu/105890",
 "text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-18T06:33:53+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Starokostiantyniv",
+"lat":49.756,
+"lon":27.209,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105892",
+"text":"🏍 Реактивний БпЛА на Старокостянтинів зі сходу на Хмельниччині."
+},
+{
+"t":"2026-12-18T06:33:14+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78009",
+"text":"❗️Реактивні БпЛА на Черкашині, курс — Цвіткове та Шпола, повідомили у Повітряних силах."
 }
 ]
 }

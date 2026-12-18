@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T06:30:41Z",
+"updated":"2026-12-18T06:35:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -64598,7 +64598,7 @@
 {
 "id":"truexanewsua/150722/region:Crimea",
 "first_t":"2026-12-18T05:05:26+00:00",
-"last_t":"2026-12-18T06:21:23Z",
+"last_t":"2026-12-18T06:34:41+00:00",
 "place_key":"region:Crimea",
 "city":null,
 "region":"Crimea",
@@ -64665,11 +64665,21 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"bazabazon",
+"id":51801,
+"t":"2026-12-18T06:34:41+00:00",
+"url":"https://t.me/bazabazon/51801",
+"text":"Крымский мост подвергся атаке ВСУ — движение транспорта приостановлено.\n\nОб этом сообщил глава региона Сергей Аксёнов. На месте работают экстренные службы. Информация о последствиях атаки уточняется.\n\nBAZA в Telegram\nBAZA в MAX",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":4
+"sources":5
 },
 "followups":1
 },
@@ -65253,7 +65263,7 @@
 {
 "id":"suspilnesumy/49944/sumy",
 "first_t":"2026-12-18T06:14:04+00:00",
-"last_t":"2026-12-18T06:14:04+00:00",
+"last_t":"2026-12-18T06:35:03+00:00",
 "place_key":"sumy",
 "city":"Sumy",
 "region":"Sumy",
@@ -65274,10 +65284,25 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/dyLomqaf2yl4m3bBWVhZ-7Q-FjTNqkJf5Bl_VkPAZ2u5GbDIBTu6nZnO9j1vYgAhOHNQxGeWA3DpvWne8IaSFrpHwkAYJTXHaGJKhAIJcXv-d42FJ-gy1ijEM082JUWaDugNRUdEkFPHduWeGPFBwyLiEScrPHr-UXww5LKan95fMvDxnKz4sr-oBjPFVrJLjiOUhXyvw6sHpRC10XBbtDtAaFMi-ODeniMEFEdy8uzdixk5nQdk5d4u2vEJrcDGVSUPxD7A0mAg8JpeKZD7bYeiZNvhYTJ6C0kAxiaBjJscm3Bo1UAyU9Mqvknj39bNLRtxtJrUuL-3VTJCdYaktA"
+},
+{
+"ch":"dsns_telegram",
+"id":83439,
+"t":"2026-12-18T06:35:03+00:00",
+"url":"https://t.me/dsns_telegram/83439",
+"text":"#Суми: рятувальники ліквідували пожежу після удару рф \n\nВночі російський безпілотник атакував цивільну інфраструктуру. Виникла пожежа на покрівлі нежитлової будівлі.\n\nРятувальники ліквідували пожежу. \n\nІнформація про постраждалих не надходила.\n\n🆘  Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/TLDIh3GyO4ruq_WkJlpcRj2mzbaWBckYi61m88dnEK2WM0lEUOHhWnl_OTcdMtUDB3FnzrOmsoHE5I7rfWsmt2OYXWLBquIwPbYT7cRNeutKRpCuUmDjCjRJ7YGo-Kr1d-Y7cB06bGJHGEtQlrbiQOCjMuWOO6QoJ0sDHKZ9-gwqDzOcYCh430Nf6MNa5WRQzONnXcQb6R5dwljCFx0hw1u2Gm8YdvZYud2l95OfFBc0-p2GawjaK-h5Nkv7LiiGNsf3trVEo6nSxuE8qBc2cdjJhtySIQl3akw2Uh90TYUeLv9RoIMrJ-_uB5WF-nNQT6vQJA7xoDdiW2-5oQgSSA"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+}
 },
 {
 "id":"astrapress/134237/moscow",
