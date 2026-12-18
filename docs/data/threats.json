@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:05:20Z",
+"updated":"2026-12-18T07:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30523,6 +30523,62 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108823",
 "text":"БпЛА на Харків з півночі та півдня — Повітряні сили"
+},
+{
+"t":"2026-12-18T07:07:08+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105902",
+"text":"🛵 БпЛА на півночі Житомирщини, рухається уздовж кордону з Білоруссю - курсом на захід."
+},
+{
+"t":"2026-12-18T07:08:30+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105903",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T07:08:30+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105903",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T07:05:44+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163482",
+"text":"БпЛА на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }

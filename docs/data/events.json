@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:05:20Z",
+"updated":"2026-12-18T07:10:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -65548,7 +65548,7 @@
 {
 "id":"dnepr_operativ/120077/dnipro",
 "first_t":"2026-12-18T06:44:14+00:00",
-"last_t":"2026-12-18T06:44:14+00:00",
+"last_t":"2026-12-18T07:08:59+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -65569,10 +65569,22 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/N3mYke1Q7_ImCT3Q7ayMV8-Hj0QxLErdZ38e85L4_8_9JpORzKHBYIiS5ESm_BE3-lstt2FfFsrz1IyyovFndTBJii7_sih9SmHPW7DvjX2JGs-_rtVxt0JWFbYiuSbLun_vjrPJgfW5CpGyunaiRR5I8yQx4Swh4j_s31AJszB3jEeeecJ_dxWN-mn4bBdwA41VhUaIpWWR9mYFrby3BgMLev4XPSo3BrLwsnuEAOAm7zfJGWyUNHJJ0qjqRhUdqb6gp03Id7SxNv6VH7QP0pWzQmdKC7I6YDc7UFQOPzkiTTagPxPc6vAGNm21lTmQssnvo9bA5VZi33IT7FV3JA.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75721,
+"t":"2026-12-18T07:08:59+00:00",
+"url":"https://t.me/suspilnednipro/75721",
+"text":"«Нам пощастило, що в цей момент заклад уже був зачинений. Продовжуємо працювати у штатному режимі, не зважаючи ні на що. Головний символ Нового року стоїть — і ми встоїмо»\n\nВибуховою хвилею у кафе вибило вікна та пошкодило двері. Керівник закладу Андрій розповів, що про пошкодження дізнався від сусідів. Працівники приїхали на місце, прибрали скло та тимчасово закрили вибиті вікна плівкою",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/rJEU-I1Gj56GGN1PZ-fGzohd8SnrR5yn8wXNukuQSRjngRHyt5DBqCSgWBGW6Ph6VTm2J39QyTReAP9CsnAgAPC7kn0XWKvHsiFUgjmOKViN9cCoVAvHVPPBJ3itSsYy_uQTkWzzaTD-9bZYlf3K3SSlZUGotdZU5Y-iSjedCfEDZZ9snaTfJbMHspJN4-G9GdISnk7LTT-1EnY0I-d-orrXqn_FfIBOLAdWcrl7sDQj6ARKeBQ_h-IqsWsO1QgNcwDaFwf-M-0Ox0L1wksr2EJy9j-ZCFxIqz2oeso-I5hWaFBij2uBX-FIG7U3qS54UwqnL_IgPOcYrQDYKNAGbg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"eyes_everywhere_ua/208589/zaporizhzhia",
