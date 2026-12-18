@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208668,
-"operatyvnohlep":242627,
+"eyes_everywhere_ua":208670,
+"operatyvnohlep":242628,
 "info_zp":179317,
 "suspilnezaporizhzhya":66353,
 "yuzhny_front_ZOV":29104,
 "kpszsu":105955,
-"suspilnenews":81226,
-"astrapress":134246,
+"suspilnenews":81227,
+"astrapress":134247,
 "zoda_gov_ua":70123,
 "synegubov":28769,
 "dnipropetrovskaODA":34116,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120086,
 "vilkul":19137,
 "suspilneodesa":84837,
-"odesa_infoo":77012,
+"odesa_infoo":77015,
 "vitaliy_klitschko":8458,
 "suspilnesumy":49944,
 "suspilnemykolaiv":81098,
@@ -45,7 +45,7 @@
 "kurskadm":114315,
 "ivan_fedorov_zp":49489,
 "prozaporizhzhia":5444,
-"AMK_Mapping":42140,
+"AMK_Mapping":42141,
 "GeneralStaffZSU":43226
 },
 "series":{
@@ -416,12 +416,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T09:00:43Z",
+"last_run":"2026-12-18T09:05:13Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden",
-"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
+"suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-18T08:00:27Z",
+"firms_last":"2026-12-18T09:05:13Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
