@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T15:50:20Z",
+"updated":"2026-12-18T15:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -35313,6 +35313,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/242954",
 "text":"«Молнія» на Марʼївку"
+},
+{
+"t":"2026-12-18T15:53:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209157",
+"text":"Невстановлений БпЛА на Космос"
+},
+{
+"t":"2026-12-18T15:54:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209158",
+"text":"Калантирівка, ймовірно Молнія"
+},
+{
+"t":"2026-12-18T15:53:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242956",
+"text":"FPV «КВС» автовокзал"
+},
+{
+"t":"2026-12-18T15:54:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242957",
+"text":"+ акустика FPV Малий/Університетська"
 }
 ]
 }
