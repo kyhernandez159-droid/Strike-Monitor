@@ -24,9 +24,9 @@
 "gusev_36":8235,
 "exilenova_plus":36133,
 "bazabazon":51795,
-"shot_shot":103268,
+"shot_shot":103269,
 "suspilne_kharkiv":108813,
-"kharkivlife":163469,
+"kharkivlife":163470,
 "ihor_terekhov":5226,
 "suspilnednipro":75706,
 "dnepr_operativ":120060,
@@ -45,7 +45,7 @@
 "kurskadm":114298,
 "ivan_fedorov_zp":49488,
 "prozaporizhzhia":5437,
-"AMK_Mapping":42104,
+"AMK_Mapping":42106,
 "GeneralStaffZSU":43223
 },
 "series":{
@@ -413,7 +413,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T02:30:20Z",
+"last_run":"2026-12-18T02:35:16Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
