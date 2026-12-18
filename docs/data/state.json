@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208879,
-"operatyvnohlep":242774,
+"eyes_everywhere_ua":208889,
+"operatyvnohlep":242781,
 "info_zp":179365,
 "suspilnezaporizhzhya":66381,
 "yuzhny_front_ZOV":29108,
-"kpszsu":106010,
-"suspilnenews":81234,
-"astrapress":134264,
+"kpszsu":106012,
+"suspilnenews":81235,
+"astrapress":134265,
 "zoda_gov_ua":70132,
 "synegubov":28771,
 "dnipropetrovskaODA":34129,
@@ -17,7 +17,7 @@
 "khersonskaODA":73772,
 "dsns_telegram":83471,
 "Ukrenergo":5750,
-"truexanewsua":150739,
+"truexanewsua":150740,
 "monitorwarr":44275,
 "mod_russia":70056,
 "opershtab23":17351,
@@ -51,13 +51,14 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-18T11:55:53Z",
+"last_t":"2026-12-18T12:43:38Z",
 "major":true,
 "why":[
 "deaths reported",
 "missile / ballistic strike on Zaporizhzhia"
 ],
 "event_ids":[
+"ProZaporizhzhia/5450/zaporizhzhia",
 "astrapress/134118/zaporizhzhia",
 "eyes_everywhere_ua/205458/zaporizhzhia",
 "eyes_everywhere_ua/205549/zaporizhzhia",
@@ -161,6 +162,7 @@
 "eyes_everywhere_ua/208780/zaporizhzhia",
 "eyes_everywhere_ua/208788/zaporizhzhia",
 "eyes_everywhere_ua/208789/zaporizhzhia",
+"eyes_everywhere_ua/208889/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -240,6 +242,7 @@
 "operatyvnohlep/242643/zaporizhzhia",
 "operatyvnohlep/242704/zaporizhzhia",
 "operatyvnohlep/242728/zaporizhzhia",
+"operatyvnohlep/242780/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "suspilnezaporizhzhya/66294/zaporizhzhia",
@@ -433,7 +436,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T12:40:21Z",
+"last_run":"2026-12-18T12:45:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
