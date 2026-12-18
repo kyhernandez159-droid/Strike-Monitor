@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T13:35:19Z",
+"updated":"2026-12-18T13:40:40Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67689,6 +67689,35 @@
 "url":"https://t.me/suspilnenews/81237",
 "text":"Вибухи в Києві, повідомляють наші кореспонденти. У столиці оголошена дронова небезпека.",
 "role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1467296/sloviansk",
+"first_t":"2026-12-18T13:37:28Z",
+"last_t":"2026-12-18T13:37:28Z",
+"place_key":"sloviansk",
+"city":"Sloviansk",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.852,
+"lon":37.605,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1467296,
+"t":"2026-12-18T13:37:28Z",
+"url":"https://suspilne.media/donbas/1467296-rosijskij-dron-atakuvav-volonteriv-pid-cas-evakuacii-ludej-zi-slovanska-18-grudna-naslidki/",
+"text":"Російський дрон атакував волонтерів під час евакуації людей зі Слов'янська 18 грудня: наслідки. Російський FPV-дрон атакував автомобіль волонтерів під час евакуації двох жінок зі Слов'янська. Людей встигли врятувати за мить до влучання",
+"role":"web",
 "media":null,
 "thumb":null
 }
