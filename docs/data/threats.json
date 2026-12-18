@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T12:10:21Z",
+"updated":"2026-12-18T12:15:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -33658,6 +33658,76 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208808",
 "text":"Пуски КАБ курсом на Тернувате"
+},
+{
+"t":"2026-12-18T12:14:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208814",
+"text":"1 КАБ на Трудове"
+},
+{
+"t":"2026-12-18T12:09:52+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106003",
+"text":"Київщина:\n🏍 Реактивний БпЛА на Білу церкву зі сходу."
+},
+{
+"t":"2026-12-18T12:10:07+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106004",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T12:10:07+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106004",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T12:10:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106005",
+"text":"🏍🛵 БпЛА на Запоріжжя з півдня та сходу."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T12:10:21Z",
+"updated":"2026-12-18T12:15:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67043,7 +67043,7 @@
 {
 "id":"odeskaODA/23260/region:Odesa",
 "first_t":"2026-12-18T11:53:19+00:00",
-"last_t":"2026-12-18T11:58:33Z",
+"last_t":"2026-12-18T12:11:54+00:00",
 "place_key":"region:Odesa",
 "city":null,
 "region":"Odesa",
@@ -67082,14 +67082,25 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83471,
+"t":"2026-12-18T12:11:54+00:00",
+"url":"https://t.me/dsns_telegram/83471",
+"text":"#Одещина: внаслідок російського удару виникла пожежа на території автостоянки\n\n🔻Вогонь охопив 8 вантажних, 2 легкові автомобілі та мікроавтобус. Ще 4 вантажівки  пошкоджені. Рятувальники ліквідували пожежу. \n\nНа місці працювали понад 30 вогнеборців, місцева пожежна команда та пожежний підрозділ Нацгвардії України.\n\nНа щастя, обійшлося без постраждалих.\n\n🆘 Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ZDDBP1L_gha6roKDmJSLpMydN0swkLuqP4_feYd1c4ldVIANGo9cmERAZTXZVBoG07QgMXntP73BEEh1p8PGY0MxmP_h6Nx1rvYaQzvoSnsNryFWjF-EQtgjM5izQERFsoeyPT1zEA7GBgVNBBBAiKm_gwl3Dq0l_upgA5CMaf1XLDgvYISaJDVxzpPzBwHipVOD0SketLKrYw8zKaYlA8iLPRc9DMkdDF5BJoHvolXaokDEP08kjEEMZyUTY5pUXCBO0f2PdHCBxRP4huQ1pIHrS221_8xocbrKhH_m7I_IOwy0_URXnARamdLnp2u0vtGhezJVvTqgyB8vDEh_-w"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
+"dsns_telegram",
 "odeskaODA"
 ],
-"sources":3
+"sources":4
 }
 },
 {
