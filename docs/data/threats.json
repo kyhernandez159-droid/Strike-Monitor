@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T01:45:20Z",
+"updated":"2026-12-18T01:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -28135,6 +28135,20 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/242391",
 "text":"+ реактивний з Дніпропетровщини на Софіївку \n\nЯк заїбала ця русня 😣"
+},
+{
+"t":"2026-12-18T01:49:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208379",
+"text":"КАБ на Комишуваху повз ЛБЗ"
 }
 ]
 }
