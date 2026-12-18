@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T17:05:19Z",
+"updated":"2026-12-18T17:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36017,6 +36017,90 @@
 ],
 "url":"https://t.me/gusev_36/8240",
 "text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
+},
+{
+"t":"2026-12-18T17:06:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66399",
+"text":"Група реактивних БпЛА на Запоріжжя з півночі — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T17:05:25+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106078",
+"text":"Волинь:\n🏍 реактивний БпЛА на Луцьк зі сходу"
+},
+{
+"t":"2026-12-18T17:05:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106079",
+"text":"🏍 Група реактивних БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-18T17:09:57+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":null,
+"lat":50.7,
+"lon":37.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106080",
+"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на південь Сумщини, північ Харківщини."
+},
+{
+"t":"2026-12-18T17:09:57+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106080",
+"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на південь Сумщини, північ Харківщини."
+},
+{
+"t":"2026-12-18T17:08:09+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163515",
+"text":"БпЛА на Нову Водолагу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
