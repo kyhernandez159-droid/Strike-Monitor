@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T01:20:16Z",
+"updated":"2026-12-18T01:25:13Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -64466,6 +64466,33 @@
 "t":"2026-12-17T23:43:14+00:00",
 "url":"https://t.me/eyes_everywhere_ua/208285",
 "text":"Вибух \nЛокаційно без цілей",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/242383/zaporizhzhia",
+"first_t":"2026-12-18T01:23:01+00:00",
+"last_t":"2026-12-18T01:23:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":242383,
+"t":"2026-12-18T01:23:01+00:00",
+"url":"https://t.me/operatyvnohlep/242383",
+"text":"Вибух у місті, локаційно без цілей",
 "role":"local",
 "media":null,
 "thumb":null
