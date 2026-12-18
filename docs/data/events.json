@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T12:00:38Z",
+"updated":"2026-12-18T12:05:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67043,7 +67043,7 @@
 {
 "id":"odeskaODA/23260/region:Odesa",
 "first_t":"2026-12-18T11:53:19+00:00",
-"last_t":"2026-12-18T11:55:01+00:00",
+"last_t":"2026-12-18T11:58:33Z",
 "place_key":"region:Odesa",
 "city":null,
 "region":"Odesa",
@@ -67072,6 +67072,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/MjildGXZX81_By2WtzRdvzR2-3_xK-7p3laU3W1GqePpHEy62cqsJcAMeegETLEirP_d0TOuOkI2-QiT08uj0hRGWzUbZZYXeuv-txbHh_Yy73LoTVsXB3loTPwcoBmI4Jg5dVffBytRRx1tZiOpkg6Sr6eIEOKjoZdmJRIM2wbqozK9GrusfW62DNdKwffF-OracTE5yKXEwlaBpZRw1LA7IxDc5O0UnRJ3bO5Yvu1lNzxss4zB9A-PYEcU3pH2k1d8slJVLHntbdIFkaxQ8BLmiBFgqS47DHuVCkMO9KgrN7Ew9kvfee5j8isrc8QNATQFelhMt-rVHLx3kHHHjQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1467235,
+"t":"2026-12-18T11:58:33Z",
+"url":"https://suspilne.media/odesa/1467235-rf-atakuvala-avtostoanku-na-odesini-zagorilisa-11-avtomobiliv/",
+"text":"РФ атакувала автостоянку на Одещині: загорілися 11 автомобілів. Російська армія атакувала автостоянку в Одеській області. Загорілися вісім вантажівок, два легковики та мікроавтобус. Ще чотири вантажівки пошкоджені",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -67079,7 +67089,7 @@
 "official":[
 "odeskaODA"
 ],
-"sources":2
+"sources":3
 }
 },
 {
