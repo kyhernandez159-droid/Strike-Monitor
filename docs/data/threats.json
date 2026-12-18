@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T23:40:38Z",
+"updated":"2026-12-18T23:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -39735,6 +39735,58 @@
 ],
 "url":"https://t.me/kharkivlife/163552",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T23:40:17+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209794",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-18T23:40:48+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243429",
+"text":"Ще реактивний з Донеччини на Гуляйполе"
+},
+{
+"t":"2026-12-18T23:39:58+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106175",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T23:39:58+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106175",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
