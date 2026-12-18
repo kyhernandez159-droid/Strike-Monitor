@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T19:55:19Z",
+"updated":"2026-12-18T20:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36961,6 +36961,208 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108863",
 "text":"Група реактивних БпЛА курсом на Лозову — Повітряні сили"
+},
+{
+"t":"2026-12-18T20:02:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209498",
+"text":"Реактивний над містом!"
+},
+{
+"t":"2026-12-18T20:03:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209502",
+"text":"Ще пуски КАБ з-під Токмаку курс Комишуваха"
+},
+{
+"t":"2026-12-18T19:56:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243207",
+"text":"Далі Малий \n\nЙмовірно «Молнія»"
+},
+{
+"t":"2026-12-18T19:56:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243208",
+"text":"+ реактивний з заходу на Хортицький"
+},
+{
+"t":"2026-12-18T19:58:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/243210",
+"text":"КАБи впали \n\nНові борти на пускові КАБ"
+},
+{
+"t":"2026-12-18T20:02:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243217",
+"text":"Реактивний над Старим Містом виліз"
+},
+{
+"t":"2026-12-18T20:07:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243224",
+"text":"Реактивний над Пісками!"
+},
+{
+"t":"2026-12-18T19:55:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/179419",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя, Вільнянськ, Новомиколаївку, - ПС"
+},
+{
+"t":"2026-12-18T20:08:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179422",
+"text":"❗ Ще КАБ на район Комишувахи"
+},
+{
+"t":"2026-12-18T19:55:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66410",
+"text":"Запоріжжя: реактивні БпЛА курсом на Запоріжжя, Вільнянськ, Новомиколаївку — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T20:04:21+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106110",
+"text":"🏍 Група реактивних БпЛА з Дніпропетровщини - на Кіровоградщину, курсом на Кропивницький."
+},
+{
+"t":"2026-12-18T20:04:21+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106110",
+"text":"🏍 Група реактивних БпЛА з Дніпропетровщини - на Кіровоградщину, курсом на Кропивницький."
+},
+{
+"t":"2026-12-18T20:09:38+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106112",
+"text":"🏍 Група реактивних БпЛА з Херсонщини - на Миколаїв."
+},
+{
+"t":"2026-12-18T20:09:38+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106112",
+"text":"🏍 Група реактивних БпЛА з Херсонщини - на Миколаїв."
+},
+{
+"t":"2026-12-18T20:08:27+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8242",
+"text":"Отбой ракетной опасности в регионе!"
 }
 ]
 }

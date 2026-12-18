@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T19:55:19Z",
+"updated":"2026-12-18T20:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -63766,7 +63766,7 @@
 "text":"🔹 «Ми таких ще машин не бачили»: як на Сумщині з порожнього авто зробили реанімацію для поранених.  \n🔹 В Охтирці не вистачило 710 підписів за відкликання міського голови Павла Кузьменка.\n🔹Із 2027 року добровольцям Сумської громади збільшать щомісячні виплати до 13 тисяч.    \n🔹«Хочу зробити захоплення професією»: як створює в'язані іграшки охтирська майстриня Карина Дікалова.\n🔹У лікарні померла 54-",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/fqpRSMsZLoXZtUbzPvp8cMDy6NhCaMukpTBKptPIWjKO-oPFF-LK8uitcJzzBT9W4kzkDFY9S7ju9_eEP9PQ-JPNU29DjJLNt7YOZLKBeZN-B_ll65Sq8BbPaRdVetu9TitumaSLbLKVCy4mxPCi88vstMSfAs5_p1-oc8FlvsL6-N4VxriPbBtPTF3WF6zQsJX3OPFtWIcq49QD70X6BpdC7UYs3KGpdfFwTLm3uFHlL6lMM1RJHYrsdPYAHwCMwp9GFveWFnnvlJx8bjHwe5ZN-NedAvIRCU1Az7gKSau3M_zTazZeCY5Xbke8GGKJRIHtl9tzDvvOPXwkWOhrvw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/DUcwLkQVfFtgPE0zJixmDmm94-3SC386M74oIdjSDUKO040O9ygTZI5IerO1Tf7crBldMJsFbAk1RY1Pnawc25nPFjyVUSPoaCgObyo9yPzcdEy0lODHI7pzlBiTNyZhKUCvLd0wGAp2Zw2G0JRmwCVWfMXyIM949nPP3I4UmD5ya_N32r1wiminQCRhi2OZ8z6xh5RF4zrFLgoQ-dT9cOAbhghUxkyT3Oa2pl_DciWdbIvtFRukdcsHk86Ob9GD50oltaX316Cmb2Pxc0lX2rIWLALVWaydYYWmVlXAsQgXTmYKGNPnvXOOkPT8AZ_1YzTbPPVvXehq-sM6kROmcw.jpg"
 }
 ],
 "district":null,
@@ -69034,7 +69034,7 @@
 {
 "id":"suspilnednipro/75772/dnipro",
 "first_t":"2026-12-18T19:47:56+00:00",
-"last_t":"2026-12-18T19:47:56+00:00",
+"last_t":"2026-12-18T19:58:39+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -69053,6 +69053,72 @@
 "url":"https://t.me/suspilnednipro/75772",
 "text":"Двоє людей поранені внаслідок атаки РФ по Дніпру. У стані середньої тяжкості до лікарні доставили 17-річного хлопця та 48-річного чоловіка, повідомив очільник ОВА Ганжа.",
 "role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120118,
+"t":"2026-12-18T19:58:39+00:00",
+"url":"https://t.me/dnepr_operativ/120118",
+"text":"Двоє людей постраждали через ворожу атаку. - ДніпроОВА \n\nУ стані середньої тяжкості до лікарні доставили 17-річного хлопця та 48-річного чоловіка.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/BxM9k2_ZG_0oG6q_ibPBH7CoB0pLEjSxGN5U7lrLnm-kbDU_Nn92Sa0A0T8TELAlY5b0KcTvgIkaU0-k8OHZwUpkLZAR5OQJELBPVYQMFnRv3-WMDFy-_7bPS2pplp1dP1gRwdTLscOCw2H1LDvXNuA9mcrl1pcpzdv6LKINexdvldaAgGR03r6a3u9zNuz_wqOomb28xFuMS3rxsinCiVnLjRoWGn4B74wq4PL9euQSmIi__7ayY5CwlWXKhSh_AI3K8MzZgrGIznpyS4vpkvfgVB0BhbpzIsxBXCsA628Om9-luI3elrbTQabxxT8ClvhQjdJaX3q7fVQkBzXJTg.jpg"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnenews/81249/region:Vinnytsia",
+"first_t":"2026-12-18T19:57:52+00:00",
+"last_t":"2026-12-18T19:57:52+00:00",
+"place_key":"region:Vinnytsia",
+"city":null,
+"region":"Vinnytsia",
+"country":"UA",
+"lat":49.0,
+"lon":28.5,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81249,
+"t":"2026-12-18T19:57:52+00:00",
+"url":"https://t.me/suspilnenews/81249",
+"text":"На Вінниччині було чутно звук вибуху, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"info_zp/179421/zaporizhzhia",
+"first_t":"2026-12-18T20:02:03+00:00",
+"last_t":"2026-12-18T20:02:03+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":179421,
+"t":"2026-12-18T20:02:03+00:00",
+"url":"https://t.me/info_zp/179421",
+"text":"❗ Вибухи",
+"role":"local",
 "media":null,
 "thumb":null
 }
