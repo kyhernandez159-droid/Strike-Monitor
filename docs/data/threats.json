@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T17:45:23Z",
+"updated":"2026-12-18T17:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36225,6 +36225,32 @@
 ],
 "url":"https://t.me/kpszsu/106082",
 "text":"🏍 Група реактивних БпЛА на Дніпро з півдня та сходу."
+},
+{
+"t":"2026-12-18T17:46:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209285",
+"text":"Загалом 5 реактивних по північній межі з Дніпропетровщиною, маневрують"
+},
+{
+"t":"2026-12-18T17:49:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106083",
+"text":"🏍 Група реактивних БпЛА на Запоріжжя з півночі."
 }
 ]
 }
