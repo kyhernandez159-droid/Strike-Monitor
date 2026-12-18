@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T02:05:15Z",
+"updated":"2026-12-18T02:10:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -28191,6 +28191,60 @@
 ],
 "url":"https://t.me/operatyvnohlep/242410",
 "text":"«Молнія» повз Балабине на Космос"
+},
+{
+"t":"2026-12-18T02:06:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208402",
+"text":"КАБ проходять ЛБЗ вектор Комишуваха"
+},
+{
+"t":"2026-12-18T02:04:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/242411",
+"text":"Реактивний на Шевчік/Мокрянку"
+},
+{
+"t":"2026-12-18T02:07:03+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105828",
+"text":"🏍 Чернігівщина: Реактивний БпЛА повз Городню, курс південно-західний"
+},
+{
+"t":"2026-12-18T02:09:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105829",
+"text":"🏍 Реактивний БпЛА у Запорізькій обл. ➡️ курсом на Запоріжжя, н.п. Балабине."
 }
 ]
 }
