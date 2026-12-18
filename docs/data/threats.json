@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:35:18Z",
+"updated":"2026-12-18T22:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -39193,6 +39193,20 @@
 ],
 "url":"https://t.me/kharkivlife/163538",
 "text":"БПЛА на Лісопарк\n\nОнлайн мапа ворожих БпЛА у Харкові ➡️radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T22:39:38+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106162",
+"text":"🛵 БпЛА на Суми з півночі."
 }
 ]
 }
