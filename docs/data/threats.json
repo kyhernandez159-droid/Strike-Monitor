@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T17:25:17Z",
+"updated":"2026-12-18T17:30:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36183,6 +36183,48 @@
 ],
 "url":"https://t.me/info_zp/179401",
 "text":"❗️Загроза КАБ для області"
+},
+{
+"t":"2026-12-18T17:27:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209252",
+"text":"ФПВ з русла в бік пісків\n1 південний"
+},
+{
+"t":"2026-12-18T17:28:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209257",
+"text":"1й 2й південний уважно ФПВ\nзнижується в бік космосу"
+},
+{
+"t":"2026-12-18T17:25:17+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106082",
+"text":"🏍 Група реактивних БпЛА на Дніпро з півдня та сходу."
 }
 ]
 }
