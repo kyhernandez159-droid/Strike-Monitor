@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:25:18Z",
+"updated":"2026-12-18T07:30:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30761,6 +30761,76 @@
 ],
 "url":"https://t.me/kharkivlife/163483",
 "text":"БпЛА на Сахновщину\nБпЛА на Борову\nБпЛА на Лозову"
+},
+{
+"t":"2026-12-18T07:28:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208598",
+"text":"Біленьке уважно по ФПВ"
+},
+{
+"t":"2026-12-18T07:28:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208599",
+"text":"Невстановлений БпЛА західніше Балабине"
+},
+{
+"t":"2026-12-18T07:25:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/242590",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-18T07:29:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242591",
+"text":"БпЛА західніше від Балабине"
+},
+{
+"t":"2026-12-18T07:26:42+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105912",
+"text":"🏍 Реактивні БпЛА на Херсон з півдня."
 }
 ]
 }
