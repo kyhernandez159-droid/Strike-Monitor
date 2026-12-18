@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:05:17Z",
+"updated":"2026-12-18T22:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38875,6 +38875,90 @@
 ],
 "url":"https://t.me/kpszsu/106154",
 "text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-18T22:07:05+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106155",
+"text":"🏍 Реактивний БпЛА з Рівненщини - на Волинь, курсом на Луцьк."
+},
+{
+"t":"2026-12-18T22:07:05+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106155",
+"text":"🏍 Реактивний БпЛА з Рівненщини - на Волинь, курсом на Луцьк."
+},
+{
+"t":"2026-12-18T22:07:34+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106156",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
+},
+{
+"t":"2026-12-18T22:07:34+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106156",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
+},
+{
+"t":"2026-12-18T22:08:59+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106157",
+"text":"🛵🏍  БпЛА з Донеччини - на Дніпропетровщину, курсом на Павлоград."
+},
+{
+"t":"2026-12-18T22:08:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106157",
+"text":"🛵🏍  БпЛА з Донеччини - на Дніпропетровщину, курсом на Павлоград."
 }
 ]
 }
