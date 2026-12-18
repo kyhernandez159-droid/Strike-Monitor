@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T21:50:22Z",
+"updated":"2026-12-18T21:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -38741,6 +38741,74 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/209673",
 "text":"Реактивний з Дніпропетровщини на Софіївка"
+},
+{
+"t":"2026-12-18T21:54:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209676",
+"text":"БпЛА з півдня на Новотаврійське"
+},
+{
+"t":"2026-12-18T21:51:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243357",
+"text":"Реактивний з Міллєрово через Дніпропетровщину курсом на нашу область \n\nЗалітає до Софіївки"
+},
+{
+"t":"2026-12-18T21:52:02+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":null,
+"lat":50.7,
+"lon":37.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106152",
+"text":"🏍 Реактивний БпЛА з Бєлгородської обл., рф - нга північ Харківщину, курсом на Старий Салтів."
+},
+{
+"t":"2026-12-18T21:52:02+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106152",
+"text":"🏍 Реактивний БпЛА з Бєлгородської обл., рф - нга північ Харківщину, курсом на Старий Салтів."
+},
+{
+"t":"2026-12-18T21:52:37+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":null,
+"lat":50.7,
+"lon":37.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108867",
+"text":"Реактивний БпЛА з Бєлгородської області РФ курсом на Старий Салтів — Повітряні сили"
 }
 ]
 }
