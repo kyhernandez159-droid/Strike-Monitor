@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T16:20:25Z",
+"updated":"2026-12-18T16:25:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -35537,6 +35537,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/242964",
 "text":"Ймовірно «Молнія» Базарна/Гортоп\n\nUPD. Зникла"
+},
+{
+"t":"2026-12-18T16:23:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209177",
+"text":"Невідомий біля Канівського, ймовірно ланцет/молнія"
+},
+{
+"t":"2026-12-18T16:24:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242967",
+"text":"Пара «Молній» руслом на Біленьке/Лисогірку"
+},
+{
+"t":"2026-12-18T16:22:28+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8239",
+"text":"Внимание! Каменский, Лискинский и Острогожский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещен"
 }
 ]
 }
