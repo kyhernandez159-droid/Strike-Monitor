@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T16:35:23Z",
+"updated":"2026-12-18T16:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -35677,6 +35677,88 @@
 ],
 "url":"https://t.me/suspilnednipro/75753",
 "text":"Артилерію, безпілотники та десятки FPV-дронів застосували війська РФ упродовж 18 грудня. Завдали по Дніпропетровщині 35 ударів.\n\n🔹Під атаками перебували Маргане"
+},
+{
+"t":"2026-12-18T16:39:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209186",
+"text":"1 невідомий на аеропорт\n\nРеактивні:\n2 на т.о. Орлянське\n1 на Біленьке"
+},
+{
+"t":"2026-12-18T16:35:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242971",
+"text":"«Молнія» Новослобідка"
+},
+{
+"t":"2026-12-18T16:39:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242973",
+"text":"«Молнія» + FPV на Гасанівку/летовище"
+},
+{
+"t":"2026-12-18T16:35:08+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106068",
+"text":"🏍 Реактивний БпЛА на півдні від Житомира, курс на захід.\n🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-18T16:35:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106068",
+"text":"🏍 Реактивний БпЛА на півдні від Житомира, курс на захід.\n🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-18T16:35:51+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106069",
+"text":"🏍 Реактивний БпЛА на Озерне/Житомир з півдня."
 }
 ]
 }
