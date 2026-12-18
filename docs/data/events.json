@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T06:20:22Z",
+"updated":"2026-12-18T06:25:33Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -64598,7 +64598,7 @@
 {
 "id":"truexanewsua/150722/region:Crimea",
 "first_t":"2026-12-18T05:05:26+00:00",
-"last_t":"2026-12-18T05:23:44+00:00",
+"last_t":"2026-12-18T06:21:23Z",
 "place_key":"region:Crimea",
 "city":null,
 "region":"Crimea",
@@ -64655,11 +64655,21 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilne.media",
+"id":1467005,
+"t":"2026-12-18T06:21:23Z",
+"url":"https://suspilne.media/crimea/1467005-u-krimu-lunali-vibuhi-v-rajoni-mostu-cerez-kercensku-protoku-ruh-potagiv-cerez-nogo-prizupineno/",
+"text":"У Криму лунали вибухи в районі мосту через Керченську протоку, рух потягів через нього призупинено. Вночі 18 грудня в окупованому Криму лунали вибухи в районі незаконно збудованого мосту через Керченську протоку. Окупанти призупинили рух електричок через нього. Про це заявили у Південній приміській пасажирській компанії РФ, пере",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 },
 "followups":1
 },

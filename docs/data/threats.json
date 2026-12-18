@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T06:20:22Z",
+"updated":"2026-12-18T06:25:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30233,6 +30233,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/242557",
 "text":"🏍 БпЛА з Дніпропетровщини повернувся і летить на Михайлівку"
+},
+{
+"t":"2026-12-18T06:23:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208555",
+"text":"Пуск КАБ з під Токмаку вектором на Одарівку"
+},
+{
+"t":"2026-12-18T06:24:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242563",
+"text":"Новий 🏍 БпЛА курсом на Новоолександрівку від Оленівки"
+},
+{
+"t":"2026-12-18T06:21:56+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105889",
+"text":"🏍 Вінниччина: \nреактивні БпЛА курсом на Турбів/Калинівку/Козятин"
+},
+{
+"t":"2026-12-18T06:22:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105890",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
