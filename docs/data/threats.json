@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T10:10:22Z",
+"updated":"2026-12-18T10:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -32691,6 +32691,48 @@
 ],
 "url":"https://t.me/kpszsu/105977",
 "text":"🏍 Реактивний БпЛА повз Володарку на Київщині, курс на південь Житомирщини."
+},
+{
+"t":"2026-12-18T10:13:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208729",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-18T10:13:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/242666",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-18T10:12:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105978",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 }
 ]
 }
