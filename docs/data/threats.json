@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T10:55:17Z",
+"updated":"2026-12-18T11:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -530,20 +530,6 @@
 ],
 "url":"https://t.me/info_zp/178069",
 "text":"❗️Пуски КАБ на район\nРеактив в області"
-},
-{
-"t":"2026-12-11T10:57:49+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vitaliy_klitschko/8424",
-"text":"Відправили захисникам на фронт від громади столиці чергову партію оснащення.\n\nДо бійців 25-ї Київської бригади імені князя Аскольда Нацгвардії України поїхали щ",
-"avn":null
 },
 {
 "t":"2026-12-11T14:42:58+00:00",
@@ -33137,6 +33123,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/77115",
 "text":"Подільський район що хотів на вас 1ц,рш реактивний втрата фіксації"
+},
+{
+"t":"2026-12-18T10:59:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208777",
+"text":"Фпв піски космос"
+},
+{
+"t":"2026-12-18T10:59:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242689",
+"text":"+ «Молнія» біля обласної лікарні"
+},
+{
+"t":"2026-12-18T10:57:51+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/77127",
+"text":"Другий реактивний слідом летить\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
