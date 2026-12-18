@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T12:25:22Z",
+"updated":"2026-12-18T12:30:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67239,6 +67239,35 @@
 "url":"https://t.me/ProZaporizhzhia/5450",
 "text":"В ЗОВА повідомили, що пожежа в Храмі виникла внаслідок ранкового удару росіян",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1467236/region:Kherson",
+"first_t":"2026-12-18T12:09:01Z",
+"last_t":"2026-12-18T12:09:01Z",
+"place_key":"region:Kherson",
+"city":null,
+"region":"Kherson",
+"country":"UA",
+"lat":46.8,
+"lon":33.3,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1467236,
+"t":"2026-12-18T12:09:01Z",
+"url":"https://suspilne.media/kherson/1467236-ataka-drona-rf-po-novorajsku-na-hersonsini-poranenij-50-ricnij-colovik/",
+"text":"Атака дрона РФ по Новорайську на Херсонщині: поранений 50-річний чоловік. 18 грудня близько 11:00 російський дрон атакував село Новорайськ на Херсонщині. 50-річний чоловік отримав вибухову травму і поранення ноги, його стан середньої тяжкості",
+"role":"web",
 "media":null,
 "thumb":null
 }
