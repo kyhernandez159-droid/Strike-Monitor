@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T13:40:40Z",
+"updated":"2026-12-18T13:45:40Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67718,6 +67718,37 @@
 "url":"https://suspilne.media/donbas/1467296-rosijskij-dron-atakuvav-volonteriv-pid-cas-evakuacii-ludej-zi-slovanska-18-grudna-naslidki/",
 "text":"Російський дрон атакував волонтерів під час евакуації людей зі Слов'янська 18 грудня: наслідки. Російський FPV-дрон атакував автомобіль волонтерів під час евакуації двох жінок зі Слов'янська. Людей встигли врятувати за мить до влучання",
 "role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/49947/sumy",
+"first_t":"2026-12-18T13:45:42+00:00",
+"last_t":"2026-12-18T13:45:42+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[
+"residential"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49947,
+"t":"2026-12-18T13:45:42+00:00",
+"url":"https://t.me/suspilnesumy/49947",
+"text":"РФ вдарила КАБами по приватному сектору у Великочернеччинському старостинському окрузі.\n\nЗа інформацією начальника МВА Сергія Кривошеєнка, пошкоджені садиби мешканців: скління вікон будівель, прибудинкові та господарські  споруди. Люди не постраждали.",
+"role":"regional",
 "media":null,
 "thumb":null
 }
