@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T20:20:23Z",
+"updated":"2026-12-18T20:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -37413,6 +37413,74 @@
 ],
 "url":"https://t.me/kharkivlife/163532",
 "text":"БпЛА на Ізюм\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T20:21:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209538",
+"text":"Пусковий маневр \n\nПуски КАБ курсом на Комишуваху"
+},
+{
+"t":"2026-12-18T20:24:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209544",
+"text":"Реактивний над Ліве"
+},
+{
+"t":"2026-12-18T20:21:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179427",
+"text":"❗ Актуальні загроза реактивів для міста та загроза КАБ для області"
+},
+{
+"t":"2026-12-18T20:19:53+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106116",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T20:19:53+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106116",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
