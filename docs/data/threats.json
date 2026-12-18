@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T18:00:42Z",
+"updated":"2026-12-18T18:05:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36251,6 +36251,34 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66404",
 "text":"Група реактивних БпЛА на Запоріжжя з півночі — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T18:04:36+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106084",
+"text":"🏍 Реактивний БпЛА на Дніпро з півдня."
+},
+{
+"t":"2026-12-18T18:05:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106085",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 }
 ]
 }
