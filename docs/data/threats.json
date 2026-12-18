@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:30:36Z",
+"updated":"2026-12-18T07:35:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -30831,6 +30831,62 @@
 ],
 "url":"https://t.me/kpszsu/105912",
 "text":"🏍 Реактивні БпЛА на Херсон з півдня."
+},
+{
+"t":"2026-12-18T07:31:17+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105915",
+"text":"🏍 Реактивний БпЛА на Миколаїв зі сходу."
+},
+{
+"t":"2026-12-18T07:32:40+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105916",
+"text":"🏍 Група реактивних БпЛА з Рівненщини - на Волинь, курсом на Луцьк."
+},
+{
+"t":"2026-12-18T07:32:40+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105916",
+"text":"🏍 Група реактивних БпЛА з Рівненщини - на Волинь, курсом на Луцьк."
+},
+{
+"t":"2026-12-18T07:33:01+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81092",
+"text":"Реактивний БпЛА на Миколаїв зі сходу — Повітряні сили ЗСУ."
 }
 ]
 }
