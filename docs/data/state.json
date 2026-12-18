@@ -1,15 +1,15 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":208908,
-"operatyvnohlep":242792,
+"eyes_everywhere_ua":208926,
+"operatyvnohlep":242800,
 "info_zp":179368,
-"suspilnezaporizhzhya":66382,
-"yuzhny_front_ZOV":29108,
+"suspilnezaporizhzhya":66383,
+"yuzhny_front_ZOV":29109,
 "kpszsu":106013,
 "suspilnenews":81235,
 "astrapress":134265,
-"zoda_gov_ua":70132,
-"synegubov":28771,
+"zoda_gov_ua":70135,
+"synegubov":28776,
 "dnipropetrovskaODA":34129,
 "odeskaODA":23260,
 "VA_Kyiv":23489,
@@ -23,8 +23,8 @@
 "opershtab23":17351,
 "gusev_36":8237,
 "exilenova_plus":36144,
-"bazabazon":51814,
-"shot_shot":103286,
+"bazabazon":51815,
+"shot_shot":103287,
 "suspilne_kharkiv":108841,
 "kharkivlife":163493,
 "ihor_terekhov":5226,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120096,
 "vilkul":19137,
 "suspilneodesa":84851,
-"odesa_infoo":77172,
+"odesa_infoo":77175,
 "vitaliy_klitschko":8462,
 "suspilnesumy":49945,
 "suspilnemykolaiv":81110,
@@ -44,14 +44,14 @@
 "belgorod01":106626,
 "kurskadm":114340,
 "ivan_fedorov_zp":49489,
-"prozaporizhzhia":5450,
+"prozaporizhzhia":5451,
 "AMK_Mapping":42164,
 "GeneralStaffZSU":43228
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-18T12:51:01Z",
+"last_t":"2026-12-18T12:57:32Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -164,6 +164,7 @@
 "eyes_everywhere_ua/208789/zaporizhzhia",
 "eyes_everywhere_ua/208889/zaporizhzhia",
 "eyes_everywhere_ua/208896/zaporizhzhia",
+"eyes_everywhere_ua/208921/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -438,10 +439,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T12:55:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-18T13:00:31Z",
+"errors":[],
 "firms_last":"2026-12-18T12:10:21Z",
 "archive_queue":[],
 "archived":{
@@ -802,13 +801,13 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467238
+"suspilne.media":1467266
 },
 "frontline_last":"2026-12-18T09:30:29Z",
 "geoconfirmed_last":"2026-12-18T12:00:38Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-17T20:00:00-05:00",
-"digest_last_sent":"2026-12-18T01:00:42Z",
+"digest_slot":"2026-12-18T08:00:00-05:00",
+"digest_last_sent":"2026-12-18T13:00:31Z",
 "history_from":"2026-12-01T02:24:40Z",
 "followups_regrouped":true
 }
