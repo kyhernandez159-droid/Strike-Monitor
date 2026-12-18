@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T11:40:24Z",
+"updated":"2026-12-18T11:45:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66944,7 +66944,7 @@
 {
 "id":"info_zp/179356/zaporizhzhia",
 "first_t":"2026-12-18T11:24:23+00:00",
-"last_t":"2026-12-18T11:32:23+00:00",
+"last_t":"2026-12-18T11:42:00+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -67006,6 +67006,16 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/ZEeGG47XUbT3SsHT3ZcUonvEDOwDGCJJWu6xolCXnTXl-FfloMQM3k_BHVtBB_k6dRkOIQ2C8LopkaYpa0Kr5G0AlmqC8TySsh2dyrtQ6yLPCB74cnBAWjZXhkuwtcxNKqpsX82XKr0f2Px4wXYGenzMSKURAug2PkeSxhJcIxsj5q3mwbFwC7DaMHRSu1bRugSYoRBtJYY5O61ntvpbUS0XKwqR3Kf9JXUXWQcRgO4zy1CXgOzIrjQuUwQmvItPuWKwhq4IaiJ195sEhr0YNPqgJRrfjgZPoaszlkX8g9zEqAhaPAQH4qEar72qJ_1AZDPF236TRaGg4t-9bDkG9Q.jpg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":208796,
+"t":"2026-12-18T11:42:00+00:00",
+"url":"https://t.me/eyes_everywhere_ua/208796",
+"text":"Двоє людей – чоловік та 75-річна жінка поранені внаслідок чергової атаки ворога на Дніпровський район Запоріжжя. \n\nУдар прийшовся по приватному сектору. Пошкоджено будинок. \n\nПостраждалим надається уся необхідна медична допомога.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/bPzdJdowI0Kb2AMisFUuACNRBMo4ukQI-x-5vwuJ6LjDM7nIHN2u1R1PvH4Ch-LwWkt2V6qwsIiGiW9BvRf17wMmN9XlTSbRzjhFvVVzTDxF6b1pgOoOxywAgRlh9iymNXyVlaONNH73tOZXAuGnxx1IC5lCrI_x_YuMQUbKwJbOeIVbV1knfdDnzCmVmfXAD6SyOpzSuy9mtsBKzP38sJoli4Wrb0vMCLRcMJbQzqlhAxItBK8__MM2OHAl8dSznmx9UhSQLyFVVYSUNIRGq8MB2TsmipnuxEdtVckZRYEYrSJm86oQj2c_itmpssH9oh-nl7YVIyZuhOtEl_dsew.jpg"
 }
 ],
 "district":"Dniprovskyi",
@@ -67013,7 +67023,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":5
+"sources":6
 }
 }
 ]
