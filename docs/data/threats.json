@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T09:20:23Z",
+"updated":"2026-12-18T09:25:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -32399,6 +32399,60 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208679",
 "text":"Акустично реактивний БпЛА від Вільнянська на Запоріжжя"
+},
+{
+"t":"2026-12-18T09:23:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208682",
+"text":"Реактивний із заходу на Приморське"
+},
+{
+"t":"2026-12-18T09:23:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242639",
+"text":"🏍 БпЛА на Приморське/Малокатеринівку"
+},
+{
+"t":"2026-12-18T09:21:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105966",
+"text":"🛵🏍 Група БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-18T09:22:59+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105968",
+"text":"🏍 Реактивний БпЛА на Кропивницький зі сходу."
 }
 ]
 }
