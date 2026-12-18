@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":209323,
-"operatyvnohlep":243074,
+"eyes_everywhere_ua":209332,
+"operatyvnohlep":243082,
 "info_zp":179406,
 "suspilnezaporizhzhya":66404,
 "yuzhny_front_ZOV":29112,
@@ -26,12 +26,12 @@
 "bazabazon":51822,
 "shot_shot":103305,
 "suspilne_kharkiv":108857,
-"kharkivlife":163523,
+"kharkivlife":163524,
 "ihor_terekhov":5226,
 "suspilnednipro":75762,
-"dnepr_operativ":120109,
+"dnepr_operativ":120111,
 "vilkul":19154,
-"suspilneodesa":84856,
+"suspilneodesa":84858,
 "odesa_infoo":77230,
 "vitaliy_klitschko":8463,
 "suspilnesumy":49948,
@@ -447,10 +447,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-18T18:10:22Z",
-"errors":[
-"send: <urlopen error [Errno 104] Connection reset by peer>"
-],
+"last_run":"2026-12-18T18:15:21Z",
+"errors":[],
 "firms_last":"2026-12-18T17:20:24Z",
 "archive_queue":[],
 "archived":{
