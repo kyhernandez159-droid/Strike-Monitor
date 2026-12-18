@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T02:20:21Z",
+"updated":"2026-12-18T02:25:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -64520,6 +64520,33 @@
 "t":"2026-12-18T02:10:25+00:00",
 "url":"https://t.me/info_zp/179280",
 "text":"🤬 Знову вибух",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/242422/zaporizhzhia",
+"first_t":"2026-12-18T02:22:45+00:00",
+"last_t":"2026-12-18T02:22:45+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":242422,
+"t":"2026-12-18T02:22:45+00:00",
+"url":"https://t.me/operatyvnohlep/242422",
+"text":"Вибух у Запоріжжі \n\nБез фіксації цілей/акустики",
 "role":"local",
 "media":null,
 "thumb":null
