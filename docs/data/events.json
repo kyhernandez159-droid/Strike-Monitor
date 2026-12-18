@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T22:50:22Z",
+"updated":"2026-12-18T22:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69889,15 +69889,20 @@
 {
 "id":"astrapress/134306/rostov",
 "first_t":"2026-12-18T22:10:44+00:00",
-"last_t":"2026-12-18T22:10:44+00:00",
+"last_t":"2026-12-18T22:54:45+00:00",
 "place_key":"rostov",
 "city":"Rostov-on-Don",
 "region":"Rostov",
 "country":"RU",
 "lat":47.222,
 "lon":39.72,
-"targets":[],
-"weapons":[],
+"targets":[
+"civilian",
+"residential"
+],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"astrapress",
@@ -69908,10 +69913,22 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/MEEH6xfyxjyqN6hJV4jfy-epQ4JmvDwXfydRjnK5TMyMbqJTtD_COgbhw6Tvb5a5YQVsk3fo7BUrSlVfcnERLo8MgFpk3AJ77OT1Ixag4J30ZWN-9U3BLens1vBhxACD79Oe_90A6YbvJCzw6wJLCih_EfYAuymH89bWb3AFqcYueMCE1OhsjnxK_Ne1SV3grXXcYtmUrSKHgcUGmQv_OKwjt1Yhju-pIE9dNB4bhZtL4pF7hqsa27CXFryyA72JsAox1ONoWMnbteTiuGjO_Fb8G0QB9kK9-0HJlL479IvZhB0rB7Yvuuwedw5nfx022XY4QBhXAuLx_qTRkCmV8Q"
+},
+{
+"ch":"shot_shot",
+"id":103312,
+"t":"2026-12-18T22:54:45+00:00",
+"url":"https://t.me/shot_shot/103312",
+"text":"Три многоквартирных дома повреждены в результате атаки украинских дронов на Ростов-на-Дону. В данный момент известно об одном пострадавшем. Раненый госпитализирован в местную больницу. Медики оказывают ему всю необходимую помощь.\n\nВ Ворошиловском районе эвакуированы 350 жителей многоквартирного дома, который повреждён в результате падения обломков БПЛА. Экстренные службы работают на месте происшес",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"eyes_everywhere_ua/209722/zaporizhzhia",
@@ -70038,7 +70055,8 @@
 "text":"Вибух у Харкові",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108868"
 },
 {
 "ch":"kharkivlife",
@@ -70049,7 +70067,8 @@
 "role":"local",
 "media":null,
 "thumb":null,
-"followup":true
+"followup":true,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163540"
 }
 ],
 "district":null,
@@ -70061,7 +70080,7 @@
 {
 "id":"suspilne_kharkiv/108869/kharkiv",
 "first_t":"2026-12-18T22:42:09+00:00",
-"last_t":"2026-12-18T22:42:09+00:00",
+"last_t":"2026-12-18T22:52:04+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -70069,7 +70088,9 @@
 "lat":49.993,
 "lon":36.23,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilne_kharkiv",
@@ -70079,11 +70100,39 @@
 "text":"Ще один вибух пролунав у місті",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108869"
+},
+{
+"ch":"kharkivlife",
+"id":163541,
+"t":"2026-12-18T22:52:04+00:00",
+"url":"https://t.me/kharkivlife/163541",
+"text":"Влучання двох ворожих «шахедів» у Харкові - у Салтівському та Київському районах міста.\n\nПрофільні служби виїхали на місця влучань. Інформація щодо наслідків уточнюється.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163541"
+},
+{
+"ch":"ihor_terekhov",
+"id":5227,
+"t":"2026-12-18T22:51:43+00:00",
+"url":"https://t.me/ihor_terekhov/5227",
+"text":"Маємо інформацію про влучання двох ворожих «шахедів» у Харкові - у Салтівському та Київському районах міста.\n\nПрофільні служби виїхали на місця влучань. Інформація щодо наслідків уточнюється.",
+"role":"official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5227"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"ihor_terekhov"
+],
+"sources":3
+}
 },
 {
 "id":"eyes_everywhere_ua/209752/zaporizhzhia",
