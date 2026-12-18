@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T02:10:15Z",
+"updated":"2026-12-18T02:15:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -28245,6 +28245,62 @@
 ],
 "url":"https://t.me/kpszsu/105829",
 "text":"🏍 Реактивний БпЛА у Запорізькій обл. ➡️ курсом на Запоріжжя, н.п. Балабине."
+},
+{
+"t":"2026-12-18T02:11:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208407",
+"text":"Пуск КАБ з під Токмаку вектор на Комишуваху"
+},
+{
+"t":"2026-12-18T02:15:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208408",
+"text":"КАБ проходять ЛБЗ вектор Комишуваха"
+},
+{
+"t":"2026-12-18T02:13:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/242420",
+"text":"Ще пуск КАБ вектором попередніх"
+},
+{
+"t":"2026-12-18T02:09:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105830",
+"text":"🏍 Чернігів: Реактивний БпЛА курсом на місто"
 }
 ]
 }
