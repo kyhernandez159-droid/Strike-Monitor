@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T08:05:13Z",
+"updated":"2026-12-18T08:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -31457,6 +31457,62 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81095",
 "text":"Група реактивних БпЛА на Миколаївщину з півдня — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-18T08:05:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208637",
+"text":"Момент збиття Герань-5 К5-К"
+},
+{
+"t":"2026-12-18T08:04:38+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105937",
+"text":"Миколаївщина:\n🏍 Реактивні БпЛА на Вознесенськ, Новий Буг."
+},
+{
+"t":"2026-12-18T08:09:43+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105938",
+"text":"🏍 Реактивний БпЛА на Київ з півночі."
+},
+{
+"t":"2026-12-18T08:07:01+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81096",
+"text":"Реактивні БпЛА на Вознесенськ, Новий Буг — ПС ЗСУ."
 }
 ]
 }
