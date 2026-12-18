@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T07:50:33Z",
+"updated":"2026-12-18T07:55:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -31139,6 +31139,74 @@
 ],
 "url":"https://t.me/kpszsu/105928",
 "text":"Волинь:\n🏍 БпЛА на Володимир."
+},
+{
+"t":"2026-12-18T07:50:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208613",
+"text":"Пуск КАБ з під Токмаку на Комишуваху"
+},
+{
+"t":"2026-12-18T07:51:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/208617",
+"text":"Ще один реактивний від Дніпрорудного на русло"
+},
+{
+"t":"2026-12-18T07:54:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242605",
+"text":"Новий 🏍 БпЛА на Степне/Ростуще"
+},
+{
+"t":"2026-12-18T07:55:00+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105930",
+"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
+},
+{
+"t":"2026-12-18T07:55:00+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105930",
+"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
 }
 ]
 }
