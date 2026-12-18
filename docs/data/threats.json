@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T05:50:20Z",
+"updated":"2026-12-18T05:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -29933,6 +29933,130 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78006",
 "text":"❗️Реактивні БпЛА повз Цвіткове, Шполу в північно-західному напрямку, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-18T05:53:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/208511",
+"text":"Пуск КАБ з під Гуляйполя вектор на Новомиколаївку"
+},
+{
+"t":"2026-12-18T05:54:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179288",
+"text":"❗ Загроза КАБ для області"
+},
+{
+"t":"2026-12-18T05:52:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66347",
+"text":"Реактивний БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T05:52:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105882",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-18T05:53:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105883",
+"text":"🏍 Харків: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-18T05:53:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70046",
+"text":"Вылазка врага провалилась ❌\n\nРасчёты ударных БПЛА группировки «Восток» уничтожили ДРГ противника в Запорожской области.\n\n#ВойскаБПС\n🔹 Канал Минобороны России в "
+},
+{
+"t":"2026-12-18T05:54:12+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108817",
+"text":"Реактивний БпЛА над Харковом — Повітряні сили"
+},
+{
+"t":"2026-12-18T05:52:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163476",
+"text":"2х Реактивні БпЛА курсом на Харків\nРеактивний БпЛА курсом на Краснопавлівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T05:52:53+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/76967",
+"text":"Нагадування два реактивних Подільський район\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
