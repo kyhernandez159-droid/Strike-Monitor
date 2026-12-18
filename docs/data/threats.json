@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T11:05:18Z",
+"updated":"2026-12-18T11:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -33219,6 +33219,60 @@
 ],
 "url":"https://t.me/info_zp/179348",
 "text":"❗️На правому горить приватний будинок після атаки КАБ"
+},
+{
+"t":"2026-12-18T11:09:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208782",
+"text":"Чарівна фпв"
+},
+{
+"t":"2026-12-18T11:06:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/242700",
+"text":"FPV «КВС» над Центром"
+},
+{
+"t":"2026-12-18T11:07:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/179351",
+"text":"❗️БПЛА над центром"
+},
+{
+"t":"2026-12-18T11:06:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/77143",
+"text":"Реактивні пускають, інтервал 5-10 хвилин ,тож це скоріш за все на цілий день⚠️"
 }
 ]
 }
