@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T23:20:21Z",
+"updated":"2026-12-18T23:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -39581,6 +39581,48 @@
 ],
 "url":"https://t.me/kharkivlife/163547",
 "text":"Впав. Інший на Єдності\n\nОнлайн мапа ворожих БпЛА у Харкові ➡️ radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-18T23:22:11+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106170",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
+},
+{
+"t":"2026-12-18T23:22:11+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106170",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
+},
+{
+"t":"2026-12-18T23:21:07+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163548",
+"text":"БПЛА на Центр\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
