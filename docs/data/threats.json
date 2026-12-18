@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T18:20:23Z",
+"updated":"2026-12-18T18:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36279,6 +36279,48 @@
 ],
 "url":"https://t.me/kpszsu/106085",
 "text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-18T18:23:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66405",
+"text":"Реактивний БпЛА курсом на Запоріжжя з півночі — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-18T18:22:43+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106086",
+"text":"🏍 Реактивний БпЛА в напрямку н.п.Бірки з півдня на Харківщині."
+},
+{
+"t":"2026-12-18T18:23:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106087",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півночі."
 }
 ]
 }
