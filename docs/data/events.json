@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T18:30:27Z",
+"updated":"2026-12-18T18:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -68789,6 +68789,33 @@
 "t":"2026-12-18T18:18:04+00:00",
 "url":"https://t.me/suspilnednipro/75763",
 "text":"Вибух, який чули у Дніпрі, пов'язаний з роботою сил ППО, повідомив очільник ОВА Ганжа.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/108858/kharkiv",
+"first_t":"2026-12-18T18:30:02+00:00",
+"last_t":"2026-12-18T18:30:02+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108858,
+"t":"2026-12-18T18:30:02+00:00",
+"url":"https://t.me/suspilne_kharkiv/108858",
+"text":"Вибух у передмісті Харкова",
 "role":"regional",
 "media":null,
 "thumb":null
