@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T19:20:35Z",
+"updated":"2026-12-18T19:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -36521,6 +36521,20 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/209416",
 "text":"3 реактивних на ТОТ Донеччині.\n\nКурс Покровське."
+},
+{
+"t":"2026-12-18T19:22:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/243161",
+"text":"Борт на пускові КАБ по Оріхівщині"
 }
 ]
 }
