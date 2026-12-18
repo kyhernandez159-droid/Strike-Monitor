@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T17:35:19Z",
+"updated":"2026-12-18T17:40:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -68373,7 +68373,7 @@
 {
 "id":"suspilne.media/1467409/odesa",
 "first_t":"2026-12-18T16:50:06Z",
-"last_t":"2026-12-18T17:10:17+00:00",
+"last_t":"2026-12-18T17:38:40+00:00",
 "place_key":"odesa",
 "city":"Odesa",
 "region":"Odesa",
@@ -68412,17 +68412,27 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/E1vuvxD7Pv2-np24gWxqo1sa7sUiNrcGJWMXkicxb0EWsPF5DFSxIqPpscjRBKKr02VkUyIj6szhhyaOhN3HhJpgS56LQPrCf9GWVHpXFdBRc1KZ6EBs1aowiMJd0hWaWi_tVrmqzk4pWU1fZ9NovHpDGXKuhbZBalZzuMoZrmoyi4YFwgDWHfas4RKXY7_RloNjSFzHFoG2Ea6_FETFCnyskJVgdunzmTBrmyXnANj4OSCubsZsmNkrdUEqVprTp68Wra2Asi1sTPDGLdFYZ5Q7Fn7aGzUQvFAAOe1ZqB6asxs3ghEmhvs7hcViEESyPWkNlJS29QvnJWO6TDI4zg.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81244,
+"t":"2026-12-18T17:38:40+00:00",
+"url":"https://t.me/suspilnenews/81244",
+"text":"У Києві затримали 17-річного жителя Одещини, якого підозрюють у причетності до підриву автомобіля BMW в Одесі 16 грудня. За даними слідства, він заклав під машину вибухівку та дистанційно привів її в дію.  Суд обрав йому запобіжний захід — тримання під вартою.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
 "id":"suspilneodesa/84855/kyiv",
 "first_t":"2026-12-18T16:53:43+00:00",
-"last_t":"2026-12-18T17:10:17+00:00",
+"last_t":"2026-12-18T17:38:40+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -68451,11 +68461,21 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/E1vuvxD7Pv2-np24gWxqo1sa7sUiNrcGJWMXkicxb0EWsPF5DFSxIqPpscjRBKKr02VkUyIj6szhhyaOhN3HhJpgS56LQPrCf9GWVHpXFdBRc1KZ6EBs1aowiMJd0hWaWi_tVrmqzk4pWU1fZ9NovHpDGXKuhbZBalZzuMoZrmoyi4YFwgDWHfas4RKXY7_RloNjSFzHFoG2Ea6_FETFCnyskJVgdunzmTBrmyXnANj4OSCubsZsmNkrdUEqVprTp68Wra2Asi1sTPDGLdFYZ5Q7Fn7aGzUQvFAAOe1ZqB6asxs3ghEmhvs7hcViEESyPWkNlJS29QvnJWO6TDI4zg.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81244,
+"t":"2026-12-18T17:38:40+00:00",
+"url":"https://t.me/suspilnenews/81244",
+"text":"У Києві затримали 17-річного жителя Одещини, якого підозрюють у причетності до підриву автомобіля BMW в Одесі 16 грудня. За даними слідства, він заклав під машину вибухівку та дистанційно привів її в дію.  Суд обрав йому запобіжний захід — тримання під вартою.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
