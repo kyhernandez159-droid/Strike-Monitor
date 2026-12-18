@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T16:50:22Z",
+"updated":"2026-12-18T16:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66987,7 +66987,7 @@
 "text":"Двоє людей – чоловік та 75-річна жінка поранені внаслідок чергової атаки ворога на Дніпровський район Запоріжжя. \n\nУдар прийшовся по приватному сектору. Пошкоджено будинок. \n\nПостраждалим надається уся необхідна медична допомога.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/UAU7no4__iJmQDBV6bLDQuHJ6HwAD5Vsw-EkDdbS_Z1BXobOoz_L7HuJkQIARE-OOENSyMYQkLaFuvcAMtEvgDXvwTToOTNfXdDWGPw6T4FnkcmVKZf8JxJjikYfhyk0TfKHUId8eKXG6VbXDykaML4Knn_SAjIWP1xgFMd3JY_OzzudcSHQFyy3c1vgmCR9grKXtzxDsjfpDlkn6jd3CguI_rSUONCJd4URmVrkSwXWQyy_k4ha4F0IV348Ypregs6-1auJjVncgFnoXO8r2nmwsx7WGJ0gsLQ3FoTevaKoRhkQRFpY3X3MngLQR6ewv7efQFuclgyAyGQEfnsO1A.jpg"
+"thumb":"https://cdn4.telesco.pe/file/PvSLbx1r_TAzVB-5fvuHRaI1oJcL026XZFSmIbcSXu1xy5HMl7YCDRxjZUjgrJ8_8vpwHzhNJMD62x3POLzGTfWPhTFTaXuWN8UnAFeFObpc36_b3igXh3V_6rHpEl41iHTb1reDxMHDev3XseI5MrnU2Z2igJedw9u4Q6J1oiPX80SZgZbrTtCyB38GubTJqw-ht6Q4ca_8sQkQ9IVmi2UAkuV9Y-MG2KaWD23a--OQJMg1lP_izFk9HOaVnl2-PP_UKic6KE6FbHyJD-x-rnQ4TAXPvJDVupMLPph3I8OIMCM7ObJjC1sS-p1MaStRMM4EUfAiQqSdIghls7-kUg.jpg"
 },
 {
 "ch":"ProZaporizhzhia",
@@ -68363,7 +68363,7 @@
 {
 "id":"suspilne.media/1467409/odesa",
 "first_t":"2026-12-18T16:50:06Z",
-"last_t":"2026-12-18T16:50:06Z",
+"last_t":"2026-12-18T16:53:43+00:00",
 "place_key":"odesa",
 "city":"Odesa",
 "region":"Odesa",
@@ -68382,6 +68382,45 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilneodesa",
+"id":84855,
+"t":"2026-12-18T16:53:43+00:00",
+"url":"https://t.me/suspilneodesa/84855",
+"text":"У Києві затримали 17-річного жителя Одещини, якого підозрюють у причетності до підриву автомобіля BMW в Одесі 16 грудня. За даними слідства, він заклав під машину вибухівку та дистанційно привів її в дію.  Суд обрав йому запобіжний захід — тримання під вартою.\n\n👉 Сайт | YouTube | Insta | TikTok | Fb | WhatsApp | Viber",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/O1FMVQVKg_NmAC8wzkh9bnbKsxSDuWpYB-TSee6yA1A86jCyA4FvMf86cBZ_O7qxbSBNYTy5DA4oL3WrpI-pMChyQGQpahg3MF7E-SVDpOtOnoVSa9N8TrjdC29AswSaiwMXmBeevWQSH94wOFuYKIei2YtcUg7R-zyB47bcUSy1vUPFU82QCg1CMGTQlUHj0Rkv4f_I9OkJZaqXOwv7zPfNzi-mnNUV3hcdHnpuhMrIRIec8faaL6WG0sta_PY004aEvNMhUfX9zTegSA4cGwhsHexk_CwphL4NQ5zNqsNzPM6VIO-yi7FX1iys4WDEpSIe_A7A6gBw0mmdKQ1bBA.jpg"
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilneodesa/84855/kyiv",
+"first_t":"2026-12-18T16:53:43+00:00",
+"last_t":"2026-12-18T16:53:43+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilneodesa",
+"id":84855,
+"t":"2026-12-18T16:53:43+00:00",
+"url":"https://t.me/suspilneodesa/84855",
+"text":"У Києві затримали 17-річного жителя Одещини, якого підозрюють у причетності до підриву автомобіля BMW в Одесі 16 грудня. За даними слідства, він заклав під машину вибухівку та дистанційно привів її в дію.  Суд обрав йому запобіжний захід — тримання під вартою.\n\n👉 Сайт | YouTube | Insta | TikTok | Fb | WhatsApp | Viber",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/O1FMVQVKg_NmAC8wzkh9bnbKsxSDuWpYB-TSee6yA1A86jCyA4FvMf86cBZ_O7qxbSBNYTy5DA4oL3WrpI-pMChyQGQpahg3MF7E-SVDpOtOnoVSa9N8TrjdC29AswSaiwMXmBeevWQSH94wOFuYKIei2YtcUg7R-zyB47bcUSy1vUPFU82QCg1CMGTQlUHj0Rkv4f_I9OkJZaqXOwv7zPfNzi-mnNUV3hcdHnpuhMrIRIec8faaL6WG0sta_PY004aEvNMhUfX9zTegSA4cGwhsHexk_CwphL4NQ5zNqsNzPM6VIO-yi7FX1iys4WDEpSIe_A7A6gBw0mmdKQ1bBA.jpg"
 }
 ],
 "district":null,
