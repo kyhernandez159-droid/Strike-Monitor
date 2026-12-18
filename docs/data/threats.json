@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T09:45:23Z",
+"updated":"2026-12-18T09:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -32495,6 +32495,90 @@
 ],
 "url":"https://t.me/kpszsu/105970",
 "text":"🏍 Реактивний БпЛА на Одесу з півночі."
+},
+{
+"t":"2026-12-18T09:49:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208707",
+"text":"ФПВ Мокрянка/Калантирівка"
+},
+{
+"t":"2026-12-18T09:45:21+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105971",
+"text":"🏍 Реактивний БпЛА на Луцьк зі сходу."
+},
+{
+"t":"2026-12-18T09:45:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105972",
+"text":"🛵 Група БпЛА на Запоріжжя із заходу."
+},
+{
+"t":"2026-12-18T09:46:46+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105973",
+"text":"🏍 Реактивний БпЛА на Дніпро з півдня."
+},
+{
+"t":"2026-12-18T09:47:17+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105974",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-18T09:47:17+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/105974",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
