@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T13:05:28Z",
+"updated":"2026-12-18T13:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -34076,6 +34076,34 @@
 ],
 "url":"https://t.me/kpszsu/106014",
 "text":"🏍 Реактивний БпЛА на північ Рівненщини з Житомирщини."
+},
+{
+"t":"2026-12-18T13:05:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/208940",
+"text":"Космос фпв"
+},
+{
+"t":"2026-12-18T13:08:07+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106015",
+"text":"🛵 БпЛА на Суми з півночі."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T13:05:28Z",
+"updated":"2026-12-18T13:10:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67489,7 +67489,7 @@
 {
 "id":"eyes_everywhere_ua/208921/zaporizhzhia",
 "first_t":"2026-12-18T12:57:32+00:00",
-"last_t":"2026-12-18T13:00:23+00:00",
+"last_t":"2026-12-18T13:08:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -67550,6 +67550,16 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179373,
+"t":"2026-12-18T13:08:01+00:00",
+"url":"https://t.me/info_zp/179373",
+"text":"❗️ 69-річний чоловік поранений внаслідок російської атаки на Дніпровський район Запоріжжя.\n\nВибуховою хвилею та уламками пошкоджено чотири припарковані автівки, — ЗОВА.\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
@@ -67557,7 +67567,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":5
+"sources":6
 }
 },
 {
