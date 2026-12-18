@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T13:10:25Z",
+"updated":"2026-12-18T13:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -34104,6 +34104,34 @@
 ],
 "url":"https://t.me/kpszsu/106015",
 "text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2026-12-18T13:11:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106017",
+"text":"🏍 Реактивні БпЛА над Запоріжжям!"
+},
+{
+"t":"2026-12-18T13:13:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106018",
+"text":"🏍 Реактивний БпЛА на південь Одещини з моря."
 }
 ]
 }
