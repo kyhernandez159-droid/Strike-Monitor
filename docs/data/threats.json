@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T17:15:22Z",
+"updated":"2026-12-19T17:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -48330,6 +48330,74 @@
 ],
 "url":"https://t.me/kpszsu/106441",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Тростянець."
+},
+{
+"t":"2026-12-19T17:17:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210805",
+"text":"мокрянка фпв маневрує"
+},
+{
+"t":"2026-12-19T17:17:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210806",
+"text":"на мирне знову йде фпв"
+},
+{
+"t":"2026-12-19T17:19:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210808",
+"text":"Реактивні:\n1 на т.о. Копані\n1 на Максимівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-19T17:15:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244237",
+"text":"1 FPV Калантирівка\n1 FPV Космос"
+},
+{
+"t":"2026-12-19T17:18:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244239",
+"text":"1 FPV Гортоп\n1 FPV Друготравневе"
 }
 ]
 }
