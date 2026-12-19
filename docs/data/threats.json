@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T20:30:24Z",
+"updated":"2026-12-19T20:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49330,6 +49330,76 @@
 ],
 "url":"https://t.me/kpszsu/106479",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Сновськ/Корюківку/Холми"
+},
+{
+"t":"2026-12-19T20:30:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211131",
+"text":"Космос акустика ФПВ, уважно"
+},
+{
+"t":"2026-12-19T20:33:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244468",
+"text":"Гучно від FPV на Космосі"
+},
+{
+"t":"2026-12-19T20:34:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244470",
+"text":"Космос – ще уважно по FPV"
+},
+{
+"t":"2026-12-19T20:30:36+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106480",
+"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-19T20:33:13+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106481",
+"text":"🛵  Дніпро: БпЛА над містом"
 }
 ]
 }
