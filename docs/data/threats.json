@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T23:30:25Z",
+"updated":"2026-12-19T23:35:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50641,6 +50641,48 @@
 ],
 "url":"https://t.me/kpszsu/106515",
 "text":"🏍 Черкащина: Реактивний БпЛА курсом на Монастирище."
+},
+{
+"t":"2026-12-19T23:32:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211244",
+"text":"БпЛА з заходу на Новомихайлівку"
+},
+{
+"t":"2026-12-19T23:34:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244543",
+"text":"Невідомий БпЛА на Адріанівку з півдня"
+},
+{
+"t":"2026-12-19T23:34:02+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106516",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Дашів."
 }
 ]
 }

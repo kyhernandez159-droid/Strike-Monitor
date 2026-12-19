@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":211243,
-"operatyvnohlep":244542,
+"eyes_everywhere_ua":211244,
+"operatyvnohlep":244543,
 "info_zp":179604,
 "suspilnezaporizhzhya":66467,
 "yuzhny_front_ZOV":29128,
-"kpszsu":106515,
+"kpszsu":106516,
 "suspilnenews":81297,
 "astrapress":134414,
 "zoda_gov_ua":70176,
@@ -546,9 +546,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T23:30:25Z",
+"last_run":"2026-12-19T23:35:31Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
+"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
 ],
 "firms_last":"2026-12-19T22:30:26Z",
 "archive_queue":[],
