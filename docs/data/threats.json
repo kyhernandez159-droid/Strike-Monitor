@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T00:40:21Z",
+"updated":"2026-12-19T00:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40309,6 +40309,60 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209845",
 "text":"Біленьке уважно по Молнії"
+},
+{
+"t":"2026-12-19T00:40:21+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209847",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-19T00:40:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106196",
+"text":"🛵 БпЛА на Харків з півночі."
+},
+{
+"t":"2026-12-19T00:41:10+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106197",
+"text":"🛵 БпЛА з Полтавщини - на Черкащину, курсом на Золотоношу, Канів."
+},
+{
+"t":"2026-12-19T00:41:10+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106197",
+"text":"🛵 БпЛА з Полтавщини - на Черкащину, курсом на Золотоношу, Канів."
 }
 ]
 }
