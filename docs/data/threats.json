@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:15:37Z",
+"updated":"2026-12-19T11:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45510,6 +45510,104 @@
 ],
 "url":"https://t.me/kpszsu/106372",
 "text":"🏍 Запоріжжя: Реактивні БпЛА курсом на Вільнянськ/Запоріжжя."
+},
+{
+"t":"2026-12-19T11:15:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210347",
+"text":"Пуски КАБ з-під Токмаку курсом на Комишуваху"
+},
+{
+"t":"2026-12-19T11:17:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/106373",
+"text":"💣 Пуски КАБ на Запорізьку область (Комишуваха/Вільнянськ)."
+},
+{
+"t":"2026-12-19T11:17:55+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106374",
+"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Лохвицю."
+},
+{
+"t":"2026-12-19T11:18:33+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106375",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Седнів/Чернігів."
+},
+{
+"t":"2026-12-19T11:18:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106376",
+"text":"🏍 Реактивний БпЛА з Чорного моря - на південь Одещини, курсом на Вилкове."
+},
+{
+"t":"2026-12-19T11:20:19+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84876",
+"text":"❗️Реактивні БпЛА з Чорного моря курсом на Вилкове, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-19T11:18:28+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56825",
+"text":"Реактивний БпЛА курсом на Лохвицю. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
