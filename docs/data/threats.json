@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T09:05:36Z",
+"updated":"2026-12-19T09:10:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -44615,6 +44615,62 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81147",
 "text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-19T09:08:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210230",
+"text":"Дослідна/Піски Фпв"
+},
+{
+"t":"2026-12-19T09:09:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243794",
+"text":"🏍 БпЛА над руслом в бік Біленького"
+},
+{
+"t":"2026-12-19T09:08:04+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106353",
+"text":"🏍 Реактивний БпЛА з Черкащини на Київщину, курсом на Таращу/Білу Церкву"
+},
+{
+"t":"2026-12-19T09:08:04+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106353",
+"text":"🏍 Реактивний БпЛА з Черкащини на Київщину, курсом на Таращу/Білу Церкву"
 }
 ]
 }
