@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T02:20:21Z",
+"updated":"2026-12-19T02:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40851,6 +40851,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/243537",
 "text":"FPV на Старе Місто/Дубовку"
+},
+{
+"t":"2026-12-19T02:21:36+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106224",
+"text":"🏍 Реактивний БпЛА на Колки зі сходу Волині."
+},
+{
+"t":"2026-12-19T02:22:30+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106225",
+"text":"🏍 Реактивний БпЛА на півночі від Березне на Рівненщині, курс на захід."
+},
+{
+"t":"2026-12-19T02:23:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106226",
+"text":"🏍 Реактивні БпЛА на сході Дніпропетровщини, курс на Запорізьку область."
+},
+{
+"t":"2026-12-19T02:23:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106226",
+"text":"🏍 Реактивні БпЛА на сході Дніпропетровщини, курс на Запорізьку область."
+},
+{
+"t":"2026-12-19T02:24:34+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106227",
+"text":"🏍 Реактивний БпЛА на півночі від н.п.Златопіль на Харківщині, в напрямку обласного центру."
 }
 ]
 }
