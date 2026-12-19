@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T21:20:36Z",
+"updated":"2026-12-19T21:25:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77125,6 +77125,35 @@
 "url":"https://t.me/suspilne_kharkiv/108919",
 "text":"Росіяни атакували двома КАБами Баранівку — село, де нині живуть двоє людей, повідомив Суспільному керівник Золочівської громади Віктор Коваленко. Інформацію про постраждалих та руйнування уточнюють",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/244498/zaporizhzhia",
+"first_t":"2026-12-19T21:22:39+00:00",
+"last_t":"2026-12-19T21:22:39+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":244498,
+"t":"2026-12-19T21:22:39+00:00",
+"url":"https://t.me/operatyvnohlep/244498",
+"text":"Вибух у південних районах Запоріжжя \n\nПопередньо від FPV",
+"role":"local",
 "media":null,
 "thumb":null
 }
