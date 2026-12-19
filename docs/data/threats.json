@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T05:00:27Z",
+"updated":"2026-12-19T05:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -42329,6 +42329,30 @@
 ],
 "url":"https://t.me/kpszsu/106286",
 "text":"🏍 Реактивні БпЛА над Запоріжжям. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-19T05:04:11+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/77353",
+"text":"Курисове другий реактивний"
+},
+{
+"t":"2026-12-19T05:03:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42175",
+"text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
 }
 ]
 }
