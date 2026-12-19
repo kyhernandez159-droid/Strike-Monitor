@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T18:55:19Z",
+"updated":"2026-12-19T19:00:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -48992,6 +48992,48 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108916",
 "text":"Реактивний БпЛА курсом на Шарівку — Повітряні сили"
+},
+{
+"t":"2026-12-19T18:59:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66458",
+"text":"Реактивні БпЛА над Запоріжжям, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-19T18:58:25+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106464",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Згурівку."
+},
+{
+"t":"2026-12-19T18:59:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106465",
+"text":"🏍 Реактивні БпЛА над Запоріжжям."
 }
 ]
 }
