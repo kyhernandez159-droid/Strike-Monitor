@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T13:10:24Z",
+"updated":"2026-12-19T13:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -74494,6 +74494,48 @@
 "sources":6
 },
 "followups":1
+},
+{
+"id":"suspilnenews/81282/region:Krasnodar",
+"first_t":"2026-12-19T13:11:08+00:00",
+"last_t":"2026-12-19T13:13:14+00:00",
+"place_key":"region:Krasnodar",
+"city":null,
+"region":"Krasnodar",
+"country":"RU",
+"lat":45.3,
+"lon":39.0,
+"targets":[
+"industry",
+"oil & gas"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81282,
+"t":"2026-12-19T13:11:08+00:00",
+"url":"https://t.me/suspilnenews/81282",
+"text":"Сили оборони уразили НПЗ «Ільський» у Краснодарському краї РФ. На його території спалахнула пожежа, повідомили у Генштабі. Завод щороку переробляє близько 6,6 мільйона тонн нафти і забезпечує паливом російську армію.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnecherkasy",
+"id":78086,
+"t":"2026-12-19T13:13:14+00:00",
+"url":"https://t.me/suspilnecherkasy/78086",
+"text":"Сили оборони уразили НПЗ «Ільський» у Краснодарському краї РФ. На його території спалахнула пожежа, повідомили у Генштабі. Завод щороку переробляє близько 6,6 мільйона тонн нафти і забезпечує паливом російську армію.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
 }
 ]
 }

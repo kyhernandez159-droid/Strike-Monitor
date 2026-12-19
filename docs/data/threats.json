@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T13:10:24Z",
+"updated":"2026-12-19T13:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46400,6 +46400,76 @@
 ],
 "url":"https://t.me/belgorod01/106708",
 "text":"О движении БПЛА в сторону Ватутина, Щорса сообщают мониторинговые каналы. \n\nОбъявлена опасность атаки БПЛА. Оставайтесь в укрытии. \n\nСледим здесь: @BelgorodDRON"
+},
+{
+"t":"2026-12-19T13:12:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106391",
+"text":"🛵 БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-19T13:15:27+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23504",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-19T13:12:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108909",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-19T13:11:51+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163600",
+"text":"БпЛА на Циркуни\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T13:13:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163602",
+"text":"БпЛА на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
