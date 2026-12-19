@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:00:29Z",
+"updated":"2026-12-19T11:05:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45454,6 +45454,62 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108903",
 "text":"БпЛА курсом на Циркуни — Повітряні сили"
+},
+{
+"t":"2026-12-19T11:02:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210332",
+"text":"ГЕС фпв"
+},
+{
+"t":"2026-12-19T11:05:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243862",
+"text":"Акустично FPV в районі Станіславського/Силова"
+},
+{
+"t":"2026-12-19T11:00:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106371",
+"text":"🛵 Харківщина: БпЛА курсом на Циркуни."
+},
+{
+"t":"2026-12-19T11:04:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106372",
+"text":"🏍 Запоріжжя: Реактивні БпЛА курсом на Вільнянськ/Запоріжжя."
 }
 ]
 }

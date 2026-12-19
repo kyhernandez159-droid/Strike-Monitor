@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:00:29Z",
+"updated":"2026-12-19T11:05:35Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -73393,7 +73393,7 @@
 {
 "id":"khersonskaODA/73833/kherson",
 "first_t":"2026-12-19T10:45:01+00:00",
-"last_t":"2026-12-19T10:45:01+00:00",
+"last_t":"2026-12-19T11:05:23Z",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -73413,13 +73413,24 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73833"
+},
+{
+"ch":"suspilne.media",
+"id":1467575,
+"t":"2026-12-19T11:05:23Z",
+"url":"https://suspilne.media/kherson/1467575-rosijski-vijska-obstrilali-dniprovskij-rajon-hersona-zaginula-60-ricna-zinka/",
+"text":"Російські війська обстріляли Дніпровський район Херсона: загинула 60-річна жінка. Російська армія опівдні обстріляла з артилерії Дніпровський район Херсона. Внаслідок атаки загинула 60-річна жінка. Що відомо про обстріл",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "khersonskaODA"
-]
+],
+"sources":2
 }
 },
 {
