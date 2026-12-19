@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T07:25:17Z",
+"updated":"2026-12-19T07:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -43591,6 +43591,72 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/77752",
 "text":"Велика балка 1й\nМіжлиманське 2й\nЗалишилось два реактивних на цю хвилину\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-19T07:26:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210155",
+"text":"+ 1 реактивний з Донецька курсом Гуляйполе"
+},
+{
+"t":"2026-12-19T07:29:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210156",
+"text":"Фпв на Автовокзал"
+},
+{
+"t":"2026-12-19T07:25:24+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106326",
+"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Любеч/ Славутич"
+},
+{
+"t":"2026-12-19T07:27:50+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106327",
+"text":"🛵 Суми: БпЛА з півночі"
+},
+{
+"t":"2026-12-19T07:27:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/77771",
+"text":"НАРАЗІ ДВА РЕАКТИВНИХ У НАС\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
