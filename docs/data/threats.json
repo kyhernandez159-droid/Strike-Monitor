@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T20:20:22Z",
+"updated":"2026-12-19T20:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49274,6 +49274,48 @@
 ],
 "url":"https://t.me/kpszsu/106476",
 "text":"🏍 Чернігів: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-19T20:24:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211123",
+"text":"Пуск КАБ з Гуляйпільшіни на Тернувате"
+},
+{
+"t":"2026-12-19T20:24:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244458",
+"text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
+},
+{
+"t":"2026-12-19T20:24:16+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106478",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА  на Магдалинівку"
 }
 ]
 }
