@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T21:35:18Z",
+"updated":"2026-12-19T21:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49840,6 +49840,58 @@
 ],
 "url":"https://t.me/kpszsu/106496",
 "text":"🏍 Хмельниччина: реактивний БпЛА на Волочиськ, курс Тернопільщина"
+},
+{
+"t":"2026-12-19T21:35:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244501",
+"text":"Ймовірно БпЛА типу «Герань-2» з півдня на Широке"
+},
+{
+"t":"2026-12-19T21:37:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/244503",
+"text":"Реактивний залітає на Мокрянку"
+},
+{
+"t":"2026-12-19T21:39:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/244510",
+"text":"Реактивний Осіпок/Сонячне"
+},
+{
+"t":"2026-12-19T21:39:57+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106497",
+"text":"🛵 Реактивні БпЛА на сході Чернігівщини (Срібне/Талалаївка), курс південний"
 }
 ]
 }
