@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T18:20:20Z",
+"updated":"2026-12-19T18:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -48812,6 +48812,48 @@
 ],
 "url":"https://t.me/kpszsu/106456",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-19T18:20:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210946",
+"text":"Невстановлений БпЛА в районі Широкого"
+},
+{
+"t":"2026-12-19T18:23:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106457",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Краснокутськ."
+},
+{
+"t":"2026-12-19T18:24:59+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108915",
+"text":"Реактивний БпЛА курсом на Краснокутськ — Повітряні сили"
 }
 ]
 }
