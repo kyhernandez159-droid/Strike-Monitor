@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T13:05:19Z",
+"updated":"2026-12-19T13:10:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -74473,6 +74473,17 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/t9fgendf5ZjsKHqgb2ywf-LgevtYRWsVVV8LhrV4EYZquPHDMXE6l_AtJeOum2wMJkjp9iemFk7VmQlGG_VF7NcZhPEb8UE68VBu6bg_sBoJCKml5KueNw8k34wU1qVEJ4B69r3D6rFp5flzpevIdjq-3tD9TUSoLkpuGA_dKMmXiRvf-fBfAMto81vqFrx5KBxkKa3V9msgyhal73194L8AdFwHCMZLkG25hE6Fc21MPLEf_8bqFb261wwhwby_IL-CdHtS_o-SjoXURTYQsePONmtNBT-5P1lgcVXL7C4J0azBfxx3ELzgxY0Zv9jHnDZXg2wg_2fGUM3TKVQYxA.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66434,
+"t":"2026-12-19T13:09:13+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66434",
+"text":"У міській раді показали наслідки атаки по Вознесенівському району Запоріжжя.\n\nВідео: Телеграм/Запорізька міська рада",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ONvQsl8iZxlrA6W3ltSzASjsVm_OdaPuVMfQWIS5wRXxJAIA2W3WN0GwjEwxqR747aTJ7qZkm68EIOHJureLGAMwr6ZH7QDLw9rTa9HbiHYS8ZABWdylTPjPuL81ZYRuyS1r7jC5wgxQj5DvA1Cb0tPZFA6NElM-8iI6z-ETQ3WTOPDeZ0hqG6lMYQx2Hn5_AmGCMLObLVwsbojOHyZCF55qYzKN3pOxVMaBmDbZmGsa9ef7ta03D9pP2HUD4sgcRzc4s9ww8K51nsyCcBBKLz29Q8ttIqSZIH5D8uCFvduLz3N10aCCnM7iAOZ9A2AaPMz8Og_QAKRWihPkUuST5g",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
@@ -74481,7 +74492,8 @@
 "zoda_gov_ua"
 ],
 "sources":6
-}
+},
+"followups":1
 }
 ]
 }
