@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T17:20:21Z",
+"updated":"2026-12-19T17:25:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -75889,7 +75889,7 @@
 {
 "id":"eyes_everywhere_ua/210807/zaporizhzhia",
 "first_t":"2026-12-19T17:17:13+00:00",
-"last_t":"2026-12-19T17:18:02+00:00",
+"last_t":"2026-12-19T17:20:28+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -75922,6 +75922,16 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/bVtz0GI5Ni8XDR6TY01Xfm7EQsL_IvfScHAxJp-nIsZpEN9F8RJGOjs3H7XgE_WGWInl5HOVzXGfnsoilsWfCdNV2uAGDKkXXm6MfE1tWPeXZMqX1ByZkYrjctYbSGiwgsKTgUB2obwBD-o_ypawDG1hmYh7MhbFu39PQbjXVykfORYkWi1GdBa0X8gdU1r33jd4cvwCdp7LD7nce9jlRYCuAXPzMvX0AHSVD9TM2Q9tNBptGiFzDjQKXpBs_y2l3QcHxzCCdxuI9Bhy1-YmXMZs9gkTL1VFvj0GDVrJvYdC8DMDB8zqksAO1KefHtHJ2NcY0oktiTqasrjtyt0CMw.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66449,
+"t":"2026-12-19T17:20:28+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66449",
+"text":"За уточненими даними, троє людей дістали поранення унаслідок влучання дрона в багатоповерхівку, повідомили в ДСНС.\n\nЗагорілися квартира на шостому поверсі та припарковані біля будинку автомобілі. Рятувальники ліквідували пожежу.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/t43UEEVt3RtOK36NE1V17leqNWgSd2xFIWy3464bj3vmQbKknpMvcn3FqBgsq1hWp9Lkj6FvpGLlwjBPcgk_Wbco_juv3aYszhuBrsEXwt105aPWnLay3rdSJu0gGGwD2pVM2DK1ziv1wxhTt_A6JgXz7Y92xJ2Z-VBFF8RAwHdAe-rSSd6gRZb0KLx9o5A4b0gM-yGkZFIhgpPvSaUU3EIiIu5AWyTI3lZEucwcKaW_Y6SeVwqP7AcNIDkB9z0J7BkHM58E54LSjpWgcKIP4s4d_o9Kqk4FROSqpnAw2SlazULt_cTi-kdLCLX2p5OTct6Z41vkDiIyXtzV06dIzg.jpg"
 }
 ],
 "district":null,
@@ -75929,13 +75939,13 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 }
 },
 {
 "id":"odeskaODA/23282/region:Odesa",
 "first_t":"2026-12-19T17:20:00+00:00",
-"last_t":"2026-12-19T17:20:00+00:00",
+"last_t":"2026-12-19T17:25:13+00:00",
 "place_key":"region:Odesa",
 "city":null,
 "region":"Odesa",
@@ -75954,13 +75964,24 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/sq85DQrhguvDWr_43vWnawXd6nzZbsbs9lv0fajo2MfHufD5ENyhK1RsrVJ2cgWFMf2ifUtTN56ayDg3vnHOqHrTiYmAg_7SxmfL8oNBe9faMcmHsrtJnyq3XPH06n6Q7Zn0fLV1ISfgXfYjXYglwCKjSA-lkc2-5QTQD4UAUuED0hzfpDzC1MAtFa0UddP2bqXdvuJ8WtKhEUAlPfWMX_71thY-RNIFidALDznXjFaciR6O_CQf5YKVNotLQfvQjK5EI9U-pb7BNsG6KK2s7Fpa-pofEnzzjcAce4ncbG2f3lrNLV0q2n28Y9deO6WtIYuh_FTOhq4mIfgJyUoA8w.jpg"
+},
+{
+"ch":"suspilneodesa",
+"id":84890,
+"t":"2026-12-19T17:25:13+00:00",
+"url":"https://t.me/suspilneodesa/84890",
+"text":"Унаслідок атаки РФ на Одещину пошкоджено вантажівку, є травмований, повідомили у ДСНС.\n\nПісля влучання виникла пожежа, яку ліквідували рятувальники.\n\nФото: ДСНС Одещини",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/FH0FRNTsL3gg8rv8Qry49gU3r-9dvtX-EapxfMlrsB818bWtviR_JstWTDXtcNx1NmVcvioess8IKlTBMXPH2hvuIjV29-nV7Hja1SEYb8W9tb9wViRTHe2n7aR8Lbxo8yofHg6GqPhqcX8Y_NDJoPi6aOLKdvWc28XJE4bgrRaVwkz4SEEwFEfDwJdcJ4RrIlW7jHS83984_g7cNl9hImcjR6_5yd06YNmvINJMys0jyerK_7nNI20KLBn4Rw8wlP44L17KZsGxHZ656Pr80qe0POJtbr5f3J4yEIdVXRF-ez14HGHPl591JvHm4t2ntVWetCmMoKljvE_zW7SjfA.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "odeskaODA"
-]
+],
+"sources":2
 }
 }
 ]
