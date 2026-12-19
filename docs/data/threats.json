@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T13:35:18Z",
+"updated":"2026-12-19T13:40:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46650,6 +46650,20 @@
 ],
 "url":"https://t.me/kpszsu/106399",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Лосинівку."
+},
+{
+"t":"2026-12-19T13:39:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244016",
+"text":"«Молнія» на село Бабурка"
 }
 ]
 }
