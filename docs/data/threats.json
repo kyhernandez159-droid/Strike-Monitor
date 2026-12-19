@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:30:23Z",
+"updated":"2026-12-19T16:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -47920,6 +47920,102 @@
 ],
 "url":"https://t.me/suspilnepoltava/56839",
 "text":"Реактивний БпЛА курсом на Полтаву з півдня. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-19T16:34:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210729",
+"text":"Реактивні:\n1 на Адріанівку зі сходу\n1 на Білогірʼя"
+},
+{
+"t":"2026-12-19T16:30:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66445",
+"text":"КАБ курсом на Запоріжжя, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-19T16:29:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/106433",
+"text":"💣 КАБ курсом на Запоріжжя."
+},
+{
+"t":"2026-12-19T16:30:23+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106434",
+"text":"🏍 Реактивний БпЛА курсом на Полтаву з півдня."
+},
+{
+"t":"2026-12-19T16:31:16+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106435",
+"text":"🏍 Львівщина: Реактивний БпЛА курсом на Магерів."
+},
+{
+"t":"2026-12-19T16:32:10+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106436",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Овруч."
+},
+{
+"t":"2026-12-19T16:31:58+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":"Lviv",
+"lat":49.839,
+"lon":24.029,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30838",
+"text":"Реактивний БпЛА курсом на Магерів, повідомляють у Повітряних силах."
 }
 ]
 }
