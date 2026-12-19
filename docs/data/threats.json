@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T06:40:19Z",
+"updated":"2026-12-19T06:45:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -42963,6 +42963,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/210122",
 "text":"1 реактивний на Берестове \n1 реактивний до Максимівки"
+},
+{
+"t":"2026-12-19T06:41:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243731",
+"text":"Ще 1 🏍 БпЛА на Вільнянськ"
+},
+{
+"t":"2026-12-19T06:43:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106314",
+"text":"🏍 Реактивний БпЛА на Одесу з півночі."
 }
 ]
 }
