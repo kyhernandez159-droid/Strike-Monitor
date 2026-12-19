@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T10:25:17Z",
+"updated":"2026-12-19T10:30:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -73220,7 +73220,7 @@
 {
 "id":"suspilnemykolaiv/81149/region:Mykolaiv",
 "first_t":"2026-12-19T10:19:30+00:00",
-"last_t":"2026-12-19T10:19:30+00:00",
+"last_t":"2026-12-19T10:28:17Z",
 "place_key":"region:Mykolaiv",
 "city":null,
 "region":"Mykolaiv",
@@ -73241,10 +73241,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467566,
+"t":"2026-12-19T10:28:17Z",
+"url":"https://suspilne.media/mykolaiv/1467566-na-mikolaivsini-cerez-ataku-rosijskogo-bezpilotnika-travmuvalisa-dvoe-colovikiv/",
+"text":"На Миколаївщині через атаку російського безпілотника травмувалися двоє чоловіків. Зранку 19 грудня російські війська атакували БпЛА село Олександрівка на Миколаївщині. Травмувалися двоє чоловіків віком 30 та 57 років, пошкоджено два заклади торгівлі.",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
