@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T02:35:27Z",
+"updated":"2026-12-19T02:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41129,6 +41129,62 @@
 ],
 "url":"https://t.me/kpszsu/106236",
 "text":"🏍 Реактивний БпЛА на Ківерці/Луцьк з півночі."
+},
+{
+"t":"2026-12-19T02:39:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243572",
+"text":"Гучно від «Молнії» у Розумівці"
+},
+{
+"t":"2026-12-19T02:34:41+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106237",
+"text":"🏍 Реактивний БпЛА на Нововолинськ зі сходу на Волині."
+},
+{
+"t":"2026-12-19T02:35:48+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106238",
+"text":"🏍 Реактивний БпЛА на півночі Житомирщини, курс на Рівненщину."
+},
+{
+"t":"2026-12-19T02:35:48+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106238",
+"text":"🏍 Реактивний БпЛА на півночі Житомирщини, курс на Рівненщину."
 }
 ]
 }
