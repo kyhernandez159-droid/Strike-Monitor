@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T05:50:20Z",
+"updated":"2026-12-19T05:55:38Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -71094,7 +71094,7 @@
 {
 "id":"dnipropetrovskaODA/34152/nikopol",
 "first_t":"2026-12-19T05:30:01+00:00",
-"last_t":"2026-12-19T05:30:01+00:00",
+"last_t":"2026-12-19T05:53:26+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -71102,8 +71102,9 @@
 "lat":47.567,
 "lon":34.395,
 "targets":[
-"residential",
-"commercial"
+"civilian",
+"commercial",
+"residential"
 ],
 "weapons":[
 "glide bomb"
@@ -71118,13 +71119,24 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Bj-EyB2_6O6G8UBXSEuiNXYEIAk0gRi8Q-74bwP5NZ62BeXp8vD6aRkcslYejuvj69D3ccTw_eI8nE2unrcnKie0QMVf7e6v6UOi2FARVe6-rDfjld7IMA5BYlBykOR8rsp-XWtDUOx0pKaVw-fKoZsxlkfLmev_FCL4n4_rtVpkMEFD0n8DstwjM14QiAVi32Po4cEhVgv3rSKTOspHRJCcr6wZWNaJyUO_TUTy4Wfa08CyidDGZC6Gi8S9s9jXCmgCf9HBHqL07-9sxQ72La4pdVCl6aToMxLlqgL-bLmBTKuOEKFIuvDqk07D5oZLo1lr_npkD8oaxh2MS7dhxw.jpg"
+},
+{
+"ch":"astrapress",
+"id":134336,
+"t":"2026-12-19T05:53:26+00:00",
+"url":"https://t.me/astrapress/134336",
+"text":"Шесть человек пострадали в результате российских атак на Днепр и область, повреждено учебное заведение, — ОВА\n\n«Днепр. Во время атаки на город ранения получили четверо человек, среди которых – 17-летний парень и 8-летняя девочка. Также пострадали мужчина и женщина. Всем пострадавшим оказана медицинская помощь. Трое из них будут лечиться амбулаторно. Во время атаки повреждены колледж культуры, мага",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/d50rleheiGoPgtvmhA20UvYpBveYdhtHADDtUelQPtPN13qrXoMTck0yqVGcspuFDFjllItUm7UXUWvTGwHFtLxSuJ3ag8frlYDtExPjsfELoqjlPLNWvJ3L_Mkk5tBh8iaaiLuPX_pVBjs4o6enoWhfqZFNzkHj7qsXJntZm1QovjJeMjFizwJQnAP_SLGvOQK_MIXBApdTrXr6lSZDPf5lL2NXEsW3jbTP3ChNTnxi7UieI0AnMw6zp7ZQW89867EOQsHDxXorRg4H3p5ClAP5MeH2hI80MujfPzzTlidW2c4B046hoCA7iF1G3o1RN8Hsr7mSRYKUWkfvU-4h5Q.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dnipropetrovskaODA"
-]
+],
+"sources":2
 }
 },
 {
@@ -71191,15 +71203,21 @@
 {
 "id":"dnipropetrovskaODA/34156/dnipro",
 "first_t":"2026-12-19T05:40:13+00:00",
-"last_t":"2026-12-19T05:41:26+00:00",
+"last_t":"2026-12-19T05:53:26+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
 "country":"UA",
 "lat":48.465,
 "lon":35.046,
-"targets":[],
-"weapons":[],
+"targets":[
+"civilian",
+"commercial",
+"residential"
+],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"dnipropetrovskaODA",
@@ -71220,6 +71238,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134336,
+"t":"2026-12-19T05:53:26+00:00",
+"url":"https://t.me/astrapress/134336",
+"text":"Шесть человек пострадали в результате российских атак на Днепр и область, повреждено учебное заведение, — ОВА\n\n«Днепр. Во время атаки на город ранения получили четверо человек, среди которых – 17-летний парень и 8-летняя девочка. Также пострадали мужчина и женщина. Всем пострадавшим оказана медицинская помощь. Трое из них будут лечиться амбулаторно. Во время атаки повреждены колледж культуры, мага",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/d50rleheiGoPgtvmhA20UvYpBveYdhtHADDtUelQPtPN13qrXoMTck0yqVGcspuFDFjllItUm7UXUWvTGwHFtLxSuJ3ag8frlYDtExPjsfELoqjlPLNWvJ3L_Mkk5tBh8iaaiLuPX_pVBjs4o6enoWhfqZFNzkHj7qsXJntZm1QovjJeMjFizwJQnAP_SLGvOQK_MIXBApdTrXr6lSZDPf5lL2NXEsW3jbTP3ChNTnxi7UieI0AnMw6zp7ZQW89867EOQsHDxXorRg4H3p5ClAP5MeH2hI80MujfPzzTlidW2c4B046hoCA7iF1G3o1RN8Hsr7mSRYKUWkfvU-4h5Q.jpg"
 }
 ],
 "district":null,
@@ -71227,7 +71255,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
