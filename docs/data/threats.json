@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T13:20:19Z",
+"updated":"2026-12-19T13:25:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46484,6 +46484,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210446",
 "text":"БпЛА на Піски з півдня"
+},
+{
+"t":"2026-12-19T13:24:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210452",
+"text":"бпЛА Південне Селище"
+},
+{
+"t":"2026-12-19T13:19:47+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106392",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Згурівку."
+},
+{
+"t":"2026-12-19T13:20:34+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106393",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Межиріч."
 }
 ]
 }
