@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T04:30:26Z",
+"updated":"2026-12-19T04:35:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -42081,6 +42081,62 @@
 ],
 "url":"https://t.me/kharkivlife/163567",
 "text":"Активність ворожої авіації на сході. Загроза КАБ.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T04:30:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210005",
+"text":"БПЛА на Розумівку"
+},
+{
+"t":"2026-12-19T04:31:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210007",
+"text":"Пуск КАБ з під Токмаку на Одарівку"
+},
+{
+"t":"2026-12-19T04:33:12+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106277",
+"text":"🏍 Реактивні БпЛА на північ Рівненщини та Волині, курс на захід."
+},
+{
+"t":"2026-12-19T04:33:12+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106277",
+"text":"🏍 Реактивні БпЛА на північ Рівненщини та Волині, курс на захід."
 }
 ]
 }

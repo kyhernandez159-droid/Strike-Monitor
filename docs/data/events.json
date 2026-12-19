@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T04:30:26Z",
+"updated":"2026-12-19T04:35:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -70823,10 +70823,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179432,
+"t":"2026-12-19T04:30:01+00:00",
+"url":"https://t.me/info_zp/179432",
+"text":"🤬 Наслідки ворожих ударів по Запоріжжю\n\nНа жаль, внаслідок атаки загинув 44-річний чоловік.\nПоранення отримали 4 людей\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/oJvPZoWWzKVmNKmdWm030FHCHrUOKHeYBGXMcSjX6Scn8OGkZbJF0PEZT0jTr51-NBs9Z4KOJR2TqRHu7dzjyT7TCtYDmQPBFwPF7j4mtFzvkKmMZRQLfRQ4HbDhbjyg_uHoDgrkO1_gUnuT-KBr728tjfYTR8J_pCXQ4zUNPujpyY5gQMuUsmD_uQXe7QobohRGyEcSgMsdFI0bPoQycpopYUa5vVuAK_04CyMV9jnKNhLpO55Fvl5pIzObSdXu5oQwPP_LNHqxdmLmNE2oaYTlDYCd9vhb0vaQiJmpn4b36pYppHEKms8C7J8I5DTs14DRh3QmX0is8UUSanebuQ.jpg",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
