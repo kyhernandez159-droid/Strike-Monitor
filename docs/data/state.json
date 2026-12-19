@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":211246,
-"operatyvnohlep":244543,
+"eyes_everywhere_ua":211248,
+"operatyvnohlep":244544,
 "info_zp":179604,
 "suspilnezaporizhzhya":66467,
 "yuzhny_front_ZOV":29128,
-"kpszsu":106519,
+"kpszsu":106521,
 "suspilnenews":81297,
 "astrapress":134414,
 "zoda_gov_ua":70176,
@@ -37,7 +37,7 @@
 "suspilnesumy":49965,
 "suspilnemykolaiv":81158,
 "suspilnepoltava":56847,
-"poltavskaODA":79431,
+"poltavskaODA":79432,
 "suspilnecherkasy":78100,
 "suspilnekherson":85810,
 "suspilnelviv":30841,
@@ -546,7 +546,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T23:40:20Z",
+"last_run":"2026-12-19T23:45:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
