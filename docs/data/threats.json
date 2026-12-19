@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T08:00:29Z",
+"updated":"2026-12-19T08:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -44021,6 +44021,58 @@
 ],
 "url":"https://t.me/kpszsu/106337",
 "text":"🏍 Черкащина: Реактивний БпЛА курсом на Звенигородку."
+},
+{
+"t":"2026-12-19T08:00:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210185",
+"text":"1 реактивний до Розумівки\n1 реактивний на Біленьке"
+},
+{
+"t":"2026-12-19T08:02:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210189",
+"text":"1 реактивний Острів \n1 на Канівське"
+},
+{
+"t":"2026-12-19T08:02:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243771",
+"text":"По 🏍 БпЛА на Острів на Канівське"
+},
+{
+"t":"2026-12-19T08:00:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106338",
+"text":"🏍 Реактивні БпЛА на Запоріжжя."
 }
 ]
 }
