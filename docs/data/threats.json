@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T04:15:22Z",
+"updated":"2026-12-19T04:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41941,6 +41941,62 @@
 ],
 "url":"https://t.me/kpszsu/106271",
 "text":"🏍 Реактивний БпЛА на Теплик з півдня на Вінниччині."
+},
+{
+"t":"2026-12-19T04:15:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209978",
+"text":"Пуск КАБ з під Токмаку на Комишуваху"
+},
+{
+"t":"2026-12-19T04:18:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209982",
+"text":"Доворот  КАБ на Новосолоне"
+},
+{
+"t":"2026-12-19T04:16:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/243656",
+"text":"Пуски КАБ вектором на Комишуваху"
+},
+{
+"t":"2026-12-19T04:17:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243657",
+"text":"По 🏍 БпЛА\nНовогупалівка \nУділенське"
 }
 ]
 }
