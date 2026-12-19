@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T00:50:34Z",
+"updated":"2026-12-19T00:55:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40433,6 +40433,90 @@
 ],
 "url":"https://t.me/kpszsu/106200",
 "text":"🏍 Реактивний БпЛА з півночі Житомирщини - на північ Рівненщини, курсом на Дубровицю, Сарни."
+},
+{
+"t":"2026-12-19T00:49:52+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106201",
+"text":"🛵 БпЛА на Харків з півночі."
+},
+{
+"t":"2026-12-19T00:52:20+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106202",
+"text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2026-12-19T00:52:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106203",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-19T00:53:14+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106204",
+"text":"🛵 Група БпЛА на Черкаси зі сходу."
+},
+{
+"t":"2026-12-19T00:54:00+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":null,
+"lat":47.8,
+"lon":40.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134316",
+"text":"Производственная площадка авиационного завода «Роствертол», предположительно, поражена в результате украинской ночной атаки, — OSINT-анализ ASTRA\n\nВ ночь на 19 "
+},
+{
+"t":"2026-12-19T00:51:03+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163554",
+"text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
