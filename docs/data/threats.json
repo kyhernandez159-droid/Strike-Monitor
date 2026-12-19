@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T02:15:36Z",
+"updated":"2026-12-19T02:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40809,6 +40809,48 @@
 ],
 "url":"https://t.me/kpszsu/106223",
 "text":"🏍 Реактивні БпЛА над Запоріжжям. Перебувайте в укриттях!"
+},
+{
+"t":"2026-12-19T02:17:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209899",
+"text":"Гортоп уважно по фпв"
+},
+{
+"t":"2026-12-19T02:18:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209900",
+"text":"ФПВ над Мотором"
+},
+{
+"t":"2026-12-19T02:16:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243537",
+"text":"FPV на Старе Місто/Дубовку"
 }
 ]
 }
