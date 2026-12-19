@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T03:00:30Z",
+"updated":"2026-12-19T03:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41395,6 +41395,62 @@
 ],
 "url":"https://t.me/kharkivlife/163562",
 "text":"Реактивний БпЛА курсом на Зачепилівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T03:02:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243599",
+"text":"Біленьке/Мар'ївка уважно по FPV"
+},
+{
+"t":"2026-12-19T03:03:03+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106248",
+"text":"🏍 Реактивний БпЛА на Турійськ зі сходу на Волині."
+},
+{
+"t":"2026-12-19T03:04:01+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106249",
+"text":"🏍 Реактивні БпЛА на півдні Черкащини та Полтавщини, курс на захід."
+},
+{
+"t":"2026-12-19T03:04:01+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106249",
+"text":"🏍 Реактивні БпЛА на півдні Черкащини та Полтавщини, курс на захід."
 }
 ]
 }
