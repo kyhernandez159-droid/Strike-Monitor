@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T07:00:42Z",
+"updated":"2026-12-19T07:05:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -43189,6 +43189,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81141",
 "text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-19T06:59:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210135",
+"text":"Наслідки падіння БпЛА"
+},
+{
+"t":"2026-12-19T07:01:34+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106318",
+"text":"🏍 Реактивний БпЛА на Одесу/Чорноморське з моря"
+},
+{
+"t":"2026-12-19T07:01:34+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106318",
+"text":"🏍 Реактивний БпЛА на Одесу/Чорноморське з моря"
 }
 ]
 }
