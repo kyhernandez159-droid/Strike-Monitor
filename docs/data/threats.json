@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:55:17Z",
+"updated":"2026-12-19T17:00:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -48136,6 +48136,76 @@
 ],
 "url":"https://t.me/gusev_36/8249",
 "text":"Внимание! Богучарский и Кантемировский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отой"
+},
+{
+"t":"2026-12-19T16:57:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210763",
+"text":"ДД / Ліве, це шахед"
+},
+{
+"t":"2026-12-19T16:58:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210765",
+"text":"Пуск КАБ, проходять Василівку"
+},
+{
+"t":"2026-12-19T16:58:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244215",
+"text":"Ймовірно «Шахед» над ДД курсом на Ліве/Скворцова"
+},
+{
+"t":"2026-12-19T16:59:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179560",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-19T16:55:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106439",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
