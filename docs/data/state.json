@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":210208,
+"eyes_everywhere_ua":210209,
 "operatyvnohlep":243785,
 "info_zp":179467,
 "suspilnezaporizhzhya":66423,
 "yuzhny_front_ZOV":29115,
-"kpszsu":106341,
+"kpszsu":106342,
 "suspilnenews":81273,
 "astrapress":134347,
 "zoda_gov_ua":70157,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23501,
 "chernigivskaODA":33432,
 "khersonskaODA":73822,
-"dsns_telegram":83508,
+"dsns_telegram":83518,
 "Ukrenergo":5751,
 "truexanewsua":150771,
 "monitorwarr":44282,
@@ -26,7 +26,7 @@
 "bazabazon":51828,
 "shot_shot":103319,
 "suspilne_kharkiv":108890,
-"kharkivlife":163581,
+"kharkivlife":163582,
 "ihor_terekhov":5231,
 "suspilnednipro":75812,
 "dnepr_operativ":120150,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-19T08:17:51Z",
+"last_t":"2026-12-19T08:29:12Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -181,6 +181,7 @@
 "eyes_everywhere_ua/210133/zaporizhzhia",
 "eyes_everywhere_ua/210177/zaporizhzhia",
 "eyes_everywhere_ua/210205/zaporizhzhia",
+"eyes_everywhere_ua/210209/zaporizhzhia",
 "info_zp/178945/zaporizhzhia",
 "info_zp/178946/zaporizhzhia",
 "info_zp/178960/zaporizhzhia",
@@ -359,13 +360,16 @@
 ]
 },
 "UA|Cherkasy":{
-"first_t":"2026-12-15T15:18:04+00:00",
-"last_t":"2026-12-15T17:24:22Z",
-"event_ids":[
-"suspilnecherkasy/77858/cherkasy",
-"suspilnecherkasy/77865/cherkasy"
+"first_t":"2026-12-19T07:51:52+00:00",
+"last_t":"2026-12-19T07:51:52Z",
+"major":true,
+"why":[
+"deaths reported"
 ],
-"alerted_at":"2026-12-15T17:25:15Z",
+"event_ids":[
+"suspilnecherkasy/78070/cherkasy"
+],
+"alerted_at":"2026-12-19T08:30:27Z",
 "updates_sent":[]
 },
 "UA|Odesa":{
@@ -478,10 +482,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T08:25:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-19T08:30:27Z",
+"errors":[],
 "firms_last":"2026-12-19T08:05:18Z",
 "archive_queue":[],
 "archived":{
@@ -856,11 +858,14 @@
 "https://t.me/dnipropetrovskaODA/34156":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34156",
 "https://t.me/suspilnednipro/75791":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75791",
 "https://t.me/dnepr_operativ/120143":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120143",
-"https://t.me/kurskadm/114375":"https://web.archive.org/web/2/https://t.me/kurskadm/114375"
+"https://t.me/kurskadm/114375":"https://web.archive.org/web/2/https://t.me/kurskadm/114375",
+"https://t.me/suspilnecherkasy/78070":"https://web.archive.org/web/2/https://t.me/suspilnecherkasy/78070",
+"https://t.me/suspilnenews/81272":"https://web.archive.org/web/2/https://t.me/suspilnenews/81272",
+"https://t.me/dsns_telegram/83518":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83518"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467527
+"suspilne.media":1467528
 },
 "frontline_last":"2026-12-19T03:40:22Z",
 "geoconfirmed_last":"2026-12-19T08:20:32Z",

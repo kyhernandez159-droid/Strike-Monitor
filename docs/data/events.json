@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T08:25:18Z",
+"updated":"2026-12-19T08:30:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -72251,7 +72251,9 @@
 "country":"UA",
 "lat":49.444,
 "lon":32.06,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -72262,7 +72264,8 @@
 "text":"«Вночі проснувся від того, що мені здалося, що їде мотоцикл і втаранився в якийсь забор». \n\nОчевидці розповіли про атаку на Черкаси у ніч на 19 грудня під час якої загинула людина та четверо отримали поранення.",
 "role":"regional",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/ekWwTAoG0P2pqQRafV5fJm77TLg3BaUsU2NkwRng_cpwl9At6ZxrD32I8QO_LwiX_QTVDEFhpnkPNfq-PjgrpRsrDNeMONYCjW0ppx0u9273uW-qQ19BoI9ggU5KPuk3ei1mGyrNy2oLB2t5RFQ1MUw84Mc0p5j30s6EgKCYEb2cJNHP1raLqkyMgG4_LhcnTH5riLrwq9lGEZa8N-CVd2ybKSHqSK1nO8mQkcarsReYISK2QE1NH2ixefCfkSzSOpr4TIkAkRJ2iTv2WTfhko9gf8K2KTCy-DE8GbDPyXHn7zwhIUbzuo5I6dcRE4PjTWoLSW-W-ZeeZpgePDy9OQ"
+"thumb":"https://cdn4.telesco.pe/file/ekWwTAoG0P2pqQRafV5fJm77TLg3BaUsU2NkwRng_cpwl9At6ZxrD32I8QO_LwiX_QTVDEFhpnkPNfq-PjgrpRsrDNeMONYCjW0ppx0u9273uW-qQ19BoI9ggU5KPuk3ei1mGyrNy2oLB2t5RFQ1MUw84Mc0p5j30s6EgKCYEb2cJNHP1raLqkyMgG4_LhcnTH5riLrwq9lGEZa8N-CVd2ybKSHqSK1nO8mQkcarsReYISK2QE1NH2ixefCfkSzSOpr4TIkAkRJ2iTv2WTfhko9gf8K2KTCy-DE8GbDPyXHn7zwhIUbzuo5I6dcRE4PjTWoLSW-W-ZeeZpgePDy9OQ",
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnecherkasy/78070"
 },
 {
 "ch":"suspilnenews",
@@ -72272,13 +72275,30 @@
 "text":"Очевидці розповіли про нічну атаку на Черкаси, під час якої загинула людина та четверо отримали поранення.",
 "role":"national",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/J4-kc-YqBuLn1mH02FpSYVldQP6gFCQsKaCgIiq_aYtv12iQilbq4zdZhgnorJ1bt_B-5kLQ92GBNpkKoDpBIXItKR9VX8ibWXob6DL3DEJdJua6CiIZsxuTIXYjOV-Z60v7IkBTDkV-uzmP1w6e2UXwLrfnEkYXP-DJcN7b_pwhF_g5XINBKQ6LLXsIvatxfR3hzgBUaxSmj4sjlTRGuoEooh9fwZ74AKwqgfLHeLFbbSHRIb_Wcdt2OvFMPNzymvnVjM06IhXUOZ8_2SR3rxbgPWodE8qZGwGkdZ_fenbqX5nSr-J3HOjSbkSXBxRJsPIhMAdKVZnCLKOt2XwZiQ"
+"thumb":"https://cdn4.telesco.pe/file/J4-kc-YqBuLn1mH02FpSYVldQP6gFCQsKaCgIiq_aYtv12iQilbq4zdZhgnorJ1bt_B-5kLQ92GBNpkKoDpBIXItKR9VX8ibWXob6DL3DEJdJua6CiIZsxuTIXYjOV-Z60v7IkBTDkV-uzmP1w6e2UXwLrfnEkYXP-DJcN7b_pwhF_g5XINBKQ6LLXsIvatxfR3hzgBUaxSmj4sjlTRGuoEooh9fwZ74AKwqgfLHeLFbbSHRIb_Wcdt2OvFMPNzymvnVjM06IhXUOZ8_2SR3rxbgPWodE8qZGwGkdZ_fenbqX5nSr-J3HOjSbkSXBxRJsPIhMAdKVZnCLKOt2XwZiQ",
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81272"
+},
+{
+"ch":"dsns_telegram",
+"id":83518,
+"t":"2026-12-19T08:25:26+00:00",
+"url":"https://t.me/dsns_telegram/83518",
+"text":"#Черкаси: внаслідок російської атаки загинула 1 людина, ще 4 травмовані\n\nПід ударом опинився приватний житловий сектор. Виникла пожежа житлового будинку, ще 3 будинки пошкоджено, один зруйновано.\n\nЗ-під завалів рятувальники врятували людину, її госпіталізували.\n\nПожежу ліквідовано. Психологи ДСНС надали допомогу 18 людям, серед них — 2 дітям.",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/J8_IH0fyorKIEUd3B0c1v6s_YjbO0gEP5VSQWAQ_mFXygehQyavF2U0Awwr7Cf1CMnP5TjyDLvpfziTHEpDfc3XIHzbN6i7rpf7_9XGZWxsyKkJLsTbwrFJHFbk14avWCztWRTyujJ14xB3BkIybyBB3BzQBW88lxjvjrnIjW4ptGLA3zM0ORFmhvnoNk8sa2YgfNlzN5GDCae9n99Sowbb_NqXnRNz1A2gSLqw2DBnTThu4S76YYAMpSGnrKpUAA9ErcXqv7vIF9DvCv9UBF7zV_urerGZD2rTOje5ltEiB7e_oA2RUOSNx0WM6CdAQQbOXUQoFPAubYJ_BNYETXw",
+"followup":true,
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83518"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3,
+"official":[
+"dsns_telegram"
+]
+},
+"followups":1
 },
 {
 "id":"info_zp/179467/zaporizhzhia",
@@ -72436,6 +72456,33 @@
 }
 ],
 "district":"Dniprovskyi",
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/210209/zaporizhzhia",
+"first_t":"2026-12-19T08:29:12+00:00",
+"last_t":"2026-12-19T08:29:12+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":210209,
+"t":"2026-12-19T08:29:12+00:00",
+"url":"https://t.me/eyes_everywhere_ua/210209",
+"text":"Був вибух",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
