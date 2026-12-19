@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T20:35:17Z",
+"updated":"2026-12-19T20:40:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77101,6 +77101,35 @@
 }
 ],
 "district":"Dniprovskyi",
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/108919/kharkiv",
+"first_t":"2026-12-19T20:36:49+00:00",
+"last_t":"2026-12-19T20:36:49+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108919,
+"t":"2026-12-19T20:36:49+00:00",
+"url":"https://t.me/suspilne_kharkiv/108919",
+"text":"Росіяни атакували двома КАБами Баранівку — село, де нині живуть двоє людей, повідомив Суспільному керівник Золочівської громади Віктор Коваленко. Інформацію про постраждалих та руйнування уточнюють",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
