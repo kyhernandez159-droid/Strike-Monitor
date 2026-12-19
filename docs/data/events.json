@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T15:50:19Z",
+"updated":"2026-12-19T15:55:30Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -75122,7 +75122,7 @@
 {
 "id":"operatyvnohlep/244131/zaporizhzhia",
 "first_t":"2026-12-19T15:37:31+00:00",
-"last_t":"2026-12-19T15:48:30+00:00",
+"last_t":"2026-12-19T15:49:45+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -75163,15 +75163,37 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/qNISrUUDfUYZQGJT4SVw9wOkcNE3AtmZ6ssHiJx8RWyjLPlQ2N13cfuxZbXPw6m7U6S2zqDfoUdfAQ7WRmOw-YZ-eE2iXTnZ6gdupvT7ed-dEpGjezyoIQzvF7fx84uq4IxCYH-AvslUrmeanJCy0K5RmGvrQ5F0UKn37a4yLos8_y69k7FgxAwkvN4jjRTEVkWA8zAxShIYEct1lHwe2QFWnJedgVTq-7c4PXyp8D28k7y44kN9n5ySbsZIv6RcuLvi3dJsGDjVgo9eazcYDpE2ckHG16vtQjO1r3pqBhKjEYbsTYHeE9Z8zYkWazZLbI8SEeMSY5dwCEjUQ3zuxg.jpg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":210650,
+"t":"2026-12-19T15:51:57+00:00",
+"url":"https://t.me/eyes_everywhere_ua/210650",
+"text":"Ще наслідки атаки по багатоповерхівці в Запоріжжі!\n\nГорять 5-7 поверхи та автомобілі які припарковані біля будинку",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ECy-pA8OpZ1MeKiRRH3Gi4wTw_kmK6iXfj2B-GRsNLLxAFZ71vLhXWqftBaymlvOp44O-Em-XEcQqJDVWH6eFwD43s98nNPYuKy3kbaUjc3MwXkjDGTVeP3N94ny5IE95aY8tUlmAXGtqXIijc5CJ0BJW4_IlNpOWVV_veh8KPp29sAeUneyRjOOUhU2TuClADGlH6X0cSwm3Ncgzh7y9XAmP-SKAgIzzD8CY9ngO79DBv_iwEDbM9aqZRPShE20Z02rFS9h26lozJuOeWdbpoLCb2wZGKrRJ7x6mMxHyvSZR-I3o9p2YhrEojXjICsQnTfcH1k-VULL1iPGTWtGZA.jpg",
+"followup":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66438,
+"t":"2026-12-19T15:49:45+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66438",
+"text":"Війська РФ атакували багатоповерхівку у Вознесенівському районі Запоріжжя,  повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nВнаслідок удару горять квартири з 5-го по 7-й поверхи та припарковані поруч автомобілі.\n\nІнформація щодо постраждалих та наслідків атаки уточнюється.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/aitb4txsJXGgto3Si_QpZlKvLPI772cIxoJrR73VMH0B5UjbWTe7qLjWgWPLCxbh3mFjg8Jv3lIaBCUUFuq6HNIu5GAu_nG2a3bcDjh5dCFSrQNzZH_0-5pDcRa65y17vg_Y-N_Isr8IRqqfGLw6wB32Key8UAuQjANr41B-i_Gj3rnY-PZpH8HVYPkM5h-Q6Ym7Wsm80tgSly-R0pJQfIbPhLLA-C4c12yIYvd6z2xdu7oPU4C_d2oMqDQnGUXxtyGyX0VnOg4cdenSsDM9jAm4uUNExqfUYkZhh7wMZPZ3rJes1JcUEX_t-Bofg5tHTEWF-WJ9GJ5So6tGeBSxnQ.jpg"
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
-"sources":3,
+"sources":5,
 "official":[
 "zoda_gov_ua"
 ]
-}
+},
+"followups":1
 }
 ]
 }
