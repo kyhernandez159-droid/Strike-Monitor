@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T12:40:24Z",
+"updated":"2026-12-19T12:45:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46218,6 +46218,34 @@
 ],
 "url":"https://t.me/kpszsu/106384",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Прилуки."
+},
+{
+"t":"2026-12-19T12:39:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243962",
+"text":"«Молнія» Дубовка"
+},
+{
+"t":"2026-12-19T12:42:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243964",
+"text":"Зникла, по FPV уважно на Набережній"
 }
 ]
 }

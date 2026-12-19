@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T12:40:24Z",
+"updated":"2026-12-19T12:45:40Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -67593,7 +67593,7 @@
 "text":"‼️Противник пытался атаковать Крымский мост: публикует спутниковые снимки\n\n🔸Атакована арка, но она устояла. На данный момент мост работает.\n\nПодпишитесь на Южный фронт|\nПредложить новость",
 "role":"claims",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/uPHLLEOHlZp1Tsei2MF72PP1k-NjLPF5cg2ZqBkf-u0CGvjQ8qxs4CaGnPBvaSVUSUZB36JcuEjjUB7hREfUItCHKBJbNAAGBtcP_MJrkdM57YB9joV-2hD-94vVO9-NZz8T_6BW4IBuqkgIXco-oP5K1CZ4j2o0AdmGkvYqSjzwMGJ8KMd3ZqYriez53R2fCZ7fb5iZ4fOrdyAnWeB-u-4vLtz8mVskWWrFYt0IpqFqW1KV-fZFz9wC17zFGhsWFlqIUlOXDytGtTyZmZz3DX1Ejq0CAjKltIqhSKbO58b7BODUSzFI93Xc51PGZSTMigRxqgyQFNY87a9-NZWh4Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/ILYk4MyCL_r7l13TXCmX475dqnudJ_8ByPGPnlP3ouvCY3oCmGtajAamwJZdeXUqmBI3Mut3aB_Du6cGeEqA2m5gAoOm23UoJxpYxH5eEOhz7dcylqHY2ktQ7nTF_uPasq69ACzRHg_t9D1XNwi293DmKHrPJ7H2l3obKFeuO-mtP-_LEQvadFQu854M1uM7LqanM4NdJd2mCsoeBcsmxT-PkJgb7m2e-fAS7wNgIxx0U8jO_Z6aOilYK32J6xkDyyyeHg_FIqyp_uQgUzx8CpOa2zLEy5F4xGMnOu5q6nMp8CHgyCul5AWZ0-VDaOWZD_5Ng8YLfb8eDMjmF8Cx2w.jpg"
 }
 ],
 "district":null,
@@ -74200,6 +74200,33 @@
 "role":"regional",
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/IDvKqgWKPFlEFC4UZFePf7kUcGf9ZNpJMsitFdsEpzKdGqU9qi51VH7UYMuxY6EqA7njCGPjWRdMHmCgnIaUiojVdveK8jibdRWp3_J4QVUnlxyEDyofCvtHlEmwWI82eOkE8hKDdYrgxYGxzjVR1XLc5CM79pjVjiM1AQibDQPfBdTIjwgwFtOXdM6ZM1WTCqRCXIDNsCVx9SAbTDCcHfZWRUiB_j4TFodo5dfGXuABHkQ1EF6kzV8GHXlkeiYQMvA6dvEhMrqadA1TiUIYow6yHjRpA3ZmjRFAgooaiVj6h3CkGGW-BlpALI-gfu_qAuU4aMn2c0YyXi-Czwq3-w.jpg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/243965/zaporizhzhia",
+"first_t":"2026-12-19T12:42:20+00:00",
+"last_t":"2026-12-19T12:42:20+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":243965,
+"t":"2026-12-19T12:42:20+00:00",
+"url":"https://t.me/operatyvnohlep/243965",
+"text":"Вибух був",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
