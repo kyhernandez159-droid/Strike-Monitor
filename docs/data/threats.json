@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T00:20:38Z",
+"updated":"2026-12-19T00:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40119,6 +40119,116 @@
 ],
 "url":"https://t.me/kpszsu/106187",
 "text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - нга північ Харківщини, курсом на Великий Бурлук."
+},
+{
+"t":"2026-12-19T00:21:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209836",
+"text":"Виліз Реактивний на Розумівку"
+},
+{
+"t":"2026-12-19T00:22:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209837",
+"text":"Пуск КАБ на Новомиколаївку/сусіди"
+},
+{
+"t":"2026-12-19T00:20:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106189",
+"text":"🏍 Група реактивних БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-19T00:20:56+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106190",
+"text":"🏍 Реактивний БпЛА з Херсонщини - на Дніпропетровщину, курсом на Кривий Ріг."
+},
+{
+"t":"2026-12-19T00:20:56+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106190",
+"text":"🏍 Реактивний БпЛА з Херсонщини - на Дніпропетровщину, курсом на Кривий Ріг."
+},
+{
+"t":"2026-12-19T00:21:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106191",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
+},
+{
+"t":"2026-12-19T00:21:52+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106191",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
+},
+{
+"t":"2026-12-19T00:23:27+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106193",
+"text":"🛵 Полтавщина: БпЛА курсом на Хорол, Лубни."
 }
 ]
 }
