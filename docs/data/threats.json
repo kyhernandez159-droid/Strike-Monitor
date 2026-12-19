@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T14:15:21Z",
+"updated":"2026-12-19T14:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46854,6 +46854,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/244035",
 "text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-19T14:15:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244037",
+"text":"FPV Вільнянськ"
 }
 ]
 }
