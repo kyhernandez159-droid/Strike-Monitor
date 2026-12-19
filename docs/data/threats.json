@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T23:10:21Z",
+"updated":"2026-12-19T23:15:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50528,6 +50528,77 @@
 ],
 "url":"https://t.me/kharkivlife/163636",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T23:09:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106513",
+"text":"🏍 Харків: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-19T23:10:01+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/astrapress/134414",
+"text":"Железнодорожную часть Крымского моста могут пустить для движения авто в объезд разрушенного в ноябре пролета\n\nСогласно спутниковым снимкам, которые публикует OS"
+},
+{
+"t":"2026-12-19T23:12:03+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163637",
+"text":"БПЛА на Жихор\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T23:12:49+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163638",
+"text":"БПЛА на Безлюдівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T23:13:52+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163639",
+"text":"Реактивний БпЛА курсом на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
