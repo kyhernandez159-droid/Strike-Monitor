@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T08:20:32Z",
+"updated":"2026-12-19T08:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -72312,7 +72312,7 @@
 {
 "id":"truexanewsua/150771/kyiv",
 "first_t":"2026-12-19T08:07:04+00:00",
-"last_t":"2026-12-19T08:17:07Z",
+"last_t":"2026-12-19T08:23:51+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -72341,11 +72341,21 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81273,
+"t":"2026-12-19T08:23:51+00:00",
+"url":"https://t.me/suspilnenews/81273",
+"text":"СБУ заочно повідомила про підозру ймовірному виконавцю теракту в центрі Києва, унаслідок якого загинули четверо людей, зокрема троє військових. Йдеться про 66-річного уродженця Томської області РФ, повідомили в Нацполіції.\n\nЗа даними слідства, чоловік ввіз в Україну автомобіль Hyundai Santa Fe нібито як гуманітарну допомогу. Згодом автівку обладнали вибухівкою, GSM-модулем та пристроєм аудіоконтро",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/gdv55fk0fAQE0T_qDFUss2a-0crCwtCXQETzUXx4o64p_AvRLGJtQ2_ErSy-PcAgb7yG6g1vyJ2zePBUywEqmpfX7s0L77IJV6OOzn5CB3aQF0aOxnU9gYjhCgCoFzjaqhnefgMEw0MLoG3hQEjLWYDOJ0c6QWRu3V3QCQ17yuKtwzxq5-T8JV1daKXTjKLvxYz3Lapm7Kmtfbl4fWSgaB-PgcmUD81gO1Mw1PO_UIaYOyST-G0xoWTn-DFhmrY-3UVnOk3RKBfZaYue1UmDipis0NPPv2oUQXKYOz9XNVZcMeoC6eNvmYPKwN_9hnTu2XvadjzhC8LqdVou-ddOEw"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
