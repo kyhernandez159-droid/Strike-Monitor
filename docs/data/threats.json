@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T02:50:36Z",
+"updated":"2026-12-19T02:55:15Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -600,20 +600,6 @@
 ],
 "url":"https://t.me/kpszsu/104123",
 "text":"💣 Повторні пуски КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-12T02:53:48+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8182",
-"text":"Отбой опасности атаки БПЛА в регионе!",
-"avn":null
 },
 {
 "t":"2026-12-12T07:54:47+00:00",
@@ -41325,6 +41311,34 @@
 ],
 "url":"https://t.me/kharkivlife/163559",
 "text":"БПЛА на ХТЗ"
+},
+{
+"t":"2026-12-19T02:53:44+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163560",
+"text":"БПЛА на Барабашова\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T02:54:48+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163561",
+"text":"БПЛА на Циркуни\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
