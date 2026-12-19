@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T00:00:31Z",
+"updated":"2026-12-19T00:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -39969,6 +39969,88 @@
 ],
 "url":"https://t.me/operatyvnohlep/243434",
 "text":"Мар'ївка – FPV"
+},
+{
+"t":"2026-12-19T00:03:06+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/209803",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-19T00:03:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/209804",
+"text":"Новосергіївка уважно по ФПВ"
+},
+{
+"t":"2026-12-19T00:04:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243436",
+"text":"Новосергіївика також уважно по FPV"
+},
+{
+"t":"2026-12-19T00:01:48+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106183",
+"text":"Чернігівщина:\n🛵 БпЛА на Чернігів з півночі.\n🏍 Реактивний БпЛА на Гончарівське, Десну з півночі."
+},
+{
+"t":"2026-12-19T00:02:04+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106184",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-19T00:02:04+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106184",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
