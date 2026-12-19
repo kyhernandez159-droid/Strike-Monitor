@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T08:50:38Z",
+"updated":"2026-12-19T08:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -72636,7 +72636,7 @@
 {
 "id":"ProZaporizhzhia/5475/zaporizhzhia",
 "first_t":"2026-12-19T08:36:40+00:00",
-"last_t":"2026-12-19T08:49:37+00:00",
+"last_t":"2026-12-19T08:53:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -72668,11 +72668,21 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134352,
+"t":"2026-12-19T08:53:01+00:00",
+"url":"https://t.me/astrapress/134352",
+"text":"Еще два человека пострадали в Запорожье из-за российской атаки, — ОВА\n\n«Два человека ранены в результате вражеской атаки на Вознесеновский район Запорожья. Поврежден автомобиль. Пострадавшие госпитализированы в больницу», — сообщил и.о. главы Запорожской ОВА Михаил Семикин.",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
