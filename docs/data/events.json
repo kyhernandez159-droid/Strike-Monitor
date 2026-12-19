@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T22:40:23Z",
+"updated":"2026-12-19T22:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77217,6 +77217,17 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5507,
+"t":"2026-12-19T22:41:31+00:00",
+"url":"https://t.me/ProZaporizhzhia/5507",
+"text":"Кількість загиблих зросла до двох, поранених – до 17 після удару по Вознесенівському району Запоріжжя\n\nСеред поранених – 12 чоловіків та 5 жінок.\n\nЩирі співчуття рідним загиблих.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -77225,9 +77236,9 @@
 "dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 },
-"followups":2
+"followups":3
 },
 {
 "id":"astrapress/134402/region:Crimea",
