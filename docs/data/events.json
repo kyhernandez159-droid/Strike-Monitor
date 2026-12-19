@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T19:06:38Z",
+"updated":"2026-12-19T19:10:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -76747,6 +76747,35 @@
 "t":"2026-12-19T19:03:21+00:00",
 "url":"https://t.me/operatyvnohlep/244381",
 "text":"1, який зник раніше, вибухнув",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"info_zp/179591/zaporizhzhia",
+"first_t":"2026-12-19T19:08:43+00:00",
+"last_t":"2026-12-19T19:08:43+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"energy"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":179591,
+"t":"2026-12-19T19:08:43+00:00",
+"url":"https://t.me/info_zp/179591",
+"text":"❗ Заживлено оселі 23,5 тисячі споживачів, що залишилися без світла через ворожу атаку на Запоріжжя.\n\n Працюємо над усуненням нових знеструмлень, - обленерго",
 "role":"local",
 "media":null,
 "thumb":null
