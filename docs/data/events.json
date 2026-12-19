@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T14:10:18Z",
+"updated":"2026-12-19T14:15:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -73632,7 +73632,7 @@
 "text":"У Київському районі після атаки рф постраждала дитина\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/D0w4-C_jTmEUS0O39QzlApUeKjBp27ni6WOAYB_KNxpsppIsjpOEWGmdkaNS4eaEIz90jwFGT7KM2f-pWQxp-fJki7WdiBKrKUzuY46wocp52qafgu2sttVIb5M7lx5pMyN8cDX0DuD3om-oyKkEA83UueyizFIHVJa3UG__SLz6b0EgXPuzrCAuuhbr7ZFfO_8SmYsoUx6UwLlW4wYgopuCNjLWzYveSOozBi1Mfh6my2kvgpA0Y1A9d_0vXidhRMQZEt333UF3Uf18_kDckEkbeZ3LZfiHf9i_93BtyH-u12pTJMAfrIM7fXotnEAw4tHbwH-IWLGvyzpjyYI84A.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -74804,6 +74804,35 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"suspilne_kharkiv/108910/kharkiv",
+"first_t":"2026-12-19T14:12:57+00:00",
+"last_t":"2026-12-19T14:12:57+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108910,
+"t":"2026-12-19T14:12:57+00:00",
+"url":"https://t.me/suspilne_kharkiv/108910",
+"text":"Росіяни вдарили по Київському району Харкова вдень 19 грудня безпілотником типу «Італмас», повідомили у пресслужбі Харківської облпрокуратури.\n\nБув пошкоджений приватний будинок, а 12-річна дівчинка мала гостру реакцію на стрес\n\nФото: Харківська облпрокуратура/Telegram",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nH6IwbtgIUKdxKZEfZA1ldmQCErLnALOeIKN_glzH0JbLhIVTOvzhsUncr32yCKFLgpZoNXZ6it602vuv9icFfkDsTOR671MkFFeXd32jq2z8VH48o-k6kFiqzQyIQn38w-pxZrM_4TCY5MiM4C0sM0hQpe_Z-_NY7pzjewKc_Wb47tH4GZQULxOwWu-e0LMr-T_FW3W9iiGFc7-W_5IDjMW4gAzv96Ej1JOVFUNXLMSxP2oLc_boR7KcQYsgBypLxbNy9dppesSUoaI9RxojUmvuFP5mzXc6zZzHU0EZQFMlITE-9Ll626Hx3T1DO7krh6AwbktPdIIdNEieF-asQ.jpg"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
