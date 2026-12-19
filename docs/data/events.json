@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T06:30:25Z",
+"updated":"2026-12-19T06:35:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -71303,7 +71303,7 @@
 {
 "id":"dnepr_operativ/120143/dnipro",
 "first_t":"2026-12-19T06:03:20+00:00",
-"last_t":"2026-12-19T06:30:11Z",
+"last_t":"2026-12-19T06:30:15+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -71335,11 +71335,21 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnednipro",
+"id":75793,
+"t":"2026-12-19T06:30:15+00:00",
+"url":"https://t.me/suspilnednipro/75793",
+"text":"Такий вигляд має місце удару РФ по центру Дніпра станом на ранок 19 грудня. Наразі там працюють комунальники, які вивозять сміття, що лишилось після атаки. Також на місці розгорнули штаби допомоги волонтери та міськрада, повідомили наші кореспонденти з місця події. \n\nНагадаємо, що внаслідок атаки поранені четверо людей. Також пошкоджені навчальні заклади, офісні приміщення та багатоповерхівки.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Ye7M1Y7DqKXfMAhU0TL3Vg1CCk4mKENvSAuIxM2sLcWwfn6wF9kpV5v63Yu4fEaKop6Nq_Dk5Osh6_nckrdLkjTTKgTKiqMwFXUDZG6M5Drx4Znwl7tRH_lP28AbDOTjmV_c9R0QasrR49TJpz3NaQJ0fmAc9CE0scI6MLrRgviyMCESp7n_JEj4-aV9-fO_ySyiwpiwi1J_7Q6bIxQNdivQeV3gic2-jUkFibNdWT4baKDTfLI3PN6g9EmBayw_5a9nX-z2oVz3oy-5yyI8zMyMgmdKQggZb9FMFXeY_CUtos95MYOMn90O58_Kg-3b_NIFBfECf-azvBj-mroPbQ.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -71376,7 +71386,7 @@
 {
 "id":"suspilne_kharkiv/108880/kharkiv",
 "first_t":"2026-12-19T06:13:59Z",
-"last_t":"2026-12-19T06:16:42+00:00",
+"last_t":"2026-12-19T06:34:48+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -71409,11 +71419,21 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"kharkivlife",
+"id":163571,
+"t":"2026-12-19T06:34:48+00:00",
+"url":"https://t.me/kharkivlife/163571",
+"text":"☹️У Харкові внаслідок нічної атаки постраждали двоє людей, серед них — дитина\n\nВлучання дронів зафіксували в Київському, Салтівському та Немишлянському районах. Виникли чотири пожежі, які оперативно ліквідували рятувальники.\n\nТакож вибуховою хвилею пошкоджено вікна багатоповерхівок та легкові автомобілі.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/cYv2hRmUlzIneZLL0yg26OIz1d0RRzp5kjw3p4jbG0yhwWv9Wi_Bsfb6zbV5tdjZfij2YwNdofyG-J-YEn_xV6wjBpnEdFXS-91z1f5IVC3ghpF_Eh28xPVBsx9d1QeoZJ2Mf6IUGhZhfLlUbimzFwg07GsjRhr57arRmfVNPxVd4LUtc0SlP_MS9z4ifbz8kF_watrbKFA_Jd2GQ8YP9QKryx4AK804eq1OPoz71Orb9Iz3AO85H4FMVT662sroRAA3oHuXr4gnOogDsa1m04GJjgf-UaM897X1ww2Oq945S8-ZqRltYILQesYqxrGgA-dmldM9LTB4jwiPGjIG6g.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
