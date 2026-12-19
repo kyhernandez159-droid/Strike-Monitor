@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T17:45:21Z",
+"updated":"2026-12-19T17:50:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -76008,7 +76008,7 @@
 {
 "id":"odeskaODA/23282/region:Odesa",
 "first_t":"2026-12-19T17:20:00+00:00",
-"last_t":"2026-12-19T17:36:56Z",
+"last_t":"2026-12-19T17:46:52+00:00",
 "place_key":"region:Odesa",
 "city":null,
 "region":"Odesa",
@@ -76047,14 +76047,25 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83543,
+"t":"2026-12-19T17:46:52+00:00",
+"url":"https://t.me/dsns_telegram/83543",
+"text":"#Одещина: внаслідок російської атаки постраждала 1 людина\n\nУдаром пошкоджено вантажний автомобіль, виникла пожежа. Вогнеборці оперативно ліквідували займання.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/TzLtYvARN51BDHtsDxONO3_hZDaVhwifZNCHLpmTHc6I4_qctBRnZugfejR4_BMyD1kgDIF5_-U4HlY8ZGInLMvr2M1DgCbXNmKZvH-hSF1fIzWL_z-HLVgXHgaJVd1XrckSRwWd2RWTEXMVYHp7KOSyBGlTmXSBwQzIclH4EAfePNg88mxeGAvNoevf0HmM260sJ_8h1i6_FXDEHsIspTJHwH5pWrmTvshhkAr0y1Gk3tg_sMI5mKJpEkf9HqeMyyBAL8X82kFYgBIgPV0r1L_YlD4wnxgPiRL_vkfELhjCWEd5NUBK-dPPUCrrKlDb3GxoXxtzD1kMiOtLM5gqUQ.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
+"dsns_telegram",
 "odeskaODA"
 ],
-"sources":3
+"sources":4
 }
 },
 {
