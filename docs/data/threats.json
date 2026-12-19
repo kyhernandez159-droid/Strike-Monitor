@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T21:45:22Z",
+"updated":"2026-12-19T21:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50002,6 +50002,48 @@
 ],
 "url":"https://t.me/kpszsu/106498",
 "text":"🏍 Тернопільщина: реактивний БпЛА курсом на Дружбу"
+},
+{
+"t":"2026-12-19T21:45:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211219",
+"text":"БпЛА на Нижню Хортицю"
+},
+{
+"t":"2026-12-19T21:45:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244517",
+"text":"Ще акустика БпЛА в районі Нового Запоріжжя \n\nПравобережжя – уважно"
+},
+{
+"t":"2026-12-19T21:44:56+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106499",
+"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 }
 ]
 }
