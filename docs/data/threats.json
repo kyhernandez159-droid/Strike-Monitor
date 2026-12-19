@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T10:05:19Z",
+"updated":"2026-12-19T10:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45082,6 +45082,90 @@
 ],
 "url":"https://t.me/kharkivlife/163589",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БпЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T10:04:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210295",
+"text":"Малий фпв"
+},
+{
+"t":"2026-12-19T10:05:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210297",
+"text":"Ще акустика ФПВ Малий"
+},
+{
+"t":"2026-12-19T10:06:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210298",
+"text":"БпЛА Малий"
+},
+{
+"t":"2026-12-19T10:07:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210300",
+"text":"Космос ФПВ"
+},
+{
+"t":"2026-12-19T10:06:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243829",
+"text":"Додатково БпЛА на Центр від Малого"
+},
+{
+"t":"2026-12-19T10:08:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243831",
+"text":"Калантирівка/Гортоп – уважно по FPV"
 }
 ]
 }
