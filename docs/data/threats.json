@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T22:50:20Z",
+"updated":"2026-12-19T22:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50430,6 +50430,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/244535",
 "text":"Канівське під атакою FPV"
+},
+{
+"t":"2026-12-19T22:53:38+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106510",
+"text":"🛵 Київщина:  БпЛА курсом на Переяслав"
 }
 ]
 }
