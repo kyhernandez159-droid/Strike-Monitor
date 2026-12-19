@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T14:35:19Z",
+"updated":"2026-12-19T14:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46976,6 +46976,74 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210514",
 "text":"Реактивні:\n1 на Дружелюбівку\n1 на Лукʼянівське \n\nМолніч кружляє над Наталівкою"
+},
+{
+"t":"2026-12-19T14:37:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210523",
+"text":"Фпв від полуторки по трасі в бік космосу"
+},
+{
+"t":"2026-12-19T14:38:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210526",
+"text":"Пуски КАБ з-під Малинівки курсом на Новомиколаївку"
+},
+{
+"t":"2026-12-19T14:38:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210527",
+"text":"Молнія без подальшої фіксації."
+},
+{
+"t":"2026-12-19T14:38:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210529",
+"text":"Фпв підлітає до космосу/обласної\n...\nМінус"
+},
+{
+"t":"2026-12-19T14:39:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210530",
+"text":"Реактивний повз Малокатеринівку на водосховище"
 }
 ]
 }
