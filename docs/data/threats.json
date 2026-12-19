@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T14:45:20Z",
+"updated":"2026-12-19T14:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -47070,6 +47070,72 @@
 ],
 "url":"https://t.me/kharkivlife/163608",
 "text":"БпЛА на Дергачі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T14:48:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210551",
+"text":"Новий реактивний на Комишуваху"
+},
+{
+"t":"2026-12-19T14:49:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210552",
+"text":"Пуск КАБ у бік Новопавлівки"
+},
+{
+"t":"2026-12-19T14:44:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106407",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу та півдня."
+},
+{
+"t":"2026-12-19T14:45:19+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106408",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Компаніївку."
+},
+{
+"t":"2026-12-19T14:48:00+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78164",
+"text":"НАГАДУВАННЯ ВІН РЕАКТИВНИЙ 1\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
