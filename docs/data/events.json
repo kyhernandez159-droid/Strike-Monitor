@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T15:15:25Z",
+"updated":"2026-12-19T15:20:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -74012,7 +74012,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnecherkasy",
@@ -74023,10 +74025,22 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/saYkv5sT4a4lYeSwHsktwwqL-P56XYM6voEeluNn03yUsEVcSrPJp31AfQUOdAgubMhq1tUUDiUccCYeH5ignrD1jqVCzHqRJNgsXB_HopeMMgsSAXVtlGZmKqjrTIND5Pdru2zmtHVBM-AI0HtEObnFUXT31hbuhaF5CK5I1Mwf2kZquGfNAjMCmTzaQY4V5J9UvOeuEs-sp1RolQzODBEtkw-cmK_IMpCsv-MdlmGn4mZHFyUdUdAQ8xRIY3ZluphbpAoLuhAJ2qm6m6TnSYDJ_EuSIo0TAz3C48NwsmcTmR6i_kuIQxdtvZmTf818VhxFMUSwfIDxgzsSOyHeTw.jpg"
+},
+{
+"ch":"suspilnecherkasy",
+"id":78088,
+"t":"2026-12-19T15:18:49+00:00",
+"url":"https://t.me/suspilnecherkasy/78088",
+"text":"Загиблий чоловік та семеро травмованих — такі наслідки атаки російських військових на Черкаси. Один житловий будинок зруйнований повністю. Відомо, що ще 43 зазнали пошкоджень: 31 у приватному секторі та 12 багатоквартирних. Вибито близько 350 вікон\nСуспільне відвідало місця атак та поговорило з місцевими мешканцями. \n\nГортайте фоторепортаж з місць подій.\n\nНа 1-му фото рятувальник обстежує аварійне",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/NyVo28ssSxYvktS6h2W-6gOQYN1SfE3glp8WQ9o-oi5WV95nS7sW2Lc0TvAl3bSBOQK4P-esrpnPmTJ8qJcUNlrXm3DdWC7YOwagWh8ZT9MpjToR_IADShTbLNR7b6PCM7LwIZN9sIwzlabBqhcrvyNtb599dfdKBmMkhsXhnwshwdaRJkN2a9gUZxsvGpLjV9D6IBCnWEMpdix4VbPF8eD9hMKtLqdoLOK40HWRdhk9tEVRjLKUopjedp5LM5IANoqwaTYCwtK9aYqMgPw7QiVzwtTtW0QwvzvNtfeoWL1aZbOULLXLZdEqzCjwYwhaOgRGLSoKGh8OeiDyQJaLDA.jpg",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"suspilnenews/81280/dnipro",
