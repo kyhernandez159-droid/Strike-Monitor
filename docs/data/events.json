@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T19:10:19Z",
+"updated":"2026-12-19T19:15:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -76758,7 +76758,7 @@
 {
 "id":"info_zp/179591/zaporizhzhia",
 "first_t":"2026-12-19T19:08:43+00:00",
-"last_t":"2026-12-19T19:08:43+00:00",
+"last_t":"2026-12-19T19:11:33+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -76779,10 +76779,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66459,
+"t":"2026-12-19T19:11:33+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66459",
+"text":"23,5 споживачів залишилися без світла внаслідок пошкоджень енергетичої інфраструктури через вечірнв обстріли.  \n\nСтаном на 20:00 всі абоненти знову були зі світлом, повідомили в обленерго.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

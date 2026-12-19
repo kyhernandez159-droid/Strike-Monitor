@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T19:10:19Z",
+"updated":"2026-12-19T19:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49048,6 +49048,58 @@
 ],
 "url":"https://t.me/kpszsu/106466",
 "text":"🏍 Житомирщина: реактивний БпЛА повз Коростень курсом на захід"
+},
+{
+"t":"2026-12-19T19:13:54+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211016",
+"text":"Реактивний з Донеччини на Пологи \nРеактивний з Дніпропетровщини на Широке"
+},
+{
+"t":"2026-12-19T19:13:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211016",
+"text":"Реактивний з Донеччини на Пологи \nРеактивний з Дніпропетровщини на Широке"
+},
+{
+"t":"2026-12-19T19:13:07+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106467",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Рівненщину"
+},
+{
+"t":"2026-12-19T19:13:07+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106467",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Рівненщину"
 }
 ]
 }
