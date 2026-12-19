@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T03:25:15Z",
+"updated":"2026-12-19T03:30:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41563,6 +41563,34 @@
 ],
 "url":"https://t.me/kpszsu/106255",
 "text":"🏍 Реактивний БпЛА на заході від Володарки на Київщині, курс на північ."
+},
+{
+"t":"2026-12-19T03:27:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243613",
+"text":"Кушугум – уважно по FPV"
+},
+{
+"t":"2026-12-19T03:29:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243615",
+"text":"Ще 🏍 БпЛА на водосховище від Кам'янське"
 }
 ]
 }
