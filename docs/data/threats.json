@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T09:15:19Z",
+"updated":"2026-12-19T09:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -44723,6 +44723,77 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/77921",
 "text":"НАГАДУВАННЯ ДВА РЕАКТИВНИХ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-19T09:16:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210246",
+"text":"Невідомий БПЛА від Мар'ївка на Смоляне"
+},
+{
+"t":"2026-12-19T09:17:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/243799",
+"text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
+},
+{
+"t":"2026-12-19T09:15:43+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106356",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Сквиру"
+},
+{
+"t":"2026-12-19T09:16:39+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106357",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-19T09:16:39+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106357",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
 }
 ]
 }
