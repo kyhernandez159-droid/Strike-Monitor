@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":210326,
-"operatyvnohlep":243851,
+"eyes_everywhere_ua":210327,
+"operatyvnohlep":243853,
 "info_zp":179492,
 "suspilnezaporizhzhya":66426,
-"yuzhny_front_ZOV":29115,
-"kpszsu":106368,
+"yuzhny_front_ZOV":29121,
+"kpszsu":106369,
 "suspilnenews":81277,
 "astrapress":134361,
 "zoda_gov_ua":70158,
@@ -14,7 +14,7 @@
 "odeskaODA":23272,
 "VA_Kyiv":23503,
 "chernigivskaODA":33433,
-"khersonskaODA":73832,
+"khersonskaODA":73833,
 "dsns_telegram":83529,
 "Ukrenergo":5751,
 "truexanewsua":150778,
@@ -25,9 +25,9 @@
 "exilenova_plus":36173,
 "bazabazon":51829,
 "shot_shot":103324,
-"suspilne_kharkiv":108900,
-"kharkivlife":163593,
-"ihor_terekhov":5231,
+"suspilne_kharkiv":108901,
+"kharkivlife":163595,
+"ihor_terekhov":5232,
 "suspilnednipro":75818,
 "dnepr_operativ":120158,
 "vilkul":19156,
@@ -469,16 +469,16 @@
 "updates_sent":[]
 },
 "UA|Kherson":{
-"first_t":"2026-12-16T16:13:39+00:00",
-"last_t":"2026-12-16T16:13:39Z",
+"first_t":"2026-12-19T10:45:01+00:00",
+"last_t":"2026-12-19T10:45:01Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"khersonskaODA/73604/kherson"
+"khersonskaODA/73833/kherson"
 ],
-"alerted_at":"2026-12-16T16:15:28Z",
+"alerted_at":"2026-12-19T10:50:35Z",
 "updates_sent":[]
 },
 "RU|Kursk":{
@@ -495,7 +495,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T10:45:34Z",
+"last_run":"2026-12-19T10:50:35Z",
 "errors":[],
 "firms_last":"2026-12-19T10:10:20Z",
 "archive_queue":[],
@@ -874,7 +874,8 @@
 "https://t.me/kurskadm/114375":"https://web.archive.org/web/2/https://t.me/kurskadm/114375",
 "https://t.me/suspilnecherkasy/78070":"https://web.archive.org/web/2/https://t.me/suspilnecherkasy/78070",
 "https://t.me/suspilnenews/81272":"https://web.archive.org/web/2/https://t.me/suspilnenews/81272",
-"https://t.me/dsns_telegram/83518":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83518"
+"https://t.me/dsns_telegram/83518":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83518",
+"https://t.me/khersonskaODA/73833":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73833"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{

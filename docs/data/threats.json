@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T10:45:34Z",
+"updated":"2026-12-19T10:50:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45356,6 +45356,48 @@
 ],
 "url":"https://t.me/kpszsu/106368",
 "text":"🏍 Житомирщина: реактивний БпЛА курсом на Чуднів"
+},
+{
+"t":"2026-12-19T10:45:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243852",
+"text":"«Молнія» над Космосом"
+},
+{
+"t":"2026-12-19T10:46:54+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106369",
+"text":"🛵 Суми: БпЛА з півночі"
+},
+{
+"t":"2026-12-19T10:49:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108901",
+"text":"По Київському району Харкова росіяни вдарили бойовим дроном, повідомив міський голова Ігор Терехов. Наслідки з'ясовують"
 }
 ]
 }
