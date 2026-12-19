@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T04:10:18Z",
+"updated":"2026-12-19T04:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41843,6 +41843,104 @@
 ],
 "url":"https://t.me/kharkivlife/163566",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T04:11:29+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209973",
+"text":"Пуск КАБ з під Чернігівки на Оріхів"
+},
+{
+"t":"2026-12-19T04:11:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209973",
+"text":"Пуск КАБ з під Чернігівки на Оріхів"
+},
+{
+"t":"2026-12-19T04:12:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/243654",
+"text":"Пуски КАБ вектором на Оріхів"
+},
+{
+"t":"2026-12-19T04:10:02+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106268",
+"text":"🏍 Реактивний БпЛА на півночі від Луцька, курс на захід."
+},
+{
+"t":"2026-12-19T04:11:21+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106269",
+"text":"🏍 Реактивний БпЛА на Коростишів з півдня на Житомирщині."
+},
+{
+"t":"2026-12-19T04:12:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106270",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півдня.\n🚀КАБи на Запоріжжя(область)."
+},
+{
+"t":"2026-12-19T04:13:39+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106271",
+"text":"🏍 Реактивний БпЛА на Теплик з півдня на Вінниччині."
 }
 ]
 }
