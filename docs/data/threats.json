@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T00:55:30Z",
+"updated":"2026-12-19T01:00:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40517,6 +40517,60 @@
 ],
 "url":"https://t.me/kharkivlife/163554",
 "text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T00:55:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/243470",
+"text":"Другий реактивний від Василівки в бік Запоріжжя"
+},
+{
+"t":"2026-12-19T00:57:58+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106205",
+"text":"🏍 Реактивний БпЛА на Дніпро з півночі."
+},
+{
+"t":"2026-12-19T00:58:36+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106206",
+"text":"🛵 БпЛА на Чернігів з півночі."
+},
+{
+"t":"2026-12-19T01:00:22+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106207",
+"text":"🏍 Група реактивних БпЛА на Миколаївщину з півдня."
 }
 ]
 }

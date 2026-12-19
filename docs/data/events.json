@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T00:55:30Z",
+"updated":"2026-12-19T01:00:39Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -70570,7 +70570,7 @@
 {
 "id":"kharkivlife/163553/kharkiv",
 "first_t":"2026-12-19T00:37:40+00:00",
-"last_t":"2026-12-19T00:37:40+00:00",
+"last_t":"2026-12-19T00:59:18+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -70593,10 +70593,25 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ihor_terekhov",
+"id":5231,
+"t":"2026-12-19T00:59:18+00:00",
+"url":"https://t.me/ihor_terekhov/5231",
+"text":"Ще одне влучання ворожого дрону зафіксовано в Київському районі Харкова. Інформація щодо наслідків уточнюється.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"ihor_terekhov"
+],
+"sources":2
+}
 }
 ]
 }
