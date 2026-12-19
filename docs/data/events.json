@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:30:26Z",
+"updated":"2026-12-19T11:35:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -73610,7 +73610,9 @@
 "lat":49.993,
 "lon":36.23,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilne_kharkiv",
@@ -73631,12 +73633,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467588,
+"t":"2026-12-19T11:29:18Z",
+"url":"https://suspilne.media/kharkiv/1467588-rosiani-vdarili-bezpilotnikom-po-odnomu-z-rajoniv-harkova-ditini-znadobilasa-medicna-dopomoga/",
+"text":"Росіяни вдарили безпілотником по одному з районів Харкова: дитині знадобилася медична допомога. Вдень 19 грудня росіяни вдарили дроном по Київському району Харкова, медична допомога знадобилася дитині, повідомив міський голова Ігор Терехов. Детальніше про наслідки атаки, читайте",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"operatyvnohlep/243888/zaporizhzhia",
