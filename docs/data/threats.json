@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T01:10:20Z",
+"updated":"2026-12-19T01:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -40613,6 +40613,20 @@
 ],
 "url":"https://t.me/kharkivlife/163555",
 "text":"БПЛА на Шестаково\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T01:11:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106210",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півдня."
 }
 ]
 }
