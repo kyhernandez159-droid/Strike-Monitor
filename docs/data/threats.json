@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T20:10:21Z",
+"updated":"2026-12-19T20:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49260,6 +49260,20 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/211072",
 "text":"Виліз Реактивний на Піски з русла!"
+},
+{
+"t":"2026-12-19T20:13:01+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106476",
+"text":"🏍 Чернігів: реактивний БпЛА в напрямку міста"
 }
 ]
 }
