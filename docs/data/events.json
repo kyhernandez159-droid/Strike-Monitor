@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T08:05:18Z",
+"updated":"2026-12-19T08:10:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -72244,7 +72244,7 @@
 {
 "id":"suspilnecherkasy/78070/cherkasy",
 "first_t":"2026-12-19T07:51:52+00:00",
-"last_t":"2026-12-19T07:51:52+00:00",
+"last_t":"2026-12-19T08:06:09+00:00",
 "place_key":"cherkasy",
 "city":"Cherkasy",
 "region":"Cherkasy",
@@ -72263,10 +72263,22 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/ekWwTAoG0P2pqQRafV5fJm77TLg3BaUsU2NkwRng_cpwl9At6ZxrD32I8QO_LwiX_QTVDEFhpnkPNfq-PjgrpRsrDNeMONYCjW0ppx0u9273uW-qQ19BoI9ggU5KPuk3ei1mGyrNy2oLB2t5RFQ1MUw84Mc0p5j30s6EgKCYEb2cJNHP1raLqkyMgG4_LhcnTH5riLrwq9lGEZa8N-CVd2ybKSHqSK1nO8mQkcarsReYISK2QE1NH2ixefCfkSzSOpr4TIkAkRJ2iTv2WTfhko9gf8K2KTCy-DE8GbDPyXHn7zwhIUbzuo5I6dcRE4PjTWoLSW-W-ZeeZpgePDy9OQ"
+},
+{
+"ch":"suspilnenews",
+"id":81272,
+"t":"2026-12-19T08:06:09+00:00",
+"url":"https://t.me/suspilnenews/81272",
+"text":"Очевидці розповіли про нічну атаку на Черкаси, під час якої загинула людина та четверо отримали поранення.",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/J4-kc-YqBuLn1mH02FpSYVldQP6gFCQsKaCgIiq_aYtv12iQilbq4zdZhgnorJ1bt_B-5kLQ92GBNpkKoDpBIXItKR9VX8ibWXob6DL3DEJdJua6CiIZsxuTIXYjOV-Z60v7IkBTDkV-uzmP1w6e2UXwLrfnEkYXP-DJcN7b_pwhF_g5XINBKQ6LLXsIvatxfR3hzgBUaxSmj4sjlTRGuoEooh9fwZ74AKwqgfLHeLFbbSHRIb_Wcdt2OvFMPNzymvnVjM06IhXUOZ8_2SR3rxbgPWodE8qZGwGkdZ_fenbqX5nSr-J3HOjSbkSXBxRJsPIhMAdKVZnCLKOt2XwZiQ"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"info_zp/179467/zaporizhzhia",
@@ -72295,6 +72307,33 @@
 }
 ],
 "district":"Voznesenivskyi",
+"confirm":{}
+},
+{
+"id":"truexanewsua/150771/kyiv",
+"first_t":"2026-12-19T08:07:04+00:00",
+"last_t":"2026-12-19T08:07:04+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"truexanewsua",
+"id":150771,
+"t":"2026-12-19T08:07:04+00:00",
+"url":"https://t.me/truexanewsua/150771",
+"text":"❗️Момент теракту у Києві 11 грудня: вибуховий пристрій, закладений в авто, дистанційно привели в дію. \n\nУ салоні були троє військовослужбовців та водій, усі четверо загинули.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/mcOPDa9S_V_Elrw44HmLbBgFhIpqS1UUlVGZ3blRko4ashuTajzKRTIXWVzwS6r8_gbMkezlnk3189xvhsXvEMgjmAdycKJQuy7uoZKTJERg_M2ezZ1M0EgI3iiICa8clqeNm2cGwVZmMyzehMi_KSGSniEH8stq3O7-jEQWDTeSc2mGqAzbJU_aV5LvOFdbP_L1Ao2JJdooICbVEF4ZulfzjaZ_SQ0nbAeg-IrOV-RS5UXdhNx8j4pTPyERukA-SFA2qDny51H8cwW2f6yg0X_wXP3Z58FR92F_tbnJ9lXseigF7YpNqeG9pgxtOv6ofj-E7yqs_80CFXLmSXz22g"
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
