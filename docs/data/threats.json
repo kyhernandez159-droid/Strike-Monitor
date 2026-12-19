@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T02:30:47Z",
+"updated":"2026-12-19T02:35:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41045,6 +41045,90 @@
 ],
 "url":"https://t.me/kharkivlife/163556",
 "text":"Реактивний БпЛА курсом на Мерефу\nРеактивний БпЛА курсом на Зачепилівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T02:34:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243563",
+"text":"FPV на Новосергіївику та Розумівку"
+},
+{
+"t":"2026-12-19T02:30:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106232",
+"text":"🏍 Реактивні БпЛА над Запоріжжям."
+},
+{
+"t":"2026-12-19T02:31:11+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106233",
+"text":"🏍 Реактивний БпЛА на Харків з півдня."
+},
+{
+"t":"2026-12-19T02:31:54+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106234",
+"text":"🛵 БпЛА на Суми із заходу."
+},
+{
+"t":"2026-12-19T02:32:27+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106235",
+"text":"🛵 БпЛА в напрямку Харкова з півночі."
+},
+{
+"t":"2026-12-19T02:33:21+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106236",
+"text":"🏍 Реактивний БпЛА на Ківерці/Луцьк з півночі."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T02:30:47Z",
+"updated":"2026-12-19T02:35:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -70614,6 +70614,17 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81260,
+"t":"2026-12-19T02:32:08+00:00",
+"url":"https://t.me/suspilnenews/81260",
+"text":"UPD // У Салтівському районі Харкова двоє людей отримали поранення внаслідок атаки дрона, повідомив очільник ОВА Синєгубов. Серед постраждалих 12-річна дитина.",
+"role":"national",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -70621,8 +70632,9 @@
 "official":[
 "ihor_terekhov"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"astrapress/134319/region:Volyn",
