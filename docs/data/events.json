@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T17:10:21Z",
+"updated":"2026-12-19T17:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -75843,7 +75843,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -75865,12 +75867,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":210789,
+"t":"2026-12-19T17:09:55+00:00",
+"url":"https://t.me/eyes_everywhere_ua/210789",
+"text":"Наслідки атаки реактиву по багатоповерхівці в Запоріжжі",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/aaflOth4ypLRunJ6HPW07OoHtuI8lsxhPm3gem3l4k1mAjQCD2z-avYPub237RExaALdWxL8P0VAdlO_zbrJ7_solWRL8qpwvg7uFlAhzbCV2X6LuzBr206aw0p5CcxsagVokIVMlsvHRvwYr9E2cTnXVp9hbfY48xOccg96HX3UK2uJAXPkBBQhUoQlFsOq5Lt-cIp7MANp7Pxmg7-sXBhxEfyIdQvugOze5bos6-yKoKzr28nMJqTXyLG0ZvKh4bJnDPVchDoxDB47mdvY3sdRTzxApUu_DXn1bSCYkXejuy0g-2Cm4Gf23JFT8mTS0ohn4S9ck22xdb-_nrjYWw.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 }
 ]
 }
