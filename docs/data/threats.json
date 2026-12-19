@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T20:55:30Z",
+"updated":"2026-12-19T21:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49606,6 +49606,34 @@
 ],
 "url":"https://t.me/kpszsu/106489",
 "text":"🏍 Вінниччина: реактивний БпЛА курсом на Тульчин"
+},
+{
+"t":"2026-12-19T20:55:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244486",
+"text":"Україна підписала контракт на виробництво 4 чеських літаків L-39NG Skyfox у антидроновому виконанні\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-19T20:55:44+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Nikopol",
+"lat":47.567,
+"lon":34.395,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106490",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА на Нікополь"
 }
 ]
 }
