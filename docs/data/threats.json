@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T10:10:20Z",
+"updated":"2026-12-19T10:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45166,6 +45166,44 @@
 ],
 "url":"https://t.me/operatyvnohlep/243831",
 "text":"Калантирівка/Гортоп – уважно по FPV"
+},
+{
+"t":"2026-12-19T10:13:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210304",
+"text":"Реактивний південніше Оріхова на Василівку\nРеактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-19T10:13:28+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210304",
+"text":"Реактивний південніше Оріхова на Василівку\nРеактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-19T10:14:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/179488",
+"text":"❗️фпв в різних районах - будьте уважні!"
 }
 ]
 }
