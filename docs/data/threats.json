@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:45:20Z",
+"updated":"2026-12-19T11:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45832,6 +45832,90 @@
 ],
 "url":"https://t.me/mod_russia/70099",
 "text":"Разгрузили на ходу\n\n💥 Расчёты ударных БПЛА группировки «Восток» сорвали подвоз материальных средств противника в Запорожской области.\n\n#ВойскаБПС\nМы на французс"
+},
+{
+"t":"2026-12-19T11:47:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210375",
+"text":"Пуски КАБ курсом на Таврійське"
+},
+{
+"t":"2026-12-19T11:48:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210377",
+"text":"БпЛА над Кушугумом"
+},
+{
+"t":"2026-12-19T11:45:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243900",
+"text":"Пара FPV Скворцова"
+},
+{
+"t":"2026-12-19T11:46:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106381",
+"text":"🏍 Реактивні БпЛА на Запоріжжя."
+},
+{
+"t":"2026-12-19T11:48:02+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106382",
+"text":"🏍 Біла Церква: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-19T11:48:34+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":null,
+"lat":47.8,
+"lon":40.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnesumy/49959",
+"text":"Уночі дрони атакували Ростовську область РФ. Мер Ростова-на-Дону Слюсар повідомив, що внаслідок падіння безпілотника «є наслідки на землі», не уточнивши, про що"
 }
 ]
 }
