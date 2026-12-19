@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T14:25:17Z",
+"updated":"2026-12-19T14:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -46922,6 +46922,46 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81153",
 "text":"Сили оборони уразили дронопорт у Приморсько-Ахтарську Краснодарського краю, звідки Росія запускає ударні безпілотники по українських містах. Про це повідомляє Г"
+},
+{
+"t":"2026-12-19T14:27:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210506",
+"text":"Вилізла молнія повз Наталівку на аеропорт"
+},
+{
+"t":"2026-12-19T14:29:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210508",
+"text":"Реактивні:\n1 на Марʼянівку\n1 на т.о. Василівку"
+},
+{
+"t":"2026-12-19T14:27:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244048",
+"text":"«Молнія» на летовище"
 }
 ]
 }
