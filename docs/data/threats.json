@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T07:15:23Z",
+"updated":"2026-12-19T07:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -43397,6 +43397,90 @@
 ],
 "url":"https://t.me/kpszsu/106320",
 "text":"🏍 Реактивний БпЛА  курсом на м.Кривий Ріг з півдня"
+},
+{
+"t":"2026-12-19T07:16:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210145",
+"text":"БпЛА Молнія Піски"
+},
+{
+"t":"2026-12-19T07:17:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/210147",
+"text":"Пуск КАБ з під Токмаку Вектор Оріхів"
+},
+{
+"t":"2026-12-19T07:18:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243746",
+"text":"Наслідки від падіння БпЛА в одному з районів Запоріжжя"
+},
+{
+"t":"2026-12-19T07:15:38+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/yuzhny_front_ZOV/29115",
+"text":"‼️🇺🇦💥 Южной группировкой нанесены удары по мосту с техникой ВСУ под Славянском\n\n🔥Точные удары дроны нанесли по мосту через реку Сухой Торец к западу от Славянск"
+},
+{
+"t":"2026-12-19T07:16:32+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106324",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-19T07:16:32+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106324",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
