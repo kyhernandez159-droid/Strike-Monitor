@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T15:25:18Z",
+"updated":"2026-12-19T15:30:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -47436,6 +47436,48 @@
 ],
 "url":"https://t.me/kpszsu/106417",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Ладижин."
+},
+{
+"t":"2026-12-19T15:28:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210616",
+"text":"Невстановлений (молнія/шах) Бабурка"
+},
+{
+"t":"2026-12-19T15:29:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210619",
+"text":"Молнія Бабурка"
+},
+{
+"t":"2026-12-19T15:29:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244116",
+"text":"«Молнія» Новослобідка"
 }
 ]
 }
