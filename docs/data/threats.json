@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T15:35:21Z",
+"updated":"2026-12-19T15:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -47548,6 +47548,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/244122",
 "text":"Пішла на Бомбєй\n\nАкустично скинула FPV над Хортицьким"
+},
+{
+"t":"2026-12-19T15:34:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210628",
+"text":"Реактивний Оленівка на Григорівське\n\nМолнія Розумівка \n\nШах Робітниче"
+},
+{
+"t":"2026-12-19T15:36:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244125",
+"text":"Ця також зникла \n\nУважно ще якийсь час по FPV"
 }
 ]
 }
