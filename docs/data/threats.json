@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T08:30:27Z",
+"updated":"2026-12-19T08:35:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -44199,6 +44199,90 @@
 ],
 "url":"https://t.me/kpszsu/106342",
 "text":"🏍 Черкащина: Реактивний БпЛА курсом на Жашків."
+},
+{
+"t":"2026-12-19T08:33:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/210211",
+"text":"Космос Фпв"
+},
+{
+"t":"2026-12-19T08:33:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243786",
+"text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-19T08:33:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106343",
+"text":"🏍 Реактивний БпЛА в напрямку н.п.Буялик з півночі на Одещині."
+},
+{
+"t":"2026-12-19T08:34:17+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106344",
+"text":"🏍 Реактивний БпЛА через південь Київщини (Тетіїв) у напрямку Вінниччини."
+},
+{
+"t":"2026-12-19T08:34:17+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106344",
+"text":"🏍 Реактивний БпЛА через південь Київщини (Тетіїв) у напрямку Вінниччини."
+},
+{
+"t":"2026-12-19T08:32:10+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78071",
+"text":"⚠️ Реактивний БпЛА курсом на Жашків, повідомили в Повітряних силах."
 }
 ]
 }
