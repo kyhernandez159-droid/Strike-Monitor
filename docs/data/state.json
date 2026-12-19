@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":210445,
-"operatyvnohlep":243991,
+"eyes_everywhere_ua":210447,
+"operatyvnohlep":243992,
 "info_zp":179520,
 "suspilnezaporizhzhya":66434,
 "yuzhny_front_ZOV":29124,
 "kpszsu":106391,
 "suspilnenews":81282,
-"astrapress":134379,
+"astrapress":134380,
 "zoda_gov_ua":70160,
 "synegubov":28803,
 "dnipropetrovskaODA":34165,
@@ -26,7 +26,7 @@
 "bazabazon":51838,
 "shot_shot":103342,
 "suspilne_kharkiv":108909,
-"kharkivlife":163602,
+"kharkivlife":163603,
 "ihor_terekhov":5233,
 "suspilnednipro":75822,
 "dnepr_operativ":120165,
@@ -45,7 +45,7 @@
 "kurskadm":114389,
 "ivan_fedorov_zp":49495,
 "prozaporizhzhia":5479,
-"AMK_Mapping":42204,
+"AMK_Mapping":42205,
 "GeneralStaffZSU":43234
 },
 "series":{
@@ -355,12 +355,13 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-19T10:06:36+00:00",
-"last_t":"2026-12-19T11:42:34Z",
+"last_t":"2026-12-19T13:15:49Z",
 "major":false,
 "why":[],
 "event_ids":[
 "kharkivlife/163590/kharkiv",
 "kharkivlife/163597/kharkiv",
+"kharkivlife/163603/kharkiv",
 "suspilne_kharkiv/108906/kharkiv",
 "synegubov/28802/kharkiv"
 ],
@@ -507,8 +508,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T13:15:22Z",
-"errors":[],
+"last_run":"2026-12-19T13:20:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-19T13:10:24Z",
 "archive_queue":[],
 "archived":{
