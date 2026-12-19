@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:50:20Z",
+"updated":"2026-12-19T11:55:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -45916,6 +45916,48 @@
 ],
 "url":"https://t.me/suspilnesumy/49959",
 "text":"Уночі дрони атакували Ростовську область РФ. Мер Ростова-на-Дону Слюсар повідомив, що внаслідок падіння безпілотника «є наслідки на землі», не уточнивши, про що"
+},
+{
+"t":"2026-12-19T11:50:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243908",
+"text":"Пара FPV Піски"
+},
+{
+"t":"2026-12-19T11:51:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243911",
+"text":"Уламки від FPV на Шевчіку"
+},
+{
+"t":"2026-12-19T11:54:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/243914",
+"text":"Лисогірка/Канівське – FPV «КВС»"
 }
 ]
 }

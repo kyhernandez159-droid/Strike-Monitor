@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T11:50:20Z",
+"updated":"2026-12-19T11:55:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -73789,7 +73789,7 @@
 {
 "id":"info_zp/179503/zaporizhzhia",
 "first_t":"2026-12-19T11:47:53+00:00",
-"last_t":"2026-12-19T11:48:33+00:00",
+"last_t":"2026-12-19T11:51:45+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -73828,6 +73828,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66427,
+"t":"2026-12-19T11:51:45+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66427",
+"text":"Одна людина загинула, ще одна — поранена внаслідок чергової російської атаки на Вознесенівський район Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nНа місці обстрілу зайнялися чотири легкові автомобілі, ще два пошкоджено вибуховою хвилею та уламками.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -73835,7 +73845,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
