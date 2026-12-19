@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T01:35:17Z",
+"updated":"2026-12-19T01:40:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -70656,7 +70656,7 @@
 {
 "id":"astrapress/134320/zaporizhzhia",
 "first_t":"2026-12-19T01:14:49+00:00",
-"last_t":"2026-12-19T01:14:49+00:00",
+"last_t":"2026-12-19T01:39:17+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -70677,10 +70677,22 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/wBKK6q35G_sYxzB01LZVpIXCW12LUr5sP1pO72z9KmQ9Vsi62Ym5H9-mokK3W31-VDDiIMvu_WwJrEDU_GiGkh-iBjnWUpVr62jeh_lF27IwLelb8UfMiSeO473nB5NksJPjn7foNk5jA5LviwdUMOx3K4OlfW0Uv0gr0go8jmUYmdpal0byTTVlvqkdexGWVxP7DFspjoUCcFySi22blCW6M12bEGPNYKDNUzUeiQDlqwPsb4dYusK_NFLuy78_-2pNafTEso6_Oa72g6eCbAfVq6TTI2NtKMd_dWx3KI6mtJNasuz-V1cV9Yq9f8zfwyW0Syy-S3uMwBAzxJuaxw.jpg"
+},
+{
+"ch":"info_zp",
+"id":179431,
+"t":"2026-12-19T01:39:17+00:00",
+"url":"https://t.me/info_zp/179431",
+"text":"🤬 Вибух",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
