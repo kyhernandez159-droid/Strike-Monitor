@@ -12,12 +12,14 @@ NUM_WORDS = {
     "одну": 1, "одна": 1, "один": 1, "одне": 1, "двічі": 2, "дві": 2, "два": 2, "три": 3, "чотири": 4, "п'ять": 5, "п’ять": 5,
     "пʼять": 5, "шість": 6, "сім": 7, "вісім": 8, "дев'ять": 9, "дев’ять": 9, "девʼять": 9, "десять": 10,
     "одинадцять": 11, "дванадцять": 12, "тринадцять": 13, "чотирнадцять": 14, "п’ятнадцять": 15, "п'ятнадцять": 15,
-    "шістнадцять": 16, "сімнадцять": 17, "вісімнадцять": 18, "дев’ятнадцять": 19, "дев'ятнадцять": 19, "двадцять": 20,
+    "шістнадцять": 16, "сімнадцять": 17, "вісімнадцять": 18, "дев’ятнадцять": 19, "дев'ятнадцять": 19, "двадцять": 20, "одного": 1, "двох": 2, "трьох": 3, "чотирьох": 4, "п’яти": 5, "п'яти": 5, "шести": 6, "семи": 7, "восьми": 8,
 }
 _N = r"(\d[\d\s]*)"
 FIELDS = {
     "clashes":   re.compile(_N + r"\s+бойов\w*\s+зіткнен"),
-    "airstrikes": re.compile(r"завда\w*\s+" + _N + r"\s+авіаційн"),
+    # "завдав двох ракетних та 65 авіаційних ударів": the missile count sits in front of the air strikes
+    "airstrikes": re.compile(r"завда\w*\s+(?:(?:\S+\s+)?ракетн\w*(?:\s+удар\w*)?\s+(?:та|і)\s+)?" + _N + r"\s+авіаційн"),
+    "missiles":  re.compile(r"завда\w*\s+(\S+\s+)?ракетн\w*\s+(?:удар|та|і)"),
     "kabs":      re.compile(r"скину\w*\s+" + _N + r"\s+керован"),
     "drones":    re.compile(_N + r"\s+дрон\w*-камікадзе"),
     "shelling":  re.compile(_N + r"\s+обстріл\w*\s+населен"),
@@ -53,7 +55,7 @@ def parse_genstaff(text):
     d = {"date": f"{m.group(3)}-{m.group(2)}-{m.group(1)}"}
     for k, rx in FIELDS.items():
         mm = rx.search(text)
-        d[k] = _num(mm.group(1)) if mm else None
+        d[k] = ((_word_num(mm.group(1).strip()) if mm.group(1) else 1) if k == "missiles" else _num(mm.group(1))) if mm else None
     dirs = {}
     for line in text.split("\n"):
         dm = DIR_RX.search(line)
@@ -67,6 +69,8 @@ def parse_genstaff(text):
             name = dm.group(1)
             dirs[DIR_EN.get(name, name)] = n
     d["directions"] = dirs
-    if all(d[k] is None for k in FIELDS):
+    if d.get("airstrikes") is not None and d.get("missiles") is None:
+        d["missiles"] = 0
+    if all(d[k] is None for k in FIELDS if k != "missiles"):
         return None
     return d

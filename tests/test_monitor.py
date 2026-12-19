@@ -403,3 +403,24 @@ class TestFollowups(unittest.TestCase):
         self.assertTrue(ev[0]["reports"][1]["followup"])
         m.add_to_events(ev, dict(base, ch="a", id=3, t="2026-12-15T15:40:00Z", url="u3", text="Вибух"), 5)
         self.assertEqual(len(ev), 2)
+
+
+class TestGenStaffMissiles(unittest.TestCase):
+    def test_airstrikes_after_missiles(self):
+        import genstaff
+        base = "Оперативна інформація станом на 08:00 10.12.2026\n"
+        for txt, air, mis in [("Учора противник завдав двох ракетних та 65 авіаційних ударів, скинув 191 керовану авіабомбу.", 65, 2),
+                              ("Учора противник завдав ракетного та 71 авіаційного удару, скинув 215 керованих авіабомб.", 71, 1),
+                              ("Учора противник завдав двох ракетних ударів та 61 авіаційного удару, скинув 199 керованих авіабомб.", 61, 2),
+                              ("Учора противник завдав 44 авіаційних ударів, зокрема скинув 141 керовану авіабомбу.", 44, 0)]:
+            g = genstaff.parse_genstaff(base + txt)
+            self.assertEqual((g["airstrikes"], g["missiles"]), (air, mis), txt)
+
+
+class TestTallyMissileWords(unittest.TestCase):
+    def test_words(self):
+        t = ("противник атакував трьома балістичними ракетами із Воронезької області, а також 155 ударними БпЛА. "
+             "Повітряний напад відбивали зенітні ракетні війська. збито/подавлено 126 ворожих БпЛА")
+        self.assertEqual(m.parse_tally(t)["missiles_launched"], 3)
+        t2 = "противник атакував 2 крилатими ракетами Х-101 та 5 ракетами, 90 ударними БпЛА. збито/подавлено 80"
+        self.assertEqual(m.parse_tally(t2)["missiles_launched"], 7)

@@ -134,7 +134,10 @@ def tags(text, table):
 # ---------------------------------------------------------------- air force tally
 NUM_WORDS = {"одній": 1, "одна": 1, "двох": 2, "двох": 2, "трьох": 3, "чотирьох": 4, "п'яти": 5, "п’яти": 5,
              "пʼяти": 5, "шести": 6, "семи": 7, "восьми": 8, "дев'яти": 9, "дев’яти": 9, "десяти": 10,
-             "одинадцяти": 11, "дванадцяти": 12}
+             "одинадцяти": 11, "дванадцяти": 12,
+             # instrumental case, as in "атакував трьома балістичними ракетами"
+             "однією": 1, "двома": 2, "трьома": 3, "чотирма": 4, "п'ятьма": 5, "п’ятьма": 5, "шістьма": 6, "сімома": 7,
+             "вісьмома": 8, "дев'ятьма": 9, "дев’ятьма": 9, "десятьма": 10}
 
 
 def _num(s):
@@ -152,7 +155,9 @@ def parse_tally(text):
     d = {}
     m = re.search(r"(\d+)\s+ударн\w*\s+БпЛА", head, re.I)
     d["drones_launched"] = int(m.group(1)) if m else None
-    missiles = [int(x) for x in re.findall(r"(\d+)\s+(?:[\w\-«»\"]+\s+){0,2}ракет", head, re.I)]
+    words = "|".join(sorted(NUM_WORDS, key=len, reverse=True))
+    missiles = [_num(x) for x in re.findall(r"(?<![\w\-])(\d+|" + words + r")\s+(?:[^\W\d][\w\-«»\"]*\s+){0,2}ракет", head, re.I)]
+    missiles = [x for x in missiles if x]
     d["missiles_launched"] = sum(missiles) if missiles else None
     d["missiles_mentioned"] = bool(re.search(r"ракет", head, re.I))
     m = re.search(r"збито/подавлено\s+(\d+)", text, re.I)
