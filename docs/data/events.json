@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:00:26Z",
+"updated":"2026-12-19T16:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -75198,7 +75198,7 @@
 {
 "id":"operatyvnohlep/244141/zaporizhzhia",
 "first_t":"2026-12-19T15:55:44+00:00",
-"last_t":"2026-12-19T16:00:34+00:00",
+"last_t":"2026-12-19T16:01:35+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -75237,6 +75237,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66439,
+"t":"2026-12-19T16:01:35+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66439",
+"text":"Внаслідок російської атаки, попередньо, поранень дістали троє людей, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -75244,7 +75254,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 },
 {
