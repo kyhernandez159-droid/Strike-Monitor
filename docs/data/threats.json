@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T06:00:27Z",
+"updated":"2026-12-19T06:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -42697,6 +42697,60 @@
 ],
 "url":"https://t.me/operatyvnohlep/243715",
 "text":"Долинське – уважно по БпЛА"
+},
+{
+"t":"2026-12-19T06:01:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106309",
+"text":"🏍 Реактивний БпЛА на схід Одещини, курс на захід."
+},
+{
+"t":"2026-12-19T06:02:15+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106310",
+"text":"🛵 БпЛА в напрямку Чернігова зі сходу."
+},
+{
+"t":"2026-12-19T06:03:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106311",
+"text":"🛵 БпЛА на сході від Запоріжжя, курс на південь."
+},
+{
+"t":"2026-12-19T06:01:41+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/77484",
+"text":"Основа Березівський район з Миколаєва реактивний залетів\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
