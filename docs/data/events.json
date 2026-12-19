@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:25:18Z",
+"updated":"2026-12-19T16:30:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -75411,7 +75411,7 @@
 {
 "id":"ProZaporizhzhia/5486/zaporizhzhia",
 "first_t":"2026-12-19T16:20:18+00:00",
-"last_t":"2026-12-19T16:20:18+00:00",
+"last_t":"2026-12-19T16:26:17+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -75432,10 +75432,22 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/q42FidvpSLzTfQ8evMwscju7HxVBM3Rj9crYhZwq5HOZYWbIxQoyxc5yNrzXtIjf00oAa5isJ6TIL4b8-MK6crQyUkCjmEfq3msMO4mVqXWi569ppGuLPUSv4uiOHEsJM4PgoLey-YwL0hIQW4y9KbpSoBAA6EkdmAHHpH0Go9jL5mVtJRuJlbjgnLAtdWbdsirj1rnVQY1aXDgK8AcaTJLkZooQN_IrRcENq-wWmJSnvfypZ23t6z8u64YnFYmEIAMvR_OZKU3xz6VoYzML4s9lBvPxFv1_0aTam0Q3LrntqJwnHimvaVtNhxYu6yx78oQcDb2UyO_91F8TxoXEyA.jpg"
+},
+{
+"ch":"operatyvnohlep",
+"id":244175,
+"t":"2026-12-19T16:26:17+00:00",
+"url":"https://t.me/operatyvnohlep/244175",
+"text":"Такий вигляд має пошкоджена російським ударом багатоповерхівка",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/iBV5EqchhAFjFEb6hUtY-cExjvkzg5_6LlP07BuWy86gQeblBJtwQ7Rsrz_WkZiBZlmob8L6a4umfPgEXfn4l2cnNOVnpguZ7mgrBgJ9UHKuBo3t9gJPebodnYqcCwaiKeKkJLhhvjxTwS2WOS8KQwkoG53wGBcYtPTRItk5Eks5hYfA3PN7yyrgCGOCyNxvGclub-Al8Z3Wn7utojVKUXwoWI-3-lDbCn1q7_CJH6q7KnREmU9YMUdL3QtmmOlGoM66UMnk2_zLERM6lbYTBbUtL_aS9b3xhAbxXl2cSpgNkQLJQ9t2I47dFLt3q8uZjUd3REA944sQ0u3mtAROFQ.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

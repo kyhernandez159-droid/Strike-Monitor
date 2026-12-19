@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:25:18Z",
+"updated":"2026-12-19T16:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -47838,6 +47838,88 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210707",
 "text":"Загроза КАБ"
+},
+{
+"t":"2026-12-19T16:30:19+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210721",
+"text":"Реактивні:\n1 на Самійлівку з Дніпропетровщини \n1 на Гуляйполе"
+},
+{
+"t":"2026-12-19T16:25:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179545",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-19T16:26:56+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106430",
+"text":"🛵 БпЛА курсом на Суми з півночі."
+},
+{
+"t":"2026-12-19T16:28:42+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106432",
+"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Нові Санжари."
+},
+{
+"t":"2026-12-19T16:30:09+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56838",
+"text":"Реактивний БпЛА курсом на Нові Санжари. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-19T16:30:52+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56839",
+"text":"Реактивний БпЛА курсом на Полтаву з півдня. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
