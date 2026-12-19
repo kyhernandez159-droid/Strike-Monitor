@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T22:02:08Z",
+"updated":"2026-12-19T22:05:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50198,6 +50198,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/244524",
 "text":"Вільнянськ – уважно по БпЛА"
+},
+{
+"t":"2026-12-19T22:02:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106504",
+"text":"🛵 БпЛА на Козин/Київ."
 }
 ]
 }
