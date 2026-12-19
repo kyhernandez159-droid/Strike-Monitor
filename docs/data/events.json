@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T04:55:18Z",
+"updated":"2026-12-19T05:00:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -64782,7 +64782,7 @@
 "text":"Одна людина загинула, ще троє травмовано через російські атаки по Сумщині, повідомили в Нацполіції:\n\n🔹У Білопільській громаді внаслідок удару БпЛА загинула 77-річна жінка.\n\n🔹У Березівській громаді внаслідок влучання БпЛА травмована 83-річна жінка.\n\n🔹У Новослобідській громаді внаслідок удару БпЛА поранення отримали 59-річний чоловік та 56-річна жінка.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/n69Jwuy3FeLCpsQt5CrUttwocM8kf9GgRAZEEK9LLpdpWtktOMGtVJ8EhM4KPTW-TlA6TxKccsDunb6ketUliUK7wQNuntzxYM-Ji4p_odtefSf9hNcbL0QR8AAu9mGwQzhq1-hDnruBIxO3J99uWzx7FzHuwIep38FxqKaU5JIROQM5Zbib-F29GtOMMxICZ0HiE65anMmA_c7A66kI8svQJGO5zTssgssObtWYd9_x6R4IvG8AkQb7sHfDcPd6wD3hrHUEMOrkf_RZL2A47y5FQMr47RbrB0MYkunJpPITLpur4VJ5BPsv25SpgDFK2EXnliKLP-cb7WwiZ_mtJQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/cuy36ufGMNcPy66YYuS5MkjKhLzMOg-lzXYfxbxymUgVG2pwp-prSBsXiAi8jmSU7a8za9cO4CJznY1oicxv7IWH3rIRR65sw8XBpcoHa1a9bosVUu08ydjM3_J1OQPVyqvuXLhmYjqwgJPn2TfjwVegIzMJ_lqc7sqo85A89ILZkaSOsDa3ybiBpeqMH1f6tGPY8IZ_evyV5vWAA76TWtFHoVunYv0xN88vtQHNHjSEGSc7LFLcsrb9w4yh797iJO73d_x4o0hlXUvV5A8GPynWNLmS-hmjL1QCRnQfzgGIfxAzUFJ39jXdAIVbOu6xkH0lT8ifezTMmpqWZA8Hug.jpg"
 }
 ],
 "district":null,
@@ -70867,6 +70867,39 @@
 }
 ],
 "district":"Voznesenivskyi",
+"confirm":{}
+},
+{
+"id":"astrapress/134327/region:Rostov",
+"first_t":"2026-12-19T04:59:46+00:00",
+"last_t":"2026-12-19T04:59:46+00:00",
+"place_key":"region:Rostov",
+"city":null,
+"region":"Rostov",
+"country":"RU",
+"lat":47.8,
+"lon":40.5,
+"targets":[
+"energy",
+"residential",
+"industry"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134327,
+"t":"2026-12-19T04:59:46+00:00",
+"url":"https://t.me/astrapress/134327",
+"text":"2 человека пострадали в Ростовской области от украинской ночной атаки, повреждены 2 частных жилых дома и электроподстанция, без света осталось около 150 домов, — местные власти\n\nМужчина и женщина пострадали в Донецке Ростовской области в результате украинской воздушной атаки, сообщил губернатор Ростовской области Юрий Слюсарь. Помощь оказана на месте, от госпитализации пострадавшие отказались, уто",
+"role":"russia",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
