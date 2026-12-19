@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T23:15:28Z",
+"updated":"2026-12-19T23:20:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50599,6 +50599,20 @@
 ],
 "url":"https://t.me/kharkivlife/163639",
 "text":"Реактивний БпЛА курсом на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-19T23:18:09+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211240",
+"text":"БпЛА з Дніпропетровщини на Долинське"
 }
 ]
 }
