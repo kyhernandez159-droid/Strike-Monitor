@@ -1,10 +1,10 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":210476,
-"operatyvnohlep":244023,
-"info_zp":179524,
-"suspilnezaporizhzhya":66434,
-"yuzhny_front_ZOV":29124,
+"eyes_everywhere_ua":210479,
+"operatyvnohlep":244024,
+"info_zp":179526,
+"suspilnezaporizhzhya":66435,
+"yuzhny_front_ZOV":29125,
 "kpszsu":106402,
 "suspilnenews":81283,
 "astrapress":134381,
@@ -14,7 +14,7 @@
 "odeskaODA":23272,
 "VA_Kyiv":23505,
 "chernigivskaODA":33433,
-"khersonskaODA":73842,
+"khersonskaODA":73843,
 "dsns_telegram":83532,
 "Ukrenergo":5751,
 "truexanewsua":150787,
@@ -26,7 +26,7 @@
 "bazabazon":51839,
 "shot_shot":103343,
 "suspilne_kharkiv":108909,
-"kharkivlife":163605,
+"kharkivlife":163606,
 "ihor_terekhov":5233,
 "suspilnednipro":75823,
 "dnepr_operativ":120165,
@@ -37,7 +37,7 @@
 "suspilnesumy":49959,
 "suspilnemykolaiv":81152,
 "suspilnepoltava":56831,
-"poltavskaODA":79416,
+"poltavskaODA":79417,
 "suspilnecherkasy":78086,
 "suspilnekherson":85810,
 "suspilnelviv":30833,
@@ -45,8 +45,8 @@
 "kurskadm":114389,
 "ivan_fedorov_zp":49495,
 "prozaporizhzhia":5479,
-"AMK_Mapping":42210,
-"GeneralStaffZSU":43234
+"AMK_Mapping":42211,
+"GeneralStaffZSU":43235
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -513,7 +513,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T14:00:31Z",
+"last_run":"2026-12-19T14:05:21Z",
 "errors":[],
 "firms_last":"2026-12-19T13:10:24Z",
 "archive_queue":[],
@@ -900,7 +900,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467630
+"suspilne.media":1467632
 },
 "frontline_last":"2026-12-19T09:45:20Z",
 "geoconfirmed_last":"2026-12-19T12:25:18Z",
