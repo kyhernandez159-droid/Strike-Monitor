@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T19:50:21Z",
+"updated":"2026-12-19T19:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -49222,6 +49222,32 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211059",
 "text":"Оченята, звичайних БпЛА над містом не фіксується 🫡"
+},
+{
+"t":"2026-12-19T19:50:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211061",
+"text":"БпЛА повертається на Сторчове"
+},
+{
+"t":"2026-12-19T19:51:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211062",
+"text":"Реактивний від Гуляйполя на Василівку"
 }
 ]
 }
