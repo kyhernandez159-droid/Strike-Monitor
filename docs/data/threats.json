@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T04:20:20Z",
+"updated":"2026-12-19T04:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -41997,6 +41997,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/243657",
 "text":"По 🏍 БпЛА\nНовогупалівка \nУділенське"
+},
+{
+"t":"2026-12-19T04:23:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/209992",
+"text":"Пуск КАБ з під Токмаку на Комишуваху"
+},
+{
+"t":"2026-12-19T04:21:06+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106274",
+"text":"🏍 Реактивні БпЛА на півночі Київщини та Рівненщини, курс на захід."
+},
+{
+"t":"2026-12-19T04:21:06+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106274",
+"text":"🏍 Реактивні БпЛА на півночі Київщини та Рівненщини, курс на захід."
+},
+{
+"t":"2026-12-19T04:22:03+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106275",
+"text":"🏍 Реактивний БпЛА на південь Миколаївщини, курс на північ."
+},
+{
+"t":"2026-12-19T04:24:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106276",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 }
 ]
 }
