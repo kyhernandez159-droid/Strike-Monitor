@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":210874,
-"operatyvnohlep":244278,
-"info_zp":179577,
-"suspilnezaporizhzhya":66451,
+"eyes_everywhere_ua":210898,
+"operatyvnohlep":244294,
+"info_zp":179580,
+"suspilnezaporizhzhya":66452,
 "yuzhny_front_ZOV":29127,
-"kpszsu":106449,
+"kpszsu":106452,
 "suspilnenews":81290,
 "astrapress":134394,
 "zoda_gov_ua":70171,
@@ -17,7 +17,7 @@
 "khersonskaODA":73848,
 "dsns_telegram":83543,
 "Ukrenergo":5752,
-"truexanewsua":150800,
+"truexanewsua":150802,
 "monitorwarr":44283,
 "mod_russia":70108,
 "opershtab23":17356,
@@ -29,7 +29,7 @@
 "kharkivlife":163622,
 "ihor_terekhov":5233,
 "suspilnednipro":75834,
-"dnepr_operativ":120179,
+"dnepr_operativ":120180,
 "vilkul":19158,
 "suspilneodesa":84890,
 "odesa_infoo":78232,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81156,
 "suspilnepoltava":56845,
 "poltavskaODA":79419,
-"suspilnecherkasy":78095,
+"suspilnecherkasy":78096,
 "suspilnekherson":85810,
 "suspilnelviv":30839,
 "belgorod01":106717,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-16T04:59:46+00:00",
-"last_t":"2026-12-19T17:17:13Z",
+"last_t":"2026-12-19T17:58:49Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -251,6 +251,7 @@
 "info_zp/179503/zaporizhzhia",
 "info_zp/179534/zaporizhzhia",
 "info_zp/179563/zaporizhzhia",
+"info_zp/179578/zaporizhzhia",
 "operatyvnohlep/240230/zaporizhzhia",
 "operatyvnohlep/240231/zaporizhzhia",
 "operatyvnohlep/240288/zaporizhzhia",
@@ -328,6 +329,7 @@
 "operatyvnohlep/244201/zaporizhzhia",
 "operatyvnohlep/244209/zaporizhzhia",
 "operatyvnohlep/244212/zaporizhzhia",
+"operatyvnohlep/244292/zaporizhzhia",
 "suspilnezaporizhzhya/66265/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66281/zaporizhzhia",
 "suspilnezaporizhzhya/66294/zaporizhzhia",
@@ -349,10 +351,11 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-19T16:30:19+00:00",
-"last_t":"2026-12-19T16:30:19Z",
+"last_t":"2026-12-19T17:56:17Z",
 "major":false,
 "why":[],
 "event_ids":[
+"dnepr_operativ/120180/dnipro",
 "dnipropetrovskaODA/34166/dnipro",
 "dnipropetrovskaODA/34166/nikopol"
 ],
@@ -525,18 +528,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T17:55:18Z",
-"errors":[
-"eyes_everywhere_ua: HTTP Error 502: Bad Gateway",
-"operatyvnohlep: HTTP Error 502: Bad Gateway",
-"info_zp: HTTP Error 502: Bad Gateway",
-"suspilnezaporizhzhya: HTTP Error 502: Bad Gateway",
-"yuzhny_front_ZOV: HTTP Error 502: Bad Gateway",
-"kpszsu: HTTP Error 502: Bad Gateway",
-"suspilnenews: HTTP Error 502: Bad Gateway",
-"astrapress: HTTP Error 502: Bad Gateway",
-"zoda_gov_ua: HTTP Error 502: Bad Gateway"
-],
+"last_run":"2026-12-19T18:00:30Z",
+"errors":[],
 "firms_last":"2026-12-19T17:20:21Z",
 "archive_queue":[],
 "archived":{

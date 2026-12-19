@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T17:55:18Z",
+"updated":"2026-12-19T18:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -48660,6 +48660,62 @@
 ],
 "url":"https://t.me/suspilnepoltava/56845",
 "text":"Полтава: реактивний БпЛА в напрямку міста. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-19T17:53:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179579",
+"text":"😱 Ще моменти падіння КАБ на місто\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
+},
+{
+"t":"2026-12-19T17:54:47+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106451",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Рівненщину"
+},
+{
+"t":"2026-12-19T17:54:47+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106451",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Рівненщину"
+},
+{
+"t":"2026-12-19T17:55:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106452",
+"text":"🏍 Реактивні БпЛА на Запоріжжя."
 }
 ]
 }
