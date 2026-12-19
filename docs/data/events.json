@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T05:30:25Z",
+"updated":"2026-12-19T05:35:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -71025,7 +71025,7 @@
 {
 "id":"dnipropetrovskaODA/34152/dnipro",
 "first_t":"2026-12-19T05:30:01+00:00",
-"last_t":"2026-12-19T05:30:01+00:00",
+"last_t":"2026-12-19T05:34:10+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -71033,8 +71033,8 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[
-"residential",
-"commercial"
+"commercial",
+"residential"
 ],
 "weapons":[
 "glide bomb"
@@ -71049,13 +71049,24 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Bj-EyB2_6O6G8UBXSEuiNXYEIAk0gRi8Q-74bwP5NZ62BeXp8vD6aRkcslYejuvj69D3ccTw_eI8nE2unrcnKie0QMVf7e6v6UOi2FARVe6-rDfjld7IMA5BYlBykOR8rsp-XWtDUOx0pKaVw-fKoZsxlkfLmev_FCL4n4_rtVpkMEFD0n8DstwjM14QiAVi32Po4cEhVgv3rSKTOspHRJCcr6wZWNaJyUO_TUTy4Wfa08CyidDGZC6Gi8S9s9jXCmgCf9HBHqL07-9sxQ72La4pdVCl6aToMxLlqgL-bLmBTKuOEKFIuvDqk07D5oZLo1lr_npkD8oaxh2MS7dhxw.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75787,
+"t":"2026-12-19T05:34:10+00:00",
+"url":"https://t.me/suspilnednipro/75787",
+"text":"До чотирьох зросла кількість поранених через атаку РФ на Дніпро ввечері 18 грудня. Серед них — 17-річний хлопець та 8-річна дівчинка. Троє травмованих лікуватимуться амбулаторно, повідомив начальник ОВА Ганжа.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dnipropetrovskaODA"
-]
+],
+"sources":2
 }
 },
 {
@@ -71093,6 +71104,35 @@
 "dnipropetrovskaODA"
 ]
 }
+},
+{
+"id":"suspilnenews/81268/kyiv",
+"first_t":"2026-12-19T05:30:24+00:00",
+"last_t":"2026-12-19T05:30:24+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81268,
+"t":"2026-12-19T05:30:24+00:00",
+"url":"https://t.me/suspilnenews/81268",
+"text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного.\n\nУ столиці триває повітряна тривога через дронову небезпеку.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
