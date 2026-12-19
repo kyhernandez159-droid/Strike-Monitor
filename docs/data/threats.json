@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:10:21Z",
+"updated":"2026-12-19T16:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -47756,6 +47756,60 @@
 ],
 "url":"https://t.me/suspilnepoltava/56836",
 "text":"Реактивний БпЛА курсом на Полтаву з півночі. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-19T16:13:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/210689",
+"text":"Реактивні:\n1 Дніпровське на Орлівське\n1 Листівка зі сходу"
+},
+{
+"t":"2026-12-19T16:12:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66440",
+"text":"Реактивний БпЛА над Запоріжжям, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-19T16:11:16+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106426",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Млинів/Демидівку."
+},
+{
+"t":"2026-12-19T16:11:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106427",
+"text":"🏍 Реактивний БпЛА над Запоріжжям."
 }
 ]
 }
