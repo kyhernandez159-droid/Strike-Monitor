@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T18:50:38Z",
+"updated":"2026-12-19T18:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -48922,6 +48922,76 @@
 ],
 "url":"https://t.me/kpszsu/106459",
 "text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
+},
+{
+"t":"2026-12-19T18:51:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106460",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-19T18:52:44+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106461",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Царичанку."
+},
+{
+"t":"2026-12-19T18:53:35+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106462",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Лосинівку."
+},
+{
+"t":"2026-12-19T18:54:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106463",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Шарівку."
+},
+{
+"t":"2026-12-19T18:55:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108916",
+"text":"Реактивний БпЛА курсом на Шарівку — Повітряні сили"
 }
 ]
 }
