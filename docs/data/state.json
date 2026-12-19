@@ -17,7 +17,7 @@
 "khersonskaODA":73848,
 "dsns_telegram":83543,
 "Ukrenergo":5752,
-"truexanewsua":150798,
+"truexanewsua":150800,
 "monitorwarr":44283,
 "mod_russia":70108,
 "opershtab23":17356,
@@ -28,8 +28,8 @@
 "suspilne_kharkiv":108913,
 "kharkivlife":163622,
 "ihor_terekhov":5233,
-"suspilnednipro":75832,
-"dnepr_operativ":120178,
+"suspilnednipro":75834,
+"dnepr_operativ":120179,
 "vilkul":19158,
 "suspilneodesa":84890,
 "odesa_infoo":78232,
@@ -525,8 +525,18 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T17:50:20Z",
-"errors":[],
+"last_run":"2026-12-19T17:55:18Z",
+"errors":[
+"eyes_everywhere_ua: HTTP Error 502: Bad Gateway",
+"operatyvnohlep: HTTP Error 502: Bad Gateway",
+"info_zp: HTTP Error 502: Bad Gateway",
+"suspilnezaporizhzhya: HTTP Error 502: Bad Gateway",
+"yuzhny_front_ZOV: HTTP Error 502: Bad Gateway",
+"kpszsu: HTTP Error 502: Bad Gateway",
+"suspilnenews: HTTP Error 502: Bad Gateway",
+"astrapress: HTTP Error 502: Bad Gateway",
+"zoda_gov_ua: HTTP Error 502: Bad Gateway"
+],
 "firms_last":"2026-12-19T17:20:21Z",
 "archive_queue":[],
 "archived":{
