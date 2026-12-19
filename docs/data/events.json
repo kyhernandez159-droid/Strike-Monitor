@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T07:05:16Z",
+"updated":"2026-12-19T07:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -71670,8 +71670,8 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
-"industry",
-"civilian"
+"civilian",
+"industry"
 ],
 "weapons":[],
 "reports":[
@@ -71684,10 +71684,22 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/L_g0Tgz9v4GYCNc6Ms7LT5WRCIytLSlCC8Ms5l3ScnlsYnWhsZoZgHUDCiScfssMFy00mVwuHlPMv2fQJpIYjQAtK0kehZoMYbLD1pKGSdmG_BEKl3TQK3WCBxjHVhyQ77F8iFK114krAw2wsUVkF_rVVQx038kz5z6X1kF0jyzhI4wVqYinWWXEKb7YHcFWIz81yVZX35pD_XD5kAKJTHDlZvJBtov0UVAZS2yTcp5DD1RXHdhbsLPpr9XOpQCoxMqdNg5yvVs0FgnArNjMYWZ_eBSkelevVnCY_qfeJtAYdYVDNGiiAAvot7idFFAL3DqjYd65R_ckVK4l_e0Kbw.jpg"
+},
+{
+"ch":"info_zp",
+"id":179457,
+"t":"2026-12-19T07:08:01+00:00",
+"url":"https://t.me/info_zp/179457",
+"text":"❤️‍🩹Наслідки удару показала 5 Редакція\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/PmAsbp4K8WMJ_QC7E1lLqlKXGfGp79avPK_SmSzHpEDz8WMpegNKLBCgMZFvmmj5nhv2EOkNX-GTeCW592m_b9pOTW7NeWyGYbnx3B2yonLynsopUSbuFmqXHIZdGxqlNZMYGzTjdqSupE0Qjy1gfz31HTSvBiNzUnfAGMf6qCnC7-1b10TtVl-YMoAsW8sh6R51lIymAkxBrZF6U9puVygqSew6uvUrMKPVBV7yaHZP4oPKyJkBBZuXS6HSTPL-69y0R1-miuZMsCK12AZm-Eqx6_flto3-ADiyZwGMM1LpzxuD17UIqq4tcgdfdjCY9Pz2yg3C_cOLrOp4kRxRAQ",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"info_zp/179456/region:Sumy",
