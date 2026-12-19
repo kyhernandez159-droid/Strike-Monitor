@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T16:35:18Z",
+"updated":"2026-12-19T16:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -75382,7 +75382,7 @@
 {
 "id":"suspilnenews/81288/region:Crimea",
 "first_t":"2026-12-19T16:13:09+00:00",
-"last_t":"2026-12-19T16:13:09+00:00",
+"last_t":"2026-12-19T16:38:44+00:00",
 "place_key":"region:Crimea",
 "city":null,
 "region":"Crimea",
@@ -75403,10 +75403,22 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilneodesa",
+"id":84888,
+"t":"2026-12-19T16:38:44+00:00",
+"url":"https://t.me/suspilneodesa/84888",
+"text":"Російські безпілотники, які атакували три торговельні судна в Чорному морі поблизу Румунії, запустили з території окупованого Криму. Унаслідок атак один моряк зник безвісти, ще один дістав поранення. Про це заявив президент Румунії Дан.\n\nВін назвав атаки проявом російської агресії проти торговельного судноплавства та зазначив, що загрози для Румунії посилилися з літа на тлі гібридної війни, яку РФ",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"ProZaporizhzhia/5486/zaporizhzhia",
@@ -75576,7 +75588,7 @@
 {
 "id":"operatyvnohlep/244194/zaporizhzhia",
 "first_t":"2026-12-19T16:32:31+00:00",
-"last_t":"2026-12-19T16:34:25+00:00",
+"last_t":"2026-12-19T16:39:05+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -75625,11 +75637,21 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":210734,
+"t":"2026-12-19T16:39:05+00:00",
+"url":"https://t.me/eyes_everywhere_ua/210734",
+"text":"Оченята, ви теж можете допомагати нам тримати ситуацію під контролем☝️\n\nСтали свідками важливої події, помітили щось підозріле, почули вибух або маєте цікаві фото чи відео?✍️\n\n📩Повідомляйте нам через @Eyes88UA_bot\n@Eyes88UA_bot\n@Eyes88UA_bot\n@Eyes88UA_bot\n\nКожне повідомлення переглядаємо, перевіряємо та за потреби оперативно інформуємо наших підписників.\n\nМи на зв’язку 24/7👨‍💻\n\nПам’ятайте: \n\n«ОЧІ ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":4
+"sources":5
 }
 }
 ]

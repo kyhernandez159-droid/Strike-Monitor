@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":210729,
-"operatyvnohlep":244194,
-"info_zp":179554,
+"eyes_everywhere_ua":210735,
+"operatyvnohlep":244197,
+"info_zp":179555,
 "suspilnezaporizhzhya":66446,
 "yuzhny_front_ZOV":29126,
 "kpszsu":106436,
@@ -31,14 +31,14 @@
 "suspilnednipro":75828,
 "dnepr_operativ":120174,
 "vilkul":19157,
-"suspilneodesa":84887,
+"suspilneodesa":84888,
 "odesa_infoo":78232,
 "vitaliy_klitschko":8463,
 "suspilnesumy":49961,
 "suspilnemykolaiv":81155,
 "suspilnepoltava":56839,
 "poltavskaODA":79419,
-"suspilnecherkasy":78088,
+"suspilnecherkasy":78093,
 "suspilnekherson":85810,
 "suspilnelviv":30838,
 "belgorod01":106712,
@@ -348,8 +348,8 @@
 "major":false,
 "why":[],
 "event_ids":[
-"dnipropetrovskaODA/34166/nikopol",
-"dnipropetrovskaODA/34166/dnipro"
+"dnipropetrovskaODA/34166/dnipro",
+"dnipropetrovskaODA/34166/nikopol"
 ],
 "alerted_at":"2026-12-19T16:35:18Z",
 "updates_sent":[]
@@ -520,8 +520,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-19T16:35:18Z",
-"errors":[],
+"last_run":"2026-12-19T16:40:20Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-19T16:20:21Z",
 "archive_queue":[],
 "archived":{
