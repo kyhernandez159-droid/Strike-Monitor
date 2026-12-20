@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T04:00:27Z",
+"updated":"2026-12-20T04:05:35Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77865,6 +77865,38 @@
 "confirm":{
 "sources":3
 }
+},
+{
+"id":"astrapress/134425/region:Crimea",
+"first_t":"2026-12-20T04:01:44+00:00",
+"last_t":"2026-12-20T04:01:44+00:00",
+"place_key":"region:Crimea",
+"city":null,
+"region":"Crimea",
+"country":"UA-occ",
+"lat":45.3,
+"lon":34.2,
+"targets":[
+"energy",
+"oil & gas",
+"transport",
+"civilian"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134425,
+"t":"2026-12-20T04:01:44+00:00",
+"url":"https://t.me/astrapress/134425",
+"text":"По Крымскому мосту остановлено движение поездов, а в Керчи под удар могла попасть и нефтебаза\n\nНа фоне сообщений о ночной атаке в районе Крымского моста Южная пригородная пассажирская компания приостановила ж/д движение по мосту в аннексированном Крыму, сообщает ТАСС. Поезда не ходят между Керчью и Таманью. Официально о причинах приостановки не сообщается.\n\nТг-канал \"Крымский ветер\" информирует, ч",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/fAHjdw6xIG4TuVsjjvvy0OKoAor5R6ZyasAUCezIhdVtvGT9wW2MCmD2HGNLD1D4-6stbpOtJ_zYXJl8FRrdmj7xeeXH16bDZs44dwINPfnW7Jr4vj9962EtdO01AAzSD9FDQHt4tJ79OPGvEYRQUtyGGy9uPSCpJ-iuvIDp2b3sqgMDALdT_UVIEZrepAmmiqKuR4KZtEA3t6CENEWgV6TOt4qqPvtdNOKfzZ3VJyc8ocXjdNBy0cAlAKeONVUpRvUruWYvwsl9z5IH0LjhCTa0gxPNGjF-CjGSoYfI313grqpeEEZ5ywu5cID92Dxry1musaOl75V04s81CGNNXg"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
