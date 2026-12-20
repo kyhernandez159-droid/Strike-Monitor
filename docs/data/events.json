@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T14:00:26Z",
+"updated":"2026-12-20T14:05:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -81306,15 +81306,19 @@
 {
 "id":"operatyvnohlep/245138/zaporizhzhia",
 "first_t":"2026-12-20T13:51:48+00:00",
-"last_t":"2026-12-20T13:52:20+00:00",
+"last_t":"2026-12-20T14:02:45Z",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
-"weapons":[],
+"targets":[
+"energy"
+],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -81335,12 +81339,45 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179707,
+"t":"2026-12-20T14:02:02+00:00",
+"url":"https://t.me/info_zp/179707",
+"text":"💔 Шевчик. сьогодні, наслідки ударів КАБ — ані слова про це від (без)відповідальних, — пишуть нам читачі.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/uqc_oTIXBX0bdikLQkBiFT8Ctxu_7TENaprI7Kv8AoCqqETnFmsJGN8mIDeHLLKDr-A2Kwtd4TjYaLx0SXH9ZdUPY8RPo1DbUT8XO82DSkbYxTOsWwS_VVkNzOZ5MgiUcXjXQZFJCi4yx6rwf_U05X7qcnCDoaDFK5dWZpaR13tZqVk3HpehC4T0rpxOVAgF0S3Ap52viv_J_w5ohX04H5j9y4auHpakAexRdy82XZCzdCMEd5IJm8ZwKIhr_pHV0jge3PaWFSLJWP87GYVPdlpaboI7zSFQW7qKa5uRkMGoMFtD34Hbo2cr_MpA9b7_V0wo4rwBgmOZaZziIylADA.jpg",
+"followup":true
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5521,
+"t":"2026-12-20T14:02:40+00:00",
+"url":"https://t.me/ProZaporizhzhia/5521",
+"text":"Наслідки атаки КАБами на Шевчіку \n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/i-3kb_L4FkdU-fWeI7_Wt_1gzuF2el-lHqwG2Z6AF0FJZVF5YEIZ5jGwu-mzCm-H14lK3yVYtPRQ2-er9dFrWynbq9C_6kdr_ausJNEKSMYzm3V0MXUoE8BXWhOGglthV3sS9F_CLVQv9RTisBGyDqtWjaCOKrq82sN7VRwvclZv4SRMSjA69h4_M_LGukY5_4JeEDD0fvX1pH0ok6kT8d-DMRtNg0-mx64tXZGnhH9rKTV3vMDSlI_sg25jgyTGT9Fk-3q7jO_MpSEfS-7vT1qv4f5GfIqgEbmt91EiQEuTA_5lmj573g2Fsj9hqcqi1P6rwrHBtTwvbKIjXnekKQ.jpg",
+"followup":true
+},
+{
+"ch":"suspilne.media",
+"id":1467873,
+"t":"2026-12-20T14:02:45Z",
+"url":"https://suspilne.media/zaporizhzhia/1467873-u-zaporizzi-rosijskij-kab-vluciv-poblizu-brigadi-energetikiv-poskodzena-spectehnika/",
+"text":"У Запоріжжі російський КАБ влучив поблизу бригади енергетиків: пошкоджена спецтехніка. 20 грудня, у Запоріжжі під російський авіаудар потрапила бригада енергетиків, яка відновлювала електропостачання після нічного обстрілу міста Внаслідок обстрілу пошкоджена спецтехніка та автівка бригади Поранених немає",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":4
+},
+"followups":2
 },
 {
 "id":"suspilnepoltava/56861/poltava",
