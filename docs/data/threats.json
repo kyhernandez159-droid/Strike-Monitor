@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T13:05:38Z",
+"updated":"2026-12-20T13:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -55965,6 +55965,74 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78435",
 "text":"Реактивний на місто хоче Одесу\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T13:09:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212086",
+"text":"Реактивний на Дніпрорудне від ТОТ Веселе"
+},
+{
+"t":"2026-12-20T13:07:22+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106653",
+"text":"🏍 Реактивний БпЛА на Ківерці Волинської області зі сходу"
+},
+{
+"t":"2026-12-20T13:08:44+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106654",
+"text":"🏍 Херсон: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-20T13:09:43+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106655",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-20T13:09:43+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106655",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
 }
 ]
 }
