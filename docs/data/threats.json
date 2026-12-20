@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T00:20:19Z",
+"updated":"2026-12-20T00:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -50891,6 +50891,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/244549",
 "text":"Ударник над Біленьким \n\nЙмовірно «Молнія»"
+},
+{
+"t":"2026-12-20T00:20:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106524",
+"text":"🛵  Київ:  БпЛА в напрямку міста з півдня"
+},
+{
+"t":"2026-12-20T00:21:28+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106525",
+"text":"🛵 Київщина: БпЛА курсом на Білу Церкву"
+},
+{
+"t":"2026-12-20T00:21:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163641",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-20T00:23:23+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163642",
+"text":"БПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
