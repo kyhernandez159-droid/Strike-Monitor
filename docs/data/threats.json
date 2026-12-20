@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T20:15:21Z",
+"updated":"2026-12-20T20:20:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57782,6 +57782,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/245390",
 "text":"Нововолодимирівка/Богданівка уважно по КАБ"
+},
+{
+"t":"2026-12-20T20:16:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/245391",
+"text":"Ці також впали \n\nЩе пара бортів на пускові КАБ"
 }
 ]
 }
