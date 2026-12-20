@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T14:55:27Z",
+"updated":"2026-12-20T15:00:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -56515,6 +56515,76 @@
 ],
 "url":"https://t.me/kpszsu/106664",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-20T14:57:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212172",
+"text":"На пуск КАБ під Токмак"
+},
+{
+"t":"2026-12-20T14:58:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212173",
+"text":"Невстановлений БпЛА на Дубовку"
+},
+{
+"t":"2026-12-20T14:58:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212174",
+"text":"Пуски КАБ"
+},
+{
+"t":"2026-12-20T14:58:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212175",
+"text":"Молнія, поки кружляє над островом"
+},
+{
+"t":"2026-12-20T14:58:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245165",
+"text":"«Молнія» над Островом носом на Малий"
 }
 ]
 }
