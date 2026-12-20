@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T23:55:18Z",
+"updated":"2026-12-20T00:00:46Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77276,7 +77276,7 @@
 {
 "id":"suspilnezaporizhzhya/66467/zaporizhzhia",
 "first_t":"2026-12-19T23:21:53+00:00",
-"last_t":"2026-12-19T23:22:35+00:00",
+"last_t":"2026-12-19T23:59:30+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -77307,11 +77307,21 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/eXcMWItz7ukQT0myFP92rBcIDrUWoZpKzZqMjXkUc2L06qKxqFKWHOTWsPVuOrT1z07Q0ShiJa4GOpJic23hAGHnxcx4bNavJXb0AmD03Cj9xazZq3PJ_-eh2rCCx_426KQ9wfpK6HOEMKVsTWk4CotG3N0RrgFc1VRojlJ9eZKQbg-2A4b3TMyyhaK2JzmwszDw8fZMkAIabQOMHyCVg0q5CSKDrTz44PZjJuEEk9MYWia4A757AqsW9Y9Wym1zT-bLc-3f2X4MO3YPlJj1MxqeSanGILqE8Xd-zVn5-0Snop9E7obT5M5eje63z5e3x4j_PDsd3B9K3XAsRbQmBQ.jpg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":211249,
+"t":"2026-12-19T23:59:30+00:00",
+"url":"https://t.me/eyes_everywhere_ua/211249",
+"text":"Вибух в одному з районів міста/околицях без фіксації/акустики",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
