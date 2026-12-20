@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":211485,
-"operatyvnohlep":244729,
+"eyes_everywhere_ua":211488,
+"operatyvnohlep":244731,
 "info_zp":179606,
 "suspilnezaporizhzhya":66470,
 "yuzhny_front_ZOV":29128,
-"kpszsu":106586,
+"kpszsu":106587,
 "suspilnenews":81306,
 "astrapress":134429,
 "zoda_gov_ua":70177,
@@ -19,7 +19,7 @@
 "Ukrenergo":5752,
 "truexanewsua":150815,
 "monitorwarr":44289,
-"mod_russia":70113,
+"mod_russia":70114,
 "opershtab23":17356,
 "gusev_36":8253,
 "exilenova_plus":36205,
@@ -51,12 +51,13 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-20T02:28:30+00:00",
-"last_t":"2026-12-20T05:00:19Z",
+"last_t":"2026-12-20T05:13:10Z",
 "major":false,
 "why":[],
 "event_ids":[
 "eyes_everywhere_ua/211468/zaporizhzhia",
 "eyes_everywhere_ua/211478/zaporizhzhia",
+"eyes_everywhere_ua/211487/zaporizhzhia",
 "info_zp/179605/zaporizhzhia",
 "operatyvnohlep/244700/zaporizhzhia",
 "operatyvnohlep/244711/zaporizhzhia",
@@ -243,8 +244,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T05:10:35Z",
-"errors":[],
+"last_run":"2026-12-20T05:15:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-20T04:50:20Z",
 "archive_queue":[],
 "archived":{
