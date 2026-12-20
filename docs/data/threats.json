@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T23:30:21Z",
+"updated":"2026-12-20T23:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58142,6 +58142,20 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78547",
 "text":"Третій реактивний попередньо Південне Коблево\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T23:34:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212519",
+"text":"Поки без нових пусків КАБ"
 }
 ]
 }
