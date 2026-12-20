@@ -1,12 +1,12 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":212081,
-"operatyvnohlep":245098,
+"operatyvnohlep":245099,
 "info_zp":179686,
 "suspilnezaporizhzhya":66498,
 "yuzhny_front_ZOV":29135,
-"kpszsu":106648,
-"suspilnenews":81326,
+"kpszsu":106649,
+"suspilnenews":81327,
 "astrapress":134463,
 "zoda_gov_ua":70193,
 "synegubov":28813,
@@ -31,8 +31,8 @@
 "suspilnednipro":75857,
 "dnepr_operativ":120215,
 "vilkul":19170,
-"suspilneodesa":84914,
-"odesa_infoo":78405,
+"suspilneodesa":84915,
+"odesa_infoo":78408,
 "vitaliy_klitschko":8466,
 "suspilnesumy":49970,
 "suspilnemykolaiv":81175,
@@ -298,7 +298,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T12:45:38Z",
+"last_run":"2026-12-20T12:50:37Z",
 "errors":[],
 "firms_last":"2026-12-20T12:10:21Z",
 "archive_queue":[],
@@ -723,7 +723,7 @@
 "suspilne.media":1467847
 },
 "frontline_last":"2026-12-20T09:50:21Z",
-"geoconfirmed_last":"2026-12-20T10:50:21Z",
+"geoconfirmed_last":"2026-12-20T12:50:37Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-19T20:00:00-05:00",
 "digest_last_sent":"2026-12-20T01:00:28Z",
