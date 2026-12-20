@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:55:17Z",
+"updated":"2026-12-20T03:00:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51858,6 +51858,48 @@
 ],
 "url":"https://t.me/kharkivlife/163650",
 "text":"БПЛА на ХТЗ\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-20T02:55:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244610",
+"text":"Акустика БпЛА над Осіпком, уважно"
+},
+{
+"t":"2026-12-20T02:59:20+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106562",
+"text":"🛵 Київ: БпЛА повз Борщагівку, курс західний."
+},
+{
+"t":"2026-12-20T02:57:36+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8253",
+"text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
 }
 ]
 }
