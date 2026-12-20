@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:10:20Z",
+"updated":"2026-12-20T03:15:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77642,7 +77642,7 @@
 {
 "id":"suspilne_kharkiv/108927/kharkiv",
 "first_t":"2026-12-20T02:47:14+00:00",
-"last_t":"2026-12-20T02:53:12+00:00",
+"last_t":"2026-12-20T03:14:06+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -77685,14 +77685,25 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"synegubov",
+"id":28804,
+"t":"2026-12-20T03:14:06+00:00",
+"url":"https://t.me/synegubov/28804",
+"text":"🔻 Пʼятеро людей, серед яких троє дітей, постраждали внаслідок ворожого удару БпЛА по Основʼянському району.\n\n11-річна дівчинка, 4-річний хлопчик та 4-річна дівчинка зазнали гострої реакції на стрес. \n\nМедики надають всю необхідну допомогу.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
-"ihor_terekhov"
+"ihor_terekhov",
+"synegubov"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
