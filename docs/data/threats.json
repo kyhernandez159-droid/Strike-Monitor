@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T15:25:18Z",
+"updated":"2026-12-20T15:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -56599,6 +56599,18 @@
 ],
 "url":"https://t.me/operatyvnohlep/245172",
 "text":"FPV Дубовка/Набережна"
+},
+{
+"t":"2026-12-20T15:28:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212204",
+"text":"Реактивний з півдня до Дніпрорудного"
 }
 ]
 }
