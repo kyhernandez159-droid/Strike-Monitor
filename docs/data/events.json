@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T14:50:20Z",
+"updated":"2026-12-20T14:55:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -81567,7 +81567,9 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"vitaliy_klitschko",
@@ -81588,6 +81590,17 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467887,
+"t":"2026-12-20T14:53:40Z",
+"url":"https://suspilne.media/kyiv/1467887-uden-rosijski-droni-atakuvali-kiiv-bezpilotnikami-aki-naslidki/",
+"text":"Удень російські дрони атакували Київ безпілотниками: які наслідки. Дві людини дістали поранення внаслідок російської дронової атаки на Київ. Зокрема, 15-річна дівчина. їй надали допомогу амбулаторно",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -81595,8 +81608,9 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"info_zp/179718/region:Crimea",
