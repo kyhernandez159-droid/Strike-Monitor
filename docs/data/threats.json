@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:25:17Z",
+"updated":"2026-12-20T02:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51522,6 +51522,48 @@
 ],
 "url":"https://t.me/exilenova_plus/36200",
 "text":"Керчь. Сегодня снова массированный налёт дронов и ракет на Крымский мост. Надеемся на хорошие новости утром."
+},
+{
+"t":"2026-12-20T02:27:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211290",
+"text":"Акустично БПЛА над Бабуркою"
+},
+{
+"t":"2026-12-20T02:28:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211291",
+"text":"Піски БПЛА курс Острів"
+},
+{
+"t":"2026-12-20T02:28:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244580",
+"text":"Невідомий БпЛА над Гребним каналом \n\nЙмовірно «Молнія»"
 }
 ]
 }
