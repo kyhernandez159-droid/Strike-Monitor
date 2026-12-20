@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T11:50:26Z",
+"updated":"2026-12-20T11:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -80510,7 +80510,7 @@
 {
 "id":"info_zp/179679/zaporizhzhia",
 "first_t":"2026-12-20T11:43:45+00:00",
-"last_t":"2026-12-20T11:48:02+00:00",
+"last_t":"2026-12-20T11:52:30+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -80561,6 +80561,16 @@
 "text":"Чоловік та жінка — дістали поранення через удар по Дніпровському району Запоріжжя. повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nЧастково зруйнований приватний житловий будинок, вибуховою хвилею та уламками пошкоджено сусідні оселі.",
 "role":"local",
 "media":null,
+"thumb":"https://cdn4.telesco.pe/file/jqpL_yk79keFvsgyOrSS0HCDUCQQk481dkAHNvzQLYgIpcvMFYsOfn8j1da45DtJpt5Y2afxcKEyW8jZZXzmL3WfMHQOoqPWZbWqtWZ2VYuOjxpSv0HaeEnJ-XaiqosfD1Lo-9OLIUOIUrGZ_PLlNS94VAA5qjewnYlZaHBfk0-C4gFJYgttr88qrjWHSlwLFzL2g43N987cgWDTBAP1N60DMTsZT8-mht3j1EaI3u_RhTyjm5X7grTTfbhAAn-UqD3oxCFzFWobrZ2gOXKNaegRYV0T-Ae_YB8bhIzNrHsqbRTpxV5lsTv3wXnPNHxaJV3Bkp21rslUVWD0CV4wtg.jpg"
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5516,
+"t":"2026-12-20T11:52:30+00:00",
+"url":"https://t.me/ProZaporizhzhia/5516",
+"text":"Двоє людей поранені внаслідок ворожої атаки на Дніпровський район Запоріжжя\n\nЧастково зруйновано приватний житловий будинок. Вибуховою хвилею та уламками пошкоджено сусідні будинки – ЗОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
 "thumb":null
 }
 ],
@@ -80569,7 +80579,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 },
 "followups":1
 },
