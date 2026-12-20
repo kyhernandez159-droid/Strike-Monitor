@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T17:30:23Z",
+"updated":"2026-12-20T17:35:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57278,6 +57278,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212394",
 "text":"Реактивні:\n2 на Гуляйполе\n1 Мокрянка"
+},
+{
+"t":"2026-12-20T17:33:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212404",
+"text":"Невстановлений БпЛА повз Юльївку на Магдадинівку"
+},
+{
+"t":"2026-12-20T17:33:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212405",
+"text":"2 реактивних на Оріхів зі сходу"
 }
 ]
 }
