@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T13:30:33Z",
+"updated":"2026-12-20T13:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -81122,7 +81122,7 @@
 {
 "id":"exilenova_plus/36221/region:Crimea",
 "first_t":"2026-12-20T13:18:25+00:00",
-"last_t":"2026-12-20T13:18:25+00:00",
+"last_t":"2026-12-20T13:32:17+00:00",
 "place_key":"region:Crimea",
 "city":null,
 "region":"Crimea",
@@ -81130,11 +81130,13 @@
 "lat":45.3,
 "lon":34.2,
 "targets":[
-"transport",
 "industry",
-"military"
+"military",
+"transport"
 ],
-"weapons":[],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"exilenova_plus",
@@ -81145,10 +81147,32 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/pZsaRsAr2CnjM590DOj6-6cmviH_WEvqm6_C-QMFlPCUy74cb4bLLokxdgKWn-V51mPfbTrFcSFBMcyFRs_nHtJJOKnElfMyduuxrm66wp-FQQKjtZtkzY_PirvxkkEjqbe49zwJptWtksr6hH8WSQ4pMg0MRU-A7suCFupOWBVxxKuIxhZiIpo_MConBc8EB-7cNvpfI3AJOIfUMIRHj_AhYnzmL6v-WE51IfXXrvplOtZuaxFtOhb-gDECPgDe3VmvU64lE_sxSBa0EzcPmTCZq9H6LdIzHfjHS98iiMaxyhi7MSFqTRIcarkdm9dtogOlCOrQyCsGci-J2F0Lnw.jpg"
+},
+{
+"ch":"astrapress",
+"id":134470,
+"t":"2026-12-20T13:31:21+00:00",
+"url":"https://t.me/astrapress/134470",
+"text":"Генштаб ВСУ подтвердил поражение железнодорожной части Крымского моста\n\nВ украинском военном ведомстве сообщили, что повреждения получила железнодорожная часть сооружения, в частности ее арка. Всего зафиксировано более 20 попаданий, в том числе несколько ракет FP-5 «Фламинго» попали непосредственно в место, где колонна арки стыкуется с мостом (так называемая зона амортизатора). Это одно из самых у",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/nDHTT-IwcgRxgS7xpxSaBMqSkHmcMMbjL1OzxcNaAnlySC7uNh-X_Axi1gF27rgithChNIQsTQutMWw_6QMem3Ju_gJSFTP_dgp7gQjoE40FE6gCq9AjEQGguZ9mb1vblmnDBdmwOrCW7fWTIZymOo9xeX-w9ThS0m_MoIuBEON-fGI0Uc3e2NpvGTsw933zFBxOxy1Kzavl5kqL8un8ExS27Tx2G3X1v3U_mQpGGisS4_1fd7nxA_E_cw1Y2KmSv-xj5Cg7WImtE5CJ0LIwK9DavSbjz7hhaZHnZpd2k5W-77fyISfjcZaMDIfHQuGypE_ShxBUtMeqzTbfPLGrjA.jpg"
+},
+{
+"ch":"suspilnelviv",
+"id":30847,
+"t":"2026-12-20T13:32:17+00:00",
+"url":"https://t.me/suspilnelviv/30847",
+"text":"У Міноборони підтвердили, що вночі Сили оборони завдали нових ударів по мосту через Керченську протоку. \n\nБули влучання в арку, опору та в стик конструкцій. Також уразили залізничне полотно, через що сполучення з окупованим Кримом повністю зупинене. Загалом зафіксували понад 20 влучань. \n\nКрім того, українські військові уразили російську ППО, зокрема комплекси «Панцир» та С-400, повідомили у Геншт",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/rFvjXTdDT7apyyX-nbZ9UBgyCdHS6CVu2YAPxphmTa9ckOmKQROKcegKKQRzr69EXIqqsOwUYZ2_55XAIaREAOLHOAiMZm62e7c23H3tudhTYsVErnsmA4bC2DDryF84sKmjVY_8yziRlDG5dF62bdWF9OOKMI-ZhdnYOxQIQWRPFt3zqh3ziH3dOccSvY7lBNe2KT28Uf1QwUpfheqN18_-hteZvhkr4yNYpHf3_y9ZAuNY8PNAtXvCR1bMb_-NWwM-I3YDwz_Hc9GluOFlTSXMbSRKKBIS1HEx03udYPVkBRtgU6hlH2tN9fVj-GBL4mayxSztHIjkI4h3oeN9IA"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":3
+}
 },
 {
 "id":"suspilnemykolaiv/81176/mykolaiv",
