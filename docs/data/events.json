@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T05:05:16Z",
+"updated":"2026-12-20T05:10:35Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -78042,7 +78042,7 @@
 {
 "id":"astrapress/134429/kharkiv",
 "first_t":"2026-12-20T04:55:09+00:00",
-"last_t":"2026-12-20T05:03:53+00:00",
+"last_t":"2026-12-20T05:05:24+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -78075,11 +78075,21 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81306,
+"t":"2026-12-20T05:05:24+00:00",
+"url":"https://t.me/suspilnenews/81306",
+"text":"12 людей постраждали внаслідок семи ударів РФ по Основʼянському району Харкова, повідомив міський голова Терехов. За його даними, пошкоджені понад 50 приватних житлових будинків та об’єкти цивільної інфраструктури.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
