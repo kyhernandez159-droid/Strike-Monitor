@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T09:35:16Z",
+"updated":"2026-12-20T09:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -79840,7 +79840,7 @@
 {
 "id":"eyes_everywhere_ua/211819/zaporizhzhia",
 "first_t":"2026-12-20T09:24:36+00:00",
-"last_t":"2026-12-20T09:34:30+00:00",
+"last_t":"2026-12-20T09:38:44+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -79881,11 +79881,24 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Qu7AOIuNlWUf1gKhlxL1K4OZUmNsNBmcYbuExMDxIG9D8ecqkbnI-QQKMWyE7POWEJS9_Zy0Z0woIrohbSywWu7jZwr8a0lhTRvRvpw1z-oexB_m1xtThrCOXeHDCJdFFmqv6l4VmfNLI5nV1qd4pCoN6488w93Lx0RAXhpqBAAHIoJLNE6flDDg7MhvMigHZxrZKw2DM7-RwFC7hAD7J-LI21mGLyUkt-Xe2e3rRAqG6POeAv4DVHpW1xkO8TDVPokp1qCOBH5MGIP5_oLT37a9K1u9IpAETiZUgvyt2uISiBunODuZGSQkhLG0wXQgVC6iNZspcu00-YQD8hkmmw"
+},
+{
+"ch":"dsns_telegram",
+"id":83577,
+"t":"2026-12-20T09:38:44+00:00",
+"url":"https://t.me/dsns_telegram/83577",
+"text":"❗Сьогодні зранку росіяни обстріляли Запоріжжя: внаслідок атаки під час руху у власній автівці загинули дві людини. Ще одна поранена - їй надається необхідна медична допомога.\n\nВиникла пожежа на другому поверсі навчального закладу, рятувальники ліквідували загорання. \n\nВибухова хвиля пошкодила дві легкові автівки.\n\nНа місцях подій працювали усі екстрені служби міста.\n\n🆘  Сайт • Fb • X • IG • YT • T",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Fp11cMoERQ1_GwEIc9D8IFo2cUMUHbpYL_a5_Wb9uJn6kfhOLxLHdGMyTNrKDKt0VHNrKevnz567mMBBkTUVR5UkOM5SpFbnA8zBCuoLR1J7OBT35TXCWpSHUePUZi-X0rcKAmuA17gv9wROiP1Yy8blNC8_NSuqAGNo1bkFR34SoRIHGnB1_eo4K25ppPKwBUtl9k_topV9DxPO8EikXccBEoFBrB7arMfeAxyXHdlfn9Zu-F5j9kHDKC7H8Aiks1kc75ZgdqHSoAM0e5SWGlVZZRXSeBCXKQGXOCQqPmsywubvMRzr38LfvymvIcyUMhfA85WXgGlHWTWF6OcfUw.jpg"
 }
 ],
 "district":"Voznesenivskyi",
 "confirm":{
-"sources":3
+"sources":4,
+"official":[
+"dsns_telegram"
+]
 }
 }
 ]
