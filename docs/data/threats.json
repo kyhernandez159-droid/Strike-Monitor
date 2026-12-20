@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T23:25:32Z",
+"updated":"2026-12-20T23:30:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58090,6 +58090,58 @@
 ],
 "url":"https://t.me/kpszsu/106695",
 "text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-20T23:27:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/245417",
+"text":"Пуск КАБ з-під Пришибу вектором на Річне/Малокатеринівку"
+},
+{
+"t":"2026-12-20T23:25:18+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106696",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин."
+},
+{
+"t":"2026-12-20T23:26:43+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78546",
+"text":"Другий реактивний з моря попередньо також Затока\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T23:26:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78547",
+"text":"Третій реактивний попередньо Південне Коблево\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
