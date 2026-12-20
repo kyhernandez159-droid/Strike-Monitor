@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:15:21Z",
+"updated":"2026-12-20T02:20:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51423,6 +51423,90 @@
 ],
 "url":"https://t.me/kpszsu/106548",
 "text":"🛵 Київщина: БпЛА курсом на Білу Церкву."
+},
+{
+"t":"2026-12-20T02:15:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211286",
+"text":"БПЛА з русла на Біленьке"
+},
+{
+"t":"2026-12-20T02:14:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244575",
+"text":"Степне уважно по «Молнії»"
+},
+{
+"t":"2026-12-20T02:14:41+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106549",
+"text":"🛵 БпЛА курсом на Чернігів."
+},
+{
+"t":"2026-12-20T02:15:52+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106550",
+"text":"🛵 БпЛА курсом на Черкаси."
+},
+{
+"t":"2026-12-20T02:16:27+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106551",
+"text":"🛵 Рівненщина: БпЛА курсом на Здолбунів."
+},
+{
+"t":"2026-12-20T02:18:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163646",
+"text":"1 на Салтівку\n2 на Кулиничі/Немишлю\n3 на Рогань/ХТЗ \n1 на РЖМ\n\nОнлайн мапа ворожих БпЛА у Харкові ➡️ radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСА"
 }
 ]
 }
