@@ -17,7 +17,7 @@
 "khersonskaODA":73914,
 "dsns_telegram":83600,
 "Ukrenergo":5753,
-"truexanewsua":150842,
+"truexanewsua":150843,
 "monitorwarr":44291,
 "mod_russia":70139,
 "opershtab23":17359,
@@ -321,8 +321,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T20:25:17Z",
-"errors":[],
+"last_run":"2026-12-20T20:30:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-20T19:32:48Z",
 "archive_queue":[],
 "archived":{
