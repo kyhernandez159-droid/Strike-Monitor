@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:15:20Z",
+"updated":"2026-12-20T03:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51970,6 +51970,62 @@
 ],
 "url":"https://t.me/kpszsu/106565",
 "text":"🏍 Реактивний БпЛА курсом на Полтаву зі сходу."
+},
+{
+"t":"2026-12-20T03:16:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211351",
+"text":"Пуск КАБ з під Пришибу вектор Кушугум"
+},
+{
+"t":"2026-12-20T03:17:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211353",
+"text":"БПЛА Марʼївка"
+},
+{
+"t":"2026-12-20T03:18:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211355",
+"text":"КАБ пройшли Плавні на Річне"
+},
+{
+"t":"2026-12-20T03:15:17+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106566",
+"text":"🛵 Київщина: БпЛА курсом на Білу Церкву."
 }
 ]
 }
