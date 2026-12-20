@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T06:10:20Z",
+"updated":"2026-12-20T06:15:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -53169,6 +53169,18 @@
 ],
 "url":"https://t.me/suspilnepoltava/56849",
 "text":"БпЛА курсом на Решетилівку. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-20T06:13:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211544",
+"text":"Реактивний із заходу до Томаківки"
 }
 ]
 }
