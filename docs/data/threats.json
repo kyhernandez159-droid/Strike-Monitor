@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T01:30:34Z",
+"updated":"2026-12-20T01:35:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51171,6 +51171,76 @@
 ],
 "url":"https://t.me/kpszsu/106535",
 "text":"🛵 Полтавщина: БпЛА курсом на Хорол, Оржицю, Ромодан, Лубни, Кременчук."
+},
+{
+"t":"2026-12-20T01:29:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244561",
+"text":"Канівське/Лисогірка - уважно по FPV"
+},
+{
+"t":"2026-12-20T01:29:59+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106536",
+"text":"🛵 Кіровоградщина: БпЛА курсом на Лісове/Олександрівку."
+},
+{
+"t":"2026-12-20T01:30:56+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106537",
+"text":"🛵 Чернігівщина: БпЛА курсом на Линовицю."
+},
+{
+"t":"2026-12-20T01:31:55+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106538",
+"text":"🛵 Сумщина: БпЛА курсом на Путивль, Буринь, Дубов'язівку, Ромни."
+},
+{
+"t":"2026-12-20T01:32:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106539",
+"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Апостолове, Широке."
 }
 ]
 }
