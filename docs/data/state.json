@@ -322,11 +322,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T22:50:26Z",
+"last_run":"2026-12-20T22:52:26Z",
 "errors":[
-"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
+"suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-20T21:40:21Z",
+"firms_last":"2026-12-20T22:52:26Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
