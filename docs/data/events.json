@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T10:20:39Z",
+"updated":"2026-12-20T10:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -78611,7 +78611,8 @@
 "lat":49.444,
 "lon":32.06,
 "targets":[
-"military"
+"military",
+"residential"
 ],
 "weapons":[
 "drone"
@@ -78626,10 +78627,24 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467815,
+"t":"2026-12-20T10:20:07Z",
+"url":"https://suspilne.media/cherkasy/1467815-zakrili-ponad-300-vikon-u-cerkasah-likvidovuut-naslidki-ataki-19-grudna/",
+"text":"Закрили понад 300 вікон: у Черкасах ліквідовують наслідки атаки 19 грудня. У Черкасах закрили 317 вікон, пошкоджених у будинках унаслідок атаки 19 грудня. Також комунальники вивезли майже 60 тонн уламків і будівельного сміття",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilneodesa/84895/odesa",

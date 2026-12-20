@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T10:20:39Z",
+"updated":"2026-12-20T10:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54970,6 +54970,66 @@
 ],
 "url":"https://t.me/operatyvnohlep/244948",
 "text":"Ще 🏍 БпЛА в бік Мар'ївки"
+},
+{
+"t":"2026-12-20T10:22:43+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106626",
+"text":"🛵 БпЛА повз Дергачі, курсом на Харків."
+},
+{
+"t":"2026-12-20T10:23:13+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108940",
+"text":"БпЛА повз Дергачі, курсом на Харків, повідомили в Повітряних силах"
+},
+{
+"t":"2026-12-20T10:24:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Nikopol",
+"lat":47.567,
+"lon":34.395,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/suspilnemykolaiv/81174",
+"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів. Про це повідомив президент Зеленський.\n\nВін дод"
+},
+{
+"t":"2026-12-20T10:24:52+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/suspilnemykolaiv/81174",
+"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів. Про це повідомив президент Зеленський.\n\nВін дод"
 }
 ]
 }
