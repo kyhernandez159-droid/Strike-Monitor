@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T17:15:21Z",
+"updated":"2026-12-20T17:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57212,6 +57212,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212362",
 "text":"ФПВ по набережній"
+},
+{
+"t":"2026-12-20T17:15:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245306",
+"text":"FPV Острів"
+},
+{
+"t":"2026-12-20T17:16:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245308",
+"text":"FPV пішов на Набережну"
+},
+{
+"t":"2026-12-20T17:20:00+00:00",
+"region":"Saratov",
+"country":"RU",
+"city":"Engels",
+"lat":51.485,
+"lon":46.126,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44291",
+"text":"ℹ️ З приводу попередження про ракетний обстріл.\n\nВорог за поточну добу стягнув близько 5 бортів Ту-95мс з аеродрому Українка на аеродром Енгельс, Дягілево, Олен"
 }
 ]
 }
