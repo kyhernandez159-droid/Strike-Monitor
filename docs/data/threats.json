@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T05:00:38Z",
+"updated":"2026-12-20T05:05:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52566,6 +52566,72 @@
 ],
 "url":"https://t.me/kharkivlife/163656",
 "text":"БПЛА на Єдності\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-20T05:02:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211479",
+"text":"Реактивний з півночі на Солоне"
+},
+{
+"t":"2026-12-20T05:03:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211480",
+"text":"Реактивний з Донецька курсом на Пологи"
+},
+{
+"t":"2026-12-20T05:03:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244725",
+"text":"Новий 🏍 БпЛА курсом на Солоне"
+},
+{
+"t":"2026-12-20T05:05:00+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106583",
+"text":"🛵 Сумщина: Групи ударних БпЛА повз Путивль, Буринь, курсом на Чернігівщину"
+},
+{
+"t":"2026-12-20T05:05:00+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106583",
+"text":"🛵 Сумщина: Групи ударних БпЛА повз Путивль, Буринь, курсом на Чернігівщину"
 }
 ]
 }
