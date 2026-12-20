@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T10:25:18Z",
+"updated":"2026-12-20T10:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -55030,6 +55030,90 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81174",
 "text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів. Про це повідомив президент Зеленський.\n\nВін дод"
+},
+{
+"t":"2026-12-20T10:26:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211900",
+"text":"Пуски КАБ курсом на Запоріжжя"
+},
+{
+"t":"2026-12-20T10:26:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244960",
+"text":"Пуски КАБ вектором на Малокатеринівку"
+},
+{
+"t":"2026-12-20T10:24:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179658",
+"text":"❗️загроза КАБ"
+},
+{
+"t":"2026-12-20T10:27:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66490",
+"text":"Запоріжжя: реактивний БпЛА над містом – Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-20T10:25:54+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106627",
+"text":"🏍 Київщина: реактивний БпЛА на Березань з півночі"
+},
+{
+"t":"2026-12-20T10:26:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106628",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
