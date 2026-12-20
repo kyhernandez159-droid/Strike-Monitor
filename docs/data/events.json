@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T11:15:21Z",
+"updated":"2026-12-20T11:20:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -80291,6 +80291,35 @@
 "confirm":{
 "sources":3
 }
+},
+{
+"id":"suspilnesumy/49970/sumy",
+"first_t":"2026-12-20T11:16:35+00:00",
+"last_t":"2026-12-20T11:16:35+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":49970,
+"t":"2026-12-20T11:16:35+00:00",
+"url":"https://t.me/suspilnesumy/49970",
+"text":"Хто обстрілював Сумщину КАБами?\n\n«Телебачення Торонто» деанонімізувало російського льотчика, якого в Росії знають як Тимура Польового. Він автор Telegram-каналу Aviahub. Його справжнє ім'я — Руслан Попов. Чоловік одружений, має дворічну доньку. Цьогоріч йому виповнилося 30 років.\n\nУ розслідуванні льотчика пов'язують з ударами керованими авіабомбами по Сумах та Білопіллю у 2024 році. Внаслідок одно",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/o3nLz1k-_2vJZiPEI7yDVKYYy0LG4aXH8NqK9Pu9OAf9EAZ-JO6xhR3TtXOYsnSLu1_XSNUZ1GqmuU64tBVJGzUqz59M6ou1X9M74fwppXmpE1QNYBOGNatdJKeX2-8oKLuD5MjDJe5Lf3fRnS5w9lKHPmbtH3hNBnoVBnvm67L2eU53rk6roCVlzH7upLjGKbER94VYu_WNq8g19TCY2htyfUB8yMcPi9AlDjIT7b6jjwu04bc7B61_5ZcrLBSnr9M6P7EvOuhUhFKEUBoVh8fsC-I-w8sEANvhQBiK8uVfH8S6-eo39eVgKOZoI7-QkLxt8_uuqCL-c4YleldFFA.jpg"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
