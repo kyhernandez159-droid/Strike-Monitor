@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:25:17Z",
+"updated":"2026-12-20T03:30:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52068,6 +52068,62 @@
 ],
 "url":"https://t.me/kpszsu/106568",
 "text":"🛵 Рівненщина: БпЛА курсом на Млинів."
+},
+{
+"t":"2026-12-20T03:27:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211376",
+"text":"КАБ над Руслом проходять МК на Розумівку"
+},
+{
+"t":"2026-12-20T03:29:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211382",
+"text":"Пуск КАБ вектором на Оріхів з під Чернігівки"
+},
+{
+"t":"2026-12-20T03:29:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211382",
+"text":"Пуск КАБ вектором на Оріхів з під Чернігівки"
+},
+{
+"t":"2026-12-20T03:26:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"drone"
+],
+"url":"https://t.me/AMK_Mapping/42218",
+"text":"Once again, Zaporizhzhia City came under a large-scale combined Russian attack.\n\nA large number of KAB glide-bombs, Geran-4 jet-drones, and FPV drones were used"
 }
 ]
 }

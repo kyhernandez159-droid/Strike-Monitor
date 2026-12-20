@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:25:17Z",
+"updated":"2026-12-20T03:30:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77709,7 +77709,7 @@
 {
 "id":"suspilnenews/81303/kharkiv",
 "first_t":"2026-12-20T03:17:48+00:00",
-"last_t":"2026-12-20T03:19:21+00:00",
+"last_t":"2026-12-20T03:30:33+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -77740,11 +77740,24 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ihor_terekhov",
+"id":5235,
+"t":"2026-12-20T03:30:33+00:00",
+"url":"https://t.me/ihor_terekhov/5235",
+"text":"Попередньо, усі влучання зафіксовані в Основ’янському районі Харкова. Наразі відомо про сімох постраждалих, серед яких троє дітей.\n\nНа місцях влучань працюють профільні служби.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"ihor_terekhov"
+]
 }
 },
 {
