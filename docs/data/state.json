@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212444,
-"operatyvnohlep":245362,
+"eyes_everywhere_ua":212449,
+"operatyvnohlep":245364,
 "info_zp":179748,
 "suspilnezaporizhzhya":66512,
 "yuzhny_front_ZOV":29144,
@@ -41,12 +41,12 @@
 "suspilnecherkasy":78135,
 "suspilnekherson":85832,
 "suspilnelviv":30850,
-"belgorod01":106735,
+"belgorod01":106740,
 "kurskadm":114409,
 "ivan_fedorov_zp":49498,
 "prozaporizhzhia":5530,
 "AMK_Mapping":42237,
-"GeneralStaffZSU":43241
+"GeneralStaffZSU":43242
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -317,7 +317,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T18:10:19Z",
+"last_run":"2026-12-20T18:15:40Z",
 "errors":[],
 "firms_last":"2026-12-20T17:30:23Z",
 "archive_queue":[],
@@ -739,7 +739,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467928
+"suspilne.media":1467933
 },
 "frontline_last":"2026-12-20T15:55:29Z",
 "geoconfirmed_last":"2026-12-20T17:00:29Z",
