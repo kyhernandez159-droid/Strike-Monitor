@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T23:35:18Z",
+"updated":"2026-12-20T23:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58156,6 +58156,32 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212519",
 "text":"Поки без нових пусків КАБ"
+},
+{
+"t":"2026-12-20T23:35:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212521",
+"text":"Новий реактивний від Покровське курсом на Трудове"
+},
+{
+"t":"2026-12-20T23:34:39+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106698",
+"text":"🏍 Миколаївщина: реактивний БпЛА з Чорного моря (Очаків)"
 }
 ]
 }
