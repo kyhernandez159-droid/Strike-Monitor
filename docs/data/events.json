@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T04:35:16Z",
+"updated":"2026-12-20T04:40:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77775,6 +77775,17 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"ihor_terekhov",
+"id":5237,
+"t":"2026-12-20T04:34:52+00:00",
+"url":"https://t.me/ihor_terekhov/5237",
+"text":"Кількість постраждалих унаслідок ворожої атаки на Харків зросла до 12, серед них – п’ятеро дітей. Наймолодшим лише по чотири роки (у всіх постраждалих дітей – гостра реакція на стрес).\n\nУсім надано необхідну медичну допомогу.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -77784,7 +77795,7 @@
 "ihor_terekhov"
 ]
 },
-"followups":2
+"followups":3
 },
 {
 "id":"suspilnenews/81304/rivne",
