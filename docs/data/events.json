@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T06:55:17Z",
+"updated":"2026-12-20T07:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -78000,7 +78000,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244700"
 }
 ],
 "district":null,
@@ -78027,7 +78028,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244711"
 },
 {
 "ch":"info_zp",
@@ -78037,7 +78039,8 @@
 "text":"❗ Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/179606"
 }
 ],
 "district":null,
@@ -78066,7 +78069,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211468"
 },
 {
 "ch":"operatyvnohlep",
@@ -78076,7 +78080,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244719"
 }
 ],
 "district":null,
@@ -78158,7 +78163,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211478"
 }
 ],
 "district":null,
@@ -78774,14 +78780,16 @@
 {
 "id":"eyes_everywhere_ua/211622/zaporizhzhia",
 "first_t":"2026-12-20T06:53:49+00:00",
-"last_t":"2026-12-20T06:54:08+00:00",
+"last_t":"2026-12-20T06:58:30+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -78803,11 +78811,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120201,
+"t":"2026-12-20T06:58:30+00:00",
+"url":"https://t.me/dnepr_operativ/120201",
+"text":"🥺 Запоріжжя потерпає від російських обстрілів: за попередню добу загинули 4 людини, ще 65 поранені, серед них — 2 дітей, – ДСНС\n\n▪️В обласному центрі надзвичайники ліквідували загоряння 11 легкових автомобілів, домашніх речей у кімнаті на третьому поверсі житлового будинку та господарчої споруди.\n\n▪️У передмісті горів триповерховий житловий будинок.\n\nСапери ДСНС вилучили та знищили 2 вибухонебезпе",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/A1AzZiqye0YPepRu4ip6tlX11ah6oZPvKzhFa3qesSonnvDmuB385sifXHGaDEsL1LFjJyltT_1JIWK92ja3dtZiPnKgzqQo20ftqbENTOtNUrUceJHw6sgWDTUt8wQ4fDo4sLikjPLAkYchojOqWT49kr4Mx5U1FmaMFae5HS5eSv2kma_tSwixvghfnR9EDoSEHVly_J8a6ehYQIj8nRGd2-k8ZFKSSc8hTcd3xZHYjcubWCMB-wF-hM0tf0i-C0ihcrRcN9YTfOoOzRVbLiAir0QIk2JiJ-m11ayniY587QEmUKt_ZS9H0TaZHjBL48TGmwC8BvTSJidyUezOfQ"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
