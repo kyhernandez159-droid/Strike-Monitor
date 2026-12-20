@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T15:35:28Z",
+"updated":"2026-12-20T15:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -81733,6 +81733,36 @@
 "url":"https://suspilne.media/kherson/1467889-u-novovoroncovci-na-hersonsini-cerez-ataku-bezpilotnika-rf-poranenij-colovik/",
 "text":"У Нововоронцовці на Херсонщині через атаку безпілотника РФ поранений чоловік. У Нововоронцовці на Херсонщині 20 грудня внаслідок атаки безпілотника РФ поранений 68-річний чоловік. Він отримав вибухову травму та контузію",
 "role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/108965/kharkiv",
+"first_t":"2026-12-20T15:39:16+00:00",
+"last_t":"2026-12-20T15:39:16+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"residential",
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108965,
+"t":"2026-12-20T15:39:16+00:00",
+"url":"https://t.me/suspilne_kharkiv/108965",
+"text":"Цивільне підприємство у Балаклії потрапило під російський удар 20 грудня, повідомив начальник МВА Віталій Карабанов. \n\nЗа його словами, люди поранень не дістали, але вибуховою хвилею було пошкоджено скління вікон у трьох двоповерхових багатоквартирних будинках та лінію електропередач",
+"role":"regional",
 "media":null,
 "thumb":null
 }

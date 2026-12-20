@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T15:35:28Z",
+"updated":"2026-12-20T15:40:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -56611,6 +56611,46 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212204",
 "text":"Реактивний з півдня до Дніпрорудного"
+},
+{
+"t":"2026-12-20T15:35:20+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212206",
+"text":"Реактивні:\n1 біля т.о. Полог у бік Токмака\n1 долітає до Дніпрорудного\n1 від т.о. Херсонщини у бік Дніпрорудного"
+},
+{
+"t":"2026-12-20T15:37:09+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106666",
+"text":"🏍 Реактивний БпЛА курсом на Златопіль на Харківщині зі сходу."
+},
+{
+"t":"2026-12-20T15:37:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108964",
+"text":"Реактивний БпЛА курсом на Златопіль зі сходу — Повітряні сили"
 }
 ]
 }
