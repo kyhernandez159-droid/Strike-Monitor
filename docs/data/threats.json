@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:30:23Z",
+"updated":"2026-12-20T02:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51564,6 +51564,90 @@
 ],
 "url":"https://t.me/operatyvnohlep/244580",
 "text":"Невідомий БпЛА над Гребним каналом \n\nЙмовірно «Молнія»"
+},
+{
+"t":"2026-12-20T02:29:43+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106552",
+"text":"🛵 Рівненщина: БпЛА курсом на Квасилів, Млинів, Дубно."
+},
+{
+"t":"2026-12-20T02:30:39+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106553",
+"text":"🛵 Житомирщина: БпЛА курсом на Баранівку, Червоне, Романів."
+},
+{
+"t":"2026-12-20T02:31:43+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106554",
+"text":"🛵 Черкащина: БпЛА курсом на Ірдинь, Золотоношу, Смілу, Корсунь-Шевченківський."
+},
+{
+"t":"2026-12-20T02:34:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163649",
+"text":"БПЛА на Салтівський район\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-20T02:30:53+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78102",
+"text":"❗️Підвищену небезпеку для Черкас та району оголосив керівник ОВА Табурець, через загрозу застосування ударних БпЛА.\n\nУ Повітряних силах повідомляли про БпЛА кур"
+},
+{
+"t":"2026-12-20T02:33:51+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78103",
+"text":"⚠️БпЛА курсом на Ірдинь, Золотоношу, Смілу, Корсунь-Шевченківський, повідомили в Повітряних силах."
 }
 ]
 }
