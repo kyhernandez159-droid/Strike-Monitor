@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:40:21Z",
+"updated":"2026-12-20T08:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -79705,7 +79705,7 @@
 {
 "id":"eyes_everywhere_ua/211748/zaporizhzhia",
 "first_t":"2026-12-20T08:37:50+00:00",
-"last_t":"2026-12-20T08:37:50+00:00",
+"last_t":"2026-12-20T08:43:02+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -79713,7 +79713,10 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone",
+"glide bomb"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -79724,10 +79727,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnekherson",
+"id":85815,
+"t":"2026-12-20T08:43:02+00:00",
+"url":"https://t.me/suspilnekherson/85815",
+"text":"На Запоріжжі внаслідок російських обстрілів загинуло четверо людей, ще 65 отримали поранення – поліція документує воєнні злочини ЗС РФ\n\nУ Запоріжжі внаслідок авіаційних та дронових ударів загинули двоє чоловіків, віком 41 і 63 роки, та 60-річна жінка. \nЩе 65 людей отримали поранення різного ступеня тяжкості, серед них двоє дітей.\n\nУ Комишувасі внаслідок удару КАБ по приватному домоволодінню загину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/cjFzbHx9yrOjukgP1HF8lmbNwjg496ip2UIu0BAoeZQDXshU2ts0cJfByefE6c5xMxbbruL1fo5SKSWWQqi3CKgmahJ4iFm09Fsq3XyfVnzVXfMXo7Bdcn0TduwRX42U7jSX7GsVgED9kdiUpoaJc2q2Lr4w_Ip7fVPFL0VVC6PH_k07NH5JNZBUzpq1DbMiyoLMs5A590-jUcZab7YUe8z20Iwng86vnRUCFMOTb5JmnUfz4nL1obSur-LE2U1_7lRSjxrKuw-hz_w2BByBoemixbfKxzibY5pW0xefkhMK5qflF-HR3QLEm9W-E1YNaPzxmavXunqlmiSchbndZg.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
