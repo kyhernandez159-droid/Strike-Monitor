@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:55:17Z",
+"updated":"2026-12-20T04:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52278,6 +52278,48 @@
 ],
 "url":"https://t.me/kpszsu/106571",
 "text":"🛵 Київ: БпЛА повз Святошин, курс північний."
+},
+{
+"t":"2026-12-20T03:55:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244679",
+"text":"Ще 🏍 БпЛА на Долинське"
+},
+{
+"t":"2026-12-20T03:59:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244685",
+"text":"🏍 БпЛА від НХ на Піски"
+},
+{
+"t":"2026-12-20T03:58:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106573",
+"text":"🏍 Реактивні БпЛА над Запоріжжям."
 }
 ]
 }
