@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T20:35:31Z",
+"updated":"2026-12-20T20:40:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -82876,7 +82876,7 @@
 {
 "id":"suspilnezaporizhzhya/66515/zaporizhzhia",
 "first_t":"2026-12-20T19:39:38+00:00",
-"last_t":"2026-12-20T19:39:38+00:00",
+"last_t":"2026-12-20T20:36:19Z",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -82884,8 +82884,8 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
-"residential",
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -82898,10 +82898,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467955,
+"t":"2026-12-20T20:36:19Z",
+"url":"https://suspilne.media/zaporizhzhia/1467955-istoriu-nemozlivo-zrujnuvati-bombami-posol-bolgarii-vidreaguvav-na-poskodzenna-kolisnogo-konsulstva-v-zaporizzi/",
+"text":"«Історію неможливо зруйнувати бомбами»: посол Болгарії відреагував на пошкодження колишнього консульства в Запоріжжі. Посол Болгарії в Україні Златін Крастев відреагував на російський обстріл Запоріжжя, внаслідок якого пошкоджено будівлю колишнього почесного консульства",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Zavodskyi",
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne_kharkiv/108972/kharkiv",

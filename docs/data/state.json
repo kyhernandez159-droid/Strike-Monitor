@@ -29,7 +29,7 @@
 "kharkivlife":163686,
 "ihor_terekhov":5237,
 "suspilnednipro":75870,
-"dnepr_operativ":120228,
+"dnepr_operativ":120229,
 "vilkul":19178,
 "suspilneodesa":84922,
 "odesa_infoo":78525,
@@ -321,11 +321,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T20:35:31Z",
-"errors":[
-"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
-],
-"firms_last":"2026-12-20T19:32:48Z",
+"last_run":"2026-12-20T20:40:17Z",
+"errors":[],
+"firms_last":"2026-12-20T20:40:17Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -745,7 +743,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467953
+"suspilne.media":1467955
 },
 "frontline_last":"2026-12-20T15:55:29Z",
 "geoconfirmed_last":"2026-12-20T19:10:21Z",
