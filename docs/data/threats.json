@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T12:10:21Z",
+"updated":"2026-12-20T12:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -55628,6 +55628,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/245071",
 "text":"«Молнія» Ліве"
+},
+{
+"t":"2026-12-20T12:10:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245072",
+"text":"1 реактив Камʼяне\n1 реактив західний перетин \n«Молнія» на Скворцова"
 }
 ]
 }
