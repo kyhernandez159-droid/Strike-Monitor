@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T17:10:36Z",
+"updated":"2026-12-20T17:15:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -82212,7 +82212,7 @@
 {
 "id":"eyes_everywhere_ua/212350/zaporizhzhia",
 "first_t":"2026-12-20T17:09:11+00:00",
-"last_t":"2026-12-20T17:09:33+00:00",
+"last_t":"2026-12-20T17:10:18+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -82261,6 +82261,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66511,
+"t":"2026-12-20T17:10:18+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66511",
+"text":"67-річний чоловік та 50-річна жінка дістали поранення внаслідок російського обстрілу Вознесенівського району, повідомив т.в.о. очільника ОВА Михайло Семікін. Їм надають допомогу.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -82268,7 +82278,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T17:10:36Z",
+"updated":"2026-12-20T17:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57184,6 +57184,34 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78135",
 "text":"Крилата ракета «Філін» в напрямку Звенигородки, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-20T17:11:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212357",
+"text":"ФПВ крива бухта"
+},
+{
+"t":"2026-12-20T17:13:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212362",
+"text":"ФПВ по набережній"
 }
 ]
 }
