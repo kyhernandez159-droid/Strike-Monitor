@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T06:05:17Z",
+"updated":"2026-12-20T06:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -53131,6 +53131,44 @@
 ],
 "url":"https://t.me/shot_shot/103357",
 "text":"Крымский мост вновь атаковали ВСУ — по словам главы Крыма Сергея Аксёнова, выпущено более 200 дронов и ракет.\n\nДвижение транспорта по мосту временно приостановл"
+},
+{
+"t":"2026-12-20T06:07:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211539",
+"text":"2х реактивних з Донецька курсом на Пологи"
+},
+{
+"t":"2026-12-20T06:07:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211540",
+"text":"Реактивний від Гуляйполе курсом на Токмак"
+},
+{
+"t":"2026-12-20T06:09:56+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56849",
+"text":"БпЛА курсом на Решетилівку. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
