@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:30:36Z",
+"updated":"2026-12-20T03:35:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52124,6 +52124,62 @@
 ],
 "url":"https://t.me/AMK_Mapping/42218",
 "text":"Once again, Zaporizhzhia City came under a large-scale combined Russian attack.\n\nA large number of KAB glide-bombs, Geran-4 jet-drones, and FPV drones were used"
+},
+{
+"t":"2026-12-20T03:33:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211387",
+"text":"Пуск КАБ  з під Токмаку на Комишуваху"
+},
+{
+"t":"2026-12-20T03:31:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244649",
+"text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-20T03:32:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244650",
+"text":"Новий 🏍 БпЛА з Дніпропетровщини в бік Хортицького"
+},
+{
+"t":"2026-12-20T03:33:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106569",
+"text":"🏍 Реактивні БпЛА над Запоріжжям."
 }
 ]
 }
