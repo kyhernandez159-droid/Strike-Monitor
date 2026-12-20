@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:00:28Z",
+"updated":"2026-12-20T08:05:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -79284,7 +79284,7 @@
 {
 "id":"vitaliy_klitschko/8464/kyiv",
 "first_t":"2026-12-20T07:50:01+00:00",
-"last_t":"2026-12-20T08:00:01+00:00",
+"last_t":"2026-12-20T08:03:51+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -79315,6 +79315,16 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81317,
+"t":"2026-12-20T08:03:51+00:00",
+"url":"https://t.me/suspilnenews/81317",
+"text":"У Голосіївському районі Києва уламки дрона впали на проїжджу частину. Пошкоджений автомобіль. Попередньо, постраждала одна людина. Їй надали допомогу на місці, повідомив міський голова Кличко.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -79322,7 +79332,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":2
+"sources":3
 }
 }
 ]

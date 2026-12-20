@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:00:28Z",
+"updated":"2026-12-20T08:05:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54217,6 +54217,48 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78333",
 "text":"На цю хвилину два в морі реактивних кружать Затока\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T08:03:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211710",
+"text":"Молнія на Піски"
+},
+{
+"t":"2026-12-20T08:01:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244852",
+"text":"Новий 🏍 БпЛА на Бекарівку/Купріянівку"
+},
+{
+"t":"2026-12-20T08:01:27+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/exilenova_plus/36209",
+"text":"Русня готує черговий комбінований терор по енергетиці, ЖД, бізнесу та мостах, який НЕ ПОВ’ЯЗАНИЙ з ударами по Кримському мосту, що б там не говорили про чергові"
 }
 ]
 }
