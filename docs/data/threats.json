@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T09:00:26Z",
+"updated":"2026-12-20T09:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54715,6 +54715,80 @@
 ],
 "url":"https://t.me/astrapress/134449",
 "text":"Появилось видео, как утверждается, удара ракетой FP-5 «Фламинго» производства украинской компании FirePoint по Крымскому мосту\n\nКадры опубликовал украинский кан"
+},
+{
+"t":"2026-12-20T09:03:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244886",
+"text":"По КАБ наразі відбій. Слідкуємо"
+},
+{
+"t":"2026-12-20T09:03:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244887",
+"text":"Новий 🏍 БпЛА на Новоолександрівку"
+},
+{
+"t":"2026-12-20T09:01:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179643",
+"text":"❗ Південна частина міста, уважно через КАБ"
+},
+{
+"t":"2026-12-20T09:05:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Nikopol",
+"lat":47.567,
+"lon":34.395,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/suspilnednipro/75854",
+"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів. Про це повідомив президент Зеленський.\n\nВін дод"
+},
+{
+"t":"2026-12-20T09:05:04+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/suspilnednipro/75854",
+"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів. Про це повідомив президент Зеленський.\n\nВін дод"
 }
 ]
 }
