@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T11:00:27Z",
+"updated":"2026-12-20T11:05:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -55328,6 +55328,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/244995",
 "text":"По 🏍 БпЛА Космос та Піски"
+},
+{
+"t":"2026-12-20T11:00:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106635",
+"text":"🏍 Реактивний БпЛА курсом на Дніпро."
 }
 ]
 }
