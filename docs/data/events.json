@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T19:35:17Z",
+"updated":"2026-12-20T19:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -82865,6 +82865,36 @@
 "t":"2026-12-20T19:32:42+00:00",
 "url":"https://t.me/eyes_everywhere_ua/212465",
 "text":"Внаслідок ворожого удару поранено людину.\n\nВорог атакував Заводський район міста. Постраждала 71-річна жінка, їй надають необхідну допомогу.\n\nТакож внаслідок російської атаки пошкоджено будинок та оселі поруч.",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":"Zavodskyi",
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66515/zaporizhzhia",
+"first_t":"2026-12-20T19:39:38+00:00",
+"last_t":"2026-12-20T19:39:38+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential",
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66515,
+"t":"2026-12-20T19:39:38+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66515",
+"text":"71-річна жінка поранена внаслідок російського удару по Заводському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін. Пошкоджено будинок та оселі поруч.",
 "role":"local",
 "media":null,
 "thumb":null
