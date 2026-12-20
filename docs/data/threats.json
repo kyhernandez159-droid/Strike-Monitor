@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T01:10:19Z",
+"updated":"2026-12-20T01:15:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51045,6 +51045,34 @@
 ],
 "url":"https://t.me/kpszsu/106528",
 "text":"🛵 Ударні БпЛА з Сумщини курсом на Полтавщину"
+},
+{
+"t":"2026-12-20T01:12:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211263",
+"text":"Шевченківське/сусіди уважно по Молнії"
+},
+{
+"t":"2026-12-20T01:09:57+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106529",
+"text":"🏍 Реактивний БпЛА курсом на Кривий Ріг."
 }
 ]
 }
