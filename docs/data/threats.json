@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:05:18Z",
+"updated":"2026-12-20T03:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51914,6 +51914,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211334",
 "text":"БПЛА від Крипотного на Камʼяне"
+},
+{
+"t":"2026-12-20T03:05:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244626",
+"text":"Невідомий БпЛА на Гасанівку/Наталівку від Новотаврійського"
+},
+{
+"t":"2026-12-20T03:06:34+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106563",
+"text":"🛵 БпЛА курсом на Рівне."
+},
+{
+"t":"2026-12-20T03:08:59+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106564",
+"text":"🛵 БпЛА повз Українку, курсом на Київ."
 }
 ]
 }
