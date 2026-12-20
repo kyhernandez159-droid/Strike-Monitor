@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:40:27Z",
+"updated":"2026-12-20T02:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51690,6 +51690,48 @@
 ],
 "url":"https://t.me/gusev_36/8252",
 "text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nОтбой опасности атаки БПЛА в регионе!"
+},
+{
+"t":"2026-12-20T02:45:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211307",
+"text":"БПЛА від Нового Запоріжжя на Високогірне"
+},
+{
+"t":"2026-12-20T02:43:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244592",
+"text":"БпЛА на Нове Запоріжжя з півдня"
+},
+{
+"t":"2026-12-20T02:44:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106556",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
 }
 ]
 }
