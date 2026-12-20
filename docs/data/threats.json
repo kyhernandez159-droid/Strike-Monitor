@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T06:45:19Z",
+"updated":"2026-12-20T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -53533,6 +53533,56 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/211598",
 "text":"Реактивний з півночі до Августинівки"
+},
+{
+"t":"2026-12-20T06:46:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211608",
+"text":"Реактивний з русла до Мар'ївки"
+},
+{
+"t":"2026-12-20T06:48:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211613",
+"text":"Ще один реактивний з півночі до Вільноандріївки"
+},
+{
+"t":"2026-12-20T06:49:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211616",
+"text":"Виліз реактивний Новосергіївка"
+},
+{
+"t":"2026-12-20T06:47:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244805",
+"text":"Новий 🏍 БпЛА в бік Мар'ївки летить"
 }
 ]
 }
