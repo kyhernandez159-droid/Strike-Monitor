@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T14:10:21Z",
+"updated":"2026-12-20T14:20:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -81431,6 +81431,7 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
+"civilian",
 "commercial",
 "residential"
 ],
@@ -81477,6 +81478,17 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/rL1PlxP7nYkyiDz34jTR8tc2VtLKjBEzJNMGCelf37KXeo8uprkoDiKGStOOklRQrm67-msjsnVzY-bpCvwse8nA9dqiceplfluCHjrZV7G7vIgh80KNpB2KaMLpaeGdn1-VD12nFw4l1qUYgkNa7rIX_SuhwHz6QEkVlrj31oiv71pVk1qTZxVPAaaN_PQUKptiT2Pcm9job0liiOvf5VCIvD5_TzpHbMG6-CO5yPmgBuQzTy2T3F-MkRPUaKooCUusk4GmpND4CfggdtETkypAH2hPe36NZqSv7YivUH7qs9Yp4OZTLb7rx3ppP68SwtYa8xMkJwAZ7oWtKDHivQ.jpg"
+},
+{
+"ch":"info_zp",
+"id":179712,
+"t":"2026-12-20T14:15:33+00:00",
+"url":"https://t.me/info_zp/179712",
+"text":"❤️‍🩹 Прямий удар по школі в центрі міста та наслідки ударів по Дніпровському району \n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/tfwh-TtP20Nc_PbD-JFAhcNCf0KNDjeTGP8ptG-t4XAQkO8nNNSLXEM6mXN30q-Pvunp8Wq5qAMNo1yD8CuxKPrGLT693Uc0YfTvP_ntH3pFtWnUBKbmJ0qhysyr_wbXrU9LFOb_3MKs2C1LNjtybfyUHOpal5webFbVctqjHohYti15WNmVGNnZ5fZCPkT0a-zYvYltqeNWhK5zR83iysPXBvutTq6tJNAVoJpztpL7ljqyho12-oAKBI93JWQYSYHYnGr4h1XOZEHWlUVjTEPdgKhmMJbJV6Po4sk89PldUPxNngEU9YmLsXPE3-n-HWeB1g-L0u4H8VZ0-oN3Rw",
+"followup":true
 }
 ],
 "district":"Dniprovskyi",
@@ -81484,8 +81496,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":4
-}
+"sources":5
+},
+"followups":1
 },
 {
 "id":"suspilne_kharkiv/108960/kharkiv",
