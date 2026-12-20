@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T07:20:18Z",
+"updated":"2026-12-20T07:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -53877,6 +53877,72 @@
 ],
 "url":"https://t.me/kpszsu/106617",
 "text":"🏍 Житомирщина: реактивний БпЛА на Черняхів"
+},
+{
+"t":"2026-12-20T07:20:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211666",
+"text":"Реактивний із заходу повз Ручаївку до Верхньої Хортиці"
+},
+{
+"t":"2026-12-20T07:20:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106618",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Овідіополь."
+},
+{
+"t":"2026-12-20T07:22:46+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106619",
+"text":"🛵 Київщина: БпЛА в напрямку Білої Церкви з півдня."
+},
+{
+"t":"2026-12-20T07:21:17+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84899",
+"text":"❗️Реактивний БпЛА курсом на Овідіополь, попередили Повітряні сили"
+},
+{
+"t":"2026-12-20T07:22:31+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78240",
+"text":"Затока куратно один реактивный\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
