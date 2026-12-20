@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T23:50:19Z",
+"updated":"2026-12-20T23:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58206,6 +58206,20 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78574",
 "text":"На цю хвилину два реактивних в морі\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T23:54:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106699",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя."
 }
 ]
 }
