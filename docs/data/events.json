@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T12:55:17Z",
+"updated":"2026-12-20T13:00:48Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -80946,7 +80946,7 @@
 {
 "id":"operatyvnohlep/245100/zaporizhzhia",
 "first_t":"2026-12-20T12:51:54+00:00",
-"last_t":"2026-12-20T12:53:13+00:00",
+"last_t":"2026-12-20T12:57:39+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -80998,6 +80998,26 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":212083,
+"t":"2026-12-20T12:57:02+00:00",
+"url":"https://t.me/eyes_everywhere_ua/212083",
+"text":"Двоє людей загинули, ще троє поранені внаслідок ворожої атаки на лівобережну частину Дніпровського району Запоріжжя.\n\nЗагинули 63-річний чоловік та 52-річна жінка. Поранені жінки віком 52, 68 та 75 років.\n\nВнаслідок удару зайнялися два торговельні павільйони. Рятувальники ліквідували пожежу. Пошкоджено автівку та вікна багатоповерхівки.\n\nЩирі співчуття рідним та близьким загиблих.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66500,
+"t":"2026-12-20T12:57:39+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66500",
+"text":"Двоє людей, 63-річний чоловік та 52-річна жінка, загинули внаслідок атаки РФ на лівобережну частину Дніпровського району Запоріжжя. Ще троє жінок віком 52, 68 та 75 років поранені, повідомив т.в.о. керівника ОВА Михайло Семікін.\n\nВнаслідок удару загорілися два торговельні павільйони. Рятувальники ліквідували пожежу. Також пошкоджено автомобіль та вікна багатоповерхівки.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/NyNdnkyvr_u5I4zgZDOCK01rCSi9LdovLJd5vikLDSlWqqKdd8lqzoYcxB7MBMRcNtEgk7h84J6HzwGI1ER4UjTWOs7Wk6rXfyXtxQW29gzR6ojGnghmBvtdWv8mFER40BY9-khIzzxGWnSoLU29migMW18GkYPyWNKuGFHmadEqLPbdhnHNo9HDewzfNmUjMUHA-I6zCt3OTqR8lNrBZe-4TGsLG8UBIZocJyEJTFjm_2A2ROWchd5Ig2zRWxk-rt97bXagah7q7TYoaDPdeTWDDOUJLKHETrYXUZqaziQ8OXK4425AdA8e13barie6WLGNZCuDYVtQ7Oa0xI6QKw.jpg"
 }
 ],
 "district":"Dniprovskyi",
@@ -81005,7 +81025,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":6
 }
 },
 {
