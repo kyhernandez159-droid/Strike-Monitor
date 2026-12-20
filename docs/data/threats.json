@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T10:50:21Z",
+"updated":"2026-12-20T10:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -712,34 +712,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/237242",
 "text":"Пуски КАБ вектором на Комишуваху/Зарічне"
-},
-{
-"t":"2026-12-13T10:54:02+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/yuzhny_front_ZOV/29037",
-"text":"‼️Каналы противника распространяют видео испытания новой 🇷🇺 \"Герань-5К Seeker\" на Антоновском мосту в Херсоне.\n\nИтог - отверстие диаметром 2,5 метра. Масса б/ч ",
-"avn":null
-},
-{
-"t":"2026-12-13T10:54:02+00:00",
-"region":"Crimea",
-"country":"UA-occ",
-"city":null,
-"lat":45.3,
-"lon":34.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/yuzhny_front_ZOV/29037",
-"text":"‼️Каналы противника распространяют видео испытания новой 🇷🇺 \"Герань-5К Seeker\" на Антоновском мосту в Херсоне.\n\nИтог - отверстие диаметром 2,5 метра. Масса б/ч ",
-"avn":null
 },
 {
 "t":"2026-12-13T17:47:19+00:00",
@@ -55276,6 +55248,58 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66492",
 "text":"КАБ на Запоріжжя – Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-20T10:50:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211966",
+"text":"Виліз реактивний Старе місто"
+},
+{
+"t":"2026-12-20T10:51:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211968",
+"text":"Пуски КАБ в напрямку Запоріжжя"
+},
+{
+"t":"2026-12-20T10:53:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211975",
+"text":"Реактивний від Річного до Балабине"
+},
+{
+"t":"2026-12-20T10:51:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179672",
+"text":"❗️Ще пуски КАБ, уважно, Запоріжжя!"
 }
 ]
 }
