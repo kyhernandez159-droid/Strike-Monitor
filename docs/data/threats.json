@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:55:19Z",
+"updated":"2026-12-20T09:00:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54617,6 +54617,104 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211769",
 "text":"БпЛА на Полуторку\nБпЛА на Ручаївку\n\nНВТ (невідомі)"
+},
+{
+"t":"2026-12-20T08:55:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211774",
+"text":"Пуски КАБ в напрямку Малокатеринівки."
+},
+{
+"t":"2026-12-20T08:56:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211776",
+"text":"Лукашеве невідомий БпЛА\nБалабине невідомий БпЛА"
+},
+{
+"t":"2026-12-20T08:55:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244880",
+"text":"Пуски КАБ з під Пришибу вектором на Малокатеринівку/Кушугум"
+},
+{
+"t":"2026-12-20T08:56:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244881",
+"text":"Над Балабине ще БпЛА висить. Врахувати!"
+},
+{
+"t":"2026-12-20T08:55:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179641",
+"text":"❗ Загроза КАБ"
+},
+{
+"t":"2026-12-20T08:54:45+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/astrapress/134449",
+"text":"Появилось видео, как утверждается, удара ракетой FP-5 «Фламинго» производства украинской компании FirePoint по Крымскому мосту\n\nКадры опубликовал украинский кан"
+},
+{
+"t":"2026-12-20T08:54:45+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/astrapress/134449",
+"text":"Появилось видео, как утверждается, удара ракетой FP-5 «Фламинго» производства украинской компании FirePoint по Крымскому мосту\n\nКадры опубликовал украинский кан"
 }
 ]
 }
