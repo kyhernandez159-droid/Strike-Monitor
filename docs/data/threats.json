@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T19:40:20Z",
+"updated":"2026-12-20T19:45:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57534,6 +57534,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78517",
 "text":"Затока реактивный\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T19:42:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245377",
+"text":"FPV над Дослідною\n\nПіски/Космос уважно"
+},
+{
+"t":"2026-12-20T19:43:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/245378",
+"text":"Реактивний від ЛБЗ на Одарівку"
+},
+{
+"t":"2026-12-20T19:44:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106685",
+"text":"🏍 Одещина: реактивний БпЛА з акваторії Чорного моря в напрямку Затоки/Сергіївки"
 }
 ]
 }
