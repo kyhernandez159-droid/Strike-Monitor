@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":211643,
-"operatyvnohlep":244824,
+"eyes_everywhere_ua":211650,
+"operatyvnohlep":244826,
 "info_zp":179627,
 "suspilnezaporizhzhya":66476,
 "yuzhny_front_ZOV":29128,
@@ -37,7 +37,7 @@
 "suspilnesumy":49966,
 "suspilnemykolaiv":81163,
 "suspilnepoltava":56850,
-"poltavskaODA":79442,
+"poltavskaODA":79443,
 "suspilnecherkasy":78108,
 "suspilnekherson":85813,
 "suspilnelviv":30841,
@@ -258,16 +258,12 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T07:05:16Z",
-"errors":[],
+"last_run":"2026-12-20T07:10:25Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-20T06:55:17Z",
 "archive_queue":[
-"https://t.me/eyes_everywhere_ua/211522",
-"https://t.me/eyes_everywhere_ua/211530",
-"https://t.me/operatyvnohlep/244754",
-"https://t.me/eyes_everywhere_ua/211543",
-"https://t.me/info_zp/179617",
-"https://t.me/operatyvnohlep/244793",
 "https://t.me/operatyvnohlep/244806",
 "https://t.me/eyes_everywhere_ua/211622",
 "https://t.me/operatyvnohlep/244812",
@@ -675,7 +671,13 @@
 "https://t.me/operatyvnohlep/244736":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244736",
 "https://t.me/info_zp/179609":"https://web.archive.org/web/2/https://t.me/info_zp/179609",
 "https://t.me/operatyvnohlep/244740":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244740",
-"https://t.me/operatyvnohlep/244741":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244741"
+"https://t.me/operatyvnohlep/244741":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244741",
+"https://t.me/eyes_everywhere_ua/211522":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211522",
+"https://t.me/eyes_everywhere_ua/211530":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211530",
+"https://t.me/operatyvnohlep/244754":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244754",
+"https://t.me/eyes_everywhere_ua/211543":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211543",
+"https://t.me/info_zp/179617":"https://web.archive.org/web/2/https://t.me/info_zp/179617",
+"https://t.me/operatyvnohlep/244793":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244793"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
