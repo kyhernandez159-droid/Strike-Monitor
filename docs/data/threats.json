@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T23:05:17Z",
+"updated":"2026-12-20T23:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58024,6 +58024,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212498",
 "text":"Новий реактивний з Донецька на Токмак"
+},
+{
+"t":"2026-12-20T23:09:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212499",
+"text":"Реактивний з півночі до Новофедорівки"
+},
+{
+"t":"2026-12-20T23:09:13+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163690",
+"text":"2 реактивний БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
