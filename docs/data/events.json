@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T16:45:31Z",
+"updated":"2026-12-20T16:50:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -82068,7 +82068,7 @@
 {
 "id":"info_zp/179739/zaporizhzhia",
 "first_t":"2026-12-20T16:44:27+00:00",
-"last_t":"2026-12-20T16:45:08+00:00",
+"last_t":"2026-12-20T16:46:26+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -82076,7 +82076,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -82107,6 +82109,36 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":212331,
+"t":"2026-12-20T16:45:20+00:00",
+"url":"https://t.me/eyes_everywhere_ua/212331",
+"text":"11-річна дівчинка поранена внаслідок ворожої атаки на Вознесенівський район Запоріжжя.\n\nДитина отримала поранення руки. Медики вже надали усю необхідну допомогу.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":245272,
+"t":"2026-12-20T16:46:26+00:00",
+"url":"https://t.me/operatyvnohlep/245272",
+"text":"Вибух на Космосі, ймовірно FPV",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66510,
+"t":"2026-12-20T16:46:07+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66510",
+"text":"11-річна дівчинка травмувалась внаслідок російської атаки на Вознесенівський район Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін. Вона дістала поранення руки.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -82114,7 +82146,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":6
 }
 }
 ]
