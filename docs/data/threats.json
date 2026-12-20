@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:20:20Z",
+"updated":"2026-12-20T03:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52026,6 +52026,48 @@
 ],
 "url":"https://t.me/kpszsu/106566",
 "text":"🛵 Київщина: БпЛА курсом на Білу Церкву."
+},
+{
+"t":"2026-12-20T03:22:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211368",
+"text":"Пуск КАБ з під Пришибу вектор Кушугум"
+},
+{
+"t":"2026-12-20T03:20:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244633",
+"text":"🏍 БпЛА на Мар'ївку"
+},
+{
+"t":"2026-12-20T03:22:33+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106568",
+"text":"🛵 Рівненщина: БпЛА курсом на Млинів."
 }
 ]
 }
