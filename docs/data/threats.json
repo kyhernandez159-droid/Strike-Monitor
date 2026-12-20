@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:45:36Z",
+"updated":"2026-12-20T03:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52236,6 +52236,48 @@
 ],
 "url":"https://t.me/VA_Kyiv/23512",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-20T03:45:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211405",
+"text":"Всі КАБ впали за заданими векторами \nБез нових пусків"
+},
+{
+"t":"2026-12-20T03:46:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244667",
+"text":"Ще 🏍 БпЛА на Вільнянськ"
+},
+{
+"t":"2026-12-20T03:44:45+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106571",
+"text":"🛵 Київ: БпЛА повз Святошин, курс північний."
 }
 ]
 }
