@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:45:21Z",
+"updated":"2026-12-20T08:50:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66316,7 +66316,7 @@
 "text":"⚡Движение поездов по Крымскому мосту временно приостановлено\n\nВ результате ночной атаки украинских БПЛА временно приостановлено движение поездов по железнодорожной составляющей Крымского моста. Пострадавших в результате происшествия нет.\n\nСпециалисты проводят обследование конструкций моста. Восстановить движение планируется в ближайшие несколько часов.\n\n🦅Минтранс в MAКС",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/pAKmaiA3dKJO9_Kha-u96fv3FuZxamdox5-QzWCVF6XU5bg81QWsMJ7mzedYq9HfyufEOgxBlWPe-3raoeYRRB9ilM25sgB9EnzCjwPwN15RnPp3n4n5ifnBSuBzRFCRsRlCFhZtSaHCDz_nUFVZwB4NCjIwHLN8kgOuIYiXqvyO0J11ECB7UYDkmBCiJnmDPuZsSNyrhzBtRWGLVtJSmXtxllocXFTbeWenotXK9a24Y0T4SdTkjj4schzK4BhD2w09Gjr1ODH0Gq4bKvic7yu-z4Iwsz-wUGEgzcTWr7F3i6OiUpIj0RSgOT6zXey4bLmbfJQsdezKiy2zvEL_hA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Txl-LxrPNzyNgOhIzIyafuwjHRfn6Uhwtv0maBMGRtG8rU_LTRTwfePSTW0VIhbx9RwjKFThJGKmT77KRTjhaw3MlA__PX1iRWRNFTUiCO7YpMqjDEa4U4Gld0_OnP-XXE2m2dWZ4byZbJyPavK_PSzEzLk5LoPnwHoyMcQaX2PDlKmnyPaXe9fz5sQ-DLvltTM7IsAwpV6DVSpZgulJt5kFuAgoFItHUl0kpt26C5SPPyuup1fUu6prU9IRF1Tzn0rluXRVNYL1NSPb8eCaH20Elw6I5TbKEV-9TJvDBIYJn62F46pXEYXFJDkvQevMWfAAk65SxpeZhuwJzhVikg.jpg"
 }
 ],
 "district":null,
@@ -79743,6 +79743,33 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"eyes_everywhere_ua/211761/zaporizhzhia",
+"first_t":"2026-12-20T08:44:35+00:00",
+"last_t":"2026-12-20T08:44:35+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":211761,
+"t":"2026-12-20T08:44:35+00:00",
+"url":"https://t.me/eyes_everywhere_ua/211761",
+"text":"Був вибух.",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
