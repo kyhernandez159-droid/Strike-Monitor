@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:45:20Z",
+"updated":"2026-12-20T02:50:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77577,7 +77577,8 @@
 "text":"Сьомий вибух у Харкові",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108925"
 },
 {
 "ch":"kharkivlife",
@@ -77587,7 +77588,8 @@
 "text":"Серія вибухів у Харкові\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/163648"
 },
 {
 "ch":"suspilne.media",
@@ -77597,7 +77599,8 @@
 "text":"Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня. Уночі 20 грудня 2026 року російські війська атакували Харків ударними дронами типу «Шахед». З 04:20 до 04:24 у місті пролунали щонайменше сім вибухів",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/"
 }
 ],
 "district":null,
@@ -77634,6 +77637,52 @@
 "official":[
 "zoda_gov_ua"
 ]
+}
+},
+{
+"id":"suspilne_kharkiv/108927/kharkiv",
+"first_t":"2026-12-20T02:47:14+00:00",
+"last_t":"2026-12-20T02:49:19+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108927,
+"t":"2026-12-20T02:49:19+00:00",
+"url":"https://t.me/suspilne_kharkiv/108927",
+"text":"Росіяни завдали удару бойовим дроном по Основʼянському району. Є попередня інформація щодо двох постраждалих, повідомив міський голова Ігор Терехов",
+"role":"regional",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/108927"
+},
+{
+"ch":"ihor_terekhov",
+"id":5234,
+"t":"2026-12-20T02:47:14+00:00",
+"url":"https://t.me/ihor_terekhov/5234",
+"text":"Ворог завдав удару бойовим дроном по Основʼянському району. Є попередня інформація щодо двох постраждалих.",
+"role":"official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5234"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"ihor_terekhov"
+],
+"sources":2
 }
 }
 ]
