@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T15:45:21Z",
+"updated":"2026-12-20T15:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -56651,6 +56651,60 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108964",
 "text":"Реактивний БпЛА курсом на Златопіль зі сходу — Повітряні сили"
+},
+{
+"t":"2026-12-20T15:46:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212211",
+"text":"Пуск КАБ у бік Зарічного"
+},
+{
+"t":"2026-12-20T15:47:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212214",
+"text":"Реактивний на Купріянівку, фіксація погана"
+},
+{
+"t":"2026-12-20T15:46:07+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106667",
+"text":"🏍 Полтавщина: реактивний БпЛА повз Чутове  ➡️  у північно-західному напрямку"
+},
+{
+"t":"2026-12-20T15:47:49+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56864",
+"text":"БпЛА повз Чутове у північно-західному напрямку. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
