@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:35:24Z",
+"updated":"2026-12-20T03:40:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77629,7 +77629,8 @@
 "text":"До 8 зросла кількість поранених через ворожі удари по Дніпровському району Запоріжжя\n\nСеред травмованих – 6 жінок та 2 чоловіки.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/zoda_gov_ua/70177"
 }
 ],
 "district":"Dniprovskyi",
@@ -77808,10 +77809,39 @@
 "text":"😱 Вибухи через КАБи в передмісті",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/179605"
 }
 ],
 "district":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66470/zaporizhzhia",
+"first_t":"2026-12-20T03:39:20+00:00",
+"last_t":"2026-12-20T03:39:20+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66470,
+"t":"2026-12-20T03:39:20+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66470",
+"text":"До 8 зросла кількість поранених через російські удари по Дніпровському району Запоріжжя\n\nСеред травмованих – 6 жінок та 2 чоловіки, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66470"
+}
+],
+"district":"Dniprovskyi",
 "confirm":{}
 }
 ]

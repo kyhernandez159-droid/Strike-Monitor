@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:35:24Z",
+"updated":"2026-12-20T03:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52180,6 +52180,48 @@
 ],
 "url":"https://t.me/kpszsu/106569",
 "text":"🏍 Реактивні БпЛА над Запоріжжям."
+},
+{
+"t":"2026-12-20T03:36:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211393",
+"text":"Пуск КАБ  з під Токмаку на Комишуваху"
+},
+{
+"t":"2026-12-20T03:38:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244659",
+"text":"Новий 🏍 БпЛА курсом на Вільнянськ"
+},
+{
+"t":"2026-12-20T03:39:01+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106570",
+"text":"🛵 Київщина: БпЛА курсом на Чабани/Вишневе."
 }
 ]
 }
