@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T09:15:24Z",
+"updated":"2026-12-20T09:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54789,6 +54789,49 @@
 ],
 "url":"https://t.me/suspilnednipro/75854",
 "text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів. Про це повідомив президент Зеленський.\n\nВін дод"
+},
+{
+"t":"2026-12-20T09:18:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211812",
+"text":"БпЛА невідомий між Малокатеринівка та Лисогірка"
+},
+{
+"t":"2026-12-20T09:17:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/244894",
+"text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
+},
+{
+"t":"2026-12-20T09:18:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244895",
+"text":"🏍 БпЛА з ТОТ на Комишуваху"
 }
 ]
 }
