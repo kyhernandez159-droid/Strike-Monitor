@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T10:00:31Z",
+"updated":"2026-12-20T10:05:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -79937,7 +79937,7 @@
 {
 "id":"eyes_everywhere_ua/211835/zaporizhzhia",
 "first_t":"2026-12-20T09:45:37+00:00",
-"last_t":"2026-12-20T09:49:21+00:00",
+"last_t":"2026-12-20T10:05:16+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -79947,7 +79947,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -79989,13 +79991,44 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"operatyvnohlep",
+"id":244930,
+"t":"2026-12-20T10:03:02+00:00",
+"url":"https://t.me/operatyvnohlep/244930",
+"text":"Наслідки атаки БпЛА в одному з районів Запоріжжя \n\n@operatyvnohlep",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/I1flj-mn6HHZucnvyuIdlgjr85NvJ7xXRxRyWg9dQfiJsqv7yHOLidsDQsbL2-XJ-OA5avS6gYTKnNyc6CCeLLdkd2PonYcSl3muDHqENu7zYQPf0ROYZ5HAGLleTmV_IQbaWViLMBYy7F97DAOCDwXRAnuAsf-OuON3MYrx2chYpLLddu-U2Jod9XagARp8MzQUyfDV3WH2EnVY2JwumBfT5T5iLnDcMcuqij2iL8mxxVrGq1Wb_WhmvjLuDh7u6zks2VpUo007aX2r2NDCZze2Ls1bHWn0UzQ_byALTk2DQ2RxkCX7nyWr4WSDQBOLncDHjVxngw6EAoZBX2hOFA",
+"followup":true
+},
+{
+"ch":"truexanewsua",
+"id":150822,
+"t":"2026-12-20T10:04:33+00:00",
+"url":"https://t.me/truexanewsua/150822",
+"text":"🤬 ПЗДЦ! Влучання БпЛА по ринку в Запоріжжі: спалахнула пожежа, – місцеві ЗМІ. \n\nПодробиці атаки – https://t.me/+9gaQtye-e9s5YmM6",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/UyeeGA6ksMXlHtdRGpW092pj2_Fr4mSV5AKOJ9f6YbycLn3Cs9h_IFyxgpOTqq5JcUWH1VA2FNHND1KmHpdawieMMAFYEHRQU_K9Y20OLU7656NBa1tZJTMjaLq64e8WaaVlMIuaM9oNfAvgZfJvhEQcJV-IdV2x-amAzlJl_OcIvF_dEKxthAYD9Zwf79MbtmSB37o7ZNhq6XzjynCCuvZ5DRGgljyNyxfKf7EtvIPxuu9OBfLShuRLPmxAeR1OfLWzyi72QbCtBS6gLHwWYbdN93z6K56FKS13-tFuTtWYLa-V2yFZe_Xb7xKNBLQoB-xeJku7fD0fJwfXizNrjw"
+},
+{
+"ch":"suspilnekherson",
+"id":85819,
+"t":"2026-12-20T10:05:16+00:00",
+"url":"https://t.me/suspilnekherson/85819",
+"text":"Влучання БпЛА по ринку в Запоріжжі: спалахнула пожежа, – місцеві ЗМІ.",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ENbjPhV1B9-7BqX1vu1EXifZFbqkPlDJYjbL0uoYLc9WPO2WHmVRYGcx37G19p8va1KAnDqlOtTf2lilsIIisWntzL8x7OezOpTitQ0R_kruEIvbyxEZRgNDo0yMGF2V_WSCDIHdk3RU-iK65iZfxMGLlSpBjLwOkqzSJ7WiYWrOvF69xibfiJr0rd6fZGcSXGTmDw4m_BWpzC8nScVI7LypIFME12qSiQemEFw-im0wUac5dWh78karPuOf6UwACOK0edPtDLM6shn30JxAAGkyw6P6_dUVjyBYDDnxQpYgOnZ0QtnVpn9XNNhUitcmArmudBhqXfVheOMDDODSuQ"
 }
 ],
 "district":"Voznesenivskyi",
 "confirm":{
-"sources":3
+"sources":5
 },
-"followups":1
+"followups":2
 }
 ]
 }
