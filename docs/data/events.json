@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:50:20Z",
+"updated":"2026-12-20T02:55:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77642,7 +77642,7 @@
 {
 "id":"suspilne_kharkiv/108927/kharkiv",
 "first_t":"2026-12-20T02:47:14+00:00",
-"last_t":"2026-12-20T02:49:19+00:00",
+"last_t":"2026-12-20T02:53:12+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -77675,6 +77675,16 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5234"
+},
+{
+"ch":"suspilnenews",
+"id":81302,
+"t":"2026-12-20T02:53:12+00:00",
+"url":"https://t.me/suspilnenews/81302",
+"text":"Російські війська завдали удару дроном по Основʼянському району Харкова. Є попередня інформація щодо двох постраждалих, повідомив міський голова Терехов.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -77682,7 +77692,7 @@
 "official":[
 "ihor_terekhov"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
