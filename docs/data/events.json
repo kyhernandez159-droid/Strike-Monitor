@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T12:15:22Z",
+"updated":"2026-12-20T12:20:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -80723,7 +80723,7 @@
 {
 "id":"info_zp/179683/zaporizhzhia",
 "first_t":"2026-12-20T12:13:01+00:00",
-"last_t":"2026-12-20T12:14:19+00:00",
+"last_t":"2026-12-20T12:17:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -80754,11 +80754,31 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/WUbPYyRPRjaibOviCLsFel3Cn5jl6xLpsJUi7JkIGEGs4XnchbYRl0G7wMeCj41fJDxyBEJRfmaFfxYz-7nEDfxTleHnG2qNKdE4YrL3tWHK057_q6zHDYXqxfMSFGmSnj6uQqvCvBXpC4RpmJC0vZQA1nvoW5z69H9Q9XJ7EiE5SNkewEFAxiEbpjvXRKEgo0QiidmGQ4iqPhp6vSH5qcisDm9ZgPI2bFn9rPq4jbjndYl4q_j5HV67zUacgA8zY7N9Y-tUVSaZ32GK7trU29y9GjnArUMo4ckUgYE3xFsux4dfNS5hkafSlezjhWz8lOt_r1dzONfvrIrAa2gjEg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":212073,
+"t":"2026-12-20T12:14:57+00:00",
+"url":"https://t.me/eyes_everywhere_ua/212073",
+"text":"Оченята, ви теж можете допомагати нам тримати ситуацію під контролем☝️\n\nСтали свідками важливої події, помітили щось підозріле, почули вибух або маєте цікаві фото чи відео?✍️\n\n📩Повідомляйте нам через @Eyes88UA_bot\n@Eyes88UA_bot\n@Eyes88UA_bot\n@Eyes88UA_bot\n\nКожне повідомлення переглядаємо, перевіряємо та за потреби оперативно інформуємо наших підписників.\n\nМи на зв’язку 24/7👨‍💻\n\nПам’ятайте: \n\n«ОЧІ ",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66498,
+"t":"2026-12-20T12:17:23+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66498",
+"text":"До трьох зросла кількість загиблих унаслідок російської атаки безпілотниками на Вознесенівський та Хортицький райони Запоріжжя, повідомив Михайло Семікін.\n\nСеред загиблих дві жінки та чоловік.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vl-SACgzNx2ayeAtkKel52AL22KkVfcaBEIDlFeaaUfx74gFQDwGsAM2Kpx7OyPtiqYXQ1qfQeuhaWfzS1SGMctHYdYA-e0mBtKhEvlC9BtkaKkKLh6-OAYztw2Cfc-emo2a3sYRVekqqNEG1Girzzz6Ri2AfpGPg-jv-V0h_455eHjLYoF3-ahVskptBQ9yIW5JZQl3MenXFks7Ns55vU-e9r3sqY0fIgiSXTu01pYWQKlgP9ueXBpIl-uYlyKMRwzvarpxP2c4Fs563xvHdE2cHRWcnM447YFHB8nOSg54-wGNSysp_afYeGMyQg2NrogQJAfAEcEHXY76rjszqA.jpg"
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
-"sources":2
+"sources":4
 }
 }
 ]
