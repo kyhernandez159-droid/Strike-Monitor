@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T17:00:29Z",
+"updated":"2026-12-20T17:05:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -76036,7 +76036,7 @@
 "text":"Ворог знову атакував Одещину: є постраждалий\n\nВнаслідок атаки російського безпілотника пошкоджено вантажний автомобіль. Пожежу, що виникла, оперативно ліквідували рятувальники.\n\nЗа попередніми даними, постраждав один чоловік. Він отримав осколкове поранення. Медики надають усю необхідну допомогу.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/sq85DQrhguvDWr_43vWnawXd6nzZbsbs9lv0fajo2MfHufD5ENyhK1RsrVJ2cgWFMf2ifUtTN56ayDg3vnHOqHrTiYmAg_7SxmfL8oNBe9faMcmHsrtJnyq3XPH06n6Q7Zn0fLV1ISfgXfYjXYglwCKjSA-lkc2-5QTQD4UAUuED0hzfpDzC1MAtFa0UddP2bqXdvuJ8WtKhEUAlPfWMX_71thY-RNIFidALDznXjFaciR6O_CQf5YKVNotLQfvQjK5EI9U-pb7BNsG6KK2s7Fpa-pofEnzzjcAce4ncbG2f3lrNLV0q2n28Y9deO6WtIYuh_FTOhq4mIfgJyUoA8w.jpg"
+"thumb":"https://cdn4.telesco.pe/file/tBk_xE02ZqgY12y-NLA7ZV4zIJiS8Ln9TdJnAua8qpElgEtTerpl7TKeQWjfVmIP4YuB3R7lEtb9_GM70SxREootjpbWrupi45Njv52mAY7H81MZkmjn6hw02z9xfe9AVJYRloOQ69V81Gr9SbZvuQtzW3dvNIM04_67ppw5fz1mn5xrKD5ZlEFZdCBdj7VUQh6H3YSp6u15HLOeJWcW_xU0j6YtViNSLZTm9CFgmKPIO-tDRHqbV7gyI2T_8syjZjUuF7Wa8bM5BeRyx5oRObLE1Mg5FSl52BS5yZPpZYFxkM6P2422yYEXppazYQnSfUWCN9_lccnMX5zBvUMZmg.jpg"
 },
 {
 "ch":"suspilneodesa",
@@ -82173,6 +82173,35 @@
 "url":"https://t.me/suspilne_kharkiv/108968",
 "text":"У Златополі росіяни вдарили по цивільному підприємству — на місці зайнялася пожежа площею 1500 кв. метрів, повідомив міський голова Микола Бакшеєв.\n\nРосіяни атакували місто близько 17:30, попередньо, БпЛА типу «Герань-4». На місці працюють рятувальники та екстрені служби",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1467918/region:Kharkiv",
+"first_t":"2026-12-20T17:05:31Z",
+"last_t":"2026-12-20T17:05:31Z",
+"place_key":"region:Kharkiv",
+"city":null,
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.6,
+"lon":36.5,
+"targets":[
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1467918,
+"t":"2026-12-20T17:05:31Z",
+"url":"https://suspilne.media/kharkiv/1467918-rosiani-atakuvali-civilni-pidpriemstva-u-balaklii-ta-zlatopoli-na-harkivsini-so-vidomo/",
+"text":"Росіяни атакували цивільні підприємства у Балаклії та Златополі на Харківщині: що відомо. 20 грудня росіяни завдали ударів по цивільних підприємствах у Балаклії та Златополі на Харківщині. Люди внаслідок влучань поранень не зазнали. Детальніше про наслідки атак читайте",
+"role":"web",
 "media":null,
 "thumb":null
 }
