@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T04:25:19Z",
+"updated":"2026-12-20T04:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52334,6 +52334,48 @@
 ],
 "url":"https://t.me/kpszsu/106574",
 "text":"🛵 БпЛА курсом на Житомир з півдня."
+},
+{
+"t":"2026-12-20T04:28:00+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106575",
+"text":"🛵 Київщина: БпЛА курсом на Володарку, Ставище, Рокитне, Богуслав."
+},
+{
+"t":"2026-12-20T04:28:30+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106576",
+"text":"🛵 Вінниччина: БпЛА курсом на Томашпіль."
+},
+{
+"t":"2026-12-20T04:29:18+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106577",
+"text":"🛵 Житомирщина: БпЛА курсом на Коростишів, Овруч."
 }
 ]
 }
