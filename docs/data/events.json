@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:35:17Z",
+"updated":"2026-12-20T02:40:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -44975,7 +44975,7 @@
 "text":"❗️Внаслідок ворожої атаки у постраждалих діагностовано вибухові травми, множинні осколкові поранення обличчя, голови, кінцівок і тулуба, а також черепно-мозкові травми та контузії. \n\nВсім надають необхідну медичну допомогу.\n\n~\n\nІван Федоров \nРада Оборони Запорізької області",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/qRJ04PkfIndH3a9oLG5uPX3j0nw12G8ZQ2V0HsFi-ADFh19yXVUsjlajQwHMy7s9gcrtgkkA0UA8ZwszjGf3QunGdCZ-EM9rPTSuGd6AsjEYQBtbI7Gu9bYgV5Fbw9UxriLsUx-b7v5GEfyhC56YN6A8f4nyWpswfMIslGo1INJ9To2m6HgN-kZBqHU5r4xYhOhopTadsgcY21ysCdRldWT1VQxZtsElmCmYm8tjrtLNNrESSk8zEoBUxlCvQ8BYYP1HcNl9QGN92WK8JFgQGbN_J8MIyuNzURZKDultdHq17Ih-HuQ5B9ieWikoKY5316fFMeANu7E2k3O0R716Ag.jpg"
+"thumb":"https://cdn4.telesco.pe/file/NNsR4HLB0llQHqT1r7ZHNfjM4Kpq_ysXbfzGkV5Wn3SOBNa7ZLvx7YOUuj0UpxjV3NTaCO4Qa_by2N6W1ZhuWN2bNNZpcJEJELu-5hef5LH33mSBFbvT8fTKtqLo4fBMsiBOf7a2Qlap4sQx-x5Q3v95Yn1vO0W78J5NQyzMalyLOGVz9nVdHsQlwtRfbLWRgq-PhrLczmgSUfB_qTGP_HdQ01NZAQLqvAl0frhLlXuba-flgXrW7sqqP3XpREmQGApPK5ilWwVYKofEBzhXwv-_lJUyKvsa9t-9HGFc-WLo5ovXPaIHxa84210DmvW1ZllPqR6_7nNGwKNL6dicsA.jpg"
 },
 {
 "ch":"odeskaODA",
@@ -77557,7 +77557,7 @@
 {
 "id":"suspilne_kharkiv/108925/kharkiv",
 "first_t":"2026-12-20T02:24:26+00:00",
-"last_t":"2026-12-20T02:24:46+00:00",
+"last_t":"2026-12-20T02:39:29Z",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -77565,7 +77565,9 @@
 "lat":49.993,
 "lon":36.23,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilne_kharkiv",
@@ -77586,11 +77588,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1467741,
+"t":"2026-12-20T02:39:29Z",
+"url":"https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
+"text":"Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня. Уночі 20 грудня 2026 року російські війська атакували Харків ударними дронами типу «Шахед». З 04:20 до 04:24 у місті пролунали щонайменше сім вибухів",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

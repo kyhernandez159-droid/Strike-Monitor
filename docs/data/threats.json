@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:35:17Z",
+"updated":"2026-12-20T02:40:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51648,6 +51648,48 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78103",
 "text":"⚠️БпЛА курсом на Ірдинь, Золотоношу, Смілу, Корсунь-Шевченківський, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-20T02:37:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211297",
+"text":"Пуск КАБ вектор на Веселянку"
+},
+{
+"t":"2026-12-20T02:37:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244586",
+"text":"Пуск КАБ вектором на Кушугум/Балабине"
+},
+{
+"t":"2026-12-20T02:38:22+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8252",
+"text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nОтбой опасности атаки БПЛА в регионе!"
 }
 ]
 }
