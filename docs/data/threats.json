@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T04:30:27Z",
+"updated":"2026-12-20T04:35:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52376,6 +52376,86 @@
 ],
 "url":"https://t.me/kpszsu/106577",
 "text":"🛵 Житомирщина: БпЛА курсом на Коростишів, Овруч."
+},
+{
+"t":"2026-12-20T04:31:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211455",
+"text":"Реактивний з півночі до Новомиколаївки"
+},
+{
+"t":"2026-12-20T04:33:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211457",
+"text":"Ще один реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-20T04:34:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244712",
+"text":"🏍 БпЛА курсом на Михайло-Лукашеве"
+},
+{
+"t":"2026-12-20T04:30:09+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106578",
+"text":"🛵 Черкащина: БпЛА курсом на Корсунь-Шевченківський, Звенигородку, Лисянку."
+},
+{
+"t":"2026-12-20T04:31:22+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106579",
+"text":"🛵 Чернігівщина: БпЛА курсом на Ладан, Линовицю, Срібне."
+},
+{
+"t":"2026-12-20T04:32:42+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106580",
+"text":"🛵 Сумщина: БпЛА курсом на Дубов'язівку, Терни, Ульянівку, Степанівку."
 }
 ]
 }
