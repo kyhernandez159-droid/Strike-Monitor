@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T23:15:46Z",
+"updated":"2026-12-20T23:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58062,6 +58062,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212501",
 "text":"Ще один реактивний з Донецька курсом на Токмак"
+},
+{
+"t":"2026-12-20T23:16:10+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106695",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-20T23:16:10+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106695",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
