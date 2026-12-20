@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T05:45:20Z",
+"updated":"2026-12-20T05:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52923,6 +52923,60 @@
 ],
 "url":"https://t.me/kpszsu/106590",
 "text":"🛵 Житомир: БпЛА над містом."
+},
+{
+"t":"2026-12-20T05:48:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211519",
+"text":"Новий реактивний з півночі курсом на Солоне"
+},
+{
+"t":"2026-12-20T05:45:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244742",
+"text":"Там нові 🏍 БпЛА на Червонодніпровку з ТОТ летять. Як ви мразі вже задовбали"
+},
+{
+"t":"2026-12-20T05:47:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244743",
+"text":"🏍 БпЛА на Лисогірку летить"
+},
+{
+"t":"2026-12-20T05:49:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244745",
+"text":"Новий 🏍 БпЛА в бік Солоне"
 }
 ]
 }
