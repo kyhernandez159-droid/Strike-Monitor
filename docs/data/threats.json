@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T09:50:21Z",
+"updated":"2026-12-20T09:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54916,6 +54916,32 @@
 ],
 "url":"https://t.me/kpszsu/106624",
 "text":"🏍 Нові реактивні БпЛА курсом на Запоріжжя."
+},
+{
+"t":"2026-12-20T09:52:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211848",
+"text":"Новий реактивний повз Микільське на Новоіванівку"
+},
+{
+"t":"2026-12-20T09:52:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211849",
+"text":"Була Герань-5 К5-К."
 }
 ]
 }
