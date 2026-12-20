@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T13:00:48Z",
+"updated":"2026-12-20T13:05:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -55927,6 +55927,44 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78425",
 "text":"Реактивний пролітає повз Чорноморський порт\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T13:01:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245102",
+"text":"Тривога на «Молнія» в районі Новоолександрівки курсом на карʼєри"
+},
+{
+"t":"2026-12-20T13:02:15+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78433",
+"text":"Реактивний на Південне 20 км берег\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-20T13:02:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78435",
+"text":"Реактивний на місто хоче Одесу\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
