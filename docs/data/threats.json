@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T06:15:19Z",
+"updated":"2026-12-20T06:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -53181,6 +53181,58 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/211544",
 "text":"Реактивний із заходу до Томаківки"
+},
+{
+"t":"2026-12-20T06:15:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211546",
+"text":"Реактивний із заходу до Ручаївки"
+},
+{
+"t":"2026-12-20T06:16:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211547",
+"text":"Ще один реактивний з півночі курсом на Петропіль"
+},
+{
+"t":"2026-12-20T06:18:08+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134434",
+"text":"488 украинских БПЛА сбиты за ночь над российскими регионами, аннексированным Крымом, Азовским и Черным морями, — Минобороны РФ\n\n«В течение прошедшей ночи дежурн"
+},
+{
+"t":"2026-12-20T06:18:08+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":null,
+"lat":50.7,
+"lon":37.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134434",
+"text":"488 украинских БПЛА сбиты за ночь над российскими регионами, аннексированным Крымом, Азовским и Черным морями, — Минобороны РФ\n\n«В течение прошедшей ночи дежурн"
 }
 ]
 }
