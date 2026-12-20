@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T21:35:15Z",
+"updated":"2026-12-20T21:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57948,6 +57948,34 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108974",
 "text":"Група БпЛА курсом на Богодухів — Повітряні сили"
+},
+{
+"t":"2026-12-20T21:37:05+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106693",
+"text":"🛵 БпЛА у напрямку Дніпра з півдня."
+},
+{
+"t":"2026-12-20T21:34:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163688",
+"text":"БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
