@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T22:05:18Z",
+"updated":"2026-12-20T22:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -57976,6 +57976,30 @@
 ],
 "url":"https://t.me/kharkivlife/163688",
 "text":"БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-20T22:06:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212490",
+"text":"Реактивний з Донецька курсом на Пологи"
+},
+{
+"t":"2026-12-20T22:05:34+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/245405",
+"text":"Реактивний з Донеччини на Гуляйполе/Пологи"
 }
 ]
 }
