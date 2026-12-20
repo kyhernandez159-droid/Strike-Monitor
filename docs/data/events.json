@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T13:40:19Z",
+"updated":"2026-12-20T13:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -44372,7 +44372,7 @@
 "text":"‼️ На жаль, через ворожу атаку на Запоріжжя загинула 25-річна дівчина, вісім людей дістали поранень. \n\nВорог атакував кілька районів міста. Понівечені  багатоповерхівки та фасади й вікна прилеглих будинків поруч. \n\nПостраждалим надається медична допомога. На місці працюють екстрені служби. \n\nПеребувайте у безпечних місцях до відбою тривоги. \n\n~\n\nІван Федоров \nРада Оборони Запорізької області",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/CpCKnBQ_Zvis7MzerJ5HF2pgzYFsGaoiASA5K7iCc7ieJ9YswQVvVU6iHtTFhQf7jl-A6600yvMLw0gHnTH6sV6MwA1V74uPniQPr-4Y_JDz8FfaS7FPXbKQfnPIAG4aB9KuRyJ8lLp0NRRbFcSzuukTbss7-BjXjoui0NqjOqqEWlCwKcGF9bIfChWa73YoBHdrWhOC8xN3Shltmdqsta5KEJt9O6aZJYbrX89ZSGJNSuei1ukuq-DIRLOS5aIzYIv0w87JMChwsWorbx6HJpwBnlwPzRz0_wrSRLDhyFhTGrDBNSrGS3Bm6XLtBeKSneFPd3b-LV-QMQIb-mihRQ.jpg",
+"thumb":"https://cdn4.telesco.pe/file/V4_zwJMysGNOHie0-hA8LqLCJiKChwUr-9VUKnA8CMHQYeNF4LpXACISpCLjmVIbyr9FJ2dlef8oSEUynCym1yQsDdmeO4yseE1w6AeexUMli6_6sZ8EFlqJtkWeGHgR45kiV3kFMnGV2ll4Tu6S-sxYUFGbhw-z_nXMFGO13Pw2z-KU1ZeBLO3dPokCUTMySj0-89qDeCgdEwS_hPEPuXxcs2D3Kklt7gF0zxvJz3IcHIE0y8VmkZpU3hu4jY-02lcY1M0Ka6IjaS2kLOPpPHrcN7KFV9tNBWx27WagcFUxDwgSpVRDEOrtD4C0hIw4EdvDFdTnkAEGM0BKc4DAoA.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/ivan_fedorov_zp/49473"
 },
 {
@@ -81196,6 +81196,37 @@
 "role":"regional",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66501/zaporizhzhia",
+"first_t":"2026-12-20T13:41:51+00:00",
+"last_t":"2026-12-20T13:41:51+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"energy"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66501,
+"t":"2026-12-20T13:41:51+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66501",
+"text":"Під російський удар КАБ потрапила бригада енергетиків, яка відновлювала електропостачання у Запоріжжі після нічного обстрілу, 20 грудня.\n\nПоранених внаслідок атаки немає — енергетики встигли сховатися в укритті. Внаслідок удару пошкоджені автопідйомник та автівка бригади, повідомив керівник «Запоріжжяобленерго» Андрій Стасевський.\n\nРоботи з відновлення електропостачання тривають.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vpqwsep6CGI2FzV18QopgE3XMjnoopjN2OVWwm24Pk6VywUCqQ9KKW0OG__Zbr3W6HwgufMLCyscxq8je0H1DsJIU994KReFTNFPUI1u1NkrkZxqIjFKiJAXJqmRdP1SsnWFB-BDaG9HCm225SYU0aZFarT7jQRTQOdqmLMo_CZo5epocmiRn4VCLig4HWHpMnHgotVMQiG-MIomtdN_GUohhHPpcjK_ZcWI5H1ck5PwsXk6GoGWOcVlm0V_WO1iyxIBMDW7hajq4laHTDf6TITHpW-vTwrHAEpNVhxcgZKDJnqp_BSwCrohchQtpWzpW0fbQ8Ib1-3pCUGwoVEBDA.jpg"
 }
 ],
 "district":null,
