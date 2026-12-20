@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T07:55:32Z",
+"updated":"2026-12-20T08:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -78144,7 +78144,7 @@
 "text":"😢 Наслідки удару по Основ'янському району\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "role":"local",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/v0wdtdMq1g3pW28mIsc74pekze2GW-bzW5G1qnR-abu05Weoap2B8CTRQTiTzHHC6wPCo9mCdml5kOyvj6Am1tTffKl6DwrM33d2RoPkO5RrMPnPp1N87v3zhKSy8YRcygX5TCn22afO39xhmvgYguUBzwIytHhDhN7s5EiXV5jSOZHvr_MffmrZO74I0FP-duLYoVX7rZXO2b5G4TJWqGQbetBIKVqHYrlGO5yzBPxEveADEmH0jWWlWP-rDNad7O2t6NtEj7gBm7YdBOyQ1znXkxkdD54N8A5Pz6W1eqizFjZa_YqhNVZw0hP6KOCXxJBYddXBsyx1D7HgPnZIKw",
+"thumb":"https://cdn4.telesco.pe/file/Qa1eAWIxizGnQTQIhB-fo9RIZqskBZLjV9hunhSPmfceQCQ0zQIZJlMJi2NVRBeqcQ9ENyEGPSCMjVuAuE4AacOpBpMA_4Vhxnr4EO6GuBa_uRRZLLGIUKsmu7gqGSjyXCi9YulyNM8lvd5BwDxpTyICUfSJDtu_MNhjMCwEzN-LhcPa0jdczrxFmUqjKuM8pnQODe9gDZT7ruTX4b3iWZmRjncbkv6e5GqqQedFTCH1qkwYIrQUrbMBgmco9YAjHpfcfKDGniwNpyFwbju4Hl_qA0xOjMwZVBI2Gip7toQBRfyFtmQnWl3aKelReVierYqqb_yPDi1eOsekNi--Mw",
 "followup":true
 }
 ],
@@ -79284,7 +79284,7 @@
 {
 "id":"vitaliy_klitschko/8464/kyiv",
 "first_t":"2026-12-20T07:50:01+00:00",
-"last_t":"2026-12-20T07:50:01+00:00",
+"last_t":"2026-12-20T08:00:01+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -79305,13 +79305,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134440,
+"t":"2026-12-20T08:00:01+00:00",
+"url":"https://t.me/astrapress/134440",
+"text":"Один человек пострадал в результате российской атаки в Киеве, — мэр\n\n«В Голосеевском районе обломки БПЛА упали на проезжую часть. Поврежден автомобиль. Предварительно, один пострадавший», — написал в тг-канале Виталий Кличко.",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "vitaliy_klitschko"
-]
+],
+"sources":2
 }
 }
 ]
