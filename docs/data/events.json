@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T11:25:17Z",
+"updated":"2026-12-20T11:30:41Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -23367,7 +23367,7 @@
 "text":"Из-за атаки БПЛА в ночь с 8 на 9 декабря в Динском районе повреждены 12 частных домовладений\n\nВ домах повреждены кровли и остекление. В муниципалитете завершают работу комиссии по оценке ущерба. Сотрудники муниципальной службы спасения помогают жильцам пострадавших домов закрывать окна и расчищать дворы от обломков.\n\nВ медучреждения Краснодара перевели еще двоих пострадавших при атаке БПЛА на Динс",
 "role":"russia_official",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/sqvaqDQMrjOgqLo8NKp9C2f5hsYWlxVQt-JXI8riEx2hq2dYcgELjBi-qmIAO8UGwea5a4eGkPs0TO0C1p8iqRQJoTUdaDbTi7yXVf4S-IfYfp4QqfmLRr4gu2EQyjw2DeoqSyoc_45tq96ju1WT_6lMtBLGXtADl5auOcNk7q4zc7oX_Jc12zSoy_tdCmIeQqdxoPu3ClJaqGSCufqQ6CCyAhsQpwMDxlxBTvCB-tqhNXCZh96lYGunE-y4ZaNOiiRvTO9sKuTNHwKqVtt3impfA3O0L0tkb-b4gMAtAmRG5jctkHeYUcIcSktzO6ijeMj11yaNJN1Hyzvo061V0g"
+"thumb":"https://cdn4.telesco.pe/file/M_NjU0tqO-UtYUjTKFEnsglnsdcbyhPr4n0t6Aoman8KhxKiAS58KuxwMA-_VnC4BuBEyoUs1yD2OtDSQ73lxdH9bOhq8nzDIfe2cyZ2x_19P2KsgoUfXAXv-Vdx2taf5JLHWlhlYMhrspVdl2iKCVzRwWQ78LoPURWfeAEJ0tlpdpCW2nDLtGB23qxtYzm__d_Iv-4nOoXbiMTOgyYwtcQEdcSnAIMMaXzA--f_JEUw10QkDqP7rOsNVulng50jg95AM9TngsRhhsSkt873D7ow171sDu_i2vbOCGGtaeexAFajZQqJeJ4Kclqzz_O0nOODORWrvveJRDUqVxU51g"
 }
 ],
 "district":null,
@@ -80416,6 +80416,40 @@
 "confirm":{
 "official":[
 "vitaliy_klitschko"
+]
+}
+},
+{
+"id":"odeskaODA/23285/region:Odesa",
+"first_t":"2026-12-20T11:30:04+00:00",
+"last_t":"2026-12-20T11:30:04+00:00",
+"place_key":"region:Odesa",
+"city":null,
+"region":"Odesa",
+"country":"UA",
+"lat":46.8,
+"lon":30.0,
+"targets":[
+"commercial",
+"civilian"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"odeskaODA",
+"id":23285,
+"t":"2026-12-20T11:30:04+00:00",
+"url":"https://t.me/odeskaODA/23285",
+"text":"Масована російська атака півдня Одещини. \n\nВнаслідок ворожих ударів пошкоджено котельню на території дитячого санаторію та будівлю магазину. \n\nПожежі, що виникли, рятувальники оперативно ліквідували. За попередньою інформацією, постраждалих немає.\nНа місці працюють всі відповідні служби.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/KBGL8CKXwbhory54TQxM2UoCvZkLSjyiW9DrEYlYZ3hKWzDG3SSUE-Pg78Q0rw6mIG125MJvw4L3NzOa4R0QCn7z6Y_JVAVik5uXnfdFP1c8lyGpDW1SDcoFX1o0SB0btTDV7yh39g2CxnHHpmVWo15n_XMPv48e5K75ofSrtAC6hIyWhG6iUqQd7RB9ah1i8DMqOc5sQclAjC7HDiAZggaOlFrA4kc13VfTxjiwHNVOVFxv4TBU9q19bcVBxQEz2eRMELR87jP02lZyFOdkZItppbj8dkSMvUifdfWVje8UcQ4us5b0Ie5T-stkgDGdgtPHgHHvrLvKsN0h3yOeZQ.jpg"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"odeskaODA"
 ]
 }
 }
