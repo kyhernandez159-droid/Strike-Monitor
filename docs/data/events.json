@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T06:20:23Z",
+"updated":"2026-12-20T06:25:34Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77905,7 +77905,7 @@
 {
 "id":"astrapress/134425/region:Crimea",
 "first_t":"2026-12-20T04:01:44+00:00",
-"last_t":"2026-12-20T04:01:44+00:00",
+"last_t":"2026-12-20T06:22:36Z",
 "place_key":"region:Crimea",
 "city":null,
 "region":"Crimea",
@@ -77913,10 +77913,10 @@
 "lat":45.3,
 "lon":34.2,
 "targets":[
+"civilian",
 "energy",
 "oil & gas",
-"transport",
-"civilian"
+"transport"
 ],
 "weapons":[],
 "reports":[
@@ -77929,10 +77929,22 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/fAHjdw6xIG4TuVsjjvvy0OKoAor5R6ZyasAUCezIhdVtvGT9wW2MCmD2HGNLD1D4-6stbpOtJ_zYXJl8FRrdmj7xeeXH16bDZs44dwINPfnW7Jr4vj9962EtdO01AAzSD9FDQHt4tJ79OPGvEYRQUtyGGy9uPSCpJ-iuvIDp2b3sqgMDALdT_UVIEZrepAmmiqKuR4KZtEA3t6CENEWgV6TOt4qqPvtdNOKfzZ3VJyc8ocXjdNBy0cAlAKeONVUpRvUruWYvwsl9z5IH0LjhCTa0gxPNGjF-CjGSoYfI313grqpeEEZ5ywu5cID92Dxry1musaOl75V04s81CGNNXg"
+},
+{
+"ch":"suspilne.media",
+"id":1467758,
+"t":"2026-12-20T06:22:36Z",
+"url":"https://suspilne.media/crimea/1467758-na-mostu-cerez-kercensku-protoku-vtrete-pospil-vnoci-lunali-vibuhi-ruh-poizdiv-perekrito-so-vidomo/",
+"text":"На мосту через Керченську протоку втретє поспіль вночі лунали вибухи, рух поїздів перекрито: що відомо. В районі мосту через Керченську протоку третю ніч поспіль, 20 грудня, лунали вибухи. Рух поїздів та електричок перекрито. Попередньо, у Керчі окупованого Криму горить нафтобаза біля морського порту. Окупаційний голова Криму Сергій",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"operatyvnohlep/244700/zaporizhzhia",
