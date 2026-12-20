@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:05:32Z",
+"updated":"2026-12-20T02:10:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77371,7 +77371,7 @@
 {
 "id":"suspilnecherkasy/78101/cherkasy",
 "first_t":"2026-12-20T02:05:28+00:00",
-"last_t":"2026-12-20T02:05:28+00:00",
+"last_t":"2026-12-20T02:06:00+00:00",
 "place_key":"cherkasy",
 "city":"Cherkasy",
 "region":"Cherkasy",
@@ -77390,10 +77390,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81300,
+"t":"2026-12-20T02:06:00+00:00",
+"url":"https://t.me/suspilnenews/81300",
+"text":"У Черкасах чутно звуки вибухів, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

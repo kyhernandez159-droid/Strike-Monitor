@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T02:05:32Z",
+"updated":"2026-12-20T02:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -51367,6 +51367,34 @@
 ],
 "url":"https://t.me/kpszsu/106546",
 "text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
+},
+{
+"t":"2026-12-20T02:07:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211282",
+"text":"Пуск КАБ з під Токмаку вектор Комишуваха"
+},
+{
+"t":"2026-12-20T02:07:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/244572",
+"text":"Пуск КАБ на Таврійське/сусідів"
 }
 ]
 }
