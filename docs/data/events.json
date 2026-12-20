@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T19:30:26Z",
+"updated":"2026-12-20T19:32:48Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -82779,7 +82779,7 @@
 {
 "id":"zoda_gov_ua/70199/zaporizhzhia",
 "first_t":"2026-12-20T19:30:01+00:00",
-"last_t":"2026-12-20T19:30:01+00:00",
+"last_t":"2026-12-20T19:31:42+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -82787,8 +82787,8 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
-"residential",
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -82801,13 +82801,34 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179757,
+"t":"2026-12-20T19:30:43+00:00",
+"url":"https://t.me/info_zp/179757",
+"text":"❗ Ворог атакував Заводський район міста. Постраждала 71-річна жінка. \nТакож внаслідок російської атаки пошкоджено будинок та оселі поруч, - ЗОВА",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5542,
+"t":"2026-12-20T19:31:42+00:00",
+"url":"https://t.me/ProZaporizhzhia/5542",
+"text":"Внаслідок ворожого удару поранено людину. Ворог атакував Заводський район міста. Постраждала 71-річна жінка, їй надають необхідну допомогу – ОВА \n\nТакож внаслідок російської атаки пошкоджено будинок та оселі поруч.\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Zavodskyi",
 "confirm":{
 "official":[
 "zoda_gov_ua"
-]
+],
+"sources":3
 }
 }
 ]
