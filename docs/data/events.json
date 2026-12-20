@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T07:10:25Z",
+"updated":"2026-12-20T07:15:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -78783,7 +78783,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244806"
 }
 ],
 "district":null,
@@ -78812,7 +78813,8 @@
 "text":"Знову вибух !",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211622"
 },
 {
 "ch":"operatyvnohlep",
@@ -78822,7 +78824,8 @@
 "text":"Вибух ще один",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244812"
 },
 {
 "ch":"dnepr_operativ",
@@ -78832,7 +78835,8 @@
 "text":"🥺 Запоріжжя потерпає від російських обстрілів: за попередню добу загинули 4 людини, ще 65 поранені, серед них — 2 дітей, – ДСНС\n\n▪️В обласному центрі надзвичайники ліквідували загоряння 11 легкових автомобілів, домашніх речей у кімнаті на третьому поверсі житлового будинку та господарчої споруди.\n\n▪️У передмісті горів триповерховий житловий будинок.\n\nСапери ДСНС вилучили та знищили 2 вибухонебезпе",
 "role":"local",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/A1AzZiqye0YPepRu4ip6tlX11ah6oZPvKzhFa3qesSonnvDmuB385sifXHGaDEsL1LFjJyltT_1JIWK92ja3dtZiPnKgzqQo20ftqbENTOtNUrUceJHw6sgWDTUt8wQ4fDo4sLikjPLAkYchojOqWT49kr4Mx5U1FmaMFae5HS5eSv2kma_tSwixvghfnR9EDoSEHVly_J8a6ehYQIj8nRGd2-k8ZFKSSc8hTcd3xZHYjcubWCMB-wF-hM0tf0i-C0ihcrRcN9YTfOoOzRVbLiAir0QIk2JiJ-m11ayniY587QEmUKt_ZS9H0TaZHjBL48TGmwC8BvTSJidyUezOfQ"
+"thumb":"https://cdn4.telesco.pe/file/A1AzZiqye0YPepRu4ip6tlX11ah6oZPvKzhFa3qesSonnvDmuB385sifXHGaDEsL1LFjJyltT_1JIWK92ja3dtZiPnKgzqQo20ftqbENTOtNUrUceJHw6sgWDTUt8wQ4fDo4sLikjPLAkYchojOqWT49kr4Mx5U1FmaMFae5HS5eSv2kma_tSwixvghfnR9EDoSEHVly_J8a6ehYQIj8nRGd2-k8ZFKSSc8hTcd3xZHYjcubWCMB-wF-hM0tf0i-C0ihcrRcN9YTfOoOzRVbLiAir0QIk2JiJ-m11ayniY587QEmUKt_ZS9H0TaZHjBL48TGmwC8BvTSJidyUezOfQ",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120201"
 }
 ],
 "district":null,
@@ -78888,6 +78892,60 @@
 "confirm":{
 "sources":3
 }
+},
+{
+"id":"suspilne.media/1467768/region:Sumy",
+"first_t":"2026-12-20T07:12:45Z",
+"last_t":"2026-12-20T07:12:45Z",
+"place_key":"region:Sumy",
+"city":null,
+"region":"Sumy",
+"country":"UA",
+"lat":50.9,
+"lon":34.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1467768,
+"t":"2026-12-20T07:12:45Z",
+"url":"https://suspilne.media/sumy/1467768-cerez-rosijski-obstrili-na-sumsini-postrazdali-troe-civilnih/",
+"text":"Через російські обстріли на Сумщині постраждали троє цивільних. З ранку 19 грудня до ранку 20 грудня російські війська здійснили 35 обстрілів по 14 населених пунктах Сумської області. Найбільше обстрілів зафіксовано у Сумському та Шосткинському районах",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/244830/zaporizhzhia",
+"first_t":"2026-12-20T07:13:57+00:00",
+"last_t":"2026-12-20T07:13:57+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":244830,
+"t":"2026-12-20T07:13:57+00:00",
+"url":"https://t.me/operatyvnohlep/244830",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }

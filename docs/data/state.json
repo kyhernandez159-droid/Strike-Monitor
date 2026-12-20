@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":211650,
-"operatyvnohlep":244826,
-"info_zp":179627,
+"eyes_everywhere_ua":211659,
+"operatyvnohlep":244831,
+"info_zp":179628,
 "suspilnezaporizhzhya":66476,
 "yuzhny_front_ZOV":29128,
-"kpszsu":106614,
+"kpszsu":106617,
 "suspilnenews":81310,
 "astrapress":134436,
 "zoda_gov_ua":70177,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23515,
 "chernigivskaODA":33434,
 "khersonskaODA":73864,
-"dsns_telegram":83562,
+"dsns_telegram":83566,
 "Ukrenergo":5752,
 "truexanewsua":150817,
 "monitorwarr":44289,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78108,
 "suspilnekherson":85813,
 "suspilnelviv":30841,
-"belgorod01":106721,
+"belgorod01":106722,
 "kurskadm":114397,
 "ivan_fedorov_zp":49498,
 "prozaporizhzhia":5510,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-20T02:28:30+00:00",
-"last_t":"2026-12-20T07:02:11Z",
+"last_t":"2026-12-20T07:13:57Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -73,6 +73,7 @@
 "operatyvnohlep/244740/zaporizhzhia",
 "operatyvnohlep/244793/zaporizhzhia",
 "operatyvnohlep/244806/zaporizhzhia",
+"operatyvnohlep/244830/zaporizhzhia",
 "suspilnezaporizhzhya/66470/zaporizhzhia",
 "zoda_gov_ua/70177/zaporizhzhia"
 ],
@@ -258,17 +259,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-20T07:10:25Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-20T07:15:21Z",
+"errors":[],
 "firms_last":"2026-12-20T06:55:17Z",
-"archive_queue":[
-"https://t.me/operatyvnohlep/244806",
-"https://t.me/eyes_everywhere_ua/211622",
-"https://t.me/operatyvnohlep/244812",
-"https://t.me/dnepr_operativ/120201"
-],
+"archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -677,11 +671,15 @@
 "https://t.me/operatyvnohlep/244754":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244754",
 "https://t.me/eyes_everywhere_ua/211543":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211543",
 "https://t.me/info_zp/179617":"https://web.archive.org/web/2/https://t.me/info_zp/179617",
-"https://t.me/operatyvnohlep/244793":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244793"
+"https://t.me/operatyvnohlep/244793":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244793",
+"https://t.me/operatyvnohlep/244806":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244806",
+"https://t.me/eyes_everywhere_ua/211622":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/211622",
+"https://t.me/operatyvnohlep/244812":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/244812",
+"https://t.me/dnepr_operativ/120201":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120201"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1467762
+"suspilne.media":1467768
 },
 "frontline_last":"2026-12-20T03:45:36Z",
 "geoconfirmed_last":"2026-12-20T06:50:20Z",
