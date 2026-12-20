@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T05:30:24Z",
+"updated":"2026-12-20T05:35:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -52738,6 +52738,120 @@
 ],
 "url":"https://t.me/operatyvnohlep/244732",
 "text":"Новий 🏍 БпЛА курсом на Лисогірку"
+},
+{
+"t":"2026-12-20T05:33:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/211503",
+"text":"Новий реактивний з Донецька курсом на Токмак"
+},
+{
+"t":"2026-12-20T05:32:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66471",
+"text":"Реактивний БпЛА курсом на Запоріжжя з півдня, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-20T05:31:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106588",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-20T05:32:07+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106589",
+"text":"🛵 Київщина: БпЛА курсом на Білу Церкву."
+},
+{
+"t":"2026-12-20T05:31:08+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Nikopol",
+"lat":47.567,
+"lon":34.395,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/dnipropetrovskaODA/34170",
+"text":"Дніпропетровщина\n20 грудня\n7:30\n\nПід ворожими атаками перебували два райони області. Росіяни застосували авіабомби, безпілотники та FPV-дрони.\n\n▪️Нікопольський "
+},
+{
+"t":"2026-12-20T05:31:08+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/dnipropetrovskaODA/34170",
+"text":"Дніпропетровщина\n20 грудня\n7:30\n\nПід ворожими атаками перебували два райони області. Росіяни застосували авіабомби, безпілотники та FPV-дрони.\n\n▪️Нікопольський "
+},
+{
+"t":"2026-12-20T05:32:41+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Nikopol",
+"lat":47.567,
+"lon":34.395,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/dnepr_operativ/120197",
+"text":"❗️Під ворожими атаками перебували два райони області. Росіяни застосували авіабомби, безпілотники та FPV-дрони, – ДніпроОВА \n\n▪️Нікопольський район. У Нікополі "
+},
+{
+"t":"2026-12-20T05:32:41+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/dnepr_operativ/120197",
+"text":"❗️Під ворожими атаками перебували два райони області. Росіяни застосували авіабомби, безпілотники та FPV-дрони, – ДніпроОВА \n\n▪️Нікопольський район. У Нікополі "
 }
 ]
 }
