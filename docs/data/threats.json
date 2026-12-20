@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T13:50:19Z",
+"updated":"2026-12-20T13:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -56253,6 +56253,72 @@
 ],
 "url":"https://t.me/poltavskaoda/79457",
 "text":"Дуже заслуговують на відзначення наші українські Сили оборони та безпеки і за стабільну ситуацію на фронті – стабільне ураження окупанта, – і за далекобійні сан"
+},
+{
+"t":"2026-12-20T13:49:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212119",
+"text":"Реактивний від Миролюбівки на Вільнянськ"
+},
+{
+"t":"2026-12-20T13:52:54+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212130",
+"text":"Реактивний від Херсонщини на Дніпрорудне"
+},
+{
+"t":"2026-12-20T13:51:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106660",
+"text":"🏍 Харківщина: реактивний БпЛА курсом на Барвінкове"
+},
+{
+"t":"2026-12-20T13:54:37+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106661",
+"text":"🏍 Донеччина: реактивний БпЛА на Краматорськ"
+},
+{
+"t":"2026-12-20T13:52:40+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108959",
+"text":"Реактивний БпЛА курсом на Барвінкове — Повітряні сили"
 }
 ]
 }
