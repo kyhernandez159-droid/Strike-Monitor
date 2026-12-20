@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:20:35Z",
+"updated":"2026-12-20T08:25:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54273,6 +54273,90 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211720",
 "text":"Молнія Дубовка"
+},
+{
+"t":"2026-12-20T08:20:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211722",
+"text":"БпЛА Малий"
+},
+{
+"t":"2026-12-20T08:20:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211723",
+"text":"Лахті, Молнія"
+},
+{
+"t":"2026-12-20T08:22:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211729",
+"text":"Піски акустично фпв, але над містом фіксуються і перехоплювачі."
+},
+{
+"t":"2026-12-20T08:24:11+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211730",
+"text":"Не фіксуємо КАБи по місту.\n\nНаразі група КАБ рухається на Покровське (Дніпропетровщина).\n\nВектор загрозливий для Софіївки."
+},
+{
+"t":"2026-12-20T08:20:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244859",
+"text":"Дубовка – уважно по БпЛА «Молнія»"
+},
+{
+"t":"2026-12-20T08:21:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244860",
+"text":"Автовокзал та Малий – уважно по FPV"
 }
 ]
 }
