@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T03:40:19Z",
+"updated":"2026-12-20T03:45:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -77819,7 +77819,7 @@
 {
 "id":"suspilnezaporizhzhya/66470/zaporizhzhia",
 "first_t":"2026-12-20T03:39:20+00:00",
-"last_t":"2026-12-20T03:39:20+00:00",
+"last_t":"2026-12-20T03:42:39+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -77839,10 +77839,22 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66470"
+},
+{
+"ch":"suspilnenews",
+"id":81305,
+"t":"2026-12-20T03:42:39+00:00",
+"url":"https://t.me/suspilnenews/81305",
+"text":"До восьми зросла кількість поранених через російські удари по Дніпровському району Запоріжжя.\n\nСеред травмованих шість жінок та два чоловіки, повідомив т.в.о. очільника ОВА Семікін.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
