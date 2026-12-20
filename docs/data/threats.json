@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:25:28Z",
+"updated":"2026-12-20T08:30:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -54357,6 +54357,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/244860",
 "text":"Автовокзал та Малий – уважно по FPV"
+},
+{
+"t":"2026-12-20T08:27:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/211733",
+"text":"Молнія повз Канівське на Розумівку"
+},
+{
+"t":"2026-12-20T08:28:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/211735",
+"text":"Пуски КАБ з-під ТОТ Малинівки курсом на Новомиколаївку."
+},
+{
+"t":"2026-12-20T08:27:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/244861",
+"text":"Розумівка – уважно по БпЛА «Молнія»"
 }
 ]
 }

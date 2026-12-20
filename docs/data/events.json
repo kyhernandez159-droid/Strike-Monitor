@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T08:25:28Z",
+"updated":"2026-12-20T08:30:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -79666,7 +79666,7 @@
 {
 "id":"eyes_everywhere_ua/211726/zaporizhzhia",
 "first_t":"2026-12-20T08:22:09+00:00",
-"last_t":"2026-12-20T08:22:09+00:00",
+"last_t":"2026-12-20T08:25:41+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -79685,10 +79685,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81318,
+"t":"2026-12-20T08:25:41+00:00",
+"url":"https://t.me/suspilnenews/81318",
+"text":"Двоє людей, чоловік та жінка, загинули, ще четверо дістали поранення внаслідок російської атаки безпілотниками на Вознесенівський та Хортицький райони Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
-"district":null,
-"confirm":{}
+"district":"Voznesenivskyi",
+"confirm":{
+"sources":2
+}
 }
 ]
 }
