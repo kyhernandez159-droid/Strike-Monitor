@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-20T16:00:29Z",
+"updated":"2026-12-20T16:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -56733,6 +56733,46 @@
 ],
 "url":"https://t.me/suspilnepoltava/56865",
 "text":"Полтава: реактивний БпЛА в напрямку міста. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-20T16:00:10+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212250",
+"text":"Реактивні:\n1 на Дніпропудне з півдня\n2 вилітають на Донеччину вздовж ЛБЗ\n1 Хортицький"
+},
+{
+"t":"2026-12-20T16:03:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212259",
+"text":"Невстановлений БпЛА на Новомиколаївку"
+},
+{
+"t":"2026-12-20T16:02:19+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106670",
+"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморськ"
 }
 ]
 }
