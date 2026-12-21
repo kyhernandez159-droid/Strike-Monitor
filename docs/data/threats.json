@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T09:10:22Z",
+"updated":"2026-12-21T09:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60849,6 +60849,74 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212792",
 "text":"Реактивний повз ТОТ Копані на ТОТ Василівка."
+},
+{
+"t":"2026-12-21T09:09:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212794",
+"text":"Невстановлений БпЛА від Новосергіївки до Новослобідки"
+},
+{
+"t":"2026-12-21T09:14:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212798",
+"text":"Новий реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-21T09:10:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245634",
+"text":"БпЛА курсом на Новослобідку з Півдня"
+},
+{
+"t":"2026-12-21T09:11:40+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106785",
+"text":"🏍 Реактивний БпЛА курсом на Одесу."
+},
+{
+"t":"2026-12-21T09:14:01+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84928",
+"text":"❗️\"Реактивний БпЛА курсом на Одесу\", — повідомили Повітряні Сили ЗС України."
 }
 ]
 }
