@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T12:55:18Z",
+"updated":"2026-12-21T13:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -740,48 +740,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/203407",
 "text":"Пуски КАБ з-під Токмаку курсом на Комишуваху"
-},
-{
-"t":"2026-12-14T12:55:19+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnepoltava/56677",
-"text":"Україна фіксує нове гальмування постачання перехоплювачів проти російських ракет — тепер уже не лише для систем Patriot, а й для NASAMS, заявив президент Зеленс",
-"avn":null
-},
-{
-"t":"2026-12-14T12:58:43+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/104985",
-"text":"🏍 Кіровоградщина: реактивний БпЛА повз/на Компаніївку курсом на захід.",
-"avn":null
-},
-{
-"t":"2026-12-14T13:00:01+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/104986",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Баришівку.",
-"avn":null
 },
 {
 "t":"2026-12-14T13:00:42+00:00",
@@ -61823,6 +61781,48 @@
 ],
 "url":"https://t.me/kpszsu/106819",
 "text":"🛵🏍 БпЛА над Запоріжжям."
+},
+{
+"t":"2026-12-21T12:56:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245743",
+"text":"«Молнія» над Островом"
+},
+{
+"t":"2026-12-21T12:57:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245747",
+"text":"«Молнія» на Дубовку/Набережну"
+},
+{
+"t":"2026-12-21T12:59:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245749",
+"text":"Без фіксації реактива та «Молнії», чисто"
 }
 ]
 }
