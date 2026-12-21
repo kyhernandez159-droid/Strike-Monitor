@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212801,
-"operatyvnohlep":245636,
-"info_zp":179800,
+"eyes_everywhere_ua":212803,
+"operatyvnohlep":245637,
+"info_zp":179801,
 "suspilnezaporizhzhya":66534,
 "yuzhny_front_ZOV":29148,
 "kpszsu":106787,
@@ -14,10 +14,10 @@
 "odeskaODA":23300,
 "VA_Kyiv":23522,
 "chernigivskaODA":33438,
-"khersonskaODA":73927,
+"khersonskaODA":73929,
 "dsns_telegram":83611,
 "Ukrenergo":5754,
-"truexanewsua":150851,
+"truexanewsua":150854,
 "monitorwarr":44291,
 "mod_russia":70152,
 "opershtab23":17359,
@@ -29,10 +29,10 @@
 "kharkivlife":163711,
 "ihor_terekhov":5237,
 "suspilnednipro":75874,
-"dnepr_operativ":120246,
+"dnepr_operativ":120252,
 "vilkul":19180,
 "suspilneodesa":84928,
-"odesa_infoo":78993,
+"odesa_infoo":79021,
 "vitaliy_klitschko":8467,
 "suspilnesumy":49979,
 "suspilnemykolaiv":81197,
@@ -44,7 +44,7 @@
 "belgorod01":106755,
 "kurskadm":114421,
 "ivan_fedorov_zp":49499,
-"prozaporizhzhia":5548,
+"prozaporizhzhia":5549,
 "AMK_Mapping":42274,
 "GeneralStaffZSU":43247
 },
@@ -222,16 +222,19 @@
 "updates_sent":[]
 },
 "UA|Kherson":{
-"first_t":"2026-12-19T10:45:01+00:00",
-"last_t":"2026-12-19T10:45:01Z",
+"first_t":"2026-12-21T08:35:24+00:00",
+"last_t":"2026-12-21T09:29:30Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"khersonskaODA/73833/kherson"
+"khersonskaODA/73926/kherson",
+"khersonskaODA/73927/kherson",
+"khersonskaODA/73928/kherson",
+"khersonskaODA/73929/kherson"
 ],
-"alerted_at":"2026-12-19T10:50:35Z",
+"alerted_at":"2026-12-21T09:30:27Z",
 "updates_sent":[]
 },
 "RU|Kursk":{
@@ -274,7 +277,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T09:25:19Z",
+"last_run":"2026-12-21T09:30:27Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -695,7 +698,12 @@
 "https://t.me/dnepr_operativ/120201":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120201",
 "https://t.me/dnepr_operativ/120210":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120210",
 "https://t.me/operatyvnohlep/245039":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/245039",
-"https://t.me/info_zp/179775":"https://web.archive.org/web/2/https://t.me/info_zp/179775"
+"https://t.me/info_zp/179775":"https://web.archive.org/web/2/https://t.me/info_zp/179775",
+"https://t.me/khersonskaODA/73926":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73926",
+"https://suspilne.media/kherson/1468061-u-hersoni-do-likarni-zvernuvsa-26-ricnij-colovik-akij-potrapiv-pid-obstril-19-grudna/":"https://web.archive.org/web/2/https://suspilne.media/kherson/1468061-u-hersoni-do-likarni-zvernuvsa-26-ricnij-colovik-akij-potrapiv-pid-obstril-19-grudna/",
+"https://t.me/khersonskaODA/73927":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73927",
+"https://t.me/khersonskaODA/73928":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73928",
+"https://t.me/khersonskaODA/73929":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73929"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
