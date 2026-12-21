@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T06:45:22Z",
+"updated":"2026-12-21T06:50:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -59912,6 +59912,58 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212645",
 "text":"1 реактивний курсом до Василівки \n1 реактивний курсом до ТОТ Михайлівка"
+},
+{
+"t":"2026-12-21T06:47:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212647",
+"text":"Ще один реактивний від Гуляйполе курсом до Жовтої Кручи"
+},
+{
+"t":"2026-12-21T06:49:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212650",
+"text":"Ще один реактивний від ТОТ Михайлівка курс Комишуваха"
+},
+{
+"t":"2026-12-21T06:47:28+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106764",
+"text":"🏍 Хмельниччина: реактивний БпЛА на Волочиськ, курс Тернопільщина"
+},
+{
+"t":"2026-12-21T06:47:28+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106764",
+"text":"🏍 Хмельниччина: реактивний БпЛА на Волочиськ, курс Тернопільщина"
 }
 ]
 }
