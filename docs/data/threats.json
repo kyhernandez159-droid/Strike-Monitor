@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T08:55:29Z",
+"updated":"2026-12-21T09:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -712,20 +712,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/237242",
 "text":"Пуски КАБ вектором на Комишуваху/Зарічне"
-},
-{
-"t":"2026-12-14T08:59:08+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8195",
-"text":"Отбой опасности атаки БПЛА в регионе!",
-"avn":null
 },
 {
 "t":"2026-12-14T09:02:10+00:00",
@@ -60731,6 +60717,74 @@
 ],
 "url":"https://t.me/kharkivlife/163711",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-21T08:55:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212782",
+"text":"Ударний БпЛА на Хортицький з півдня."
+},
+{
+"t":"2026-12-21T08:58:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212784",
+"text":"Реактивний над Хортицьким курс Новослобідка"
+},
+{
+"t":"2026-12-21T08:59:01+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212785",
+"text":"Загальна:\n\nБпЛА над Хортицьким.\n\nРеактив повз Верхню Криницю на русло\n\nРеактивний повз Юрківку на Щасливе\n\nРеактивний південніше ТОТ Михайлівки на захід.\n\nНовий"
+},
+{
+"t":"2026-12-21T08:56:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245624",
+"text":"Додатково БпЛА в бік Хортицького"
+},
+{
+"t":"2026-12-21T08:58:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245626",
+"text":"🏍 БпЛА на Новослобідку"
 }
 ]
 }
