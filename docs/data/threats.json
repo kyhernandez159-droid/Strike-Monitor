@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T22:55:17Z",
+"updated":"2026-12-21T23:00:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,72 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T22:56:25+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105043",
-"text":"🏍 Чернігівщина: реактивний БпЛА на Холми з півночі",
-"avn":null
-},
-{
-"t":"2026-12-14T22:56:57+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163074",
-"text":"1 реактивний БпЛА над Харковом вектор Журавлівка \n\nПеребувайте в укриттях\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-14T22:57:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/238975",
-"text":"Реактивний з ТОТ на Червонодніпровку",
-"avn":null
-},
-{
-"t":"2026-12-14T22:57:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204136",
-"text":"Реактивний над Дніпрорудним на Василівку",
-"avn":null
-},
-{
-"t":"2026-12-14T22:59:44+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105044",
-"text":"🏍 Харків - реактивний БпЛА над містом.",
-"avn":null
 },
 {
 "t":"2026-12-14T23:01:06+00:00",
@@ -63308,6 +63242,20 @@
 ],
 "url":"https://t.me/kpszsu/106897",
 "text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Юріївку, Шахтарське."
+},
+{
+"t":"2026-12-21T22:58:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213648",
+"text":"ФПВ ще в повітрі на околицях Смоляного !"
 }
 ]
 }
