@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T06:35:17Z",
+"updated":"2026-12-21T06:40:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -59858,6 +59858,48 @@
 ],
 "url":"https://t.me/kharkivlife/163701",
 "text":"1 реактивний БпЛА на Основу\n\nupd: На Жихор \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-21T06:38:31+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106761",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Ізяслав."
+},
+{
+"t":"2026-12-21T06:39:19+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106762",
+"text":"🏍 Харківщина: Реактивні БпЛА курсом на Старий Мерчик, Бірки."
+},
+{
+"t":"2026-12-21T06:39:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106763",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Софіївку."
 }
 ]
 }
