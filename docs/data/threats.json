@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T07:10:20Z",
+"updated":"2026-12-21T07:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60082,6 +60082,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/245566",
 "text":"🏍 БпЛА від Українки в бік Вільнянська"
+},
+{
+"t":"2026-12-21T07:13:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245569",
+"text":"🏍 БпЛА на Малокатеринівку/Приморське"
+},
+{
+"t":"2026-12-21T07:14:42+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106766",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Тростянець."
+},
+{
+"t":"2026-12-21T07:11:25+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163707",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
