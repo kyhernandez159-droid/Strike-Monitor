@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T09:50:20Z",
+"updated":"2026-12-21T09:55:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -712,20 +712,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/237242",
 "text":"Пуски КАБ вектором на Комишуваху/Зарічне"
-},
-{
-"t":"2026-12-14T09:54:29+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kharkivlife/163058",
-"text":"Додалась загроза пусків балістики з БНР\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-14T11:53:21+00:00",
@@ -61095,6 +61081,34 @@
 ],
 "url":"https://t.me/kpszsu/106790",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Іванків."
+},
+{
+"t":"2026-12-21T09:53:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212823",
+"text":"Пуски КАБ з-під Токмаку курсом на Таврійське"
+},
+{
+"t":"2026-12-21T09:53:44+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106792",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Малин."
 }
 ]
 }
