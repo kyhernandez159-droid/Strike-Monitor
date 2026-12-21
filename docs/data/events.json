@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T15:25:18Z",
+"updated":"2026-12-21T15:30:40Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -86458,7 +86458,7 @@
 {
 "id":"suspilnezaporizhzhya/66561/zaporizhzhia",
 "first_t":"2026-12-21T15:15:50+00:00",
-"last_t":"2026-12-21T15:16:40+00:00",
+"last_t":"2026-12-21T15:30:05+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -86466,9 +86466,12 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
+"civilian",
 "industry"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnezaporizhzhya",
@@ -86499,6 +86502,46 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":213096,
+"t":"2026-12-21T15:26:05+00:00",
+"url":"https://t.me/eyes_everywhere_ua/213096",
+"text":"Оченята, ваша інформація може бути дуже важливою!\n\nПобачили ворожий дрон, стали свідками вибуху, помітили пожежу чи зафіксували щось незвичне? Маєте фото або відео події?\n\n📩 Надсилайте інформацію в наш бот: @Eyes88UA_bot\n\nКожне ваше повідомлення ми переглядаємо та перевіряємо. Навіть деталь, яка здається вам незначною, може допомогти встановити обставини події або вчасно попередити інших про небез",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"info_zp",
+"id":179900,
+"t":"2026-12-21T15:26:07+00:00",
+"url":"https://t.me/info_zp/179900",
+"text":"ВИБУХИ",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81375,
+"t":"2026-12-21T15:29:56+00:00",
+"url":"https://t.me/suspilnenews/81375",
+"text":"Вісім людей дістали поранення внаслідок російської атаки на Олександрівський район Запоріжжя. Про це повідомив керівник ОВА Семікін. Пошкоджень зазнали два поверхи гуртожитку та скління корпусу університету.\n\nЩе двоє людей постраждали через удар по Заводському району міста.",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YXsz9H9CTdi3uVllNQhfsmp41e_ajwwgSH3BUM_GJbKs4KUwjTJKyhihNo8ClGJAsWGbOEju-4SMrurHz6KVBiGQHRbcThCjt8Gvoltn6zxSI5Eqm_AzhH6VafoCopyj5f7aDxvV45zqWnDxSlKLb1lMu-Pj-jwg9MIUepcDyQiV84WzqQSkNmdqEutRELIm_fbAswvxVCyZc82Cg-Ie6-p1tzECwFHND_o68bt6Li5qpukJky8cUManJbGIC_0843FFUhygQ0kEofSm2gTR5J8Zy1JL7wzkfLld4UXwlHQ8TO9AD3zVHZadfl1qZksazYy47EahcvzRGVSa8QWqXg.jpg"
+},
+{
+"ch":"astrapress",
+"id":134525,
+"t":"2026-12-21T15:30:05+00:00",
+"url":"https://t.me/astrapress/134525",
+"text":"Восемь человек ранены в результате российского удара по Александровскому району Запорожья, — ОВА\n\nПовреждены 7 и 8 этажи общежития и остекление соседнего корпуса университета.\n\nКроме того, две женщины пострадали в ходе атаки на Заводской район.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/dIW_jKa5pizvjGmLlFz-gE1ZPRwqR1C71K00hcoHJl8XJhcbIUJAG8o0gO6lofD8cKY_CgdB9YAwDPnE-Scmog8uYQ4bZ-aOIfX3pf_bpnryjUx5vgcQNI5z2Bl6Gpns6CwAHM91g1VRDv1lpprD2P0xKpoNFkp6TJ8HVy_-1Sqq2bX49AX-rm_Z-4UTSLWeEFPafde_v0_olG7tJ7GOWJqzddTDyvYVMKJX3aFdhzGUh4Pim8YWJOL3ZWpmHc68u6vcqBN__BrsUYH7fnT5adlPejfxm_6d2QtDxmERKn74ty66CPq6Q-1Ge_sqW-eQtF-v1aTkDuSTdM9mzHmckw.jpg"
 }
 ],
 "district":"Zavodskyi",
@@ -86506,7 +86549,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":7
 }
 },
 {
