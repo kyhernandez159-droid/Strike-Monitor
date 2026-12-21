@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T05:50:17Z",
+"updated":"2026-12-21T05:55:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69851,7 +69851,7 @@
 "text":"‼️Наслідки ворожої атаки на Запоріжжя\n\n#russiaisaterroriststate",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/KfAxNXe3ElCPgWLnF4rJiFNY3Q0VMRHvGJg8FBiC9SowR2kojkJKVAAcW7CL6XySk0bsi2rF_AZDgb3Ujms8fzDbsvpgwyUCvLGJP1GjxZk4gPYYt23Xtvy5f-ILQjvu3Qg8X7LtVMDBWEBrW319_RTU23z7OSfNokvXOdKRv1z7djGK5UGjWG8iI-zXcnikeY3ZCdksp1gf131eO74NuOXHXVAgeWceoZQ4YJFUIh-mNLspnee3nMXle50Kh6lEwcv7VmmfsqqsHW0yM5LZ3ZXF0GrtfHqAgen3QoQVzlCBLerPvZSwTXRbImlRLQgeAfcOnQ6F3o9BU-xfsUvkYQ.jpg",
+"thumb":"https://cdn4.telesco.pe/file/WKGNCk0dQGLw4Fo9ZFFECjaiK6pgqRaQjtx4jkvkGq2JU-RZlfNo_rrSz7OeZrJ74XAbys4FSR9HZOGbaf2zL6x_54adRY9kc-PHHlOM3352hDTk3T56Ad9deBaWLyL1769x-ffyryghA5vBP9nhtE2qhKfHnJXd9BCam9CUxX4nCmmZ3-DIvnTtjGBJ61qP5px3WxPOmyIyH5mIqWkAjc5C5QweARXvwGXhoBUMrI2HdZz5UI7v7EL-PeL8VYynu4SmltyN7TiRclzAedpAlVtV9S7tn0mCKtIoN-2PDQUwJ1-VgheL61BtVzFXxeUmECRO6g1LGYFwQvuh_Vyd0Q.jpg",
 "followup":true
 },
 {
@@ -83185,7 +83185,7 @@
 {
 "id":"poltavskaoda/79475/region:Poltava",
 "first_t":"2026-12-21T05:22:24+00:00",
-"last_t":"2026-12-21T05:22:24+00:00",
+"last_t":"2026-12-21T05:52:20+00:00",
 "place_key":"region:Poltava",
 "city":null,
 "region":"Poltava",
@@ -83208,13 +83208,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnepoltava",
+"id":56869,
+"t":"2026-12-21T05:52:20+00:00",
+"url":"https://t.me/suspilnepoltava/56869",
+"text":"❗️У Полтавському районі зафіксовано падіння БпЛА. Вибуховою хвилею та уламками пошкоджено 4 житлові будинки, господарчу споруду та 2 автомобілі. Без травмованих. Про це у своєму Telegram-каналі повідомив начальник Полтавської ОВА Віталій Дяківнич.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "poltavskaoda"
-]
+],
+"sources":2
 }
 },
 {

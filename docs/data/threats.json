@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T05:50:17Z",
+"updated":"2026-12-21T05:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -59590,6 +59590,62 @@
 ],
 "url":"https://t.me/kharkivlife/163699",
 "text":"БПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-21T05:51:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212619",
+"text":"БПЛА Новотаврійське курс Бекарівка"
+},
+{
+"t":"2026-12-21T05:53:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245518",
+"text":"Невстановлений БпЛА курсом на Бекарівку"
+},
+{
+"t":"2026-12-21T05:51:46+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106756",
+"text":"🏍 Харківщина: реактивні БпЛА повз Краснопавлівку у західному напрямку"
+},
+{
+"t":"2026-12-21T05:52:31+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106757",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом Нову Борову/Хорошів."
 }
 ]
 }
