@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T20:40:19Z",
+"updated":"2026-12-21T20:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -854,44 +854,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204039",
 "text":"Пуски КАБ курсом на Веселянку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T20:41:18+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204040",
-"text":"Реактивний з Донеччини на Любицьке",
-"avn":null
-},
-{
-"t":"2026-12-14T20:44:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178700",
-"text":"❗ Загроза КАБ",
-"avn":null
-},
-{
-"t":"2026-12-14T20:44:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204045",
-"text":"Реактивний повертається на Нове Запоріжжя",
-"avn":null
 },
 {
 "t":"2026-12-14T20:46:55+00:00",
