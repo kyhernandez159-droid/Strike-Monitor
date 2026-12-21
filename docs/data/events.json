@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T11:00:30Z",
+"updated":"2026-12-21T11:05:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -80316,7 +80316,7 @@
 "text":"Хто обстрілював Сумщину КАБами?\n\n«Телебачення Торонто» деанонімізувало російського льотчика, якого в Росії знають як Тимура Польового. Він автор Telegram-каналу Aviahub. Його справжнє ім'я — Руслан Попов. Чоловік одружений, має дворічну доньку. Цьогоріч йому виповнилося 30 років.\n\nУ розслідуванні льотчика пов'язують з ударами керованими авіабомбами по Сумах та Білопіллю у 2024 році. Внаслідок одно",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/o3nLz1k-_2vJZiPEI7yDVKYYy0LG4aXH8NqK9Pu9OAf9EAZ-JO6xhR3TtXOYsnSLu1_XSNUZ1GqmuU64tBVJGzUqz59M6ou1X9M74fwppXmpE1QNYBOGNatdJKeX2-8oKLuD5MjDJe5Lf3fRnS5w9lKHPmbtH3hNBnoVBnvm67L2eU53rk6roCVlzH7upLjGKbER94VYu_WNq8g19TCY2htyfUB8yMcPi9AlDjIT7b6jjwu04bc7B61_5ZcrLBSnr9M6P7EvOuhUhFKEUBoVh8fsC-I-w8sEANvhQBiK8uVfH8S6-eo39eVgKOZoI7-QkLxt8_uuqCL-c4YleldFFA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Lpt8ZAW7MdrhGgYEWLOYe1qJm8YHQatdUMRg-sb5Q1maQGkzJbo-2Q4DkoDvt4VdZCoUANqPZ7GmsY3HjvOTHLmZwlBNgNuJD6RDWzwu2KuXbpEiA7ZCZV3GbEuHHtL4_ne393ECdDISfi5M62iZc3rBoAPYwADS15IUAmS1KtmtWdut9nqRlGCCxZN4sUnxE-YfzgT2rKXhIZlfIoxpuY1afcd3pMSexk_UwHrT5Upqaeuv7VT_epDX0M4JEXyZUaeiquSv2bXJRzvKIuPVHF2_9ItovhjB9SqpJ1NqOZGkw4r3AOS4nHskumRS9mGxTHLGD9RmNUaF1g395yMW1w.jpg"
 }
 ],
 "district":null,
@@ -84404,7 +84404,7 @@
 {
 "id":"khersonskaODA/73932/kherson",
 "first_t":"2026-12-21T10:42:21+00:00",
-"last_t":"2026-12-21T10:42:21+00:00",
+"last_t":"2026-12-21T11:01:44Z",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -84427,13 +84427,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1468148,
+"t":"2026-12-21T11:01:44Z",
+"url":"https://suspilne.media/kherson/1468148-rosijskij-dron-atakuvav-avtivku-v-centri-hersona-poranena-75-ricna-zinka/",
+"text":"Російський дрон атакував автівку в центрі Херсона: поранена 75-річна жінка. 21 грудня близько 11:50 російський безпілотник атакував автівку у середмісті Херсона. Поранена 75-річна місцева жителька. Вона у лікарні",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "khersonskaODA"
-]
+],
+"sources":2
 }
 },
 {
@@ -84487,6 +84498,35 @@
 "role":"national",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/KPoBSccKLvLHB0KJpSM1qjDX8IsAbbugH-dN0HMoM7ycfF7FrShCcKtJStro1iJckEXvWsDDKo1WoGRKHb-1XXBwFaxk1MEbOMC39HGGuikaHUdCPzyF1kdBs9IIJM9pGTXkuOtQwoG3Zf5pgJSUZUJsfx_D1b3W4te8ILSP8mrslUPasr0tzD1-nQFEmxy72b2Cen-n56xWuD3slz9ud8DTJArKxnQ6C9RWGxRtQo1YG0ohnh9S8op-qb3dMRU3gO2hC6PdGWfor-Pg5WRwXicT7jmfqFtBFfe6scHt0D2W0ggAHcYkOKQATmmZUWp5un0OI7TVQbrvll5dzZ_Qvg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/108993/region:Kharkiv",
+"first_t":"2026-12-21T11:05:00+00:00",
+"last_t":"2026-12-21T11:05:00+00:00",
+"place_key":"region:Kharkiv",
+"city":null,
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.6,
+"lon":36.5,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":108993,
+"t":"2026-12-21T11:05:00+00:00",
+"url":"https://t.me/suspilne_kharkiv/108993",
+"text":"У Бугаївці вперше загинув цивільний внаслідок атаки FPV — дрон влучив у легковик 54-річного переселенця, розповів Суспільному очільник Ізюмської РВА Степан Масельський\n\nФото: Поліція Харківщини",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/WEc7bEjZouGNzrF-UtKkTN2-QkBCcfZKDIgt0tlwpD-lBfJ2oY4lYc5X4MQtTYaYAtFQuI4ikU1AO7Wntawxi0C5M893Y4svqUjGIyeJwQxVRwO8tEbriUkpavuCjd7BBjRCxxz0OK6MEAS1kWoM8iXAnrma9id2vNBafL3gsbI0mA57JCyiZkNwtjaCDc3W2n-PF_7kTcDKqrwGDTXePG5HU2NHXsM6N-ge_lpM4w-7-76nwtf87h_1SDCfz-M-pnS8VpbDwSYh9s1XZ8wF1ZAR3Eq3l41Zt89ZYxUhjpxvwxruZAM13dPs3QQXULUitixSKxFChD5HKaK_MJkXbQ.jpg"
 }
 ],
 "district":null,
