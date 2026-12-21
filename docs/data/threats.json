@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T09:00:29Z",
+"updated":"2026-12-21T09:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -712,20 +712,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/237242",
 "text":"Пуски КАБ вектором на Комишуваху/Зарічне"
-},
-{
-"t":"2026-12-14T09:02:10+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56667",
-"text":"❗️Реактивний БпЛА курсом на Кременчук, повідомили Повітряні сили ЗСУ",
-"avn":null
 },
 {
 "t":"2026-12-14T09:54:29+00:00",
@@ -60785,6 +60771,72 @@
 ],
 "url":"https://t.me/operatyvnohlep/245626",
 "text":"🏍 БпЛА на Новослобідку"
+},
+{
+"t":"2026-12-21T09:01:18+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212787",
+"text":"Загальна:\n\n1 реактивний від Кущове в напрямку Адріанівка.\n\n1 реактивний західними околицями Малокатеринівки курсом на Кушугум.\n\n1 реактивний повз ТОТ Тимошівку "
+},
+{
+"t":"2026-12-21T09:03:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212789",
+"text":"1 реактивний між Балабине та Розумівка в напрямку Вантовий Міст\n\n1 реактивний повз Резедівка на Козаківське\n\n1 реактивний повз ТОТ Вербове на ТОТ Михайлівку."
+},
+{
+"t":"2026-12-21T09:01:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245629",
+"text":"Новий 🏍 БпЛА в бік Кушугуму від Малокатеринівки"
+},
+{
+"t":"2026-12-21T09:03:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245630",
+"text":"Додатково 🏍 БпЛА на Вільнянськ"
+},
+{
+"t":"2026-12-21T09:02:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106784",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
