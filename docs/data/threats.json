@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T19:45:21Z",
+"updated":"2026-12-21T19:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,48 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T19:45:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204005",
-"text":"ФПВ в бік мокрянки по трасі",
-"avn":null
-},
-{
-"t":"2026-12-14T19:46:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204006",
-"text":"Уважно до ФПВ",
-"avn":null
-},
-{
-"t":"2026-12-14T19:47:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204008",
-"text":"Мокрянка уважно до ФПВ",
-"avn":null
 },
 {
 "t":"2026-12-14T19:50:25+00:00",
@@ -63096,6 +63054,63 @@
 ],
 "url":"https://t.me/kpszsu/106868",
 "text":"🏍 Житомирщина: Реактивний БпЛА курсом на Чоповичі."
+},
+{
+"t":"2026-12-21T19:46:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213428",
+"text":"Невстановлений БпЛА західніше Розумівки\nКурс Бабурка (село)"
+},
+{
+"t":"2026-12-21T19:47:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246164",
+"text":"На Космос/Мокрянку\n\nЙмовірно «Молнія» з півдня на с. Бабурка"
+},
+{
+"t":"2026-12-21T19:46:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106869",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-21T19:45:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/mod_russia/70178",
+"text":"📆 Главное за день\n\n💬 Укрепляем военное сотрудничество: Министр обороны Российской Федерации Андрей Белоусов провел переговоры с министром обороны Федеративной Р"
 }
 ]
 }
