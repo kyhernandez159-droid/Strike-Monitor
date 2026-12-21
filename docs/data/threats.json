@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T16:35:20Z",
+"updated":"2026-12-21T16:40:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -768,20 +768,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/203417",
 "text":"Пуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-14T16:38:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178656",
-"text":"❗ Загроза КАБ",
-"avn":null
 },
 {
 "t":"2026-12-14T16:50:47+00:00",
@@ -62604,6 +62590,44 @@
 ],
 "url":"https://t.me/synegubov/28843",
 "text":"В ефірі «Єдиних новин» розповів про ситуацію на Харківщині.\n\n▪️Від початку доби зафіксували удар FPV-дрона по цивільному автомобілю в Ізюмському районі. На жаль"
+},
+{
+"t":"2026-12-21T16:35:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213198",
+"text":"Акустика реактивного Шевчік"
+},
+{
+"t":"2026-12-21T16:36:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213199",
+"text":"Виліз реактивний від Аеропорту до Українки"
+},
+{
+"t":"2026-12-21T16:37:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213200",
+"text":"Полями повз Канівське фпв"
 }
 ]
 }
