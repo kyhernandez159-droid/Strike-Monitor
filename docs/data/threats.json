@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T16:15:23Z",
+"updated":"2026-12-21T16:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -768,20 +768,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/203417",
 "text":"Пуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-14T16:20:15+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/104997",
-"text":"🏍 Реактивний БпЛА курсом на Дніпро з півдня",
-"avn":null
 },
 {
 "t":"2026-12-14T16:29:32+00:00",
@@ -62596,6 +62582,18 @@
 ],
 "url":"https://t.me/kpszsu/106857",
 "text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-21T16:18:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213166",
+"text":"Реактивний Ліве"
 }
 ]
 }
