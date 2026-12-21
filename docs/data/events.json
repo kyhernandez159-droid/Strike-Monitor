@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T10:15:25Z",
+"updated":"2026-12-21T10:20:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -84179,7 +84179,7 @@
 {
 "id":"eyes_everywhere_ua/212811/zaporizhzhia",
 "first_t":"2026-12-21T09:38:14+00:00",
-"last_t":"2026-12-21T09:50:14+00:00",
+"last_t":"2026-12-21T10:16:11+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -84187,6 +84187,7 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
+"energy",
 "residential"
 ],
 "weapons":[
@@ -84222,13 +84223,24 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/LRY9B7bNzjZrz6zLqZf8HLmk5iezcH6Y_jIy9PFnUUOlnn8XCahM4xF0zjc_FHks2PgnTAsQQIU-ZrYec_-7QrrR0ZXp6WtxKAhNgjrnkMLn_TqkUJrZexuq3luvU30ys7jAF88gAFPrsr4z4PzSek3svrTsEOlC4QIuLKWH81ed76aER8mM_6ZqV-sKb-jx5tJINy7qGErtkOjlNterJwLnXk6YJ9BTlsbK99GVzVJrH-ELNDtTga7pBPYQyrk1g_hc0uJoVVCgNJt3KvYcMlrDSyazGNH-hBSH6WACL14yMjzpKBJVw2hAMArSLkAlE41TjTXa1-RqhJN5_SgHdg.jpg"
+},
+{
+"ch":"zoda_gov_ua",
+"id":70211,
+"t":"2026-12-21T10:16:11+00:00",
+"url":"https://t.me/zoda_gov_ua/70211",
+"text":"53 тисячі споживачів на правому березі Запоріжжя залишилися без світла після вчорашніх російських атак. Ремонтні бригади працювали всю ніч, попри повторні удари.\n\nПід час робіт одна з бригад опинилася поблизу місця влучання російського КАБу. Працівники вчасно отримали попередження й сховалися в укритті. На щастя, ніхто не постраждав. Але автопідйомник і службовий автомобіль розбиті.\n\nПонад два рок",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/g8o5FB5Nim9nD7ivb0CV3GPLAndnCQa5mIRRCW8mD0OGO8PjPI7C3QrbbP6VBebb_0eeRM72hYYPMTX1IzyhnjIA83Jr62C0azh1erwNO6H_vTB-DHRCz69Z-2AYE_NXh-m9iJMG0AAE4_5IGIAnMVyEH5XNW4YkeZHWoygQJEhyRwR8RrZJ5VdcpuYFNO4eCTSoGnIFNNrNHnv8L-vAuRfE3_t1s1c52NmtyUqBkg6Hdeya_adpVqHfBthxoEygB42033zabYSrhL2EWURFR8iDu1ioG_veIC-oxYBXsmLnQK736RWeNNt9IEKx5O9-pMnJvsLqB_S2WrQv_PNgTw"
 }
 ],
 "district":null,
 "confirm":{
-"sources":3,
+"sources":4,
 "official":[
-"dsns_telegram"
+"dsns_telegram",
+"zoda_gov_ua"
 ]
 }
 },
