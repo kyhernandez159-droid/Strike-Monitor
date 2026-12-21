@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T15:15:22Z",
+"updated":"2026-12-21T15:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62428,6 +62428,76 @@
 ],
 "url":"https://t.me/kharkivlife/163725",
 "text":"🚨 м. Харків — повітряна тривога\n\nРакетна небезпека 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-21T15:16:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/213081",
+"text":"1 КАБ віддилився на Полуторку"
+},
+{
+"t":"2026-12-21T15:16:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/213082",
+"text":"1 група КАБ підлітає до Кушугума !\n\n1 група КАБ Кушугумське Кладовище"
+},
+{
+"t":"2026-12-21T15:19:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/213087",
+"text":"Пуски КАБ курсом на Кушугум !"
+},
+{
+"t":"2026-12-21T15:17:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/245861",
+"text":"2 КАБа Розумівка\n1 КАБ Полуторка/Дослідна"
+},
+{
+"t":"2026-12-21T15:17:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179897",
+"text":"😈 Кожна потвора, причетна до виготовлення та запусків КАБ, має здохнути найстрашнішою смертю"
 }
 ]
 }
