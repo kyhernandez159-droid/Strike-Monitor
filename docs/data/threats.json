@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T20:50:22Z",
+"updated":"2026-12-21T20:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -868,54 +868,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204063",
 "text":"Пуски КАБ курсом на Веселянку !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T20:51:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204064",
-"text":"1 Реактивний на Новорозівка  \n1 Реактивний на Магдалинівка",
-"avn":null
-},
-{
-"t":"2026-12-14T20:52:47+00:00",
-"region":"Leningrad",
-"country":"RU",
-"city":"Primorsk",
-"lat":60.366,
-"lon":28.613,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204066",
-"text":"1 Реактивний на Таврійське   \n1 Реактивний на Приморське",
-"avn":null
-},
-{
-"t":"2026-12-14T20:53:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204070",
-"text":"1 Реактивний на Комишуваха   \n1 Реактивний на Степногірськ",
-"avn":null
-},
-{
-"t":"2026-12-14T20:55:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204073",
-"text":"1 Реактивний на Григорівське    \n1 Реактивний на Червонодніпровка",
-"avn":null
 },
 {
 "t":"2026-12-14T20:56:02+00:00",
@@ -63009,6 +62961,18 @@
 ],
 "url":"https://t.me/kpszsu/106881",
 "text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Корюківку/Мену."
+},
+{
+"t":"2026-12-21T20:52:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/246228",
+"text":"Реактивний Мостозагін"
 }
 ]
 }
