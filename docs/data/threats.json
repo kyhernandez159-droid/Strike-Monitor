@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T06:10:18Z",
+"updated":"2026-12-21T06:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -59672,6 +59672,100 @@
 ],
 "url":"https://t.me/operatyvnohlep/245519",
 "text":"🏍 БпЛА з ТОТ Михайлівки курсом на Оріхів"
+},
+{
+"t":"2026-12-21T06:13:05+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212628",
+"text":"Реактивний на Софіївку з Дніпропетровщини"
+},
+{
+"t":"2026-12-21T06:13:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212629",
+"text":"Реактивний з Донецька курсом на Пологи"
+},
+{
+"t":"2026-12-21T06:13:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106758",
+"text":"🏍 Харківщина: реактивний БпЛА повз Мерефу курсом на Харків."
+},
+{
+"t":"2026-12-21T06:14:25+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106759",
+"text":"🏍 Донеччина: реактивні БпЛА на Слов'янськ, Краматорськ"
+},
+{
+"t":"2026-12-21T06:14:25+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106759",
+"text":"🏍 Донеччина: реактивні БпЛА на Слов'янськ, Краматорськ"
+},
+{
+"t":"2026-12-21T06:14:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/108977",
+"text":"Реактивний БпЛА повз Мерефу курсом на Харків — Повітряні сили"
+},
+{
+"t":"2026-12-21T06:12:14+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81193",
+"text":"Армія РФ 20 грудня атакувала дроном Снігурівську громаду. У Олександрівці пошкоджено приватний будинок та господарчу споруду, повідомили у Миколаївській ОВА.\n\nТ"
 }
 ]
 }
