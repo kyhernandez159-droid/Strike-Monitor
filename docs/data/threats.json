@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T21:35:20Z",
+"updated":"2026-12-21T21:40:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63186,6 +63186,48 @@
 ],
 "url":"https://t.me/kpszsu/106887",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-21T21:34:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213613",
+"text":"Кружляє невстановлений БпЛА біля Веселки \nКурс Острів"
+},
+{
+"t":"2026-12-21T21:37:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246269",
+"text":"Акустично БпЛА над Кічкасом"
+},
+{
+"t":"2026-12-21T21:40:15+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106888",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин."
 }
 ]
 }
