@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T18:35:18Z",
+"updated":"2026-12-21T18:40:42Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -88509,7 +88509,7 @@
 {
 "id":"eyes_everywhere_ua/213336/zaporizhzhia",
 "first_t":"2026-12-21T18:33:44+00:00",
-"last_t":"2026-12-21T18:34:09+00:00",
+"last_t":"2026-12-21T18:41:00+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -88548,11 +88548,34 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"zoda_gov_ua",
+"id":70238,
+"t":"2026-12-21T18:40:03+00:00",
+"url":"https://t.me/zoda_gov_ua/70238",
+"text":"53-річний чоловік поранений внаслідок ворожої атаки на Вознесенівський район Запоріжжя\n\nТакож пошкоджено автомобіль. \n\nТравмованому надається вся необхідна допомога.",
+"role":"official",
+"media":null,
+"thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5587,
+"t":"2026-12-21T18:41:00+00:00",
+"url":"https://t.me/ProZaporizhzhia/5587",
+"text":"53-річний чоловік поранений внаслідок ворожої атаки на Вознесенівський район Запоріжжя\n\nТакож пошкоджено автомобіль. \n\nТравмованому надається вся необхідна допомога – ЗОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
-"district":null,
+"district":"Voznesenivskyi",
 "confirm":{
-"sources":3
+"sources":5,
+"official":[
+"zoda_gov_ua"
+]
 }
 },
 {
