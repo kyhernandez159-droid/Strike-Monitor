@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T18:10:21Z",
+"updated":"2026-12-21T18:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -826,20 +826,6 @@
 ],
 "url":"https://t.me/odesa_infoo/74904",
 "text":"ПУСК КАБ❗️❗️❗️"
-},
-{
-"t":"2026-12-14T18:11:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/203842",
-"text":"Фпв кушугум від лікарні в бік Балабине",
-"avn":null
 },
 {
 "t":"2026-12-14T18:13:08+00:00",
@@ -62846,6 +62832,63 @@
 "missile"
 ],
 "url":"https://t.me/VA_Kyiv/23526",
+"text":"Нарада щодо наших далекобійних санкцій. Дякую за влучність. \n\nХлопці відзвітували про досягнення визначених цілей, і це стосується передусім російських воєнних "
+},
+{
+"t":"2026-12-21T18:10:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246071",
+"text":"FPV «КВС» на Піски"
+},
+{
+"t":"2026-12-21T18:10:40+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Lozova",
+"lat":48.889,
+"lon":36.317,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106862",
+"text":"🏍 Реактивний БпЛА  на Лозову (Харківщина)"
+},
+{
+"t":"2026-12-21T18:11:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Lozova",
+"lat":48.889,
+"lon":36.317,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109011",
+"text":"Реактивний БпЛА на Лозову — Повітряні сили"
+},
+{
+"t":"2026-12-21T18:14:42+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/poltavskaoda/79505",
 "text":"Нарада щодо наших далекобійних санкцій. Дякую за влучність. \n\nХлопці відзвітували про досягнення визначених цілей, і це стосується передусім російських воєнних "
 }
 ]
