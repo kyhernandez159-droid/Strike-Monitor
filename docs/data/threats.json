@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T20:00:51Z",
+"updated":"2026-12-21T20:05:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,36 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T20:02:01+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/suspilnemykolaiv/80948",
-"text":"🇺🇦 Головні новини 14 грудня 2026 року — в дайджесті Суспільне Миколаїв\n\nУкраїна та світ\n\n🔹ЄС збирається обмежити видачу туристичних віз росіянам шляхом зміни Ві",
-"avn":null
-},
-{
-"t":"2026-12-14T20:02:01+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/suspilnemykolaiv/80948",
-"text":"🇺🇦 Головні новини 14 грудня 2026 року — в дайджесті Суспільне Миколаїв\n\nУкраїна та світ\n\n🔹ЄС збирається обмежити видачу туристичних віз росіянам шляхом зміни Ві",
-"avn":null
 },
 {
 "t":"2026-12-14T20:07:56+00:00",
@@ -63013,6 +62983,62 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213452",
 "text":"Невстановлений БпЛА від Біленького курс Марʼївка"
+},
+{
+"t":"2026-12-21T20:01:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213457",
+"text":"Невстановлений БпЛА підлітає до Смоляного \nКурс Новослобідка"
+},
+{
+"t":"2026-12-21T20:02:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213458",
+"text":"Невстановлений ударний БпЛА підлітає до Новослобідки\n\nХортицький особлива увага"
+},
+{
+"t":"2026-12-21T20:02:06+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106872",
+"text":"🏍 Полтавщина: Реактивний БпЛА північніше Кременчука, курс північний."
+},
+{
+"t":"2026-12-21T20:02:48+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56891",
+"text":"Реактивний БпЛА північніше Кременчука, повідомили Повітряні Сили ЗС України"
 }
 ]
 }
