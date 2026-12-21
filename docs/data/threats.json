@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T01:45:38Z",
+"updated":"2026-12-21T01:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58578,6 +58578,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78662",
 "text":"НАГАДУВАННЯ ВІН ОДИН НА ЦЮ ХВИЛИНУ РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-21T01:46:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212560",
+"text":"Щасливе уважно по КАБ"
+},
+{
+"t":"2026-12-21T01:48:28+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212562",
+"text":"Прикриття відійшло на перетин областей \nПуски КАБ вглиб Дніпропетровщини"
 }
 ]
 }
