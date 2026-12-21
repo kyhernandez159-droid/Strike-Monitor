@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T10:10:36Z",
+"updated":"2026-12-21T10:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61215,6 +61215,74 @@
 ],
 "url":"https://t.me/kpszsu/106795",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Козятин."
+},
+{
+"t":"2026-12-21T10:14:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245657",
+"text":"Новий 🏍 БпЛА на Григорівське/Шевченківське"
+},
+{
+"t":"2026-12-21T10:12:34+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106796",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Ружин."
+},
+{
+"t":"2026-12-21T10:13:08+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106797",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Білу Церкву."
+},
+{
+"t":"2026-12-21T10:13:43+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106798",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Калинівку/Іванів."
+},
+{
+"t":"2026-12-21T10:12:02+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79042",
+"text":"Затока реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
