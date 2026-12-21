@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T07:05:18Z",
+"updated":"2026-12-21T07:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83489,6 +83489,33 @@
 "url":"https://t.me/suspilnednipro/75873",
 "text":"ППО знешкодила 101 зі 126 російських дронів, якими війська РФ атакували Україну вночі, повідомили у Повітряних силах.\n\nВлучання зафіксували на десяти локаціях, ще на п'яти впали збиті дрони та їхні уламки.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"info_zp/179782/zaporizhzhia",
+"first_t":"2026-12-21T07:07:58+00:00",
+"last_t":"2026-12-21T07:07:58+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":179782,
+"t":"2026-12-21T07:07:58+00:00",
+"url":"https://t.me/info_zp/179782",
+"text":"❗ Вибух",
+"role":"local",
 "media":null,
 "thumb":null
 }

@@ -1,9 +1,9 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212679,
-"operatyvnohlep":245560,
-"info_zp":179781,
-"suspilnezaporizhzhya":66524,
+"eyes_everywhere_ua":212690,
+"operatyvnohlep":245567,
+"info_zp":179783,
+"suspilnezaporizhzhya":66525,
 "yuzhny_front_ZOV":29146,
 "kpszsu":106765,
 "suspilnenews":81355,
@@ -38,8 +38,8 @@
 "suspilnemykolaiv":81195,
 "suspilnepoltava":56870,
 "poltavskaODA":79477,
-"suspilnecherkasy":78143,
-"suspilnekherson":85837,
+"suspilnecherkasy":78144,
+"suspilnekherson":85838,
 "suspilnelviv":30852,
 "belgorod01":106742,
 "kurskadm":114420,
@@ -51,14 +51,15 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-21T05:14:21Z",
+"last_t":"2026-12-21T07:07:58Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
 "info_zp/179775/orikhiv",
-"info_zp/179775/zaporizhzhia"
+"info_zp/179775/zaporizhzhia",
+"info_zp/179782/zaporizhzhia"
 ],
 "alerted_at":"2026-12-21T05:15:35Z",
 "updates_sent":[]
@@ -266,7 +267,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T07:05:18Z",
+"last_run":"2026-12-21T07:10:20Z",
 "errors":[],
 "firms_last":"2026-12-21T06:20:18Z",
 "archive_queue":[],
