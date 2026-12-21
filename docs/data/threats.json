@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T15:55:19Z",
+"updated":"2026-12-21T16:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62512,6 +62512,48 @@
 ],
 "url":"https://t.me/kpszsu/106855",
 "text":"🏍 Суми: реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-21T15:55:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245905",
+"text":"FPV «КВС» та «Молнія» на Розумівку"
+},
+{
+"t":"2026-12-21T15:57:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245906",
+"text":"Піски/Космос – уважно по FPV"
+},
+{
+"t":"2026-12-21T15:57:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106856",
+"text":"🏍 Одеса: реактивний БпЛА курсом на місто з Чорного моря"
 }
 ]
 }
