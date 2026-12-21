@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212855,
-"operatyvnohlep":245663,
-"info_zp":179809,
+"eyes_everywhere_ua":212868,
+"operatyvnohlep":245668,
+"info_zp":179810,
 "suspilnezaporizhzhya":66540,
 "yuzhny_front_ZOV":29149,
-"kpszsu":106800,
+"kpszsu":106802,
 "suspilnenews":81363,
 "astrapress":134509,
 "zoda_gov_ua":70211,
@@ -14,7 +14,7 @@
 "odeskaODA":23300,
 "VA_Kyiv":23522,
 "chernigivskaODA":33438,
-"khersonskaODA":73930,
+"khersonskaODA":73931,
 "dsns_telegram":83615,
 "Ukrenergo":5754,
 "truexanewsua":150858,
@@ -29,7 +29,7 @@
 "kharkivlife":163713,
 "ihor_terekhov":5238,
 "suspilnednipro":75874,
-"dnepr_operativ":120262,
+"dnepr_operativ":120263,
 "vilkul":19180,
 "suspilneodesa":84929,
 "odesa_infoo":79046,
@@ -45,7 +45,7 @@
 "kurskadm":114422,
 "ivan_fedorov_zp":49499,
 "prozaporizhzhia":5550,
-"AMK_Mapping":42282,
+"AMK_Mapping":42283,
 "GeneralStaffZSU":43247
 },
 "series":{
@@ -225,7 +225,7 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-21T08:35:24+00:00",
-"last_t":"2026-12-21T09:29:30Z",
+"last_t":"2026-12-21T10:26:32Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -234,7 +234,8 @@
 "khersonskaODA/73926/kherson",
 "khersonskaODA/73927/kherson",
 "khersonskaODA/73928/kherson",
-"khersonskaODA/73929/kherson"
+"khersonskaODA/73929/kherson",
+"khersonskaODA/73931/kherson"
 ],
 "alerted_at":"2026-12-21T09:30:27Z",
 "updates_sent":[]
@@ -279,11 +280,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T10:25:18Z",
+"last_run":"2026-12-21T10:30:26Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-21T09:25:19Z",
+"firms_last":"2026-12-21T10:30:26Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
