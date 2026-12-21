@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:30:26Z",
+"updated":"2026-12-21T23:35:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,46 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T23:33:48+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239002",
-"text":"FPV/«Молнія» на Біленьке з русла\n\nТа нова реактивна бляшка з Дніпропетровщини на Софіївку",
-"avn":null
-},
-{
-"t":"2026-12-14T23:35:07+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204169",
-"text":"Реактивний з Дніпропетровщини на Софіївку",
-"avn":null
-},
-{
-"t":"2026-12-14T23:35:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204170",
-"text":"Біленьке уважно по ФПВ",
-"avn":null
 },
 {
 "t":"2026-12-14T23:36:39+00:00",
@@ -63250,6 +63210,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213653",
 "text":"У Запоріжжі та області посилюють захист від «шахедів», — Зеленський.\n\nОченята, Президент України повідомив, що провів розмову з Головнокомандувачем ЗСУ щодо без"
+},
+{
+"t":"2026-12-21T23:33:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106901",
+"text":"🏍 Харківщина: Реактивні БпЛА курсом на Барвінкове/Савинці."
+},
+{
+"t":"2026-12-21T23:34:31+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106902",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Мену."
 }
 ]
 }
