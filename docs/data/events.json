@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T20:05:40Z",
+"updated":"2026-12-21T20:10:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -89178,7 +89178,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"dsns_telegram",
@@ -89190,14 +89192,27 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/BHNJ3SAS85r8ObuvSUAdQcW8zwTjJPFDZnOtGKdUzr9spn9LirEQrPWMfqnrPypxn9bnu5DRjr81IoYtl0IHW07GTLaFWapwcbOuvhCbe5ox2slvgnKPA7bsu6CyMOHrsvgOhtuEhWPKp8oknzaWKGwWbvjC-C2CHHMOLy4jYbVRztn6_ZCN7Vz6-DRn6Z9-mrzrLofBdTgtfnGUjjqudxGVFbEw1OM2Qi9kWx7CO-_mJnkJZELMPWEye_ic3zZcscck3qsV9tyZLYCmZeSgkocNb7_nOlkh0fVe9plaT1bjamtfpAMO9vH-liNMPSm7OmbkL-vT86fX1ddDHV8MXg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83637"
+},
+{
+"ch":"suspilne.media",
+"id":1468430,
+"t":"2026-12-21T20:07:26Z",
+"url":"https://suspilne.media/vinnytsia/1468430-rosijskij-udar-dronami-po-zmerinci-kilkist-poranenih-zrosla-do-18/",
+"text":"Російський удар дронами по Жмеринці: кількість поранених зросла до 18. У Жмеринці на Вінниччині відомо про 18 поранених внаслідок вечірньої атаки армії РФ. Окупанти вдарили по центру міста трьома дронами. Через обстріл загинув 16-річний підліток",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dsns_telegram"
-]
-}
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"eyes_everywhere_ua/213417/zaporizhzhia",
