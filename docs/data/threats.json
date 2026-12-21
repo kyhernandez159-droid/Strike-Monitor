@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T09:30:27Z",
+"updated":"2026-12-21T09:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60971,6 +60971,48 @@
 ],
 "url":"https://t.me/kpszsu/106787",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Сновськ."
+},
+{
+"t":"2026-12-21T09:33:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245638",
+"text":"🏍 БпЛА в бік Малокатеринівки від ТОТ Василівки"
+},
+{
+"t":"2026-12-21T09:34:34+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106788",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Олишівку/Козелець."
+},
+{
+"t":"2026-12-21T09:34:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106789",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
