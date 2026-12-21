@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:05:21Z",
+"updated":"2026-12-21T23:10:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -89767,7 +89767,7 @@
 {
 "id":"eyes_everywhere_ua/213649/zaporizhzhia",
 "first_t":"2026-12-21T22:59:56+00:00",
-"last_t":"2026-12-21T23:02:06+00:00",
+"last_t":"2026-12-21T23:10:02+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -89798,6 +89798,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66584,
+"t":"2026-12-21T23:10:02+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66584",
+"text":"Двоє чоловіків 42 та 70 років поранені внаслідок російської атаки на Вознесенівський район Запоріжжя.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -89805,7 +89815,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
