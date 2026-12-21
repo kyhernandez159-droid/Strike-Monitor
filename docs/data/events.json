@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T16:40:37Z",
+"updated":"2026-12-21T16:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -87372,7 +87372,7 @@
 {
 "id":"dnipropetrovskaODA/34188/nikopol",
 "first_t":"2026-12-21T16:30:01+00:00",
-"last_t":"2026-12-21T16:35:25+00:00",
+"last_t":"2026-12-21T16:45:39Z",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -87406,6 +87406,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/sx0ng6AQw_ozUEVQ7o6cUCdyD3eV2iAbINDpV5i4e86AEC7zA1pZM9oFNGfpw35_Ggj5AfekcLKK5WPSGtV5rgbl282maP47-dOPNt3GE8wM9JGAXrGwhWgJ0EyQW-VtdgxuzzqFqjg3_YKpO7eQciKW2CQoM0G8S16DILdzPGt-VeYNrSDQl0PABWVDBgmrY5ilEUuBu6J4BCLYhLQ9dbTF7eWLZ1XDYG5mTRWFb5vAnO-oXAap_YUkXkruSEaL3tayzRIlkJZgKymgio21SJ3JcAXWEfIb8fo3IjRpSGq5XopyhWvH3AxFfw-9JJ_TDOLH4ofNC9QyBiET1iTXhQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1468377,
+"t":"2026-12-21T16:45:39Z",
+"url":"https://suspilne.media/dnipro/1468377-majze-20-udariv-zavdala-rf-po-dvoh-rajonah-dnipropetrovsini-troe-poranenih/",
+"text":"Майже 20 ударів завдала РФ по двох районах Дніпропетровщини: троє поранених. Під час обстрілу Нікополя травмовано трьох людей: двох чоловіків віком 66 та 27 років і 22-річну жінку. У Самарові виникла пожежа на території приватного підприємства",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -87413,7 +87423,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 },
 {
