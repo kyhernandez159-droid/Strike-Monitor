@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T10:45:21Z",
+"updated":"2026-12-21T10:50:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83228,6 +83228,17 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1468138,
+"t":"2026-12-21T10:46:09Z",
+"url":"https://suspilne.media/poltava/1468138-poskodzeni-budinki-ta-poniveceni-avtivki-naslidki-obstrilu-u-malomu-kobelacku-na-poltavsini/",
+"text":"Пошкоджені будинки та понівечені автівки: наслідки обстрілу у Малому Кобелячку на Полтавщині. Який вигляд має Малий Кобелячок після обстрілу: пошкоджені житлові будинки, господарська споруда та автомобілі. Фоторепортаж Суспільного",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -83236,7 +83247,8 @@
 "poltavskaoda"
 ],
 "sources":3
-}
+},
+"followups":1
 },
 {
 "id":"suspilnecherkasy/78141/cherkasy",
