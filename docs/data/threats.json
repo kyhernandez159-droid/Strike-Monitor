@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T16:00:30Z",
+"updated":"2026-12-21T16:05:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62554,6 +62554,34 @@
 ],
 "url":"https://t.me/kpszsu/106856",
 "text":"🏍 Одеса: реактивний БпЛА курсом на місто з Чорного моря"
+},
+{
+"t":"2026-12-21T16:05:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245911",
+"text":"FPV «КВС» над Зеленим на Заводи"
+},
+{
+"t":"2026-12-21T16:03:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84940",
+"text":"❗️Реактивний БпЛА курсом на місто з Чорного моря — Повітряні сили"
 }
 ]
 }
