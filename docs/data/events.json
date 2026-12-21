@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T09:55:36Z",
+"updated":"2026-12-21T10:00:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83762,10 +83762,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":108985,
+"t":"2026-12-21T09:57:11+00:00",
+"url":"https://t.me/suspilne_kharkiv/108985",
+"text":"Дев'ятеро жителів Харківської області загинули через російські атаки минулого тижня. Ще понад 60 людей мали поранення або гостру реакцію на стрес.\n\nПо яких населених пунктах била РФ та детально про наслідки атак з 14 по 20 грудня — читайте на сайті Суспільне Харків",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/HwCuvuloz4Vl3k783Hdwc72vWhtVyv8mBatP78BH50088WNOzJ8Eoi53SAvXn2ONNgf2L1oU1t6PqSG5mziqoQaWYN4w_DBfVpOIfyyu755rTCmziSM621iIpxBxMMQi3bE7riDmc9te0Yqo6ZfiwHL0mTKLZL358KEh4S5FcYJyAqMunSTc594PIzRm4RyHdTI088d3pVQBJ9zTbY2kse63uoGxsh7KKHpHneKmV5_Eqgx_3SfEYFwR4rLmrA_J6mWt-dNBB8QzohGAbQGvRiDf7MHGVBQl52ahIMN2a1R2MfFHqt41Yr9Y7DBXyjQJXK7CscLaasGylMv5-VeZqA.jpg",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"suspilnezaporizhzhya/66530/zaporizhzhia",
