@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T07:15:20Z",
+"updated":"2026-12-21T07:20:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83518,6 +83518,36 @@
 "role":"local",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnekherson/85841/kherson",
+"first_t":"2026-12-21T07:16:58+00:00",
+"last_t":"2026-12-21T07:16:58+00:00",
+"place_key":"kherson",
+"city":"Kherson",
+"region":"Kherson",
+"country":"UA",
+"lat":46.636,
+"lon":32.617,
+"targets":[
+"oil & gas",
+"transport"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnekherson",
+"id":85841,
+"t":"2026-12-21T07:16:58+00:00",
+"url":"https://t.me/suspilnekherson/85841",
+"text":"ЗС РФ зруйнували міст на Нафтогавані.\n\nРосійскі телеграм-канали опублікували свіжі кадри мікрорайону Корабел, на яких видно пошкоджений міст на вулиці Марії Фортус.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/fX-2-YQA5XKkrSuayx7c94IEOjR5XFQTZNdZQIprzwiNWV4x8gTphFHHewIjBgu8_LFjjSbgoVNcfFx9vdpBx4z4JdW2tMYqRkEWXLjIy6Xq4QX-cxF7hHXYnNxxMuXBD-7-EJetnw3HiaeecE-22En9JNyqsMDnY9IwdOad3-gUkOgbQk9AXng5HaUpYdm4YEniT79PUgCwUTKFKXFEdaTGSYQ6DkyRxiFq1QdkESJmPJP0o2G8B6sanV6S12EEDxh6Ltm1tVOXUVCm0oo2efmR2IvtL-P69IPUhsUJVluZjsrvKl-X7VA-nW1LUVDSWfi7Z5bdDBk61zgbfVyINg.jpg"
 }
 ],
 "district":null,
