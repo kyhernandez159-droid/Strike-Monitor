@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T01:35:31Z",
+"updated":"2026-12-21T01:40:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58496,6 +58496,62 @@
 ],
 "url":"https://t.me/kpszsu/106714",
 "text":"🏍 Миколаївщина:   реактивний БпЛА на південь області з акваторії Чорного моря"
+},
+{
+"t":"2026-12-21T01:37:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179770",
+"text":"❗ Загроза КАБ"
+},
+{
+"t":"2026-12-21T01:36:05+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106715",
+"text":"🏍 Полтавщина: реактивні БпЛА повз Кобеляки, курс північно-західний"
+},
+{
+"t":"2026-12-21T01:36:48+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106716",
+"text":"🏍 Реактивні БпЛА на межі Одеської та Миколаївської областей курс північно-західний"
+},
+{
+"t":"2026-12-21T01:37:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163692",
+"text":"БПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
