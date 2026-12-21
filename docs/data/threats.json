@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T10:20:22Z",
+"updated":"2026-12-21T10:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61297,6 +61297,32 @@
 ],
 "url":"https://t.me/kpszsu/106799",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-21T10:21:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/179809",
+"text":"❗ Реактивний над містом"
+},
+{
+"t":"2026-12-21T10:22:31+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106800",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Деражню."
 }
 ]
 }
