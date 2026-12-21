@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:00:36Z",
+"updated":"2026-12-21T23:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,46 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T23:01:06+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105045",
-"text":"🏍 Полтавщина: реактивний БпЛА повз Кобеляки  ➡️  у західному напрямку",
-"avn":null
-},
-{
-"t":"2026-12-14T23:01:41+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163075",
-"text":"Ще над містом\n\n📍Онлайн мапа ворожих БпЛА у Харкові - https://t.me/+1wWU9I57xXw3NjFi\n\nupd: Вилетів в область \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-14T23:03:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/info_zp/178732",
-"text":"🤬 Реактивний на місто",
-"avn":null
 },
 {
 "t":"2026-12-14T23:11:26+00:00",
@@ -63256,6 +63216,76 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213648",
 "text":"ФПВ ще в повітрі на околицях Смоляного !"
+},
+{
+"t":"2026-12-21T23:03:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213650",
+"text":"Космос почули «Молнію» без фіксації була !"
+},
+{
+"t":"2026-12-21T23:04:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213651",
+"text":"ФПВ не фіксуємо наразі !"
+},
+{
+"t":"2026-12-21T23:03:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246289",
+"text":"Також гучно у південних районах міста \n\nПопередньо від FPV"
+},
+{
+"t":"2026-12-21T23:02:35+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106898",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Драбів.\n🏍 Дніпропетровщина:Реактивні БпЛА курсом на Петриківку."
+},
+{
+"t":"2026-12-21T23:02:35+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106898",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Драбів.\n🏍 Дніпропетровщина:Реактивні БпЛА курсом на Петриківку."
 }
 ]
 }
