@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T16:55:20Z",
+"updated":"2026-12-21T17:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -87625,7 +87625,7 @@
 {
 "id":"ProZaporizhzhia/5579/zaporizhzhia",
 "first_t":"2026-12-21T16:53:31+00:00",
-"last_t":"2026-12-21T16:53:31+00:00",
+"last_t":"2026-12-21T16:58:08+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -87646,10 +87646,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66566,
+"t":"2026-12-21T16:58:08+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66566",
+"text":"Одна людина поранена внаслідок російського удару поблизу п'ятиповерхівки у Дніпровському районі Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
