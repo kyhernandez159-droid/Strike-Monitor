@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:40:22Z",
+"updated":"2026-12-21T23:45:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,48 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T23:40:34+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105050",
-"text":"🏍 Сумщина: реактивний БпЛА на Кролевець",
-"avn":null
-},
-{
-"t":"2026-12-14T23:42:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204175",
-"text":"БпЛА повз Балабине на Обласну",
-"avn":null
-},
-{
-"t":"2026-12-14T23:42:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239006",
-"text":"«Молнія» східніше Балабиного курсом до околиць Космоса",
-"avn":null
 },
 {
 "t":"2026-12-15T00:02:06+00:00",
@@ -63172,6 +63130,74 @@
 ],
 "url":"https://t.me/kpszsu/106902",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Мену."
+},
+{
+"t":"2026-12-21T23:39:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213656",
+"text":"Космос уважно до ФПВ над Вами"
+},
+{
+"t":"2026-12-21T23:41:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246291",
+"text":"Старе Місто - акустика FPV"
+},
+{
+"t":"2026-12-21T23:43:48+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/246292",
+"text":"Реактивний на Донеччині в бік Гуляйполя"
+},
+{
+"t":"2026-12-21T23:42:38+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106903",
+"text":"🏍 Реактивний БпЛА повз Батурин на Чернігівщині, курсом на Сумщину (Конотоп)."
+},
+{
+"t":"2026-12-21T23:42:38+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Konotop",
+"lat":51.24,
+"lon":33.202,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106903",
+"text":"🏍 Реактивний БпЛА повз Батурин на Чернігівщині, курсом на Сумщину (Конотоп)."
 }
 ]
 }

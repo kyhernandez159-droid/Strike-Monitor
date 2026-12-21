@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:40:22Z",
+"updated":"2026-12-21T23:45:34Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -89767,7 +89767,7 @@
 {
 "id":"eyes_everywhere_ua/213649/zaporizhzhia",
 "first_t":"2026-12-21T22:59:56+00:00",
-"last_t":"2026-12-21T23:21:52+00:00",
+"last_t":"2026-12-21T23:41:35Z",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -89818,6 +89818,16 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1468449,
+"t":"2026-12-21T23:41:35Z",
+"url":"https://suspilne.media/1468449-u-zaporizzi-doroga-z-berega-na-bereg-zataguetsa-na-godini-cerez-rosijski-udari-po-mostah-video/",
+"text":"У Запоріжжі дорога з берега на берег затягується на години через російські удари по мостах (Відео). У Запоріжжі частина водіїв відмовляється виходити на рейси. Містяни об'єднуються в чати й дізнаються, чи відкритий піший прохід греблею ДніпроГЕС",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -89825,7 +89835,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]
