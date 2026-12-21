@@ -19,7 +19,7 @@
 "Ukrenergo":5753,
 "truexanewsua":150844,
 "monitorwarr":44291,
-"mod_russia":70141,
+"mod_russia":70142,
 "opershtab23":17359,
 "gusev_36":8262,
 "exilenova_plus":36223,
@@ -57,8 +57,8 @@
 "deaths reported"
 ],
 "event_ids":[
-"info_zp/179775/zaporizhzhia",
-"info_zp/179775/orikhiv"
+"info_zp/179775/orikhiv",
+"info_zp/179775/zaporizhzhia"
 ],
 "alerted_at":"2026-12-21T05:15:35Z",
 "updates_sent":[]
@@ -266,8 +266,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T05:15:35Z",
-"errors":[],
+"last_run":"2026-12-21T05:20:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-21T05:15:35Z",
 "archive_queue":[],
 "archived":{
