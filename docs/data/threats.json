@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T17:25:18Z",
+"updated":"2026-12-21T17:30:48Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62708,6 +62708,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/246016",
 "text":"FPV «КВС» біля Марʼївки"
+},
+{
+"t":"2026-12-21T17:28:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213261",
+"text":"Невстановлений БпЛА, ймовірно ФПВ від Долинського \nКурс Нове Запоріжжя/Канцерівка"
+},
+{
+"t":"2026-12-21T17:27:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246023",
+"text":"Новий реактив з Міллєрово на Оріхів\n\nFPV «КВС» на Долинське"
 }
 ]
 }
