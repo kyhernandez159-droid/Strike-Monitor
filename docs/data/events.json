@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T12:50:22Z",
+"updated":"2026-12-21T12:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -84958,7 +84958,7 @@
 {
 "id":"dsns_telegram/83626/region:Kharkiv",
 "first_t":"2026-12-21T12:18:55+00:00",
-"last_t":"2026-12-21T12:29:15+00:00",
+"last_t":"2026-12-21T12:53:49+00:00",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -85012,6 +85012,16 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"astrapress",
+"id":134516,
+"t":"2026-12-21T12:53:49+00:00",
+"url":"https://t.me/astrapress/134516",
+"text":"В результате удара РФ по жилому сектору поселка Высокий в Харьковской области пострадал человек, — ГСЧС",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/sIWdNAVQ5SmfVBfQG1aiMKMj7CrjplXMw1h-wFiRahY0p119zBasSuERgJ-tT7GGDYdi7HEPxrjUNco0q1dVdriIMUI0vWi_Jgu6dHFc3hvzRKxERPkdj92qRl_M4hxli5p4UNzdv_YKFkNeE8nyz2-tUyZ4kqOrnlfTOZTOZ4R8nYeodrVgRlOpNJJXEI_3ZkF9rqc9ZaRyShqRFsOXeJtAfwQkkw-QTgbrDg_CMeelfFFaTVMK6YKbWTfmFBjc8aeOC1fw7zFhyiC0zrlW0dMa9K_gpjjuyazKcI0nrcav-_amfU9_Of1v-Gn73rp4XizVopYaAdt2Pu6Q-3RcMA.jpg"
 }
 ],
 "district":null,
@@ -85019,7 +85029,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":4
+"sources":5
 },
 "followups":1
 },
