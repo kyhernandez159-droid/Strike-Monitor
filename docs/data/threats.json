@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T19:50:20Z",
+"updated":"2026-12-21T19:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,118 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T19:50:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204011",
-"text":"Розумівку ФПВ на півдні кружляє, уважно",
-"avn":null
-},
-{
-"t":"2026-12-14T19:50:26+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105012",
-"text":"🏍 Кривий Ріг - реактивний БпЛА над містом.",
-"avn":null
-},
-{
-"t":"2026-12-14T19:52:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/238890",
-"text":"FPV над Розумівкою",
-"avn":null
-},
-{
-"t":"2026-12-14T19:52:34+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105014",
-"text":"🏍 Одеса - реактивний БпЛА над містом.",
-"avn":null
-},
-{
-"t":"2026-12-14T19:54:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/238891",
-"text":"Попередньо вдарила\n\nЩе фіксується невстановлений БпЛА в цьому районі",
-"avn":null
-},
-{
-"t":"2026-12-14T19:54:59+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105015",
-"text":"🏍 Київщина: реактивний БпЛА повз Іванків/Красятичі курсом на Житомирщину",
-"avn":null
-},
-{
-"t":"2026-12-14T19:54:59+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105015",
-"text":"🏍 Київщина: реактивний БпЛА повз Іванків/Красятичі курсом на Житомирщину",
-"avn":null
-},
-{
-"t":"2026-12-14T19:55:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204013",
-"text":"БпЛА над Розумівкою",
-"avn":null
 },
 {
 "t":"2026-12-14T19:58:43+00:00",
@@ -63111,6 +62999,34 @@
 ],
 "url":"https://t.me/mod_russia/70178",
 "text":"📆 Главное за день\n\n💬 Укрепляем военное сотрудничество: Министр обороны Российской Федерации Андрей Белоусов провел переговоры с министром обороны Федеративной Р"
+},
+{
+"t":"2026-12-21T19:50:15+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106870",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Узин/Білу Церкву."
+},
+{
+"t":"2026-12-21T19:53:34+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106871",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Пулини/Довбиш."
 }
 ]
 }
