@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T15:10:21Z",
+"updated":"2026-12-21T15:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -84245,7 +84245,7 @@
 "text":"#Запоріжжя: внаслідок чергової атаки російських БпЛА по одному з районів міста загинула людина\n\nВлучання сталося поблизу проїжджої частини дороги. \n\nЗа іншою адресою вибуховою хвилею та уламками пошкоджені скління та фасад багатоповерхівки. Рятувальники ліквідували загоряння залишків безпілотників.\n\n🔻На місці події працювали усі екстрені служби міста.\n\n🆘 Сайт • Fb • X • IG • YT • TT",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/LRY9B7bNzjZrz6zLqZf8HLmk5iezcH6Y_jIy9PFnUUOlnn8XCahM4xF0zjc_FHks2PgnTAsQQIU-ZrYec_-7QrrR0ZXp6WtxKAhNgjrnkMLn_TqkUJrZexuq3luvU30ys7jAF88gAFPrsr4z4PzSek3svrTsEOlC4QIuLKWH81ed76aER8mM_6ZqV-sKb-jx5tJINy7qGErtkOjlNterJwLnXk6YJ9BTlsbK99GVzVJrH-ELNDtTga7pBPYQyrk1g_hc0uJoVVCgNJt3KvYcMlrDSyazGNH-hBSH6WACL14yMjzpKBJVw2hAMArSLkAlE41TjTXa1-RqhJN5_SgHdg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/rhSXv369MLRbhqOIAN9Ly3OEiVjhLMhyMjU-E0unS5pwOQN0P3nxCJth8ZH9AhiCyJ6D3AYM2AT2MdHn0t0ZPvnLsqzUq7EzCKeS8Aj5AhuAW6z5M_tsH_OwmXBpWBGFCvlxYa1cauYJTbMEYlBj3ic-17Z7io1ImMp930aE7095e6QtAdk_M-74pSn__MgMrhOw8yEF42tPw8NpcwlAtVLfu9OnYvOf64jhEOKw0Y99VJq_qU_PIRul1-VmMAbCPxxrWVm9SD5_bQQJ3M3MEtphiQOF1kEoSuxVpkFsj2VmOKT-gLBIlaAp-IBXEtsS0avRKBZlRTAszte0r2qQhg.jpg"
 },
 {
 "ch":"zoda_gov_ua",
@@ -86380,6 +86380,33 @@
 }
 ],
 "district":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66560/zaporizhzhia",
+"first_t":"2026-12-21T15:13:20+00:00",
+"last_t":"2026-12-21T15:13:20+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66560,
+"t":"2026-12-21T15:13:20+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66560",
+"text":"До восьми зросла кількість поранених внаслідок удару по Олександрівському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":"Oleksandrivskyi",
 "confirm":{}
 }
 ]
