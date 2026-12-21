@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T15:05:20Z",
+"updated":"2026-12-21T15:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -768,20 +768,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/203417",
 "text":"Пуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-14T15:08:41+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8197",
-"text":"Отбой опасности атаки БПЛА в регионе!",
-"avn":null
 },
 {
 "t":"2026-12-14T15:22:23+00:00",
@@ -62344,6 +62330,48 @@
 ],
 "url":"https://t.me/kpszsu/106848",
 "text":"🏍 Тернопільщина: реактивний БпЛА на Бучач, курс Івано-Франківщину"
+},
+{
+"t":"2026-12-21T15:05:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245854",
+"text":"FPV на Пісках вдарив в балкон багатоповерхівки"
+},
+{
+"t":"2026-12-21T15:07:21+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106849",
+"text":"🏍 Тернопільщина: реактивний БпЛА повз Підгайці, курс Івано-Франківщину"
+},
+{
+"t":"2026-12-21T15:07:21+00:00",
+"region":"Ivano-Frankivsk",
+"country":"UA",
+"city":null,
+"lat":48.7,
+"lon":24.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106849",
+"text":"🏍 Тернопільщина: реактивний БпЛА повз Підгайці, курс Івано-Франківщину"
 }
 ]
 }
