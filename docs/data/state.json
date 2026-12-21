@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212898,
-"operatyvnohlep":245687,
+"eyes_everywhere_ua":212899,
+"operatyvnohlep":245689,
 "info_zp":179818,
 "suspilnezaporizhzhya":66543,
 "yuzhny_front_ZOV":29150,
@@ -9,14 +9,14 @@
 "suspilnenews":81364,
 "astrapress":134511,
 "zoda_gov_ua":70211,
-"synegubov":28820,
+"synegubov":28821,
 "dnipropetrovskaODA":34177,
 "odeskaODA":23300,
 "VA_Kyiv":23522,
 "chernigivskaODA":33438,
-"khersonskaODA":73936,
+"khersonskaODA":73942,
 "dsns_telegram":83618,
-"Ukrenergo":5754,
+"Ukrenergo":5755,
 "truexanewsua":150864,
 "monitorwarr":44291,
 "mod_russia":70155,
@@ -39,7 +39,7 @@
 "suspilnepoltava":56882,
 "poltavskaODA":79495,
 "suspilnecherkasy":78150,
-"suspilnekherson":85843,
+"suspilnekherson":85844,
 "suspilnelviv":30857,
 "belgorod01":106757,
 "kurskadm":114422,
@@ -98,16 +98,17 @@
 "updates_sent":[]
 },
 "UA|Kharkiv":{
-"first_t":"2026-12-20T02:24:26+00:00",
-"last_t":"2026-12-20T03:17:48Z",
-"major":false,
-"why":[],
-"event_ids":[
-"suspilne_kharkiv/108925/kharkiv",
-"suspilne_kharkiv/108927/kharkiv",
-"suspilnenews/81303/kharkiv"
+"first_t":"2026-12-21T11:19:23+00:00",
+"last_t":"2026-12-21T11:19:23Z",
+"major":true,
+"why":[
+"deaths reported",
+"missile / ballistic strike on Kharkiv"
 ],
-"alerted_at":"2026-12-20T02:50:20Z",
+"event_ids":[
+"synegubov/28821/kharkiv"
+],
+"alerted_at":"2026-12-21T11:20:22Z",
 "updates_sent":[]
 },
 "UA|Mykolaiv":{
@@ -225,7 +226,7 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-21T08:35:24+00:00",
-"last_t":"2026-12-21T10:42:21Z",
+"last_t":"2026-12-21T11:15:20Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -236,7 +237,8 @@
 "khersonskaODA/73928/kherson",
 "khersonskaODA/73929/kherson",
 "khersonskaODA/73931/kherson",
-"khersonskaODA/73932/kherson"
+"khersonskaODA/73932/kherson",
+"khersonskaODA/73942/kherson"
 ],
 "alerted_at":"2026-12-21T09:30:27Z",
 "updates_sent":[]
@@ -281,9 +283,28 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T11:15:22Z",
+"last_run":"2026-12-21T11:20:22Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
+"opershtab23: HTTP Error 502: Bad Gateway",
+"gusev_36: HTTP Error 502: Bad Gateway",
+"exilenova_plus: HTTP Error 502: Bad Gateway",
+"bazabazon: HTTP Error 502: Bad Gateway",
+"shot_shot: HTTP Error 502: Bad Gateway",
+"suspilne_kharkiv: HTTP Error 502: Bad Gateway",
+"kharkivlife: HTTP Error 502: Bad Gateway",
+"ihor_terekhov: HTTP Error 502: Bad Gateway",
+"suspilnednipro: HTTP Error 502: Bad Gateway",
+"vilkul: HTTP Error 502: Bad Gateway",
+"suspilneodesa: HTTP Error 502: Bad Gateway",
+"odesa_infoo: HTTP Error 502: Bad Gateway",
+"vitaliy_klitschko: HTTP Error 502: Bad Gateway",
+"suspilnesumy: HTTP Error 502: Bad Gateway",
+"suspilnemykolaiv: HTTP Error 502: Bad Gateway",
+"suspilnepoltava: HTTP Error 502: Bad Gateway",
+"poltavskaODA: HTTP Error 502: Bad Gateway",
+"suspilnecherkasy: HTTP Error 502: Bad Gateway",
+"suspilnelviv: HTTP Error 502: Bad Gateway",
+"belgorod01: HTTP Error 502: Bad Gateway"
 ],
 "firms_last":"2026-12-21T10:30:26Z",
 "archive_queue":[],
@@ -707,11 +728,12 @@
 "https://suspilne.media/kherson/1468061-u-hersoni-do-likarni-zvernuvsa-26-ricnij-colovik-akij-potrapiv-pid-obstril-19-grudna/":"https://web.archive.org/web/2/https://suspilne.media/kherson/1468061-u-hersoni-do-likarni-zvernuvsa-26-ricnij-colovik-akij-potrapiv-pid-obstril-19-grudna/",
 "https://t.me/khersonskaODA/73927":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73927",
 "https://t.me/khersonskaODA/73928":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73928",
-"https://t.me/khersonskaODA/73929":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73929"
+"https://t.me/khersonskaODA/73929":"https://web.archive.org/web/2/https://t.me/khersonskaODA/73929",
+"https://t.me/synegubov/28821":"https://web.archive.org/web/2/https://t.me/synegubov/28821"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1468156
+"suspilne.media":1468162
 },
 "frontline_last":"2026-12-21T10:00:36Z",
 "geoconfirmed_last":"2026-12-21T09:25:19Z",
