@@ -21,7 +21,7 @@
 "monitorwarr":44291,
 "mod_russia":70140,
 "opershtab23":17359,
-"gusev_36":8260,
+"gusev_36":8261,
 "exilenova_plus":36223,
 "bazabazon":51864,
 "shot_shot":103385,
@@ -45,7 +45,7 @@
 "kurskadm":114409,
 "ivan_fedorov_zp":49498,
 "prozaporizhzhia":5543,
-"AMK_Mapping":42252,
+"AMK_Mapping":42255,
 "GeneralStaffZSU":43243
 },
 "series":{
@@ -322,8 +322,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T02:35:19Z",
-"errors":[],
+"last_run":"2026-12-21T02:40:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-21T02:05:17Z",
 "archive_queue":[],
 "archived":{
