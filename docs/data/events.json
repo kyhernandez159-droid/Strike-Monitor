@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T17:40:21Z",
+"updated":"2026-12-21T17:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -87816,7 +87816,7 @@
 {
 "id":"operatyvnohlep/246018/kyiv",
 "first_t":"2026-12-21T17:24:10+00:00",
-"last_t":"2026-12-21T17:26:13+00:00",
+"last_t":"2026-12-21T17:41:11+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -87865,6 +87865,16 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81381,
+"t":"2026-12-21T17:41:11+00:00",
+"url":"https://t.me/suspilnenews/81381",
+"text":"Перебої в роботі мереж мобільних операторів «Київстар» та «Vodafone» виникли у Запоріжжі після декількох російських ударів по місту, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nНаразі тривають ремонтні та стабілізаційні роботи.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -87872,7 +87882,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 },
 {
@@ -88062,7 +88072,7 @@
 {
 "id":"info_zp/179925/zaporizhzhia",
 "first_t":"2026-12-21T17:36:15+00:00",
-"last_t":"2026-12-21T17:37:50+00:00",
+"last_t":"2026-12-21T17:41:11+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -88091,11 +88101,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81381,
+"t":"2026-12-21T17:41:11+00:00",
+"url":"https://t.me/suspilnenews/81381",
+"text":"Перебої в роботі мереж мобільних операторів «Київстар» та «Vodafone» виникли у Запоріжжі після декількох російських ударів по місту, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nНаразі тривають ремонтні та стабілізаційні роботи.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Shevchenkivskyi",
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
