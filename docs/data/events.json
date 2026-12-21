@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T13:35:29Z",
+"updated":"2026-12-21T13:40:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -85155,7 +85155,7 @@
 {
 "id":"info_zp/179850/zaporizhzhia",
 "first_t":"2026-12-21T13:26:32+00:00",
-"last_t":"2026-12-21T13:28:16+00:00",
+"last_t":"2026-12-21T13:37:22+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -85163,7 +85163,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -85204,6 +85206,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":245756,
+"t":"2026-12-21T13:37:22+00:00",
+"url":"https://t.me/operatyvnohlep/245756",
+"text":"Вибух на Космосі, ймовірно FPV",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -85211,7 +85223,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]
