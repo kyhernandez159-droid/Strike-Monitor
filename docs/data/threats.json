@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T14:25:18Z",
+"updated":"2026-12-21T14:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62109,6 +62109,34 @@
 ],
 "url":"https://t.me/kpszsu/106842",
 "text":"🏍 Реактивний БпЛА з Київщини, курсом на Житомирщину (Народичі/Овруч)."
+},
+{
+"t":"2026-12-21T14:25:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212990",
+"text":"Пуски КАБ курсом на Запоріжжя"
+},
+{
+"t":"2026-12-21T14:25:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179863",
+"text":"❗️Запоріжжя увага через КАБ"
 }
 ]
 }
