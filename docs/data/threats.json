@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T08:10:19Z",
+"updated":"2026-12-21T08:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60443,6 +60443,46 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/212738",
 "text":"Новий реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-21T08:11:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212742",
+"text":"Реактивний з Донецька курсом на Гуляйполе"
+},
+{
+"t":"2026-12-21T08:12:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212743",
+"text":"Невстановлений БпЛА Новосергіївка"
+},
+{
+"t":"2026-12-21T08:13:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245603",
+"text":"БпЛА від Новосергіївки в бік Хортицького"
 }
 ]
 }
