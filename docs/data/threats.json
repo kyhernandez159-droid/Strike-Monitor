@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T10:00:36Z",
+"updated":"2026-12-21T10:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61147,6 +61147,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79039",
 "text":"Реактивні пускають без зупину. Тому скоріше за все це на цілий день\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-21T10:01:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212831",
+"text":"Пуски КАБ в напрямку Таврійське."
+},
+{
+"t":"2026-12-21T10:01:55+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106794",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Андрушівку."
 }
 ]
 }
