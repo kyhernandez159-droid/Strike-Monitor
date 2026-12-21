@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":212740,
-"operatyvnohlep":245600,
+"operatyvnohlep":245601,
 "info_zp":179789,
 "suspilnezaporizhzhya":66527,
 "yuzhny_front_ZOV":29148,
@@ -22,7 +22,7 @@
 "mod_russia":70150,
 "opershtab23":17359,
 "gusev_36":8262,
-"exilenova_plus":36223,
+"exilenova_plus":36225,
 "bazabazon":51872,
 "shot_shot":103398,
 "suspilne_kharkiv":108981,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81195,
 "suspilnepoltava":56872,
 "poltavskaODA":79480,
-"suspilnecherkasy":78145,
+"suspilnecherkasy":78146,
 "suspilnekherson":85841,
 "suspilnelviv":30852,
 "belgorod01":106748,
@@ -269,7 +269,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T08:00:30Z",
+"last_run":"2026-12-21T08:05:16Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
