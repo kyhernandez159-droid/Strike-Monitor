@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T06:05:19Z",
+"updated":"2026-12-21T06:10:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83185,7 +83185,7 @@
 {
 "id":"poltavskaoda/79475/region:Poltava",
 "first_t":"2026-12-21T05:22:24+00:00",
-"last_t":"2026-12-21T05:52:20+00:00",
+"last_t":"2026-12-21T06:02:30Z",
 "place_key":"region:Poltava",
 "city":null,
 "region":"Poltava",
@@ -83218,6 +83218,16 @@
 "role":"regional",
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/maqsK-rzRFCzfL6RIIUU46ZYVL9tlJKQripjdfcotaE7jUk7cTZTUyaIcbl60OLLDZtyk6t_KqaUZcoVBtfj6m_MpVIRVPw-6ii0S0oZAcY7OZg0Otf6R1VNHwcGsvPQ7A15chhRimPK0kooD8XZaLXbIlwKBhxfurji-8_KhcrmeX_af2EDAqMMa7NTemGsSacYONjA6B88gVUL4VakuZdauzfnNTnKnt8x40Fi2lcyWtWhhy7hr7RcAJ7KDmqn8vjPyQdneMi79lB22PPePdXOolW0G5j1o6UIHaOM1BnS7Nj1uJa0eJl2rj7qtjbDrm2daF_aJ1nb4ouiH1P88g.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1467983,
+"t":"2026-12-21T06:02:30Z",
+"url":"https://suspilne.media/poltava/1467983-na-poltavsini-vpav-bpla-poskodzeni-cotiri-zitlovi-budinki-ta-dva-avtomobili/",
+"text":"На Полтавщині впав БпЛА: пошкоджені чотири житлові будинки та два автомобілі. У Полтавському районі зафіксували падіння безпілотника. Вибухова хвиля та уламки пошкодили чотири житлові будинки, господарську споруду та два автомобілі. Травмованих немає",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -83225,7 +83235,7 @@
 "official":[
 "poltavskaoda"
 ],
-"sources":2
+"sources":3
 }
 },
 {
