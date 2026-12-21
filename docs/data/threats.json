@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T07:25:17Z",
+"updated":"2026-12-21T07:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60244,6 +60244,63 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78915",
 "text":"Два реактивных в море на эту минуту✈️"
+},
+{
+"t":"2026-12-21T07:25:40+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/106772",
+"text":"💣 КАБ на Харківщину (Великий Бурлук)"
+},
+{
+"t":"2026-12-21T07:26:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106773",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Слобожанське."
+},
+{
+"t":"2026-12-21T07:27:15+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106774",
+"text":"🏍 Вінниччина: Реактивний БпЛА повз Вендичани, курс західний."
+},
+{
+"t":"2026-12-21T07:26:14+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":"kab_launch",
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/108980",
+"text":"КАБ на Великий Бурлук, реактивний БпЛА курсом на Слобожанське — Повітряні сили"
 }
 ]
 }
