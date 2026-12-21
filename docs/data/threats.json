@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T14:40:19Z",
+"updated":"2026-12-21T14:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -768,20 +768,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/203417",
 "text":"Пуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-14T14:45:00+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/104993",
-"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід",
-"avn":null
 },
 {
 "t":"2026-12-14T14:58:11+00:00",
@@ -62205,6 +62191,62 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/213009",
 "text":"Реактивний на Адріанівку з півночі"
+},
+{
+"t":"2026-12-21T14:40:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213018",
+"text":"Фпв повз кушугум руслом на піски\nГребний канал"
+},
+{
+"t":"2026-12-21T14:41:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213024",
+"text":"Фпв на 5й південний\nРомакс"
+},
+{
+"t":"2026-12-21T14:41:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/213025",
+"text":"Пуски КАБ в напрямку Запоріжжя"
+},
+{
+"t":"2026-12-21T14:44:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213029",
+"text":"Ще фпв гребний канал"
 }
 ]
 }
