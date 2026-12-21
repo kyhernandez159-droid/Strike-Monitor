@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213041,
-"operatyvnohlep":245825,
-"info_zp":179879,
+"eyes_everywhere_ua":213050,
+"operatyvnohlep":245834,
+"info_zp":179883,
 "suspilnezaporizhzhya":66555,
 "yuzhny_front_ZOV":29153,
 "kpszsu":106846,
@@ -10,14 +10,14 @@
 "astrapress":134521,
 "zoda_gov_ua":70217,
 "synegubov":28826,
-"dnipropetrovskaODA":34183,
+"dnipropetrovskaODA":34185,
 "odeskaODA":23301,
 "VA_Kyiv":23524,
 "chernigivskaODA":33440,
 "khersonskaODA":73976,
 "dsns_telegram":83633,
 "Ukrenergo":5755,
-"truexanewsua":150877,
+"truexanewsua":150878,
 "monitorwarr":44291,
 "mod_russia":70159,
 "opershtab23":17360,
@@ -25,7 +25,7 @@
 "exilenova_plus":36233,
 "bazabazon":51879,
 "shot_shot":103409,
-"suspilne_kharkiv":109003,
+"suspilne_kharkiv":109004,
 "kharkivlife":163724,
 "ihor_terekhov":5238,
 "suspilnednipro":75880,
@@ -42,7 +42,7 @@
 "suspilnekherson":85845,
 "suspilnelviv":30862,
 "belgorod01":106765,
-"kurskadm":114434,
+"kurskadm":114440,
 "ivan_fedorov_zp":49500,
 "prozaporizhzhia":5558,
 "AMK_Mapping":42283,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-21T14:47:40Z",
+"last_t":"2026-12-21T14:52:20Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -76,6 +76,8 @@
 "info_zp/179845/zaporizhzhia",
 "info_zp/179850/zaporizhzhia",
 "info_zp/179860/zaporizhzhia",
+"info_zp/179881/zaporizhzhia",
+"info_zp/179882/zaporizhzhia",
 "operatyvnohlep/245748/zaporizhzhia",
 "operatyvnohlep/245757/zaporizhzhia",
 "operatyvnohlep/245770/zaporizhzhia",
@@ -86,6 +88,8 @@
 "operatyvnohlep/245815/zaporizhzhia",
 "operatyvnohlep/245819/zaporizhzhia",
 "operatyvnohlep/245821/zaporizhzhia",
+"operatyvnohlep/245827/zaporizhzhia",
+"operatyvnohlep/245830/zaporizhzhia",
 "suspilnezaporizhzhya/66528/zaporizhzhia",
 "suspilnezaporizhzhya/66530/zaporizhzhia",
 "suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -308,8 +312,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T14:50:25Z",
-"errors":[],
+"last_run":"2026-12-21T14:55:31Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-21T14:40:19Z",
 "archive_queue":[],
 "archived":{
