@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T22:00:27Z",
+"updated":"2026-12-21T22:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,76 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T22:02:50+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105031",
-"text":"🏍 Черкащина: реактивний БпЛА  повз н.п. Буки курсом на Вінниччину",
-"avn":null
-},
-{
-"t":"2026-12-14T22:02:50+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105031",
-"text":"🏍 Черкащина: реактивний БпЛА  повз н.п. Буки курсом на Вінниччину",
-"avn":null
-},
-{
-"t":"2026-12-14T22:03:38+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/77821",
-"text":"Реактивний БпЛА повз Буки на Черкащині курсом на Вінниччину, повідомили у Повітряних силах.",
-"avn":null
-},
-{
-"t":"2026-12-14T22:03:38+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/77821",
-"text":"Реактивний БпЛА повз Буки на Черкащині курсом на Вінниччину, повідомили у Повітряних силах.",
-"avn":null
-},
-{
-"t":"2026-12-14T22:04:11+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":"Sloviansk",
-"lat":48.852,
-"lon":37.605,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105032",
-"text":"🏍 Донеччина: реактивні БпЛА на Слов'янськ",
-"avn":null
 },
 {
 "t":"2026-12-14T22:14:23+00:00",
@@ -63328,6 +63258,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/246273",
 "text":"Ударний БпЛА Смоляне з півдня \n\nЙмовірно «Молнія»"
+},
+{
+"t":"2026-12-21T22:04:04+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106891",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
 }
 ]
 }
