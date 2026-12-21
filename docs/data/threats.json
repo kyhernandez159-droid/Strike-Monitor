@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T08:15:21Z",
+"updated":"2026-12-21T08:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60483,6 +60483,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/245603",
 "text":"БпЛА від Новосергіївки в бік Хортицького"
+},
+{
+"t":"2026-12-21T08:16:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/212746",
+"text":"БпЛА над село Бабурка курс мостозагін"
+},
+{
+"t":"2026-12-21T08:16:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245605",
+"text":"Додатково БпЛА на Мостозагін"
+},
+{
+"t":"2026-12-21T08:17:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66531",
+"text":"Реактивний БпЛА курсом на Запоріжжя з півдня, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-21T08:16:06+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106777",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Затоку"
+},
+{
+"t":"2026-12-21T08:16:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106778",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
