@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T01:40:18Z",
+"updated":"2026-12-21T01:45:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -58552,6 +58552,32 @@
 ],
 "url":"https://t.me/kharkivlife/163692",
 "text":"БПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-21T01:40:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/212555",
+"text":"Пуск КАБ з під Токмаку вектор Таврійське/сусіди"
+},
+{
+"t":"2026-12-21T01:44:52+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78662",
+"text":"НАГАДУВАННЯ ВІН ОДИН НА ЦЮ ХВИЛИНУ РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
