@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T19:55:21Z",
+"updated":"2026-12-21T20:00:51Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,34 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T19:58:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204017",
-"text":"Ще є акустика ФПВ над Розумівкою",
-"avn":null
-},
-{
-"t":"2026-12-14T19:59:27+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105016",
-"text":"🏍 Реактивний БпЛА в р-ні Вільшанки (Кіровоградщина) курс західний",
-"avn":null
 },
 {
 "t":"2026-12-14T20:02:01+00:00",
@@ -63027,6 +62999,20 @@
 ],
 "url":"https://t.me/kpszsu/106871",
 "text":"🏍 Житомирщина: Реактивний БпЛА курсом на Пулини/Довбиш."
+},
+{
+"t":"2026-12-21T19:57:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213452",
+"text":"Невстановлений БпЛА від Біленького курс Марʼївка"
 }
 ]
 }
