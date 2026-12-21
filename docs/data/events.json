@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T22:35:30Z",
+"updated":"2026-12-21T22:40:29Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -89692,7 +89692,9 @@
 "civilian",
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -89713,12 +89715,24 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":213639,
+"t":"2026-12-21T22:38:23+00:00",
+"url":"https://t.me/eyes_everywhere_ua/213639",
+"text":"Наслідки удару ФПВ на Пісках !",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/evfNUv-nljFIMFm1oywWNxEcNRgsy_KA5Lba5n_p8z5enYUqM-nrlFufyC9ouPUThGMk7ocDPLgV8WJVPXKpUliPKLoS-ull8PodXoZmDRperMeezzrb8Agi8x_U6TDz2bOXDidApDHzwohIP6yp-y1mYFCC_it18c-23-D3U-M-Nf4_fXc-rpmorxKdX0S_QdWtp5E2qP7TyCDKjGgWuNcsUmUPDPgoSuPWJ-WECAI8hlQV2Bwd3z7mfchA0gStF0TWsLq6iW_oVeirW-zOYhODs42StQj0lxhoMIQzBXrH0XvME1zZcnblshh1dJAWu5480f6uH5fV7Q-5QAYtqg.jpg",
+"followup":true
 }
 ],
 "district":"Oleksandrivskyi",
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"suspilnenews/81390/region:Vinnytsia",
