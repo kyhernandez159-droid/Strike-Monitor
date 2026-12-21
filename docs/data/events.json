@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:20:22Z",
+"updated":"2026-12-21T23:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -89767,7 +89767,7 @@
 {
 "id":"eyes_everywhere_ua/213649/zaporizhzhia",
 "first_t":"2026-12-21T22:59:56+00:00",
-"last_t":"2026-12-21T23:10:02+00:00",
+"last_t":"2026-12-21T23:21:52+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -89808,6 +89808,16 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81391,
+"t":"2026-12-21T23:21:52+00:00",
+"url":"https://t.me/suspilnenews/81391",
+"text":"Внаслідок російської атаки на Запоріжжя поранені двоє людей, повідомив т.в.о. очільника ОВА Семікін.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -89815,7 +89825,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
