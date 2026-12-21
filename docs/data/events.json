@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T15:20:20Z",
+"updated":"2026-12-21T15:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -86239,7 +86239,7 @@
 {
 "id":"suspilne.media/1468322/region:Vinnytsia",
 "first_t":"2026-12-21T14:57:56Z",
-"last_t":"2026-12-21T15:19:26+00:00",
+"last_t":"2026-12-21T15:24:25+00:00",
 "place_key":"region:Vinnytsia",
 "city":null,
 "region":"Vinnytsia",
@@ -86281,11 +86281,21 @@
 "role":"national",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/FHXt5rMsTJOfVvEZjgYNo0l5aH1hdqEwxyRlQ0m8f9FLChOrFuIQeJtEQN9kFcgsEorztOnMEQr_Edb8LolmfbiBm-Gd-FvrkpVdFXTNYCHEomsEV8sOgPmahTnY2OSKT_jvPrpYNEL4TZkP8kHumzC_vaCd9Z9s8l3yWzyeKHak4lGYmCyhBFnsYk8ZDSo_-I4700uE6HNvxtfh2Vm-iPYpmQKbGRo-7EC3ywKpqZXa25Yo3_OJtFIsP0LyG0cyBWIHmAaAtsCHR0ES3JdS89eyu2AuH6Pl6xKrgPR9VsOmOLRzkAkxcxDcY8vkEAQVjAkQgdQW2OZAybWEBTZJAQ"
+},
+{
+"ch":"suspilnecherkasy",
+"id":78154,
+"t":"2026-12-21T15:24:25+00:00",
+"url":"https://t.me/suspilnecherkasy/78154",
+"text":"РФ вдарила по центру Жмеринки на Вінниччині. Загинув 16-річний хлопець, вісьмох людей госпіталізували. Серед поранених — троє дітей, повідомила керівниця ОВА Заболотна. \n\nПошкоджені житлові будинки, адміністративні будівлі та магазин.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
