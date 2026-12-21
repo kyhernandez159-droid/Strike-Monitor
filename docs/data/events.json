@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T08:25:18Z",
+"updated":"2026-12-21T08:30:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83809,6 +83809,17 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":179793,
+"t":"2026-12-21T08:28:15+00:00",
+"url":"https://t.me/info_zp/179793",
+"text":"😱 Наслідки атаки в центрі міста\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/M6RPoAO7Jj_2pYslBbK6MOPn5ReIQKEUaasX-OYFR6rMlpzV1SxyytJQ5TnpDOTr6JxAi6r7B4XR0Xrxld2Jgn5Hq233CQvF9TuSc1J5ePEni1TYp2V9wb3vnhUKy2SpSMlviPNyjQUukazRU9_0BkoF8ROlA4u8cjwFot35jmXcDQYUOeIU4umc4yYDuJVLffAamHa_kNR3OhM-Cv2lSJXZ1y9n3AGtatW0QXEcTHMfkwQhFFb4GfApKWqsrVXXAuNTi5wrNSNXk-632QqdiOzGCECKFBohF6gvHg_Ww-4HtGFAz8pGXHJ0aKEGCgyzWPY6pKw0YHVk9U0oPtC-QQ",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
@@ -83816,8 +83827,9 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
-}
+"sources":4
+},
+"followups":1
 },
 {
 "id":"zoda_gov_ua/70208/region:Zaporizhzhia",
