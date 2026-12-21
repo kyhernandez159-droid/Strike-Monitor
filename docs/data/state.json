@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213402,
-"operatyvnohlep":246145,
-"info_zp":179951,
+"eyes_everywhere_ua":213413,
+"operatyvnohlep":246149,
+"info_zp":179953,
 "suspilnezaporizhzhya":66575,
 "yuzhny_front_ZOV":29156,
 "kpszsu":106865,
 "suspilnenews":81385,
-"astrapress":134549,
+"astrapress":134550,
 "zoda_gov_ua":70241,
 "synegubov":28844,
 "dnipropetrovskaODA":34188,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23532,
 "chernigivskaODA":33448,
 "khersonskaODA":74001,
-"dsns_telegram":83636,
+"dsns_telegram":83637,
 "Ukrenergo":5757,
 "truexanewsua":150895,
 "monitorwarr":44291,
@@ -25,7 +25,7 @@
 "exilenova_plus":36236,
 "bazabazon":51883,
 "shot_shot":103424,
-"suspilne_kharkiv":109012,
+"suspilne_kharkiv":109013,
 "kharkivlife":163734,
 "ihor_terekhov":5238,
 "suspilnednipro":75899,
@@ -37,7 +37,7 @@
 "suspilnesumy":49986,
 "suspilnemykolaiv":81212,
 "suspilnepoltava":56890,
-"poltavskaODA":79510,
+"poltavskaODA":79511,
 "suspilnecherkasy":78168,
 "suspilnekherson":85845,
 "suspilnelviv":30868,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-21T19:24:59Z",
+"last_t":"2026-12-21T19:31:04Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -84,6 +84,7 @@
 "eyes_everywhere_ua/213379/zaporizhzhia",
 "eyes_everywhere_ua/213390/zaporizhzhia",
 "eyes_everywhere_ua/213393/zaporizhzhia",
+"eyes_everywhere_ua/213408/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -355,9 +356,22 @@
 ],
 "alerted_at":"2026-12-21T05:15:35Z",
 "updates_sent":[]
+},
+"UA|Vinnytsia":{
+"first_t":"2026-12-21T19:34:15+00:00",
+"last_t":"2026-12-21T19:34:15Z",
+"major":true,
+"why":[
+"deaths reported"
+],
+"event_ids":[
+"dsns_telegram/83637/region:Vinnytsia"
+],
+"alerted_at":"2026-12-21T19:35:18Z",
+"updates_sent":[]
 }
 },
-"last_run":"2026-12-21T19:30:23Z",
+"last_run":"2026-12-21T19:35:18Z",
 "errors":[],
 "firms_last":"2026-12-21T18:45:21Z",
 "archive_queue":[],
@@ -790,7 +804,8 @@
 "https://t.me/suspilnednipro/75886":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75886",
 "https://suspilne.media/dnipro/1468377-majze-20-udariv-zavdala-rf-po-dvoh-rajonah-dnipropetrovsini-troe-poranenih/":"https://web.archive.org/web/2/https://suspilne.media/dnipro/1468377-majze-20-udariv-zavdala-rf-po-dvoh-rajonah-dnipropetrovsini-troe-poranenih/",
 "https://t.me/dnepr_operativ/120275":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120275",
-"https://t.me/dnepr_operativ/120276":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120276"
+"https://t.me/dnepr_operativ/120276":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120276",
+"https://t.me/dsns_telegram/83637":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83637"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
