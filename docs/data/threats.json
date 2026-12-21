@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T09:35:18Z",
+"updated":"2026-12-21T09:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61013,6 +61013,32 @@
 ],
 "url":"https://t.me/kpszsu/106789",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-21T09:35:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66535",
+"text":"Реактивний БпЛА курсом на Запоріжжя з півдня,  повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-21T09:38:58+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79030",
+"text":"Санжейка реактивный1 возвращается"
 }
 ]
 }
