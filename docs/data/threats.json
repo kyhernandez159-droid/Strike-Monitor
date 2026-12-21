@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T19:00:31Z",
+"updated":"2026-12-21T19:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,20 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T19:00:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/238837",
-"text":"FPV в районі Обласної лікарні",
-"avn":null
 },
 {
 "t":"2026-12-14T19:08:24+00:00",
@@ -62924,6 +62910,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/246109",
 "text":"«Молнія» на Новослобідку"
+},
+{
+"t":"2026-12-21T19:00:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213366",
+"text":"Ланцет руслом між Малокатеринівкою та Лисогірки\nКурс Кушугум/Балабине"
+},
+{
+"t":"2026-12-21T19:01:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213367",
+"text":"Невстановлений БпЛА повз Біленьке\nКурс північний"
+},
+{
+"t":"2026-12-21T19:02:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213371",
+"text":"Фпв на дамбі розумівки"
+},
+{
+"t":"2026-12-21T19:00:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246113",
+"text":"Ще «Молнія» з півдня на Біленьке, та «Ланцет» руслом на Кушугум"
+},
+{
+"t":"2026-12-21T19:04:23+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/khersonskaODA/74000",
+"text":"Брифінг речника морської піхоти ВМС ЗСУ Павла Дрогаля щодо відсічі широкомасштабної збройної агресії російської федерації у смузі оборони підрозділів морської п"
 }
 ]
 }
