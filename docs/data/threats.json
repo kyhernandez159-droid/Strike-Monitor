@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T23:25:18Z",
+"updated":"2026-12-21T23:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,44 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T23:27:22+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75267",
-"text":"Новые реактивные пока Николаевская область\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-14T23:28:53+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75268",
-"text":"Очаков 2 \nВ море один. Всё реактивное\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-14T23:29:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204168",
-"text":"ФПВ над Трасою курсом на Балабине",
-"avn":null
 },
 {
 "t":"2026-12-14T23:33:48+00:00",
@@ -63274,6 +63236,20 @@
 ],
 "url":"https://t.me/kpszsu/106900",
 "text":"🏍 Київщина: Реактивний БпЛА повз Кагарлик, курсом на Білу Церкву."
+},
+{
+"t":"2026-12-21T23:25:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213653",
+"text":"У Запоріжжі та області посилюють захист від «шахедів», — Зеленський.\n\nОченята, Президент України повідомив, що провів розмову з Головнокомандувачем ЗСУ щодо без"
 }
 ]
 }
