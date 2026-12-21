@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T18:55:17Z",
+"updated":"2026-12-21T19:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,34 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T18:57:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105003",
-"text":"🏍 Нові реактивні БпЛА курсом на Запоріжжя зі сходу та півдня.",
-"avn":null
-},
-{
-"t":"2026-12-14T18:58:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66148",
-"text":"Нові реактивні БпЛА курсом на Запоріжжя зі сходу та півдня, повідомили в Повітряних Силах ЗСУ.",
-"avn":null
 },
 {
 "t":"2026-12-14T19:00:42+00:00",
@@ -62896,6 +62868,62 @@
 ],
 "url":"https://t.me/kpszsu/106863",
 "text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-21T18:56:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213358",
+"text":"Невстановлений БпЛА повз Новосергіївку \nКурс Хортицький"
+},
+{
+"t":"2026-12-21T18:57:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213359",
+"text":"Невстановлений БпЛА над руслом біля Приморського"
+},
+{
+"t":"2026-12-21T18:59:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213364",
+"text":"Попередньо Ланцет"
+},
+{
+"t":"2026-12-21T18:57:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246109",
+"text":"«Молнія» на Новослобідку"
 }
 ]
 }
