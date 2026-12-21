@@ -14,7 +14,7 @@
 "odeskaODA":23294,
 "VA_Kyiv":23521,
 "chernigivskaODA":33436,
-"khersonskaODA":73915,
+"khersonskaODA":73916,
 "dsns_telegram":83600,
 "Ukrenergo":5753,
 "truexanewsua":150843,
@@ -39,7 +39,7 @@
 "suspilnepoltava":56868,
 "poltavskaODA":79474,
 "suspilnecherkasy":78138,
-"suspilnekherson":85834,
+"suspilnekherson":85835,
 "suspilnelviv":30851,
 "belgorod01":106741,
 "kurskadm":114418,
@@ -322,8 +322,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T03:20:31Z",
-"errors":[],
+"last_run":"2026-12-21T03:25:35Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-21T03:05:33Z",
 "archive_queue":[],
 "archived":{
