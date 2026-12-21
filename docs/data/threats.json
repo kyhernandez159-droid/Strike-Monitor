@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T05:55:17Z",
+"updated":"2026-12-21T06:00:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -59646,6 +59646,32 @@
 ],
 "url":"https://t.me/kpszsu/106757",
 "text":"🏍 Житомирщина: Реактивний БпЛА курсом Нову Борову/Хорошів."
+},
+{
+"t":"2026-12-21T05:54:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212620",
+"text":"Реактивний від ТОТ Михайлівки курсом на Оріхів"
+},
+{
+"t":"2026-12-21T05:56:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245519",
+"text":"🏍 БпЛА з ТОТ Михайлівки курсом на Оріхів"
 }
 ]
 }
