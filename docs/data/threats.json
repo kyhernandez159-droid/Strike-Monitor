@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T08:50:21Z",
+"updated":"2026-12-21T08:54:45Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60663,6 +60663,74 @@
 ],
 "url":"https://t.me/operatyvnohlep/245621",
 "text":"Розумівка – уважно по БпЛА «Молнія»"
+},
+{
+"t":"2026-12-21T08:53:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212781",
+"text":"Загальна:\nРеактивний повз Розумівку курсом на Вантовий\n\nРеактивний повз Токмак на захід.\n\nРеактивний повз ТОТ Копані курсом на Верхню Криницю.\n\nРеактивний повз "
+},
+{
+"t":"2026-12-21T08:52:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245622",
+"text":"🏍 БпЛА над руслом в бік Розумівки/НХ"
+},
+{
+"t":"2026-12-21T08:51:11+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106780",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Люботин."
+},
+{
+"t":"2026-12-21T08:52:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106781",
+"text":"🏍 Одещина: Реактивний БпЛА з акваторії Чорного моря, курсом на Лиманку/Чорноморськ."
+},
+{
+"t":"2026-12-21T08:50:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163711",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
