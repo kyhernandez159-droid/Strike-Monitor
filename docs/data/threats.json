@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T16:50:21Z",
+"updated":"2026-12-21T16:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -768,34 +768,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/203417",
 "text":"Пуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-14T16:50:47+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/khersonskaODA/73447",
-"text":"російські окупанти не припиняють тероризувати цивільне населення Херсонщини ударами з БпЛА.\n\nЗа минулий тиждень загарбники запустили майже 2300 дронів по громад",
-"avn":null
-},
-{
-"t":"2026-12-14T16:54:42+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":"Vinnytsia",
-"lat":49.233,
-"lon":28.468,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/104999",
-"text":"🏍 Вінниччина: реактивний БпЛА повз Ладижин курсом на Вінницю.",
-"avn":null
 },
 {
 "t":"2026-12-14T16:55:46+00:00",
@@ -62670,6 +62642,46 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213218",
 "text":"БпЛА Молнія на Степне з півдня"
+},
+{
+"t":"2026-12-21T16:51:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213222",
+"text":"Молнія від Степного курс Селище Будівельників"
+},
+{
+"t":"2026-12-21T16:54:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213225",
+"text":"Реактивний з півночі на Аеропорт"
+},
+{
+"t":"2026-12-21T16:51:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245982",
+"text":"«Молнія» на карʼєри"
 }
 ]
 }
