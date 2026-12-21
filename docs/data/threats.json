@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T20:20:38Z",
+"updated":"2026-12-21T20:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -840,62 +840,6 @@
 "url":"https://t.me/kpszsu/105001",
 "text":"🚀КАБ в напрямку Одеси!",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T20:22:03+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105020",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Одесу",
-"avn":null
-},
-{
-"t":"2026-12-14T20:22:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204024",
-"text":"ФПВ від  Григорівки на Балабине",
-"avn":null
-},
-{
-"t":"2026-12-14T20:25:11+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105021",
-"text":"🏍 Кіровоградщина: реактивний БпЛА повз Благовіщенське курсом на Вінниччину",
-"avn":null
-},
-{
-"t":"2026-12-14T20:25:11+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105021",
-"text":"🏍 Кіровоградщина: реактивний БпЛА повз Благовіщенське курсом на Вінниччину",
-"avn":null
 },
 {
 "t":"2026-12-14T20:27:29+00:00",
@@ -63139,6 +63083,20 @@
 ],
 "url":"https://t.me/suspilnepoltava/56893",
 "text":"Російський БпЛА курсом на Оржицю, повідомляють Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-21T20:21:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213486",
+"text":"Пр молнії також мінусяра🫡"
 }
 ]
 }
