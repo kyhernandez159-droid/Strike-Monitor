@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T14:45:22Z",
+"updated":"2026-12-21T14:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62247,6 +62247,62 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213029",
 "text":"Ще фпв гребний канал"
+},
+{
+"t":"2026-12-21T14:47:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/213035",
+"text":"1 КАБ Арковий"
+},
+{
+"t":"2026-12-21T14:49:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/213040",
+"text":"Пуски КАБ з-під Бурчаку курсом на Запоріжжя"
+},
+{
+"t":"2026-12-21T14:49:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/179879",
+"text":"❗ Ще пуски КАБ"
+},
+{
+"t":"2026-12-21T14:48:20+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106846",
+"text":"🏍 Хмельниччина: реактивний БпЛА на Гриців"
 }
 ]
 }
