@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T07:35:18Z",
+"updated":"2026-12-21T07:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60301,6 +60301,96 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108980",
 "text":"КАБ на Великий Бурлук, реактивний БпЛА курсом на Слобожанське — Повітряні сили"
+},
+{
+"t":"2026-12-21T07:37:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212721",
+"text":"Реактивний Ростуще"
+},
+{
+"t":"2026-12-21T07:38:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212723",
+"text":"Новий реактивний з Донецька курсом на Пологи"
+},
+{
+"t":"2026-12-21T07:37:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/245585",
+"text":"🏍 БпЛА Степне/Ростуще"
+},
+{
+"t":"2026-12-21T07:35:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/179785",
+"text":"❗️ 4-го Південний, ситуація з антидроновими сітками катастрофічна – вони всі обірвані й діряві. \n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
+},
+{
+"t":"2026-12-21T07:34:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/zoda_gov_ua/70200",
+"text":"Понад пів тисячі російських дронів знищили в небі над Запоріжжям пілоти підрозділу БпЛА-перехоплювачів «Посіпаки». \n\nЦе результат тільки за першу половину грудн"
+},
+{
+"t":"2026-12-21T07:38:53+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42271",
+"text":"❗️According to my information, the large-scale, combined Russian missile and drone attack will take place tonight. \n\nA reminder of what *could* be used:\n\n- Up t"
+},
+{
+"t":"2026-12-21T07:38:53+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42271",
+"text":"❗️According to my information, the large-scale, combined Russian missile and drone attack will take place tonight. \n\nA reminder of what *could* be used:\n\n- Up t"
 }
 ]
 }
