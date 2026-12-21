@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T22:15:42Z",
+"updated":"2026-12-21T22:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,58 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-14T22:16:27+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105034",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА курсом на Чаплине зі сходу",
-"avn":null
-},
-{
-"t":"2026-12-14T22:18:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/178727",
-"text":"❗ ТРИВОГА\nБпЛА над містом",
-"avn":null
-},
-{
-"t":"2026-12-14T22:19:20+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/238944",
-"text":"Реактивний з Дніпропетровщини на Софіївку",
-"avn":null
-},
-{
-"t":"2026-12-14T22:19:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204104",
-"text":"Реактивний на Софіївку",
-"avn":null
 },
 {
 "t":"2026-12-14T22:21:41+00:00",
@@ -63230,6 +63178,62 @@
 ],
 "url":"https://t.me/kpszsu/106891",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
+},
+{
+"t":"2026-12-21T22:16:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213624",
+"text":"Невстановлений БпЛА повз Новосергіївку\nКурс Новослобідка"
+},
+{
+"t":"2026-12-21T22:15:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246275",
+"text":"Невстановлений БпЛА на Новосергіївику з півдня"
+},
+{
+"t":"2026-12-21T22:16:10+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106892",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Білу Церкву."
+},
+{
+"t":"2026-12-21T22:16:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106893",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
