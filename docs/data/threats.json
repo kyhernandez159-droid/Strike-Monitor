@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T04:05:27Z",
+"updated":"2026-12-21T04:10:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -59202,6 +59202,58 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/78803",
 "text":"Новий реактивний через Рибаківку на нашу область"
+},
+{
+"t":"2026-12-21T04:08:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/212582",
+"text":"Реактивний з півночі до Новофедорівки"
+},
+{
+"t":"2026-12-21T04:08:49+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/78813",
+"text":"З Миколаївської області реактивний на Ряснопіль\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-21T04:08:04+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30852",
+"text":"Реактивний БпЛА повз Почаїв (Тернопільщина) курсом на Броди (Львівщина), повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-21T04:08:04+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30852",
+"text":"Реактивний БпЛА повз Почаїв (Тернопільщина) курсом на Броди (Львівщина), повідомили у Повітряних силах."
 }
 ]
 }

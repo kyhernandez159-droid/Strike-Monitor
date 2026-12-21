@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212581,
+"eyes_everywhere_ua":212582,
 "operatyvnohlep":245488,
 "info_zp":179771,
 "suspilnezaporizhzhya":66517,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120237,
 "vilkul":19178,
 "suspilneodesa":84922,
-"odesa_infoo":78806,
+"odesa_infoo":78816,
 "vitaliy_klitschko":8467,
 "suspilnesumy":49976,
 "suspilnemykolaiv":81190,
@@ -40,7 +40,7 @@
 "poltavskaODA":79474,
 "suspilnecherkasy":78138,
 "suspilnekherson":85836,
-"suspilnelviv":30851,
+"suspilnelviv":30852,
 "belgorod01":106741,
 "kurskadm":114418,
 "ivan_fedorov_zp":49498,
@@ -322,8 +322,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T04:05:27Z",
-"errors":[],
+"last_run":"2026-12-21T04:10:40Z",
+"errors":[
+"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
+],
 "firms_last":"2026-12-21T03:05:33Z",
 "archive_queue":[],
 "archived":{
