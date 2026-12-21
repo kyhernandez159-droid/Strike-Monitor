@@ -1,23 +1,23 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213321,
-"operatyvnohlep":246080,
-"info_zp":179932,
+"eyes_everywhere_ua":213324,
+"operatyvnohlep":246083,
+"info_zp":179935,
 "suspilnezaporizhzhya":66571,
 "yuzhny_front_ZOV":29156,
 "kpszsu":106862,
 "suspilnenews":81382,
-"astrapress":134546,
+"astrapress":134547,
 "zoda_gov_ua":70237,
 "synegubov":28843,
 "dnipropetrovskaODA":34188,
 "odeskaODA":23307,
 "VA_Kyiv":23526,
 "chernigivskaODA":33440,
-"khersonskaODA":73993,
+"khersonskaODA":73998,
 "dsns_telegram":83636,
 "Ukrenergo":5757,
-"truexanewsua":150890,
+"truexanewsua":150891,
 "monitorwarr":44291,
 "mod_russia":70175,
 "opershtab23":17360,
@@ -31,14 +31,14 @@
 "suspilnednipro":75892,
 "dnepr_operativ":120274,
 "vilkul":19195,
-"suspilneodesa":84942,
+"suspilneodesa":84943,
 "odesa_infoo":79293,
 "vitaliy_klitschko":8467,
 "suspilnesumy":49985,
 "suspilnemykolaiv":81210,
 "suspilnepoltava":56889,
 "poltavskaODA":79505,
-"suspilnecherkasy":78164,
+"suspilnecherkasy":78165,
 "suspilnekherson":85845,
 "suspilnelviv":30865,
 "belgorod01":106774,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-21T18:11:56Z",
+"last_t":"2026-12-21T18:22:40Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -75,6 +75,7 @@
 "eyes_everywhere_ua/213295/zaporizhzhia",
 "eyes_everywhere_ua/213301/zaporizhzhia",
 "eyes_everywhere_ua/213319/zaporizhzhia",
+"eyes_everywhere_ua/213323/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -278,7 +279,7 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-21T08:35:24+00:00",
-"last_t":"2026-12-21T17:30:37Z",
+"last_t":"2026-12-21T18:23:17Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -294,7 +295,8 @@
 "khersonskaODA/73964/kherson",
 "khersonskaODA/73975/kherson",
 "khersonskaODA/73976/kherson",
-"khersonskaODA/73993/region:Kherson"
+"khersonskaODA/73993/region:Kherson",
+"khersonskaODA/73998/region:Kherson"
 ],
 "alerted_at":"2026-12-21T09:30:27Z",
 "updates_sent":[]
@@ -339,7 +341,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T18:20:38Z",
+"last_run":"2026-12-21T18:25:21Z",
 "errors":[],
 "firms_last":"2026-12-21T17:45:21Z",
 "archive_queue":[],
