@@ -1,20 +1,20 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":212905,
-"operatyvnohlep":245700,
-"info_zp":179830,
-"suspilnezaporizhzhya":66545,
+"eyes_everywhere_ua":212908,
+"operatyvnohlep":245704,
+"info_zp":179831,
+"suspilnezaporizhzhya":66546,
 "yuzhny_front_ZOV":29151,
 "kpszsu":106815,
-"suspilnenews":81365,
+"suspilnenews":81366,
 "astrapress":134514,
-"zoda_gov_ua":70213,
+"zoda_gov_ua":70215,
 "synegubov":28821,
 "dnipropetrovskaODA":34183,
 "odeskaODA":23300,
-"VA_Kyiv":23522,
+"VA_Kyiv":23524,
 "chernigivskaODA":33438,
-"khersonskaODA":73955,
+"khersonskaODA":73964,
 "dsns_telegram":83618,
 "Ukrenergo":5755,
 "truexanewsua":150869,
@@ -26,7 +26,7 @@
 "bazabazon":51878,
 "shot_shot":103405,
 "suspilne_kharkiv":108994,
-"kharkivlife":163716,
+"kharkivlife":163717,
 "ihor_terekhov":5238,
 "suspilnednipro":75877,
 "dnepr_operativ":120263,
@@ -227,7 +227,7 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-21T08:35:24+00:00",
-"last_t":"2026-12-21T11:15:20Z",
+"last_t":"2026-12-21T12:02:38Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -239,7 +239,8 @@
 "khersonskaODA/73929/kherson",
 "khersonskaODA/73931/kherson",
 "khersonskaODA/73932/kherson",
-"khersonskaODA/73942/kherson"
+"khersonskaODA/73942/kherson",
+"khersonskaODA/73964/kherson"
 ],
 "alerted_at":"2026-12-21T09:30:27Z",
 "updates_sent":[]
@@ -284,7 +285,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-21T12:00:32Z",
+"last_run":"2026-12-21T12:05:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
