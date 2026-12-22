@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T12:35:20Z",
+"updated":"2026-12-22T12:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,46 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T12:35:42+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75549",
-"text":"Реактивный летит в сторону косы от нас",
-"avn":null
-},
-{
-"t":"2026-12-15T12:36:53+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105240",
-"text":"🏍 Реактивний БпЛА  над Черніговом. Перебувайте в укриттях!",
-"avn":null
-},
-{
-"t":"2026-12-15T12:37:57+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Nikopol",
-"lat":47.567,
-"lon":34.395,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105241",
-"text":"🏍 Дніпропетровщина: реактивні БпЛА на Нікополь",
-"avn":null
 },
 {
 "t":"2026-12-15T12:42:41+00:00",
@@ -62617,6 +62577,62 @@
 ],
 "url":"https://t.me/belgorod01/106798",
 "text":"Отбой, но активность дронов сегодня высокая, передаёт мониторинговый канал.\n\nБудьте внимательны.\n\n❤️ Подпишись на Белгород №1"
+},
+{
+"t":"2026-12-22T12:37:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214085",
+"text":"Кушугум фпв в бік Балабине\nБалабине\nМінус."
+},
+{
+"t":"2026-12-22T12:37:21+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106992",
+"text":"🏍 Миколаївщина:   реактивні БпЛА на південь області з акваторії Чорного моря"
+},
+{
+"t":"2026-12-22T12:39:23+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106993",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Перещепине курсом на Полтавщину"
+},
+{
+"t":"2026-12-22T12:39:23+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106993",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Перещепине курсом на Полтавщину"
 }
 ]
 }
