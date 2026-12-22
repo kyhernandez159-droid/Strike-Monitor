@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:00:32Z",
+"updated":"2026-12-22T14:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1186,76 +1186,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204870",
 "text":"Пуски КАБ з-під Пришибу !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:02:56+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105268",
-"text":"🏍 Реактивні БпЛА з півночі Одещини/Миколаївщини та заходу Кіровоградщини на Вінниччину.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:02:56+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105268",
-"text":"🏍 Реактивні БпЛА з півночі Одещини/Миколаївщини та заходу Кіровоградщини на Вінниччину.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:03:32+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163103",
-"text":"Акустично ФПВ над Жуками",
-"avn":null
-},
-{
-"t":"2026-12-15T14:04:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105269",
-"text":"🛵 БпЛА на Запоріжжя з півдня.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:05:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178815",
-"text":"🤬Будинок, в який влучив КАБ\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
-"avn":null
 },
 {
 "t":"2026-12-15T14:05:21+00:00",
@@ -62533,6 +62463,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/246689",
 "text":"«Молнія» на Степне, «Молнія» на Кушугум"
+},
+{
+"t":"2026-12-22T14:02:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214126",
+"text":"Балабине фпв на піски"
+},
+{
+"t":"2026-12-22T14:01:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107013",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з північно-східного напрямку."
+},
+{
+"t":"2026-12-22T14:02:01+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107014",
+"text":"🏍 Реактивний БпЛА на Миколаїв з півдня."
+},
+{
+"t":"2026-12-22T14:03:00+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81233",
+"text":"Реактивний БпЛА на Миколаїв з півдня — Повітряні сили ЗСУ."
 }
 ]
 }

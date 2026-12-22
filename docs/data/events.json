@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:00:32Z",
+"updated":"2026-12-22T14:05:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -94391,7 +94391,7 @@
 {
 "id":"suspilnezaporizhzhya/66605/zaporizhzhia",
 "first_t":"2026-12-22T14:00:00+00:00",
-"last_t":"2026-12-22T14:00:00+00:00",
+"last_t":"2026-12-22T14:00:21+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -94408,6 +94408,45 @@
 "url":"https://t.me/suspilnezaporizhzhya/66605",
 "text":"У Запоріжжі пролунали вибухи, повідомляють наші кореспонденти.",
 "role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":246693,
+"t":"2026-12-22T14:00:21+00:00",
+"url":"https://t.me/operatyvnohlep/246693",
+"text":"Ще вибух на Космосі",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnemykolaiv/81234/mykolaiv",
+"first_t":"2026-12-22T14:03:20+00:00",
+"last_t":"2026-12-22T14:03:20+00:00",
+"place_key":"mykolaiv",
+"city":"Mykolaiv",
+"region":"Mykolaiv",
+"country":"UA",
+"lat":46.975,
+"lon":31.995,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnemykolaiv",
+"id":81234,
+"t":"2026-12-22T14:03:20+00:00",
+"url":"https://t.me/suspilnemykolaiv/81234",
+"text":"Вибух було чутно у Миколаєві, повідомляють кореспонденти Суспільного.",
+"role":"regional",
 "media":null,
 "thumb":null
 }
