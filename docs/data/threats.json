@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T06:00:25Z",
+"updated":"2026-12-22T06:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,60 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T06:00:28+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105083",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав.",
-"avn":null
-},
-{
-"t":"2026-12-15T06:01:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105084",
-"text":"🏍 Реактивні БпЛА в напрямку Запоріжжя",
-"avn":null
-},
-{
-"t":"2026-12-15T06:01:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204507",
-"text":"Ше один реактивний з півночі курсом на Федорівку",
-"avn":null
-},
-{
-"t":"2026-12-15T06:02:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66167",
-"text":"Реактивні БпЛА в напрямку Запоріжжя, повідомили у Повітряних Силах ЗСУ.",
-"avn":null
 },
 {
 "t":"2026-12-15T06:14:15+00:00",
@@ -63668,6 +63614,18 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/213836",
 "text":"Реактивний з Донецька курсом на Гуляйполе"
+},
+{
+"t":"2026-12-22T06:04:41+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213837",
+"text":"Ще три реактивних з Дніпропетровщини \n\n1 реактивний на Берестове\n1 реактивний до Любомирівки \n1 реактивний до Максимівки"
 }
 ]
 }
