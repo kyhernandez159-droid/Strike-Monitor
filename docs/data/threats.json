@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T20:40:33Z",
+"updated":"2026-12-22T20:45:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,86 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T20:41:12+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105357",
-"text":"🛵 Чернігівщина: ударний БпЛА курсом на Прилуки",
-"avn":null
-},
-{
-"t":"2026-12-15T20:41:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205210",
-"text":"Ще Реактивний від Василівки на Степногірськ",
-"avn":null
-},
-{
-"t":"2026-12-15T20:42:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105358",
-"text":"🏍 Запорізька область: реактивні БпЛА на Комишуваху з півдня",
-"avn":null
-},
-{
-"t":"2026-12-15T20:42:34+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150600",
-"text":"🤯Конфлікт з поліцією під час ударів балістикою по Києву, – соцмережі.\n\nВодій порушив, а поліцейські його зупинили не дивлячись на «червону» тривогу. \n\nА ви на ч",
-"avn":null
-},
-{
-"t":"2026-12-15T20:42:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205212",
-"text":"По Реактивам на півдні:\n1 Реактив на Комишуваху \n1 Реактивний на Магдалинівку",
-"avn":null
-},
-{
-"t":"2026-12-15T20:45:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105360",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя",
-"avn":null
 },
 {
 "t":"2026-12-15T20:47:16+00:00",
@@ -62797,6 +62717,34 @@
 ],
 "url":"https://t.me/VA_Kyiv/23559",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-22T20:42:31+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107135",
+"text":"🏍 Київ: Реактивний БпЛА над містом (Троєщина)"
+},
+{
+"t":"2026-12-22T20:42:59+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8279",
+"text":"Отбой ракетной опасности в регионе!"
 }
 ]
 }
