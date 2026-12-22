@@ -1,9 +1,9 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":214564,
-"operatyvnohlep":247140,
-"info_zp":180116,
-"suspilnezaporizhzhya":66635,
+"eyes_everywhere_ua":214579,
+"operatyvnohlep":247148,
+"info_zp":180117,
+"suspilnezaporizhzhya":66636,
 "yuzhny_front_ZOV":29164,
 "kpszsu":107114,
 "suspilnenews":81437,
@@ -19,20 +19,20 @@
 "Ukrenergo":5775,
 "truexanewsua":150930,
 "monitorwarr":44301,
-"mod_russia":70201,
+"mod_russia":70202,
 "opershtab23":17362,
 "gusev_36":8274,
 "exilenova_plus":36255,
 "bazabazon":51911,
 "shot_shot":103460,
-"suspilne_kharkiv":109096,
+"suspilne_kharkiv":109097,
 "kharkivlife":163829,
 "ihor_terekhov":5246,
 "suspilnednipro":75928,
-"dnepr_operativ":120348,
+"dnepr_operativ":120349,
 "vilkul":19200,
 "suspilneodesa":84968,
-"odesa_infoo":79592,
+"odesa_infoo":79593,
 "vitaliy_klitschko":8495,
 "suspilnesumy":50005,
 "suspilnemykolaiv":81243,
@@ -466,10 +466,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T19:00:27Z",
+"last_run":"2026-12-22T19:05:20Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden",
-"send: <urlopen error [Errno 104] Connection reset by peer>"
+"suspilne.media: HTTP Error 403: Forbidden"
 ],
 "firms_last":"2026-12-22T18:45:22Z",
 "archive_queue":[],

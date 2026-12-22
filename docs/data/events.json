@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:00:27Z",
+"updated":"2026-12-22T19:05:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -96934,7 +96934,7 @@
 {
 "id":"dsns_telegram/83730/region:Kharkiv",
 "first_t":"2026-12-22T18:56:12+00:00",
-"last_t":"2026-12-22T18:56:12+00:00",
+"last_t":"2026-12-22T19:01:07+00:00",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -96958,13 +96958,24 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/j6eC1qYVyCpAB3DoHCCc5ZlSdXYYXN6VrmAKyCCRssamptrVtswg7BS3Im2u-8K1eaHhPJi0WXXlVIKMxcIutAj79mGoaLDK1r75bKJfebzs9GJNdEHZiQbrcI2NJQ5HO19Ptr7ihzBUzV_NFR-1tQiS4YASuGubBfExze4MdTkBYuXueIEqUxv5rYsOzvJ_CK4RFuXCa32FapskTY1yx4IP10Ik2_MtKdY2QpgO0kSGFHgjN4oBleetCBr-oSnKzFrs5GpMUUu1Dp8Y0NqNDhCLwplgkoJDYLLciDTUtUoBaENEERxOAw90jLI9qMe156C-A_0gJdjHG3R2srslOg.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83730"
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109097,
+"t":"2026-12-22T19:01:07+00:00",
+"url":"https://t.me/suspilne_kharkiv/109097",
+"text":"В Ізюмі внаслідок російського авіаудару загинула людина, повідомили в ДСНС регіону.\n\nЗа її даними, горіли конструкції зруйнованих будинків, гаражі, господарські споруди та автівки на загальній площі 300 кв. метрів\n\nФото: ДСНС Харківщини",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Yb2iXVn73wzhSYC3AGsxhs5RGJrX9INKglWbVumOrFwqO0Ne0wPF6ZnbGDrHGq8xzWZyP3WN8CAzOh7zKBpAib_-nTUVWs55csFQ7W4SPm6NQyObVGYSDiDiVIaIoqo3hXyeH1DKZZU7i8R1E-Xxn8SzQzX5Yp2y_koIeHjkTYjXYkKMsOfMQz913XkRbZz5M6xoNvWQFs7aN8mmgGfS5zj3JOAEFO7kci0dndlA4m1PKDrysmAkuT5N7Bph2CkqfBioLlbXUGf7ZaDssE_uRTr52eK6bx9v-j4lYq13GvBjDRTv5nQNkTbEnAU0CkjRGdBpAF47v9CmkrkkSDlgKg.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 }
 ]
