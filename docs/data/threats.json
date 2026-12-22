@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T18:00:28Z",
+"updated":"2026-12-22T18:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,34 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T18:02:39+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105321",
-"text":"🛵 БпЛА на Харків з півночі.",
-"avn":null
-},
-{
-"t":"2026-12-15T18:03:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239717",
-"text":"FPV з русла на Біленьке",
-"avn":null
 },
 {
 "t":"2026-12-15T18:05:27+00:00",
@@ -63134,6 +63106,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/214479",
 "text":"Реактивні:\n1 на Солоне зі сходу\n1 зник\n1 вилетів на Дніпропетровщину \n2 по ЛБЗ у бік русла"
+},
+{
+"t":"2026-12-22T18:03:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107095",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-22T18:01:17+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81242",
+"text":"Із двома військовослужбовцями попрощалися у Березнегуватській громаді \n\nАнатолій Алхімов зник безвісти під час бойового завдання на Донеччині. Чоловік поліг у в"
 }
 ]
 }
