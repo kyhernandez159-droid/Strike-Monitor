@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T01:55:17Z",
+"updated":"2026-12-22T02:00:44Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -910,62 +910,6 @@
 "url":"https://t.me/kharkivlife/163076",
 "text":"Активність ворожої авіації \n\nЗагроза КАБ 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"tactical"
-},
-{
-"t":"2026-12-15T01:56:31+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163078",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T01:56:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163079",
-"text":"1 БпЛА типу Молнія на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T01:57:25+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105066",
-"text":"🏍 Рівненщина: реактивний БпЛА повз Дубровицю курсом на Волинь",
-"avn":null
-},
-{
-"t":"2026-12-15T01:57:25+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105066",
-"text":"🏍 Рівненщина: реактивний БпЛА повз Дубровицю курсом на Волинь",
-"avn":null
 },
 {
 "t":"2026-12-15T02:05:15+00:00",
