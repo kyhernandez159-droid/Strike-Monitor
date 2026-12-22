@@ -1,18 +1,18 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":214097,
-"operatyvnohlep":246650,
-"info_zp":180045,
+"operatyvnohlep":246656,
+"info_zp":180046,
 "suspilnezaporizhzhya":66599,
 "yuzhny_front_ZOV":29160,
-"kpszsu":106997,
+"kpszsu":106998,
 "suspilnenews":81415,
 "astrapress":134618,
 "zoda_gov_ua":70249,
 "synegubov":28857,
 "dnipropetrovskaODA":34200,
 "odeskaODA":23310,
-"VA_Kyiv":23539,
+"VA_Kyiv":23540,
 "chernigivskaODA":33455,
 "khersonskaODA":74022,
 "dsns_telegram":83675,
@@ -26,7 +26,7 @@
 "bazabazon":51905,
 "shot_shot":103446,
 "suspilne_kharkiv":109074,
-"kharkivlife":163792,
+"kharkivlife":163793,
 "ihor_terekhov":5245,
 "suspilnednipro":75911,
 "dnepr_operativ":120323,
@@ -36,8 +36,8 @@
 "vitaliy_klitschko":8468,
 "suspilnesumy":49999,
 "suspilnemykolaiv":81227,
-"suspilnepoltava":56915,
-"poltavskaODA":79550,
+"suspilnepoltava":56916,
+"poltavskaODA":79553,
 "suspilnecherkasy":78184,
 "suspilnekherson":85846,
 "suspilnelviv":30879,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T12:46:23Z",
+"last_t":"2026-12-22T12:49:08Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -59,6 +59,7 @@
 "event_ids":[
 "ProZaporizhzhia/5577/zaporizhzhia",
 "ProZaporizhzhia/5579/zaporizhzhia",
+"ProZaporizhzhia/5608/region:Zaporizhzhia",
 "eyes_everywhere_ua/212731/zaporizhzhia",
 "eyes_everywhere_ua/212737/zaporizhzhia",
 "eyes_everywhere_ua/212783/zaporizhzhia",
@@ -299,7 +300,7 @@
 },
 "UA|Poltava":{
 "first_t":"2026-12-22T08:42:30+00:00",
-"last_t":"2026-12-22T11:31:14Z",
+"last_t":"2026-12-22T12:53:00Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Poltava"
@@ -307,6 +308,7 @@
 "event_ids":[
 "poltavskaoda/79533/poltava",
 "poltavskaoda/79536/poltava",
+"poltavskaoda/79553/poltava",
 "suspilnepoltava/56912/kremenchuk"
 ],
 "alerted_at":"2026-12-22T09:05:19Z",
@@ -437,7 +439,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T12:50:18Z",
+"last_run":"2026-12-22T12:55:18Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],

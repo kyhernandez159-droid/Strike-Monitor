@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T12:50:18Z",
+"updated":"2026-12-22T12:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,100 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T12:50:38+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105248",
-"text":"🛵 Одещина: ударний БпЛА курсом на Сергіївку з акваторії Чорного моря",
-"avn":null
-},
-{
-"t":"2026-12-15T12:51:22+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56701",
-"text":"Реактивний БпЛА на Полтаву, повідомили Повітряні сили ЗСУ",
-"avn":null
-},
-{
-"t":"2026-12-15T12:51:53+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75556",
-"text":"Реактивный на Южний, Коблево\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T12:52:00+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105249",
-"text":"🏍 Чернігівщина: реактивні БпЛА курсом на Ніжин, Ічню,  Парафіївку",
-"avn":null
-},
-{
-"t":"2026-12-15T12:52:57+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105250",
-"text":"🏍 Кіровоградщина: реактивний БпЛА повз Бобринець у північно-західному напрямку",
-"avn":null
-},
-{
-"t":"2026-12-15T12:53:18+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75558",
-"text":"Реактивний з Миколаївської області через Рибаківку в море\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T12:53:53+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105251",
-"text":"🏍🛵 Реактивний та ударний БпЛА на Суми з півночі",
-"avn":null
 },
 {
 "t":"2026-12-15T12:56:00+00:00",
@@ -62661,6 +62567,34 @@
 ],
 "url":"https://t.me/kharkivlife/163792",
 "text":"БПЛА на Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T12:53:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246655",
+"text":"«Молнія» на село Бабурка"
+},
+{
+"t":"2026-12-22T12:52:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106998",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Царичанку у західному напрямку"
 }
 ]
 }
