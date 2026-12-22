@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:30:25Z",
+"updated":"2026-12-22T15:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,34 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T15:33:17+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105290",
-"text":"🏍 Реактивний БпЛА на Миколаїв з півдня.",
-"avn":null
-},
-{
-"t":"2026-12-15T15:33:57+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80987",
-"text":"Реактивний БпЛА на Миколаїв з півдня — ПС.",
-"avn":null
 },
 {
 "t":"2026-12-15T15:39:36+00:00",
@@ -62839,6 +62811,62 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78193",
 "text":"❗️Реактивний БпЛА на півдні Черкащини курсом на захід, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-22T15:34:46+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107029",
+"text":"🏍 Реактивний БпЛА на півночі Черкащини, курс на Київщину."
+},
+{
+"t":"2026-12-22T15:34:46+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107029",
+"text":"🏍 Реактивний БпЛА на півночі Черкащини, курс на Київщину."
+},
+{
+"t":"2026-12-22T15:35:24+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78195",
+"text":"❗️Реактивний БпЛА на півночі Черкащини курсом на Київщину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-22T15:35:24+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78195",
+"text":"❗️Реактивний БпЛА на півночі Черкащини курсом на Київщину, повідомили у Повітряних силах."
 }
 ]
 }
