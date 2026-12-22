@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:05:20Z",
+"updated":"2026-12-22T19:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,34 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T19:08:40+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105334",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА на Петропавлівку",
-"avn":null
-},
-{
-"t":"2026-12-15T19:09:38+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105335",
-"text":"🛵 Сумщина: ударні БпЛА курсом на Суми, Краснопілля",
-"avn":null
 },
 {
 "t":"2026-12-15T19:10:33+00:00",
@@ -63035,6 +63007,72 @@
 ],
 "url":"https://t.me/operatyvnohlep/247148",
 "text":"Старе Місто - уважно по FPV"
+},
+{
+"t":"2026-12-22T19:08:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/247153",
+"text":"Локаційно по реактивних:\n\n1 Гортоп на Зелений \n1 Михайлівка \n1 Привітне"
+},
+{
+"t":"2026-12-22T19:05:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/180118",
+"text":"❗ Реактивні над містом"
+},
+{
+"t":"2026-12-22T19:07:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180119",
+"text":"🤬Над Бородком літали фпв"
+},
+{
+"t":"2026-12-22T19:09:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/180120",
+"text":"❗ Загроза балістики"
+},
+{
+"t":"2026-12-22T19:09:53+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44302",
+"text":"Загроза балістики з Брянської області."
 }
 ]
 }
