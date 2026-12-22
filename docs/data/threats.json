@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:00:46Z",
+"updated":"2026-12-22T15:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,34 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T15:02:40+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105284",
-"text":"🏍 Реактивний БпЛА на Тульчин з півночі на Вінниччині.",
-"avn":null
-},
-{
-"t":"2026-12-15T15:04:58+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105285",
-"text":"🏍 Реактивні БпЛА на півдні та заході Миколаївщини, курс на північ.",
-"avn":null
 },
 {
 "t":"2026-12-15T15:07:06+00:00",
@@ -62721,6 +62693,48 @@
 ],
 "url":"https://t.me/kpszsu/107024",
 "text":"🏍 Реактивний БпЛА в напрямку Кременчука зі сходу."
+},
+{
+"t":"2026-12-22T15:00:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246781",
+"text":"«Молнія» над Космосом, «Молнія» на Ростуще"
+},
+{
+"t":"2026-12-22T15:02:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246783",
+"text":"«Молнія» над Іванова на Малий"
+},
+{
+"t":"2026-12-22T15:01:36+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56920",
+"text":"Реактивний БпЛА в напрямку Кременчука зі сходу. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
