@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T06:40:18Z",
+"updated":"2026-12-22T06:45:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,18 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T06:41:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204558",
-"text":"Акустика реактивного Димитрова",
-"avn":null
 },
 {
 "t":"2026-12-15T06:48:52+00:00",
@@ -63714,6 +63702,18 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109020",
 "text":"Реактивний БпЛА у напрямку Харкова — Повітряні сили"
+},
+{
+"t":"2026-12-22T06:43:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213870",
+"text":"Реактивний з півночі на Петро-Свистунове."
 }
 ]
 }
