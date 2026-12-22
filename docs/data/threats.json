@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T18:05:20Z",
+"updated":"2026-12-22T18:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,34 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T18:05:27+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108577",
-"text":"БпЛА на Харків з півночі — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T18:05:50+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105322",
-"text":"🏍 Реактивний БпЛА на сході від Чернігова, курс на південь.",
-"avn":null
 },
 {
 "t":"2026-12-15T18:12:53+00:00",
