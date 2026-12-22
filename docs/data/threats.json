@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:30:47Z",
+"updated":"2026-12-22T00:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,48 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T00:33:00+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105055",
-"text":"🏍 Вінниччина: Реактивний БпЛА повз Погребище курсом на Житомирщину",
-"avn":null
-},
-{
-"t":"2026-12-15T00:33:00+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105055",
-"text":"🏍 Вінниччина: Реактивний БпЛА повз Погребище курсом на Житомирщину",
-"avn":null
-},
-{
-"t":"2026-12-15T00:33:47+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105056",
-"text":"🏍 Полтавщина: реактивний БпЛА курсом на Нові Санжари з півдня",
-"avn":null
 },
 {
 "t":"2026-12-15T00:37:01+00:00",
@@ -63256,6 +63214,20 @@
 ],
 "url":"https://t.me/kpszsu/106906",
 "text":"🛵 БпЛА курсом на Суми з півночі."
+},
+{
+"t":"2026-12-22T00:31:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213713",
+"text":"Ясна Поляна над вами БпЛА «Молнія» кружляє \nУважно"
 }
 ]
 }
