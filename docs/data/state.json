@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213949,
-"operatyvnohlep":246492,
-"info_zp":180005,
+"eyes_everywhere_ua":213955,
+"operatyvnohlep":246496,
+"info_zp":180007,
 "suspilnezaporizhzhya":66594,
 "yuzhny_front_ZOV":29157,
 "kpszsu":106952,
@@ -12,8 +12,8 @@
 "synegubov":28852,
 "dnipropetrovskaODA":34193,
 "odeskaODA":23308,
-"VA_Kyiv":23535,
-"chernigivskaODA":33450,
+"VA_Kyiv":23536,
+"chernigivskaODA":33452,
 "khersonskaODA":74012,
 "dsns_telegram":83656,
 "Ukrenergo":5759,
@@ -25,19 +25,19 @@
 "exilenova_plus":36240,
 "bazabazon":51896,
 "shot_shot":103441,
-"suspilne_kharkiv":109033,
+"suspilne_kharkiv":109034,
 "kharkivlife":163765,
 "ihor_terekhov":5240,
 "suspilnednipro":75907,
 "dnepr_operativ":120300,
 "vilkul":19197,
-"suspilneodesa":84949,
-"odesa_infoo":79312,
+"suspilneodesa":84950,
+"odesa_infoo":79313,
 "vitaliy_klitschko":8467,
 "suspilnesumy":49993,
 "suspilnemykolaiv":81220,
 "suspilnepoltava":56902,
-"poltavskaODA":79534,
+"poltavskaODA":79535,
 "suspilnecherkasy":78179,
 "suspilnekherson":85846,
 "suspilnelviv":30873,
@@ -45,13 +45,13 @@
 "kurskadm":114463,
 "ivan_fedorov_zp":49503,
 "prozaporizhzhia":5598,
-"AMK_Mapping":42318,
+"AMK_Mapping":42322,
 "GeneralStaffZSU":43254
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T08:28:01Z",
+"last_t":"2026-12-22T08:46:25Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -109,6 +109,7 @@
 "eyes_everywhere_ua/213850/zaporizhzhia",
 "eyes_everywhere_ua/213867/zaporizhzhia",
 "eyes_everywhere_ua/213869/zaporizhzhia",
+"eyes_everywhere_ua/213952/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -398,10 +399,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T08:45:22Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-22T08:50:36Z",
+"errors":[],
 "firms_last":"2026-12-22T08:20:20Z",
 "archive_queue":[],
 "archived":{
@@ -846,7 +845,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1468537
+"suspilne.media":1468540
 },
 "frontline_last":"2026-12-22T04:15:21Z",
 "geoconfirmed_last":"2026-12-22T07:55:18Z",
