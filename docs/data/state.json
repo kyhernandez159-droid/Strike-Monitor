@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":214164,
-"operatyvnohlep":246725,
-"info_zp":180066,
-"suspilnezaporizhzhya":66609,
+"eyes_everywhere_ua":214175,
+"operatyvnohlep":246735,
+"info_zp":180069,
+"suspilnezaporizhzhya":66610,
 "yuzhny_front_ZOV":29161,
-"kpszsu":107018,
+"kpszsu":107020,
 "suspilnenews":81419,
-"astrapress":134628,
+"astrapress":134629,
 "zoda_gov_ua":70251,
 "synegubov":28867,
 "dnipropetrovskaODA":34217,
@@ -25,7 +25,7 @@
 "exilenova_plus":36252,
 "bazabazon":51907,
 "shot_shot":103455,
-"suspilne_kharkiv":109083,
+"suspilne_kharkiv":109084,
 "kharkivlife":163817,
 "ihor_terekhov":5246,
 "suspilnednipro":75913,
@@ -38,11 +38,11 @@
 "suspilnemykolaiv":81236,
 "suspilnepoltava":56919,
 "poltavskaODA":79581,
-"suspilnecherkasy":78189,
+"suspilnecherkasy":78190,
 "suspilnekherson":85848,
 "suspilnelviv":30884,
 "belgorod01":106800,
-"kurskadm":114482,
+"kurskadm":114483,
 "ivan_fedorov_zp":49514,
 "prozaporizhzhia":5612,
 "AMK_Mapping":42330,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T14:18:20Z",
+"last_t":"2026-12-22T14:27:34Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -145,6 +145,7 @@
 "info_zp/180058/zaporizhzhia",
 "info_zp/180061/zaporizhzhia",
 "info_zp/180063/zaporizhzhia",
+"info_zp/180069/zaporizhzhia",
 "operatyvnohlep/245748/zaporizhzhia",
 "operatyvnohlep/245757/zaporizhzhia",
 "operatyvnohlep/245770/zaporizhzhia",
@@ -183,6 +184,7 @@
 "operatyvnohlep/246680/zaporizhzhia",
 "operatyvnohlep/246698/zaporizhzhia",
 "operatyvnohlep/246703/zaporizhzhia",
+"operatyvnohlep/246729/zaporizhzhia",
 "suspilnezaporizhzhya/66528/zaporizhzhia",
 "suspilnezaporizhzhya/66530/zaporizhzhia",
 "suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -450,9 +452,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T14:25:18Z",
-"errors":[],
-"firms_last":"2026-12-22T13:30:26Z",
+"last_run":"2026-12-22T14:30:26Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-22T14:30:26Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",

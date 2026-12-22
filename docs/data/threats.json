@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:25:18Z",
+"updated":"2026-12-22T14:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62507,6 +62507,90 @@
 ],
 "url":"https://t.me/info_zp/180065",
 "text":"❗️летять КАБ"
+},
+{
+"t":"2026-12-22T14:27:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214169",
+"text":"Невстановлений БпЛА на ВХ"
+},
+{
+"t":"2026-12-22T14:24:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246726",
+"text":"1 КАБ полетів на Виводове"
+},
+{
+"t":"2026-12-22T14:28:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246732",
+"text":"«Молнія» Ліве\n«Молнія» Хортицький"
+},
+{
+"t":"2026-12-22T14:27:22+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107019",
+"text":"🏍 Реактивні БпЛА на заході Донеччини та сході Дніпропетровщини, курс на захід."
+},
+{
+"t":"2026-12-22T14:27:22+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107019",
+"text":"🏍 Реактивні БпЛА на заході Донеччини та сході Дніпропетровщини, курс на захід."
+},
+{
+"t":"2026-12-22T14:28:02+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107020",
+"text":"🏍 🛵 БпЛА на Суми з півночі та півдня."
 }
 ]
 }
