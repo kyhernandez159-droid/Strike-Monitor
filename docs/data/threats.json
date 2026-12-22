@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T08:20:20Z",
+"updated":"2026-12-22T08:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1046,60 +1046,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42021",
 "text":"Sometime this week, Russia plans to carry out a ballistic missile attack on Ukraine, with the primary target likely being Kyiv. \n\nThis attack will likely begin "
-},
-{
-"t":"2026-12-15T08:21:58+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105152",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Малу Дівицю курсом на Київщину",
-"avn":null
-},
-{
-"t":"2026-12-15T08:21:58+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105152",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Малу Дівицю курсом на Київщину",
-"avn":null
-},
-{
-"t":"2026-12-15T08:22:51+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75366",
-"text":"З Миколаївської області на Калинівку. Реактивний\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T08:25:03+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105155",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Володарку,  Згурівку",
-"avn":null
 },
 {
 "t":"2026-12-15T08:26:04+00:00",
@@ -62913,6 +62859,62 @@
 ],
 "url":"https://t.me/belgorod01/106784",
 "text":"БПЛА ударил в асфальт в районе Дубового, сообщают местные жители. \n\nПрислать фото и видео: @NewsBelgorodBot\n\n❤️ Подпишись на Белгород №1"
+},
+{
+"t":"2026-12-22T08:21:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213933",
+"text":"Піски фпв"
+},
+{
+"t":"2026-12-22T08:21:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213935",
+"text":"фпв р-н Аеропорту"
+},
+{
+"t":"2026-12-22T08:21:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66593",
+"text":"Запоріжжя: реактивний БпЛА над містом, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-22T08:20:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106946",
+"text":"Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
