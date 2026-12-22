@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T08:40:20Z",
+"updated":"2026-12-22T08:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1048,20 +1048,6 @@
 "text":"Sometime this week, Russia plans to carry out a ballistic missile attack on Ukraine, with the primary target likely being Kyiv. \n\nThis attack will likely begin "
 },
 {
-"t":"2026-12-15T08:42:17+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105162",
-"text":"🏍 Реактивний БпЛА на Кривий Ріг з півдня",
-"avn":null
-},
-{
 "t":"2026-12-15T08:43:04+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1088,20 +1074,6 @@
 "url":"https://t.me/operatyvnohlep/239326",
 "text":"Пуски КАБ з під Полог вектором на Любицьке",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T08:44:57+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Pavlohrad",
-"lat":48.534,
-"lon":35.871,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105164",
-"text":"🏍 Дніпропетровщина: реактивні БпЛА курсом на Славгород, Павлоград, Радушне",
-"avn":null
 },
 {
 "t":"2026-12-15T08:46:23+00:00",
@@ -62865,6 +62837,76 @@
 ],
 "url":"https://t.me/khersonskaODA/74012",
 "text":"⚡23 окрема механізована бригада запрошує вмотивованих добровольців до розрахунків БпЛА.\n\nЯкщо маєш цікавість до авіамоделювання, радіозв'язку чи картографії — к"
+},
+{
+"t":"2026-12-22T08:42:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246490",
+"text":"2🏍 БпЛА зі сходу на Вільнянськ"
+},
+{
+"t":"2026-12-22T08:43:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246491",
+"text":"Розумівка – уважно по БпЛА"
+},
+{
+"t":"2026-12-22T08:42:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66594",
+"text":"Запоріжжя: реактивні БпЛА в напрямку міста, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-22T08:41:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106952",
+"text":"🏍 Запоріжжя: реактивні БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-22T08:44:39+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/163765",
+"text":"‼️ У частині Харкова після ракетного обстрілу зникло світло\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
