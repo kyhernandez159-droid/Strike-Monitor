@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:55:17Z",
+"updated":"2026-12-22T22:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63499,6 +63499,90 @@
 ],
 "url":"https://t.me/monitorwarr/44345",
 "text":"Вихід балістики з Криму."
+},
+{
+"t":"2026-12-22T21:55:04+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/214889",
+"text":"Загроза балістики з Криму, уважно"
+},
+{
+"t":"2026-12-22T21:58:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247344",
+"text":"Гучно на Космосі від FPV"
+},
+{
+"t":"2026-12-22T21:56:23+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150957",
+"text":"Ракети на Одещину! Можливо, «Онікси»"
+},
+{
+"t":"2026-12-22T21:59:01+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44348",
+"text":"❗️Імовірно 2 крилаті ракети Онікс на Затоку/Чорноморськ."
+},
+{
+"t":"2026-12-22T21:56:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/odesa_infoo/79628",
+"text":"2 ракеты в ачм\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T21:59:58+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/odesa_infoo/79636",
+"text":"Черноморск ракета на разгон пошла\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
