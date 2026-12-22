@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T20:55:17Z",
+"updated":"2026-12-22T21:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,84 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T20:55:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105362",
-"text":"🏍 Реактивний БпЛА  над Запоріжжям",
-"avn":null
-},
-{
-"t":"2026-12-15T20:55:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163147",
-"text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T20:56:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205241",
-"text":"Реактивний на Долинське",
-"avn":null
-},
-{
-"t":"2026-12-15T20:56:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205242",
-"text":"Реактивний на Кічкас",
-"avn":null
-},
-{
-"t":"2026-12-15T20:56:57+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105363",
-"text":"🛵 Чернігівщина: ударний БпЛА курсом на Парафіївку",
-"avn":null
-},
-{
-"t":"2026-12-15T20:59:52+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205249",
-"text":"Реактивний на Дніпропетровщині вздовж перетину на Софіївку",
-"avn":null
 },
 {
 "t":"2026-12-15T21:00:34+00:00",
@@ -62749,6 +62671,188 @@
 ],
 "url":"https://t.me/kharkivlife/163834",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T20:55:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214787",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-22T20:57:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247275",
+"text":"Пуск КАБ на Запоріжжя/передмістя"
+},
+{
+"t":"2026-12-22T20:59:34+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247277",
+"text":"Ще 2 балістики на Київ"
+},
+{
+"t":"2026-12-22T20:56:54+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107141",
+"text":"🚀Балістичні ракети на Сумщині курсом на Київ"
+},
+{
+"t":"2026-12-22T20:56:54+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107141",
+"text":"🚀Балістичні ракети на Сумщині курсом на Київ"
+},
+{
+"t":"2026-12-22T20:59:27+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107143",
+"text":"🚀Ще балістичні ракета на Київ через Чернігівщину"
+},
+{
+"t":"2026-12-22T20:59:27+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107143",
+"text":"🚀Ще балістичні ракета на Київ через Чернігівщину"
+},
+{
+"t":"2026-12-22T20:59:00+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150942",
+"text":"Ще нові ракети на Київ! До 6 ракет!"
+},
+{
+"t":"2026-12-22T20:58:11+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44318",
+"text":"Ще 2 ракети наближаються до Києва."
+},
+{
+"t":"2026-12-22T20:59:06+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44319",
+"text":"Балістика з Брянська на Київ."
+},
+{
+"t":"2026-12-22T20:59:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44319",
+"text":"Балістика з Брянська на Київ."
+},
+{
+"t":"2026-12-22T20:59:45+00:00",
+"region":"Kursk",
+"country":"RU",
+"city":null,
+"lat":51.5,
+"lon":36.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44321",
+"text":"Ще вихід балістики з Курська."
+},
+{
+"t":"2026-12-22T20:55:27+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/79599",
+"text":"2 обычных шахеда в ачм \nХотят на город\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
