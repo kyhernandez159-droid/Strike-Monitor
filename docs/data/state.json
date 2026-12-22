@@ -1,23 +1,23 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213955,
-"operatyvnohlep":246496,
+"eyes_everywhere_ua":213968,
+"operatyvnohlep":246505,
 "info_zp":180007,
 "suspilnezaporizhzhya":66594,
 "yuzhny_front_ZOV":29157,
-"kpszsu":106952,
+"kpszsu":106953,
 "suspilnenews":81401,
 "astrapress":134589,
 "zoda_gov_ua":70246,
-"synegubov":28852,
+"synegubov":28853,
 "dnipropetrovskaODA":34193,
 "odeskaODA":23308,
 "VA_Kyiv":23536,
 "chernigivskaODA":33452,
 "khersonskaODA":74012,
 "dsns_telegram":83656,
-"Ukrenergo":5759,
-"truexanewsua":150905,
+"Ukrenergo":5760,
+"truexanewsua":150907,
 "monitorwarr":44291,
 "mod_russia":70184,
 "opershtab23":17360,
@@ -29,14 +29,14 @@
 "kharkivlife":163765,
 "ihor_terekhov":5240,
 "suspilnednipro":75907,
-"dnepr_operativ":120300,
+"dnepr_operativ":120301,
 "vilkul":19197,
 "suspilneodesa":84950,
 "odesa_infoo":79313,
 "vitaliy_klitschko":8467,
 "suspilnesumy":49993,
 "suspilnemykolaiv":81220,
-"suspilnepoltava":56902,
+"suspilnepoltava":56903,
 "poltavskaODA":79535,
 "suspilnecherkasy":78179,
 "suspilnekherson":85846,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T08:46:25Z",
+"last_t":"2026-12-22T08:52:30Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -110,6 +110,7 @@
 "eyes_everywhere_ua/213867/zaporizhzhia",
 "eyes_everywhere_ua/213869/zaporizhzhia",
 "eyes_everywhere_ua/213952/zaporizhzhia",
+"eyes_everywhere_ua/213962/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -157,6 +158,7 @@
 "operatyvnohlep/246223/zaporizhzhia",
 "operatyvnohlep/246317/zaporizhzhia",
 "operatyvnohlep/246483/zaporizhzhia",
+"operatyvnohlep/246502/zaporizhzhia",
 "suspilnezaporizhzhya/66528/zaporizhzhia",
 "suspilnezaporizhzhya/66530/zaporizhzhia",
 "suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -198,8 +200,10 @@
 "UA|Kharkiv":{
 "first_t":"2026-12-22T08:13:20+00:00",
 "last_t":"2026-12-22T08:43:30Z",
-"major":false,
-"why":[],
+"major":true,
+"why":[
+"missile / ballistic strike on Kharkiv"
+],
 "event_ids":[
 "kharkivlife/163760/kharkiv",
 "kharkivlife/163761/kharkiv",
@@ -207,7 +211,9 @@
 "suspilne_kharkiv/109029/kharkiv"
 ],
 "alerted_at":"2026-12-22T08:25:17Z",
-"updates_sent":[]
+"updates_sent":[
+4
+]
 },
 "UA|Mykolaiv":{
 "first_t":"2026-12-15T11:23:08+00:00",
@@ -399,8 +405,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T08:50:36Z",
-"errors":[],
+"last_run":"2026-12-22T08:55:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-22T08:20:20Z",
 "archive_queue":[],
 "archived":{
@@ -841,7 +849,12 @@
 "https://t.me/kharkivlife/163760":"https://web.archive.org/web/2/https://t.me/kharkivlife/163760",
 "https://t.me/synegubov/28851":"https://web.archive.org/web/2/https://t.me/synegubov/28851",
 "https://t.me/kharkivlife/163761":"https://web.archive.org/web/2/https://t.me/kharkivlife/163761",
-"https://t.me/ihor_terekhov/5240":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5240"
+"https://t.me/ihor_terekhov/5240":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5240",
+"https://t.me/synegubov/28852":"https://web.archive.org/web/2/https://t.me/synegubov/28852",
+"https://t.me/suspilne_kharkiv/109033":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/109033",
+"https://t.me/kharkivlife/163764":"https://web.archive.org/web/2/https://t.me/kharkivlife/163764",
+"https://t.me/suspilne_kharkiv/109034":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/109034",
+"https://t.me/synegubov/28853":"https://web.archive.org/web/2/https://t.me/synegubov/28853"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
