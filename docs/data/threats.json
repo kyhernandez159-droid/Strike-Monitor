@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T08:30:23Z",
+"updated":"2026-12-22T08:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1046,46 +1046,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42021",
 "text":"Sometime this week, Russia plans to carry out a ballistic missile attack on Ukraine, with the primary target likely being Kyiv. \n\nThis attack will likely begin "
-},
-{
-"t":"2026-12-15T08:30:26+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75375",
-"text":"Новий вже в морі реактивний\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T08:33:42+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105160",
-"text":"🏍 Миколаївщина: реактивні БпЛА на Очаків з акваторії Чорного моря, на Вознесенськ з півночі",
-"avn":null
-},
-{
-"t":"2026-12-15T08:34:24+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80959",
-"text":"Реактивні БпЛА на Очаків з акваторії Чорного моря та на Вознесенськ з півночі — ПС ЗСУ.",
-"avn":null
 },
 {
 "t":"2026-12-15T08:35:25+00:00",
@@ -62915,6 +62875,36 @@
 ],
 "url":"https://t.me/odesa_infoo/79310",
 "text":"Чорноморський порт два звичайних шахеда кружляють\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T08:30:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106949",
+"text":"🏍 Реактивний БпЛА повз Димер у напрямку Києва."
+},
+{
+"t":"2026-12-22T08:31:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/dnepr_operativ/120299",
+"text":"⚠️ Запоріжжя готують до роботи у режимі двох окремих міст — лівого та правого берегів.\n\nЗа останній тиждень росіяни завдали по місту 5243 удари. Атаки КАБами зр"
 }
 ]
 }
