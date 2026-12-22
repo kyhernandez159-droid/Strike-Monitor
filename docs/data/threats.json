@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:15:46Z",
+"updated":"2026-12-22T15:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T15:16:38+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105287",
-"text":"🏍 Реактивні БпЛА курсом на Вознесенськ з півдня на Миколаївщині.",
-"avn":null
-},
-{
-"t":"2026-12-15T15:17:52+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80984",
-"text":"Реактивні БпЛА курсом на Вознесенськ з півдня — ПС.",
-"avn":null
-},
-{
-"t":"2026-12-15T15:19:03+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163107",
-"text":"ФПВ на Пʼятихатки\n\nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-15T15:25:28+00:00",
@@ -62815,6 +62773,100 @@
 ],
 "url":"https://t.me/kpszsu/107026",
 "text":"🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
+},
+{
+"t":"2026-12-22T15:14:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214236",
+"text":"Реактивні:\n2 кружляють руслом\n1 на Вільнянськ зі сходу\n\nНевстановлені:\n1 Новоолександрівка, кружляє\n1 Адріанівка"
+},
+{
+"t":"2026-12-22T15:17:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214238",
+"text":"Реактивні:\n1 Веселянка\n1 Скелювате\n\nНевстановлений над Адріанівкою"
+},
+{
+"t":"2026-12-22T15:19:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180080",
+"text":"🏍🛵 БпЛА на Запоріжжя з півночі та півдня, - ПС"
+},
+{
+"t":"2026-12-22T15:19:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66615",
+"text":"БпЛА на Запоріжжя з півночі та півдня — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-22T15:18:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107027",
+"text":"🏍 🛵 БпЛА на Запоріжжя з півночі та півдня."
+},
+{
+"t":"2026-12-22T15:19:30+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107028",
+"text":"🏍 Реактивний БпЛА на півдні Черкащини, курс на захід."
+},
+{
+"t":"2026-12-22T15:20:04+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78193",
+"text":"❗️Реактивний БпЛА на півдні Черкащини курсом на захід, повідомили у Повітряних силах."
 }
 ]
 }
