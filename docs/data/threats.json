@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:50:22Z",
+"updated":"2026-12-22T21:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:52:07+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":null,
-"lat":51.0,
-"lon":40.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8206",
-"text":"Внимание! Воронежская агломерация — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от окон",
-"avn":null
-},
-{
-"t":"2026-12-15T21:54:01+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105379",
-"text":"🏍 Чернігівщина: реактивний БпЛА на Ніжин",
-"avn":null
 },
 {
 "t":"2026-12-15T22:03:00+00:00",
@@ -63429,6 +63401,104 @@
 ],
 "url":"https://t.me/monitorwarr/44342",
 "text":"Наближення ракет до Києва."
+},
+{
+"t":"2026-12-22T21:50:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214886",
+"text":"БпЛА з підвня на с.Бабурка"
+},
+{
+"t":"2026-12-22T21:50:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247338",
+"text":"Ймовірно «Молнія» на Хортицький з півдня"
+},
+{
+"t":"2026-12-22T21:54:08+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247341",
+"text":"Загроза балістики з Криму"
+},
+{
+"t":"2026-12-22T21:53:19+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107158",
+"text":"🚀Балістичні ракети на півдні Чернігівщини курсом на Київ"
+},
+{
+"t":"2026-12-22T21:53:19+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107158",
+"text":"🚀Балістичні ракети на півдні Чернігівщини курсом на Київ"
+},
+{
+"t":"2026-12-22T21:52:43+00:00",
+"region":"Kursk",
+"country":"RU",
+"city":null,
+"lat":51.5,
+"lon":36.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44344",
+"text":"Виходи балістики з Курська"
+},
+{
+"t":"2026-12-22T21:53:58+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44345",
+"text":"Вихід балістики з Криму."
 }
 ]
 }
