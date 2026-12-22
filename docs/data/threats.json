@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T02:35:19Z",
+"updated":"2026-12-22T02:40:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -994,34 +994,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204370",
 "text":"Пуски КАБ курсом на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T02:36:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105071",
-"text":"🏍 Одещина: реактивний БпЛА повз Балту, курсом на Вінниччину.",
-"avn":null
-},
-{
-"t":"2026-12-15T02:36:50+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105071",
-"text":"🏍 Одещина: реактивний БпЛА повз Балту, курсом на Вінниччину.",
-"avn":null
 },
 {
 "t":"2026-12-15T02:44:57+00:00",
@@ -63216,6 +63188,48 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42298",
 "text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of Geran-4 jet-drones and KAB glide-bombs. \n\nNearly 30"
+},
+{
+"t":"2026-12-22T02:34:44+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106910",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Слобожанське."
+},
+{
+"t":"2026-12-22T02:39:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106912",
+"text":"🏍 Запоріжжя: Реактивний БпЛА курсом на Вільнянськ/Запоріжжя."
+},
+{
+"t":"2026-12-22T02:40:21+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106913",
+"text":"🏍 Дніпро: Реактивний БпЛА з півночі"
 }
 ]
 }
