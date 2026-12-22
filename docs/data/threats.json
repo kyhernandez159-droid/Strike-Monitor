@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:05:19Z",
+"updated":"2026-12-22T21:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,62 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:08:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105364",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі",
-"avn":null
-},
-{
-"t":"2026-12-15T21:09:08+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105365",
-"text":"🛵 Чернігівщина: ударний БпЛА курсом на Бахмач",
-"avn":null
-},
-{
-"t":"2026-12-15T21:09:28+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163150",
-"text":"Реактивний БПЛА на Ізюм\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T21:10:09+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105366",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА на Марганець з півночі",
-"avn":null
 },
 {
 "t":"2026-12-15T21:17:00+00:00",
@@ -62923,6 +62867,98 @@
 ],
 "url":"https://t.me/monitorwarr/44322",
 "text":"Наближення ракет до столиці."
+},
+{
+"t":"2026-12-22T21:04:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214816",
+"text":"Реактивний завертає на Хортицький"
+},
+{
+"t":"2026-12-22T21:05:45+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214820",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-22T21:08:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214826",
+"text":"Реактивний без подальшої акустики, слідкуємо"
+},
+{
+"t":"2026-12-22T21:10:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214832",
+"text":"1 КАБ на західніше Розумівки \n1 східніше"
+},
+{
+"t":"2026-12-22T21:05:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247291",
+"text":"Пуск КАБ в бік Запоріжжя"
+},
+{
+"t":"2026-12-22T21:09:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247294",
+"text":"1 КАБ на Балабине"
+},
+{
+"t":"2026-12-22T21:07:47+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107146",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Куликівку/Чернігів"
 }
 ]
 }
