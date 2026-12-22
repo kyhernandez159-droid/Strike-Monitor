@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T10:15:21Z",
+"updated":"2026-12-22T10:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,46 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T10:18:43+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75407",
-"text":"Попередньо один реактивний через Березанку на . Ряснопіль\n3рш Очаків\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T10:19:11+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/mod_russia/69913",
-"text":"«Север» не оставляет шансов врагу\n\n💥 Расчеты ударных дронов подразделений группировки «Север» уничтожили пункты управления БПЛА и живую силу противника в Сумско",
-"avn":null
-},
-{
-"t":"2026-12-15T10:20:19+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105191",
-"text":"🏍 Миколаївщина: ще реактивні БпЛА на Очаків з акваторії Чорного моря",
-"avn":null
 },
 {
 "t":"2026-12-15T10:21:21+00:00",
@@ -62735,6 +62695,62 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109056",
 "text":"БпЛА на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-22T10:18:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246534",
+"text":"🏍 БпЛА на Острів/Мости повз Розумівку"
+},
+{
+"t":"2026-12-22T10:16:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180016",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півдня — ПС"
+},
+{
+"t":"2026-12-22T10:17:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66597",
+"text":"Реактивні БпЛА курсом на Запоріжжя з півдня — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-22T10:15:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106968",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
