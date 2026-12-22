@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T23:00:27Z",
+"updated":"2026-12-22T23:05:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T23:03:24+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105394",
-"text":"🏍 Харківщина: реактивний БпЛА курсом на Балаклію/Савинці",
-"avn":null
-},
-{
-"t":"2026-12-15T23:03:46+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163161",
-"text":"Реактивний БпЛА курсом на Балаклію/Савинці\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-15T23:11:32+00:00",
@@ -63561,6 +63533,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/247364",
 "text":"Хортицький – уважно по FPV"
+},
+{
+"t":"2026-12-22T23:00:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107171",
+"text":"🏍 Одещина: реактивний БпЛА з акваторії Чорного моря, курсом на  Затоку/Сергіївку"
 }
 ]
 }
