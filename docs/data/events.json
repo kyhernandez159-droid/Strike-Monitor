@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:05:19Z",
+"updated":"2026-12-22T15:06:55Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -95084,7 +95084,7 @@
 {
 "id":"operatyvnohlep/246782/zaporizhzhia",
 "first_t":"2026-12-22T15:01:38+00:00",
-"last_t":"2026-12-22T15:03:09+00:00",
+"last_t":"2026-12-22T15:05:03+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -95094,7 +95094,9 @@
 "targets":[
 "commercial"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -95135,6 +95137,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":180079,
+"t":"2026-12-22T15:05:03+00:00",
+"url":"https://t.me/info_zp/180079",
+"text":"❗ Горить поруч з АТБ, фпв вдарило. Двоє поранених",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Oleksandrivskyi",
@@ -95142,7 +95154,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]
