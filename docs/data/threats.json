@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T17:05:18Z",
+"updated":"2026-12-22T17:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63048,6 +63048,76 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/214398",
 "text":"Реактивні:\n1 Малишівка\n1 Новослобідка з півдня"
+},
+{
+"t":"2026-12-22T17:04:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214405",
+"text":"+ Невстановлений БпЛА с. Бабурка"
+},
+{
+"t":"2026-12-22T17:07:47+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107081",
+"text":"🏍 Черкащина: реактивний БпЛА повз Чигирин ➡️  у північно-західному напрямку"
+},
+{
+"t":"2026-12-22T17:08:43+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107082",
+"text":"🏍 Харківщина: реактивний БпЛА курсом на Берестин"
+},
+{
+"t":"2026-12-22T17:09:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107083",
+"text":"Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-22T17:08:24+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78208",
+"text":"❗️Реактивний БпЛА повз Чигирин у північно-західному напрямку, повідомили в Повітряних силах."
 }
 ]
 }
