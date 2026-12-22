@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:10:31Z",
+"updated":"2026-12-22T14:15:44Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1200,30 +1200,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204898",
 "text":"Пуски КАБ в напрямку Омельника.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:10:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204901",
-"text":"Реактивний східніше Василівки курсом на Біленьке.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:13:07+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75697",
-"text":"Доброслав реактивний 1\nНа Шомполи\n\n🇺🇦Канал | чат | связь",
-"avn":null
 },
 {
 "t":"2026-12-15T14:16:15+00:00",
@@ -62465,6 +62441,74 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/214137",
 "text":"Невстановлений БпЛА в районі Степного"
+},
+{
+"t":"2026-12-22T14:09:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214141",
+"text":"Новий реактивний на Новомиколаївку від Чаплиного, Дніпропетровщина"
+},
+{
+"t":"2026-12-22T14:13:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214145",
+"text":"Зʼявилась на селище Будівельників, Молнія."
+},
+{
+"t":"2026-12-22T14:09:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246705",
+"text":"«Молнія» на карʼєри"
+},
+{
+"t":"2026-12-22T14:11:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180059",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-22T14:12:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180060",
+"text":"❗️Пуски КАБ — Запоріжжя. уважно!"
 }
 ]
 }
