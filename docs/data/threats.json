@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T16:50:21Z",
+"updated":"2026-12-22T16:55:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62982,6 +62982,34 @@
 ],
 "url":"https://t.me/kpszsu/107073",
 "text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-22T16:53:07+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107079",
+"text":"🏍 Реактивний БпЛА на Кременчук зі сходу."
+},
+{
+"t":"2026-12-22T16:53:57+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56924",
+"text":"Реактивний БпЛА на Кременчук зі сходу, повідомляють Повітряні Сили ЗС України"
 }
 ]
 }
