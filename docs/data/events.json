@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:35:19Z",
+"updated":"2026-12-22T15:40:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -95338,7 +95338,7 @@
 {
 "id":"info_zp/180085/zaporizhzhia",
 "first_t":"2026-12-22T15:33:36+00:00",
-"last_t":"2026-12-22T15:34:58+00:00",
+"last_t":"2026-12-22T15:36:29+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -95369,6 +95369,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5619,
+"t":"2026-12-22T15:36:29+00:00",
+"url":"https://t.me/ProZaporizhzhia/5619",
+"text":"Постраждалі будівлі від атаки КАБів в центрі Запоріжжя \n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/k8OOgNZLJt2TCUsK7vQUS9e1RVdgAYCIvYpvJu4muWXy-C_xc8jPrKIdp0RLvbMQRxC211_m0L8Jh4dEWgUxxMth7LpZWgiGABs8xDcR5AiQbFhN1boxeskiaaXdkrNwdkpCLDwTOXRjH2HmUnbK5lIib-Z2W7xPf1ca0maXJiXKchxEKZbgk6ZcVE_DQvkMlOqbwOTkBiOvM1xLKsWA8Er-SLqx_PhzEztPeuT3e3QFUfmzwwp29XrSpMCKzFPZK5AMnxtdxEZeqtU_us747UKkL61JEstqVrSLuinQ_rIjOtPdoSmJV0VyX6fx7eQF7OVaJ6dkD6sSu1OWcX4r7A.jpg"
 }
 ],
 "district":null,
@@ -95376,7 +95386,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
