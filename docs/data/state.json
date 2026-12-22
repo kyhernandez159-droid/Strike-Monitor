@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":214738,
-"operatyvnohlep":247238,
+"eyes_everywhere_ua":214746,
+"operatyvnohlep":247240,
 "info_zp":180129,
 "suspilnezaporizhzhya":66640,
 "yuzhny_front_ZOV":29164,
-"kpszsu":107126,
+"kpszsu":107128,
 "suspilnenews":81439,
 "astrapress":134642,
 "zoda_gov_ua":70266,
@@ -21,7 +21,7 @@
 "monitorwarr":44305,
 "mod_russia":70203,
 "opershtab23":17362,
-"gusev_36":8276,
+"gusev_36":8277,
 "exilenova_plus":36256,
 "bazabazon":51911,
 "shot_shot":103461,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T20:03:05Z",
+"last_t":"2026-12-22T20:11:13Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -130,6 +130,8 @@
 "eyes_everywhere_ua/214596/zaporizhzhia",
 "eyes_everywhere_ua/214597/zaporizhzhia",
 "eyes_everywhere_ua/214727/zaporizhzhia",
+"eyes_everywhere_ua/214744/zaporizhzhia",
+"eyes_everywhere_ua/214746/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -474,10 +476,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T20:10:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-22T20:15:23Z",
+"errors":[],
 "firms_last":"2026-12-22T19:45:36Z",
 "archive_queue":[],
 "archived":{
@@ -945,7 +945,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1468911
+"suspilne.media":1468915
 },
 "frontline_last":"2026-12-22T16:15:22Z",
 "geoconfirmed_last":"2026-12-22T20:10:20Z",
