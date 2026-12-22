@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T18:55:30Z",
+"updated":"2026-12-22T19:00:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -96877,7 +96877,7 @@
 {
 "id":"VA_Kyiv/23554/kyiv",
 "first_t":"2026-12-22T18:50:19+00:00",
-"last_t":"2026-12-22T18:51:11+00:00",
+"last_t":"2026-12-22T18:55:14+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -96910,6 +96910,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"truexanewsua",
+"id":150930,
+"t":"2026-12-22T18:55:14+00:00",
+"url":"https://t.me/truexanewsua/150930",
+"text":"🤬Знову удар по будинку в Києві, величезна діра у багатоповерхівці, – місцеві канали.\n\nКрім того, у Печерському р-ні пожежа в 7-поверховому бізнес-центрі внаслідок падіння уламків БпЛА.\n\nПодробиці: https://t.me/+Sv1FuC5oq9E0YzBi",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/sLoPeChpguLTB1wlLLo_uPrju89b0j7G9b5IeG5bvY2NpGXbAfRY1aer4sQ4LitbXel0nqzeLC-EltJa5fCurrGY3AejyK1DgECgqbwGvuiC3kAHNQVoRC2Wch3E3j9Q1Nvqd73wdwnSayT7dZmgrxIh5lku4OMHljLOOVk2cPmxin5qUvRGqsiQu4IMeI0MEEJcTKaFCzt9TlCCm_th-HF9aM9T17CL68QgDLdcEqxG4422n70LrrdOhDcxE-U3fIvYFb0W5bEohAbrXl8U91KNp-MgHwqm6DNTE9Yo7d0YXia0dLL0Jty2AIKOw2fq1cH2hnaXe-3MIbI2bexu8g"
 }
 ],
 "district":null,
@@ -96918,7 +96928,43 @@
 "VA_Kyiv",
 "vitaliy_klitschko"
 ],
-"sources":2
+"sources":3
+}
+},
+{
+"id":"dsns_telegram/83730/region:Kharkiv",
+"first_t":"2026-12-22T18:56:12+00:00",
+"last_t":"2026-12-22T18:56:12+00:00",
+"place_key":"region:Kharkiv",
+"city":null,
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.6,
+"lon":36.5,
+"targets":[
+"residential"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":83730,
+"t":"2026-12-22T18:56:12+00:00",
+"url":"https://t.me/dsns_telegram/83730",
+"text":"#Харківщина: загинула людина внаслідок чергової російської авіаційної атаки на Ізюм\n\nросіяни вдарили керованими авіабомбами по приватному сектору міста. Горіли конструкції зруйнованих житлових будинків, гаражі, господарські споруди та автомобілі, загальна площа пожеж становила 300 кв. м. Також пошкоджено інші приватні домоволодіння.\n\nНа місці працювали підрозділи ДСНС, зокрема офіцер-рятувальник г",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/j6eC1qYVyCpAB3DoHCCc5ZlSdXYYXN6VrmAKyCCRssamptrVtswg7BS3Im2u-8K1eaHhPJi0WXXlVIKMxcIutAj79mGoaLDK1r75bKJfebzs9GJNdEHZiQbrcI2NJQ5HO19Ptr7ihzBUzV_NFR-1tQiS4YASuGubBfExze4MdTkBYuXueIEqUxv5rYsOzvJ_CK4RFuXCa32FapskTY1yx4IP10Ik2_MtKdY2QpgO0kSGFHgjN4oBleetCBr-oSnKzFrs5GpMUUu1Dp8Y0NqNDhCLwplgkoJDYLLciDTUtUoBaENEERxOAw90jLI9qMe156C-A_0gJdjHG3R2srslOg.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83730"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
 }
 }
 ]

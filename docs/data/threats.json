@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T18:55:30Z",
+"updated":"2026-12-22T19:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T18:57:52+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105331",
-"text":"🛵 БпЛА на півночі від Ніжина на Чернігівщині, курс на північ.",
-"avn":null
-},
-{
-"t":"2026-12-15T18:59:00+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105332",
-"text":"🛵 БпЛА на Харків з півночі.",
-"avn":null
-},
-{
-"t":"2026-12-15T18:59:26+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108580",
-"text":"БпЛА на Харків з півночі — Повітряні сили",
-"avn":null
 },
 {
 "t":"2026-12-15T19:08:40+00:00",
@@ -63021,6 +62979,48 @@
 ],
 "url":"https://t.me/kpszsu/107113",
 "text":"🏍 Реактивний БпЛА на схід Полтавщини з Дніпропетровщини.\n🏍 Реактивний БпЛА на півдні Черкащини, курс на захід."
+},
+{
+"t":"2026-12-22T18:59:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247140",
+"text":"«Молнія» на Космос, «Ланцет» на Новотаврійське"
+},
+{
+"t":"2026-12-22T18:57:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66635",
+"text":"Реактивні БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-22T18:56:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107114",
+"text":"🏍 Реактивні БпЛА над Запоріжжям."
 }
 ]
 }
