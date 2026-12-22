@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:20:21Z",
+"updated":"2026-12-22T14:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1214,88 +1214,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204910",
 "text":"Пуски КАБ в напрямку Оріхова.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:22:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178824",
-"text":"🤬Ще КАБ упав прямо у парку на Райдузі!",
-"avn":null
-},
-{
-"t":"2026-12-15T14:22:44+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105274",
-"text":"🏍 Реактивний БпЛА повз Ладижин, курс на Тульчин на Вінниччині.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:23:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204914",
-"text":"Реактивний на Терсянку.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:23:32+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105275",
-"text":"🏍 Реактивний БпЛА курсом на Маяки з півночі на Одещині.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:23:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105276",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:24:59+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105277",
-"text":"🏍 Реактивний БпЛА в напрямку Глухова із заходу на Сумщині.",
-"avn":null
 },
 {
 "t":"2026-12-15T14:25:33+00:00",
@@ -62523,6 +62441,72 @@
 ],
 "url":"https://t.me/kpszsu/107017",
 "text":"🏍 🛵 БпЛА над Запоріжжям."
+},
+{
+"t":"2026-12-22T14:19:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214156",
+"text":"Реактивний повз заводи на мости"
+},
+{
+"t":"2026-12-22T14:23:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214161",
+"text":"Невстановлений БпЛА на Зелений Яр"
+},
+{
+"t":"2026-12-22T14:24:41+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214164",
+"text":"Зʼявився реактивний повз Марʼївку на Дніпропетровщину"
+},
+{
+"t":"2026-12-22T14:22:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246723",
+"text":"Акустика БпЛА Гортоп"
+},
+{
+"t":"2026-12-22T14:23:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180065",
+"text":"❗️летять КАБ"
 }
 ]
 }
