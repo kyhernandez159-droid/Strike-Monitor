@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T05:20:19Z",
+"updated":"2026-12-22T05:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63570,6 +63570,34 @@
 ],
 "url":"https://t.me/suspilnednipro/75901",
 "text":"Дев'ять російських БпЛА збили у чотирьох районах Дніпропетровщини цієї ночі сили ППО, повідомив голова облради Микола Лукашук."
+},
+{
+"t":"2026-12-22T05:24:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213828",
+"text":"Невстановлений БпЛА від Тарасівки на Лежине"
+},
+{
+"t":"2026-12-22T05:24:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246420",
+"text":"БпЛА курсом на Лежине"
 }
 ]
 }
