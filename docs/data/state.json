@@ -1,21 +1,21 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":214498,
-"operatyvnohlep":247064,
+"eyes_everywhere_ua":214501,
+"operatyvnohlep":247068,
 "info_zp":180111,
 "suspilnezaporizhzhya":66632,
 "yuzhny_front_ZOV":29163,
-"kpszsu":107098,
-"suspilnenews":81435,
+"kpszsu":107099,
+"suspilnenews":81436,
 "astrapress":134640,
-"zoda_gov_ua":70260,
+"zoda_gov_ua":70261,
 "synegubov":28883,
 "dnipropetrovskaODA":34223,
 "odeskaODA":23319,
 "VA_Kyiv":23552,
 "chernigivskaODA":33466,
 "khersonskaODA":74051,
-"dsns_telegram":83710,
+"dsns_telegram":83719,
 "Ukrenergo":5775,
 "truexanewsua":150928,
 "monitorwarr":44300,
@@ -26,7 +26,7 @@
 "bazabazon":51910,
 "shot_shot":103459,
 "suspilne_kharkiv":109095,
-"kharkivlife":163827,
+"kharkivlife":163828,
 "ihor_terekhov":5246,
 "suspilnednipro":75925,
 "dnepr_operativ":120347,
@@ -228,7 +228,7 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-22T14:16:42+00:00",
-"last_t":"2026-12-22T16:54:23Z",
+"last_t":"2026-12-22T18:19:26Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -236,6 +236,7 @@
 "event_ids":[
 "dnepr_operativ/120331/dnipro",
 "dnipropetrovskaODA/34223/nikopol",
+"dsns_telegram/83719/region:Dnipropetrovsk",
 "suspilne.media/1468869/region:Dnipropetrovsk"
 ],
 "alerted_at":"2026-12-22T16:35:19Z",
@@ -480,7 +481,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T18:15:41Z",
+"last_run":"2026-12-22T18:20:20Z",
 "errors":[],
 "firms_last":"2026-12-22T17:40:21Z",
 "archive_queue":[],
@@ -947,7 +948,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1468890
+"suspilne.media":1468894
 },
 "frontline_last":"2026-12-22T16:15:22Z",
 "geoconfirmed_last":"2026-12-22T18:05:20Z",
