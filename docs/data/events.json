@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T05:35:17Z",
+"updated":"2026-12-22T05:40:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -69851,7 +69851,7 @@
 "text":"‼️Наслідки ворожої атаки на Запоріжжя\n\n#russiaisaterroriststate",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/WKGNCk0dQGLw4Fo9ZFFECjaiK6pgqRaQjtx4jkvkGq2JU-RZlfNo_rrSz7OeZrJ74XAbys4FSR9HZOGbaf2zL6x_54adRY9kc-PHHlOM3352hDTk3T56Ad9deBaWLyL1769x-ffyryghA5vBP9nhtE2qhKfHnJXd9BCam9CUxX4nCmmZ3-DIvnTtjGBJ61qP5px3WxPOmyIyH5mIqWkAjc5C5QweARXvwGXhoBUMrI2HdZz5UI7v7EL-PeL8VYynu4SmltyN7TiRclzAedpAlVtV9S7tn0mCKtIoN-2PDQUwJ1-VgheL61BtVzFXxeUmECRO6g1LGYFwQvuh_Vyd0Q.jpg",
+"thumb":"https://cdn4.telesco.pe/file/SAXeN-cmH_S-Otj6AwG0vWm1KUUBvL_toPt5IvEO_CxOkmgQHyNPNpEBb8dlfdoV9qdKOJDJB8jQ3FYP__GhA4OERXCkesOKNTYDEfDW1lBMS2C8k2AF7i1v_MvhX3G_Xhx5c58yRZa7esIwxHkbnOFBsX47dzgPhj5R7Ht11VAawWwLm-miSH2brVEEoBx17FS6MSVlkqASEVkXuhaLDViinKDjVVwX0duMBhx2rmfJEjg5unml2XbfXvalUtyVKNfpT-glIuMmMIgYlYh0bBrfhYeuwjRp-vGnPLNJqho9i6DhR8kFWvqW0Yx2ZLP5owhaKgt-V-ub2AGJmNvJXA.jpg",
 "followup":true
 },
 {
@@ -90435,7 +90435,7 @@
 {
 "id":"dnipropetrovskaODA/34189/nikopol",
 "first_t":"2026-12-22T05:32:25+00:00",
-"last_t":"2026-12-22T05:35:13+00:00",
+"last_t":"2026-12-22T05:37:08+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -90470,6 +90470,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/ANh4jN9gbdoxiMskmmcX7dem27Sp1y8t92i908MvndrmKCDITOR71MXCqFFzFrEeWadL-LjG_rWrSKRUwkZrJqL1tRFoajVLX2fS6Qg3VOwtl-VP58_j8XbjRNFAOMc50qeqvDbNh_hQwVopXrdUiXao7xur3e9PVj7CQWKWOXS7W0kS3u8wSuy4sLuBx-Cntx4ffk2TX-60C66g7EQ-Jnbi8oSanSivTzE-Lft74AWav4CEnu254BO_Pny45qUyExHG1eyhclYTTU7jvQrWNX8i7NX7YC2Ca2kCMYRLnThs3eALnNj4zmo-ZJ3ha1nzqnw3uuAi_3ivB43EWhAWKQ.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120286"
+},
+{
+"ch":"suspilnednipro",
+"id":75903,
+"t":"2026-12-22T05:37:08+00:00",
+"url":"https://t.me/suspilnednipro/75903",
+"text":"🔹Одна людина загинула внаслідок удару армії РФ у Богданівській громаді Павлоградського району в ніч проти  22 грудня. Зруйновано приватний будинок та споруду. Потерпав і Павлоград.\n\n🔹У Марганці на Нікопольщині поранений 87-річний чоловік.  У Томаківській громаді після удару FPV-дрона загорівся приватний будинок. Також війська РФ обстріляли Нікополь та Мирівську громаду. \n\n🔹У Дніпровському районі у",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/taqakoqrnyMUp8Du9T0-eU02R4--vryMg2xc46VoVkzlyoNJDdoOzhN08-nA0fZ8OjQy8kUFwhAg7aXHv9WILG3DduA8u7wddcFbBO0VBusZVY7lIKcKy9AqtzV_gScBY6Ojp-LcZYt5T0Skom5tvzg911H1AxbFBa4Byi-JBzyz6FiFuXn5oR7NADs9iXaVcyEPiuvGrTg5bcXDb8LrdSyH_-16V_BwOMCxR3eV9OyfsYxlKpJqXjm5v3l3hZ3RvCp11eeZHMTzEWbEEMX7qXujNX48fG4ccGgDUDg8Wkqg_z1jtvDueA1-ScGDnVT4F0fy-C8VFJ8biouN416QTA.jpg"
 }
 ],
 "district":null,
@@ -90477,13 +90487,13 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 },
 {
 "id":"dnipropetrovskaODA/34189/pavlohrad",
 "first_t":"2026-12-22T05:32:25+00:00",
-"last_t":"2026-12-22T05:35:13+00:00",
+"last_t":"2026-12-22T05:37:08+00:00",
 "place_key":"pavlohrad",
 "city":"Pavlohrad",
 "region":"Dnipropetrovsk",
@@ -90518,6 +90528,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/ANh4jN9gbdoxiMskmmcX7dem27Sp1y8t92i908MvndrmKCDITOR71MXCqFFzFrEeWadL-LjG_rWrSKRUwkZrJqL1tRFoajVLX2fS6Qg3VOwtl-VP58_j8XbjRNFAOMc50qeqvDbNh_hQwVopXrdUiXao7xur3e9PVj7CQWKWOXS7W0kS3u8wSuy4sLuBx-Cntx4ffk2TX-60C66g7EQ-Jnbi8oSanSivTzE-Lft74AWav4CEnu254BO_Pny45qUyExHG1eyhclYTTU7jvQrWNX8i7NX7YC2Ca2kCMYRLnThs3eALnNj4zmo-ZJ3ha1nzqnw3uuAi_3ivB43EWhAWKQ.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120286"
+},
+{
+"ch":"suspilnednipro",
+"id":75903,
+"t":"2026-12-22T05:37:08+00:00",
+"url":"https://t.me/suspilnednipro/75903",
+"text":"🔹Одна людина загинула внаслідок удару армії РФ у Богданівській громаді Павлоградського району в ніч проти  22 грудня. Зруйновано приватний будинок та споруду. Потерпав і Павлоград.\n\n🔹У Марганці на Нікопольщині поранений 87-річний чоловік.  У Томаківській громаді після удару FPV-дрона загорівся приватний будинок. Також війська РФ обстріляли Нікополь та Мирівську громаду. \n\n🔹У Дніпровському районі у",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/taqakoqrnyMUp8Du9T0-eU02R4--vryMg2xc46VoVkzlyoNJDdoOzhN08-nA0fZ8OjQy8kUFwhAg7aXHv9WILG3DduA8u7wddcFbBO0VBusZVY7lIKcKy9AqtzV_gScBY6Ojp-LcZYt5T0Skom5tvzg911H1AxbFBa4Byi-JBzyz6FiFuXn5oR7NADs9iXaVcyEPiuvGrTg5bcXDb8LrdSyH_-16V_BwOMCxR3eV9OyfsYxlKpJqXjm5v3l3hZ3RvCp11eeZHMTzEWbEEMX7qXujNX48fG4ccGgDUDg8Wkqg_z1jtvDueA1-ScGDnVT4F0fy-C8VFJ8biouN416QTA.jpg"
 }
 ],
 "district":null,
@@ -90525,7 +90545,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
