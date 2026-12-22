@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:50:21Z",
+"updated":"2026-12-22T07:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,74 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T07:50:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204574",
-"text":"Ще один реактивний зі сходу до Софіївки",
-"avn":null
-},
-{
-"t":"2026-12-15T07:52:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105127",
-"text":"🏍 Реактивний БпЛА на Запоріжжя",
-"avn":null
-},
-{
-"t":"2026-12-15T07:52:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66173",
-"text":"Реактивний БпЛА на Запоріжжя, повідомили у Повітряних Силах ЗСУ.",
-"avn":null
-},
-{
-"t":"2026-12-15T07:54:26+00:00",
-"region":"Leningrad",
-"country":"RU",
-"city":null,
-"lat":59.8,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/astrapress/133956",
-"text":"За 2026 год над Ленобластью сбили более 1700 БПЛА, — власти\n\nОб этом пишет «Интерфакс» со ссылкой на властей региона. Утверждается, что в Ленинградской области ",
-"avn":null
-},
-{
-"t":"2026-12-15T07:54:42+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105128",
-"text":"🏍 Сумщина: реактивний БпЛА курсом на Вороніж",
-"avn":null
 },
 {
 "t":"2026-12-15T07:56:28+00:00",
@@ -63165,6 +63097,34 @@
 ],
 "url":"https://t.me/kpszsu/106940",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Славгород ➡️ у західному напрямку"
+},
+{
+"t":"2026-12-22T07:52:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246452",
+"text":"🏍 БпЛА на Привільне"
+},
+{
+"t":"2026-12-22T07:54:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106941",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
