@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:05:18Z",
+"updated":"2026-12-22T00:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,76 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T00:05:40+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105051",
-"text":"🏍 Одещина: реактивний БпЛА повз Балту, курсом на Вінниччину.",
-"avn":null
-},
-{
-"t":"2026-12-15T00:05:40+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105051",
-"text":"🏍 Одещина: реактивний БпЛА повз Балту, курсом на Вінниччину.",
-"avn":null
-},
-{
-"t":"2026-12-15T00:06:48+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105052",
-"text":"🏍 Сумщина: реактивний БпЛА повз Дубов'язівку курсом на Полтавщину",
-"avn":null
-},
-{
-"t":"2026-12-15T00:06:48+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105052",
-"text":"🏍 Сумщина: реактивний БпЛА повз Дубов'язівку курсом на Полтавщину",
-"avn":null
-},
-{
-"t":"2026-12-15T00:07:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105053",
-"text":"🏍 Реактивний БпЛА на Вільнянськ курсом на Запоріжжя",
-"avn":null
 },
 {
 "t":"2026-12-15T00:22:33+00:00",
@@ -63284,6 +63214,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213681",
 "text":"По невстановленому БпЛА над Кушугумом мінусяра🫡"
+},
+{
+"t":"2026-12-22T00:07:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246315",
+"text":"Піски - уважно по FPV"
+},
+{
+"t":"2026-12-22T00:09:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246318",
+"text":"Чисто по БпЛА локаційно"
+},
+{
+"t":"2026-12-22T00:09:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246319",
+"text":"«Молнія» з півдня на Біленьке"
 }
 ]
 }
