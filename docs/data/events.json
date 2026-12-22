@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:35:20Z",
+"updated":"2026-12-22T11:40:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -91817,12 +91817,24 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109066,
+"t":"2026-12-22T11:36:28+00:00",
+"url":"https://t.me/suspilne_kharkiv/109066",
+"text":"У Чугуєві внаслідок влучань є два осередки пожеж у двоповерхових будівлях: навчальному закладі та будинку, який раніше вже був пошкоджений, а зараз не експлуатується. Під завалами людей немає, рятувальники працюють на місці, розповів Суспільному речник ДСНС Харківщини Євген Василенко",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"suspilne_kharkiv/109042/kharkiv",
