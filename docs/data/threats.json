@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:15:24Z",
+"updated":"2026-12-22T21:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:18:02+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105368",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА на Петропавлівку",
-"avn":null
-},
-{
-"t":"2026-12-15T21:19:21+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105369",
-"text":"🏍🛵 Сумщина: реактивний БпЛА на Кролевець, ударний БпЛА на Есмань",
-"avn":null
 },
 {
 "t":"2026-12-15T21:23:22+00:00",
@@ -63099,6 +63071,184 @@
 ],
 "url":"https://t.me/vitaliy_klitschko/8498",
 "text":"У Святошинському районі уламки ракети впали на територію середньої школи. Є загоряння.\n\nУ Дніпровському районі загоряння будівлі СТО."
+},
+{
+"t":"2026-12-22T21:15:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214850",
+"text":"Реактивний пройшов повз Пологи на Токмак"
+},
+{
+"t":"2026-12-22T21:16:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214852",
+"text":"1 КАБ до Лисогірки \n1 КАБ руслом на Канівське"
+},
+{
+"t":"2026-12-22T21:16:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214853",
+"text":"1 КАБ на Біленьке перше \n1 КАБ на Канівське \nРуслом"
+},
+{
+"t":"2026-12-22T21:17:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214855",
+"text":"1 КАБ руслом вивернув повз Канівське \nКурс Розумівка \n1 КАБ на марївку"
+},
+{
+"t":"2026-12-22T21:17:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214856",
+"text":"1 КАБ на Новосергіївку \n1 КАБ на захід Розумівки"
+},
+{
+"t":"2026-12-22T21:18:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214857",
+"text":"Реактивний довертає вздовж ЛБЗ на Василівку"
+},
+{
+"t":"2026-12-22T21:18:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214858",
+"text":"1 КАБ на Смоляне \n1 КАБ повз захід Розумівки \nКурс на мостозагін"
+},
+{
+"t":"2026-12-22T21:18:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214859",
+"text":"1 КАБ повз околиці Бабурки села \nКурс Острів"
+},
+{
+"t":"2026-12-22T21:19:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214860",
+"text":"1 КАБ біля Долинського \n1 КАБ острів"
+},
+{
+"t":"2026-12-22T21:19:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214861",
+"text":"1 КАБ мостозанін"
+},
+{
+"t":"2026-12-22T21:16:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247304",
+"text":"1 КАБ відділяється на Кушугум"
+},
+{
+"t":"2026-12-22T21:18:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247308",
+"text":"Хортицький уважно по КАБ"
+},
+{
+"t":"2026-12-22T21:19:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247311",
+"text":"2 КАБи на Урожайне \n1 КАБ на Мостозагін"
 }
 ]
 }
