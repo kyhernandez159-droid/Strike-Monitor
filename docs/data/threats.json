@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T17:45:21Z",
+"updated":"2026-12-22T17:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,62 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T17:45:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205037",
-"text":"Група реактивних БпЛА! Проходять Адріанівку",
-"avn":null
-},
-{
-"t":"2026-12-15T17:47:37+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105318",
-"text":"🏍 Вінниччина: реактивний БпЛА курсом на Піщанку",
-"avn":null
-},
-{
-"t":"2026-12-15T17:47:37+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":"Vinnytsia",
-"lat":49.233,
-"lon":28.468,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/odesa_infoo/75921",
-"text":"Бритавка (вийшов шахед с подільського району) др вінницької області\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T17:48:23+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105319",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА на Покров",
-"avn":null
 },
 {
 "t":"2026-12-15T17:50:39+00:00",
@@ -63150,6 +63094,62 @@
 ],
 "url":"https://t.me/kpszsu/107090",
 "text":"🏍 Реактивний БпЛА в напрямку Білої Церкви з півдня."
+},
+{
+"t":"2026-12-22T17:49:31+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247040",
+"text":"Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-22T17:50:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247041",
+"text":"На ТОТ група «Гербер» на Оріхівщину"
+},
+{
+"t":"2026-12-22T17:49:18+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44299",
+"text":"Загроза балістики з Брянської області."
+},
+{
+"t":"2026-12-22T17:50:36+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163827",
+"text":"⚔️ У ЗСУ не прогнозують наступ на Харків, але загроза обстрілів зберігається\n\nРосійські війська наразі не просуваються далі Козачої Лопані, а наступу безпосеред"
 }
 ]
 }
