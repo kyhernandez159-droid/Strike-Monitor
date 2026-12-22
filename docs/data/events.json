@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T23:10:19Z",
+"updated":"2026-12-22T23:15:38Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -98185,12 +98185,27 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/eXEfHecCHAjbwhgq2RbVChHWVr34y3MsmiATWULaWfFEt-DjzAn0LurZYz_VXjQMXPyvduqetpdBaOt7O5pgJdSABMB0rvr3JlSiSJwj9xtY_h4oCYqcoI2cZ9fH6xrnXJzQvPopJnTLC06qqg0hKJ8M4qBGBDNcexMAS9tw_btWAeD2gaB8M903F5Ic4U-f7-nEi6V7-eu2nReZl0q1Vfted2saM6oSgcb1dS_AMOFx3O5VcHmfBjQQSEe5fcAMyUFT8ulI3i2N3lBbLZlx7u0UtOX6TP0p0a7DfinsbizRg1y2-NQYM4M-Dh5lM5tfa75oO1qAGxrv1Ms4EDsXJA"
+},
+{
+"ch":"VA_Kyiv",
+"id":23568,
+"t":"2026-12-22T23:10:06+00:00",
+"url":"https://t.me/VA_Kyiv/23568",
+"text":"Наразі кількість постраждалих внаслідок ворожої атаки зросла до 14 осіб.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
-}
+"sources":3,
+"official":[
+"VA_Kyiv"
+]
+},
+"followups":1
 },
 {
 "id":"info_zp/180137/zaporizhzhia",
