@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:50:22Z",
+"updated":"2026-12-22T19:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -97332,7 +97332,10 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"commercial",
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -97344,10 +97347,27 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83735,
+"t":"2026-12-22T19:50:52+00:00",
+"url":"https://t.me/dsns_telegram/83735",
+"text":"#Запоріжжя: 6 загиблих, 9 травмованих (серед них дитина) внаслідок ворожих ударів\n\nВвечері рф майже три години атакувала Запоріжжя.\n\nГоріли три авто та пʼятиповерхівка — пожежі ліквідували. Пошкоджені два житлові будинки, будівля Червоного Хреста, пʼять автівок та магазин.\n\nНа місцях працювали всі екстрені служби.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/MXJ_081Bw8v_ehqXPLYBJ0BQTY4tEQdSEtqCprcOS7wMT_UBOTRFfySrMMEkGddOTKU2WrFpTPRerPL7xgmq5th2u8Oh2DNlWT3y1PYSgROedZXqVr1lmuhNmbCXRG_jwwf4adPLtZJeqSIFnAxUBhr6zXJ6YB5ea5iTLrIkwBBL9LTwTU0fY5Vxhm3chcoSN4irKDdBqUSpdM4HJKQ88mghZfNQySPvOQz8iwpyByCafukWwzlc5aTOa1Dd0SIKW6tExjSxAHbHYqQXT2bA5r-IgSjaIzCCM2-vRLgBmfpYENVXMiAvUX04C99uXM56_k0vji_XJAokBF1QiVnPsQ.jpg",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+},
+"followups":1
 }
 ]
 }
