@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:30:24Z",
+"updated":"2026-12-22T21:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:32:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108598",
-"text":"Через удар БпЛА у Київському районі одній людині знадобилася меддопомога, повідомив очільник ОВА Олег Синєгубов",
-"avn":null
-},
-{
-"t":"2026-12-15T21:34:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105374",
-"text":"🏍 Реактивний БпЛА повз Комишуваху курсом на Запоріжжя",
-"avn":null
 },
 {
 "t":"2026-12-15T21:40:45+00:00",
@@ -63275,6 +63247,132 @@
 ],
 "url":"https://t.me/monitorwarr/44328",
 "text":"Загроза балістики з Ростовської області."
+},
+{
+"t":"2026-12-22T21:29:59+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/214874",
+"text":"Ще Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-22T21:31:36+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107152",
+"text":"🚀Балістичні ракети на Київ з Чернігівщини"
+},
+{
+"t":"2026-12-22T21:31:36+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107152",
+"text":"🚀Балістичні ракети на Київ з Чернігівщини"
+},
+{
+"t":"2026-12-22T21:33:35+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107153",
+"text":"🚀Балістична ракета на півночі Чернігівщини курсом на Київ"
+},
+{
+"t":"2026-12-22T21:33:35+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107153",
+"text":"🚀Балістична ракета на півночі Чернігівщини курсом на Київ"
+},
+{
+"t":"2026-12-22T21:30:52+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150951",
+"text":"❗️Пуски надзвукових ракет Х-22 в напрямку Київської області.\n\nТим часом Кличко пише, що пошкоджені декілька обʼєктів інфраструктури міста. На лівому березі та в"
+},
+{
+"t":"2026-12-22T21:30:52+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150951",
+"text":"❗️Пуски надзвукових ракет Х-22 в напрямку Київської області.\n\nТим часом Кличко пише, що пошкоджені декілька обʼєктів інфраструктури міста. На лівому березі та в"
+},
+{
+"t":"2026-12-22T21:33:17+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44337",
+"text":"❗️ Ще 2 ракети Х-32 перелітають з Брянщини на Чернігівщину."
+},
+{
+"t":"2026-12-22T21:33:17+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44337",
+"text":"❗️ Ще 2 ракети Х-32 перелітають з Брянщини на Чернігівщину."
 }
 ]
 }
