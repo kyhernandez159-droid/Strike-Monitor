@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:40:35Z",
+"updated":"2026-12-22T21:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:40:45+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Konotop",
-"lat":51.24,
-"lon":33.202,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105375",
-"text":"🏍  Сумщина: реактивні БпЛА курсом на Конотоп",
-"avn":null
-},
-{
-"t":"2026-12-15T21:41:37+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163158",
-"text":"БПЛА на Жуки.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-15T21:46:26+00:00",
@@ -63401,6 +63373,62 @@
 ],
 "url":"https://t.me/monitorwarr/44338",
 "text":"3 ракети Х-32 перелітають з Чернігівщини на Київщину, вектор на лівобережжя столиці."
+},
+{
+"t":"2026-12-22T21:41:31+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/214885",
+"text":"Загроза балістики з Воронежа"
+},
+{
+"t":"2026-12-22T21:40:29+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247332",
+"text":"За 45 хвилин по Києву росіяни застосували ~25 ракет «Циркон»/«Іскандер»/Х-22"
+},
+{
+"t":"2026-12-22T21:41:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247333",
+"text":"Загроза балістики з Воронєжа"
+},
+{
+"t":"2026-12-22T21:42:45+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150954",
+"text":"💡Екстрені відключення: Київ, а також Броварський і Бориспільський райони, – ДТЕК.\n\nПонад 25 ракет різних типів застосувала русня за вечір по столиці, – монітори"
 }
 ]
 }
