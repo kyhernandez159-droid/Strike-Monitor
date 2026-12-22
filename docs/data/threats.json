@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T03:05:17Z",
+"updated":"2026-12-22T03:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,20 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T03:07:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/204408",
-"text":"Далі вектор КАБ Новоіванівка",
-"avn":null
 },
 {
 "t":"2026-12-15T04:33:16+00:00",
@@ -63320,6 +63306,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79300",
 "text":"Реактивний на Очаков\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T03:06:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246395",
+"text":"Оленівка/Новотаврійське уважно по КАБ"
+},
+{
+"t":"2026-12-22T03:06:46+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106916",
+"text":"🏍 Реактивні БпЛА з акваторії Чорного моря курсом на Миколаївщину (Очаків)"
+},
+{
+"t":"2026-12-22T03:09:28+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106917",
+"text":"🛵 Дніпро: БпЛА з півдня"
+},
+{
+"t":"2026-12-22T03:06:15+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79301",
+"text":"+1 реактивный с моря на Черноморский порт за 140 км от нас, но полетит на Очаков\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
