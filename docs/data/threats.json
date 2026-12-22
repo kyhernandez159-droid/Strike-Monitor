@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T02:45:20Z",
+"updated":"2026-12-22T02:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63256,6 +63256,60 @@
 ],
 "url":"https://t.me/kharkivlife/163742",
 "text":"БПЛа на Балаклія/Донець;\nБПЛа на Борова/Ізюм.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T02:48:46+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213765",
+"text":"Новий реактивний з Дніпропетровщини курсом на Новогупалівка"
+},
+{
+"t":"2026-12-22T02:44:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246366",
+"text":"Група КАБ повз Таврійське на Кущове/Щасливе\n\nUPD. Впали"
+},
+{
+"t":"2026-12-22T02:45:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246367",
+"text":"Додатково БпЛА-розвідник «Скат-350М» працює в цьому районі"
+},
+{
+"t":"2026-12-22T02:49:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106914",
+"text":"🏍 Запоріжжя: Реактивний БпЛА курсом на місто"
 }
 ]
 }
