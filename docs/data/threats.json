@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T03:20:20Z",
+"updated":"2026-12-22T03:25:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63458,6 +63458,20 @@
 ],
 "url":"https://t.me/kpszsu/106918",
 "text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Ольшанське, Нову Одесу"
+},
+{
+"t":"2026-12-22T03:23:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246400",
+"text":"Пуск КАБ на Таврійське/Одарівку"
 }
 ]
 }
