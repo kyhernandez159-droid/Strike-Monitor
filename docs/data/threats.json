@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T17:25:17Z",
+"updated":"2026-12-22T17:30:47Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,20 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T17:26:02+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105309",
-"text":"🏍 Миколаївщина:   реактивний БпЛА на південь області з акваторії Чорного моря",
-"avn":null
 },
 {
 "t":"2026-12-15T17:31:42+00:00",
@@ -63180,6 +63166,60 @@
 ],
 "url":"https://t.me/kpszsu/107084",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Юріївку у західному напрямку"
+},
+{
+"t":"2026-12-22T17:27:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214450",
+"text":"Реактивні: \n1 Петропіль\n1 Любимівка із заходу"
+},
+{
+"t":"2026-12-22T17:25:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107085",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Царичанку."
+},
+{
+"t":"2026-12-22T17:29:00+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107086",
+"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Кременчук."
+},
+{
+"t":"2026-12-22T17:29:37+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56926",
+"text":"Реактивний БпЛА курсом на Кременчук - Повітряні Сили ЗС України"
 }
 ]
 }
