@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:55:18Z",
+"updated":"2026-12-22T20:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -97325,7 +97325,7 @@
 {
 "id":"info_zp/180126/zaporizhzhia",
 "first_t":"2026-12-22T19:38:49+00:00",
-"last_t":"2026-12-22T19:38:49+00:00",
+"last_t":"2026-12-22T19:59:14+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -97358,6 +97358,27 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/MXJ_081Bw8v_ehqXPLYBJ0BQTY4tEQdSEtqCprcOS7wMT_UBOTRFfySrMMEkGddOTKU2WrFpTPRerPL7xgmq5th2u8Oh2DNlWT3y1PYSgROedZXqVr1lmuhNmbCXRG_jwwf4adPLtZJeqSIFnAxUBhr6zXJ6YB5ea5iTLrIkwBBL9LTwTU0fY5Vxhm3chcoSN4irKDdBqUSpdM4HJKQ88mghZfNQySPvOQz8iwpyByCafukWwzlc5aTOa1Dd0SIKW6tExjSxAHbHYqQXT2bA5r-IgSjaIzCCM2-vRLgBmfpYENVXMiAvUX04C99uXM56_k0vji_XJAokBF1QiVnPsQ.jpg",
 "followup":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":214710,
+"t":"2026-12-22T19:55:23+00:00",
+"url":"https://t.me/eyes_everywhere_ua/214710",
+"text":"Ще наслідки атаки по цивільному будинку в Вознесенівському районі !",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/eX3UcQkAA9slGK2L_ZgdyWcfVgdpr5uo3qfFxG3cL6uxGvI1mnQW_ySh7h-ONmW-JmY492q6tqeUnsmsmOQBCravKG13FIjUnLhXEICYPNA6MxcmOSCKDA_B9iDT2GMspwcvB2BXwO0oSXX1xKI6_nIF9A5sSw59GzDteTy58l_9EhqDIPtcEdlPt0-VTJd4KR-ascv8k7xygmlt8tGKELYkoO6uccGZ_w0V6sf1eKCMvI2pBNKR3jIFmCOuswOu0Yw3PvHDbwXJ6MuA1o3Xyc-SMOyCVcsGYUFxKtGbmUV94u2cUsKOwFw7-ZANVfUeslcWEGKMaOkIKJ0nzgynig",
+"followup":true
+},
+{
+"ch":"truexanewsua",
+"id":150937,
+"t":"2026-12-22T19:59:14+00:00",
+"url":"https://t.me/truexanewsua/150937",
+"text":"🤬рф майже три години атакувала Запоріжжя: відомо про 6 загиблих та 9 травмованих, – ДСНС. \n\nТерор міста продовжується.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/NiL4nmGSpRbp22VxEFYo5uTwDTK_L8cl6kufxvGnzfILuu70DfhJDlWwJZECkCbJINkuJ0pmy5KqUWch8oidP0Uu_rKK7CNxcXOaV70IupQMdGmRXIryVGXe_AOhlNzJhZpaVlemXgEe1iqHZEX9FiIs1H2VsInJQ1PjgRdUxqENt56J8CaEwTMRCKfqvXyufqP6cIw8lBA2bDL9S9sflBqoOQg40anoLjD9SIKzq7LmSxCz5POAdY4EXs9j-1ZlOojUgVoZnoeHcM5OVBPc_qX9szYCxphZPrDLo6erF7SPdhL2VfjQEtYEILu3ehOVqc0xu7C5HLFNE5QBrjdBnA"
 }
 ],
 "district":null,
@@ -97365,9 +97386,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":4
 },
-"followups":1
+"followups":2
 }
 ]
 }
