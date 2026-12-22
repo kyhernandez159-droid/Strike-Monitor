@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:55:16Z",
+"updated":"2026-12-22T12:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,76 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T11:55:51+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105221",
-"text":"🏍 Харківщина: реактивні БпЛА на Барвінкове",
-"avn":null
-},
-{
-"t":"2026-12-15T11:57:01+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105222",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Сновськ ➡️  у південному напрямку",
-"avn":null
-},
-{
-"t":"2026-12-15T11:58:00+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105223",
-"text":"🏍 Одещина: реактивний БпЛА курсом на Південне/Чорноморське",
-"avn":null
-},
-{
-"t":"2026-12-15T11:58:51+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105224",
-"text":"🛵 Сумщина: БпЛА курсом на Есмань",
-"avn":null
-},
-{
-"t":"2026-12-15T11:59:34+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105225",
-"text":"🛵 БпЛА на Суми з півночі",
-"avn":null
 },
 {
 "t":"2026-12-15T12:01:40+00:00",
@@ -62587,6 +62517,20 @@
 ],
 "url":"https://t.me/belgorod01/106793",
 "text":"Женщина получила травму глаза при ударе БПЛА по парковке коммерческого объекта в Дубовом. \n\nТакже посечён кузов автомобиля.\n\nКроме того, в Белгороде в результат"
+},
+{
+"t":"2026-12-22T11:55:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246589",
+"text":"«Молнія» біля Марʼївки на Розумівку"
 }
 ]
 }
