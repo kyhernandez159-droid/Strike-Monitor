@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T13:50:23Z",
+"updated":"2026-12-22T13:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -94339,6 +94339,35 @@
 "t":"2026-12-22T13:45:11+00:00",
 "url":"https://t.me/suspilnesumy/50000",
 "text":"У Ромнах чули серію вибухів, повідомила кореспондентка Суспільного.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/109081/region:Kharkiv",
+"first_t":"2026-12-22T13:53:12+00:00",
+"last_t":"2026-12-22T13:53:12+00:00",
+"place_key":"region:Kharkiv",
+"city":null,
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.6,
+"lon":36.5,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":109081,
+"t":"2026-12-22T13:53:12+00:00",
+"url":"https://t.me/suspilne_kharkiv/109081",
+"text":"11 людей звернулися до медиків через удари РФ по Чугуєву, повідомили у поліції Харківщини. За її даними, п'ятеро людей мали поранення, шестеро — гостру реакцію на стрес. Внаслідок обстрілів пошкоджено будівлю гуртожитку, житловий будинок, заклад освіти та автомобіль",
 "role":"regional",
 "media":null,
 "thumb":null
