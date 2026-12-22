@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T10:35:18Z",
+"updated":"2026-12-22T10:40:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,76 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T10:36:31+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105200",
-"text":"🏍 Полтавщина: реактивні БпЛА курсом на Білики",
-"avn":null
-},
-{
-"t":"2026-12-15T10:37:00+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105201",
-"text":"🏍 Реактивний БпЛА на Кривий Ріг з півдня",
-"avn":null
-},
-{
-"t":"2026-12-15T10:37:52+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105202",
-"text":"🏍 Харківщина: реактивні БпЛА на Коломак, Краснопавлівку",
-"avn":null
-},
-{
-"t":"2026-12-15T10:38:40+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108543",
-"text":"Реактивні БпЛА на Коломак, Краснопавлівку — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T10:39:58+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105203",
-"text":"🏍 Реактивний БпЛА на Миколаїв з південного сходу",
-"avn":null
 },
 {
 "t":"2026-12-15T10:41:55+00:00",
@@ -62637,6 +62567,20 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109057",
 "text":"БпЛА на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-22T10:38:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246543",
+"text":"🏍 БпЛА на Відрадне/Привільне"
 }
 ]
 }
