@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:45:20Z",
+"updated":"2026-12-22T15:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,20 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T15:49:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105292",
-"text":"🏍 Реактивний БпЛА на Запоріжжя зі сходу.",
-"avn":null
 },
 {
 "t":"2026-12-15T15:51:11+00:00",
@@ -62921,6 +62907,34 @@
 ],
 "url":"https://t.me/suspilnepoltava/56922",
 "text":"Реактивний БпЛА між Полтавою та Кременчуком, курс на захід. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-22T15:46:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107032",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-22T15:46:49+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107033",
+"text":"🏍 Реактивний БпЛА в напрямку Білої Церкви з півдня."
 }
 ]
 }
