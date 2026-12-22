@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:40:35Z",
+"updated":"2026-12-22T07:45:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,126 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T07:40:39+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105119",
-"text":"🏍 Миколаївщина: новий реактивний БпЛА на Очаків з акваторії Чорного моря",
-"avn":null
-},
-{
-"t":"2026-12-15T07:42:22+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105120",
-"text":"🏍 Харківщина: реактивний БпЛА на Богодухів з Бєлгородської обл., рф",
-"avn":null
-},
-{
-"t":"2026-12-15T07:42:22+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105120",
-"text":"🏍 Харківщина: реактивний БпЛА на Богодухів з Бєлгородської обл., рф",
-"avn":null
-},
-{
-"t":"2026-12-15T07:43:09+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108532",
-"text":"Реактивний БпЛА на Богодухів з Бєлгородської області РФ — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T07:43:29+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105121",
-"text":"🛵 Ударні БпЛА на Суми з півночі",
-"avn":null
-},
-{
-"t":"2026-12-15T07:43:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204567",
-"text":"1 Реактивний зі сходу курсом до Софіївки \n\n1 Реактивний зі сходу вздовж північного перетину",
-"avn":null
-},
-{
-"t":"2026-12-15T07:44:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105122",
-"text":"🏍 Запорізька область: реактивні БпЛА курсом на Вільнянськ",
-"avn":null
-},
-{
-"t":"2026-12-15T07:45:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204569",
-"text":"1 реактивний до Новоіванківки \n1 реактивний від Софіївки до Новомигородки",
-"avn":null
-},
-{
-"t":"2026-12-15T07:45:26+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75339",
-"text":"Подільський район. Він один реактивний,. Троїцьке. Бокове",
-"avn":null
 },
 {
 "t":"2026-12-15T07:45:36+00:00",
@@ -63383,6 +63263,32 @@
 ],
 "url":"https://t.me/suspilnenews/81399",
 "text":"Окупаційна влада на ТОТ Херсонщини заявила про атаку дронів на міст у Генічеськ на Арабатській стрілці. За словами незаконного \"губернатора\", рух мостом призупи"
+},
+{
+"t":"2026-12-22T07:43:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213885",
+"text":"Реактивний від Сторчове на Солоне."
+},
+{
+"t":"2026-12-22T07:43:46+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163754",
+"text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
