@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T04:35:19Z",
+"updated":"2026-12-22T04:40:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,34 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T04:37:55+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105076",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф, на північ Чернігівщини",
-"avn":null
-},
-{
-"t":"2026-12-15T04:37:55+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105076",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф, на північ Чернігівщини",
-"avn":null
 },
 {
 "t":"2026-12-15T04:46:32+00:00",
@@ -63610,6 +63582,20 @@
 ],
 "url":"https://t.me/gusev_36/8268",
 "text":"Отбой опасности атаки БПЛА в регионе!"
+},
+{
+"t":"2026-12-22T04:39:36+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163743",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Проходи\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
