@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T16:55:31Z",
+"updated":"2026-12-22T17:00:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -95858,7 +95858,7 @@
 {
 "id":"suspilnenews/81432/kyiv",
 "first_t":"2026-12-22T16:18:22+00:00",
-"last_t":"2026-12-22T16:33:38+00:00",
+"last_t":"2026-12-22T16:59:49+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -95901,14 +95901,35 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/kAMJ6BGOficLLXS34kK4kJ_RGdSL1EQqRf7-laGGPV9ccXmJJNBUX9ZzOXkN_MySUtkYiRc4Cq1Vhj_vKWNYyL0bFc7Kp8BQygOoM0T3rZMCfYhFxAOsVJzlQ8g8BRoCimKK2edAJIJLhkVIACm7T9q50RPhhu78ZyIMbBwtdv11O_IXzoos463VdcTdt1lpjMzaZraHB6jlh1QSd_jsc7LKpuQkw_69Kb-3pyUtjU_E2VFMfIIMtqf2D8_2xojOt-_KgL0dj63cWjxPm9T-H3vSAREI-4Eya3o4y9A9s6bJptPQjNnYexEk-VXJok0Hu55WQb2FlM9K4KBLhTXDUQ.jpg"
+},
+{
+"ch":"astrapress",
+"id":134635,
+"t":"2026-12-22T16:59:49+00:00",
+"url":"https://t.me/astrapress/134635",
+"text":"ВС РФ атаковали Днепровский район Киева. Пострадала одна женщина, — мэр\n\nПроизошел пожар и разрушения на верхнем этаже девятиэтажного жилого дома. Предварительно, в квартире на девятом этаже находятся заблокированные люди.\nЭкстренные службы работают на месте, написал Виталий Кличко.",
+"role":"russia",
+"media":null,
+"thumb":null
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8490,
+"t":"2026-12-22T16:57:01+00:00",
+"url":"https://t.me/vitaliy_klitschko/8490",
+"text":"Одна постраждала в столиці внаслідок атаки. Жінку госпіталізували.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
-"VA_Kyiv"
+"VA_Kyiv",
+"vitaliy_klitschko"
 ],
-"sources":3
+"sources":5
 }
 },
 {
