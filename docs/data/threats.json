@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T12:55:18Z",
+"updated":"2026-12-22T13:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,46 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T12:56:00+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75561",
-"text":"Реактивний на косу летить\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T12:57:25+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105252",
-"text":"🏍 Сумщина: реактивний БпЛА курсом на Лебедин",
-"avn":null
-},
-{
-"t":"2026-12-15T13:00:20+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105253",
-"text":"🏍 Реактивний БпЛА над Полтавою. Перебувайте в укриттях!",
-"avn":null
 },
 {
 "t":"2026-12-15T13:01:12+00:00",
@@ -62595,6 +62555,74 @@
 ],
 "url":"https://t.me/kpszsu/106998",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Царичанку у західному напрямку"
+},
+{
+"t":"2026-12-22T12:56:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180047",
+"text":"фпв в центрі - уважно❗️"
+},
+{
+"t":"2026-12-22T12:59:17+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106999",
+"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Кременчук."
+},
+{
+"t":"2026-12-22T13:00:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79475",
+"text":"Петрівка. Ряснопіль. Попередньо сюди реактивний летить\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T12:56:31+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vitaliy_klitschko/8477",
+"text":"У Голосіївському районі, внаслідок падіння уламків БпЛА, загоряння на відкритій території лісо-паркової зони.\nЕкстрені служби прямують на місце."
+},
+{
+"t":"2026-12-22T13:00:19+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56917",
+"text":"Реактивний БпЛА курсом на Кременчук — ПС ЗСУ"
 }
 ]
 }
