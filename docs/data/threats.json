@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T08:05:18Z",
+"updated":"2026-12-22T08:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1046,76 +1046,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42021",
 "text":"Sometime this week, Russia plans to carry out a ballistic missile attack on Ukraine, with the primary target likely being Kyiv. \n\nThis attack will likely begin "
-},
-{
-"t":"2026-12-15T08:05:57+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105140",
-"text":"🏍 Житомирщина: реактивний БпЛА курсом на Чуднів",
-"avn":null
-},
-{
-"t":"2026-12-15T08:06:39+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105141",
-"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Бахмач",
-"avn":null
-},
-{
-"t":"2026-12-15T08:08:56+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105143",
-"text":"🏍 Черкащина: реактивні БпЛА курсом на Шполу",
-"avn":null
-},
-{
-"t":"2026-12-15T08:09:13+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/77833",
-"text":"Реактивні БпЛА курсом на Шполу, повідомили у Повітряних силах.",
-"avn":null
-},
-{
-"t":"2026-12-15T08:10:17+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105144",
-"text":"🏍 Реактивні БпЛА курсом на Дніпро",
-"avn":null
 },
 {
 "t":"2026-12-15T08:11:36+00:00",
@@ -63011,6 +62941,62 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109028",
 "text":"Ударний БпЛА на Шевченкове — Повітряні сили"
+},
+{
+"t":"2026-12-22T08:06:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246464",
+"text":"Піски – уважно по FPV"
+},
+{
+"t":"2026-12-22T08:04:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106942",
+"text":"🛵 Харківщина: ударний БпЛА на Шевченкове"
+},
+{
+"t":"2026-12-22T08:06:10+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106943",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-22T08:06:10+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106943",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
 }
 ]
 }
