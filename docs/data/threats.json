@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T22:50:21Z",
+"updated":"2026-12-22T22:55:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T22:52:04+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105390",
-"text":"🏍 Житомирщина: реактивний БпЛА  курсом на Бердичів",
-"avn":null
-},
-{
-"t":"2026-12-15T22:52:40+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":"Sloviansk",
-"lat":48.852,
-"lon":37.605,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105391",
-"text":"🏍 Донеччина: реактивний БпЛА на Слов'янськ",
-"avn":null
 },
 {
 "t":"2026-12-15T22:57:35+00:00",
@@ -63543,6 +63515,76 @@
 ],
 "url":"https://t.me/kpszsu/107168",
 "text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Перещепине."
+},
+{
+"t":"2026-12-22T22:50:29+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107169",
+"text":"🏍 Група реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки."
+},
+{
+"t":"2026-12-22T22:50:29+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107169",
+"text":"🏍 Група реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки."
+},
+{
+"t":"2026-12-22T22:52:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163837",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T22:52:41+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163838",
+"text":"FPV на Північну Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T22:52:36+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56931",
+"text":"Група реактивних БпЛА курсом на Кобеляки - Повітряні Сили ЗС України"
 }
 ]
 }
