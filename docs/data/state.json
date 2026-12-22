@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213766,
-"operatyvnohlep":246370,
+"eyes_everywhere_ua":213775,
+"operatyvnohlep":246383,
 "info_zp":179971,
 "suspilnezaporizhzhya":66584,
 "yuzhny_front_ZOV":29156,
-"kpszsu":106914,
+"kpszsu":106915,
 "suspilnenews":81392,
 "astrapress":134565,
 "zoda_gov_ua":70244,
@@ -45,13 +45,13 @@
 "kurskadm":114450,
 "ivan_fedorov_zp":49502,
 "prozaporizhzhia":5594,
-"AMK_Mapping":42302,
+"AMK_Mapping":42303,
 "GeneralStaffZSU":43251
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T02:20:09Z",
+"last_t":"2026-12-22T02:53:30Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -103,6 +103,7 @@
 "eyes_everywhere_ua/213736/zaporizhzhia",
 "eyes_everywhere_ua/213741/zaporizhzhia",
 "eyes_everywhere_ua/213746/zaporizhzhia",
+"eyes_everywhere_ua/213774/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -393,7 +394,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T02:50:20Z",
+"last_run":"2026-12-22T02:55:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
