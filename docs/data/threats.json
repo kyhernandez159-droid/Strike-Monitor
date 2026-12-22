@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:55:17Z",
+"updated":"2026-12-22T00:57:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63230,6 +63230,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/246334",
 "text":"«Молнія» рухається в бік Космоса"
+},
+{
+"t":"2026-12-22T00:57:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213731",
+"text":"ФПВ між Балабине та Кушугумом\nКурс Балабине !\n\nЙде по ній робота"
+},
+{
+"t":"2026-12-22T00:56:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246336",
+"text":"Ймовірно «Молнія» над Балабиним"
 }
 ]
 }
