@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:20:20Z",
+"updated":"2026-12-22T00:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,20 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T00:22:33+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105054",
-"text":"🏍 Вінниччина: реактивний БпЛА повз Дашів курсом на північний захід.",
-"avn":null
 },
 {
 "t":"2026-12-15T00:27:24+00:00",
@@ -63270,6 +63256,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/246320",
 "text":"FPV в районі Новотаврійського"
+},
+{
+"t":"2026-12-22T00:24:27+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106906",
+"text":"🛵 БпЛА курсом на Суми з півночі."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:20:20Z",
+"updated":"2026-12-22T00:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -89961,7 +89961,7 @@
 {
 "id":"operatyvnohlep/246317/zaporizhzhia",
 "first_t":"2026-12-22T00:08:13+00:00",
-"last_t":"2026-12-22T00:08:13+00:00",
+"last_t":"2026-12-22T00:20:57+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -89980,10 +89980,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5594,
+"t":"2026-12-22T00:20:57+00:00",
+"url":"https://t.me/ProZaporizhzhia/5594",
+"text":"Двоє чоловіків поранені внаслідок ворожої атаки на Вознесенівський район Запоріжжя\n\nТравмовані чоловіки 42 та 70 років. Їм надають необхідну медичну допомогу.\n\n@prozaporizhzhia",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
-"district":null,
-"confirm":{}
+"district":"Voznesenivskyi",
+"confirm":{
+"sources":2
+}
 }
 ]
 }
