@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:50:32Z",
+"updated":"2026-12-22T11:55:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,34 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T11:51:24+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105220",
-"text":"🏍 Миколаївщина:  реактивний БпЛА на Очаків з акваторії Чорного моря",
-"avn":null
-},
-{
-"t":"2026-12-15T11:51:54+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80969",
-"text":"Реактивний БпЛА на Очаків з акваторії Чорного моря — ПС ЗСУ.",
-"avn":null
 },
 {
 "t":"2026-12-15T11:55:51+00:00",
@@ -62575,6 +62547,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79404",
 "text":"НАГАДУВАННЯ \nРШ, реактивний шах\nОБ, звичайний шах"
+},
+{
+"t":"2026-12-22T11:51:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246586",
+"text":"FPV «КВС» руслом на Лисогірку/Канівське"
+},
+{
+"t":"2026-12-22T11:53:12+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79410",
+"text":"Залишився один реактивний на цю хвилину \nПетрівка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T11:52:15+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":"Belgorod",
+"lat":50.596,
+"lon":36.587,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/belgorod01/106793",
+"text":"Женщина получила травму глаза при ударе БПЛА по парковке коммерческого объекта в Дубовом. \n\nТакже посечён кузов автомобиля.\n\nКроме того, в Белгороде в результат"
 }
 ]
 }
