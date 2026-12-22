@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T13:40:26Z",
+"updated":"2026-12-22T13:45:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1158,34 +1158,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204853",
 "text":"Пуски КАБ курсом на Запоріжжя !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T13:41:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/yuzhny_front_ZOV/29063",
-"text":"‼️Действия наших сил по срыву логистики противника: Объективный контроль состояния эстакады вантового моста в Запорожье после нанесения серии ударов реактивными",
-"avn":null
-},
-{
-"t":"2026-12-15T13:45:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/204865",
-"text":"Частина КАБ падає.",
-"avn":null
 },
 {
 "t":"2026-12-15T13:45:57+00:00",
@@ -62583,6 +62555,46 @@
 ],
 "url":"https://t.me/kharkivlife/163815",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T13:40:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66603",
+"text":"БпЛА в напрямку Запоріжжя з півдня — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-22T13:44:06+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79514",
+"text":"Цей сектор, обережно ,він тут реактивний один"
+},
+{
+"t":"2026-12-22T13:40:52+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81232",
+"text":"Реактивний БпЛА на південь Миколаївщини, курс на північ — Повітряні сили ЗСУ"
 }
 ]
 }
