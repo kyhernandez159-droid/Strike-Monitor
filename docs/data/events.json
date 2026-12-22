@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T09:40:20Z",
+"updated":"2026-12-22T09:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -91901,7 +91901,7 @@
 {
 "id":"eyes_everywhere_ua/213996/zaporizhzhia",
 "first_t":"2026-12-22T09:20:58+00:00",
-"last_t":"2026-12-22T09:34:17+00:00",
+"last_t":"2026-12-22T09:43:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -91910,6 +91910,7 @@
 "lon":35.139,
 "targets":[
 "energy",
+"industry",
 "residential"
 ],
 "weapons":[
@@ -91985,14 +91986,25 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"ivan_fedorov_zp",
+"id":49504,
+"t":"2026-12-22T09:43:23+00:00",
+"url":"https://t.me/ivan_fedorov_zp/49504",
+"text":"Сьогодні, коли Запоріжжя щодня потерпає від ворожих атак, робота наших енергетиків має надзвичайне значення для життєдіяльності всього регіону.\n\nСвітло, тепло, вода, безперебійна робота лікарень, підприємств та соціальних закладів - за всім цим стоїть щоденна праця понад трьох тисяч запорізьких енергетиків.\n\n⚡️ Лише цьогоріч внаслідок російських атак на енергетичну інфраструктуру Запорізька област",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/jQX8-9JlZ53Yy5la-3O-KwhwDbxh4L1vSaagYt17U4CaGXwI56NfLVHNJz_O77iiuT8OQA6sIH0xEqkrKM0fBm1HhGPpBBzi4Kn9xclopFs1UUF2mOAcfr4iL_kl3QJB_9jK5JBL-yJpkphaLbWfcgxuxQ60YMDJv5NUlY_sEusGGqtxTMkfD7ff1-aRj5JL07rs-O2S2AtTkC1bdoZtbLcKHbonGlDcysM-Skz3AzJATlLUBOJn_VdnQgmLdp6ch_Eg9OEvNTzz5i_su4SdWLZbuv_3YQ0ANuIamgd0wJa1Rjp4rFtgThi6_QzTF7n8MWKcLAx-K51L_wxGT91F0Q.jpg"
 }
 ],
 "district":"Voznesenivskyi",
 "confirm":{
 "official":[
+"ivan_fedorov_zp",
 "zoda_gov_ua"
 ],
-"sources":7
+"sources":8
 }
 },
 {
