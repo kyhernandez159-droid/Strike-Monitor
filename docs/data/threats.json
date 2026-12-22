@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:45:23Z",
+"updated":"2026-12-22T21:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:46:26+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108601",
-"text":"БпЛА на Харків з півночі — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T21:49:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105377",
-"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!",
-"avn":null
-},
-{
-"t":"2026-12-15T21:49:35+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105378",
-"text":"🏍 Чернігівщина: реактивний БпЛА на Бахмач",
-"avn":null
 },
 {
 "t":"2026-12-15T21:52:07+00:00",
@@ -63429,6 +63387,48 @@
 ],
 "url":"https://t.me/truexanewsua/150954",
 "text":"💡Екстрені відключення: Київ, а також Броварський і Бориспільський райони, – ДТЕК.\n\nПонад 25 ракет різних типів застосувала русня за вечір по столиці, – монітори"
+},
+{
+"t":"2026-12-22T21:44:53+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107155",
+"text":"🚀Балістичні ракети на півдні Чернігівщини курсом на Київ"
+},
+{
+"t":"2026-12-22T21:44:53+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107155",
+"text":"🚀Балістичні ракети на півдні Чернігівщини курсом на Київ"
+},
+{
+"t":"2026-12-22T21:46:39+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44342",
+"text":"Наближення ракет до Києва."
 }
 ]
 }
