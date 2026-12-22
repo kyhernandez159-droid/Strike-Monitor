@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:45:33Z",
+"updated":"2026-12-22T14:50:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,20 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:47:56+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105279",
-"text":"🏍 Реактивний БпЛА курсом на Кирнасівку/Тульчин з півдня на Вінниччині.",
-"avn":null
 },
 {
 "t":"2026-12-15T14:50:58+00:00",
@@ -62683,6 +62669,46 @@
 ],
 "url":"https://t.me/operatyvnohlep/246759",
 "text":"«Ланцет» 26 квартал"
+},
+{
+"t":"2026-12-22T14:46:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214199",
+"text":"Реактивні:\n1 від міста на Широке\n1 на Гнаровське зі сходу"
+},
+{
+"t":"2026-12-22T14:45:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246764",
+"text":"Акустика FPV Малий"
+},
+{
+"t":"2026-12-22T14:47:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246768",
+"text":"Ще акустика FPV Піски"
 }
 ]
 }
