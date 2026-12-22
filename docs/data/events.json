@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T15:55:19Z",
+"updated":"2026-12-22T16:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -95500,6 +95500,35 @@
 }
 ],
 "district":"Oleksandrivskyi",
+"confirm":{}
+},
+{
+"id":"suspilne_kharkiv/109087/kharkiv",
+"first_t":"2026-12-22T15:57:44+00:00",
+"last_t":"2026-12-22T15:57:44+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilne_kharkiv",
+"id":109087,
+"t":"2026-12-22T15:57:44+00:00",
+"url":"https://t.me/suspilne_kharkiv/109087",
+"text":"В Ізюмі чути вибухи КАБ, повідомили в МВА",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
