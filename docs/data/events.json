@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:35:17Z",
+"updated":"2026-12-22T21:40:35Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -97918,6 +97918,60 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+}
+},
+{
+"id":"suspilnenews/81447/kyiv",
+"first_t":"2026-12-22T21:26:23Z",
+"last_t":"2026-12-22T21:36:44+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81447,
+"t":"2026-12-22T21:34:35+00:00",
+"url":"https://t.me/suspilnenews/81447",
+"text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8502,
+"t":"2026-12-22T21:36:44+00:00",
+"url":"https://t.me/vitaliy_klitschko/8502",
+"text":"В Оболонському районі уламки впали на проїжджу частину дороги. Без пожежі та постраждалих.",
+"role":"official",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1468928,
+"t":"2026-12-22T21:26:23Z",
+"url":"https://suspilne.media/1468928-rosia-atakuvala-kiiv-vdruge-za-den-postrazdav-obekt-infrastrukturi/",
+"text":"Росія атакувала Київ вдруге за день: постраждали об'єкти інфраструктури. РФ вдарила по Києву балістичними ракетами: це вже друга атака за день, постраждали об'єкти інфраструктури, у частині міста зникло світло, тепло та вода",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+],
+"sources":3
 }
 },
 {
