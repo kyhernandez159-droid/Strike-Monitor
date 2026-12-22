@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:00:27Z",
+"updated":"2026-12-22T21:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,74 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:00:34+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/239853",
-"text":"Ще 1 реактивний з Міллєрово курсує до нашої області через Дніпропетровщину",
-"avn":null
-},
-{
-"t":"2026-12-15T21:02:52+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/ihor_terekhov/5196",
-"text":"Ворог вдарив бойовим дроном по Київському району. Наслідки уточнюємо.",
-"avn":null
-},
-{
-"t":"2026-12-15T21:03:04+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163149",
-"text":"Ворог вдарив бойовим дроном по Київському району. Наслідки уточнюємо.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T21:03:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239856",
-"text":"По реактивних БпЛА:\n\n1 на Відрадне \n1 на Солоне зі сходу",
-"avn":null
-},
-{
-"t":"2026-12-15T21:03:41+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108588",
-"text":"Удар дрона зафіксували у Київському районі Харкова, повідомив міський голова Ігор Терехов",
-"avn":null
 },
 {
 "t":"2026-12-15T21:08:30+00:00",
@@ -62853,6 +62785,144 @@
 ],
 "url":"https://t.me/odesa_infoo/79599",
 "text":"2 обычных шахеда в ачм \nХотят на город\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T21:01:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214802",
+"text":"1 КАБ Бабурка \n1 Малий"
+},
+{
+"t":"2026-12-22T21:02:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214804",
+"text":"1 КАБ центр \n1 мостозагін"
+},
+{
+"t":"2026-12-22T21:02:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214805",
+"text":"1 КАБ арковий \n1 центр"
+},
+{
+"t":"2026-12-22T21:02:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214808",
+"text":"Один КАБ фіксуємо ще півколо"
+},
+{
+"t":"2026-12-22T21:03:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214812",
+"text":"Реактивний з півдня на Бабурку"
+},
+{
+"t":"2026-12-22T21:01:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247281",
+"text":"1 каб на Піски!"
+},
+{
+"t":"2026-12-22T21:00:35+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107144",
+"text":"🚀Балістична ракета на Сумщині курсом на Київ"
+},
+{
+"t":"2026-12-22T21:00:35+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107144",
+"text":"🚀Балістична ракета на Сумщині курсом на Київ"
+},
+{
+"t":"2026-12-22T21:01:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150943",
+"text":"Загалом вже 8 ракет на столицю! Дуже гучно!\n\nУсі деталі з Києва: https://t.me/+Sv1FuC5oq9E0YzBi"
+},
+{
+"t":"2026-12-22T21:00:45+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44322",
+"text":"Наближення ракет до столиці."
 }
 ]
 }

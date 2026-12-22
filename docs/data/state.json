@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":214795,
-"operatyvnohlep":247277,
+"eyes_everywhere_ua":214813,
+"operatyvnohlep":247288,
 "info_zp":180132,
 "suspilnezaporizhzhya":66643,
 "yuzhny_front_ZOV":29164,
-"kpszsu":107143,
-"suspilnenews":81442,
+"kpszsu":107145,
+"suspilnenews":81443,
 "astrapress":134653,
 "zoda_gov_ua":70266,
 "synegubov":28883,
@@ -17,8 +17,8 @@
 "khersonskaODA":74051,
 "dsns_telegram":83735,
 "Ukrenergo":5775,
-"truexanewsua":150942,
-"monitorwarr":44321,
+"truexanewsua":150943,
+"monitorwarr":44324,
 "mod_russia":70203,
 "opershtab23":17362,
 "gusev_36":8280,
@@ -32,8 +32,8 @@
 "dnepr_operativ":120358,
 "vilkul":19200,
 "suspilneodesa":84971,
-"odesa_infoo":79604,
-"vitaliy_klitschko":8496,
+"odesa_infoo":79616,
+"vitaliy_klitschko":8497,
 "suspilnesumy":50010,
 "suspilnemykolaiv":81245,
 "suspilnepoltava":56929,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T20:49:30Z",
+"last_t":"2026-12-22T21:03:55Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -135,6 +135,7 @@
 "eyes_everywhere_ua/214764/zaporizhzhia",
 "eyes_everywhere_ua/214769/zaporizhzhia",
 "eyes_everywhere_ua/214784/zaporizhzhia",
+"eyes_everywhere_ua/214811/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -377,7 +378,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-22T16:18:22+00:00",
-"last_t":"2026-12-22T20:45:46Z",
+"last_t":"2026-12-22T21:04:21Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kyiv"
@@ -387,6 +388,7 @@
 "VA_Kyiv/23554/kyiv",
 "suspilnenews/81432/kyiv",
 "suspilnenews/81442/kyiv",
+"suspilnenews/81443/kyiv",
 "vitaliy_klitschko/8491/kyiv"
 ],
 "alerted_at":"2026-12-22T17:10:20Z",
@@ -484,8 +486,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T21:00:27Z",
-"errors":[],
+"last_run":"2026-12-22T21:05:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-22T20:49:20Z",
 "archive_queue":[],
 "archived":{
