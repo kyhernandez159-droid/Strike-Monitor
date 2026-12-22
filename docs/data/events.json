@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T22:00:27Z",
+"updated":"2026-12-22T22:05:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -98138,15 +98138,21 @@
 {
 "id":"suspilnenews/81451/kyiv",
 "first_t":"2026-12-22T21:58:40+00:00",
-"last_t":"2026-12-22T21:58:40+00:00",
+"last_t":"2026-12-22T22:01:01+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
-"weapons":[],
+"targets":[
+"energy",
+"industry",
+"residential"
+],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"suspilnenews",
@@ -98157,10 +98163,22 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134655,
+"t":"2026-12-22T22:01:01+00:00",
+"url":"https://t.me/astrapress/134655",
+"text":"В результате российской атаки на Киев, горят многоквартирные и частные дома, в квартирах заблокированы люди, — мэр\n\nПо словам Виталия Кличко, в Соломенском районе начался пожар в девятиэтажном доме, предварительно, в одной из квартир заблокированы люди; есть разрушения в пятиэтажке. Также начались пожары в частном доме и складском помещении в Дарницком районе. В Оболонском районе обломки ракеты уп",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/eXEfHecCHAjbwhgq2RbVChHWVr34y3MsmiATWULaWfFEt-DjzAn0LurZYz_VXjQMXPyvduqetpdBaOt7O5pgJdSABMB0rvr3JlSiSJwj9xtY_h4oCYqcoI2cZ9fH6xrnXJzQvPopJnTLC06qqg0hKJ8M4qBGBDNcexMAS9tw_btWAeD2gaB8M903F5Ic4U-f7-nEi6V7-eu2nReZl0q1Vfted2saM6oSgcb1dS_AMOFx3O5VcHmfBjQQSEe5fcAMyUFT8ulI3i2N3lBbLZlx7u0UtOX6TP0p0a7DfinsbizRg1y2-NQYM4M-Dh5lM5tfa75oO1qAGxrv1Ms4EDsXJA"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
