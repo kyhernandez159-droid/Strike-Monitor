@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T16:40:21Z",
+"updated":"2026-12-22T16:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T16:42:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/astrapress/133987",
-"text":"Два человека ранены в результате удара БПЛА по маршрутному транспорту в Запорожье, — ОВА\n\n«В Шевченковском районе Запорожья FPV-дрон попал в маршрутный транспор",
-"avn":null
-},
-{
-"t":"2026-12-15T16:44:33+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105302",
-"text":"🛵 БпЛА на Харків з півночі.",
-"avn":null
-},
-{
-"t":"2026-12-15T16:45:10+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108574",
-"text":"БпЛА на Харків з півночі — Повітряні сили",
-"avn":null
 },
 {
 "t":"2026-12-15T16:45:32+00:00",
