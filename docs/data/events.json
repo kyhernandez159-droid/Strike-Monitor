@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:15:22Z",
+"updated":"2026-12-22T07:19:11Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -90841,7 +90841,7 @@
 "text":"#Запоріжжя: внаслідок російських атак упродовж 21 грудня загинула одна людина, ще 36 постраждали, серед них — двоє дітей\n\nВнаслідок ворожих ударів у місті виникло 18 пожеж.\n\nГоріли житловий будинок, фасад п’ятиповерхівки, господарча споруда, дах закладу відпочинку та 13 автомобілів. Пошкоджено гуртожиток, інші будівлі та споруди.\n\nРятувальники ліквідували всі пожежі.\n\nПсихологи ДСНС надали допомог",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/CN1GlkaxI36CoZ-fr6Ko3jOgshneX_yqQObe_mRZrKJ3fiiyGpQtFC43yS3zGLVqhZpv94VSHgT5RW1W_-eN4tx1eJoUehI9dvZegmC4cAiY4ShxNwjQ--tOAnZs3czaB1KhBEs_mpezkfSCShW6A4pAcwTT5poZ9Xon9BZsSMbJllti3vvrEOGF_N7cg-E6xauDxsLjSDedtO8J_LKbPObN4j966mnmGiBlUMSex1YPkF43LPwyzAUjVUZLwzUPodgOuzxOXrSOeYP8mCLOiw-fUT2IRKfCjJBVm7ZRcagzzukFxzrQ6GBp6Om5Feulzifzn5ovyExoJ-J00Eedaw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/BsAWLFf9awE3qtDST1bRQP_Mfrgg2QP6OzWxU_BZVwgOM-jRLZ1NeIPjvci96V6LN7FAXhmCI5PJnG_hsYDD7zw3rAuyuXP9dpCTqZxLrjQDjvwSwf4HRw8iwELAhBaFoJRYJ4q78tybAK0z1i6XClw3-J0rX0AG9QYVcDHkWjEuVTQSvoi3mMlRaN2pNSYJKuRMMlGgJcrU29qdQUFkTYVmOhjvA98bleC9nCvnf2XffMmZV4RQf7WPpaiHb1gzGM1EVVPUuUK0Y9gpmyyVjbxrPhCdqGaBVq4dAlMWKQMbgQnYwEYkMvpiyAcwGbQdEp9Z9mvpjVKfkXjDkjALHg.jpg"
 }
 ],
 "district":null,
@@ -90929,6 +90929,38 @@
 "t":"2026-12-22T06:59:04Z",
 "url":"https://suspilne.media/kropyvnytskiy/1468478-rosijska-armia-atakuvala-transportne-pidpriemstvo-na-kirovogradsini-travmovanih-ta-zagiblih-nemae/",
 "text":"Російська армія атакувала транспортне підприємство на Кіровоградщині: травмованих та загиблих немає. У Новоукраїнському районі Кіровоградської області зранку 22 грудня російська армія атакувала транспортне підприємство. Загиблих і травмованих внаслідок атаки немає",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1468484/kharkiv",
+"first_t":"2026-12-22T07:18:39Z",
+"last_t":"2026-12-22T07:18:39Z",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"energy",
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1468484,
+"t":"2026-12-22T07:18:39Z",
+"url":"https://suspilne.media/kharkiv/1468484-vnoci-rf-atakuvala-izum-sistma-reaktivnimi-dronami-poranenij-ratuvalnik-castina-mista-bez-svitla/",
+"text":"Вночі РФ атакувала Ізюм шістьма реактивними дронами: поранений рятувальник, частина міста без світла. Під час повторного удару РФ по Ізюму шістьма реактивними дронами поранений рятувальник. Пошкоджені будинки, СТО й автомийка, район Піски залишився без світла",
 "role":"web",
 "media":null,
 "thumb":null

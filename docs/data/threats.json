@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:15:22Z",
+"updated":"2026-12-22T07:19:11Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,62 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T07:17:09+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105100",
-"text":"🏍 Вінниччина: реактивні БпЛА курсом на Хмільник, Дашів",
-"avn":null
-},
-{
-"t":"2026-12-15T07:18:09+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105101",
-"text":"🏍 Харківщина: реактивні БпЛА курсом на Краснопавлівку",
-"avn":null
-},
-{
-"t":"2026-12-15T07:18:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108531",
-"text":"Реактивні БпЛА курсом на Краснопавлівку — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T07:19:09+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105102",
-"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Ріпки",
-"avn":null
 },
 {
 "t":"2026-12-15T07:21:24+00:00",
@@ -63675,6 +63619,20 @@
 ],
 "url":"https://t.me/chernigivskaODA/33450",
 "text":"Учора ввечері унаслідок російської дронової атаки в селі Ріпкинської громади пошкоджений житловий будинок і два легковики. Повністю знищений гараж. \n\nБлизько 23"
+},
+{
+"t":"2026-12-22T07:17:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/179996",
+"text":"🤬гучно було, схоже, від фпв"
 }
 ]
 }
