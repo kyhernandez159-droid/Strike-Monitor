@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:05:20Z",
+"updated":"2026-12-22T14:10:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1186,74 +1186,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204870",
 "text":"Пуски КАБ з-під Пришибу !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:05:21+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105270",
-"text":"🏍 Реактивні БпЛА на сході Чернігівщини, курс на н.п. Сосниця та Холми.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:05:23+00:00",
-"region":"Lviv",
-"country":"UA",
-"city":null,
-"lat":49.7,
-"lon":24.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnelviv/30672",
-"text":"Львівщина передає автобуси у прифронтові області України, щоб підтримати транспортне сполучення у громадах, які регулярно зазнають російських атак, повідомили у",
-"avn":null
-},
-{
-"t":"2026-12-15T14:06:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239597",
-"text":"«Молнія» на Канівське",
-"avn":null
-},
-{
-"t":"2026-12-15T14:07:24+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75685",
-"text":"+Новий реактивний Березанка-Березівка\n\n🇺🇦Канал | чат | связь",
-"avn":null
-},
-{
-"t":"2026-12-15T14:07:47+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105271",
-"text":"🏍 Реактивний БпЛА курсом на Крижопіль з півдня на Вінниччині.",
-"avn":null
 },
 {
 "t":"2026-12-15T14:09:40+00:00",
@@ -62519,6 +62451,20 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81233",
 "text":"Реактивний БпЛА на Миколаїв з півдня — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-22T14:09:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214137",
+"text":"Невстановлений БпЛА в районі Степного"
 }
 ]
 }
