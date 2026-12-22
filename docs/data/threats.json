@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T06:05:21Z",
+"updated":"2026-12-22T06:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63626,6 +63626,44 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/213837",
 "text":"Ще три реактивних з Дніпропетровщини \n\n1 реактивний на Берестове\n1 реактивний до Любомирівки \n1 реактивний до Максимівки"
+},
+{
+"t":"2026-12-22T06:06:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213839",
+"text":"1 реактивний на Вільнянськ \n1 до Любимівки \n1 на Берестове"
+},
+{
+"t":"2026-12-22T06:09:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213841",
+"text":"1 реактивний курс Скворцова від Криничне \n1 від Вільнянська до Люцерни"
+},
+{
+"t":"2026-12-22T06:06:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246426",
+"text":"🏍 БпЛА в бік Вільнянська"
 }
 ]
 }
