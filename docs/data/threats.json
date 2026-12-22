@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:05:19Z",
+"updated":"2026-12-22T11:10:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,48 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T11:06:52+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105210",
-"text":"🏍 Реактивний БпЛА на Миколаїв з півночі.",
-"avn":null
-},
-{
-"t":"2026-12-15T11:08:15+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80962",
-"text":"Реактивний БпЛА на Миколаїв з півночі — ПС ЗСУ.",
-"avn":null
-},
-{
-"t":"2026-12-15T11:09:03+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105211",
-"text":"🛵 БпЛА на Суми з півночі.",
-"avn":null
 },
 {
 "t":"2026-12-15T11:13:06+00:00",
@@ -62509,6 +62467,34 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81223",
 "text":"Реактивні БпЛА на межі Одеської та Миколаївської областей, курс північно-західний — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-22T11:05:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66598",
+"text":"Запоріжжя: реактивний БпЛА в напрямку міста — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-22T11:05:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106975",
+"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
 }
 ]
 }
