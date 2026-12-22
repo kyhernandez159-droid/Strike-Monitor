@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:10:21Z",
+"updated":"2026-12-22T19:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,20 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T19:10:33+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163127",
-"text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-15T19:15:42+00:00",
@@ -63073,6 +63059,48 @@
 ],
 "url":"https://t.me/monitorwarr/44302",
 "text":"Загроза балістики з Брянської області."
+},
+{
+"t":"2026-12-22T19:10:39+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247156",
+"text":"Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-22T19:12:14+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107116",
+"text":"🏍 Київщина: реактивний БпЛА повз Ставище, курс Вінниччина"
+},
+{
+"t":"2026-12-22T19:12:14+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107116",
+"text":"🏍 Київщина: реактивний БпЛА повз Ставище, курс Вінниччина"
 }
 ]
 }
