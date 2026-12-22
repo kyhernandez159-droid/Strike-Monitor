@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:00:32Z",
+"updated":"2026-12-22T07:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,34 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T07:03:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/239305",
-"text":"Загроза КАБ",
-"avn":null
-},
-{
-"t":"2026-12-15T07:03:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178751",
-"text":"❗ Загроза КАБ",
-"avn":null
 },
 {
 "t":"2026-12-15T07:07:15+00:00",
@@ -63699,6 +63671,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/246443",
 "text":"🏍 БпЛА летить на Грушівку"
+},
+{
+"t":"2026-12-22T07:02:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213878",
+"text":"Оченята, у нашого друга та побратима, якого ви всі добре знаєте, триває збір на автомобільні РЕБи для захисту пікапів від ворожих FPV-дронів.\n\nЗначну частину ко"
 }
 ]
 }
