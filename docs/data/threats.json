@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T02:40:38Z",
+"updated":"2026-12-22T02:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -994,34 +994,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204370",
 "text":"Пуски КАБ курсом на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T02:44:57+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105072",
-"text":"🏍 Рівненщина: ще один реактивний БпЛА повз Дубровицю курсом на Волинь",
-"avn":null
-},
-{
-"t":"2026-12-15T02:44:57+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105072",
-"text":"🏍 Рівненщина: ще один реактивний БпЛА повз Дубровицю курсом на Волинь",
-"avn":null
 },
 {
 "t":"2026-12-15T02:57:55+00:00",
@@ -63230,6 +63202,60 @@
 ],
 "url":"https://t.me/kpszsu/106913",
 "text":"🏍 Дніпро: Реактивний БпЛА з півночі"
+},
+{
+"t":"2026-12-22T02:42:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/213756",
+"text":"Ще один реактивний з Донецька курсом на Оріхів"
+},
+{
+"t":"2026-12-22T02:40:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246360",
+"text":"Пуск КАБ вектором на Таврійське/сусідів"
+},
+{
+"t":"2026-12-22T02:42:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246363",
+"text":"Райське/сусіди – уважно по КАБ"
+},
+{
+"t":"2026-12-22T02:41:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163742",
+"text":"БПЛа на Балаклія/Донець;\nБПЛа на Борова/Ізюм.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
