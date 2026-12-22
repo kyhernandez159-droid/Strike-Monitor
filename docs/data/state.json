@@ -1,32 +1,32 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":213973,
-"operatyvnohlep":246509,
+"eyes_everywhere_ua":213982,
+"operatyvnohlep":246512,
 "info_zp":180007,
 "suspilnezaporizhzhya":66595,
 "yuzhny_front_ZOV":29157,
 "kpszsu":106955,
 "suspilnenews":81402,
-"astrapress":134589,
+"astrapress":134590,
 "zoda_gov_ua":70246,
 "synegubov":28853,
 "dnipropetrovskaODA":34193,
 "odeskaODA":23308,
-"VA_Kyiv":23536,
+"VA_Kyiv":23537,
 "chernigivskaODA":33452,
 "khersonskaODA":74012,
-"dsns_telegram":83656,
+"dsns_telegram":83657,
 "Ukrenergo":5760,
 "truexanewsua":150907,
 "monitorwarr":44291,
 "mod_russia":70184,
 "opershtab23":17360,
 "gusev_36":8269,
-"exilenova_plus":36246,
+"exilenova_plus":36247,
 "bazabazon":51896,
 "shot_shot":103441,
-"suspilne_kharkiv":109034,
-"kharkivlife":163765,
+"suspilne_kharkiv":109038,
+"kharkivlife":163766,
 "ihor_terekhov":5241,
 "suspilnednipro":75907,
 "dnepr_operativ":120302,
@@ -37,7 +37,7 @@
 "suspilnesumy":49993,
 "suspilnemykolaiv":81221,
 "suspilnepoltava":56906,
-"poltavskaODA":79535,
+"poltavskaODA":79536,
 "suspilnecherkasy":78179,
 "suspilnekherson":85846,
 "suspilnelviv":30873,
@@ -46,7 +46,7 @@
 "ivan_fedorov_zp":49503,
 "prozaporizhzhia":5598,
 "AMK_Mapping":42326,
-"GeneralStaffZSU":43254
+"GeneralStaffZSU":43255
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -199,7 +199,7 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-22T08:13:20+00:00",
-"last_t":"2026-12-22T08:43:30Z",
+"last_t":"2026-12-22T09:00:40Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kharkiv"
@@ -208,7 +208,8 @@
 "kharkivlife/163760/kharkiv",
 "kharkivlife/163761/kharkiv",
 "kharkivlife/163764/kharkiv",
-"suspilne_kharkiv/109029/kharkiv"
+"suspilne_kharkiv/109029/kharkiv",
+"suspilne_kharkiv/109038/kharkiv"
 ],
 "alerted_at":"2026-12-22T08:25:17Z",
 "updates_sent":[
@@ -268,16 +269,17 @@
 "updates_sent":[]
 },
 "UA|Poltava":{
-"first_t":"2026-12-16T18:51:34+00:00",
-"last_t":"2026-12-16T18:51:34Z",
+"first_t":"2026-12-22T08:42:30+00:00",
+"last_t":"2026-12-22T09:00:49Z",
 "major":true,
 "why":[
-"deaths reported"
+"missile / ballistic strike on Poltava"
 ],
 "event_ids":[
-"poltavskaoda/79175/poltava"
+"poltavskaoda/79533/poltava",
+"poltavskaoda/79536/poltava"
 ],
-"alerted_at":"2026-12-16T18:55:21Z",
+"alerted_at":"2026-12-22T09:05:19Z",
 "updates_sent":[]
 },
 "RU|Rostov":{
@@ -303,16 +305,16 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-16T04:12:07+00:00",
-"last_t":"2026-12-16T04:12:07Z",
+"first_t":"2026-12-22T08:17:29+00:00",
+"last_t":"2026-12-22T08:17:29Z",
 "major":true,
 "why":[
-"deaths reported"
+"missile / ballistic strike on Kyiv"
 ],
 "event_ids":[
-"VA_Kyiv/23447/kyiv"
+"truexanewsua/150905/kyiv"
 ],
-"alerted_at":"2026-12-16T04:15:17Z",
+"alerted_at":"2026-12-22T09:05:19Z",
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
@@ -405,8 +407,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T09:00:27Z",
-"errors":[],
+"last_run":"2026-12-22T09:05:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-22T08:20:20Z",
 "archive_queue":[],
 "archived":{
@@ -852,7 +856,11 @@
 "https://t.me/suspilne_kharkiv/109033":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/109033",
 "https://t.me/kharkivlife/163764":"https://web.archive.org/web/2/https://t.me/kharkivlife/163764",
 "https://t.me/suspilne_kharkiv/109034":"https://web.archive.org/web/2/https://t.me/suspilne_kharkiv/109034",
-"https://t.me/synegubov/28853":"https://web.archive.org/web/2/https://t.me/synegubov/28853"
+"https://t.me/synegubov/28853":"https://web.archive.org/web/2/https://t.me/synegubov/28853",
+"https://t.me/truexanewsua/150905":"https://web.archive.org/web/2/https://t.me/truexanewsua/150905",
+"https://t.me/VA_Kyiv/23537":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23537",
+"https://t.me/poltavskaoda/79533":"https://web.archive.org/web/2/https://t.me/poltavskaoda/79533",
+"https://t.me/poltavskaoda/79536":"https://web.archive.org/web/2/https://t.me/poltavskaoda/79536"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
