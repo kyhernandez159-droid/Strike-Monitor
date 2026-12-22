@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:10:21Z",
+"updated":"2026-12-22T21:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62959,6 +62959,146 @@
 ],
 "url":"https://t.me/kpszsu/107146",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Куликівку/Чернігів"
+},
+{
+"t":"2026-12-22T21:10:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214833",
+"text":"1 КАБ піски"
+},
+{
+"t":"2026-12-22T21:10:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214834",
+"text":"1 КАБ на мрстозагін \n1 КАБ повз Піски на малий"
+},
+{
+"t":"2026-12-22T21:10:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214835",
+"text":"1 КАБ малий \n1 КАБ Бабурка село"
+},
+{
+"t":"2026-12-22T21:11:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214836",
+"text":"1 КАБ на Острів \n1 КАБ Лахті"
+},
+{
+"t":"2026-12-22T21:11:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214837",
+"text":"1 КАБ мостозагін \n1 Тельмана"
+},
+{
+"t":"2026-12-22T21:11:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214838",
+"text":"1 КАБ на мости вантові \n 1 КАБ центр"
+},
+{
+"t":"2026-12-22T21:13:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247302",
+"text":"Пуск КАБ на Запоріжжя"
+},
+{
+"t":"2026-12-22T21:13:23+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107147",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-22T21:13:23+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107147",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-22T21:13:24+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vitaliy_klitschko/8498",
+"text":"У Святошинському районі уламки ракети впали на територію середньої школи. Є загоряння.\n\nУ Дніпровському районі загоряння будівлі СТО."
 }
 ]
 }
