@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T12:40:19Z",
+"updated":"2026-12-22T12:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,62 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T12:42:41+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105242",
-"text":"🏍 Чернігівщина: реактивні БпЛА повз Седнів курсом на Чернігів, курсом на Ніжин, Куликівку",
-"avn":null
-},
-{
-"t":"2026-12-15T12:42:41+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105242",
-"text":"🏍 Чернігівщина: реактивні БпЛА повз Седнів курсом на Чернігів, курсом на Ніжин, Куликівку",
-"avn":null
-},
-{
-"t":"2026-12-15T12:43:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105243",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня, сходу",
-"avn":null
-},
-{
-"t":"2026-12-15T12:44:50+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105244",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Покров у західному напрямку",
-"avn":null
 },
 {
 "t":"2026-12-15T12:45:29+00:00",
@@ -62633,6 +62577,76 @@
 ],
 "url":"https://t.me/kpszsu/106993",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Перещепине курсом на Полтавщину"
+},
+{
+"t":"2026-12-22T12:43:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214088",
+"text":"Фпв на полуторку"
+},
+{
+"t":"2026-12-22T12:40:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246640",
+"text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-22T12:42:30+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106994",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
+},
+{
+"t":"2026-12-22T12:42:30+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106994",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
+},
+{
+"t":"2026-12-22T12:43:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106995",
+"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
 }
 ]
 }
