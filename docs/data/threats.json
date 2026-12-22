@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:25:18Z",
+"updated":"2026-12-22T19:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T19:26:30+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163139",
-"text":"Ще один БПЛА через Циркуни на місто\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T19:30:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105340",
-"text":"🏍 Запорізька область: реактивні БпЛА на Запоріжжя, Комишуваху, Оріхів",
-"avn":null
-},
-{
-"t":"2026-12-15T19:30:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105340",
-"text":"🏍 Запорізька область: реактивні БпЛА на Запоріжжя, Комишуваху, Оріхів",
-"avn":null
 },
 {
 "t":"2026-12-15T19:30:59+00:00",
@@ -62869,6 +62827,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/247172",
 "text":"БпЛА на Хортицький з півдня \n\nЙмовірно «Молнія»"
+},
+{
+"t":"2026-12-22T19:29:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247182",
+"text":"В повітрі перебуває ~5 бортів Ту-22М3\n\nВ зону пуску крилатих ракет Х-22/32 прибудуть після 22:50\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-22T19:28:20+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107120",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
+},
+{
+"t":"2026-12-22T19:28:20+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107120",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
 }
 ]
 }
