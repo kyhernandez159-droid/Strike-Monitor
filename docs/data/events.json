@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:20:22Z",
+"updated":"2026-12-22T07:25:34Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -90809,7 +90809,7 @@
 {
 "id":"eyes_everywhere_ua/213869/zaporizhzhia",
 "first_t":"2026-12-22T06:30:40+00:00",
-"last_t":"2026-12-22T06:57:07+00:00",
+"last_t":"2026-12-22T07:21:26+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -90842,6 +90842,16 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/BsAWLFf9awE3qtDST1bRQP_Mfrgg2QP6OzWxU_BZVwgOM-jRLZ1NeIPjvci96V6LN7FAXhmCI5PJnG_hsYDD7zw3rAuyuXP9dpCTqZxLrjQDjvwSwf4HRw8iwELAhBaFoJRYJ4q78tybAK0z1i6XClw3-J0rX0AG9QYVcDHkWjEuVTQSvoi3mMlRaN2pNSYJKuRMMlGgJcrU29qdQUFkTYVmOhjvA98bleC9nCvnf2XffMmZV4RQf7WPpaiHb1gzGM1EVVPUuUK0Y9gpmyyVjbxrPhCdqGaBVq4dAlMWKQMbgQnYwEYkMvpiyAcwGbQdEp9Z9mvpjVKfkXjDkjALHg.jpg"
+},
+{
+"ch":"info_zp",
+"id":179997,
+"t":"2026-12-22T07:21:26+00:00",
+"url":"https://t.me/info_zp/179997",
+"text":"ВИБУХ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -90849,7 +90859,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 }
 },
 {
