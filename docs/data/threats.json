@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T16:15:22Z",
+"updated":"2026-12-22T16:20:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62949,6 +62949,32 @@
 ],
 "url":"https://t.me/kpszsu/107047",
 "text":"🏍 Реактивний БпЛА на Боярку/Київ."
+},
+{
+"t":"2026-12-22T16:16:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214339",
+"text":"Реактивні:\n1 зник\n1 на мости"
+},
+{
+"t":"2026-12-22T16:16:16+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107048",
+"text":"🏍 Реактивний БпЛА курсом на Київ зі сходу."
 }
 ]
 }
