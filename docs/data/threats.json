@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:50:37Z",
+"updated":"2026-12-22T14:55:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:50:58+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnemykolaiv/80973",
-"text":"Залишки ракети Х-101 вилучили піротехніки ДСНС в одній з громад Миколаївщини.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:51:20+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105280",
-"text":"🏍 Реактивний БпЛА курсом на Путивль із заходу на Сумщині.",
-"avn":null
-},
-{
-"t":"2026-12-15T14:51:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105281",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу.",
-"avn":null
 },
 {
 "t":"2026-12-15T14:56:47+00:00",
@@ -62709,6 +62667,46 @@
 ],
 "url":"https://t.me/operatyvnohlep/246768",
 "text":"Ще акустика FPV Піски"
+},
+{
+"t":"2026-12-22T14:50:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214205",
+"text":"Ланцет без подальшої фіксації."
+},
+{
+"t":"2026-12-22T14:53:46+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214212",
+"text":"Реактивний повз Дніпрорудне в напрямку Херсонщини"
+},
+{
+"t":"2026-12-22T14:50:30+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107022",
+"text":"🏍 🛵 БпЛА на Суми з півночі та півдня."
 }
 ]
 }
