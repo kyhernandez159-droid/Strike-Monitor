@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:45:22Z",
+"updated":"2026-12-22T11:50:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -93294,6 +93294,35 @@
 "dsns_telegram"
 ]
 }
+},
+{
+"id":"shot_shot/103446/st_petersburg",
+"first_t":"2026-12-22T11:47:37+00:00",
+"last_t":"2026-12-22T11:47:37+00:00",
+"place_key":"st_petersburg",
+"city":"St Petersburg",
+"region":"Leningrad",
+"country":"RU",
+"lat":59.939,
+"lon":30.316,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"shot_shot",
+"id":103446,
+"t":"2026-12-22T11:47:37+00:00",
+"url":"https://t.me/shot_shot/103446",
+"text":"Герой мема «Заминированный тапок» Димон закодировался и пообещал навсегда отказаться от алкоголя\n\nПо информации SHOT, в 2025-м Кузьмин пытался бросить пить, но через несколько месяцев сорвался. Почти весь 2026-й проходил по одному расписанию: два дня выпивал, на третий — приходил в себя. После очередной встречи автор ролика решил помочь старому знакомому и вызвал врача. Димон прошёл кодирование и ",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Onb5QuibvKbbE3rCCRsfwwInOxq5PEQsJ7Ci5-vM3qx81tm3v_UIiqZJ2Ou9-59epmTze71czLBm3C6-DTfzB1cYsm9DaRBPM6nd6J_fdDMFqFoP0WyiktwCH5DcTsKUNcFWbX7pCyUkS_jnQ0Ec6y9pG-olA8yud46LHqSxHGMyXlYWoFfgcLm_rFq_oeyqHhqq-6JndOemQ5YEfrTVUjjf5_Oc0DMJZCJ5i3HAmwKwL9zYpTgt0RacHePOZ9x8-UaccAPTNal_hnvCFmuMBavaA8PZlgftIYVosraLGgcLuVu2kaksuty8m4m9rbGzN4NRW4sbpVCfycD0V0jbiQ"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }

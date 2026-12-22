@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:45:22Z",
+"updated":"2026-12-22T11:50:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,34 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T11:50:03+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105219",
-"text":"🏍 Реактивний БпЛА над Миколаєвом. Перебувайте в укриттях!",
-"avn":null
-},
-{
-"t":"2026-12-15T11:50:25+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80968",
-"text":"Реактивний БпЛА над Миколаєвом — ПС ЗСУ.",
-"avn":null
 },
 {
 "t":"2026-12-15T11:51:24+00:00",
@@ -62565,6 +62537,44 @@
 ],
 "url":"https://t.me/suspilnepoltava/56914",
 "text":"ГУР ідентифікувало російського офіцера, причетного до підготовки ракетного удару по інституту зв'язку у Полтаві\n\nЗа даними розвідки, йдеться про підполковника О"
+},
+{
+"t":"2026-12-22T11:47:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214050",
+"text":"Канівське фпв. Високо."
+},
+{
+"t":"2026-12-22T11:46:39+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79386",
+"text":"Ситуація така\nОдин реактивний \nОдин звичайний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T11:50:35+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79404",
+"text":"НАГАДУВАННЯ \nРШ, реактивний шах\nОБ, звичайний шах"
 }
 ]
 }
