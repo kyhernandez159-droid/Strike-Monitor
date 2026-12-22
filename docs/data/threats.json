@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T13:00:32Z",
+"updated":"2026-12-22T13:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,62 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T13:01:12+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Konotop",
-"lat":51.24,
-"lon":33.202,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105254",
-"text":"🏍 Сумщина: реактивні БпЛА на Конотоп, Тростянець",
-"avn":null
-},
-{
-"t":"2026-12-15T13:02:05+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105255",
-"text":"🏍 Миколаївщина:  ще  реактивні БпЛА на південь області з акваторії Чорного моря",
-"avn":null
-},
-{
-"t":"2026-12-15T13:02:53+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80971",
-"text":"Ще реактивні БпЛА на південь області з акваторії Чорного моря — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T13:03:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105256",
-"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!",
-"avn":null
 },
 {
 "t":"2026-12-15T13:05:39+00:00",
@@ -62623,6 +62567,34 @@
 ],
 "url":"https://t.me/suspilnepoltava/56917",
 "text":"Реактивний БпЛА курсом на Кременчук — ПС ЗСУ"
+},
+{
+"t":"2026-12-22T13:02:45+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70191",
+"text":"🔞 Хуже чем звери: военнослужащий ВСУ пытался сдаться в плен, но был убит украинским беспилотником\n\n📍 Краматорское направление\n\nВоеннослужащий 93-й отдельной мех"
+},
+{
+"t":"2026-12-22T13:01:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163801",
+"text":"БПЛА невизначеного типу на Льва Ландау‼️\n\n➡️ПОДПИСАТЬСЯ"
 }
 ]
 }
