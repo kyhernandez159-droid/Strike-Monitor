@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T13:55:19Z",
+"updated":"2026-12-22T14:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1186,46 +1186,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204870",
 "text":"Пуски КАБ з-під Пришибу !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T13:55:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/odesa_infoo/75671",
-"text":"Подільський район прошу вибачення у вас звичайний шахед не реактивний❗️",
-"avn":null
-},
-{
-"t":"2026-12-15T13:57:51+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108550",
-"text":"БпЛА на Харків з півночі — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T13:58:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75678",
-"text":"Новий реактивний курс попередній через Березанку Березівка\n\n🇺🇦Канал | чат | связь",
-"avn":null
 },
 {
 "t":"2026-12-15T14:02:56+00:00",
@@ -62559,6 +62519,20 @@
 ],
 "url":"https://t.me/kpszsu/107012",
 "text":"🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-22T13:54:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246689",
+"text":"«Молнія» на Степне, «Молнія» на Кушугум"
 }
 ]
 }

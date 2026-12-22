@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T13:55:19Z",
+"updated":"2026-12-22T14:00:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -94159,7 +94159,7 @@
 {
 "id":"eyes_everywhere_ua/214118/zaporizhzhia",
 "first_t":"2026-12-22T13:32:41+00:00",
-"last_t":"2026-12-22T13:33:56+00:00",
+"last_t":"2026-12-22T13:57:58+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -94167,7 +94167,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -94208,6 +94210,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":246691,
+"t":"2026-12-22T13:57:58+00:00",
+"url":"https://t.me/operatyvnohlep/246691",
+"text":"Вибух на Пісках/Космосі від FPV",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Shevchenkivskyi",
@@ -94215,7 +94227,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 },
 {
@@ -94369,6 +94381,33 @@
 "url":"https://t.me/suspilne_kharkiv/109081",
 "text":"11 людей звернулися до медиків через удари РФ по Чугуєву, повідомили у поліції Харківщини. За її даними, п'ятеро людей мали поранення, шестеро — гостру реакцію на стрес. Внаслідок обстрілів пошкоджено будівлю гуртожитку, житловий будинок, заклад освіти та автомобіль",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66605/zaporizhzhia",
+"first_t":"2026-12-22T14:00:00+00:00",
+"last_t":"2026-12-22T14:00:00+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66605,
+"t":"2026-12-22T14:00:00+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66605",
+"text":"У Запоріжжі пролунали вибухи, повідомляють наші кореспонденти.",
+"role":"local",
 "media":null,
 "thumb":null
 }
