@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:10:21Z",
+"updated":"2026-12-22T00:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63256,6 +63256,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/246319",
 "text":"«Молнія» з півдня на Біленьке"
+},
+{
+"t":"2026-12-22T00:11:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246320",
+"text":"FPV в районі Новотаврійського"
 }
 ]
 }
