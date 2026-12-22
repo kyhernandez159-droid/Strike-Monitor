@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T22:40:20Z",
+"updated":"2026-12-22T22:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T22:44:19+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105389",
-"text":"🏍 Житомирщина: реактивний БпЛА курсом на Радомишль",
-"avn":null
 },
 {
 "t":"2026-12-15T22:52:04+00:00",
@@ -63529,6 +63515,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/214917",
 "text":"Пуск КАБ західніше Полог на Різдвянку"
+},
+{
+"t":"2026-12-22T22:42:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247360",
+"text":"Веселий Гай/Геленджик уважно по КАБ"
+},
+{
+"t":"2026-12-22T22:41:10+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107168",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Перещепине."
 }
 ]
 }
