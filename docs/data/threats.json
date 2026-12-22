@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T06:25:18Z",
+"updated":"2026-12-22T06:30:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63672,6 +63672,62 @@
 ],
 "url":"https://t.me/kpszsu/106932",
 "text":"🏍 Запоріжжя: реактивні БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-22T06:25:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106934",
+"text":"🏍 Харків: реактивний БпЛА в напрямку міста з півдня"
+},
+{
+"t":"2026-12-22T06:27:50+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106935",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-22T06:27:50+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106935",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-22T06:28:41+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109020",
+"text":"Реактивний БпЛА у напрямку Харкова — Повітряні сили"
 }
 ]
 }
