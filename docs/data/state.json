@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":214395,
-"operatyvnohlep":246950,
+"eyes_everywhere_ua":214404,
+"operatyvnohlep":246958,
 "info_zp":180102,
 "suspilnezaporizhzhya":66631,
 "yuzhny_front_ZOV":29163,
@@ -11,12 +11,12 @@
 "zoda_gov_ua":70260,
 "synegubov":28883,
 "dnipropetrovskaODA":34223,
-"odeskaODA":23318,
+"odeskaODA":23319,
 "VA_Kyiv":23547,
 "chernigivskaODA":33465,
 "khersonskaODA":74049,
 "dsns_telegram":83703,
-"Ukrenergo":5763,
+"Ukrenergo":5773,
 "truexanewsua":150926,
 "monitorwarr":44298,
 "mod_russia":70196,
@@ -29,7 +29,7 @@
 "kharkivlife":163825,
 "ihor_terekhov":5246,
 "suspilnednipro":75917,
-"dnepr_operativ":120342,
+"dnepr_operativ":120343,
 "vilkul":19199,
 "suspilneodesa":84965,
 "odesa_infoo":79592,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-22T16:45:15Z",
+"last_t":"2026-12-22T17:01:13Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -123,6 +123,7 @@
 "eyes_everywhere_ua/214118/zaporizhzhia",
 "eyes_everywhere_ua/214270/zaporizhzhia",
 "eyes_everywhere_ua/214340/zaporizhzhia",
+"eyes_everywhere_ua/214397/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -221,14 +222,15 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-22T14:16:42+00:00",
-"last_t":"2026-12-22T16:30:38Z",
+"last_t":"2026-12-22T16:54:23Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
 "dnepr_operativ/120331/dnipro",
-"dnipropetrovskaODA/34223/nikopol"
+"dnipropetrovskaODA/34223/nikopol",
+"suspilne.media/1468869/region:Dnipropetrovsk"
 ],
 "alerted_at":"2026-12-22T16:35:19Z",
 "updates_sent":[]
@@ -472,7 +474,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-22T17:00:32Z",
+"last_run":"2026-12-22T17:05:18Z",
 "errors":[],
 "firms_last":"2026-12-22T16:35:19Z",
 "archive_queue":[],
