@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T00:00:31Z",
+"updated":"2026-12-22T00:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -896,18 +896,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204078",
 "text":"1 КАБ на Автовокзал !",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T00:02:06+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/204187",
-"text":"Реактивний з Дніпропетровщини на Софіївку/Новомиколаївку",
-"avn":null
 },
 {
 "t":"2026-12-15T00:05:40+00:00",
@@ -63282,6 +63270,20 @@
 ],
 "url":"https://t.me/kpszsu/106905",
 "text":"🛵 БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-22T00:02:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213681",
+"text":"По невстановленому БпЛА над Кушугумом мінусяра🫡"
 }
 ]
 }
