@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T09:15:25Z",
+"updated":"2026-12-22T09:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,62 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T09:16:33+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239338",
-"text":"🏍 БпЛА з Дніпропетровщини на Любимівку",
-"avn":null
-},
-{
-"t":"2026-12-15T09:18:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/204611",
-"text":"Невстановлений БпЛА Кушугум",
-"avn":null
-},
-{
-"t":"2026-12-15T09:18:45+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105171",
-"text":"🛵 Сумщина: ударний БпЛА курсом на Путивль",
-"avn":null
-},
-{
-"t":"2026-12-15T09:19:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239341",
-"text":"Невстановлений БпЛА над Кушугумом кружляє",
-"avn":null
 },
 {
 "t":"2026-12-15T09:21:24+00:00",
@@ -63017,6 +62961,114 @@
 ],
 "url":"https://t.me/operatyvnohlep/246520",
 "text":"Удар балістичної ракети FP-7 прийшовся по розташування окупаційних військ на території бази відпочинку «Посейдон» та «Таврія» між селами Лазурне та Приморське н"
+},
+{
+"t":"2026-12-22T09:15:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/246522",
+"text":"Момент пуску КАБ з літака Су-34 \n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-22T09:17:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246524",
+"text":"Нагадуємо вам за збір для хлопців! Ми, насправді, можемо швидко його закрити, якщо не будете ігнорувати\n\n\nПрохають допомогти з зарядними станціями, генератором,"
+},
+{
+"t":"2026-12-22T09:18:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246525",
+"text":"Новий 🏍 БпЛА на Лисогірку"
+},
+{
+"t":"2026-12-22T09:16:01+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106958",
+"text":"🏍 Реактивні  БпЛА з акваторії Чорного моря, курсом на південь Одещини (Татарбунари)"
+},
+{
+"t":"2026-12-22T09:18:36+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70186",
+"text":"💥 Дрон-биатлон от наших асов\n\nРасчёты противодействия БПЛА группировки «Север» сбили несколько разведывательных дронов ВСУ в Харьковской области.\n\n#ВойскаБПС\n🔹 "
+},
+{
+"t":"2026-12-22T09:16:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/79316",
+"text":"На Вілкове три шахеды\n2 звич,і 1 рш"
+},
+{
+"t":"2026-12-22T09:18:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79318",
+"text":"Реактивний на Курортне\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T09:19:53+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79320",
+"text":"Кочкувате обережно по реактивному, він один\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
