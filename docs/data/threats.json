@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T20:00:31Z",
+"updated":"2026-12-22T20:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,20 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T20:02:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105349",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півдня",
-"avn":null
 },
 {
 "t":"2026-12-15T20:13:40+00:00",
@@ -62707,6 +62693,34 @@
 ],
 "url":"https://t.me/kharkivlife/163831",
 "text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T20:01:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247229",
+"text":"«Молнія» над Степним"
+},
+{
+"t":"2026-12-22T20:04:11+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107126",
+"text":"🏍 Реактивні БпЛА на Чернігівщині в р-ні. Добрянки курс південно-західний."
 }
 ]
 }
