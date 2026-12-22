@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T06:45:33Z",
+"updated":"2026-12-22T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1022,20 +1022,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204403",
 "text":"Ще пуск КАБ з під Вербового на Оріхів",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T06:48:52+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105091",
-"text":"🏍 Вінниччина: реактивний БпЛА курсом на Ладижин/Гайсин з півдня.",
-"avn":null
 },
 {
 "t":"2026-12-15T06:55:08+00:00",
@@ -63714,6 +63700,20 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/213870",
 "text":"Реактивний з півночі на Петро-Свистунове."
+},
+{
+"t":"2026-12-22T06:45:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246443",
+"text":"🏍 БпЛА летить на Грушівку"
 }
 ]
 }
