@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T08:35:17Z",
+"updated":"2026-12-22T08:40:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1046,74 +1046,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42021",
 "text":"Sometime this week, Russia plans to carry out a ballistic missile attack on Ukraine, with the primary target likely being Kyiv. \n\nThis attack will likely begin "
-},
-{
-"t":"2026-12-15T08:35:25+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnesumy/49869",
-"text":"Трьох російських генералів і трьох полковників підозрюють в організації ракетного удару по житловому району Сум 17 листопада 2024 року. \n\nТоді, за даними правоо",
-"avn":null
-},
-{
-"t":"2026-12-15T08:36:29+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105161",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Ржищів\n🏍 Черкащина: реактивний БпЛА курсом на Шполу  \n🏍 Вінниччина: реактивний БпЛА курсом на Козятин",
-"avn":null
-},
-{
-"t":"2026-12-15T08:36:29+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105161",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Ржищів\n🏍 Черкащина: реактивний БпЛА курсом на Шполу  \n🏍 Вінниччина: реактивний БпЛА курсом на Козятин",
-"avn":null
-},
-{
-"t":"2026-12-15T08:37:01+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/77834",
-"text":"Реактивний БпЛА курсом на Шполу, повідомили у Повітряних силах.",
-"avn":null
-},
-{
-"t":"2026-12-15T08:40:09+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/75379",
-"text":"⚠️Гвардейск ⚠️\n11:20 если к нам \nРеактивные 8\n\n🇺🇦Канал | чат | связь",
-"avn":null
 },
 {
 "t":"2026-12-15T08:42:17+00:00",
@@ -62905,6 +62837,34 @@
 ],
 "url":"https://t.me/dnepr_operativ/120299",
 "text":"⚠️ Запоріжжя готують до роботи у режимі двох окремих міст — лівого та правого берегів.\n\nЗа останній тиждень росіяни завдали по місту 5243 удари. Атаки КАБами зр"
+},
+{
+"t":"2026-12-22T08:39:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246488",
+"text":"🏍 БпЛА на Вільнянськ"
+},
+{
+"t":"2026-12-22T08:39:53+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/khersonskaODA/74012",
+"text":"⚡23 окрема механізована бригада запрошує вмотивованих добровольців до розрахунків БпЛА.\n\nЯкщо маєш цікавість до авіамоделювання, радіозв'язку чи картографії — к"
 }
 ]
 }
