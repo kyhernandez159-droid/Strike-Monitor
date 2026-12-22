@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T07:25:34Z",
+"updated":"2026-12-22T07:30:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -90974,10 +90974,24 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109023,
+"t":"2026-12-22T07:28:01+00:00",
+"url":"https://t.me/suspilne_kharkiv/109023",
+"text":"Рятувальник дістав поранення під час повторного удару РФ по Ізюму вночі 22 грудня, розповів керівник МВА Сергій Федченко. \n\nМісто перебувало під атакою шести реактивних безпілотників із опівночі до 04:40 — влучання зафіксували у районах Піски та Поворотка.\n\nДетальніше про наслідки ударів — на сайті Суспільне Харків\n\nФото: Олег Синєгубов/Telegram",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/QNR9kOU2FkwiT0DMkLsybouKECwQYQeJYtZTS5wSKO1APolFW5zytTwf1pwYpnjtGB9cIW5jCjwO_h6pP2VyIYG7nnbSO8LilTXulFpoQaSaItSJCuAOI4Szf0KLWCFDnVE4NEsbE_HWqIF92vpQ8nQSfv9j6btwwC-ZxjcGGcwDqi0HHpxfy8oe5F6Ilehj0_BiiX2USmTR7tw9_s1ZNzjU8cHpG7qBPLqQKkJtB8xu5E0VWODSRKQkyD_5AlpgbT76xA2YL-GNbEPUwfM5L8sNcCSfVNep1E4bibxD6UVsFq5JgPFPj7SrZIMM8nJI2MceeOP0yhvvYw3TB6aj7Q.jpg",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
