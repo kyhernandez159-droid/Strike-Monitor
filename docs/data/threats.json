@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T08:10:20Z",
+"updated":"2026-12-22T08:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1046,48 +1046,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42021",
 "text":"Sometime this week, Russia plans to carry out a ballistic missile attack on Ukraine, with the primary target likely being Kyiv. \n\nThis attack will likely begin "
-},
-{
-"t":"2026-12-15T08:11:36+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105145",
-"text":"🏍 Херсонщина: реактивний БпЛА на Високопілля з півночі \n🏍 Одещина: реактивний БпЛА на Чорноморське з півночі",
-"avn":null
-},
-{
-"t":"2026-12-15T08:11:36+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105145",
-"text":"🏍 Херсонщина: реактивний БпЛА на Високопілля з півночі \n🏍 Одещина: реактивний БпЛА на Чорноморське з півночі",
-"avn":null
-},
-{
-"t":"2026-12-15T08:14:54+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105146",
-"text":"🏍 Вінниччина: реактивний БпЛА курсом на Липовець",
-"avn":null
 },
 {
 "t":"2026-12-15T08:15:56+00:00",
@@ -62997,6 +62955,62 @@
 ],
 "url":"https://t.me/kpszsu/106943",
 "text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-22T08:10:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/213909",
+"text":"Акустично ФПВ на Пісках !\nУважно"
+},
+{
+"t":"2026-12-22T08:12:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246468",
+"text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-22T08:12:51+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106945",
+"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-22T08:13:59+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":"Belgorod",
+"lat":50.596,
+"lon":36.587,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/belgorod01/106784",
+"text":"БПЛА ударил в асфальт в районе Дубового, сообщают местные жители. \n\nПрислать фото и видео: @NewsBelgorodBot\n\n❤️ Подпишись на Белгород №1"
 }
 ]
 }
