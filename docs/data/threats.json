@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T19:15:22Z",
+"updated":"2026-12-22T19:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,88 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T19:15:42+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205103",
-"text":"Реактивний на Дніпропетровщині вздовж перетину на Славгород",
-"avn":null
-},
-{
-"t":"2026-12-15T19:19:28+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44250",
-"text":"Загроза балістики з Брянської області.",
-"avn":null
-},
-{
-"t":"2026-12-15T19:19:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239757",
-"text":"Реактивний БпЛА вздовж перетину областей на Солоне зі сходу",
-"avn":null
-},
-{
-"t":"2026-12-15T19:19:57+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/239758",
-"text":"Загроза балістики з Брянська",
-"avn":null
-},
-{
-"t":"2026-12-15T19:20:02+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/eyes_everywhere_ua/205104",
-"text":"Загроза балістики з Брянщини",
-"avn":null
-},
-{
-"t":"2026-12-15T19:20:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/info_zp/178920",
-"text":"❗️Загроза балістики",
-"avn":null
 },
 {
 "t":"2026-12-15T19:20:39+00:00",
@@ -63101,6 +63019,34 @@
 ],
 "url":"https://t.me/kpszsu/107116",
 "text":"🏍 Київщина: реактивний БпЛА повз Ставище, курс Вінниччина"
+},
+{
+"t":"2026-12-22T19:16:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214601",
+"text":"Невстановлений БпЛА біля Канівського"
+},
+{
+"t":"2026-12-22T19:19:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107117",
+"text":"🏍Харківщина: реактивний БпЛА повз н.п. Богодухів, Шарівка➡️ курсом на південь"
 }
 ]
 }
