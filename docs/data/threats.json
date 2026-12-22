@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T20:45:27Z",
+"updated":"2026-12-22T20:49:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,56 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T20:47:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205223",
-"text":"Реактивний зʼявився на Степне",
-"avn":null
-},
-{
-"t":"2026-12-15T20:47:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205225",
-"text":"Піски акустика ФПВ, уважно",
-"avn":null
-},
-{
-"t":"2026-12-15T20:48:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205228",
-"text":"Реактивний зʼявився над Комишувахою на Григорівку",
-"avn":null
-},
-{
-"t":"2026-12-15T20:49:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205229",
-"text":"Реактивні йдуть на висоті менше 500м! Уважно",
-"avn":null
 },
 {
 "t":"2026-12-15T20:51:08+00:00",
@@ -62745,6 +62695,32 @@
 ],
 "url":"https://t.me/gusev_36/8279",
 "text":"Отбой ракетной опасности в регионе!"
+},
+{
+"t":"2026-12-22T20:45:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214779",
+"text":"Реактивний завертає на Біленьке"
+},
+{
+"t":"2026-12-22T20:46:09+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8280",
+"text":"Внимание! Бутурлиновский и Таловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойди"
 }
 ]
 }

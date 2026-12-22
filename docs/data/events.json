@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T20:45:27Z",
+"updated":"2026-12-22T20:49:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -97719,6 +97719,35 @@
 }
 ],
 "district":"Khortytskyi",
+"confirm":{}
+},
+{
+"id":"suspilnenews/81442/kyiv",
+"first_t":"2026-12-22T20:45:46+00:00",
+"last_t":"2026-12-22T20:45:46+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81442,
+"t":"2026-12-22T20:45:46+00:00",
+"url":"https://t.me/suspilnenews/81442",
+"text":"Вибух у Києві, повідомляють наші кореспонденти. У столиці оголошена дронова небезпека.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
 "confirm":{}
 }
 ]
