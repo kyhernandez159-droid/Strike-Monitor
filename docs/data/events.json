@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T10:40:39Z",
+"updated":"2026-12-22T10:45:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -92841,6 +92841,40 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"dnipropetrovskaODA/34200/kryvyi_rih",
+"first_t":"2026-12-22T10:44:56+00:00",
+"last_t":"2026-12-22T10:44:56+00:00",
+"place_key":"kryvyi_rih",
+"city":"Kryvyi Rih",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":47.91,
+"lon":33.391,
+"targets":[
+"energy",
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dnipropetrovskaODA",
+"id":34200,
+"t":"2026-12-22T10:44:56+00:00",
+"url":"https://t.me/dnipropetrovskaODA/34200",
+"text":"Провів останнє цього року чергове засідання регіональної комісії з питань ТЕБ і НС. Ухвалили важливі для області рішення.\n\n🔸 Із регіонального матеріального резерву виділили додаткові будматеріали для прифронтових громад. Вони потрібні для оперативної ліквідації наслідків надзвичайних ситуацій та надання допомоги населенню, постраждалому через ворожі обстріли.\n🔸 Ухвалили частковий демонтаж аварійно",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/WitZdfqxIYrXdfMbJ-1VGOcjlu9Lym3oRJBWq4C9YZ-_s7Y6PIAZndO4IBhggVpmePypPJ1v25c1Bje3OTJi0lNpVVQdonztbiK5PvkQY7gtSJElnWSW2tIQXO0m5_12Lk8b0MW__3X84-6m2WUmkA5lzYOu6Zy3LzWo6PQCLxN_sf8nxd-ZEnVqNWuME3Ec6wVphbjKyJjhF2nL7gxF-_6doR0Or61etQP5KRUgN618Y7kHjh1PA_AR3EM0_OzXIboScwTNzCljX4uNJ5Y8JIup2VERdqRLsENFBZaw84mkxtjLcrL-yKpunamSjcam1FkGJaM_71pLghw2vERz6g.jpg"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dnipropetrovskaODA"
+]
+}
 }
 ]
 }

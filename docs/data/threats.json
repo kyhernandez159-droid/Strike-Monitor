@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T10:40:39Z",
+"updated":"2026-12-22T10:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1102,62 +1102,6 @@
 "url":"https://t.me/operatyvnohlep/239330",
 "text":"Знову пуски КАБ вектором на Барвінівку",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T10:41:55+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105204",
-"text":"🏍 Реактивний БпЛА над Миколаєвом. Перебувайте в укриттях!",
-"avn":null
-},
-{
-"t":"2026-12-15T10:42:15+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/80961",
-"text":"Реактивний БпЛА на Миколаїв з південного сходу — ПС ЗСУ.",
-"avn":null
-},
-{
-"t":"2026-12-15T10:42:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105205",
-"text":"🏍 Реактивний БпЛА над Запоріжжям. Перебувайте в укриттях!",
-"avn":null
-},
-{
-"t":"2026-12-15T10:43:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66186",
-"text":"Реактивний БпЛА над Запоріжжям, повідомили у Повітряних Силах ЗСУ.",
-"avn":null
 },
 {
 "t":"2026-12-15T10:45:36+00:00",
@@ -62581,6 +62525,46 @@
 ],
 "url":"https://t.me/operatyvnohlep/246543",
 "text":"🏍 БпЛА на Відрадне/Привільне"
+},
+{
+"t":"2026-12-22T10:40:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214027",
+"text":"Ще реактивний над руслом, кружляє"
+},
+{
+"t":"2026-12-22T10:42:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/246548",
+"text":"🏍 БпЛА Лисогірка"
+},
+{
+"t":"2026-12-22T10:40:18+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/106972",
+"text":"🏍 Миколаївщина:   реактивні БпЛА на південь області з акваторії Чорного моря"
 }
 ]
 }
