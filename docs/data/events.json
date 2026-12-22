@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T16:25:17Z",
+"updated":"2026-12-22T16:30:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -95811,10 +95811,32 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":214348,
+"t":"2026-12-22T16:27:36+00:00",
+"url":"https://t.me/eyes_everywhere_ua/214348",
+"text":"Наслідки атаки по Запоріжжю!",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/UTKItb8gIxIRbqu8ibA-EF6xSMVPQzV9C9x5-ll_oT_A8Lqt7ZeX_5wOvh6z6udNK_sWxMaeReNsYwO-6XQAabJwIp-SJ49Gn4QA1aGHy9j-ymcIrYIuCcyyNLMgfWK3KRpaxC3_WItr7YlJDtTwTWK0v6tyGxXaNtbRKmrQFlDRbGmo-pTl7mY6ykt01abGI_loRAdoyEAG0PqC1ibSngGNCX6UR0dth3_54O0bJ_jLm3tbjlUnTPXHqMIrQL1feQFSgQ7ygZm4F85VpskGWP0I4B61K8-wj8-8fxsoEctoPqNEvHTUQH1XORgUhZm2Vnv3uEf_hSfRZqW0dn2CAQ",
+"followup":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":214349,
+"t":"2026-12-22T16:29:06+00:00",
+"url":"https://t.me/eyes_everywhere_ua/214349",
+"text":"Ще наслідки атаки по Запоріжжю!",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Tt0JmfZNWiPHIQd6VXwE0WLhfvEuA4UrcyUdweue_CO58s8pC9-53SBoMN7icxoFI7qEJqbIALzYE35eTBuqeVYUB9LK00A1BqPWDrLxAHLaJsikmiDrz9LzMDqp41eAzbdI53XVIOQCEJ3Q89si9ZN02A_W13tocSVKfWy__6O3R-qLgTvuze4ODtXjcI3TfM_e4R3KmihEJMXdp0Fbovu-3jDLv1H9FXkEUn2oJZ0Y03MMmzfIyA59DOyBh3DtajIdDDEouD4SKP9tp36yzTHx3A-WpwsNXma7stsjZT4N52HPTe0iDg0vnB7D0-z3gfmrp9WhbHrl5jS3K5-elw.jpg",
+"followup":true
 }
 ],
 "district":null,
-"followups":5,
+"followups":7,
 "confirm":{
 "official":[
 "zoda_gov_ua"
