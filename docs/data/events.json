@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T11:00:31Z",
+"updated":"2026-12-22T11:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -23367,7 +23367,7 @@
 "text":"Из-за атаки БПЛА в ночь с 8 на 9 декабря в Динском районе повреждены 12 частных домовладений\n\nВ домах повреждены кровли и остекление. В муниципалитете завершают работу комиссии по оценке ущерба. Сотрудники муниципальной службы спасения помогают жильцам пострадавших домов закрывать окна и расчищать дворы от обломков.\n\nВ медучреждения Краснодара перевели еще двоих пострадавших при атаке БПЛА на Динс",
 "role":"russia_official",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/Spm0ci1rEA61Ztoa1Q3Rvuf6f0kCMXpy8ASK3MxP8jvRJyleTx3CUl9G5EM8Ojm2PrRDYI4xOwH4DoIX4ksIVMw8UAcbbWc6J5afJCaFu_cFhIn49J9nqqTRadkD6Wg38USah11oSco__qK70twoKJeI2gbSp7PbxO33OVLAPYpCqkkRhzaHAiknLe7qO5cn24EGvx6SLodrDwLNQY1REdOoCIFAwj8FeDn4D__lzkNys16qVQb8utm4-94ZEGL9LN05KbPHQv3o4RZG0d4RGPKbrKPjyQvB2ZKIk9Nhxmz7vcRbGnkRDCO4tmQ0bUXssnF8NcYnysnYDy7o9BdJvw"
+"thumb":"https://cdn4.telesco.pe/file/XUTT88sHkmAT-VvMEA26VD1xeKWyG6x1ZSZwHZosIitHW6QORE2TC_EumwH63C1PBENz9VTnT8151bjHKlf6hOO_uYKeUuWQ6s4xgAMjgHpJEifMW55BcRtKWl5n2OpMoFaGQjQ5f7FgCGjk3Qbm7LgMJfm4wWDuQJ8DnkRcJi7MmasbIV41NYdPZG79nKGG6owhuSBvqIETk9dbB-Bb2ksOsJj67mn-qJirAQn2W_lhtkZXwG9Q3TimINNgvK0GMIHU1WvdIIRFHgF9jXnmBMIUGjn8RgnFXRxUL2_2_cly5M3FzDfVYlQshOB3par6fwu7z51kbmH8BjxjXf9M9w"
 }
 ],
 "district":null,
@@ -92914,7 +92914,7 @@
 {
 "id":"suspilne_kharkiv/109063/kharkiv",
 "first_t":"2026-12-22T10:52:55+00:00",
-"last_t":"2026-12-22T10:54:07+00:00",
+"last_t":"2026-12-22T11:04:44+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -92953,14 +92953,25 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"synegubov",
+"id":28857,
+"t":"2026-12-22T11:04:44+00:00",
+"url":"https://t.me/synegubov/28857",
+"text":"🔻 Семеро людей постраждали внаслідок ворожих ударів по м. Чугуїв.\n\n14-річного хлопця та 10-річну дівчинку госпіталізували з вибуховими пораненнями.\n\nВсім постраждалим надається медична допомога.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
-"ihor_terekhov"
+"ihor_terekhov",
+"synegubov"
 ],
-"sources":3
+"sources":4
 }
 },
 {
