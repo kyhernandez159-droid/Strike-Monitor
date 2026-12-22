@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T18:50:19Z",
+"updated":"2026-12-22T18:55:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T18:51:29+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163122",
-"text":"БПЛА на Дергачі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-15T18:52:27+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105329",
-"text":"🛵 Група БпЛА в районі н.п.Краснопілля на Сумщині, курс західний.",
-"avn":null
-},
-{
-"t":"2026-12-15T18:55:27+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105330",
-"text":"🏍 Реактивний БпЛА на півночі Житомирщини, курс на захід.",
-"avn":null
 },
 {
 "t":"2026-12-15T18:57:52+00:00",
@@ -63023,6 +62981,46 @@
 ],
 "url":"https://t.me/kpszsu/107112",
 "text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2026-12-22T18:52:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214548",
+"text":"+ Реактивний на Бабурку"
+},
+{
+"t":"2026-12-22T18:53:37+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107113",
+"text":"🏍 Реактивний БпЛА на схід Полтавщини з Дніпропетровщини.\n🏍 Реактивний БпЛА на півдні Черкащини, курс на захід."
+},
+{
+"t":"2026-12-22T18:53:37+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107113",
+"text":"🏍 Реактивний БпЛА на схід Полтавщини з Дніпропетровщини.\n🏍 Реактивний БпЛА на півдні Черкащини, курс на захід."
 }
 ]
 }
