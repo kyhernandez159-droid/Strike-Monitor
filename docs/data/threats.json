@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T23:30:23Z",
+"updated":"2026-12-22T23:35:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63533,6 +63533,30 @@
 ],
 "url":"https://t.me/kharkivlife/163840",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики з Брянська 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-22T23:30:14+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42332",
+"text":"Russia has launched their massive combined missile and drone attack on Ukraine, primarily targeting Kyiv.\n\nAt least 25 ballistic missiles, Zircons, and Kh-22/32"
+},
+{
+"t":"2026-12-22T23:30:14+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42332",
+"text":"Russia has launched their massive combined missile and drone attack on Ukraine, primarily targeting Kyiv.\n\nAt least 25 ballistic missiles, Zircons, and Kh-22/32"
 }
 ]
 }
