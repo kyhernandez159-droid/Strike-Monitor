@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T20:25:19Z",
+"updated":"2026-12-22T20:30:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -97617,7 +97617,7 @@
 {
 "id":"eyes_everywhere_ua/214764/zaporizhzhia",
 "first_t":"2026-12-22T20:19:00+00:00",
-"last_t":"2026-12-22T20:19:00+00:00",
+"last_t":"2026-12-22T20:27:04+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -97647,11 +97647,21 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"operatyvnohlep",
+"id":247250,
+"t":"2026-12-22T20:27:04+00:00",
+"url":"https://t.me/operatyvnohlep/247250",
+"text":"Вибух у Вільнянську \n\nЛокаційно без фіксації цілей",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 },
 "followups":1
 },
