@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T17:20:21Z",
+"updated":"2026-12-22T17:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1242,48 +1242,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204925",
 "text":"Пуски КАБ східніше Токмаку курсом на Оріхів.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T17:23:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105307",
-"text":"🛵 Ударний БпЛА на Харків з півночі",
-"avn":null
-},
-{
-"t":"2026-12-15T17:24:05+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108576",
-"text":"Ударний БпЛА на Харків з півночі — Повітряні сили",
-"avn":null
-},
-{
-"t":"2026-12-15T17:25:12+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105308",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Сновськ ➡️ у південному напрямку",
-"avn":null
 },
 {
 "t":"2026-12-15T17:26:02+00:00",
