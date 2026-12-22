@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:20:21Z",
+"updated":"2026-12-22T21:25:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -97813,7 +97813,7 @@
 {
 "id":"eyes_everywhere_ua/214811/zaporizhzhia",
 "first_t":"2026-12-22T21:03:55+00:00",
-"last_t":"2026-12-22T21:03:55+00:00",
+"last_t":"2026-12-22T21:23:42+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -97821,7 +97821,10 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone",
+"glide bomb"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -97832,10 +97835,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"truexanewsua",
+"id":150949,
+"t":"2026-12-22T21:23:42+00:00",
+"url":"https://t.me/truexanewsua/150949",
+"text":"🤬Вибухи пролунали в Запоріжжі: росія продовжує терор міста БпЛА та КАБами.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnenews/81443/kyiv",

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T21:20:21Z",
+"updated":"2026-12-22T21:25:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T21:23:22+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105371",
-"text":"🏍  Сумщина: реактивні БпЛА на Кролевець",
-"avn":null
-},
-{
-"t":"2026-12-15T21:24:50+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163155",
-"text":"БПЛА на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-15T21:26:24+00:00",
@@ -63249,6 +63221,18 @@
 ],
 "url":"https://t.me/operatyvnohlep/247311",
 "text":"2 КАБи на Урожайне \n1 КАБ на Мостозагін"
+},
+{
+"t":"2026-12-22T21:19:53+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214864",
+"text":"Реактивний з Херсонщини на Енергодар"
 }
 ]
 }
