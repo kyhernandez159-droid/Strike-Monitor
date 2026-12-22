@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T14:30:26Z",
+"updated":"2026-12-22T14:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1228,20 +1228,6 @@
 "url":"https://t.me/eyes_everywhere_ua/204916",
 "text":"Пуски КАБ в напрямку Оріхова.",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T14:31:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178828",
-"text":"❗ Наслідки на Шевчику після удару КАБ\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
-"avn":null
 },
 {
 "t":"2026-12-15T14:33:32+00:00",
@@ -62591,6 +62577,60 @@
 ],
 "url":"https://t.me/kpszsu/107020",
 "text":"🏍 🛵 БпЛА на Суми з півночі та півдня."
+},
+{
+"t":"2026-12-22T14:30:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214176",
+"text":"По реактивним / звичайним БпЛА в області без фіксацій."
+},
+{
+"t":"2026-12-22T14:31:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/214177",
+"text":"Ще Су-34 на пуск КАБ під т.о. Михайлівку"
+},
+{
+"t":"2026-12-22T14:34:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214181",
+"text":"Реактивний повз Марʼївку на Долинське"
+},
+{
+"t":"2026-12-22T14:32:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66611",
+"text":"Знову пуск КАБ на Запоріжжя — Повітряні Сили ЗСУ."
 }
 ]
 }
