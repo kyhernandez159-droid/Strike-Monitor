@@ -45,7 +45,7 @@
 "kurskadm":114564,
 "ivan_fedorov_zp":49522,
 "prozaporizhzhia":5663,
-"AMK_Mapping":42405,
+"AMK_Mapping":42406,
 "GeneralStaffZSU":43266
 },
 "series":{
@@ -576,10 +576,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T22:20:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-23T22:25:33Z",
+"errors":[],
 "firms_last":"2026-12-23T21:55:17Z",
 "archive_queue":[],
 "archived":{
@@ -1075,7 +1073,7 @@
 "suspilne.media":1469401
 },
 "frontline_last":"2026-12-23T16:30:29Z",
-"geoconfirmed_last":"2026-12-23T20:25:19Z",
+"geoconfirmed_last":"2026-12-23T22:25:33Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-23T14:00:00-05:00",
 "digest_last_sent":"2026-12-23T19:00:28Z",
