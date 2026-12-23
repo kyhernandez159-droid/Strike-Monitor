@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:35:16Z",
+"updated":"2026-12-23T07:40:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -99710,7 +99710,7 @@
 {
 "id":"suspilnenews/81477/kyiv",
 "first_t":"2026-12-23T07:06:02+00:00",
-"last_t":"2026-12-23T07:29:07+00:00",
+"last_t":"2026-12-23T07:35:02+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -99718,6 +99718,7 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
+"commercial",
 "residential",
 "transport"
 ],
@@ -99764,6 +99765,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134696,
+"t":"2026-12-23T07:35:02+00:00",
+"url":"https://t.me/astrapress/134696",
+"text":"ВС РФ атакуют мосты в Киеве, движение по ним перекрыто, четыре человека пострадали \n\n«Взрывы в столице. Киев подвергся атаке баллистических ракет. Оставайтесь в укрытиях!\n\nПредварительно, целью обстрела был Северный мост. В город продолжают лететь ракеты. Не находитесь на улицах во время ракетной атаки!», — написал мэр Киева Виталий Кличко в тг-канале.\n\nПозднее он уточнил, что четыре человека пост",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/K0U7KUgsqAamkRHmLujbV-MT4H64hloYazFqbLi6F72DO6m1opapkE_YMDWNrNOwYCG4jV1ub_vLZHo7pDS87S0gPl3OnrHgdO2XSvqknTKiuRI4uzQlGkt5bWG2fTbThUON7Lo8afsa_TiWlshz8gHQ7W8V1EwCL-B9AzXc6IAa2mz1iURKDPM6I2Sqm6Lfa_ZnCIgfHBM-Jm2gze5_Vpi3_-ExZUdPpdQli9FR0hpnBVvOecaVDdmxhUp8aBZxvU5akpNUP0ScvryAjCsi2FxuFej79KMB0LtO0lqSZ_FSB0WIefnXnZVcewEVq0fK_zeyW-rYS7cf2uLi4jMZYA"
 }
 ],
 "district":null,
@@ -99772,7 +99783,7 @@
 "dsns_telegram",
 "vitaliy_klitschko"
 ],
-"sources":4
+"sources":5
 }
 },
 {
