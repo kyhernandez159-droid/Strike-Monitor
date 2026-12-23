@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T18:20:22Z",
+"updated":"2026-12-23T18:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -105268,6 +105268,33 @@
 "t":"2026-12-23T18:18:10+00:00",
 "url":"https://t.me/eyes_everywhere_ua/215976",
 "text":"Локаційно по реактивам які можуть прилетіти в Запоріжжя:\n1 ТОТ Пологи пролетів \n1 підлітає до Великої Новосілки \n1 пролітає Селідове Донецька обл \n1 долітає до східних околиць Павлограда",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/215977/zaporizhzhia",
+"first_t":"2026-12-23T18:22:17+00:00",
+"last_t":"2026-12-23T18:22:17+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":215977,
+"t":"2026-12-23T18:22:17+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215977",
+"text":"Вибух на околицях Запоріжжя !\n\nЦілей не фіксували",
 "role":"local",
 "media":null,
 "thumb":null
