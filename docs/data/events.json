@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T15:05:18Z",
+"updated":"2026-12-23T15:10:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -103532,7 +103532,7 @@
 {
 "id":"dnepr_operativ/120401/dnipro",
 "first_t":"2026-12-23T14:41:02+00:00",
-"last_t":"2026-12-23T15:05:17+00:00",
+"last_t":"2026-12-23T15:07:38+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -103563,11 +103563,21 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/RnBNec2MTQRFeS7JYXHBindPr45ukM7RESU_ZYZ2qqB2BTzN5LBhZn0sB6JNHZ-7y15w2jnc9siwEixcq3XTuCzSoLkR4idA__caeK24YjMZUYF_tSYRpfZZeaHABCXgeJss52HJ73mLUE_iVU_kATqtEt6SjVSl9_S0gRCcfWHDIX1LnnQ4yOwJM6_Fwa0od4QNaah-VDkODbKui6dKAOs8YXndQWZZHZJwoxNza80YHR3SMRoRmTuZbp1LGnr5IGrMVc4B8zDQFSOytZe-sqOkCfDWwr03gWYKKVs579266ZSkPSX6q8g9syWOhhgNHI_PJc-cQ1SXb5uQ5-ogAw.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75969,
+"t":"2026-12-23T15:07:38+00:00",
+"url":"https://t.me/suspilnednipro/75969",
+"text":"На місці удару РФ по Дніпру працює поліція та надзвичайники. Внаслідок удару вилетіли вікна у щонайменше одному будинку, також пошкоджені автомобілі, повідомили кореспонденти Суспільного.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/IrNju1Y5fFtdGgSCZkD09HsZGVdkFyFQTa1khALJS6gbECCtFo1S7vNFgxVJNix6PnBJa7vMAfoKMWYnbFjAoYnqFf6BXp7cd27QY-w2GpDj92AFoJpTX4bjUPQql-mS1FLrQBDrt6cSwEAWTLpoSaxAt2d_6GQUyMKP6nbxmuuZNDRY9jlS--ephis-VITm766aAA_SaQ0abt6C1xBnYZenjjrMxDq8ZPlVOtvsVWmGw8g4vjN6gjvhbTAery0Z3qWWQaSSUjlGQyuZDR80w-YhUNa2DxDACOLjFZAH8Y52ccqgU1dq9eJzgVd6Px5ABM3ml6mHi3qIAg8IljDMag.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

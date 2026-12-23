@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T15:05:18Z",
+"updated":"2026-12-23T15:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T15:10:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA-occ",
-"city":"Berdiansk",
-"lat":46.758,
-"lon":36.785,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/exilenova_plus/36109",
-"text":"Автомобіль на російській реєстрації влетів у БПЛА в районі окупованого Бердянська."
 },
 {
 "t":"2026-12-16T15:11:50+00:00",
@@ -67824,6 +67810,58 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/215711",
 "text":"Реактивні:\n1 Новоолександрівка \n\nНевстановлені:\n1 Новомиколаївка\n1 Новотавричеське"
+},
+{
+"t":"2026-12-23T15:06:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215717",
+"text":"Реактивний острів, погана фіксація"
+},
+{
+"t":"2026-12-23T15:09:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215723",
+"text":"Реактивні:\n1 на руслі курсом на Біленьке\n\nНевстановлені:\n2 кружляють південніше Адріанівки"
+},
+{
+"t":"2026-12-23T15:07:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247944",
+"text":"Піски – актуальна увага по FPV"
+},
+{
+"t":"2026-12-23T15:06:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180257",
+"text":"❗ Загроза КАБ"
 }
 ]
 }
