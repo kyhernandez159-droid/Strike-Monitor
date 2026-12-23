@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:45:20Z",
+"updated":"2026-12-23T20:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,88 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T20:46:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206404",
-"text":"Матвіївка з півночі БпЛА"
-},
-{
-"t":"2026-12-16T20:46:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/240840",
-"text":"Реактивні\n\n1 острів \n1 НХ \n1 Нове Запоріжжя \n1 Розумівка"
-},
-{
-"t":"2026-12-16T20:47:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240843",
-"text":"2 БпЛА"
-},
-{
-"t":"2026-12-16T20:50:04+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/240849",
-"text":"Загроза балістики з Брянська"
-},
-{
-"t":"2026-12-16T20:48:37+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105600",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Прилуки."
-},
-{
-"t":"2026-12-16T20:49:55+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44271",
-"text":"Загроза балістики з Брянської області."
 },
 {
 "t":"2026-12-16T20:50:34+00:00",
@@ -67701,6 +67619,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/248296",
 "text":"FPV «КВС» повз Новоіванівку на Трудолюбівку/Калинівку"
+},
+{
+"t":"2026-12-23T20:45:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216134",
+"text":"ФПВ кружляє над Новоіванівкою"
+},
+{
+"t":"2026-12-23T20:47:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216135",
+"text":"Новотаврійське/сусіди уважно по ФПВ"
+},
+{
+"t":"2026-12-23T20:49:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248298",
+"text":"Гучно у південних районах міста \n\nПопередньо від FPV"
 }
 ]
 }

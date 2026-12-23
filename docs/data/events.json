@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:45:20Z",
+"updated":"2026-12-23T20:50:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106039,7 +106039,7 @@
 {
 "id":"suspilnezaporizhzhya/66699/zaporizhzhia",
 "first_t":"2026-12-23T20:28:33+00:00",
-"last_t":"2026-12-23T20:43:35+00:00",
+"last_t":"2026-12-23T20:47:12+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -106106,14 +106106,35 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83846,
+"t":"2026-12-23T20:47:12+00:00",
+"url":"https://t.me/dsns_telegram/83846",
+"text":"#Запоріжжя: двоє дітей та чоловік травмовані внаслідок чергової атаки БпЛА\n\nВвечері 23 грудня російські війська вкотре обстріляли місто безпілотниками. Внаслідок влучання по багатоквартирній чотириповерхівці зайнялися дві квартири на другому та третьому поверхах.\n\nТравмовано двох дітей віком 6 і 9 років та 36-річного чоловіка.\n\nНадзвичайники ліквідовують пожежу на площі 200 кв. м. Психологи ДСНС н",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/A2RCrj1bGpAOxZ_8B26DXKQJFf4DsrFafdeSmH5E1PRCBGvKaSlpp9BixzKQxvn1IMt1kGvzhT3YgVGXPs7yLgHJ1Hc0pRIBBZ031g0gkxByJw5kvZPqt9n9G6tlVsN3sDy3zpNt0DbRlpCfIaCzUcLoj0kOjgQ8uXbZKIyMDYtxeGV3CpdLcQ3Kj8IAFRbRs5Z_PmMq6VdPFkYaDEq9lCT0Ty7IeXsvUAM2MS2v-vtlkvDoHyc8XNiVUzYOFvkE_rPW7pY6n61pS9l1RZHXWCiSlIsXRHPRL6zq9rs3USokQ-4XDdK5rBIVop0Icc1aFidPzuVTbe_pDaW5So0DUg.jpg"
+},
+{
+"ch":"suspilnecherkasy",
+"id":78268,
+"t":"2026-12-23T20:45:00+00:00",
+"url":"https://t.me/suspilnecherkasy/78268",
+"text":"Напередодні «святкового перемир'я» через атаки РФ в Україні загинули близько 14 людей, ще понад 80 — поранені:\n\n🔹 Від початку доби внаслідок атак РФ у Києві загинули шестеро людей. Постраждали 30 мешканців міста, серед них двоє дітей. Вісім поранених наразі перебувають у лікарнях, зокрема одна дитина.\n\n🔹 У Запоріжжі внаслідок атак РФ загинули чотири людини, зокрема дві дитини. Поранення дістали по",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
 "official":[
+"dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":5
 },
 "followups":2
 },
@@ -106223,7 +106244,7 @@
 {
 "id":"suspilnenews/81519/kyiv",
 "first_t":"2026-12-23T20:43:35+00:00",
-"last_t":"2026-12-23T20:43:35+00:00",
+"last_t":"2026-12-23T20:45:00+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -106231,8 +106252,8 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[
 "drone",
@@ -106248,15 +106269,27 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnecherkasy",
+"id":78268,
+"t":"2026-12-23T20:45:00+00:00",
+"url":"https://t.me/suspilnecherkasy/78268",
+"text":"Напередодні «святкового перемир'я» через атаки РФ в Україні загинули близько 14 людей, ще понад 80 — поранені:\n\n🔹 Від початку доби внаслідок атак РФ у Києві загинули шестеро людей. Постраждали 30 мешканців міста, серед них двоє дітей. Вісім поранених наразі перебувають у лікарнях, зокрема одна дитина.\n\n🔹 У Запоріжжі внаслідок атак РФ загинули чотири людини, зокрема дві дитини. Поранення дістали по",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnenews/81519/dnipro",
 "first_t":"2026-12-23T20:43:35+00:00",
-"last_t":"2026-12-23T20:43:35+00:00",
+"last_t":"2026-12-23T20:45:00+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -106264,8 +106297,8 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[
 "drone",
@@ -106281,10 +106314,22 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnecherkasy",
+"id":78268,
+"t":"2026-12-23T20:45:00+00:00",
+"url":"https://t.me/suspilnecherkasy/78268",
+"text":"Напередодні «святкового перемир'я» через атаки РФ в Україні загинули близько 14 людей, ще понад 80 — поранені:\n\n🔹 Від початку доби внаслідок атак РФ у Києві загинули шестеро людей. Постраждали 30 мешканців міста, серед них двоє дітей. Вісім поранених наразі перебувають у лікарнях, зокрема одна дитина.\n\n🔹 У Запоріжжі внаслідок атак РФ загинули чотири людини, зокрема дві дитини. Поранення дістали по",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
