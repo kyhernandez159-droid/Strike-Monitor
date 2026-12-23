@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T01:35:20Z",
+"updated":"2026-12-23T01:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T01:36:34+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105426",
-"text":"🛵  Ударний БпЛА на Харків з півночі",
-"avn":null
-},
-{
-"t":"2026-12-16T01:37:00+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163171",
-"text":"Ударний БпЛА на Харків з півночі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-16T01:40:51+00:00",
@@ -63311,6 +63283,54 @@
 ],
 "url":"https://t.me/kpszsu/107187",
 "text":"🏍 Реактивний БпЛА на півночі Кіровоградщини, курс на захід.\n🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-23T01:37:33+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214994",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-23T01:39:13+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214995",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-23T01:38:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42337",
+"text":"At least 31 missiles of various types were used to target Kyiv tonight, including:\n\n~18 Zircon hypersonic cruise missiles\n~9 Kh-22/32 supersonic cruise missiles"
+},
+{
+"t":"2026-12-23T01:38:06+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42337",
+"text":"At least 31 missiles of various types were used to target Kyiv tonight, including:\n\n~18 Zircon hypersonic cruise missiles\n~9 Kh-22/32 supersonic cruise missiles"
 }
 ]
 }
