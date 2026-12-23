@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:45:21Z",
+"updated":"2026-12-23T12:50:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T12:48:17+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76137",
-"text":"Реактивний на Бугаз хоче\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-16T12:50:25+00:00",
@@ -67515,6 +67503,74 @@
 ],
 "url":"https://t.me/kpszsu/107394",
 "text":"🏍 Реактивний БпЛА на півночі Київщини, рухається уздовж кордону з Білоруссю - курсом на захід."
+},
+{
+"t":"2026-12-23T12:49:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215530",
+"text":"Реактивні:\n1 Райське\n1 Значкове\n1 Антонівка"
+},
+{
+"t":"2026-12-23T12:45:27+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":null,
+"lat":50.7,
+"lon":37.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107395",
+"text":"🏍 Реактивний БпЛА з Бєлгородської обл., рф - на на Харківщину, курсом на Богодухів."
+},
+{
+"t":"2026-12-23T12:45:27+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107395",
+"text":"🏍 Реактивний БпЛА з Бєлгородської обл., рф - на на Харківщину, курсом на Богодухів."
+},
+{
+"t":"2026-12-23T12:46:40+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107396",
+"text":"🛵 БпЛА на Миколаївщину з півдня."
+},
+{
+"t":"2026-12-23T12:47:58+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81257",
+"text":"БпЛА на Миколаївщину з півдня — Повітряні сили ЗСУ"
 }
 ]
 }
