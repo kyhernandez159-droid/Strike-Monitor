@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:40:21Z",
+"updated":"2026-12-23T04:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T04:40:54+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205415",
-"text":"Ще один реактивний з Херсонщини на Дніпрорудне"
 },
 {
 "t":"2026-12-16T04:47:45+00:00",
@@ -63611,6 +63599,60 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215165",
 "text":"Молнія повз Канівське на Розумівку"
+},
+{
+"t":"2026-12-23T04:43:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215168",
+"text":"Молнія зворотнім на Канівське"
+},
+{
+"t":"2026-12-23T04:42:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247499",
+"text":"Піски – уважно по БпЛА «Молнія»"
+},
+{
+"t":"2026-12-23T04:43:13+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23575",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-23T04:44:07+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79923",
+"text":"З Миколаєва реактивний на Виноградне\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
