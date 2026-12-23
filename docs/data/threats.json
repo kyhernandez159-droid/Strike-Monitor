@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:45:22Z",
+"updated":"2026-12-23T11:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,46 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T11:48:14+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105531",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморськ/Лиманку."
-},
-{
-"t":"2026-12-16T11:48:55+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84774",
-"text":"❗Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморськ/Лиманку, повідомили в Повітряних силах."
-},
-{
-"t":"2026-12-16T11:46:52+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76020",
-"text":"Чорноморський порт 1рш\nЩе два реактивних в морі \nЧорноморськ ,Санжейка\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-16T11:50:46+00:00",
@@ -67168,6 +67128,144 @@
 ],
 "url":"https://t.me/truexanewsua/150997",
 "text":"Балістика на Київ, декілька ракет!"
+},
+{
+"t":"2026-12-23T11:47:16+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247703",
+"text":"Ще 2 балістики на Київ"
+},
+{
+"t":"2026-12-23T11:45:35+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107366",
+"text":"🚀Ще балістична ракета через Чернігівщину!"
+},
+{
+"t":"2026-12-23T11:46:29+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107367",
+"text":"🚀Балістика на Київ!"
+},
+{
+"t":"2026-12-23T11:48:10+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107369",
+"text":"🚀Балістика на Київ!"
+},
+{
+"t":"2026-12-23T11:50:10+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107370",
+"text":"🚀Ще балістика на Київ!"
+},
+{
+"t":"2026-12-23T11:46:20+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44421",
+"text":"Балістика на Київ."
+},
+{
+"t":"2026-12-23T11:47:21+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44422",
+"text":"2 ракети пролетіли Бровари на Київ."
+},
+{
+"t":"2026-12-23T11:47:21+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44422",
+"text":"2 ракети пролетіли Бровари на Київ."
+},
+{
+"t":"2026-12-23T11:50:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44424",
+"text":"Ще ракета на Київ."
+},
+{
+"t":"2026-12-23T11:48:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80322",
+"text":"Переморське реактивний він ще в морі\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
