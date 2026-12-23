@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:00:27Z",
+"updated":"2026-12-23T17:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:03:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/179065",
-"text":"💩 Ось така фігня сьогодні розлетілася від збитої Молнії на Пісках\n\nДурна русня продовжує творити дичину 😁\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads"
 },
 {
 "t":"2026-12-16T17:07:22+00:00",
@@ -67808,6 +67794,21 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/215883",
 "text":"Реактивні:\n1 Новомиколаївка зі сходу\n1 Петропіль"
+},
+{
+"t":"2026-12-23T17:01:35+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78256",
+"text":"🇫🇮 У Фінляндії винищувач F/A-18 Hornet збив повітряну ціль, яка перетнула кордон зі східного боку. Це сталося в центральній частині країни. Ціллю міг бути дрон "
 }
 ]
 }
