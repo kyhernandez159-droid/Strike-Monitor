@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:40:24Z",
+"updated":"2026-12-23T06:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,76 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T06:44:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240055",
-"text":"🏍 БпЛА на Вільнянськ"
-},
-{
-"t":"2026-12-16T06:43:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/178955",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі - ПС"
-},
-{
-"t":"2026-12-16T06:43:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66233",
-"text":"Реактивний БпЛА на Запоріжжя з півночі — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-16T06:42:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105468",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
-},
-{
-"t":"2026-12-16T06:44:54+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163199",
-"text":"1 БпЛА типу Молнія на Леся Сердюка\n\nХарків перебуваємо в укриттях\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T06:45:43+00:00",
@@ -63737,6 +63667,20 @@
 ],
 "url":"https://t.me/kurskadm/114500",
 "text":"🎯 23 декабря отмечается День дальней авиации ВКС России. С праздником, воздушные стратеги! Русская дальняя авиация берет свое начало от эскадры воздушных корабл"
+},
+{
+"t":"2026-12-23T06:40:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215229",
+"text":"Невстановлений БпЛА Кущове курс Новоіванівка"
 }
 ]
 }
