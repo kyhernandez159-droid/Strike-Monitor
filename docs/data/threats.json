@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:50:21Z",
+"updated":"2026-12-23T20:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,74 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-16T20:50:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/eyes_everywhere_ua/206418",
-"text":"Загроза балістики"
-},
-{
-"t":"2026-12-16T20:53:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/240856",
-"text":"+ реактивний зі сходу на Запоріжжя"
-},
-{
-"t":"2026-12-16T20:50:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/info_zp/179097",
-"text":"❗ Загроза балістики"
-},
-{
-"t":"2026-12-16T20:54:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66287",
-"text":"Близько семи ударних БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-16T20:53:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105602",
-"text":"🏍🛵 Близько семи ударних БпЛА над Запоріжжям."
-},
-{
 "t":"2026-12-16T20:59:41+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1352,20 +1284,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/240860",
 "text":"Космічний/Шевченківський ще уважно по БпЛА!"
-},
-{
-"t":"2026-12-16T20:55:18+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105603",
-"text":"🏍 Реактивний БпЛА курсом на Харків з півночі."
 },
 {
 "t":"2026-12-16T21:10:00+00:00",
