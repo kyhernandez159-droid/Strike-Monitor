@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:40:21Z",
+"updated":"2026-12-23T14:45:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67737,6 +67737,50 @@
 ],
 "url":"https://t.me/mod_russia/70230",
 "text":"Разнесли на марше\n\n💥 Расчеты ударных БПЛА группировки «Днепр» подорвали транспорт с личным составом ВСУ на правобережье Днепра в Херсонской области.\n\n#ВойскаБПС"
+},
+{
+"t":"2026-12-23T14:44:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215679",
+"text":"Космос уважно до ФПВ"
+},
+{
+"t":"2026-12-23T14:44:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215680",
+"text":"Молнія над космосом"
+},
+{
+"t":"2026-12-23T14:43:33+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/khersonskaODA/74112",
+"text":"Херсонська область отримає 46 мільйонів гривень із резервного фонду держбюджету на паливо для генераторів.\n\nРосіяни систематично б'ють по Херсонській ТЕЦ, атаку"
 }
 ]
 }
