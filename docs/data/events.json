@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:05:18Z",
+"updated":"2026-12-23T16:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -103612,7 +103612,7 @@
 {
 "id":"VA_Kyiv/23602/kyiv",
 "first_t":"2026-12-23T14:50:33+00:00",
-"last_t":"2026-12-23T15:36:16+00:00",
+"last_t":"2026-12-23T16:06:38+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -103667,6 +103667,16 @@
 "media":"video",
 "thumb":"https://cdn1.telesco.pe/file/QbMltKMc4cGEMNBsJklHbutFwX9um-UBbHW9FN61SvpEvOrw0jJBuxN0X39cZ1OivkLnsYnJ3S3sTMT2wpuQxVapSO05n_6XJICXMZKSmDrK-eMwfX2lpmX7zv130p-fPget48tCN4iCN0HgKgxSpA82cgM1jN0TWCnLqx-ihERZkad_efAzvPZNtdt5FEfzfE25XdAr4HzBgHvc0YnYwVfvgWZEGShEkxiZbaEo7sm206svwhx6gmS9LJy540brqljp8fzaV0FdGcXWAyHzJqRqXEJFVx5DBQR4Q-coehurkrAGlbPbpucgrbPnuy3eboyt8aC5kTemwbqvEzyfwg",
 "followup":true
+},
+{
+"ch":"suspilnenews",
+"id":81508,
+"t":"2026-12-23T16:06:38+00:00",
+"url":"https://t.me/suspilnenews/81508",
+"text":"Щонайменше дві людини травмовані внаслідок атаки РФ у Шевченківському районі Києва. Виникла пожежа в двоповерховій адміністративній будівлі. Ліквідація пожежі триває, дані ще уточнюють, повідомили в ДСНС.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -103675,7 +103685,7 @@
 "VA_Kyiv",
 "vitaliy_klitschko"
 ],
-"sources":3
+"sources":4
 },
 "followups":1
 },
@@ -104384,7 +104394,7 @@
 {
 "id":"eyes_everywhere_ua/215822/zaporizhzhia",
 "first_t":"2026-12-23T16:03:32+00:00",
-"last_t":"2026-12-23T16:03:32+00:00",
+"last_t":"2026-12-23T16:05:28+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -104403,10 +104413,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":248037,
+"t":"2026-12-23T16:05:28+00:00",
+"url":"https://t.me/operatyvnohlep/248037",
+"text":"1 вибухнув",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
