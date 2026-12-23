@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:50:20Z",
+"updated":"2026-12-23T19:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -103621,7 +103621,7 @@
 "text":"«Там є військова логістика, евакуаційні коридори військових поранених. І лише на ці напрямки нам потрібно близько одного мільярда гривень. Якщо говорити про дорожні фонди, місцеві дороги, на наступний рік — це близько 500 мільйонів гривень. Цього катастрофічно замало».\n\nВ Харківській області внаслідок негоди були пошкоджені майже 800 км антидронових сіток, тому наразі їх ремонтують, повідомив очіл",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/PkDPLxeURvT-DTHoySBvSJCG2ZwMw43rfsNRtxgNEMVV4vv7L0RLSl9rmEJJNE9aJ8GAjp1Y-cSmlDkLT743ANghrK-Qdo1nP68Uu3ZmBeimWxJXGTECJnhTWwETAMFGMVdZbBPL5mxkJF43vsb2vn30MyQTs-K_xbjX6MXkmVAFnaWjeCKKaKhaMKlXNxch2CB08BuXz9LpcKaXkMFm3YLfP7Pk6yrzkhP2rVi3P5iP_2lw6gpFs0TTkCp8wm7z-Ug9QJYyErm_QPh4hEit_gCGKsWgn2_TpkDLWZcDcZu-PZO50NNb6To57p6pUEuJtLw8hIsHYIDENvVoLkEotg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/OXBrVEyLZVEq92poq7ZqX63nDp5iLjX1fSqeq75qliNT_3SvS_wjO1DRyVVuzDsXvOUlJDtep5YHSpLtEM7VXeUVPOkIEP1AFojG1-QyB_BCSYBJ9WgSH8AKOvNaO94zhtP6utk-nFMWa3tfFeZTno1tSb5S70023OYTcGs9yV1uZ09qhM3R6PKJwh7Vm7pzLxANdkzUeMRBpaod9ugTj2TMF2Y-f6My_qw3SV-X8Rhb3aeEZz3VCekvJhnauDbLdZNs2u5hg9Sknrk7BFWZMIni7TZdDIvqK17EtL-5jzQiYLWBTEjcciVD8A1JdqDWgvfEs0tB2_iDo2pMWX1-2w.jpg"
 }
 ],
 "district":null,
@@ -105675,7 +105675,7 @@
 "text":"В Запорожье прилет по Днепровскому району. Пострадавших уже 15, — власти\n\nСреди них – 6 мужчин, 7 женщин и двое детей в возрасте 12 и 13 лет.",
 "role":"russia",
 "media":null,
-"thumb":null
+"thumb":"https://cdn1.telesco.pe/file/R5TJNeq1OR1rA7AHqW24GB3op2gq0A4J_HLeBO9FhHGJXiE19lpLP5Rbz0j7-KiOBUDt7V4DaUYrA_WILGqvKbchWOka8fRe_7pbaEyiDQ9rmvV3erhqnDiJkUOx8RigmFGMkFTlA6RQ4hG8g0A2nKFR7pZ7hWrcHSMk5_fMk4XOxnjmW75zxJO_tV6mgO3fxb2hHmxC4CYuJByUG4IC7Kx6LWlt6BSbjEs6eEgjwfGZQAnoFuZ3iuwykAlIR1NSy0LwARb_OgxN5stZPjhyn1RTyvX-AhjtRJev7wpvkLE0GpR_68cQ3bqHHVog05ifEEn_9qzF-7Ig_SsrrPcRSA"
 },
 {
 "ch":"eyes_everywhere_ua",
@@ -105875,6 +105875,17 @@
 "role":"official",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/P2fOAOlOpbG1fa8Slcx6LI4ENvLcOyIhg9JxzeEfv5ekypMMLF03khvFNZukPKFf7DXGaGWLR9tml1iRqZbfPMEfavkQT8bPkdj_o7lyw7loHsUue0iEzHoziMGhjBcuB6h4LU9WAOn-Q0XefF6UqJVdWYTCacYFsIlF3MYs5VtakK3A6eLNVTeTvkiu1Jmjw03Edv_SdIQgQdUWuygcA71u-SdGkXIRq1YcLsBnIae1Ilm3s5sC1YIjw9p_8dYIx3bCW0aOcrGOD1KHRdXBX9NHE3qCJo89U3u40FlanjFwKmiKWsoFr2p3Zxd8KIKc4lHzmH6v6c4tLXXj4jSvTQ"
+},
+{
+"ch":"operatyvnohlep",
+"id":248282,
+"t":"2026-12-23T19:50:55+00:00",
+"url":"https://t.me/operatyvnohlep/248282",
+"text":"Трамп заявив, що вчора після дзвінка Зеленського просив росію не завдавати сьогоднішнього удару по Україні напередодні перемирʼя \n\nЯ просив їх цього не робити. Не все в моїх силах. Війна – мерзенна річ. Мені потрібно оцінити масштаби наслідків.\n\n@operatyvnohlep",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -105882,8 +105893,9 @@
 "official":[
 "ivan_fedorov_zp"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":1
 }
 ]
 }
