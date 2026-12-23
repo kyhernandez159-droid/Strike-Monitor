@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T08:55:17Z",
+"updated":"2026-12-23T09:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T08:57:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205703",
-"text":"Молнія Космос\nМолнія Новооленівка\nМолнія Калинівка"
-},
-{
-"t":"2026-12-16T08:59:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205704",
-"text":"Молнія Автовокзал\nМолнія Лежине\nМолнія Калинівка"
 },
 {
 "t":"2026-12-16T09:01:44+00:00",
@@ -65625,6 +65597,226 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109117",
 "text":"Реактивний БпЛА з Донеччини на Харківщину, курсом на Лозову, повідомили в Повітряних силах"
+},
+{
+"t":"2026-12-23T08:57:45+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215327",
+"text":"Новий реактивний з Дніпропетровщини курсом до Августинівки"
+},
+{
+"t":"2026-12-23T08:58:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215328",
+"text":"Цей реактивний до Любомирівки"
+},
+{
+"t":"2026-12-23T08:55:30+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107311",
+"text":"Київ!\n🚀 Крилаті ракети з півночі та сходу!"
+},
+{
+"t":"2026-12-23T08:55:42+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107312",
+"text":"🚀Нова група крилатих ракет з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T08:55:42+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107312",
+"text":"🚀Нова група крилатих ракет з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T08:56:38+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107313",
+"text":"🏍 Реактивний БпЛА з Чорного моря - на південь Одещини, курсом на Татарбунари."
+},
+{
+"t":"2026-12-23T08:57:52+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107314",
+"text":"🛵 Група БпЛА  з півдня Сумщини - на Полтавщину, курсом на Великі Сорочинці, Миргород."
+},
+{
+"t":"2026-12-23T08:57:52+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107314",
+"text":"🛵 Група БпЛА  з півдня Сумщини - на Полтавщину, курсом на Великі Сорочинці, Миргород."
+},
+{
+"t":"2026-12-23T08:58:31+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107315",
+"text":"🚀Нова група крилатих ракет з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T08:58:31+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107315",
+"text":"🚀Нова група крилатих ракет з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T08:59:20+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107316",
+"text":"🚀 Кілька груп крилатих ракет з півночі Чернігівщини, повз Чернігів, Славутич -  на Київщину, далі - на столицю."
+},
+{
+"t":"2026-12-23T08:59:20+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107316",
+"text":"🚀 Кілька груп крилатих ракет з півночі Чернігівщини, повз Чернігів, Славутич -  на Київщину, далі - на столицю."
+},
+{
+"t":"2026-12-23T08:55:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/VA_Kyiv/23585",
+"text":"Київ!\n🚀 Крилаті ракети з півночі та сходу!"
+},
+{
+"t":"2026-12-23T08:55:39+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44385",
+"text":"❗️ Наступна група крилатих ракет пролітає північний міст на Центр Києва."
+},
+{
+"t":"2026-12-23T08:57:18+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44387",
+"text":"❗️ Група з +- 6 крилатих ракет пролітає Десну у бік Києва. \n\n❗️ 2 ракети Х-69 пролітають Бровари на Троєщину/Вишгород."
+},
+{
+"t":"2026-12-23T08:57:18+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44387",
+"text":"❗️ Група з +- 6 крилатих ракет пролітає Десну у бік Києва. \n\n❗️ 2 ракети Х-69 пролітають Бровари на Троєщину/Вишгород."
 }
 ]
 }
