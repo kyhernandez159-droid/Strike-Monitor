@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:40:22Z",
+"updated":"2026-12-23T16:45:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -104606,7 +104606,7 @@
 {
 "id":"dnipropetrovskaODA/34244/nikopol",
 "first_t":"2026-12-23T16:31:25+00:00",
-"last_t":"2026-12-23T16:31:25+00:00",
+"last_t":"2026-12-23T16:42:21+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -104614,8 +104614,8 @@
 "lat":47.567,
 "lon":34.395,
 "targets":[
-"residential",
-"commercial"
+"commercial",
+"residential"
 ],
 "weapons":[
 "drone"
@@ -104630,13 +104630,24 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/bwshjukwTrXRuoxVsjgs5n-AxjDESMd8b_r9Gg0PVvZPSpwuQ3Qtu-kwTMjYceNpqI4HHPxaFQ70yWsWANmNfvE322mTohy1znmNHEHzyrNNlmmgc4CYEoJl0AzSS6XBCxu93Ftu3ESj4AHvCOfQ8Gro925ZmV1O37vueLX5uQTouagG6GBUPJSBVXHtnG6dVv5DgyBndyD8hODiGBihR4NXNdWCQcMYLYQ2RkK5aJkCRkur1_TXoiPlWdHMejR15vbzOu6RUVlLlKuzUJaWAX-K3GF82vKCmWzv8TVt99iGjO5qfOPrwWVGxNX75C7kj-CxeQpW-FcWBvibj5Brkw.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75985,
+"t":"2026-12-23T16:42:21+00:00",
+"url":"https://t.me/suspilnednipro/75985",
+"text":"Війська РФ вдень 23 грудня били по Нікопольщині. У Нікополі поранення дістав 82-річний чоловік. Пошкоджено магазин, автомобіль, будівлю банку та господарську споруду. Виникла пожежа у п’ятиповерхівці. Також пошкоджено житлові будинки в Марганці та Мирівській громаді.\n\nУ Піщанській громаді Самарівського району внаслідок атаки виникла пожежа. \n\nФото: Telegram/Олександр Ганжа",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/pQqP2Fcmmfc0UUYpxLAWvYopwzPbp8zBAWBzqGxfK98hRq2Xc4Ljfi5jBDBGP2RIuN3f5UtLkM0vphSOoR5-VpkxYdHyrSdcsZeTuwUBnuUGoxocdLGPCof51fbebU5UFOtwRKjLxdFoiZA4_2BWF4e4QhH1ICkS1lKtfmQnrFHrbIk-LAM30pWP_dAr7cEIDE7qHKmL0RpCFEvQNKCjIggTc8XROc1xWzeXLXersO3ELK0X3i9949yuaPopDkdXC2bZxdA762Yz-E_lIq79AQqPBjbqHBG0lUylkX41qG2MwTvr0v36CUvarZZhdHz7NK22piwuuXMVOBlLXAHf8Q.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dnipropetrovskaODA"
-]
+],
+"sources":2
 }
 },
 {

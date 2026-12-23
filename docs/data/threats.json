@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:40:22Z",
+"updated":"2026-12-23T16:45:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67770,6 +67770,32 @@
 ],
 "url":"https://t.me/operatyvnohlep/248078",
 "text":"За уточненою інформацією, загроза малогабаритних ракет «Філін» впродовж наступних 10-20 хв ймовірна"
+},
+{
+"t":"2026-12-23T16:40:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215867",
+"text":"Реактивні:\n1 на Канівське\n1 Зеленопілля"
+},
+{
+"t":"2026-12-23T16:43:52+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56950",
+"text":"Реактивний БпЛА у напрямку Полтави з півдня - Повітряні Сили ЗСУ"
 }
 ]
 }
