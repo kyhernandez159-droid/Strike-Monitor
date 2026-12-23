@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:40:22Z",
+"updated":"2026-12-23T20:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,61 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T20:43:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/240831",
-"text":"Реактивні\n\nСтаре Місто\nМости \nСоцмісто"
-},
-{
-"t":"2026-12-16T20:42:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66284",
-"text":"Реактивні БпЛА курсом на Запоріжжя з півночі та півдня — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-16T20:41:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105598",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півночі та півдня."
-},
-{
-"t":"2026-12-16T20:41:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/truexanewsua/150667",
-"text":"Суд у Запоріжжі виніс вироки агентам рф, які готували вбивство директора з розвитку продуктів компанії «Генерал Черешня» Рудольфа Акопяна.\n\nОдного з агентів зас"
 },
 {
 "t":"2026-12-16T20:46:09+00:00",
@@ -67742,6 +67687,20 @@
 ],
 "url":"https://t.me/exilenova_plus/36295",
 "text":"У Ростові ракети від російських ЗРК бʼють по багатоповерхівках місцевих."
+},
+{
+"t":"2026-12-23T20:43:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248296",
+"text":"FPV «КВС» повз Новоіванівку на Трудолюбівку/Калинівку"
 }
 ]
 }
