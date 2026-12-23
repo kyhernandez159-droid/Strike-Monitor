@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:30:25Z",
+"updated":"2026-12-23T11:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66884,6 +66884,154 @@
 ],
 "url":"https://t.me/monitorwarr/44413",
 "text":"Балістика на Київ, друга ракета."
+},
+{
+"t":"2026-12-23T11:32:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215447",
+"text":"Реактивний зі сходу до Софіївки"
+},
+{
+"t":"2026-12-23T11:33:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215448",
+"text":"Виліз реактивний на Гнаровське"
+},
+{
+"t":"2026-12-23T11:32:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247686",
+"text":"FPV Металургів/Верхня"
+},
+{
+"t":"2026-12-23T11:33:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247689",
+"text":"FPV повертається повз Малий на Житломасив"
+},
+{
+"t":"2026-12-23T11:34:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247691",
+"text":"По FPV без подальшої фіксації\n\nПо акустиці ще уважно"
+},
+{
+"t":"2026-12-23T11:31:39+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107362",
+"text":"🚀Крилата ракета над Києвом! В напрямку Троєщини"
+},
+{
+"t":"2026-12-23T11:32:25+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/VA_Kyiv/23593",
+"text":"🚀Крилата ракета над Києвом! В напрямку Троєщини"
+},
+{
+"t":"2026-12-23T11:33:09+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150996",
+"text":"Крилаті ракети на Київ!\n\nСлідкувати за цілями: https://t.me/truexakyiv"
+},
+{
+"t":"2026-12-23T11:33:54+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44419",
+"text":"❗️ 1 крилата ракета пролітає Чернігівщиною у бік Славутича/Республіки Білорусь."
+},
+{
+"t":"2026-12-23T11:31:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70224",
+"text":"Раскаляем стволы докрасна. Опомниться не даем!\n\n💥 Расчёты «Гиацинта-С» группировки «Восток» уничтожили пункты управления БПЛА противника в Запорожской области.\n"
+},
+{
+"t":"2026-12-23T11:35:05+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80311",
+"text":"Кам'яне другий реактивний вилітає на Голованівський район\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
