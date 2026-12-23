@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:30:24Z",
+"updated":"2026-12-23T12:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,32 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T12:31:23+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76089",
-"text":"РЕАКТИВНИЙ, ВТРАТА ФІКСАЦІЇ \n, ПРОПАВ, або-1"
-},
-{
-"t":"2026-12-16T12:34:51+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105539",
-"text":"🏍 Реактивний БпЛА курсом на Дніпро з півночі."
 },
 {
 "t":"2026-12-16T12:36:55+00:00",
@@ -67459,6 +67433,86 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80371",
 "text":"Приморське обережно. Вілкове незабуваємо реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T12:29:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215508",
+"text":"Реактивний до Адріанівки від Комишувахи"
+},
+{
+"t":"2026-12-23T12:31:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215511",
+"text":"Невстановлений БпЛА кружляє в районі Марʼївки"
+},
+{
+"t":"2026-12-23T12:33:27+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215514",
+"text":"Реактивні:\n1 Привільне з півдня\n1 на Трудове з Дніпропетровщини"
+},
+{
+"t":"2026-12-23T12:33:02+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/yuzhny_front_ZOV/29176",
+"text":"💥По Киеву продолжают лететь ракеты.\n\nКак минимум одной из целей в Киеве стал мост Северный.\n\nФактический адрес: пос. Кудьма, ул. Новая кудьма, уч. 37 (между ули"
+},
+{
+"t":"2026-12-23T12:31:04+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107389",
+"text":"🛵 БпЛА  із Сумщини - на Чернігівщину, курсом на Понорницю, Мену."
+},
+{
+"t":"2026-12-23T12:31:04+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107389",
+"text":"🛵 БпЛА  із Сумщини - на Чернігівщину, курсом на Понорницю, Мену."
 }
 ]
 }

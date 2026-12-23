@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:30:24Z",
+"updated":"2026-12-23T12:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -93721,7 +93721,7 @@
 "text":"🔥Понад 13 тонн російської вибухівки не досягли своїх цілей – новий рекорд наших сил ППО.\n\nЗа тиждень у небі над Запоріжжям знищено 409 ворожих дронів.\n\nДякуємо за цілодобову роботу Захисникам та Захисницям! 🇺🇦",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/qynmKuTdjDFcuVq21gMkZMYh73IqdPES5y--JQTsKwUNYCAaSjNTEw55GGRTXtknquN-vw-iE5MqNvDNhdsP9xyfhsBR-rx2v-p6nGznwtVJ2hzgVvhzV_bjuXE2m7cxxEZchAw7G2qm7pbDRQs0frrRQN2l27MPLZhj1N_btxYAzgIBuzdsCDSDjonvoM-l4VFt3ji2J2ILMJN6lNB05Z3B_-qwGoNoigGRN29nUyCWhL0y6GWDust3GrT4Rw_-GU5URIWpjBbPTc3KZ-l_iXal7MmbWEs4gY1KBQc6UOj-gMxfYm680lcdQLpvCN_yPO155rr2dSSRxymXv6cugw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/J-C3850AH-wZqqtb5ib9e7DMRe0mJCF7nq94gU4ltAKxBtBDbdpqUIZEzDoHYWdkLGFntOfyx-hkQQfz0pFz5kxw77eezLGwLFlh2ANoWwDCueIhtLz_a5BX_ZYeBfhjgeQjtT2SuIh0l2uWtIbCi1pzHxDrLmjYApb3KQwLlvKeoV2HSZBpj9RQi8-VM5dWfWUiNraOv3yM-wvXa28Okza3BiS8Xf_2TSEfxHDBw6LuFnvbd337esoPhIFVqIMjtIv3-K1B2Kv1QctNaEGTzLiFdTfVcBxUZScz4IZckWbLCDYm_3710sabPCfKskY6sCtogOxH_ne_g7pkBtfLeQ.jpg"
 }
 ],
 "district":null,
@@ -101944,6 +101944,49 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"eyes_everywhere_ua/215509/zaporizhzhia",
+"first_t":"2026-12-23T12:30:04+00:00",
+"last_t":"2026-12-23T12:30:04+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":215509,
+"t":"2026-12-23T12:30:04+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215509",
+"text":"Під ударом ворожого дрона опинилася багатоповерхівка в Хортицькому районі Запоріжжя.\n\nНа місці вже працюють екстрені служби. Наразі з’ясовують, чи є поранені.",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/R3sPHLejd4arB0YATDjFAuA9FLGbcQLuThfy7wHI0NJDglkcu-0TseRqu1SNpK7qWKnrmjqiye474bX3onWHhoX4EpeV6xOHHC6QLHz1NAXiRUPaAt07R0YJuxF2ApdYZi8Y3ZrUy0VF0zDfXIdQbDBfy5CzcLnVvxlBh6BZij0FsKSKXPqbYGC8BFUrbi65sPMQr0ctesFB0_KSfKydmVDOI0ynOwZDxmj-9p3KZ5D6s5fVXz7WwhsYAosNE-QtMdgzm6u8NyRYHg1JQ6S0UC7AD1COP3YIyLHkXqgXJtF03gOYsNn2fsp7STrNGGpRSR1F4bxsWNEBlQ7NuzJvqw"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":215512,
+"t":"2026-12-23T12:31:38+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215512",
+"text":"Ще наслідки атаки по Запоріжжю!\n\nКацапня терористи !",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ZBaaj_3GVrvhjzBxbfb0KtdO1q-LFnVTA9jvG71dBNM-nv2AnAVstMhsskdfjgl8x6QqdTH7KdwENpLmohA0ULePrbgrcVN_9HHaOs2LN_7nQ3i35DKOoBIfAYp0m7pec015pfv0JHDmlYhOnFX-G0YcSrqXgkjZsX5xcSvJwJpQ-kP8ikWd4nqREoTLbDsNP0V0ckVg9l4EteIz2VipjlHKYatza5JFxC0IzUimmq0mM8oyNhg1SLfSf6XJ4u9jjXNPwozQ6QSaqIacOyHDlqc3s7nwGCSCRr9Hfeb3pjdo1KGtm-je-flXeCyhoShXfmMuNAiTYXsw0Ghq35tISw",
+"followup":true
+}
+],
+"district":"Khortytskyi",
+"followups":1,
+"confirm":{}
 }
 ]
 }
