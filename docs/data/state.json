@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215336,
-"operatyvnohlep":247596,
+"eyes_everywhere_ua":215339,
+"operatyvnohlep":247599,
 "info_zp":180187,
 "suspilnezaporizhzhya":66656,
 "yuzhny_front_ZOV":29167,
-"kpszsu":107322,
-"suspilnenews":81484,
+"kpszsu":107327,
+"suspilnenews":81485,
 "astrapress":134701,
 "zoda_gov_ua":70283,
 "synegubov":28890,
@@ -17,14 +17,14 @@
 "khersonskaODA":74090,
 "dsns_telegram":83770,
 "Ukrenergo":5776,
-"truexanewsua":150988,
-"monitorwarr":44391,
+"truexanewsua":150989,
+"monitorwarr":44393,
 "mod_russia":70221,
 "opershtab23":17362,
 "gusev_36":8282,
 "exilenova_plus":36261,
 "bazabazon":51921,
-"shot_shot":103482,
+"shot_shot":103483,
 "suspilne_kharkiv":109117,
 "kharkivlife":163855,
 "ihor_terekhov":5246,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120375,
 "vilkul":19202,
 "suspilneodesa":84982,
-"odesa_infoo":80143,
+"odesa_infoo":80146,
 "vitaliy_klitschko":8516,
 "suspilnesumy":50012,
 "suspilnemykolaiv":81253,
@@ -45,13 +45,13 @@
 "kurskadm":114502,
 "ivan_fedorov_zp":49517,
 "prozaporizhzhia":5636,
-"AMK_Mapping":42380,
+"AMK_Mapping":42381,
 "GeneralStaffZSU":43261
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T09:01:37Z",
+"last_t":"2026-12-23T09:07:00Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -246,6 +246,7 @@
 "operatyvnohlep/247468/zaporizhzhia",
 "operatyvnohlep/247471/zaporizhzhia",
 "operatyvnohlep/247492/zaporizhzhia",
+"operatyvnohlep/247598/zaporizhzhia",
 "suspilnezaporizhzhya/66528/zaporizhzhia",
 "suspilnezaporizhzhya/66530/zaporizhzhia",
 "suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -510,7 +511,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T09:05:19Z",
+"last_run":"2026-12-23T09:10:20Z",
 "errors":[],
 "firms_last":"2026-12-23T08:15:22Z",
 "archive_queue":[],
@@ -988,7 +989,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469018
+"suspilne.media":1469022
 },
 "frontline_last":"2026-12-23T04:25:32Z",
 "geoconfirmed_last":"2026-12-23T08:20:21Z",
