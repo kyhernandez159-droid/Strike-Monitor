@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T08:35:19Z",
+"updated":"2026-12-23T08:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100067,15 +100067,21 @@
 {
 "id":"suspilne.media/1468992/region:Dnipropetrovsk",
 "first_t":"2026-12-23T08:03:59Z",
-"last_t":"2026-12-23T08:03:59Z",
+"last_t":"2026-12-23T08:35:26+00:00",
 "place_key":"region:Dnipropetrovsk",
 "city":null,
 "region":"Dnipropetrovsk",
 "country":"UA",
 "lat":48.3,
 "lon":35.0,
-"targets":[],
-"weapons":[],
+"targets":[
+"energy"
+],
+"weapons":[
+"drone",
+"glide bomb",
+"missile"
+],
 "reports":[
 {
 "ch":"suspilne.media",
@@ -100086,10 +100092,22 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134699,
+"t":"2026-12-23T08:35:26+00:00",
+"url":"https://t.me/astrapress/134699",
+"text":"Зеленский: со вчерашнего дня Россия атаковала Украину почти 30 ракетами и более 140 БПЛА\n\n«К сожалению, массированные удары по Украине продолжаются – атаки осуществляются волнами, фактически, начиная со вчерашнего вечера. Под ударом Киев и область, Запорожье. Целями также являются города Днепропетровской, Полтавской, Черкасской областей, других регионов нашей страны. К сожалению, есть погибшие. На",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/PV5FIrLbNx4RyzqV3ikucJBMRtJg8zWjUIw021xpb-kxKWjiJKJwIKrtUifVQn2nmF7xU9pr4jkvi9LfRdYcJ-gTzkJ5tjf3uE8qLdovIeGjmp0nuqZecMr6t-q4j8VRK_XzxivG_D-Nb9yqKWvGFvkWef9CyI0m3UOpk9CseI2uKrFbhZR2QFwTvcl5RJ8dq4sPKwHWLr8nvNeAnm7QTXXPlIkBBb501-DtXh_Y0B-EwT0_mfHhZLw328Ct3mV3va9HG7bs_v7SNAaoe9ZXQpVMj8hdIeR2JDsFmU2LtuT4YY7hrFMYIB8tMbMGoC_hMwg7ayJD-ye2TRH0aOha1Q"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"dsns_telegram/83764/vinnytsia",
@@ -100127,7 +100145,7 @@
 {
 "id":"VA_Kyiv/23583/kyiv",
 "first_t":"2026-12-23T08:05:45+00:00",
-"last_t":"2026-12-23T08:05:45+00:00",
+"last_t":"2026-12-23T08:35:26+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -100137,7 +100155,11 @@
 "targets":[
 "energy"
 ],
-"weapons":[],
+"weapons":[
+"drone",
+"glide bomb",
+"missile"
+],
 "reports":[
 {
 "ch":"VA_Kyiv",
@@ -100159,6 +100181,16 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"astrapress",
+"id":134699,
+"t":"2026-12-23T08:35:26+00:00",
+"url":"https://t.me/astrapress/134699",
+"text":"Зеленский: со вчерашнего дня Россия атаковала Украину почти 30 ракетами и более 140 БПЛА\n\n«К сожалению, массированные удары по Украине продолжаются – атаки осуществляются волнами, фактически, начиная со вчерашнего вечера. Под ударом Киев и область, Запорожье. Целями также являются города Днепропетровской, Полтавской, Черкасской областей, других регионов нашей страны. К сожалению, есть погибшие. На",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/PV5FIrLbNx4RyzqV3ikucJBMRtJg8zWjUIw021xpb-kxKWjiJKJwIKrtUifVQn2nmF7xU9pr4jkvi9LfRdYcJ-gTzkJ5tjf3uE8qLdovIeGjmp0nuqZecMr6t-q4j8VRK_XzxivG_D-Nb9yqKWvGFvkWef9CyI0m3UOpk9CseI2uKrFbhZR2QFwTvcl5RJ8dq4sPKwHWLr8nvNeAnm7QTXXPlIkBBb501-DtXh_Y0B-EwT0_mfHhZLw328Ct3mV3va9HG7bs_v7SNAaoe9ZXQpVMj8hdIeR2JDsFmU2LtuT4YY7hrFMYIB8tMbMGoC_hMwg7ayJD-ye2TRH0aOha1Q"
 }
 ],
 "district":null,
@@ -100166,7 +100198,7 @@
 "official":[
 "VA_Kyiv"
 ],
-"sources":2
+"sources":3
 },
 "followups":1
 },
@@ -100340,16 +100372,20 @@
 {
 "id":"suspilnezaporizhzhya/66655/zaporizhzhia",
 "first_t":"2026-12-23T08:20:26+00:00",
-"last_t":"2026-12-23T08:20:39+00:00",
+"last_t":"2026-12-23T08:35:26+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"energy"
+],
 "weapons":[
-"drone"
+"drone",
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -100371,11 +100407,21 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/SuBqgapjNvWSIDwLqvyZ756u_CJRpXSng4tXRnRcf0L6WHYpbOzhlHGpcNA7e3fidkqfMCS-XT5hmS4wq9IWRj6bKerZEO2cKKruTlwYnGq5OZOQJ1_gQP8YR4oETFFF-XEIydGMUTVxagpW16FYyfvsyK6xzYzblrGIqunWMQeAEdLIUjnHHeTkFK4MukK9dChGEb1mu-Oa-EtzHO78UxnrpYYgE2Hr5np_GTSYStxtelXHSZ7lGSPW416O18ikXXyIOd3YTOQFuDAbAMsjkCjNmE2zGOfG30OI4x5ScXelW9rOahc3os1bzV1LfbIUBXDtCOsgArkcYMLQ9ppPUQ.jpg"
+},
+{
+"ch":"astrapress",
+"id":134699,
+"t":"2026-12-23T08:35:26+00:00",
+"url":"https://t.me/astrapress/134699",
+"text":"Зеленский: со вчерашнего дня Россия атаковала Украину почти 30 ракетами и более 140 БПЛА\n\n«К сожалению, массированные удары по Украине продолжаются – атаки осуществляются волнами, фактически, начиная со вчерашнего вечера. Под ударом Киев и область, Запорожье. Целями также являются города Днепропетровской, Полтавской, Черкасской областей, других регионов нашей страны. К сожалению, есть погибшие. На",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/PV5FIrLbNx4RyzqV3ikucJBMRtJg8zWjUIw021xpb-kxKWjiJKJwIKrtUifVQn2nmF7xU9pr4jkvi9LfRdYcJ-gTzkJ5tjf3uE8qLdovIeGjmp0nuqZecMr6t-q4j8VRK_XzxivG_D-Nb9yqKWvGFvkWef9CyI0m3UOpk9CseI2uKrFbhZR2QFwTvcl5RJ8dq4sPKwHWLr8nvNeAnm7QTXXPlIkBBb501-DtXh_Y0B-EwT0_mfHhZLw328Ct3mV3va9HG7bs_v7SNAaoe9ZXQpVMj8hdIeR2JDsFmU2LtuT4YY7hrFMYIB8tMbMGoC_hMwg7ayJD-ye2TRH0aOha1Q"
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

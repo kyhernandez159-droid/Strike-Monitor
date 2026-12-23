@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215309,
-"operatyvnohlep":247576,
+"eyes_everywhere_ua":215311,
+"operatyvnohlep":247577,
 "info_zp":180185,
-"suspilnezaporizhzhya":66655,
+"suspilnezaporizhzhya":66656,
 "yuzhny_front_ZOV":29167,
-"kpszsu":107291,
+"kpszsu":107296,
 "suspilnenews":81483,
-"astrapress":134698,
+"astrapress":134699,
 "zoda_gov_ua":70282,
 "synegubov":28890,
 "dnipropetrovskaODA":34231,
@@ -36,9 +36,9 @@
 "vitaliy_klitschko":8515,
 "suspilnesumy":50012,
 "suspilnemykolaiv":81252,
-"suspilnepoltava":56936,
+"suspilnepoltava":56937,
 "poltavskaODA":79668,
-"suspilnecherkasy":78231,
+"suspilnecherkasy":78232,
 "suspilnekherson":85865,
 "suspilnelviv":30895,
 "belgorod01":106823,
@@ -54,7 +54,8 @@
 "last_t":"2026-12-23T08:20:26Z",
 "major":true,
 "why":[
-"deaths reported"
+"deaths reported",
+"missile / ballistic strike on Zaporizhzhia"
 ],
 "event_ids":[
 "ProZaporizhzhia/5577/zaporizhzhia",
@@ -508,7 +509,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T08:35:19Z",
+"last_run":"2026-12-23T08:40:20Z",
 "errors":[],
 "firms_last":"2026-12-23T08:15:22Z",
 "archive_queue":[],
