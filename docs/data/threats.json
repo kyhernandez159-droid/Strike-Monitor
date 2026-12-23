@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:30:25Z",
+"updated":"2026-12-23T17:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:31:19+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105583",
-"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Хорол."
-},
-{
-"t":"2026-12-16T17:33:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108743",
-"text":"З початку 2026 року правоохоронці зафіксували 209 випадків застосування FPV-дронів по Харкову та приміській забудові, з них 77 — на оптоволокні, розповів в етер"
-},
-{
-"t":"2026-12-16T17:31:51+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56762",
-"text":"Реактивний БпЛА курсом на Хорол. Про це повідомили Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-16T17:37:07+00:00",
@@ -67803,6 +67761,48 @@
 "weapons":[],
 "url":"https://t.me/kharkivlife/163903",
 "text":"Реактивний на Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T17:33:00+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107426",
+"text":"🏍 Група реактивних БпЛА із Сумщини курсом на Полтавщину (Зіньків)"
+},
+{
+"t":"2026-12-23T17:33:00+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107426",
+"text":"🏍 Група реактивних БпЛА із Сумщини курсом на Полтавщину (Зіньків)"
+},
+{
+"t":"2026-12-23T17:33:47+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56952",
+"text":"Група реактивних БпЛА курсом на Зіньків - Повітряні Сили ЗСУ"
 }
 ]
 }
