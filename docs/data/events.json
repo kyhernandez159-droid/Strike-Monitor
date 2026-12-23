@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T21:15:39Z",
+"updated":"2026-12-23T21:20:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106345,7 +106345,7 @@
 {
 "id":"dsns_telegram/83854/zaporizhzhia",
 "first_t":"2026-12-23T20:50:12+00:00",
-"last_t":"2026-12-23T20:50:12+00:00",
+"last_t":"2026-12-23T21:15:47+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -106379,6 +106379,16 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":216140,
+"t":"2026-12-23T21:15:47+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216140",
+"text":"Вибух повʼязаний з ФПВ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -106386,7 +106396,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 },
 "followups":1
 }
