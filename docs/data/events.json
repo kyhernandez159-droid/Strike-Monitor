@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T13:45:20Z",
+"updated":"2026-12-23T13:50:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -102943,7 +102943,7 @@
 {
 "id":"suspilnednipro/75958/dnipro",
 "first_t":"2026-12-23T13:42:54+00:00",
-"last_t":"2026-12-23T13:42:54+00:00",
+"last_t":"2026-12-23T13:47:55+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -102962,10 +102962,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120391,
+"t":"2026-12-23T13:47:55+00:00",
+"url":"https://t.me/dnepr_operativ/120391",
+"text":"❗️Задимлення спостерігається після вибухів у Дніпрі\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/BTX0LqJvvfZJdCNrmrUsjPlsMJZUScqg1eRYy49OdnPjLvB34Jnt-53ve140zeURZSlASaZh_fyKASgt4Ofkmg55gRokBxps1Q3OqPFU3cvhHusc7eaNGJpnc1TD2kGkBbnK9szvm6r7ZFxPZnY55HqLFOa1DsX-XARCfNY-DZUs8G6vZYBLZb76MH10yxtgmtqXNwLhgUOuTIUEEvYy263MgUfCgvitH90TwzTdzKCBWCXgna-_uY88eThWdXrYzyYuiZCDoQM8L17OI_I_5hpYEDsVBkSM3l0GK6tXrfoCifp_sWXfUNrZQrpBkSYv5XjXDF-I4vnRiBtHjTfBIw.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
