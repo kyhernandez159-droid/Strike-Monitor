@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:05:37Z",
+"updated":"2026-12-23T12:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T12:08:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240270",
-"text":"Акустика FPV Космос"
 },
 {
 "t":"2026-12-16T12:19:50+00:00",
@@ -67291,6 +67277,76 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80338",
 "text":"Нагадування він один реактивний ізмаїльський район\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T12:07:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107372",
+"text":"🏍 Одещина: реактивний БпЛА на Ізмаїл зі сходу."
+},
+{
+"t":"2026-12-23T12:08:56+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107373",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
+},
+{
+"t":"2026-12-23T12:08:56+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107373",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
+},
+{
+"t":"2026-12-23T12:07:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163871",
+"text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T12:09:09+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84990",
+"text":"❗Реактивний БпЛА на Ізмаїл зі сходу, повідомили в Повітряних силах."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:05:37Z",
+"updated":"2026-12-23T12:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -101512,7 +101512,7 @@
 {
 "id":"monitorwarr/44423/kyiv",
 "first_t":"2026-12-23T11:49:22+00:00",
-"last_t":"2026-12-23T11:49:54+00:00",
+"last_t":"2026-12-23T12:09:50+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -101541,6 +101541,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81495,
+"t":"2026-12-23T12:09:50+00:00",
+"url":"https://t.me/suspilnenews/81495",
+"text":"У Подільському районі Києва внаслідок атаки РФ загорілися авто на проїжджій частині. Попередньо, є постраждалі, повідомили у КМВА.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -101548,7 +101558,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":2
+"sources":3
 }
 },
 {
@@ -101625,6 +101635,37 @@
 "district":null,
 "confirm":{
 "sources":3
+}
+},
+{
+"id":"vitaliy_klitschko/8520/kyiv",
+"first_t":"2026-12-23T12:06:40+00:00",
+"last_t":"2026-12-23T12:06:40+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8520,
+"t":"2026-12-23T12:06:40+00:00",
+"url":"https://t.me/vitaliy_klitschko/8520",
+"text":"Влучання в Подільському районі в проїжджу частину. Горять автівки.\nЕкстрені служби прямують на місце.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+]
 }
 }
 ]

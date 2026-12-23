@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215483,
-"operatyvnohlep":247725,
-"info_zp":180215,
+"eyes_everywhere_ua":215488,
+"operatyvnohlep":247731,
+"info_zp":180217,
 "suspilnezaporizhzhya":66659,
 "yuzhny_front_ZOV":29175,
-"kpszsu":107371,
-"suspilnenews":81494,
+"kpszsu":107373,
+"suspilnenews":81495,
 "astrapress":134714,
 "zoda_gov_ua":70285,
 "synegubov":28890,
 "dnipropetrovskaODA":34231,
 "odeskaODA":23330,
-"VA_Kyiv":23594,
+"VA_Kyiv":23595,
 "chernigivskaODA":33469,
 "khersonskaODA":74098,
 "dsns_telegram":83793,
@@ -26,14 +26,14 @@
 "bazabazon":51929,
 "shot_shot":103487,
 "suspilne_kharkiv":109133,
-"kharkivlife":163869,
+"kharkivlife":163871,
 "ihor_terekhov":5246,
 "suspilnednipro":75953,
 "dnepr_operativ":120384,
 "vilkul":19202,
-"suspilneodesa":84989,
-"odesa_infoo":80343,
-"vitaliy_klitschko":8519,
+"suspilneodesa":84990,
+"odesa_infoo":80356,
+"vitaliy_klitschko":8520,
 "suspilnesumy":50014,
 "suspilnemykolaiv":81256,
 "suspilnepoltava":56942,
@@ -417,7 +417,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-23T05:00:32+00:00",
-"last_t":"2026-12-23T11:49:22Z",
+"last_t":"2026-12-23T12:06:40Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -431,7 +431,8 @@
 "monitorwarr/44423/kyiv",
 "suspilnenews/81476/kyiv",
 "suspilnenews/81477/kyiv",
-"suspilnenews/81481/kyiv"
+"suspilnenews/81481/kyiv",
+"vitaliy_klitschko/8520/kyiv"
 ],
 "alerted_at":"2026-12-23T05:05:18Z",
 "updates_sent":[]
@@ -526,7 +527,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T12:05:37Z",
+"last_run":"2026-12-23T12:10:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
