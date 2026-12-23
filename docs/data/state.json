@@ -1,23 +1,23 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215530,
-"operatyvnohlep":247769,
+"eyes_everywhere_ua":215534,
+"operatyvnohlep":247773,
 "info_zp":180225,
 "suspilnezaporizhzhya":66663,
 "yuzhny_front_ZOV":29176,
 "kpszsu":107396,
-"suspilnenews":81495,
+"suspilnenews":81496,
 "astrapress":134719,
-"zoda_gov_ua":70289,
-"synegubov":28890,
+"zoda_gov_ua":70290,
+"synegubov":28891,
 "dnipropetrovskaODA":34231,
 "odeskaODA":23330,
-"VA_Kyiv":23597,
+"VA_Kyiv":23598,
 "chernigivskaODA":33469,
 "khersonskaODA":74106,
 "dsns_telegram":83793,
 "Ukrenergo":5776,
-"truexanewsua":151003,
+"truexanewsua":151005,
 "monitorwarr":44428,
 "mod_russia":70225,
 "opershtab23":17362,
@@ -25,7 +25,7 @@
 "exilenova_plus":36265,
 "bazabazon":51941,
 "shot_shot":103488,
-"suspilne_kharkiv":109138,
+"suspilne_kharkiv":109139,
 "kharkivlife":163874,
 "ihor_terekhov":5246,
 "suspilnednipro":75955,
@@ -33,17 +33,17 @@
 "vilkul":19202,
 "suspilneodesa":84991,
 "odesa_infoo":80373,
-"vitaliy_klitschko":8520,
+"vitaliy_klitschko":8521,
 "suspilnesumy":50014,
 "suspilnemykolaiv":81257,
 "suspilnepoltava":56943,
 "poltavskaODA":79682,
-"suspilnecherkasy":78244,
+"suspilnecherkasy":78245,
 "suspilnekherson":85866,
 "suspilnelviv":30902,
 "belgorod01":106828,
 "kurskadm":114521,
-"ivan_fedorov_zp":49518,
+"ivan_fedorov_zp":49519,
 "prozaporizhzhia":5643,
 "AMK_Mapping":42390,
 "GeneralStaffZSU":43263
@@ -422,7 +422,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-23T05:00:32+00:00",
-"last_t":"2026-12-23T12:06:40Z",
+"last_t":"2026-12-23T12:51:07Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -437,7 +437,8 @@
 "suspilnenews/81476/kyiv",
 "suspilnenews/81477/kyiv",
 "suspilnenews/81481/kyiv",
-"vitaliy_klitschko/8520/kyiv"
+"vitaliy_klitschko/8520/kyiv",
+"vitaliy_klitschko/8521/kyiv"
 ],
 "alerted_at":"2026-12-23T05:05:18Z",
 "updates_sent":[]
@@ -532,8 +533,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T12:50:19Z",
-"errors":[],
+"last_run":"2026-12-23T12:55:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-23T12:25:20Z",
 "archive_queue":[],
 "archived":{

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:50:19Z",
+"updated":"2026-12-23T12:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -101640,7 +101640,7 @@
 {
 "id":"vitaliy_klitschko/8520/kyiv",
 "first_t":"2026-12-23T12:06:40+00:00",
-"last_t":"2026-12-23T12:21:16+00:00",
+"last_t":"2026-12-23T12:53:34+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -101706,6 +101706,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81496,
+"t":"2026-12-23T12:53:34+00:00",
+"url":"https://t.me/suspilnenews/81496",
+"text":"Четверо людей загинули у Подільському районі столиці, де сталося влучання у проїжджу частину і горіли 14 автомобілів. Про це повідомив міський голова Кличко.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -101713,7 +101723,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":5
+"sources":6
 }
 },
 {
@@ -102100,6 +102110,48 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"vitaliy_klitschko/8521/kyiv",
+"first_t":"2026-12-23T12:51:07+00:00",
+"last_t":"2026-12-23T12:53:46+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8521,
+"t":"2026-12-23T12:51:07+00:00",
+"url":"https://t.me/vitaliy_klitschko/8521",
+"text":"У Подільському районі, де сталося влучання в дорожнє полотно і горіли 14 автомобілів, локалізували пожежу. \nЗа попередньою інформацією четверо людей загинули.",
+"role":"official",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnecherkasy",
+"id":78245,
+"t":"2026-12-23T12:53:46+00:00",
+"url":"https://t.me/suspilnecherkasy/78245",
+"text":"Четверо людей загинули у Подільському районі столиці, де сталося влучання у проїжджу частину і горіли 14 автомобілів. Про це повідомив міський голова Кличко.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+],
+"sources":2
+}
 }
 ]
 }
