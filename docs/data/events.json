@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:05:37Z",
+"updated":"2026-12-23T19:10:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66717,7 +66717,7 @@
 "text":"❗️Открыто движение поездов по Крымскому мосту\n\nЗапущено движение поездов по железнодорожной части Крымского моста, ранее приостановленное в результате атаки вражеских БПЛА.\n\n🦅Минтранс в MAКС",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/KwZT57UuOPvEc8aNtqn8lto5UAPsulgwPa0ig5h0jKHrOtcKItkGGF1Hvr6WgIKTS24xTUiaVrwmrRCJZYumNUbXMX6R3aLR9DLVcwpXXKfIRlj2R4EJ7LhaocCaGjDl6DaUzaTpmmdxd765w5YztMr_K2KiIkOkTdgs0Ko4YoXZ0OZA19Qkp_woLwsbzLI1SO6mgf3e0gRJrfOD9tHZsvAbDl8wPm2FksMFzJVC3OWZNYTb0IfxIttL6O52FYDWNwZqYG7vEzP9HbJ86LVIy2PNWCQJ5Yk5vtdb0M_c7Bj5HK8ADUZRs4iMmtnS5DfHBqf-d-S5RYdtgzFEPmdYqw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/gphCFtq82lkJlYT2zR-4YIkeKf2m0S87Ta1BgMyRoBZpjG7Rgb1jFv0b_lPNNdMlqd67np1SblmVsT9jdCzMU0fwslnrQa-ambHPIGIAOJzVGZjKJoC6rNxiUaTvvtWAJro7GZkqzR2zi_DI5NwTjKNtnL3jrkBPVpoklQNDLT1vucvsGRwY7af6nIYj6AeHJ6MoaH0sqDUTF9ZRnin9fz6SMPTVrLAFZ8TX9iqlbWDDNcQlCWPCIIgHyLueYlr0dXFrGXGTEtg-A4xXaZOGbakoC77RSCA6sMenJYZR_t_hIRuQmT-ckElO1kiIG82nSmFkolri0mKb0AExxUsjsQ.jpg"
 }
 ],
 "district":null,
@@ -105516,7 +105516,7 @@
 },
 {
 "id":"operatyvnohlep/248263/zaporizhzhia",
-"first_t":"2026-12-23T19:04:58+00:00",
+"first_t":"2026-12-23T19:04:50+00:00",
 "last_t":"2026-12-23T19:04:58+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
@@ -105536,10 +105536,22 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":216072,
+"t":"2026-12-23T19:04:50+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216072",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

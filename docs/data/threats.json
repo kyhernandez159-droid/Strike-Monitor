@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:05:37Z",
+"updated":"2026-12-23T19:10:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,46 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T19:08:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206246",
-"text":"Реактивні в області: \n1 Михайло-Лукашеве \n1 Малокатеринівка"
-},
-{
-"t":"2026-12-16T19:08:23+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105590",
-"text":"🏍 Реактивний БпЛА курсом на Житомир."
-},
-{
-"t":"2026-12-16T19:08:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105591",
-"text":"🏍 Реактивний БпЛА над Запоріжжям."
 },
 {
 "t":"2026-12-16T19:15:03+00:00",
@@ -67792,6 +67752,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81268",
 "text":"Реактивний БпЛА з акваторії Чорного моря курсом на Очаків — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-23T19:06:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/216073",
+"text":"Загроза балістики"
+},
+{
+"t":"2026-12-23T19:08:57+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":"Taganrog",
+"lat":47.209,
+"lon":38.936,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/216078",
+"text":"Загроза балістики ще додалась з Таганрогу"
+},
+{
+"t":"2026-12-23T19:06:20+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":null,
+"lat":47.8,
+"lon":40.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248264",
+"text":"Загроза балістики з Ростовської області"
+},
+{
+"t":"2026-12-23T19:06:39+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":null,
+"lat":47.8,
+"lon":40.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44435",
+"text":"Загроза балістики з Ростовської області."
+},
+{
+"t":"2026-12-23T19:06:37+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/163915",
+"text":"Додалась загроза пусків балістики\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
