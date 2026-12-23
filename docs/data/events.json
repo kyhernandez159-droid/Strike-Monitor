@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:45:25Z",
+"updated":"2026-12-23T05:50:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -98884,7 +98884,7 @@
 {
 "id":"dnipropetrovskaODA/34227/nikopol",
 "first_t":"2026-12-23T05:30:01+00:00",
-"last_t":"2026-12-23T05:33:37+00:00",
+"last_t":"2026-12-23T05:49:01+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -98931,6 +98931,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/df-csjnko3XtPnQt2Yq_fQVBqVnYkBtlhCNkeMcd6_G1nKWlqCajktvTaRpBOGWqf_OG3CPVTDUptQLfqbDcv9OxrkZ-aYwa8oRzaD8jvwr8BgzqVkY_j2W_Of8qUoTXYm0BXaqDh1nJBmaqJF26tBfLY-GbLLgTFOhBWRIwt-6R0nn-xdoIW6PBCt30ae_gnvJxeHORrv2UWNT3BT-SCx_-q_97t2dyy4HDFj-mRwlRByJ2JMr8-KyYCB9nxa4RqQhbyrHWU6tkpqKeazgY3d_NhMRnI5wri1nz3PYQgFSoK21bhewVXI1oWMas85ejESpinB5gSdroWWSQhc0w6w.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/vilkul/19201"
+},
+{
+"ch":"astrapress",
+"id":134677,
+"t":"2026-12-23T05:49:01+00:00",
+"url":"https://t.me/astrapress/134677",
+"text":"Один человек погиб, еще один пострадал в результате российских атак в Днепропетровской области, — ОВА\n\n«Никопольский район. В Томаковской общине в результате удара авиабомбой погибла 58-летняя женщина. Повреждены шесть частных домов и пять автомобилей. Также российские войска атаковали Никополь, Марганец, Покровскую и Червоногригоровскую общины.\n\nДнепровский район. В Сурско-Литовской общине постра",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Qses9L75ZaOI9D8NxSdhGrkj-o7pI7nz_Y7ld5ACSNa7JAxmR6kPuxkcUM9rGPn9qhyfLdpPExM7US68PZ26J2pEImNyeU55wIK-lx-D1QpSBXhY4uGBtrZaHyl_SsO_x1MPKXU6S4SyKtL_-FPduqlpHDUFSTcrU5NfCKI9vt_JUMZs6C4iasrZOhftm4N554S87o7m-9PqTnxe25S9UlO4gKNYbF4bITiu63aj1qALKAmSc7sMd_9uJMvzrrRuAiy27cccjf8XyVs1SIQwvPHOzaTPBNfIJ6LBTA5Gcnznyn25oSBu0fuT5-y7sQlFxXke7Qwk1USSt26vIs2znw.jpg"
 }
 ],
 "district":null,
@@ -98939,7 +98949,7 @@
 "dnipropetrovskaODA",
 "vilkul"
 ],
-"sources":3
+"sources":4
 }
 },
 {

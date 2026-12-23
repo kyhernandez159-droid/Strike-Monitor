@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:45:25Z",
+"updated":"2026-12-23T05:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T05:48:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205533",
-"text":"Молнія над Біленьким"
 },
 {
 "t":"2026-12-16T05:51:55+00:00",
@@ -63571,6 +63557,20 @@
 ],
 "url":"https://t.me/kpszsu/107226",
 "text":"🏍 Реактивні БпЛА на півночі Дніпропетровщини, курс на захід."
+},
+{
+"t":"2026-12-23T05:47:25+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163848",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
