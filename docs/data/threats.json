@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:20:21Z",
+"updated":"2026-12-23T10:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,76 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T10:20:57+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105510",
-"text":"🏍 Київ: реактивний БпЛА на Дарницю/Бортничі"
-},
-{
-"t":"2026-12-16T10:23:45+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105511",
-"text":"🏍 Київ: реактивний БпЛА на Жуляни"
-},
-{
-"t":"2026-12-16T10:24:43+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vilkul/19091",
-"text":"ДЕСЬ НА ПІВНІЧНО-СХІДНОМУ НАПРЯМКУ ФРОНТУ, НЕДАЛЕКО ВІД КОРДОНУ.\nНАША СЛАВЕТНА 17-ТА\n \nВкотре побував у воїнів 17-ї окремої важкої механізованої Криворізької бр"
-},
-{
-"t":"2026-12-16T10:24:43+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":"Sloviansk",
-"lat":48.852,
-"lon":37.605,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vilkul/19091",
-"text":"ДЕСЬ НА ПІВНІЧНО-СХІДНОМУ НАПРЯМКУ ФРОНТУ, НЕДАЛЕКО ВІД КОРДОНУ.\nНАША СЛАВЕТНА 17-ТА\n \nВкотре побував у воїнів 17-ї окремої важкої механізованої Криворізької бр"
-},
-{
-"t":"2026-12-16T10:25:05+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105512",
-"text":"🏍 Київщина: реактивний БпЛА на Вишневе"
 },
 {
 "t":"2026-12-16T10:28:43+00:00",
@@ -66378,6 +66308,20 @@
 ],
 "url":"https://t.me/kpszsu/107347",
 "text":"🏍 Реактивний БпЛА у напрямку Луцька з півночі."
+},
+{
+"t":"2026-12-23T10:19:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215393",
+"text":"Розумівка ФПВ"
 }
 ]
 }
