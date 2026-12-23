@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:30:23Z",
+"updated":"2026-12-23T20:35:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,60 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-16T20:33:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206374",
-"text":"2 БпЛА над Космосом!"
-},
-{
-"t":"2026-12-16T20:31:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240814",
-"text":"БпЛА на Космос \n\nМожливо звичайний мопед"
-},
-{
-"t":"2026-12-16T20:33:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/240816",
-"text":"Реактивні:\n\n1 Заводи \n1 Кічкас \n1 Матвіївка \n1 Центр"
-},
-{
-"t":"2026-12-16T20:31:08+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8226",
-"text":"Внимание! Аннинский и Таловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от"
-},
-{
 "t":"2026-12-16T20:35:49+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1352,18 +1298,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/206388",
 "text":"Піски/Космос укриття по звич шахедам"
-},
-{
-"t":"2026-12-16T20:34:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/240819",
-"text":"Реактивні\n\n1 Володимирівське \n1 малий \n1 ДД \n1 Заводи"
 },
 {
 "t":"2026-12-16T20:39:30+00:00",
