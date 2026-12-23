@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:15:23Z",
+"updated":"2026-12-23T14:19:45Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67513,6 +67513,44 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/215637",
 "text":"Реактивний на Максимівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-23T14:16:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215641",
+"text":"Реактивні:\n1 на Вільнянськ\n1 Самійлівка\n1 Новояковлівка\n1 Комишуваха"
+},
+{
+"t":"2026-12-23T14:18:25+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215643",
+"text":"Реактивні:\n1 Новоіванівка\n1 Любицьке \n1 на Софіївку з Дніпропетровщини"
+},
+{
+"t":"2026-12-23T14:14:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66669",
+"text":"Між дронами й боргами: як виживає прифронтове фермерство \n\nАграрії Запорізької області опинилися під подвійним ударом — російських FPV-дронів у полі та цінового"
 }
 ]
 }
