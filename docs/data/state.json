@@ -576,8 +576,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T22:25:33Z",
-"errors":[],
+"last_run":"2026-12-23T22:30:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-23T21:55:17Z",
 "archive_queue":[],
 "archived":{
