@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:15:20Z",
+"updated":"2026-12-23T05:20:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T05:16:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240024",
-"text":"Від Дубовки на Калантирівку 🏍 БпЛА"
-},
-{
-"t":"2026-12-16T05:19:08+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105453",
-"text":"🏍 Реактивний БпЛА на північ Київщини з Чернігівщини."
-},
-{
-"t":"2026-12-16T05:19:08+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105453",
-"text":"🏍 Реактивний БпЛА на північ Київщини з Чернігівщини."
 },
 {
 "t":"2026-12-16T05:24:21+00:00",
@@ -63655,6 +63613,86 @@
 ],
 "url":"https://t.me/kpszsu/107218",
 "text":"🏍 Реактивні БпЛА на сході Одещини, курс на Вінниччину.\n🏍 Реактивні БпЛА на схід Київщини з Черкащини.\n🏍 Реактивний БпЛА на лінії розмежування Черкащини та Вінни"
+},
+{
+"t":"2026-12-23T05:19:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215183",
+"text":"Виліз невстановлений БпЛА до Бабурки з півдня"
+},
+{
+"t":"2026-12-23T05:19:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247508",
+"text":"БпЛА на Хортицький з Півдня летить"
+},
+{
+"t":"2026-12-23T05:15:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107219",
+"text":"🏍 Реактивний БпЛА повз Димер в напрямку Києва."
+},
+{
+"t":"2026-12-23T05:14:46+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23577",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-23T05:16:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79997",
+"text":"Подільський район два реактивних \nСаврань 1й\nДмитрівське. Червоний яр 2й\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T05:18:10+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79999",
+"text":"Подільський район один реактивний залишився Бокове\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

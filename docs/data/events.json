@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:15:20Z",
+"updated":"2026-12-23T05:20:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -98789,6 +98789,17 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/I9eb89wJDczGxy1RQqpSVP_Iu-xz_fawqG7UhVuxdAxUzbf9Wnn5Gz_jCHjQG1CZCKk9CmgSKjH2h3Hl4VDqbup3yT1dCBb8pPRyFp1o2iV-JrJpYgtfYD2nI_cUF-vTzOq6ki49QMsOM-Tri927bMF2kRdrQtnQZmLxS0Qc0waH5Qk_lcMiYsSXGIKY7c0Ig1fqTHcy9bA1X4qGylBgUEfV6B1EiMeHy7_PhWV8p9R9FsTNJAypoOVhX8KjKhWwYgwZtNsWWPyWMh9_KmHFNpVg52JhJmnXq5tfXUIBQxAW6XG4FwA-wuqD_G7Fo22D1OAYixWdH-gHdnoqLd6Xjw.jpg"
+},
+{
+"ch":"astrapress",
+"id":134668,
+"t":"2026-12-23T05:18:16+00:00",
+"url":"https://t.me/astrapress/134668",
+"text":"До двух возросло число погибших в результате российской атаки в Киеве, еще 18 пострадали, — ГСЧС\n\n«Количество погибших увеличилось до 2 человек, еще 18 пострадали в результате российской атаки. В настоящее время последствия обстрела зафиксированы в 4 районах столицы. В Дарницком районе на месте вражеского удара по территории частного сектора, где горели жилые дома, обнаружили одного погибшего. По ",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nRhVoyV05Ot8AvKHotX8FqmAnrNbz3Bm5TiTu3nzEmnZmnj03SI0k0EI4uJjf03xS6WdGbAdnIp2ySpz37NXJAinFAdrnzdZjr4YCcHWMoZSJzzDMbhpxQP4OBOlxOFiZ795uWIgep4wfodzAnha9ljyxuvXGa_ftW_QOE-KSHDKjcMXMzajjdc2cBPSsV75ZQVpDMbhivkSRisTNbiDoR1HxmRN5xRHSupwe7XxA5v4pWaJQxIKsLA_Bxm8MHXlgmjaqePn_sfFlVrHeq_EBfJvn4Y9Vi7hvFDibGUPtxYZPBmp7qeooknIIgWmuKELxrWm11TeTHvNdyRNqxXBDw.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -98796,8 +98807,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"suspilneodesa/84973/odesa",
@@ -98830,7 +98842,7 @@
 },
 {
 "id":"suspilneodesa/84974/odesa",
-"first_t":"2026-12-23T05:13:26+00:00",
+"first_t":"2026-12-23T05:08:06Z",
 "last_t":"2026-12-23T05:13:26+00:00",
 "place_key":"odesa",
 "city":"Odesa",
@@ -98852,10 +98864,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1468943,
+"t":"2026-12-23T05:08:06Z",
+"url":"https://suspilne.media/odesa/1468943-v-odesi-cerez-ataku-rf-poskodzeni-zitlovij-budinok-ta-infrastruktura/",
+"text":"В Одесі через атаку РФ пошкоджені житловий будинок та інфраструктура. РФ атакувала Одесу 22 та 23 грудня: один з ударів пошкодив інфраструктуру, інший — житловий будинок. У міській військовій адміністрації не повідомляли про поранених і загиблих",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
