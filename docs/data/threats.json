@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:50:21Z",
+"updated":"2026-12-23T11:55:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,46 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T11:50:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205829",
-"text":"Молнія на Космос"
-},
-{
-"t":"2026-12-16T11:52:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240265",
-"text":"«Молнія» між Дослідною та Космосом \n\nАктуальна увага по FPV"
-},
-{
-"t":"2026-12-16T11:50:40+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76026",
-"text":"Два реактивних кружать за 90 км напроти Чорноморськ Санжейка\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-16T11:58:17+00:00",
@@ -67266,6 +67226,49 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80322",
 "text":"Переморське реактивний він ще в морі\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T11:50:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215465",
+"text":"Дослідна ФПВ"
+},
+{
+"t":"2026-12-23T11:50:29+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247708",
+"text":"Ще балістика на Київ"
+},
+{
+"t":"2026-12-23T11:51:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247710",
+"text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
 }
 ]
 }
