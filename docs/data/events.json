@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:50:21Z",
+"updated":"2026-12-23T16:55:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -104674,6 +104674,33 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/YKe66dcD9VJC8PRKwQ0BiOA0cTcATnA81lhEq8ll2JCQoo2jsNJz752SIUSx9h6HiUBxpG8Du3h4_ZKQkHLhLldSBo5m5XVhheSRJ6Ik4rDxmMTF4FHRMSTthNIylE51ubeH9tAj4Egm-mIk8yDaZaSVvnBXzsMYTds6AK-RbzyAU6Wo-VRvILgU69RZJvLeJ82yQyW95qZe7qzPD6NlZyjYOlGY5B6ITkBbK1r-2QjYuH3wMLLuqqEAV25_n8xbbqPgwOyfN6vVYkSAxFYcpvGeSOahe1dEoadc5eDAt8iC13X3C9WKBSni5L-BZFRuJz84NOrqCmPHki4ScDIWSg.jpg"
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"astrapress/134766/kyiv",
+"first_t":"2026-12-23T16:55:03+00:00",
+"last_t":"2026-12-23T16:55:03+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134766,
+"t":"2026-12-23T16:55:03+00:00",
+"url":"https://t.me/astrapress/134766",
+"text":"Как минимум два человека получили ранения в результате российской атаки на Шевченковский район Киева, — ГСЧС\n\nСообщается, что произошло возгорание в двухэтажном административном здании площадью 800 квадратных метров. Пожарные работают на месте.",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn1.telesco.pe/file/vbWRq7bxukCmEqPB6L8hstcDjVMFxZthpRejzFSmzbievraNz_a9EmyrnEUZHMlcr3NrqQw5i7_kV9NW7Z7AvQVjpx_kiFyI99SCVwRmCc55RO7AYYUzSo2brX8-Jb_3B25dxC8gniQSNexvkKgs7U8ZLtc2_dheda2EudaNBCXIR6fIEaxV0JURPW0H3dxJpOyyD1GjBMjCrSCrOSyW4OZlnZQyH6gB0fScry2EBNxQC4d5QAXergQDG5cFELw5BA9VtEZ_VhbZbynPRRl3Liy8DGc2-8IkaZdukZsP5AdJ8mHBn8iCYthfX9IzONyX02tKFpJ7QrSwgSKJtZHODg"
 }
 ],
 "district":null,
