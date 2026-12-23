@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T08:30:25Z",
+"updated":"2026-12-23T08:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,76 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T08:32:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205688",
-"text":"Новослобідка\nПівденне Селище невідомий БпЛА"
-},
-{
-"t":"2026-12-16T08:31:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240142",
-"text":"Піски – уважно по БпЛА"
-},
-{
-"t":"2026-12-16T08:33:47+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105487",
-"text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Нову Одесу."
-},
-{
-"t":"2026-12-16T08:33:47+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105487",
-"text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Нову Одесу."
-},
-{
-"t":"2026-12-16T08:34:29+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81016",
-"text":"Реактивний БпЛА курсом на Нову Одесу — ПС"
 },
 {
 "t":"2026-12-16T08:37:47+00:00",
@@ -64909,6 +64839,48 @@
 ],
 "url":"https://t.me/suspilnelviv/30895",
 "text":"З учорашнього вечора РФ запустила по Україні майже 30 ракет, понад 140 ударних дронів та авіабомби. Про це повідомив президент Зеленський.\n\nПід ударами опинилис"
+},
+{
+"t":"2026-12-23T08:31:27+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107288",
+"text":"Одещина:\n🏍 реактивний БпЛА на Сергіївку, Затоку із заходу."
+},
+{
+"t":"2026-12-23T08:31:58+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107289",
+"text":"🚀 Крилата ракета на Сумщині"
+},
+{
+"t":"2026-12-23T08:33:40+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107291",
+"text":"🏍 Реактивні БпЛА на Миколаївщину з півдня."
 }
 ]
 }
