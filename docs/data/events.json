@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:00:30Z",
+"updated":"2026-12-23T14:05:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -102660,7 +102660,7 @@
 {
 "id":"astrapress/134733/kyiv",
 "first_t":"2026-12-23T13:28:27+00:00",
-"last_t":"2026-12-23T13:31:37+00:00",
+"last_t":"2026-12-23T13:56:13Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -102692,11 +102692,21 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/DpPt4s4OKMIYDfqEO7eD_ZSt00O9LI6rK_uCR5ibzGSdtvrP0iw0jxQU-6A6YC9SIvY7ComV9EMX6dCGb54pFRaAlPcOFOOHYkuptaXkJRNqRi1csDG7pfk8XdVQg8e40-c7V5AdAbA2IQJt4_VS-k2GTKSYKA2QxTKDtfmM0fLvyKNdpInfl1LQrIgdM0ZYgqxKGcKOGGMKDLmtahQ2NI4wtyUdyYoOfM5e688scEK7r3ahKcv2-zkqZXHNBfYPatLfVz8ZIVL_bacWyYXgVaoUJ3blct1Cadc4hil58_52SlSJru7vqAPdyk1Zb9p7ZvlD7NT8dBT3NjQgsjJFSQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1469227,
+"t":"2026-12-23T13:56:13Z",
+"url":"https://suspilne.media/kyiv/1469227-rosiani-vdarili-po-podilskomu-mostu-u-kievi-zaginuli-ludi/",
+"text":"Росіяни вдарили по Подільському мосту у Києві: загинули люди. Російські війська удень, 23 грудня, завдали удару по Подільському мосту у Києві. Внаслідок атаки загинули п'ятеро людей. Загорілися 14 автомобілів",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -102904,7 +102914,7 @@
 {
 "id":"khersonskaODA/74108/kherson",
 "first_t":"2026-12-23T13:39:47+00:00",
-"last_t":"2026-12-23T13:39:47+00:00",
+"last_t":"2026-12-23T13:55:46Z",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -102927,13 +102937,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1469226,
+"t":"2026-12-23T13:55:46Z",
+"url":"https://suspilne.media/kherson/1469226-dron-rf-atakuvav-58-ricnogo-zitela-hersona-u-seredmisti-vin-poranenij/",
+"text":"Дрон РФ атакував 58-річного жителя Херсона у середмісті: він поранений. 23 грудня російський безпілотник атакував у середмісті 58-річного жителя Херсона. Співробітники поліції доправили його до лікарні. Що відомо про його стан",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "khersonskaODA"
-]
+],
+"sources":2
 }
 },
 {
@@ -103116,7 +103137,7 @@
 {
 "id":"suspilnednipro/75960/dnipro",
 "first_t":"2026-12-23T13:56:46+00:00",
-"last_t":"2026-12-23T13:57:54+00:00",
+"last_t":"2026-12-23T13:58:33Z",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -103151,11 +103172,21 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/EeGsDYauROgEiFna_RbwytDgUom8DLUM2Em09SUAGflLww6d29YW5qAqND-tZIs1SkUTFaGx_n-IXwKQymXgpM8ZdG93niiXRfixMIwhgyFJ0GIt8ueZVW7Bg68KMqu62Jm1F71J_lfTqFihmgCI3CxaBRQokAYMEtHrcDxV_CjNSxQET1Q3nJHlXNilsDxvGO-xP_G3ugHbHPAzKj5qJb_IudAK2qjh4WeO1oNwV6jZgdFekshily6FvW2inuDyNM9NTM5sQhnpR-l5iQLrH3KTc2Nn60p-QTzXtrPxjIFUF7RlxtDqePzs4eJzj16sVcUZnZLizB0L2W5r86i3ng.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120393"
+},
+{
+"ch":"suspilne.media",
+"id":1469234,
+"t":"2026-12-23T13:58:33Z",
+"url":"https://suspilne.media/dnipro/1469234-u-dnipri-vnaslidok-ataki-bpla-gorat-avtomobili/",
+"text":"У Дніпрі внаслідок атаки БпЛА горять автомобілі. У Дніпрі внаслідок атаки безпілотника горять автомобілі. Попередньо, поранена людина. Через атаку на Синельниківщині загинула людина, дитина у тяжкому стані",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
