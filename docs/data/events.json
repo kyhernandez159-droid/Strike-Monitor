@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:35:19Z",
+"updated":"2026-12-23T16:40:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -102599,8 +102599,12 @@
 "country":"UA",
 "lat":50.907,
 "lon":34.798,
-"targets":[],
-"weapons":[],
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnesumy",
@@ -102611,10 +102615,24 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1469313,
+"t":"2026-12-23T16:19:19Z",
+"url":"https://suspilne.media/sumy/1469313-dosi-ne-mozu-prijti-do-tami-rosijskij-dron-vluciv-u-bagatopoverhivku-v-gluhovi/",
+"text":"«Досі не можу прийти до тями». Жителі Глухова — про пережите під час атаки російського дрона на багатоповерхівку. У Глухові російський безпілотник влучив у багатоповерховий житловий будинок. Вибухова хвиля пошкодила сусідні квартири: вибиті вікна, потрощені балкони, у помешканнях — розкидане скло. Наслідки обстрілу — у матеріалі Суспільного",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"eyes_everywhere_ua/215569/zaporizhzhia",
