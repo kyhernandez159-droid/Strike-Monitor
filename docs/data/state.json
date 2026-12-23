@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215105,
-"operatyvnohlep":247465,
+"eyes_everywhere_ua":215112,
+"operatyvnohlep":247468,
 "info_zp":180138,
 "suspilnezaporizhzhya":66646,
 "yuzhny_front_ZOV":29164,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120367,
 "vilkul":19200,
 "suspilneodesa":84971,
-"odesa_infoo":79777,
+"odesa_infoo":79786,
 "vitaliy_klitschko":8509,
 "suspilnesumy":50010,
 "suspilnemykolaiv":81246,
@@ -44,14 +44,14 @@
 "belgorod01":106815,
 "kurskadm":114498,
 "ivan_fedorov_zp":49516,
-"prozaporizhzhia":5630,
+"prozaporizhzhia":5631,
 "AMK_Mapping":42347,
 "GeneralStaffZSU":43258
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T03:15:02Z",
+"last_t":"2026-12-23T03:24:28Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -229,6 +229,7 @@
 "operatyvnohlep/247175/zaporizhzhia",
 "operatyvnohlep/247432/zaporizhzhia",
 "operatyvnohlep/247465/zaporizhzhia",
+"operatyvnohlep/247468/zaporizhzhia",
 "suspilnezaporizhzhya/66528/zaporizhzhia",
 "suspilnezaporizhzhya/66530/zaporizhzhia",
 "suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -498,8 +499,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T03:20:27Z",
-"errors":[],
+"last_run":"2026-12-23T03:25:20Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-23T03:05:20Z",
 "archive_queue":[],
 "archived":{
