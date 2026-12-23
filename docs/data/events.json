@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:05:18Z",
+"updated":"2026-12-23T07:10:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -99673,6 +99673,37 @@
 "url":"https://t.me/eyes_everywhere_ua/215250",
 "text":"В наслідок удару фпв є 1 постраждалий \nЙому надається швидка допомога",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnenews/81477/kyiv",
+"first_t":"2026-12-23T07:06:02+00:00",
+"last_t":"2026-12-23T07:06:02+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"transport"
+],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81477,
+"t":"2026-12-23T07:06:02+00:00",
+"url":"https://t.me/suspilnenews/81477",
+"text":"Попередньо, війська РФ цілилися у Північний міст у Києві, повідомив міський голова Кличко.\n\nВін додав, що на столицю ще летять ракети і закликав не перебувати на вулиці під час атаки.",
+"role":"national",
 "media":null,
 "thumb":null
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:05:18Z",
+"updated":"2026-12-23T07:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,100 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T07:07:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205573",
-"text":"Новий реактивний від Славгорода до Богданівки"
-},
-{
-"t":"2026-12-16T07:05:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/240070",
-"text":"Ще фото з збиття реактивної бляшанки 😍"
-},
-{
-"t":"2026-12-16T07:09:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240078",
-"text":"Новий 🏍 БпЛА в бік Вільнянська"
-},
-{
-"t":"2026-12-16T07:09:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/178964",
-"text":"😳 Ситуація вчора під час атаки КАБ\n\nУ Запоріжжі внаслідок російських ударів 15 грудня пошкоджено 73 житлові будинки:\n▪️ Шевченківський — 2 багатоквартирні будин"
-},
-{
-"t":"2026-12-16T07:07:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66234",
-"text":"Реактивні БпЛА курсом на Запоріжжя зі сходу — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-16T07:06:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105475",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-16T07:08:56+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kharkivlife/163205",
-"text":"Ще ракети на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T07:10:53+00:00",
@@ -63949,6 +63855,48 @@
 ],
 "url":"https://t.me/vitaliy_klitschko/8511",
 "text":"Попередньо, ворог цілив у Північний міст.\n\nНа місто ще йдуть ракети. \nНе перебувайте на вулицях під час ракетної атаки!"
+},
+{
+"t":"2026-12-23T07:04:38+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107248",
+"text":"🛵 БпЛА з Брянської обл., рф - на північ Сумщини, курсом на Шостку."
+},
+{
+"t":"2026-12-23T07:04:38+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Shostka",
+"lat":51.866,
+"lon":33.48,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107248",
+"text":"🛵 БпЛА з Брянської обл., рф - на північ Сумщини, курсом на Шостку."
+},
+{
+"t":"2026-12-23T07:05:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150969",
+"text":"❗️Київ. Попередньо, ворог цілив у Північний міст, – мер.\n\nНа місто ще йдуть ракети. \n\nУсі деталі зі столиці: https://t.me/+Sv1FuC5oq9E0YzBi"
 }
 ]
 }
