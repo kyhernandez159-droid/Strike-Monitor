@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T21:50:20Z",
+"updated":"2026-12-23T21:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,34 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-16T21:54:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206523",
-"text":"Кушугум уважно по Молнії"
-},
-{
-"t":"2026-12-16T21:55:04+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105609",
-"text":"🏍 Харківщина: Реактивні БпЛА курсом Балаклію, Люботин."
-},
-{
 "t":"2026-12-16T21:56:45+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1298,20 +1270,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/206524",
 "text":"Молнія далі повз Балабине на Піски!"
-},
-{
-"t":"2026-12-16T21:55:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240932",
-"text":"«Молнія» на Кушугум з русла"
 },
 {
 "t":"2026-12-16T21:57:24+00:00",
