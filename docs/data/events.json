@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:45:19Z",
+"updated":"2026-12-23T07:50:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -99845,6 +99845,49 @@
 "url":"https://t.me/info_zp/180171",
 "text":"🤬вибух",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnenews/81480/kyiv",
+"first_t":"2026-12-23T07:47:00+00:00",
+"last_t":"2026-12-23T07:49:34+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81480,
+"t":"2026-12-23T07:49:34+00:00",
+"url":"https://t.me/suspilnenews/81480",
+"text":"«Воно як бахнуло — посипалося абсолютно все. Посипалися вікна, двері в кімнаті», — розповідає мешканка пошкодженого будинку Любов про нічну атаку РФ на Київ.\n\nТим часом міський голова Кличко повідомив про трьох поранених в районі Північного моста внаслідок ранкового обстрілу.",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/eBcs2YGW_4aejdfKy15_fe6qwCYUJBAOQJiLAFvbAeB5V0I3TiTKD92cyiQrYalew1FHX1Tc1ygccc73Xt-Pc4hm6I0DAUosBxRjYpQMsjjAgMLZiLHzpWLcyefD9nPp_b2WWHwS5iEXQPSlBIboPWblQzP5YkFdoQe6l-93px3h3TkQHED4SOHiGjHSD1O5gRCwaQG3coR0C9z92uQCdxAhTg8T7QNBBL5waGbk3hX9ajjAdH6V31_8xK_lfxf1HUcRTdBiI4eBI6HJU7xrN_ClxZJZf9vp_o8Z4nC0gDqmBaG7QCC6j2gn8gpmNH-OQRI4IbgClTPHe8zdkTNqUA"
+},
+{
+"ch":"truexanewsua",
+"id":150974,
+"t":"2026-12-23T07:47:00+00:00",
+"url":"https://t.me/truexanewsua/150974",
+"text":"❗️У Києві – влучання по одному з мостів, – КМВА.\n\nТим часом мер столиці уточнює, що троє людей постраждали в районі Північного моста. У столиці продовжують лунати вибухи, місто під атакою реактивних дронів.\n\nУсі деталі з Києва: https://t.me/+Sv1FuC5oq9E0YzBi",
+"role":"national",
 "media":null,
 "thumb":null
 }
