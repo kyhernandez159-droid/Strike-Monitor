@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T23:55:20Z",
+"updated":"2026-12-23T00:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -98158,6 +98158,7 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
+"civilian",
 "energy",
 "industry",
 "residential"
@@ -98207,6 +98208,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/K6-rsMupLGgqJi_79241YMiA-chfooMnLXL0ARwdNAmkiHS3MwsgAsbB3kB4KA1w_M1-_TGYwC2iYD5GZfeSqmjpy_B_6og4jbi9PoRxV26zaUTpj1T3twxsqZEmwnz8GyprVijTPqdQ22eqzi5uJcGDdW6TsSca3k1WqVv2-3jrIxB61saq6BcB2IWr8AQ_-VgB9LhsafFuNqoXYyB6OP8yhaelNT_YDf0cyYKppQGVTd0Fi_t-pTLGOtS0ESYDW0l8vhl3knkBpivs-g7-73XR1o09WoUP8xVA465haHOn0lDMrvZKMQFyLFfeAL5sdTem6AxayOipNKBGxxSgOg.jpg",
 "followup":true
+},
+{
+"ch":"astrapress",
+"id":134657,
+"t":"2026-12-22T23:59:22+00:00",
+"url":"https://t.me/astrapress/134657",
+"text":"Один человек погиб, одиннадцать пострадали в результате баллистической атаки на Киев. Последствия зафиксированы в пяти районах украинской столицы, — ГСЧС\n\nВ Дарницком районе в результате российского удара получили повреждения жилые дома на общей площади 350 кв. м. Два человека спасены, один из них передан медикам, сообщили в ГСЧС.\n\nВ Святошинском районе в результате ракетного удара в пятиэтажном ж",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/EQ5CRHVyHnXLAZWwdX7IKMlHysoreaBnqKADSd0ZzdfeFzFA2nGV0AdBMAfuGuU4kjE-TCLyH1gBW9Pn_I0g68r6EsrpI3JGNig_yYLMctGcP5kAyVhAagb9xJa6WK4yYixK6WOgIFzNOJJfP0LC6TPTMP9m3nogMHg4nOD33GMen_ajiKMeC49ZsjfRh-ddAqgdg0KVAZPrzdCldqCMfW97UO48RfmcEcLlQrptj-xIcvzBKRMiLkU_sTcFAl4lQZgME_aOUCjqs67O_0X1bDmvUWgD7WhSldN96oGExgztO46UwRmMudxOO_srklbo2r7W9oxBCVC6_lXcG77GNg.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -98217,7 +98229,7 @@
 "dsns_telegram"
 ]
 },
-"followups":2
+"followups":3
 },
 {
 "id":"info_zp/180137/zaporizhzhia",

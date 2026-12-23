@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-22T23:55:20Z",
+"updated":"2026-12-23T00:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,46 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-15T23:56:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205317",
-"text":"Ще Реактивний через ТОТ Веселе на Василівку",
-"avn":null
-},
-{
-"t":"2026-12-15T23:56:57+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":"Kropyvnytskyi",
-"lat":48.508,
-"lon":32.262,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105402",
-"text":"🏍 Реактивний БпЛА над Кропивницьким. Перебувайте в укриттях!",
-"avn":null
-},
-{
-"t":"2026-12-15T23:57:22+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/gusev_36/8210",
-"text":"Отбой ракетной опасности в регионе!",
-"avn":null
 },
 {
 "t":"2026-12-16T00:01:09+00:00",
@@ -63531,6 +63491,18 @@
 ],
 "url":"https://t.me/odesa_infoo/79649",
 "text":"Обычные шахеды карусель у острова змеиный 4шт\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-22T23:59:27+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214927",
+"text":"Реактивний з Донеччини на Пологи"
 }
 ]
 }
