@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T09:50:20Z",
+"updated":"2026-12-23T09:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,104 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T09:53:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66247",
-"text":"Реактивний БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-16T09:52:15+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105500",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Седнів."
-},
-{
-"t":"2026-12-16T09:53:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105501",
-"text":"🏍 Реактивний БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-16T09:54:34+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105502",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Лугини/Бучмани."
-},
-{
-"t":"2026-12-16T09:50:32+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108634",
-"text":"Реактивний БпЛА курсом на Харків з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-16T09:52:33+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108636",
-"text":"Знову удар дрона прийшов по Київському району — в район щільної житлової забудови, повідомив міський голова Ігор Терехов"
-},
-{
-"t":"2026-12-16T09:54:54+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/poltavskaoda/79086",
-"text":"🛑 Із вересня постачання антибалістики затягуються. \n\nМи не могли отримати необхідну кількість ракет-перехоплювачів, на які вже забезпечили фінансування від євро"
 },
 {
 "t":"2026-12-16T09:56:22+00:00",
@@ -66342,6 +66244,70 @@
 ],
 "url":"https://t.me/suspilnepoltava/56940",
 "text":"БпЛА в напрямку Полтави з півночі. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-23T09:52:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215368",
+"text":"Реактивний з Донецька на Покровське \nДалі ймовірно до нас"
+},
+{
+"t":"2026-12-23T09:51:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247622",
+"text":"Невстановлений БпЛА над Космосом"
+},
+{
+"t":"2026-12-23T09:50:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109125",
+"text":"Чотири модульні укриття встановили в Малоданилівській громаді Харківщини. Їх розмістили поблизу зупинок громадського транспорту на автошляхах у напрямку Харкова"
+},
+{
+"t":"2026-12-23T09:54:34+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42387",
+"text":"Russia has completed their massive combined missile and drone attack on Ukraine, which was the largest to target Kyiv in several months.\n\nThe following was laun"
+},
+{
+"t":"2026-12-23T09:54:34+00:00",
+"region":"Kursk",
+"country":"RU",
+"city":"Kursk",
+"lat":51.73,
+"lon":36.193,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42387",
+"text":"Russia has completed their massive combined missile and drone attack on Ukraine, which was the largest to target Kyiv in several months.\n\nThe following was laun"
 }
 ]
 }

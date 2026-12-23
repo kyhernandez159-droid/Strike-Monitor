@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T09:50:20Z",
+"updated":"2026-12-23T09:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100715,7 +100715,7 @@
 {
 "id":"suspilnepoltava/56939/region:Poltava",
 "first_t":"2026-12-23T09:38:54+00:00",
-"last_t":"2026-12-23T09:40:20+00:00",
+"last_t":"2026-12-23T09:49:27Z",
 "place_key":"region:Poltava",
 "city":null,
 "region":"Poltava",
@@ -100737,7 +100737,7 @@
 "text":"У Нехворощанській громаді Полтавського району зафіксували падіння російського БпЛА на відкритій місцевості. Вибуховою хвилею та уламками пошкодило скління вікон прилеглих будинків та лінію електропередач. Станом на зараз, звернень до екстрених служб щодо травмованих не надходило, повідомив начальник Полтавської ОВА Віталій Дяківнич",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/AWfeO88Gb45v6AEQ3sHZzh8kUL7hwqlHY4cVtOSBZbYtNKcjKtJZ9zVb11jglJYXkSJ-BIbdwZJJOz4BL9h25VpRxjFVcMzuz7fi24RRbphwEO_sXyN10ruxR_D_X1gtdbgFhy--YzcUhZ8J08EMAc_Aacvh1hoIISZEaUwkjh7Ao8FmbcTJqiZ_nvnrwo48dlnSodZztEcs5QHdCiABrKv5Rsh0CijCbY8gdrWV3pDwKcM2Cs41JIZ4CDSmD-j3eSyKvuv-R2qlcPQ4Koxkc124_86fiL_KRwu9urjjUAI2Dw_UHwo33B2zNvtopp8V4FU1QHC68UQUJSiqONBcEw.jpg"
 },
 {
 "ch":"poltavskaoda",
@@ -100748,6 +100748,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1469051,
+"t":"2026-12-23T09:49:27Z",
+"url":"https://suspilne.media/poltava/1469051-na-poltavsini-vpav-rosijskij-bpla-poskodzeni-budinki-ta-linia-elektroperedac/",
+"text":"На Полтавщині впав російський БпЛА: пошкоджені будинки та лінія електропередач. У Нехворощанській громаді Полтавського району впав російський БпЛА. Вибухова хвиля та уламки пошкодили вікна прилеглих будинків і лінію електропередач",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -100755,7 +100765,7 @@
 "official":[
 "poltavskaoda"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
