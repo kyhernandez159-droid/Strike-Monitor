@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:50:24Z",
+"updated":"2026-12-23T10:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,76 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T10:51:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240224",
-"text":"Піски/Розумівка/НХ – уважно по «Молнія»/FPV"
-},
-{
-"t":"2026-12-16T10:51:04+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105519",
-"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Летичів/Деражню."
-},
-{
-"t":"2026-12-16T10:51:49+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105520",
-"text":"🏍 Реактивний БпЛА курсом на Кривий Ріг."
-},
-{
-"t":"2026-12-16T10:53:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105521",
-"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-16T10:54:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205783",
-"text":"БпЛА на Піски"
 },
 {
 "t":"2026-12-16T10:59:07+00:00",
@@ -66404,6 +66334,32 @@
 ],
 "url":"https://t.me/kharkivlife/163861",
 "text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T10:54:27+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107350",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Ширяєве."
+},
+{
+"t":"2026-12-23T10:51:41+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80209",
+"text":"Реактивний з Миколаєва курсом Петрівка Іванівка\nПоки він один\n🇺🇦Канал | чат | связь"
 }
 ]
 }
