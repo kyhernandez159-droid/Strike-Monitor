@@ -29,10 +29,10 @@
 "kharkivlife":163847,
 "ihor_terekhov":5246,
 "suspilnednipro":75935,
-"dnepr_operativ":120367,
+"dnepr_operativ":120368,
 "vilkul":19200,
 "suspilneodesa":84972,
-"odesa_infoo":79940,
+"odesa_infoo":79948,
 "vitaliy_klitschko":8509,
 "suspilnesumy":50010,
 "suspilnemykolaiv":81246,
@@ -503,10 +503,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T04:50:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-23T04:55:18Z",
+"errors":[],
 "firms_last":"2026-12-23T04:10:19Z",
 "archive_queue":[],
 "archived":{

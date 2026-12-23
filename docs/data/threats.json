@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:50:20Z",
+"updated":"2026-12-23T04:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,30 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T04:53:22+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205443",
-"text":"Новий реактивний з Херсонщини курсом до Вищетарасівки (Дніпропетровщина)"
-},
-{
-"t":"2026-12-16T04:53:22+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205443",
-"text":"Новий реактивний з Херсонщини курсом до Вищетарасівки (Дніпропетровщина)"
 },
 {
 "t":"2026-12-16T05:01:47+00:00",
@@ -63627,6 +63603,30 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79923",
 "text":"З Миколаєва реактивний на Виноградне\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T04:53:34+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79944",
+"text":"Реактивний 1 цей сектор обережно\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T04:53:36+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79945",
+"text":"З Миколаєва РЕАКТИВНИЙ на Петрівку Ряснопіль залетів\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
