@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:35:20Z",
+"updated":"2026-12-23T14:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T14:36:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206034",
-"text":"По всій Україні чисто по реактивним\n\nЛише у нас 4 реактива кружляють 😬"
 },
 {
 "t":"2026-12-16T14:46:12+00:00",
@@ -67669,6 +67657,86 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80380",
 "text":"Цей сектор обережно реактивний один висота 100 м\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T14:35:03+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215665",
+"text":"Реактивні:\n1 Новогупалівка\n1 повз Орлівське, руслом на південь\n1 на Новомиколаївку з Дніпропетровщини"
+},
+{
+"t":"2026-12-23T14:36:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215667",
+"text":"Молнія над космосом\nНа піски\nКружляє над пісками"
+},
+{
+"t":"2026-12-23T14:38:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215668",
+"text":"Реактивний на Володимирівське"
+},
+{
+"t":"2026-12-23T14:35:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247891",
+"text":"FPV Піски"
+},
+{
+"t":"2026-12-23T14:36:01+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70230",
+"text":"Разнесли на марше\n\n💥 Расчеты ударных БПЛА группировки «Днепр» подорвали транспорт с личным составом ВСУ на правобережье Днепра в Херсонской области.\n\n#ВойскаБПС"
+},
+{
+"t":"2026-12-23T14:36:01+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70230",
+"text":"Разнесли на марше\n\n💥 Расчеты ударных БПЛА группировки «Днепр» подорвали транспорт с личным составом ВСУ на правобережье Днепра в Херсонской области.\n\n#ВойскаБПС"
 }
 ]
 }
