@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:50:21Z",
+"updated":"2026-12-23T05:55:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -99099,6 +99099,28 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/kuMVyoABBnfyyPwKb-HQQp19HMshsvH803vdb1BUxoxw17VX-5tyHsUo6_JXgX-_igqWmGtfOO2LtLo-DN0Yl49RchjBVfyh1hj0auffqRRXr-wFZe6ba0iQ0YYgqYCcnxFgSJ8g-VUjep0KO2os3F6yqguvce82G3uS2pEP6SxzPQxgfGEfunncWiLBPJrX-ml19pzbUyxmqNrba1MqrljKP9QIzDJeQ2M8xbtL6dG9-cS1v51D3EvZEqDIm7FcER7Pt9FtYve5sxEwTExcR_piolKa1WjTOhhcwGK6GxhIBrjLuTSzG7l_ZrIgMW_wk24dgGzU50oGJomOwmPr-w",
 "followup":true
+},
+{
+"ch":"info_zp",
+"id":180149,
+"t":"2026-12-23T05:53:44+00:00",
+"url":"https://t.me/info_zp/180149",
+"text":"❗️Кількість загиблих внаслідок вчорашніх російських ударів зросла до 7 людей, — МВС\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/No_Vd8-Obt3ba_7YoE_X75mTCNY2CEJizswvFB_FVBuBYRcBBn_cIbV8sf8QqehA12XaJDxm9PZyrP5bmfmnp7-6V5f-kGU4Gbe15JNwj5Gf61SBgfEQYZJQIfDVA99GtNrEnIYm3dlHR8fNZ6T5itsnrH8FWCZa-_YkFhm_QM5ewrlG0rTnv9SUMJAHKHPu53zL8qsdLPBtUfNImjduDykEc5yb1uL6bqruiowAiQq2jM7jLhS3sNSAj6dEeOnXhWOJ7M5QLs4_H3vfwH4Z8E18yS4VIpw2RALKkowSZSHK0y5ca0lMtfl6uekntuUJ8veZJu_AjTa8k_DarsjSsA.jpg",
+"followup":true
+},
+{
+"ch":"astrapress",
+"id":134680,
+"t":"2026-12-23T05:54:02+00:00",
+"url":"https://t.me/astrapress/134680",
+"text":"До 7 возросло число погибших в результате российских ударов по Запорожью 22 декабря, — ГСЧС\n\nИз-за утренней атаки ВС РФ по частному сектору в Днепровском районе Запорожья также ранена женщина, возник пожар, повреждены фасады соседних зданий, сообщил и.о. главы Запорожской ОВА Михаил Семикин.\n\n«Пострадавшей оказали медицинскую помощь и госпитализировали», — уточнил он и опубликовал фото последствий",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/v5Ho8fJL6vhwUGwbn5cM12SyBFqtENeoMlvq_WAZ1C66_elB2-dldh7B2ED5GBhyCioxdd3NBeWukmynAp2cYDEyPvKHdPDnbpiM65iqIgklkdhZb-r_HARhBBSP4u5GBARq4ie6cyuYIThm_iAemL9T4C_Z7zyFRCJFCd5yb8RZu4AhavV10zTA9hkMtwkiGGFZ8oea3kJH8SNrl8wIeRA9XOhwWHqhUqfqWwLNPrQyP3YExfbMlTnfJV1VvH6chcC_rfpxqc4-zelaQPiiY4lH40VHfO89NjD-UnuoAtdreL95ZqvuY2In-JPwL4aoccd2uEIzMN0oUPoPk0VwaQ",
+"followup":true
 }
 ],
 "district":"Dniprovskyi",
@@ -99107,9 +99129,9 @@
 "dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":7
+"sources":8
 },
-"followups":1
+"followups":3
 },
 {
 "id":"suspilne.media/1468946/region:Dnipropetrovsk",
@@ -99130,6 +99152,33 @@
 "t":"2026-12-23T05:38:37Z",
 "url":"https://suspilne.media/dnipro/1468946-armia-rf-atakuvala-dva-rajoni-dnipropetrovsini-e-zertvi/",
 "text":"Армія РФ атакувала два райони Дніпропетровщини: є жертви. У ніч проти 23 грудня російська армія атакувала два райони Дніпропетровщини — Нікопольський та Дніпровський. Внаслідок ударів загинула людина, ще одна — поранена",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1468948/vinnytsia",
+"first_t":"2026-12-23T05:53:26Z",
+"last_t":"2026-12-23T05:53:26Z",
+"place_key":"vinnytsia",
+"city":"Vinnytsia",
+"region":"Vinnytsia",
+"country":"UA",
+"lat":49.233,
+"lon":28.468,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1468948,
+"t":"2026-12-23T05:53:26Z",
+"url":"https://suspilne.media/vinnytsia/1468948-u-vinnickij-gromadi-vnaslidok-ataki-rf-e-poskodzenna-civilnoi-infrastrukturi/",
+"text":"У Вінницькій громаді внаслідок атаки РФ є пошкодження цивільної інфраструктури. Внаслідок російської атаки в одному з мікрорайонів Вінницької громади вранці 23 грудня є пошкодження цивільної інфраструктури, повідомив міський голова Сергій Моргунов",
 "role":"web",
 "media":null,
 "thumb":null
