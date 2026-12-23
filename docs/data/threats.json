@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:55:16Z",
+"updated":"2026-12-23T12:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T11:58:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205833",
-"text":"Космос акустично фпв"
-},
-{
-"t":"2026-12-16T11:57:48+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84775",
-"text":"❗Реактивний БпЛА курсом на Затоку, уточнили в Повітряних силах."
-},
-{
-"t":"2026-12-16T12:00:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205835",
-"text":"Молнія на Космос з півдня."
 },
 {
 "t":"2026-12-16T12:01:32+00:00",
@@ -67269,6 +67227,86 @@
 ],
 "url":"https://t.me/operatyvnohlep/247710",
 "text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
+},
+{
+"t":"2026-12-23T11:56:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215471",
+"text":"Реактивний зі сходу на Вільнянськ"
+},
+{
+"t":"2026-12-23T11:55:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247714",
+"text":"Матвіївка невстановлений БпЛА"
+},
+{
+"t":"2026-12-23T11:58:11+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107371",
+"text":"🚀Повторно балістика на Київ!"
+},
+{
+"t":"2026-12-23T11:58:33+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150999",
+"text":"Ще балістика на Київ!\n\nСлідкувати за цілями в режимі онлайн: https://t.me/truexakyiv"
+},
+{
+"t":"2026-12-23T11:58:29+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44426",
+"text":"Балістика на Київ."
+},
+{
+"t":"2026-12-23T12:00:25+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80328",
+"text":"Приморське реактивний \nВилково обережно\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
