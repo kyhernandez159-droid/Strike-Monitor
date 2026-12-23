@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T13:50:21Z",
+"updated":"2026-12-23T13:55:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T13:50:45+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105555",
-"text":"🏍 Київщина: реактивний БпЛА на Гостомель/Вишгород"
-},
-{
-"t":"2026-12-16T13:52:38+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105557",
-"text":"🏍 Київ: реактивний БпЛА в напрямку міста з півночі"
-},
-{
-"t":"2026-12-16T13:50:28+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23464",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 },
 {
 "t":"2026-12-16T14:03:04+00:00",
@@ -67413,6 +67371,58 @@
 ],
 "url":"https://t.me/operatyvnohlep/247830",
 "text":"1 реактив на Василівку/водосховище\n1 ймовірно бензиновий «Шахед» на Таврійське"
+},
+{
+"t":"2026-12-23T13:53:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215606",
+"text":"Реактивні:\n1 на Нове Запоріжжя\n1 на Ручаївку з півночі"
+},
+{
+"t":"2026-12-23T13:53:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215607",
+"text":"+ Реактивний виліз Приморське"
+},
+{
+"t":"2026-12-23T13:54:04+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107407",
+"text":"🛵 Київщина: БпЛА повз Українку в напрямку Києва з півдня."
+},
+{
+"t":"2026-12-23T13:54:04+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107407",
+"text":"🛵 Київщина: БпЛА повз Українку в напрямку Києва з півдня."
 }
 ]
 }

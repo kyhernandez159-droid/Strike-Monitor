@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T13:50:21Z",
+"updated":"2026-12-23T13:55:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -101951,7 +101951,8 @@
 "text":"У Дніпрі пролунав вибух",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75954"
 },
 {
 "ch":"dnepr_operativ",
@@ -101961,7 +101962,8 @@
 "text":"💥Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120387"
 }
 ],
 "district":null,
@@ -102869,12 +102871,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":215604,
+"t":"2026-12-23T13:53:01+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215604",
+"text":"Наслідки атаки реактиву по Дніпровському району !",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/j85wQVO2wsSTznR01XOrTeYrBVIVdX_4c8ZS8fL6DZBSXjoBYaxbDwLv9NR4cJ2Rpu0ROj1rBnvNQLI1LGbKPS-UKkihWc49umAr6FNJo1GqSTDo6-E1fYf4zMGyWPRGObYGBdBBacB0BUptJYb8gZcXhtqq9oXceX0wmBCNoPLGX2hurQNF5eqzmA2KU2PpT4eVkKsO0Usb9IVKy9Ct39uUb58sBjXc125ydGdx-PdS86VLNWVKnnbeJQlrUrSCFV0jRy5g5n3BPgG-Z-XhDC49j2Zc3pijvmR2ORaYXzOu5_aFvIMsqDy8Tdb5or7UbFL2AcvQ8z9eUFJmP1yEKg.jpg",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"khersonskaODA/74108/kherson",
@@ -102943,7 +102957,7 @@
 {
 "id":"suspilnednipro/75958/dnipro",
 "first_t":"2026-12-23T13:42:54+00:00",
-"last_t":"2026-12-23T13:47:55+00:00",
+"last_t":"2026-12-23T13:51:41+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -102961,7 +102975,8 @@
 "text":"У Дніпрі пролунали вибухи",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75958"
 },
 {
 "ch":"dnepr_operativ",
@@ -102971,7 +102986,62 @@
 "text":"❗️Задимлення спостерігається після вибухів у Дніпрі\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/BTX0LqJvvfZJdCNrmrUsjPlsMJZUScqg1eRYy49OdnPjLvB34Jnt-53ve140zeURZSlASaZh_fyKASgt4Ofkmg55gRokBxps1Q3OqPFU3cvhHusc7eaNGJpnc1TD2kGkBbnK9szvm6r7ZFxPZnY55HqLFOa1DsX-XARCfNY-DZUs8G6vZYBLZb76MH10yxtgmtqXNwLhgUOuTIUEEvYy263MgUfCgvitH90TwzTdzKCBWCXgna-_uY88eThWdXrYzyYuiZCDoQM8L17OI_I_5hpYEDsVBkSM3l0GK6tXrfoCifp_sWXfUNrZQrpBkSYv5XjXDF-I4vnRiBtHjTfBIw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/BTX0LqJvvfZJdCNrmrUsjPlsMJZUScqg1eRYy49OdnPjLvB34Jnt-53ve140zeURZSlASaZh_fyKASgt4Ofkmg55gRokBxps1Q3OqPFU3cvhHusc7eaNGJpnc1TD2kGkBbnK9szvm6r7ZFxPZnY55HqLFOa1DsX-XARCfNY-DZUs8G6vZYBLZb76MH10yxtgmtqXNwLhgUOuTIUEEvYy263MgUfCgvitH90TwzTdzKCBWCXgna-_uY88eThWdXrYzyYuiZCDoQM8L17OI_I_5hpYEDsVBkSM3l0GK6tXrfoCifp_sWXfUNrZQrpBkSYv5XjXDF-I4vnRiBtHjTfBIw.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120391"
+},
+{
+"ch":"dnipropetrovskaODA",
+"id":34234,
+"t":"2026-12-23T13:51:41+00:00",
+"url":"https://t.me/dnipropetrovskaODA/34234",
+"text":"❗️У Дніпрі внаслідок атаки безпілотника горять автомобілі. \n\nПопередньо, постраждала людина.",
+"role":"official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34234"
+}
+],
+"district":null,
+"confirm":{
+"sources":3,
+"official":[
+"dnipropetrovskaODA"
+]
+}
+},
+{
+"id":"suspilnednipro/75959/dnipro",
+"first_t":"2026-12-23T13:52:12+00:00",
+"last_t":"2026-12-23T13:53:30+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnednipro",
+"id":75959,
+"t":"2026-12-23T13:53:30+00:00",
+"url":"https://t.me/suspilnednipro/75959",
+"text":"У Дніпрі внаслідок атаки безпілотника армії РФ горять автомобілі. Попередньо, поранена людина, повідомив очільник ОВА Ганжа.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75959"
+},
+{
+"ch":"dnepr_operativ",
+"id":120392,
+"t":"2026-12-23T13:52:12+00:00",
+"url":"https://t.me/dnepr_operativ/120392",
+"text":"‼️ У Дніпрі внаслідок атаки безпілотника горять автомобілі — ДніпроОВА \n\nПопередньо, постраждала людина.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
