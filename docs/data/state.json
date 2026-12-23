@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215724,
-"operatyvnohlep":247945,
-"info_zp":180257,
-"suspilnezaporizhzhya":66671,
+"eyes_everywhere_ua":215735,
+"operatyvnohlep":247958,
+"info_zp":180259,
+"suspilnezaporizhzhya":66676,
 "yuzhny_front_ZOV":29177,
 "kpszsu":107418,
 "suspilnenews":81505,
-"astrapress":134749,
-"zoda_gov_ua":70294,
+"astrapress":134754,
+"zoda_gov_ua":70295,
 "synegubov":28893,
 "dnipropetrovskaODA":34243,
 "odeskaODA":23331,
@@ -17,7 +17,7 @@
 "khersonskaODA":74112,
 "dsns_telegram":83818,
 "Ukrenergo":5776,
-"truexanewsua":151017,
+"truexanewsua":151018,
 "monitorwarr":44434,
 "mod_russia":70230,
 "opershtab23":17362,
@@ -29,29 +29,29 @@
 "kharkivlife":163889,
 "ihor_terekhov":5246,
 "suspilnednipro":75969,
-"dnepr_operativ":120409,
+"dnepr_operativ":120410,
 "vilkul":19212,
-"suspilneodesa":85003,
+"suspilneodesa":85004,
 "odesa_infoo":80390,
 "vitaliy_klitschko":8522,
-"suspilnesumy":50015,
+"suspilnesumy":50017,
 "suspilnemykolaiv":81263,
 "suspilnepoltava":56949,
 "poltavskaODA":79703,
 "suspilnecherkasy":78250,
 "suspilnekherson":85866,
-"suspilnelviv":30905,
-"belgorod01":106831,
+"suspilnelviv":30906,
+"belgorod01":106832,
 "kurskadm":114535,
 "ivan_fedorov_zp":49519,
-"prozaporizhzhia":5647,
+"prozaporizhzhia":5648,
 "AMK_Mapping":42390,
 "GeneralStaffZSU":43264
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T14:56:42Z",
+"last_t":"2026-12-23T15:10:06Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -282,6 +282,8 @@
 "operatyvnohlep/247598/zaporizhzhia",
 "operatyvnohlep/247865/zaporizhzhia",
 "operatyvnohlep/247896/zaporizhzhia",
+"operatyvnohlep/247946/zaporizhzhia",
+"operatyvnohlep/247948/zaporizhzhia",
 "suspilnezaporizhzhya/66528/zaporizhzhia",
 "suspilnezaporizhzhya/66530/zaporizhzhia",
 "suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -307,7 +309,7 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-23T12:24:17+00:00",
-"last_t":"2026-12-23T14:41:02Z",
+"last_t":"2026-12-23T15:13:13Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -316,6 +318,7 @@
 "dnepr_operativ/120394/dnipro",
 "dnepr_operativ/120398/dnipro",
 "dnepr_operativ/120401/dnipro",
+"dnepr_operativ/120410/dnipro",
 "suspilnednipro/75954/dnipro",
 "suspilnednipro/75958/dnipro",
 "suspilnednipro/75959/dnipro",
@@ -558,7 +561,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T15:10:22Z",
+"last_run":"2026-12-23T15:15:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
