@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T18:00:29Z",
+"updated":"2026-12-23T18:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67841,6 +67841,46 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215939",
 "text":"Була ФПВ в районі Трудолюбівки, попередньо її почули."
+},
+{
+"t":"2026-12-23T18:01:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215945",
+"text":"Реактивні:\n1 Лежине\n1 Шевченківське"
+},
+{
+"t":"2026-12-23T18:02:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107428",
+"text":"🏍 Нові реактивні БпЛА курсом на Запоріжжя."
+},
+{
+"t":"2026-12-23T18:04:18+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107429",
+"text":"🏍 Київщина: реактивний БпЛА в напрямку Борисполя зі сходу."
 }
 ]
 }
