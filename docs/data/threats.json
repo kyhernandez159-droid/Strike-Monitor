@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:05:18Z",
+"updated":"2026-12-23T14:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T14:05:37+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105563",
-"text":"🏍 Київ: реактивний БпЛА на Печерськ"
-},
-{
-"t":"2026-12-16T14:06:09+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105564",
-"text":"🏍 Київ: реактивний БпЛА на Видубичі"
 },
 {
 "t":"2026-12-16T14:36:19+00:00",
@@ -67503,6 +67475,32 @@
 ],
 "url":"https://t.me/gusev_36/8283",
 "text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
+},
+{
+"t":"2026-12-23T14:08:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215626",
+"text":"Реактивний на Балабине"
+},
+{
+"t":"2026-12-23T14:09:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107412",
+"text":"🏍 Група реактивних БпЛА на Запоріжжя з  півдня."
 }
 ]
 }
