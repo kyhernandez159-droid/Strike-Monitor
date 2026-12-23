@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:00:28Z",
+"updated":"2026-12-23T10:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T10:02:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105505",
-"text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
-},
-{
-"t":"2026-12-16T10:01:06+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/synegubov/28682",
-"text":"🔻Попередньо, ворожий дрон влучив по багатоквартирному будинку в Київському районі. \n\nЕкстрені служби прямують на  місце. Уточнюємо наслідки."
 },
 {
 "t":"2026-12-16T10:08:35+00:00",
@@ -66284,6 +66256,118 @@
 ],
 "url":"https://t.me/kpszsu/107343",
 "text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T10:02:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215377",
+"text":"Молнія від Біленького на Канівське"
+},
+{
+"t":"2026-12-23T10:01:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247628",
+"text":"Новий 🏍 БпЛА курсом на Комишуваху"
+},
+{
+"t":"2026-12-23T10:02:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247630",
+"text":"БпЛА «Молнія» на Канівське"
+},
+{
+"t":"2026-12-23T10:03:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247631",
+"text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-23T10:01:18+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107344",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-23T10:01:18+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107344",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
+},
+{
+"t":"2026-12-23T10:02:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107345",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-23T10:04:46+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107346",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Зарічне."
 }
 ]
 }
