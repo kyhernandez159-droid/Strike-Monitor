@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:25:32Z",
+"updated":"2026-12-23T04:30:45Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T04:26:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105450",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-16T04:37:11+00:00",
@@ -63597,6 +63583,20 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79866",
 "text":"На цю хвилину один реактивний ,Одеський район\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T04:28:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247493",
+"text":"Пуски КАБ вектором на Оріхів/Таврійське"
 }
 ]
 }
