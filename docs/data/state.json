@@ -1,32 +1,32 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215926,
-"operatyvnohlep":248157,
+"eyes_everywhere_ua":215932,
+"operatyvnohlep":248164,
 "info_zp":180282,
-"suspilnezaporizhzhya":66683,
+"suspilnezaporizhzhya":66684,
 "yuzhny_front_ZOV":29181,
 "kpszsu":107427,
 "suspilnenews":81512,
-"astrapress":134772,
+"astrapress":134773,
 "zoda_gov_ua":70299,
 "synegubov":28893,
 "dnipropetrovskaODA":34244,
 "odeskaODA":23335,
-"VA_Kyiv":23603,
+"VA_Kyiv":23604,
 "chernigivskaODA":33470,
 "khersonskaODA":74113,
 "dsns_telegram":83825,
 "Ukrenergo":5776,
 "truexanewsua":151023,
 "monitorwarr":44434,
-"mod_russia":70237,
+"mod_russia":70238,
 "opershtab23":17362,
 "gusev_36":8289,
 "exilenova_plus":36276,
 "bazabazon":51954,
 "shot_shot":103505,
 "suspilne_kharkiv":109173,
-"kharkivlife":163908,
+"kharkivlife":163909,
 "ihor_terekhov":5246,
 "suspilnednipro":75989,
 "dnepr_operativ":120421,
@@ -36,7 +36,7 @@
 "vitaliy_klitschko":8523,
 "suspilnesumy":50017,
 "suspilnemykolaiv":81266,
-"suspilnepoltava":56954,
+"suspilnepoltava":56955,
 "poltavskaODA":79723,
 "suspilnecherkasy":78260,
 "suspilnekherson":85866,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T17:16:50Z",
+"last_t":"2026-12-23T17:54:43Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -315,6 +315,7 @@
 "suspilnezaporizhzhya/66652/zaporizhzhia",
 "suspilnezaporizhzhya/66655/zaporizhzhia",
 "suspilnezaporizhzhya/66680/zaporizhzhia",
+"suspilnezaporizhzhya/66684/region:Zaporizhzhia",
 "zoda_gov_ua/70208/region:Zaporizhzhia",
 "zoda_gov_ua/70253/region:Zaporizhzhia"
 ],
@@ -577,10 +578,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T17:50:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-23T17:55:36Z",
+"errors":[],
 "firms_last":"2026-12-23T17:40:22Z",
 "archive_queue":[],
 "archived":{
@@ -1069,7 +1068,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469341
+"suspilne.media":1469357
 },
 "frontline_last":"2026-12-23T16:30:29Z",
 "geoconfirmed_last":"2026-12-23T16:25:17Z",

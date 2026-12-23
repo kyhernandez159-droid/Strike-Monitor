@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:50:19Z",
+"updated":"2026-12-23T17:55:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:55:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206159",
-"text":"Реактивний на Томаківку\nРеактивний на Листівку."
 },
 {
 "t":"2026-12-16T18:13:12+00:00",
@@ -67813,6 +67801,32 @@
 ],
 "url":"https://t.me/suspilnepoltava/56954",
 "text":"Реактивні БпЛА в напрямку Лубен/Пирятина - Повітряні Сили ЗСУ"
+},
+{
+"t":"2026-12-23T17:51:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215927",
+"text":"Реактивні:\n1 Петропіль\n1 на Малу Токмачку"
+},
+{
+"t":"2026-12-23T17:50:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163909",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
