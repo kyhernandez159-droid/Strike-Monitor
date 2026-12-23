@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T02:10:19Z",
+"updated":"2026-12-23T02:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T02:12:10+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163175",
-"text":"БПЛА на Білий Колодязь\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T02:31:05+00:00",
@@ -63343,6 +63329,46 @@
 ],
 "url":"https://t.me/kpszsu/107194",
 "text":"🏍 Реактивний БпЛА на сході Дніпропетровщини, курс на південь."
+},
+{
+"t":"2026-12-23T02:12:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215038",
+"text":"Реактивний на Дніпропетровщині на Покровське"
+},
+{
+"t":"2026-12-23T02:13:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247433",
+"text":"Наразі локаційно без фіксації БпЛА над містом \n\n⚠️ на Дніпропетровщині в бік нашої області"
+},
+{
+"t":"2026-12-23T02:10:46+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107196",
+"text":"🏍 Реактивний БпЛА на Сутиски з півдня на Вінниччині."
 }
 ]
 }
