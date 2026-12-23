@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T13:30:25Z",
+"updated":"2026-12-23T13:35:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -102658,14 +102658,17 @@
 {
 "id":"astrapress/134733/kyiv",
 "first_t":"2026-12-23T13:28:27+00:00",
-"last_t":"2026-12-23T13:28:27+00:00",
+"last_t":"2026-12-23T13:31:37+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"civilian",
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -102677,10 +102680,22 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81498,
+"t":"2026-12-23T13:31:37+00:00",
+"url":"https://t.me/suspilnenews/81498",
+"text":"Такий вигляд мають пошкоджені багатоповерхівки та школа у Соломʼянському районі Києва після нічної російської атаки. \n\nФото: Суспільне Новини/Олександр Магула",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/DpPt4s4OKMIYDfqEO7eD_ZSt00O9LI6rK_uCR5ibzGSdtvrP0iw0jxQU-6A6YC9SIvY7ComV9EMX6dCGb54pFRaAlPcOFOOHYkuptaXkJRNqRi1csDG7pfk8XdVQg8e40-c7V5AdAbA2IQJt4_VS-k2GTKSYKA2QxTKDtfmM0fLvyKNdpInfl1LQrIgdM0ZYgqxKGcKOGGMKDLmtahQ2NI4wtyUdyYoOfM5e688scEK7r3ahKcv2-zkqZXHNBfYPatLfVz8ZIVL_bacWyYXgVaoUJ3blct1Cadc4hil58_52SlSJru7vqAPdyk1Zb9p7ZvlD7NT8dBT3NjQgsjJFSQ.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"eyes_everywhere_ua/215576/zaporizhzhia",
