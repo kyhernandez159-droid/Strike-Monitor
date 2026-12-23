@@ -22,14 +22,14 @@
 "mod_russia":70241,
 "opershtab23":17362,
 "gusev_36":8290,
-"exilenova_plus":36302,
+"exilenova_plus":36303,
 "bazabazon":51955,
 "shot_shot":103507,
 "suspilne_kharkiv":109183,
 "kharkivlife":163918,
 "ihor_terekhov":5246,
 "suspilnednipro":75995,
-"dnepr_operativ":120429,
+"dnepr_operativ":120430,
 "vilkul":19221,
 "suspilneodesa":85016,
 "odesa_infoo":80396,
@@ -45,7 +45,7 @@
 "kurskadm":114564,
 "ivan_fedorov_zp":49522,
 "prozaporizhzhia":5661,
-"AMK_Mapping":42394,
+"AMK_Mapping":42395,
 "GeneralStaffZSU":43266
 },
 "series":{
@@ -575,8 +575,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T21:25:31Z",
-"errors":[],
+"last_run":"2026-12-23T21:30:26Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-23T20:50:21Z",
 "archive_queue":[],
 "archived":{
