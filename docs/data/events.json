@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T09:15:21Z",
+"updated":"2026-12-23T09:20:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100157,7 +100157,7 @@
 {
 "id":"VA_Kyiv/23583/kyiv",
 "first_t":"2026-12-23T08:05:45+00:00",
-"last_t":"2026-12-23T09:03:27+00:00",
+"last_t":"2026-12-23T09:17:56+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -100213,6 +100213,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81486,
+"t":"2026-12-23T09:17:56+00:00",
+"url":"https://t.me/suspilnenews/81486",
+"text":"У Києві вже 11 постраждалих через російський обстріл, серед них — дитина. Пʼять людей госпіталізували, повідомив міський голова Кличко.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -100221,7 +100231,7 @@
 "VA_Kyiv",
 "vitaliy_klitschko"
 ],
-"sources":4
+"sources":5
 },
 "followups":1
 },
@@ -100596,6 +100606,37 @@
 "role":"local",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/50013/sumy",
+"first_t":"2026-12-23T09:16:57+00:00",
+"last_t":"2026-12-23T09:16:57+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":50013,
+"t":"2026-12-23T09:16:57+00:00",
+"url":"https://t.me/suspilnesumy/50013",
+"text":"РФ вночі атакувала Глухів. \n\nЧерез влучання БпЛА у багатоповерхівці пошкоджено стіну, вікна та балкони.  Також ударною хвилею пошкоджено сусідній багатоквартирний будинок. Попередньо без поранених, повідомив керівник Шосткинської РВА Андрій Бєляєв.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/NSDNHNRT9jELG3C4DLmibYE4CEeGzrvPGINdZbwbBbtio_Aiu8Fi1wVzkk4fVBzSEJfbyIcyGTkFWzhkgqMJJH-a5b0cnDptLFfvh8h7IpGFiyv43JKvPDyzGlLLLm8s7mDrS2ciJvNznEYfKnA80VmtCnrqaGHShyMc5qp8IIy1A3vTSK24XTGH9jH7VL-LnybiLwxWa0-RRlm5SQVenkTPJ8605bdxbIdwhFNVmhy8eiO97FyUZeCg--DuREtwNkWzS2qlDvF_cz56IYg3RpNqgCMt8dVneZfdBM6A9NCCjQyZMObHyLwUWl2EWGMWYYyafihBWcdAns98nolukQ.jpg"
 }
 ],
 "district":null,
