@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T15:55:18Z",
+"updated":"2026-12-23T16:00:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T15:56:56+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/synegubov/28728",
-"text":"🔻Окупанти вдарили БпЛА по Київському району. \n\nПопередньо, є загоряння. Перевіряємо наслідки."
 },
 {
 "t":"2026-12-16T16:15:44+00:00",
@@ -67779,6 +67765,30 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/215794",
 "text":"Реактивні:\n1 на Світанок\n1 НХ - Розумівка"
+},
+{
+"t":"2026-12-23T15:58:09+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215814",
+"text":"Реактивні:\n1 на Орлівське з Дніпропетровщини \n1 на Нове Запоріжжя"
+},
+{
+"t":"2026-12-23T15:58:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215814",
+"text":"Реактивні:\n1 на Орлівське з Дніпропетровщини \n1 на Нове Запоріжжя"
 }
 ]
 }
