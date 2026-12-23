@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T03:05:20Z",
+"updated":"2026-12-23T03:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T03:09:48+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105438",
-"text":"🏍 Реактивний БпЛА на Харків зі сходу."
-},
-{
-"t":"2026-12-16T03:05:26+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163183",
-"text":"БПЛА на Основу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T03:10:38+00:00",
@@ -63415,6 +63387,56 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/215079",
 "text":"Ще Реактивний на Дніпропетровщині на Покровське зі сходу"
+},
+{
+"t":"2026-12-23T03:07:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215084",
+"text":"Реактивний на Васильківське/Новогупалівка"
+},
+{
+"t":"2026-12-23T03:08:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215085",
+"text":"Ще Реактивний зі сходу  вздовж перетину на Славгород"
+},
+{
+"t":"2026-12-23T03:07:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247457",
+"text":"🏍 БпЛА на Новогупалівку"
+},
+{
+"t":"2026-12-23T03:09:50+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79754",
+"text":"Другий реактивний через Лимани Миколаївська область поки на Любопіль\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
