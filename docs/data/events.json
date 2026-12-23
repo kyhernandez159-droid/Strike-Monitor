@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T08:10:20Z",
+"updated":"2026-12-23T08:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100184,7 +100184,7 @@
 {
 "id":"info_zp/180185/zaporizhzhia",
 "first_t":"2026-12-23T08:07:19+00:00",
-"last_t":"2026-12-23T08:08:01+00:00",
+"last_t":"2026-12-23T08:14:52+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -100225,14 +100225,44 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":215304,
+"t":"2026-12-23T08:11:46+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215304",
+"text":"Внаслідок атаки російського FPV-дрону на АЗС загинув чоловік, ще двоє людей поранені\n\nЗагинув 61-річний чоловік. Поранення дістали 84-річний чоловік та 53-річна жінка.\n\nВорожий дрон пошкодив резервуар на заправці. Загоряння не сталося.\n\nЩирі співчуття рідним і близьким загиблого. Постраждалим бажаю якнайшвидшого одужання.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66654,
+"t":"2026-12-23T08:10:37+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66654",
+"text":"34-річну жінка та двоє її доньок 11 та 13 років загинули внаслідок російського удару по Дніпровському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nТакож поранення дістали 43-річна жінка та 21-річний чоловік.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vM5ftl8JnY-bFi0ZLU02ffa51T4NV4kvdo-hEm-WmYdGb89hDDNT47WsBe0gMlbNUAEcqsZLPM9TQqhK-jpEsQbIJlbjkFU7UXjZMOFdmNmXCnqkhAxR0LW3HaXYAsSITBo_TU7K3tk6gljpDA87Hq83Zbit6gWlsCl54cvhZrD42scR5xKVkhHXS2520xedW03dDIi--upChaKhdnQoiY6xF7Ax26k1ee05wnuNtXhfbI_6jmv7mwkTn8LmL1iC4vEutxRRxUMRnAs_VDA6bkI97czX7pcIRKCUE_Aq8jGmFbkzXQ-5kaN7uScISAbytzn2nK7to2q91sUYJku02w.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81482,
+"t":"2026-12-23T08:14:52+00:00",
+"url":"https://t.me/suspilnenews/81482",
+"text":"34-річна жінка та її 11-річна і 13-річна доньки загинули внаслідок російського удару по Дніпровському району Запоріжжя. Ще двоє людей дістали поранення на місці іншого влучання.\n\nЧерез удар по АЗС загинув чоловік, ще дві людини постраждали, повідомив т.в.о. керівника ОВА Семікін.",
+"role":"national",
+"media":null,
+"thumb":"https://cdn4.telesco.pe/file/mEN-wc_nhPG9LjGOZPCf7v33VyLl37RzJxT_0tnJTDbhkhwF9wYCgOmgrRyU9yzOshNPbJZxNNXlHrRtaWlr9EvviKJr1Iz3A4lQ35pXeiyOEiDZI8Lbs12kRCIfIsXm96xauvhP3Ynu4DycGYayOkraD2oKhEfs3DlmpE8Tfiv7nbkA1hOwYOGbJL_ppXhbNXdJ0YX1r2b82yYGJfK0uERtNrIf4atm5HEdpEnajhs4gC21GW0lM-tVKv7px3fM-JFH-EtMVUXEC_AR9aH-AmpJGxQFo451T-B4fZQyFjcQUPqcjsMgzyA2Yw6CdCJosgp-UO79QZBSJ_oH1-2DYQ.jpg"
 }
 ],
-"district":null,
+"district":"Dniprovskyi",
 "confirm":{
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":6
 }
 }
 ]
