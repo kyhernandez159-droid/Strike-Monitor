@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:05:16Z",
+"updated":"2026-12-23T20:10:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -105911,7 +105911,7 @@
 {
 "id":"eyes_everywhere_ua/216111/zaporizhzhia",
 "first_t":"2026-12-23T20:03:47+00:00",
-"last_t":"2026-12-23T20:04:28+00:00",
+"last_t":"2026-12-23T20:04:56+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -105950,6 +105950,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66697,
+"t":"2026-12-23T20:04:56+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66697",
+"text":"36-річний чоловік поранений внаслідок атаки по Вознесенівському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Voznesenivskyi",
@@ -105957,7 +105967,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
