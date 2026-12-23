@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:25:17Z",
+"updated":"2026-12-23T14:30:45Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -103360,7 +103360,7 @@
 {
 "id":"eyes_everywhere_ua/215646/zaporizhzhia",
 "first_t":"2026-12-23T14:21:57+00:00",
-"last_t":"2026-12-23T14:22:17+00:00",
+"last_t":"2026-12-23T14:25:02+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -103389,12 +103389,34 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":215655,
+"t":"2026-12-23T14:29:07+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215655",
+"text":"Наслідки атаки по Дніпровському району!",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/DtfvwZgMbc4DR3Tl6y6Ob_UTjF9iwOah9x9zEFqmQF8Y2kKZjKaNzqJmqXSUwu6_6IZSA8ytOt4Izx9h8nlaEYImVbyv18rNFzR11i1MoSb5lllyJStW9MKww4JBj1Ktscr5eJoDNiUUKQt0SJQGuP8AAC9GEjVA0jHIVucedP0CqZbwClqH0WPpMHwweEFEO0f1Dwpok31u5AKm1SZCFve7Z9CW97ayLnP__ttJksL3TZ273jaENNMTkBV3F1Gguem0HAMMI4H-ZO3tuijqI3Olz2oJqJd4VolBq5bv27JlH6D1y4ISOtU1UCMpH7r0sUgXUu1_SkxVU2H-8BF67A",
+"followup":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66670,
+"t":"2026-12-23T14:25:02+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66670",
+"text":"Кількість поранених внаслідок російської атаки по Хортицькому району збільшилась до 9 людей, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/a297fK-d4G-oS9iKxEP08mXwij9o7LYXv627asKUyS3QCItk5FauCmcIU1RgTmUxmynFU0HrH65bQ9ZqRY9aLKP40iQSONNuJUaXtUuCQlqUx1ilP0UZBhEZsfzqX5iF58wRZxZwQvvU5jqIpykjW2zhd2UyUZo9Rww74glNDrEt2rQxZFCXrCJP9XaPXq4WRcQ2OPmYdxzpqP9hpsnuTGGa6YsciwCvzyelzz_Tn0zbyDr3As9XzmOe5KjjUG1tdHqjRYK_Jf_sT33oXAO3zL6jW8ZoOkBSx9oVy7ysoJk7pTSI6ZISxt6IqHzeRBXyP9zJysYW58pwV906u5lKRA.jpg"
 }
 ],
-"district":null,
+"district":"Khortytskyi",
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"dsns_telegram/83808/region:Kyiv",
