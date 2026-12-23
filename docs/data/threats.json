@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T21:10:20Z",
+"updated":"2026-12-23T21:15:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T21:15:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206461",
-"text":"Долинське\nМокрянка\nДимитрова\n\nЛежине невідомий бпла"
 },
 {
 "t":"2026-12-16T21:22:12+00:00",
@@ -67565,6 +67551,48 @@
 ],
 "url":"https://t.me/gusev_36/8290",
 "text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
+},
+{
+"t":"2026-12-23T21:14:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216139",
+"text":"ФПВ повз Балабине в бік Обласної"
+},
+{
+"t":"2026-12-23T21:13:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248304",
+"text":"FPV/«Молнія» в районі Полуторки"
+},
+{
+"t":"2026-12-23T21:15:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109183",
+"text":"«Протиповітряна оборона противника не змогла побачити все, і тому дрони прицільно та точно атакували ціль. Територія, де впіймали, — розкривати відомостей не бу"
 }
 ]
 }
