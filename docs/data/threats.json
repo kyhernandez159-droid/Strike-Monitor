@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:15:35Z",
+"updated":"2026-12-23T04:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,32 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T04:19:06+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205379",
-"text":"Ще один реактивний з Херсонщини курсом на Дніпрорудне"
-},
-{
-"t":"2026-12-16T04:19:16+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Lozova",
-"lat":48.889,
-"lon":36.317,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105449",
-"text":"🏍 Реактивний БпЛА на Близнюки/Лозову на Харківщині."
 },
 {
 "t":"2026-12-16T04:20:32+00:00",
@@ -63623,6 +63597,32 @@
 ],
 "url":"https://t.me/kpszsu/107214",
 "text":"🏍 Реактивний БпЛА в напрямку Одеси з півночі."
+},
+{
+"t":"2026-12-23T04:17:48+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84972",
+"text":"❗️Реактивний БпЛА в напрямку Одеси з півночі — Повітряні сили."
+},
+{
+"t":"2026-12-23T04:19:30+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79866",
+"text":"На цю хвилину один реактивний ,Одеський район\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
