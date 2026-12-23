@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:40:18Z",
+"updated":"2026-12-23T19:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67786,6 +67786,62 @@
 ],
 "url":"https://t.me/astrapress/134783",
 "text":"Силы ПВО отражают воздушную атаку беспилотников в Ростове-на-Дону и Аксае, — губернатор Ростовской области\n\nВ настоящее время действует беспилотная опасность по"
+},
+{
+"t":"2026-12-23T19:40:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216103",
+"text":"БпЛА східніше Новосергіївки на с.Бабурка"
+},
+{
+"t":"2026-12-23T19:43:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216105",
+"text":"Попередньо «Шахед»"
+},
+{
+"t":"2026-12-23T19:40:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248278",
+"text":"Невідомий БпЛА східніше Новосергіївики курсом на с. Бабурка"
+},
+{
+"t":"2026-12-23T19:40:46+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107437",
+"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 }
 ]
 }

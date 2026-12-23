@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216102,
-"operatyvnohlep":248277,
-"info_zp":180300,
-"suspilnezaporizhzhya":66694,
+"eyes_everywhere_ua":216106,
+"operatyvnohlep":248279,
+"info_zp":180303,
+"suspilnezaporizhzhya":66695,
 "yuzhny_front_ZOV":29181,
-"kpszsu":107436,
-"suspilnenews":81516,
+"kpszsu":107437,
+"suspilnenews":81517,
 "astrapress":134783,
 "zoda_gov_ua":70303,
 "synegubov":28902,
@@ -33,10 +33,10 @@
 "vilkul":19221,
 "suspilneodesa":85015,
 "odesa_infoo":80395,
-"vitaliy_klitschko":8523,
+"vitaliy_klitschko":8524,
 "suspilnesumy":50019,
-"suspilnemykolaiv":81269,
-"suspilnepoltava":56956,
+"suspilnemykolaiv":81270,
+"suspilnepoltava":56957,
 "poltavskaODA":79730,
 "suspilnecherkasy":78264,
 "suspilnekherson":85868,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T19:29:45Z",
+"last_t":"2026-12-23T19:41:46Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -328,6 +328,7 @@
 "suspilnezaporizhzhya/66680/zaporizhzhia",
 "suspilnezaporizhzhya/66684/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66686/zaporizhzhia",
+"suspilnezaporizhzhya/66695/zaporizhzhia",
 "zoda_gov_ua/70208/region:Zaporizhzhia",
 "zoda_gov_ua/70253/region:Zaporizhzhia"
 ],
@@ -478,27 +479,16 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-23T05:00:32+00:00",
-"last_t":"2026-12-23T14:50:33Z",
+"first_t":"2026-12-23T19:21:01+00:00",
+"last_t":"2026-12-23T19:21:01Z",
 "major":true,
 "why":[
-"deaths reported",
-"missile / ballistic strike on Kyiv"
+"deaths reported"
 ],
 "event_ids":[
-"VA_Kyiv/23583/kyiv",
-"VA_Kyiv/23602/kyiv",
-"astrapress/134702/kyiv",
-"dsns_telegram/83745/kyiv",
-"monitorwarr/44414/kyiv",
-"monitorwarr/44423/kyiv",
-"suspilnenews/81476/kyiv",
-"suspilnenews/81477/kyiv",
-"suspilnenews/81481/kyiv",
-"vitaliy_klitschko/8520/kyiv",
-"vitaliy_klitschko/8521/kyiv"
+"dsns_telegram/83840/kyiv"
 ],
-"alerted_at":"2026-12-23T05:05:18Z",
+"alerted_at":"2026-12-23T19:45:22Z",
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
@@ -580,11 +570,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T19:40:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-23T18:40:22Z",
+"last_run":"2026-12-23T19:45:22Z",
+"errors":[],
+"firms_last":"2026-12-23T19:45:22Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1069,11 +1057,14 @@
 "https://t.me/suspilnednipro/75960":"https://web.archive.org/web/2/https://t.me/suspilnednipro/75960",
 "https://t.me/dnepr_operativ/120393":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120393",
 "https://t.me/poltavskaoda/79694":"https://web.archive.org/web/2/https://t.me/poltavskaoda/79694",
-"https://t.me/khersonskaODA/74125":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74125"
+"https://t.me/khersonskaODA/74125":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74125",
+"https://t.me/dsns_telegram/83840":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83840",
+"https://t.me/suspilnezaporizhzhya/66695":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66695",
+"https://t.me/vitaliy_klitschko/8524":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8524"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469384
+"suspilne.media":1469391
 },
 "frontline_last":"2026-12-23T16:30:29Z",
 "geoconfirmed_last":"2026-12-23T18:25:18Z",
