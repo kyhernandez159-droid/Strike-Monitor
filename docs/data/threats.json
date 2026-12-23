@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:25:18Z",
+"updated":"2026-12-23T07:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T07:26:35+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105477",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА повз Синельникове, курсом на Дніпро."
-},
-{
-"t":"2026-12-16T07:27:08+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105478",
-"text":"🏍 Сумщина: Реактивний БпЛА курсом на Недригайлів."
 },
 {
 "t":"2026-12-16T07:33:24+00:00",
@@ -64079,6 +64051,90 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78227",
 "text":"❗️Попередньо здійснено пуски крилатих ракет Х-101 з літаків стратегічної авіації, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-23T07:25:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215260",
+"text":"Невстановлений БпЛА від Полуторки курс Космос"
+},
+{
+"t":"2026-12-23T07:26:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247552",
+"text":"🏍 на Улянівку \nБпЛА на Космос з Півдня"
+},
+{
+"t":"2026-12-23T07:26:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107256",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя."
+},
+{
+"t":"2026-12-23T07:27:47+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107257",
+"text":"🛵 БпЛА на Суми з півночі"
+},
+{
+"t":"2026-12-23T07:28:43+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107258",
+"text":"🏍 Реактивний БпЛА з Черкащини - на Київщину, курсом на Переяслав"
+},
+{
+"t":"2026-12-23T07:28:43+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107258",
+"text":"🏍 Реактивний БпЛА з Черкащини - на Київщину, курсом на Переяслав"
 }
 ]
 }
