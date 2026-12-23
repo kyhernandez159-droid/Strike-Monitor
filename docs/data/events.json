@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:05:18Z",
+"updated":"2026-12-23T05:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -98700,15 +98700,40 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/heQrPXGuFUCAudvJFvxjeB_yBsOyVMazI9o2WqTUYVO2WCKVgRGCpsrKO6hPfgTqH9auGkMYun8ZU5B4jJrDOVbFQFyxaFDpQhgUceFtCnu67LrPLKfjXlJTHGBggeIjJl-BmgVU97HSbgdJl2YOHha-xt-rY1ztxOpOzkQQLhZk39thNRk-onEGlMP--7w-wT64aUhvM-Khg_CrwX3VuwFhBxbVpZYX3unD1hEFUdTYzXbsBHeJYBxEAF0XHLq6W7Ep3aACKWLNLVZpAP_fGUzlAcDSZREUN_iQr7G3K3Oz7NGMCXSu5WZUDFCkkvCOACIejCZdNv_btxndLNGoFw"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":215177,
+"t":"2026-12-23T05:07:48+00:00",
+"url":"https://t.me/eyes_everywhere_ua/215177",
+"text":"Ще наслідки атаки в одному районів",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Ziqs8c_lDEWhaRK5hFfaEIgSQoxpawYvGdCMPlQHQj8OhnQDQZfmJQFxOFX1qiOXO3w9q68fEyTweIc6opH36-WyjGgK8_Iyc7_99OVh5BLK07lZg1uTbLdjxiR6K0Kz7elFfgAeDJn8ayZ0Y3GZDqt8nvkWL7OrrUJpLPzHcwAfGU3ADs_2Ifs7BScNzm-NB5IhoBYzl6hJuIGETDIG6c8FiFA82zGbkaOgU5cLhXJ1cMqYgI3YLSuE98W6sMvNk55pbg3hLdfFq7gGOGsVnVkh86dRWYeNGHgouOXRsaEjMjTvgLmk79iCzDDIkPtpUOMjIzyXknN1Rbl93dmv0Q.jpg",
+"followup":true
+},
+{
+"ch":"operatyvnohlep",
+"id":247505,
+"t":"2026-12-23T05:08:34+00:00",
+"url":"https://t.me/operatyvnohlep/247505",
+"text":"Наслідки атаки 🏍 БпЛА в одному з районів міста \n\n@operatyvnohlep",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ePTpaFf55CU2n88mbKdcrbn7EGm-H94WQk-2pqNqKhzHepF9Udntyr1ZUlcfRkK-BPJYqtCmoiTOwhfxU8wJ3S8p4GT8bnNwOvn8GKhiwoO8pr7Af-m_B4jN-3LJrviVHJD-1NYPA6Xr2A87mk5Z41QJaEBGUFkaYHsVP9pHy6q8Y_L9CW_sokzSJjTtLBM_dUIeoYrauV16N9z27r5SehskoyX0BWxGHr5P6iHft2xhx4DrcworxKmjjTg9yNNCknLX264BFDsCpRTgkhtO00mTq3eTZfP9ZCW2464GPpRVKWrVyVbeshDSyn2DcbFiHNq1SNTIhXZOc6KLNmFeyQ",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":2
 },
 {
 "id":"dsns_telegram/83745/kyiv",
 "first_t":"2026-12-23T05:00:32+00:00",
-"last_t":"2026-12-23T05:00:32+00:00",
+"last_t":"2026-12-23T05:08:00+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -98732,13 +98757,24 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/t8E97o1KeWvW_93HAcibR4j3JWunAe42UgQLLPgRan1ZlpyAzDgHvUNpCobHtXqobrzcCoqcBCL5NK02BmWdO2L0FL0Ydtae1Yk6cRC74gG2ZkWkuPPT0uZ_hLKfavob89OHM_xqUmtBsZivmrEasOXi9p_CvgiZtYmz9dnkZxKLid99lFRpWjtCb6pqL_ltzj4vTcHhxBW5uBrWcA3TceXAClxjqJVjy8UGSwqftQGoSFL9xHLI7rXqmGIwIDvSWqz4VIrkdEbyriGJEMdodCygWUab58egV0pGYEOgwRjCczGAX2VLxXM_Bt1VWOJzB-fP-W15KOyl_Vm-dfOIJQ",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83745"
+},
+{
+"ch":"suspilnenews",
+"id":81469,
+"t":"2026-12-23T05:08:00+00:00",
+"url":"https://t.me/suspilnenews/81469",
+"text":"До двох зросла кількість загиблих унаслідок російського обстрілу Києва. Ще 18 людей постраждали, повідомили у ДСНС. \n\nНадзвичайники ліквідували всі пожежі, які виникли через атаку.\n\nФото: Telegram/ДСНС",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/I9eb89wJDczGxy1RQqpSVP_Iu-xz_fawqG7UhVuxdAxUzbf9Wnn5Gz_jCHjQG1CZCKk9CmgSKjH2h3Hl4VDqbup3yT1dCBb8pPRyFp1o2iV-JrJpYgtfYD2nI_cUF-vTzOq6ki49QMsOM-Tri927bMF2kRdrQtnQZmLxS0Qc0waH5Qk_lcMiYsSXGIKY7c0Ig1fqTHcy9bA1X4qGylBgUEfV6B1EiMeHy7_PhWV8p9R9FsTNJAypoOVhX8KjKhWwYgwZtNsWWPyWMh9_KmHFNpVg52JhJmnXq5tfXUIBQxAW6XG4FwA-wuqD_G7Fo22D1OAYixWdH-gHdnoqLd6Xjw.jpg"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {
