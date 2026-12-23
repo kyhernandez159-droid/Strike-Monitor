@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:50:27Z",
+"updated":"2026-12-23T07:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,46 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T07:54:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205628",
-"text":"Новий реактивний від ТОТ Михайлівка курс Новоандріївка"
-},
-{
-"t":"2026-12-16T07:52:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105483",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-16T07:51:15+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163211",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T08:02:39+00:00",
@@ -64345,6 +64305,32 @@
 ],
 "url":"https://t.me/info_zp/180172",
 "text":"❗️Час, до якого ми очікуємо появу крилатих ракет у нашому повітряному просторі, продовжено приблизно до 11:20 +/-, — Ваньок"
+},
+{
+"t":"2026-12-23T07:52:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215277",
+"text":"Ще один реактивний з Дніпропетровщини курсом до Софіївки"
+},
+{
+"t":"2026-12-23T07:50:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107269",
+"text":"🏍🛵 БпЛА на Запоріжжя зі сходу та півдня."
 }
 ]
 }
