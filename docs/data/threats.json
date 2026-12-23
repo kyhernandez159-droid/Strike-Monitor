@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:10:23Z",
+"updated":"2026-12-23T17:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:13:06+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163294",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T17:16:35+00:00",
@@ -67781,6 +67767,46 @@
 ],
 "url":"https://t.me/operatyvnohlep/248117",
 "text":"Без локаційної фіксації ракет наразі"
+},
+{
+"t":"2026-12-23T17:09:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215896",
+"text":"Реактивні:\n1 на Петропіль з півдня\n1 руслом на Біленьке"
+},
+{
+"t":"2026-12-23T17:10:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107425",
+"text":"🏍 Реактивні БпЛА курсом на Харків."
+},
+{
+"t":"2026-12-23T17:10:37+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109171",
+"text":"Реактивні БпЛА курсом на Харків — Повітряні сили"
 }
 ]
 }
