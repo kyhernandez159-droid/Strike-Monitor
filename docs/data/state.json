@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215995,
-"operatyvnohlep":248215,
+"eyes_everywhere_ua":216002,
+"operatyvnohlep":248219,
 "info_zp":180286,
 "suspilnezaporizhzhya":66686,
 "yuzhny_front_ZOV":29181,
@@ -13,7 +13,7 @@
 "dnipropetrovskaODA":34244,
 "odeskaODA":23335,
 "VA_Kyiv":23604,
-"chernigivskaODA":33470,
+"chernigivskaODA":33471,
 "khersonskaODA":74113,
 "dsns_telegram":83832,
 "Ukrenergo":5777,
@@ -24,11 +24,11 @@
 "gusev_36":8289,
 "exilenova_plus":36278,
 "bazabazon":51954,
-"shot_shot":103505,
+"shot_shot":103506,
 "suspilne_kharkiv":109174,
 "kharkivlife":163910,
 "ihor_terekhov":5246,
-"suspilnednipro":75991,
+"suspilnednipro":75992,
 "dnepr_operativ":120422,
 "vilkul":19221,
 "suspilneodesa":85014,
@@ -37,7 +37,7 @@
 "suspilnesumy":50017,
 "suspilnemykolaiv":81266,
 "suspilnepoltava":56955,
-"poltavskaODA":79727,
+"poltavskaODA":79729,
 "suspilnecherkasy":78261,
 "suspilnekherson":85866,
 "suspilnelviv":30913,
@@ -585,9 +585,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T18:35:24Z",
+"last_run":"2026-12-23T18:40:22Z",
 "errors":[],
-"firms_last":"2026-12-23T17:40:22Z",
+"firms_last":"2026-12-23T18:40:22Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
