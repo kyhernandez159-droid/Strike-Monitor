@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:55:36Z",
+"updated":"2026-12-23T18:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67827,6 +67827,20 @@
 ],
 "url":"https://t.me/kharkivlife/163909",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T17:57:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215939",
+"text":"Була ФПВ в районі Трудолюбівки, попередньо її почули."
 }
 ]
 }
