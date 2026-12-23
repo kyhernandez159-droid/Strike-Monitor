@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:10:21Z",
+"updated":"2026-12-23T06:15:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63631,6 +63631,60 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42350",
 "text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of KAB glide-bombs and Geran-4 jet-drones.\n\nBetween 2:"
+},
+{
+"t":"2026-12-23T06:10:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247516",
+"text":"🏍 БпЛА летить зі сходу на Шевченкове/Новогупалівку"
+},
+{
+"t":"2026-12-23T06:11:15+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107231",
+"text":"🏍 Реактивний БпЛА на Переяслав зі сходу на Київщині.\n🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
+},
+{
+"t":"2026-12-23T06:11:15+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107231",
+"text":"🏍 Реактивний БпЛА на Переяслав зі сходу на Київщині.\n🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
+},
+{
+"t":"2026-12-23T06:11:13+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80037",
+"text":"Нові реактивні в морі 2шт\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
