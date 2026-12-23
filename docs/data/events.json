@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:40:19Z",
+"updated":"2026-12-23T05:45:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -99078,15 +99078,28 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83755,
+"t":"2026-12-23T05:43:44+00:00",
+"url":"https://t.me/dsns_telegram/83755",
+"text":"UPD:  до 7 людей зросла кількість загиблих внаслідок російських ударів по Запоріжжю",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/kuMVyoABBnfyyPwKb-HQQp19HMshsvH803vdb1BUxoxw17VX-5tyHsUo6_JXgX-_igqWmGtfOO2LtLo-DN0Yl49RchjBVfyh1hj0auffqRRXr-wFZe6ba0iQ0YYgqYCcnxFgSJ8g-VUjep0KO2os3F6yqguvce82G3uS2pEP6SxzPQxgfGEfunncWiLBPJrX-ml19pzbUyxmqNrba1MqrljKP9QIzDJeQ2M8xbtL6dG9-cS1v51D3EvZEqDIm7FcER7Pt9FtYve5sxEwTExcR_piolKa1WjTOhhcwGK6GxhIBrjLuTSzG7l_ZrIgMW_wk24dgGzU50oGJomOwmPr-w",
+"followup":true
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
 "official":[
+"dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":6
-}
+"sources":7
+},
+"followups":1
 },
 {
 "id":"suspilne.media/1468946/region:Dnipropetrovsk",
