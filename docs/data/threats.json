@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:30:29Z",
+"updated":"2026-12-23T16:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T16:34:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240571",
-"text":"Зникла локаційно \n\nПо FPV ще якийсь час уважно"
-},
-{
-"t":"2026-12-16T16:34:38+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105579",
-"text":"🏍 Харківщина: реактивний БпЛА курсом на Барвінкове"
-},
-{
-"t":"2026-12-16T16:33:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/ProZaporizhzhia/5368",
-"text":"«Молніями» сьогодні росіяни ось таку гидоту по місту розкидають \n\n@prozaporizhzhia"
 },
 {
 "t":"2026-12-16T16:37:49+00:00",
@@ -67827,6 +67785,47 @@
 ],
 "url":"https://t.me/kpszsu/107423",
 "text":"🏍 Житомирщина: Реактивний БпЛА курсом на Коростень."
+},
+{
+"t":"2026-12-23T16:32:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215862",
+"text":"Реактивні:\n1 Орлівське з Дніпропетровщини \n1 кружляє руслом"
+},
+{
+"t":"2026-12-23T16:30:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248076",
+"text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
+},
+{
+"t":"2026-12-23T16:32:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248078",
+"text":"За уточненою інформацією, загроза малогабаритних ракет «Філін» впродовж наступних 10-20 хв ймовірна"
 }
 ]
 }
