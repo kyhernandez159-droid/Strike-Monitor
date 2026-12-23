@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:55:17Z",
+"updated":"2026-12-23T08:00:29Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -66316,7 +66316,7 @@
 "text":"⚡Движение поездов по Крымскому мосту временно приостановлено\n\nВ результате ночной атаки украинских БПЛА временно приостановлено движение поездов по железнодорожной составляющей Крымского моста. Пострадавших в результате происшествия нет.\n\nСпециалисты проводят обследование конструкций моста. Восстановить движение планируется в ближайшие несколько часов.\n\n🦅Минтранс в MAКС",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Dm2z7BMWQXqx77uKvCAOr7aDLG7hoeQPzchgjxSK_aeGb-89iixcv7ZwayPMB8IlICkE9Qi_xJuoDJRKIU4C4dr1nWMzDBzYMGqw7lu4uMnkPRpVEpU0AzMLdFo0hibTQx6c_7rwgvEQGaFHe10jIpJbrXeDZx10IEi4BQc4o-uBeu0hYlRegrAoQnY3lCemT4WRQw0ptZurViGowxmGQWe-GzqH0OMYoxMDslJ87jWr5siSypIMqVFDUbn7PtxRqlYdDgV0az_sRa3qIRYjrN51qSaqqbBOuK-ixz-5MIcIDht-0akeZZYX2-S4yBI9e-5I2fU2B8PmbZm2HlqqUQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/h5Ls2DaEhI-m_0Rbu-ZAIF09lHVB_UfiwIdY9S26drj_QkxBkxfNUjs2VYxQhoLPfwL8wuxNe4BsT8y_BQHIGzYK54a-fWF-CB8W4sh-IgKxuO0jEGuGfkuk2J6acsWfpHQIKpz-xLXwHCrXrOQ34xwRFfncwSjZwtQuRvYM-hFWvEwpXlVUa-9zGRn1CUc7IpHzttvvxqeEuVLbbJxXC85RHVKdDMA_ksVLG-LvrBBiNTCPhL-ZwWgjtoh0lvFFckPHNfZRTgcbda0orGm55tmZmYGNAxY_1QQyq2Kg3r-1THJFeSA4qMJjFi9Nmx8BQvBMpe1kY7nBZKqVa4NzLQ.jpg"
 }
 ],
 "district":null,
@@ -99935,6 +99935,48 @@
 "confirm":{
 "official":[
 "zoda_gov_ua"
+],
+"sources":2
+}
+},
+{
+"id":"suspilnenews/81481/kyiv",
+"first_t":"2026-12-23T07:56:11+00:00",
+"last_t":"2026-12-23T07:59:12+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81481,
+"t":"2026-12-23T07:59:12+00:00",
+"url":"https://t.me/suspilnenews/81481",
+"text":"У шести районах Києва через атаку РФ знизився тиск води, подекуди водопостачання відсутнє, повідомили у Київводоканалі.\n\nПеребої х водою нині фіксують у Голосіївському, Солом’янському, Святошинському, Шевченківському, Подільському та частково Оболонському районах.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"VA_Kyiv",
+"id":23581,
+"t":"2026-12-23T07:56:11+00:00",
+"url":"https://t.me/VA_Kyiv/23581",
+"text":"Унаслідок ворожої атаки постраждало 5 осіб. Їм надається необхідна медична допомога.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"VA_Kyiv"
 ],
 "sources":2
 }
