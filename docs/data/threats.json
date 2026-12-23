@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T00:05:18Z",
+"updated":"2026-12-23T00:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T00:07:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105405",
-"text":"🛵 Запорізька область: БпЛА на Комишуваху",
-"avn":null
 },
 {
 "t":"2026-12-16T00:10:37+00:00",
@@ -63447,6 +63433,74 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/214927",
 "text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-23T00:08:13+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214930",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-23T00:05:56+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247370",
+"text":"Знову загроза балістики з Брянська"
+},
+{
+"t":"2026-12-23T00:05:44+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44352",
+"text":"Загроза балістики з Брянська."
+},
+{
+"t":"2026-12-23T00:05:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/163842",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики з Брянська 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T00:05:05+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/163842",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики з Брянська 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
