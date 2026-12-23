@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:25:20Z",
+"updated":"2026-12-23T12:30:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,86 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T12:26:20+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105535",
-"text":"🏍 Одещина: Реактивний БпЛА курсом на Маяки/Біляївку."
-},
-{
-"t":"2026-12-16T12:26:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105536",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-16T12:29:54+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105537",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморське/Південне."
-},
-{
-"t":"2026-12-16T12:26:58+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84776",
-"text":"❗Реактивний БпЛА курсом на Маяки/Біляївку, повідомили в Повітряних силах."
-},
-{
-"t":"2026-12-16T12:25:34+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76076",
-"text":"Реактивний \nМаяки Теплодар обережно на Вас хоче\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-16T12:29:37+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76084",
-"text":"Реактивний \nЙосипівка\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-16T12:31:23+00:00",
@@ -67513,6 +67433,32 @@
 ],
 "url":"https://t.me/kpszsu/107386",
 "text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-23T12:30:10+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107388",
+"text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2026-12-23T12:26:03+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80371",
+"text":"Приморське обережно. Вілкове незабуваємо реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
