@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T08:20:21Z",
+"updated":"2026-12-23T08:25:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,62 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T08:22:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240131",
-"text":"Новий 🏍 БпЛА на Андріївку"
-},
-{
-"t":"2026-12-16T08:23:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66240",
-"text":"Реактивні БпЛА курсом на Вільнянськ/Запоріжжя — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-16T08:22:19+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105484",
-"text":"🏍 Сумщина: Реактивний БпЛА курсом на Недригайлів."
-},
-{
-"t":"2026-12-16T08:23:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105485",
-"text":"🏍 Запоріжжя: Реактивні БпЛА курсом на Вільнянськ/Запоріжжя."
 },
 {
 "t":"2026-12-16T08:28:28+00:00",
@@ -64708,6 +64652,162 @@
 "glide bomb"
 ],
 "url":"https://t.me/VA_Kyiv/23584",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:20:44+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107281",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА повз Магдалинівку у напрямку Полтавщини."
+},
+{
+"t":"2026-12-23T08:20:44+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107281",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА повз Магдалинівку у напрямку Полтавщини."
+},
+{
+"t":"2026-12-23T08:21:19+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/zoda_gov_ua/70281",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:21:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/zoda_gov_ua/70281",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:19:52+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/chernigivskaODA/33468",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:19:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/chernigivskaODA/33468",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:20:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/dsns_telegram/83769",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:20:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/dsns_telegram/83769",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:21:50+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/poltavskaoda/79668",
+"text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:21:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/poltavskaoda/79668",
 "text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
 }
 ]
