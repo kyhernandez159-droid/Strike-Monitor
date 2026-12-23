@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:05:17Z",
+"updated":"2026-12-23T06:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63581,6 +63581,56 @@
 ],
 "url":"https://t.me/operatyvnohlep/247514",
 "text":"Уночі дрони долетіли до москви та підмосков'я.\n\nМер столиці росії Собянін уже відзвітував про збиття від початку доби нібито 50 дронів. Водночас у міноборони рф"
+},
+{
+"t":"2026-12-23T06:05:32+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215197",
+"text":"Реактивний з Дніпропетровщини курсом до Софіївки"
+},
+{
+"t":"2026-12-23T06:06:35+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215198",
+"text":"Ще один реактивний з Дніпропетровщини курсом до Новофедорівки"
+},
+{
+"t":"2026-12-23T06:08:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107230",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з північно-східного напрямку."
+},
+{
+"t":"2026-12-23T06:05:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42350",
+"text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of KAB glide-bombs and Geran-4 jet-drones.\n\nBetween 2:"
 }
 ]
 }
