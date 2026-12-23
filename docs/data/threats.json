@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T02:50:21Z",
+"updated":"2026-12-23T02:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T02:53:28+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105434",
-"text":"🏍 Реактивний БпЛА повз Чернігів на сході, курс на південь."
-},
-{
-"t":"2026-12-16T02:54:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105435",
-"text":"🏍 Реактивні БпЛА в напрямку Запоріжжя із заходу."
-},
-{
-"t":"2026-12-16T02:55:17+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105436",
-"text":"🏍 Реактивний БпЛА на Слобожанське з півдня на Харківщині."
 },
 {
 "t":"2026-12-16T02:59:21+00:00",
@@ -63377,6 +63335,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79697",
 "text":"НАГАДУВАННЯ❗️ ПИШУ ПРО ОДИН РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T02:49:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/215067",
+"text":"Ще  пуск КАБ з-під Новомихайлівки на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-23T02:49:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247452",
+"text":"Пуск КАБ східніше Токмаку на Таврійське/Зарічне"
 }
 ]
 }
