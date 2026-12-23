@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T02:55:20Z",
+"updated":"2026-12-23T03:00:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T02:59:21+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":null,
-"lat":51.0,
-"lon":40.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8213",
-"text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах области, кроме Воронежской агломерации!\n\nРежим опасности атаки БПЛА сохраняется на всей тер"
-},
-{
-"t":"2026-12-16T02:59:31+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163182",
-"text":"Реактивний БпЛА курсом на Зміїв\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T03:09:48+00:00",
@@ -63363,6 +63335,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/247452",
 "text":"Пуск КАБ східніше Токмаку на Таврійське/Зарічне"
+},
+{
+"t":"2026-12-23T02:55:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215070",
+"text":"Молнія з русла на Розумівку"
+},
+{
+"t":"2026-12-23T02:56:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215073",
+"text":"БпЛА руслом повз Розумівку на Балабине/Дослдіну"
+},
+{
+"t":"2026-12-23T02:55:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247454",
+"text":"Піски – уважно по «Молнії»"
+},
+{
+"t":"2026-12-23T02:59:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247455",
+"text":"Також акустика FPV над Космосом"
 }
 ]
 }
