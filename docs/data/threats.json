@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T03:55:37Z",
+"updated":"2026-12-23T04:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T03:59:03+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105446",
-"text":"🛵  Ударний БпЛА на Суми з півночі"
 },
 {
 "t":"2026-12-16T04:01:59+00:00",
@@ -63533,6 +63519,44 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79806",
 "text":"Березівка, 1й\nЗ Миколаєва на Петрівку 2й \nРеактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T03:58:16+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215129",
+"text":"Ще Реактивний повз Покровське на перетин з Дніпропетровщиною"
+},
+{
+"t":"2026-12-23T03:58:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107210",
+"text":"🏍 Реактивний БпЛА на Буялик з півночі на Одещині."
+},
+{
+"t":"2026-12-23T03:58:04+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/79815",
+"text":"НАГАДУВАННЯ❗️ ДВА РЕАКТИВНИХ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
