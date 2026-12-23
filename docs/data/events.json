@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:05:19Z",
+"updated":"2026-12-23T10:10:38Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100657,15 +100657,18 @@
 {
 "id":"astrapress/134702/kyiv",
 "first_t":"2026-12-23T09:22:10+00:00",
-"last_t":"2026-12-23T09:22:10+00:00",
+"last_t":"2026-12-23T10:05:34+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
+"drone",
 "missile"
 ],
 "reports":[
@@ -100678,10 +100681,25 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/L1HAvMPUnqY0GsIeh1kyMRXTFfvMpqhCIAo_WPWB1rFgk_PBitSWeqE6mvMvzPvuULs_aCirxxtnCkzEzOpuozqEZjVg6muI9hR-0bd1zF6MU2__QALKYOOrbjxHj7QQeNZxxedyPu2BRXTdXaZxEvkXeB9IPNRw97veM4anfhGJjuoLzUwMQvfznCjfVxK7XoAQJuL7c9MaAEQiffZLVC9nyPXFjquqSPecx9N6pz7P4cMFBTfpzPnSv14WdJkGzgcFwVQBZO_2VrWQWY1Iv4DngMw6-9A87l67hSDzL3yjxOq-VG0THA2zDa0wtJHu5Su8OJJ18QdeVTxhj7euvg.jpg"
+},
+{
+"ch":"dsns_telegram",
+"id":83777,
+"t":"2026-12-23T10:05:34+00:00",
+"url":"https://t.me/dsns_telegram/83777",
+"text":"#Київ: росіяни продовжують бити по столиці\n\n🔻У Дніпровському районі внаслідок влучання ворожих БпЛА у 2-поверховий приватний житловий будинок виникла пожежа та руйнування. Наразі вогнеборці ліквідували загоряння.\n\nНа щастя, жертв чи постраждалих немає.\n\n🆘  Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ikE6jmr0QelCxsXRfMH-RxnNk1MVYXg4V9KKunZRf_ORESyvFXZESATMc2vf0WpYsTeyexLAea9cBRZwNYhT7VKB5d5M2KAyLAFq_NlorB7b4fMU7rZL4rBEMMg0YcXtL5EEGCF5SJdk43xEFtWtdT7AoWHcSBM9xXoku3nXFG-c5F0Dk1OicX9gX4vs6BEObieignKryncNMeHrbuy_gPqomECq2DTvqV9OAfUjZLXFxHqxFlwVNuHN5746S1z0dNMfCjU0xq7NOs1lWJqG7sVvOu54D2UwjS0IyCa2AkbkcA2AzNyGaUx1HSZPVkrfsDjWbdOQXhBEx8cC7RkD0g.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+}
 },
 {
 "id":"info_zp/180193/zaporizhzhia",
