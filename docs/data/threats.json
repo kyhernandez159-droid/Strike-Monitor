@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:15:20Z",
+"updated":"2026-12-23T17:20:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:16:35+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105582",
-"text":"🛵 Полтавщина:БпЛА курсом на Комишню/Миргород."
-},
-{
-"t":"2026-12-16T17:17:29+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56761",
-"text":"БпЛА курсом на Комишню/Миргород. Про це повідомили Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-16T17:31:19+00:00",
@@ -67807,6 +67779,30 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109171",
 "text":"Реактивні БпЛА курсом на Харків — Повітряні сили"
+},
+{
+"t":"2026-12-23T17:17:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215903",
+"text":"Реактивні:\n1 кружляє руслом \n1 Калантирівка"
+},
+{
+"t":"2026-12-23T17:20:49+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/kharkivlife/163903",
+"text":"Реактивний на Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
