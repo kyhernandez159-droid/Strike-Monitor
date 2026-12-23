@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:40:21Z",
+"updated":"2026-12-23T11:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T11:41:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105529",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-16T11:48:14+00:00",
@@ -67098,6 +67084,90 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80317",
 "text":"Два нові з моря на Тузли\nРеактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T11:41:16+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107363",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T11:41:16+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107363",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T11:44:29+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107364",
+"text":"🚀Балістична ракета через Чернігівщину!"
+},
+{
+"t":"2026-12-23T11:45:10+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107365",
+"text":"🚀Балістика через Чернігів!"
+},
+{
+"t":"2026-12-23T11:44:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/VA_Kyiv/23594",
+"text":"🚀Балістична ракета через Чернігівщину!"
+},
+{
+"t":"2026-12-23T11:44:28+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150997",
+"text":"Балістика на Київ, декілька ракет!"
 }
 ]
 }

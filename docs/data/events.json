@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:40:21Z",
+"updated":"2026-12-23T11:45:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -101245,7 +101245,7 @@
 {
 "id":"info_zp/180206/zaporizhzhia",
 "first_t":"2026-12-23T11:18:10+00:00",
-"last_t":"2026-12-23T11:18:43+00:00",
+"last_t":"2026-12-23T11:44:12+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -101274,11 +101274,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"zoda_gov_ua",
+"id":70285,
+"t":"2026-12-23T11:44:12+00:00",
+"url":"https://t.me/zoda_gov_ua/70285",
+"text":"33-річного чоловіка поранено внаслідок російського обстрілу.\n\nВорог атакував безпілотником Вознесенівський район міста.\n\nПораненому надають необхідну медичну допомогу.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
-"district":null,
+"district":"Voznesenivskyi",
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"zoda_gov_ua"
+]
 }
 },
 {
@@ -101340,7 +101353,7 @@
 {
 "id":"monitorwarr/44414/kyiv",
 "first_t":"2026-12-23T11:28:45+00:00",
-"last_t":"2026-12-23T11:29:30+00:00",
+"last_t":"2026-12-23T11:43:13+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -101371,6 +101384,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134714,
+"t":"2026-12-23T11:43:13+00:00",
+"url":"https://t.me/astrapress/134714",
+"text":"До 14 возросло число пострадавших в Киеве с начала суток в результате российских ударов, город под атакой баллистики, — мэр\n\n«14 пострадавших в столице в начале суток 23 декабря. 7 раненых были госпитализированы», — сообщил мэр Киева Виталий Кличко.\n\nОн добавил, что город под атакой баллистических ракет, звучат взрывы. Местные паблики выкладывают заблюренные кадры дыма после попаданий.\n\nРанее сооб",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/McNriPfyzp11qrDdpV2k1ORyEz_7bz76wK-E8XLBHIAWmNEuomkLoerem297bhJCsvcvJ88AjrDYJwoIikOYlV5ipCmOn-4S3dd30zCbuw4_raZtGd0Za0XCff79z--HSmX7OKpm0REPRONsA9XY4vckp-AEHc1UojKiP15Wk3O4GBwLZmHi2ffaefeCNKT2mp-EoINRsH-K81yhHcTVQU4YO7Ux7xMROsvIEVw4ovF0_hx5Y3iME67Vp1UxZLTg9Wkf6WYca8ydsGTRGrmw7s3vuf30rX0CEz0ZByz6pvFOuz5x4QVhuS345287dcfUoo_4vyhxInY40uCubyBUgQ.jpg"
 }
 ],
 "district":null,
@@ -101378,7 +101401,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":2
+"sources":3
 }
 },
 {
