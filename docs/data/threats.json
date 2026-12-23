@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T03:10:22Z",
+"updated":"2026-12-23T03:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T03:10:38+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105439",
-"text":"🏍 Реактивні БпЛА на сході Харківщини, в напрямку Ізюма."
-},
-{
-"t":"2026-12-16T03:13:00+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163185",
-"text":"БПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T03:23:25+00:00",
@@ -63437,6 +63409,58 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79754",
 "text":"Другий реактивний через Лимани Миколаївська область поки на Любопіль\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T03:12:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215092",
+"text":"Реактивний на Соколівку"
+},
+{
+"t":"2026-12-23T03:13:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215093",
+"text":"Реактивний далі на Заводи/Ліве"
+},
+{
+"t":"2026-12-23T03:11:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107203",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-23T03:12:01+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107204",
+"text":"🛵 БпЛА курсом на Суми з півночі."
 }
 ]
 }
