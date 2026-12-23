@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:10:21Z",
+"updated":"2026-12-23T20:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67804,6 +67804,34 @@
 ],
 "url":"https://t.me/kpszsu/107438",
 "text":"🏍 Реактивний БпЛА курсом на Житомир з півночі."
+},
+{
+"t":"2026-12-23T20:14:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216112",
+"text":"БпЛА повз Червонодніпровку на Малокатеринівку"
+},
+{
+"t":"2026-12-23T20:12:12+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78267",
+"text":"SpaceX визнала, що обмежувала швидкість Starlink в Україні до 129 км/год, бо виявила використання терміналів на дронах, хоча контракт нібито дозволяв їх лише на"
 }
 ]
 }
