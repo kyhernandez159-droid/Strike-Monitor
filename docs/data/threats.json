@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T09:55:19Z",
+"updated":"2026-12-23T10:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,100 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T09:56:22+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205766",
-"text":"Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-16T09:55:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240199",
-"text":"Піски – уважно по FPV"
-},
-{
-"t":"2026-12-16T09:57:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240202",
-"text":"Мар'ївка – уважно по FPV"
-},
-{
-"t":"2026-12-16T09:58:16+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105503",
-"text":"🏍 Реактивний БпЛА курсом на Харків з півдня."
-},
-{
-"t":"2026-12-16T09:59:07+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105504",
-"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Куликівку/Ніжин."
-},
-{
-"t":"2026-12-16T09:59:05+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108638",
-"text":"Реактивний БпЛА курсом на Харків з півдня — Повітряні сили"
-},
-{
-"t":"2026-12-16T09:57:55+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/kharkivlife/163225",
-"text":"Перебувайте в укриттях, ще реактивні на Харків\n\nІндустріальний район в укриттях \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T10:02:16+00:00",
@@ -66308,6 +66214,76 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42387",
 "text":"Russia has completed their massive combined missile and drone attack on Ukraine, which was the largest to target Kyiv in several months.\n\nThe following was laun"
+},
+{
+"t":"2026-12-23T09:55:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215371",
+"text":"Лисогірка уважно по ФПВ"
+},
+{
+"t":"2026-12-23T09:55:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247625",
+"text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-23T09:59:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247627",
+"text":"Дослідна – уважно по FPV"
+},
+{
+"t":"2026-12-23T09:55:31+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107343",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-23T09:55:31+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107343",
+"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
