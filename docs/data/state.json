@@ -32,7 +32,7 @@
 "dnepr_operativ":120364,
 "vilkul":19200,
 "suspilneodesa":84971,
-"odesa_infoo":79659,
+"odesa_infoo":79664,
 "vitaliy_klitschko":8509,
 "suspilnesumy":50010,
 "suspilnemykolaiv":81246,
@@ -495,10 +495,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T01:05:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-23T01:10:21Z",
+"errors":[],
 "firms_last":"2026-12-23T01:05:18Z",
 "archive_queue":[],
 "archived":{
