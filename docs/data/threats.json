@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T01:40:19Z",
+"updated":"2026-12-23T01:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T01:40:51+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163172",
-"text":"2х БпЛА курсом на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
 },
 {
 "t":"2026-12-16T01:56:28+00:00",
@@ -63331,6 +63317,34 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42337",
 "text":"At least 31 missiles of various types were used to target Kyiv tonight, including:\n\n~18 Zircon hypersonic cruise missiles\n~9 Kh-22/32 supersonic cruise missiles"
+},
+{
+"t":"2026-12-23T01:43:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214996",
+"text":"БпЛА західніше Новосергіївки на Новослобідку"
+},
+{
+"t":"2026-12-23T01:41:40+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107188",
+"text":"🛵 БпЛА на Суми з півночі."
 }
 ]
 }
