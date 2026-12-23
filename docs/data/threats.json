@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:45:18Z",
+"updated":"2026-12-23T10:50:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66348,6 +66348,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/247647",
 "text":"Новий 🏍 БпЛА з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-23T10:46:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215403",
+"text":"Невстановлений БпЛА Степне"
+},
+{
+"t":"2026-12-23T10:47:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247649",
+"text":"Невстановлений БпЛА над Степним"
+},
+{
+"t":"2026-12-23T10:49:40+00:00",
+"region":"Leningrad",
+"country":"RU",
+"city":null,
+"lat":59.8,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/bazabazon/51928",
+"text":"⚡️Над Ленобластью впервые сбили ракету.\n\nКак сообщил «Базе» пресс-секретарь губернатора Ленинградской области — председатель комитета по информационной политике"
+},
+{
+"t":"2026-12-23T10:45:16+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163861",
+"text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
