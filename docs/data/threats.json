@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T00:30:24Z",
+"updated":"2026-12-23T00:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T00:31:14+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105412",
-"text":"🏍 Миколаївщина:  новий реактивний БпЛА курсом на Очаків з акваторії Чорного моря",
-"avn":null
-},
-{
-"t":"2026-12-16T00:35:06+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Konotop",
-"lat":51.24,
-"lon":33.202,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105413",
-"text":"🏍 Реактивний БпЛА на Конотоп",
-"avn":null
 },
 {
 "t":"2026-12-16T00:40:18+00:00",
@@ -63359,6 +63331,44 @@
 ],
 "url":"https://t.me/kpszsu/107180",
 "text":"🏍 Реактивний БпЛА курсом на Златопіль на Харківщині зі сходу."
+},
+{
+"t":"2026-12-23T00:33:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214958",
+"text":"Реактивний довертає на Новосергіївку"
+},
+{
+"t":"2026-12-23T00:34:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214959",
+"text":"Реактивний на Річпорт/Заводи"
+},
+{
+"t":"2026-12-23T00:34:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107183",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
