@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:05:17Z",
+"updated":"2026-12-23T17:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:07:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66268",
-"text":"Стежили за волонтером та готували його вбивство: двох агентів РФ засудили до довічного ув'язнення та 15 років позбавлення волі\n\nЗа даними слідства, 55-річний ко"
-},
-{
-"t":"2026-12-16T17:08:25+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105581",
-"text":"🛵 Полтавщина: БпЛА курсом на Гадяч"
-},
-{
-"t":"2026-12-16T17:09:20+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56760",
-"text":"БпЛА курсом на Гадяч. Про це повідомили Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-16T17:13:06+00:00",
@@ -67809,6 +67767,20 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78256",
 "text":"🇫🇮 У Фінляндії винищувач F/A-18 Hornet збив повітряну ціль, яка перетнула кордон зі східного боку. Це сталося в центральній частині країни. Ціллю міг бути дрон "
+},
+{
+"t":"2026-12-23T17:09:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248117",
+"text":"Без локаційної фіксації ракет наразі"
 }
 ]
 }
