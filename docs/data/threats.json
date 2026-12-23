@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T21:20:19Z",
+"updated":"2026-12-23T21:25:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T21:22:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206474",
-"text":"Лежине БпЛА"
-},
-{
-"t":"2026-12-16T21:23:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206478",
-"text":"Лежине ймовірно Молнія"
-},
-{
-"t":"2026-12-16T21:20:50+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105605",
-"text":"🏍 Реактивний БпЛА курсом на Дніпро з півдня."
 },
 {
 "t":"2026-12-16T21:28:24+00:00",
@@ -67607,6 +67565,20 @@
 ],
 "url":"https://t.me/suspilnenews/81520",
 "text":"Зеленський розповів Трампу про підготовку Росією масованої атаки напередодні різдвяного перемир’я і попросив застерегти Москву від ескалації. Про це президенти "
+},
+{
+"t":"2026-12-23T21:21:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216141",
+"text":"Оченята, а знаєте, чому кацапи можуть використовувати FPV під час «перемир’я»?\n\nЧерез невеликі розміри їх не завжди видно на радарах, і кацапи це знають…можливо"
 }
 ]
 }
