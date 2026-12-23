@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T18:50:20Z",
+"updated":"2026-12-23T18:55:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,56 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T18:52:27+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206222",
-"text":"Реактивний від Дніпрорудне курсом на русло.\n\nРеактивний з Донеччини курсує в бік ТОТ Запорізька."
-},
-{
-"t":"2026-12-16T18:52:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206222",
-"text":"Реактивний від Дніпрорудне курсом на русло.\n\nРеактивний з Донеччини курсує в бік ТОТ Запорізька."
-},
-{
-"t":"2026-12-16T18:52:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206224",
-"text":"+ реактивний від ТОТ Веселе в напрямку Дніпрорудне"
-},
-{
-"t":"2026-12-16T18:53:52+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Korosten",
-"lat":50.951,
-"lon":28.639,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105589",
-"text":"🏍 Житомирщина: реактивний БпЛА курсом на Коростень"
 },
 {
 "t":"2026-12-16T18:56:00+00:00",
@@ -67756,6 +67706,62 @@
 ],
 "url":"https://t.me/info_zp/180286",
 "text":"❤️‍🩹13 людей, з них 2 дитини, травмовані внаслідок вечірньої ворожої атаки БпЛА на Запоріжжя, — ДСНС\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
+},
+{
+"t":"2026-12-23T18:50:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248238",
+"text":"«Молнія» підлітає до Вільнянська"
+},
+{
+"t":"2026-12-23T18:54:34+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107431",
+"text":"🏍 Реактивний БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-23T18:54:53+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109175",
+"text":"Реактивний БпЛА курсом на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-23T18:54:09+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163912",
+"text":"БПЛА на Олексіївку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
