@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215296,
-"operatyvnohlep":247570,
-"info_zp":180176,
+"eyes_everywhere_ua":215301,
+"operatyvnohlep":247573,
+"info_zp":180185,
 "suspilnezaporizhzhya":66653,
 "yuzhny_front_ZOV":29167,
 "kpszsu":107276,
 "suspilnenews":81481,
 "astrapress":134697,
-"zoda_gov_ua":70279,
+"zoda_gov_ua":70280,
 "synegubov":28884,
 "dnipropetrovskaODA":34227,
 "odeskaODA":23329,
-"VA_Kyiv":23582,
+"VA_Kyiv":23583,
 "chernigivskaODA":33467,
 "khersonskaODA":74082,
 "dsns_telegram":83764,
@@ -38,20 +38,20 @@
 "suspilnemykolaiv":81252,
 "suspilnepoltava":56936,
 "poltavskaODA":79667,
-"suspilnecherkasy":78229,
+"suspilnecherkasy":78230,
 "suspilnekherson":85865,
 "suspilnelviv":30893,
 "belgorod01":106822,
 "kurskadm":114500,
 "ivan_fedorov_zp":49517,
-"prozaporizhzhia":5635,
-"AMK_Mapping":42365,
+"prozaporizhzhia":5636,
+"AMK_Mapping":42366,
 "GeneralStaffZSU":43261
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T08:01:02Z",
+"last_t":"2026-12-23T08:07:19Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -149,6 +149,7 @@
 "eyes_everywhere_ua/215241/zaporizhzhia",
 "eyes_everywhere_ua/215250/zaporizhzhia",
 "eyes_everywhere_ua/215266/zaporizhzhia",
+"eyes_everywhere_ua/215301/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -180,6 +181,7 @@
 "info_zp/180137/zaporizhzhia",
 "info_zp/180174/zaporizhzhia",
 "info_zp/180176/zaporizhzhia",
+"info_zp/180185/zaporizhzhia",
 "operatyvnohlep/245748/zaporizhzhia",
 "operatyvnohlep/245757/zaporizhzhia",
 "operatyvnohlep/245770/zaporizhzhia",
@@ -399,13 +401,14 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-23T05:00:32+00:00",
-"last_t":"2026-12-23T07:56:11Z",
+"last_t":"2026-12-23T08:05:45Z",
 "major":true,
 "why":[
 "deaths reported",
 "missile / ballistic strike on Kyiv"
 ],
 "event_ids":[
+"VA_Kyiv/23583/kyiv",
 "dsns_telegram/83745/kyiv",
 "suspilnenews/81476/kyiv",
 "suspilnenews/81477/kyiv",
@@ -504,7 +507,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T08:05:17Z",
+"last_run":"2026-12-23T08:10:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
