@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:30:45Z",
+"updated":"2026-12-23T14:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -103367,7 +103367,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -103410,13 +103412,24 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/a297fK-d4G-oS9iKxEP08mXwij9o7LYXv627asKUyS3QCItk5FauCmcIU1RgTmUxmynFU0HrH65bQ9ZqRY9aLKP40iQSONNuJUaXtUuCQlqUx1ilP0UZBhEZsfzqX5iF58wRZxZwQvvU5jqIpykjW2zhd2UyUZo9Rww74glNDrEt2rQxZFCXrCJP9XaPXq4WRcQ2OPmYdxzpqP9hpsnuTGGa6YsciwCvzyelzz_Tn0zbyDr3As9XzmOe5KjjUG1tdHqjRYK_Jf_sT33oXAO3zL6jW8ZoOkBSx9oVy7ysoJk7pTSI6ZISxt6IqHzeRBXyP9zJysYW58pwV906u5lKRA.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66671,
+"t":"2026-12-23T14:33:58+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66671",
+"text":"«Був дуже потужний вибух і ми побачили, як якийсь боєприпас прилетів на рівень шостого і сьомого поверху будинку. Від шаленого вибуху прикрили голови та почали тікати. Скло летіло і одразу задимлення пішло....», — розповів місцевий житель Олександр про наслідки російського авіаудару по багатоповерхівці у Хортицькому району Запоріжжю вдень 23 грудня.\n\nВнаслідок атаки щонайменше дев'ятеро  людей діс",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/KpgyfrnJfSNd07tfi9BNsSOvayy11AgO_igQTCPrSeSLvFHE3rR9Wb8OQ05Kfu3Lpv3RyxrprhTqCTxuNc1LjbxV796cRlBNofgf5pkAmD8tkYzQT-Q0I_EyoAcDokgitYcxVOxZzj2EG8-Vw658Nu75z0SZLtQ5DtOrl_6NSZY13MSYzeKI94Fxp08z_hRbi8awEFNn8lZGgKqrKRSDbXaXGyQoK4ofPgue5KSW6i_X6A-_AafX29POFoM8uPiNSYOAIuTBrEmBHhHmDdIOZ_Lnv2intU59LIqR9XkNZMt00WSXgcQyxOqYWBGNIFXU-28HSoNOVfWSIZhZxKLKjQ.jpg",
+"followup":true
 }
 ],
 "district":"Khortytskyi",
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":2
 },
 {
 "id":"dsns_telegram/83808/region:Kyiv",

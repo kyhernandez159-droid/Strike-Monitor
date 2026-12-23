@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:30:45Z",
+"updated":"2026-12-23T14:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67629,6 +67629,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80379",
 "text":"Реактивний з Миколаєва на Південне ,Кошари\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T14:34:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215664",
+"text":"Молнія над Кушугумом"
+},
+{
+"t":"2026-12-23T14:33:54+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/monitorwarr/44434",
+"text":"1х звичайний БпЛА на центр Києва."
+},
+{
+"t":"2026-12-23T14:30:50+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80380",
+"text":"Цей сектор обережно реактивний один висота 100 м\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
