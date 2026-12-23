@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T22:00:27Z",
+"updated":"2026-12-23T22:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,20 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-16T22:05:04+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163316",
-"text":"Реактивний БПЛА на Бірки\n\nСтежити за цілями в режимі онлайн ➡️ radar.kharkiv"
-},
-{
 "t":"2026-12-16T22:08:08+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1284,20 +1270,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/206528",
 "text":"Піски акустика ФПВ, уважно"
-},
-{
-"t":"2026-12-16T22:05:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240936",
-"text":"Нижня Хортиця та Піски – уважно по FPV"
 },
 {
 "t":"2026-12-16T22:08:02+00:00",
@@ -67373,6 +67345,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248310",
 "text":"Невідомий БпЛА з півдня на Кам'яне \n\nЙмовірно «Молнія»"
+},
+{
+"t":"2026-12-23T22:03:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216142",
+"text":"Був БпЛА в районі Черепіське, одразу локаційно зник"
 }
 ]
 }
