@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:55:19Z",
+"updated":"2026-12-23T07:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,88 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T06:56:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205556",
-"text":"Реактивний від Славгорода курс на Солоне"
-},
-{
-"t":"2026-12-16T06:56:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205557",
-"text":"Невстановлений БпЛА Розумівка"
-},
-{
-"t":"2026-12-16T06:58:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240063",
-"text":"🏍 БпЛА до Біляївки"
-},
-{
-"t":"2026-12-16T06:55:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105474",
-"text":"🛵  Ударний БпЛА на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-16T07:00:08+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilne_kharkiv/108612",
-"text":"54-річний сержант Олег Задорожний зі Златополя помер 1 вересня 2026 року в обласній клінічній лікарні. \n\nВін народився в місті Димитрові Донецької області в род"
-},
-{
-"t":"2026-12-16T07:00:08+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilne_kharkiv/108612",
-"text":"54-річний сержант Олег Задорожний зі Златополя помер 1 вересня 2026 року в обласній клінічній лікарні. \n\nВін народився в місті Димитрові Донецької області в род"
 },
 {
 "t":"2026-12-16T07:04:45+00:00",
@@ -63821,6 +63739,202 @@
 ],
 "url":"https://t.me/odesa_infoo/80111",
 "text":"Причина \nБАЛІСТИКА\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:55:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215243",
+"text":"Невстановлений БпЛА Мар'ївка"
+},
+{
+"t":"2026-12-23T06:59:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215246",
+"text":"БпЛА Молнія між Червонодніпровкою та Біленьким"
+},
+{
+"t":"2026-12-23T06:55:13+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247542",
+"text":"Ракета на Київ"
+},
+{
+"t":"2026-12-23T06:57:18+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247543",
+"text":"Загроза балістики з Криму"
+},
+{
+"t":"2026-12-23T06:58:14+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247544",
+"text":"Ще ракета на Київ"
+},
+{
+"t":"2026-12-23T07:00:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247545",
+"text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-23T06:55:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/180166",
+"text":"❗️Загроза балістики"
+},
+{
+"t":"2026-12-23T06:55:40+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107241",
+"text":"🚀Балістика на Київ"
+},
+{
+"t":"2026-12-23T06:57:08+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107243",
+"text":"🏍 Реактивний БпЛА на Миколаївщину з півдня."
+},
+{
+"t":"2026-12-23T06:57:37+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107244",
+"text":"🚀Балістика на Київ"
+},
+{
+"t":"2026-12-23T06:58:33+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107245",
+"text":"🏍 Реактивний БпЛА на Боярку, Київ з півдня."
+},
+{
+"t":"2026-12-23T06:57:52+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150968",
+"text":"❗️Знову балістика на Київ!\n\n8:59 – було гучно, уже чисто"
+},
+{
+"t":"2026-12-23T06:56:53+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44360",
+"text":"Загроза балістики з Криму."
+},
+{
+"t":"2026-12-23T06:57:38+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44361",
+"text":"Балістика на Київ."
 }
 ]
 }
