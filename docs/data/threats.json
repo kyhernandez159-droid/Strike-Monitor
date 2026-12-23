@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:15:21Z",
+"updated":"2026-12-23T07:20:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T07:16:03+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205595",
-"text":"Реактивний з Херсонщини на Дніпрорудне"
 },
 {
 "t":"2026-12-16T07:21:36+00:00",
@@ -63995,6 +63983,48 @@
 ],
 "url":"https://t.me/odesa_infoo/80121",
 "text":"ДОДАТКОВІ ПУСКИ РАКЕТ❗️\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T07:16:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215257",
+"text":"Біленьке фпв"
+},
+{
+"t":"2026-12-23T07:18:24+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107253",
+"text":"🏍 Реактивний БпЛА на півдні Київщини - курсом на Білу Церкву."
+},
+{
+"t":"2026-12-23T07:15:52+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150972",
+"text":"❗️Рух усіма мостами Києва перекриють на період загрози ракетного обстрілу, – голова МВС Вигівський. \n\nВодіїв закликають враховувати обмеження, не скупчуватися п"
 }
 ]
 }
