@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:00:29Z",
+"updated":"2026-12-23T04:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T04:01:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239945",
-"text":"🏍 БпЛА курсом на Михайло-Лукашеве"
-},
-{
-"t":"2026-12-16T04:02:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105447",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 },
 {
 "t":"2026-12-16T04:08:07+00:00",
@@ -63557,6 +63529,32 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79815",
 "text":"НАГАДУВАННЯ❗️ ДВА РЕАКТИВНИХ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T04:01:57+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215131",
+"text":"Ще Реактивний зі сходу вздовж перетину з Дніпропетровщиною на Славгород"
+},
+{
+"t":"2026-12-23T04:04:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247473",
+"text":"Новий 🏍 БпЛА в бік Максимівки"
 }
 ]
 }
