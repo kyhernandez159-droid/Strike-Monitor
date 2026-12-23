@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215534,
-"operatyvnohlep":247773,
-"info_zp":180225,
+"eyes_everywhere_ua":215540,
+"operatyvnohlep":247780,
+"info_zp":180226,
 "suspilnezaporizhzhya":66663,
 "yuzhny_front_ZOV":29176,
-"kpszsu":107396,
+"kpszsu":107400,
 "suspilnenews":81496,
-"astrapress":134719,
+"astrapress":134729,
 "zoda_gov_ua":70290,
 "synegubov":28891,
-"dnipropetrovskaODA":34231,
+"dnipropetrovskaODA":34232,
 "odeskaODA":23330,
-"VA_Kyiv":23598,
+"VA_Kyiv":23600,
 "chernigivskaODA":33469,
 "khersonskaODA":74106,
 "dsns_telegram":83793,
@@ -24,20 +24,20 @@
 "gusev_36":8282,
 "exilenova_plus":36265,
 "bazabazon":51941,
-"shot_shot":103488,
+"shot_shot":103489,
 "suspilne_kharkiv":109139,
 "kharkivlife":163874,
 "ihor_terekhov":5246,
 "suspilnednipro":75955,
-"dnepr_operativ":120387,
+"dnepr_operativ":120388,
 "vilkul":19202,
 "suspilneodesa":84991,
 "odesa_infoo":80373,
 "vitaliy_klitschko":8521,
 "suspilnesumy":50014,
 "suspilnemykolaiv":81257,
-"suspilnepoltava":56943,
-"poltavskaODA":79682,
+"suspilnepoltava":56946,
+"poltavskaODA":79684,
 "suspilnecherkasy":78245,
 "suspilnekherson":85866,
 "suspilnelviv":30902,
@@ -51,7 +51,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T12:47:51Z",
+"last_t":"2026-12-23T12:55:55Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -161,6 +161,7 @@
 "eyes_everywhere_ua/215504/zaporizhzhia",
 "eyes_everywhere_ua/215509/zaporizhzhia",
 "eyes_everywhere_ua/215529/zaporizhzhia",
+"eyes_everywhere_ua/215536/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -533,7 +534,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T12:55:18Z",
+"last_run":"2026-12-23T13:00:27Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1018,8 +1019,8 @@
 "frontline_last":"2026-12-23T10:30:29Z",
 "geoconfirmed_last":"2026-12-23T12:20:21Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-22T20:00:00-05:00",
-"digest_last_sent":"2026-12-23T01:00:26Z",
+"digest_slot":"2026-12-23T08:00:00-05:00",
+"digest_last_sent":"2026-12-23T13:00:27Z",
 "history_from":"2026-12-01T02:24:40Z",
 "followups_regrouped":true
 }
