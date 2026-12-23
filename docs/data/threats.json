@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:15:31Z",
+"updated":"2026-12-23T06:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,76 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T06:16:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205536",
-"text":"Ланцет над Водосховищем"
-},
-{
-"t":"2026-12-16T06:17:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240048",
-"text":"Ударний БпЛА «Ланцет» висить над водосховищем"
-},
-{
-"t":"2026-12-16T06:18:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105461",
-"text":"🛵  Ударний БпЛА на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-16T06:19:34+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105462",
-"text":"🏍 Реактивний БпЛА на Харків з півдня."
-},
-{
-"t":"2026-12-16T06:19:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108604",
-"text":"Реактивний БпЛА на Харків з півдня — Повітряні сили"
 },
 {
 "t":"2026-12-16T06:28:10+00:00",
@@ -63685,6 +63615,56 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80037",
 "text":"Нові реактивні в морі 2шт\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:18:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215215",
+"text":"Реактивний на Острів"
+},
+{
+"t":"2026-12-23T06:18:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247526",
+"text":"🏍 БпЛА Острів/Мости"
+},
+{
+"t":"2026-12-23T06:18:22+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80047",
+"text":"Реактивний на Лебедівка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:20:05+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80055",
+"text":"Новий реактивний Очаків\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
