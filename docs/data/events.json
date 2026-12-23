@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T23:20:22Z",
+"updated":"2026-12-23T23:25:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106255,7 +106255,7 @@
 {
 "id":"suspilnenews/81519/kyiv",
 "first_t":"2026-12-23T20:43:35+00:00",
-"last_t":"2026-12-23T20:45:00+00:00",
+"last_t":"2026-12-23T23:07:04Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -106290,11 +106290,21 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1469404,
+"t":"2026-12-23T23:07:04Z",
+"url":"https://suspilne.media/1469404-cerez-udar-rosijskogo-drona-po-ofisu-cervonogo-hresta-u-kievi-poraneno-ludinu/",
+"text":"Через удар російського дрона по офісу Червоного Хреста у Києві поранено людину. Вночі 23 грудня російський безпілотник вдарив по головному офісу Міжнародного комітету Червоного Хреста (МКЧХ) у Києві: поранено одну людину",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
