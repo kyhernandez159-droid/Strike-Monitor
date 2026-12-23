@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:55:19Z",
+"updated":"2026-12-23T21:00:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T20:59:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206437",
-"text":"Село Бабурка\nКар'єри\nЗначкове\n\nТомаківка західніше БпЛА"
-},
-{
-"t":"2026-12-16T20:57:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240860",
-"text":"Космічний/Шевченківський ще уважно по БпЛА!"
 },
 {
 "t":"2026-12-16T21:10:00+00:00",
@@ -67579,6 +67551,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248298",
 "text":"Гучно у південних районах міста \n\nПопередньо від FPV"
+},
+{
+"t":"2026-12-23T20:55:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248301",
+"text":"Новотаврійське – уважно по FPV"
+},
+{
+"t":"2026-12-23T20:57:41+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8290",
+"text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:55:19Z",
+"updated":"2026-12-23T21:00:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106368,14 +106368,27 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/oZUjJ4NhvknbOe9lLSlWTpT-quIe0OduLUQ9Cy86-FH2_0fynS1hhYk-rvVlHFjTwPx5eHiGo_JoSzn11DEbHyvi_mXuVvnJmMUK8KP_vvOCrqycEn6A1SXL892az7XiyLmodr5YY7JJm6RHTs11TCYUalc2BJim61n_QtOXvyrowY1v1OpjpaCqfsKCF_vYDlLN6eNbrBb7K7mHMubFRNYbrXnW4gaR5QsSJyycvIttLi967n9kUkdi8zo_SikztKFJrgeirE43ThXYBtseqeWnnevU9BedvfavTI8MwLY1VWI78vAL_ub3ghul4k1lnhjpGRq9Di9Y5dMR8FOJTA.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66701,
+"t":"2026-12-23T20:55:42+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66701",
+"text":"Кількість поранених унаслідок атаки на Дніпровський район Запоріжжя зросла до двох, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nТравмовані чоловіки віком 59 та 70 років.",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dsns_telegram"
-]
-}
+],
+"sources":2
+},
+"followups":1
 }
 ]
 }
