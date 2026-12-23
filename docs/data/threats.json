@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:55:16Z",
+"updated":"2026-12-23T06:00:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T05:56:54+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105459",
-"text":"🏍 Реактивний БпЛА на півдні від Харкова, курс на Слобожанське/Харків."
-},
-{
-"t":"2026-12-16T05:58:31+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105460",
-"text":"🏍 Реактивний БпЛА в напрямку Дніпра з півночі."
 },
 {
 "t":"2026-12-16T06:01:05+00:00",
@@ -63557,6 +63529,30 @@
 ],
 "url":"https://t.me/kharkivlife/163848",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T05:57:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80020",
+"text":"Перший реактивний летить на Петрівку\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T05:59:10+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80023",
+"text":"Ряснопіль, він один реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
