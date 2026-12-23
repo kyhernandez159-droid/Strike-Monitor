@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T20:15:23Z",
+"updated":"2026-12-23T20:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T20:17:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105595",
-"text":"🏍 Декілька реактивних БпЛА над Запоріжжям."
 },
 {
 "t":"2026-12-16T20:25:49+00:00",
@@ -67832,6 +67818,76 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78267",
 "text":"SpaceX визнала, що обмежувала швидкість Starlink в Україні до 129 км/год, бо виявила використання терміналів на дронах, хоча контракт нібито дозволяв їх лише на"
+},
+{
+"t":"2026-12-23T20:17:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216114",
+"text":"БпЛА від Новосергіівки на Новослобідку"
+},
+{
+"t":"2026-12-23T20:15:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248285",
+"text":"«Молнія» на Біленьке з русла"
+},
+{
+"t":"2026-12-23T20:18:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248286",
+"text":"На Лисогірку/Канівське \n\nЩе БпЛА з півдня до Новослобідки"
+},
+{
+"t":"2026-12-23T20:20:12+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Konotop",
+"lat":51.24,
+"lon":33.202,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnesumy/50022",
+"text":"🔹  У Глухові російський безпілотник влучив у багатоповерховий житловий будинок. \n🔹  Понад 3 тис. пошкоджених об'єктів за 2026 рік: на відновлення житла в Сумськ"
+},
+{
+"t":"2026-12-23T20:20:12+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnesumy/50022",
+"text":"🔹  У Глухові російський безпілотник влучив у багатоповерховий житловий будинок. \n🔹  Понад 3 тис. пошкоджених об'єктів за 2026 рік: на відновлення житла в Сумськ"
 }
 ]
 }
