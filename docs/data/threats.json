@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:20:18Z",
+"updated":"2026-12-23T07:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T07:21:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205597",
-"text":"Виліз реактивний БпЛА Новосергіївка"
-},
-{
-"t":"2026-12-16T07:22:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240086",
-"text":"🏍 БпЛА від Новосергіївки на с.Бабурка"
 },
 {
 "t":"2026-12-16T07:26:35+00:00",
@@ -64025,6 +63997,88 @@
 ],
 "url":"https://t.me/truexanewsua/150972",
 "text":"❗️Рух усіма мостами Києва перекриють на період загрози ракетного обстрілу, – голова МВС Вигівський. \n\nВодіїв закликають враховувати обмеження, не скупчуватися п"
+},
+{
+"t":"2026-12-23T07:23:33+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215258",
+"text":"Реактивний з Дніпропетровщини курсом на Ясинувате"
+},
+{
+"t":"2026-12-23T07:20:23+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107254",
+"text":"🏍 Реактивний БпЛА з Полтавщини - на Черкащину, курсом на Канів."
+},
+{
+"t":"2026-12-23T07:20:23+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107254",
+"text":"🏍 Реактивний БпЛА з Полтавщини - на Черкащину, курсом на Канів."
+},
+{
+"t":"2026-12-23T07:21:54+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78226",
+"text":"❗️Реактивний БпЛА через Полтавщину на Черкащину курсом на Канів, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-23T07:21:54+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78226",
+"text":"❗️Реактивний БпЛА через Полтавщину на Черкащину курсом на Канів, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-23T07:23:26+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78227",
+"text":"❗️Попередньо здійснено пуски крилатих ракет Х-101 з літаків стратегічної авіації, повідомили у Повітряних силах."
 }
 ]
 }
