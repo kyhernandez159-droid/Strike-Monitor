@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:25:38Z",
+"updated":"2026-12-23T11:30:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100684,7 +100684,7 @@
 {
 "id":"astrapress/134702/kyiv",
 "first_t":"2026-12-23T09:22:10+00:00",
-"last_t":"2026-12-23T11:00:46+00:00",
+"last_t":"2026-12-23T11:27:03+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -100748,6 +100748,16 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/t0F3yobG3t9xYDuf1gZwX7Tmd1EyocpIqOJUcYOJmJMh1tsj2RzsJAo-xnVSpBuS9k-gEQyU_fpeDRBQyDJS4tbB3JU4aK68fonxY8Ksqb6fW3OgXcjuN86wr7kMpIm63vg0YtX710FBCjRlM6PTCv3BxBX_dXq_TKAe3pFUhi3J_ENzdui9eOSoh6twO_BT5EHhZN6WEdOQYq7kvkJcmAx9EfnhpU4VuDEJQCMnQVWAGHLi3eln5RsBNaYpoMYtbs4W2Uihxu9F23EoRoATErozON70B0RbhyV9svGZnUl8LX7P5z7LW2eldnOtH1gBOesDueXA7WVl8Hs6d4oicQ.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81492,
+"t":"2026-12-23T11:27:03+00:00",
+"url":"https://t.me/suspilnenews/81492",
+"text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного.\n\nУ столиці триває повітряна тривога через ракетну небезпеку.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -100755,7 +100765,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":5
+"sources":6
 }
 },
 {
@@ -101299,6 +101309,77 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"monitorwarr/44412/kyiv",
+"first_t":"2026-12-23T11:26:48+00:00",
+"last_t":"2026-12-23T11:26:48+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"monitorwarr",
+"id":44412,
+"t":"2026-12-23T11:26:48+00:00",
+"url":"https://t.me/monitorwarr/44412",
+"text":"💥 Пролунав вибух у Києві.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"monitorwarr/44414/kyiv",
+"first_t":"2026-12-23T11:28:45+00:00",
+"last_t":"2026-12-23T11:29:30+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"monitorwarr",
+"id":44414,
+"t":"2026-12-23T11:28:45+00:00",
+"url":"https://t.me/monitorwarr/44414",
+"text":"💥 Впала, вибух у Києві.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8518,
+"t":"2026-12-23T11:29:30+00:00",
+"url":"https://t.me/vitaliy_klitschko/8518",
+"text":"Вибухи в місті. \nКиїв під атакою балістики.\nПеребувайте в укриттях!",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+],
+"sources":2
+}
 }
 ]
 }

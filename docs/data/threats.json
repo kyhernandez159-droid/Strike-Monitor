@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T11:25:38Z",
+"updated":"2026-12-23T11:30:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T11:30:16+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105528",
-"text":"🏍 Реактивний БпЛА курсом на Дніпро з півночі."
 },
 {
 "t":"2026-12-16T11:41:45+00:00",
@@ -66648,6 +66634,256 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78237",
 "text":"⚠️Ракета курсом на Драбів, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-23T11:25:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215432",
+"text":"Наталівка уважно по ФПВ"
+},
+{
+"t":"2026-12-23T11:25:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215433",
+"text":"Тільки що ФПВ летіла повз полуторку на Запоріжжя !\nПо ній мінусяра🫡"
+},
+{
+"t":"2026-12-23T11:25:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215434",
+"text":"Піски фпв"
+},
+{
+"t":"2026-12-23T11:26:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215435",
+"text":"Піски фпв"
+},
+{
+"t":"2026-12-23T11:26:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215437",
+"text":"Ще Балабине фпв на піски"
+},
+{
+"t":"2026-12-23T11:27:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215438",
+"text":"Реактивний від Кишківника курсом Кам'яне"
+},
+{
+"t":"2026-12-23T11:29:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215440",
+"text":"Фпв Малий Лахті"
+},
+{
+"t":"2026-12-23T11:25:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247674",
+"text":"2 FPV Піски, 2 FPV карʼєри"
+},
+{
+"t":"2026-12-23T11:26:12+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/247675",
+"text":"Балістика на Київ"
+},
+{
+"t":"2026-12-23T11:27:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247677",
+"text":"1 FPV на кільце Дубовки"
+},
+{
+"t":"2026-12-23T11:28:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247678",
+"text":"FPV далі по Проспекту на Малий"
+},
+{
+"t":"2026-12-23T11:29:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247680",
+"text":"FPV далі на Донцова!"
+},
+{
+"t":"2026-12-23T11:30:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180208",
+"text":"❗ Фпв в центрі"
+},
+{
+"t":"2026-12-23T11:25:50+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107359",
+"text":"🚀Балістична ракета на Київ!"
+},
+{
+"t":"2026-12-23T11:27:49+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107361",
+"text":"🚀Ще одна балістична ракета на Київ!"
+},
+{
+"t":"2026-12-23T11:28:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/VA_Kyiv/23592",
+"text":"🚀Ще одна балістична ракета на Київ!"
+},
+{
+"t":"2026-12-23T11:26:04+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/150995",
+"text":"Балістика на Київ/область!"
+},
+{
+"t":"2026-12-23T11:27:53+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44413",
+"text":"Балістика на Київ, друга ракета."
 }
 ]
 }
