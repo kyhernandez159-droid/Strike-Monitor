@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T21:55:17Z",
+"updated":"2026-12-23T22:00:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106399,6 +106399,39 @@
 "sources":3
 },
 "followups":1
+},
+{
+"id":"astrapress/134798/rostov",
+"first_t":"2026-12-23T21:54:43+00:00",
+"last_t":"2026-12-23T21:54:43+00:00",
+"place_key":"rostov",
+"city":"Rostov-on-Don",
+"region":"Rostov",
+"country":"RU",
+"lat":47.222,
+"lon":39.72,
+"targets":[
+"oil & gas",
+"commercial",
+"military"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134798,
+"t":"2026-12-23T21:54:43+00:00",
+"url":"https://t.me/astrapress/134798",
+"text":"В Ростове-на-Дону во время атаки БПЛА загорелась заправка «Донрегионгаз», — OSINT-анализ ASTRA \n\nГубернатор Ростовской области об отражении воздушной атаки объявил около 22:00. Жители Ростова-на-Дону сообщали о многочисленных взрывах в городе и работе ПВО. Также появились видео и фото масштабного пожара в городе.\n\nOSINT-аналитик ASTRA определил, что пылает заправка «Донрегионгаз» по адресу Орская ",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/rXzToELmdoRoPQnifCKamTs3pMLVFJ1utlEIpCGhi9TAqqth9H0wYhOX5zcbG5klpYwz_1VauH-ze_OgwO-RjnTn-bZwqkGY4y_yOKE5o-unPFdDIH-Z6rw4ZuLbbmkIUoUN-vhlDJw7PU9_g2LlBiktCHeYfC6Wu9_geO6TqTG8_7zlq6XK0MfGjeN07BPbGg6vhbvUp8ogzmOQgzdyNdlMrYCKPgCEVmSkYiWn2LNvOoWstkLrtpnuirNAmvjeSq_Xth_4tDFTp8eOJY5AtMvJYlaCADhhxUuxy1DACX3CV-BK92h-lAqvn_45RiM86pRc75hWRMrJResfN-WWMA"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
