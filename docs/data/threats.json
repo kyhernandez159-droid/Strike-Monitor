@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T12:10:20Z",
+"updated":"2026-12-23T12:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67347,6 +67347,62 @@
 ],
 "url":"https://t.me/suspilneodesa/84990",
 "text":"❗Реактивний БпЛА на Ізмаїл зі сходу, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-23T12:10:28+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107374",
+"text":"🏍 Реактивний БпЛА на Дніпро з півдня."
+},
+{
+"t":"2026-12-23T12:10:59+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107375",
+"text":"🛵 БпЛА на Харків з півночі."
+},
+{
+"t":"2026-12-23T12:13:36+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107377",
+"text":"Дніпропетровщина:\n🏍 Реактивні БпЛА на Павлоград, Васильківку, Кринички."
+},
+{
+"t":"2026-12-23T12:11:36+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109136",
+"text":"БпЛА на Харків з півночі — Повітряні сили"
 }
 ]
 }
