@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T01:30:25Z",
+"updated":"2026-12-23T01:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T01:32:52+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105425",
-"text":"Житомир в укриття! На місто реактивний БпЛА!",
-"avn":null
 },
 {
 "t":"2026-12-16T01:36:34+00:00",
@@ -63269,6 +63255,62 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/79672",
 "text":"Місто Одеса спати😙 загрози немає. Березівский район один реактивний.\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T01:34:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/214992",
+"text":"БпЛА руслом повз Біленьке на Лисогірку"
+},
+{
+"t":"2026-12-23T01:32:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247407",
+"text":"Невідомий БпЛА на Біленьке з русла"
+},
+{
+"t":"2026-12-23T01:34:00+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107187",
+"text":"🏍 Реактивний БпЛА на півночі Кіровоградщини, курс на захід.\n🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-23T01:34:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107187",
+"text":"🏍 Реактивний БпЛА на півночі Кіровоградщини, курс на захід.\n🛵 БпЛА на Запоріжжя з півдня."
 }
 ]
 }
