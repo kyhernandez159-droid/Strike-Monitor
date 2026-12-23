@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T05:25:27Z",
+"updated":"2026-12-23T05:30:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T05:28:59+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205522",
-"text":"Новий реактивний з Херсонщини на Дніпрорудне"
 },
 {
 "t":"2026-12-16T05:33:09+00:00",
@@ -63651,6 +63639,34 @@
 ],
 "url":"https://t.me/kpszsu/107222",
 "text":"🛵 БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-23T05:25:22+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107223",
+"text":"🏍 Реактивні БпЛА на Велику Димерку на Київщині."
+},
+{
+"t":"2026-12-23T05:28:51+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107224",
+"text":"🏍 Реактивний БпЛА в напрямку Білої Церкви з півдня."
 }
 ]
 }
