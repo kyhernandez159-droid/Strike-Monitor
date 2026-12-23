@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T15:25:19Z",
+"updated":"2026-12-23T15:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67870,6 +67870,44 @@
 ],
 "url":"https://t.me/kpszsu/107420",
 "text":"🏍 Реактивний БпЛА у напрямку Чернігова зі сходу."
+},
+{
+"t":"2026-12-23T15:26:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215761",
+"text":"Акустично реактивний Бородок"
+},
+{
+"t":"2026-12-23T15:27:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215763",
+"text":"Реактивні:\n1 Привітне\n1 руслом на Малокатеринівку"
+},
+{
+"t":"2026-12-23T15:28:26+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8286",
+"text":"Внимание! Бутурлиновский, Воробьевский и Павловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в по"
 }
 ]
 }
