@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T09:30:28Z",
+"updated":"2026-12-23T09:35:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66378,6 +66378,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81255",
 "text":"Реактивний БпЛА на Миколаївщину з півдня — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-23T09:30:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215356",
+"text":"Невстановлений БпЛА над Островом курс центр"
+},
+{
+"t":"2026-12-23T09:30:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215357",
+"text":"Ще один невстановлений БпЛА на Острів"
+},
+{
+"t":"2026-12-23T09:30:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247614",
+"text":"Невстановлений БпЛА від Острова на Центр летить"
+},
+{
+"t":"2026-12-23T09:31:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247615",
+"text":"Додатково БпЛА на Острів ще"
+},
+{
+"t":"2026-12-23T09:34:12+00:00",
+"region":"Moscow",
+"country":"RU",
+"city":"Moscow",
+"lat":55.756,
+"lon":37.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134703",
+"text":"Собянин сообщил, что за 18,5 часов сбиты более 100 БПЛА, летевших на Москву \n\n«В период с 18:00 22 декабря по 10:00 23 декабря в сторону Московского региона лет"
 }
 ]
 }
