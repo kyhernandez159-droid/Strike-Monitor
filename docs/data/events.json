@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T15:00:30Z",
+"updated":"2026-12-23T15:05:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -103532,7 +103532,7 @@
 {
 "id":"dnepr_operativ/120401/dnipro",
 "first_t":"2026-12-23T14:41:02+00:00",
-"last_t":"2026-12-23T14:41:02+00:00",
+"last_t":"2026-12-23T15:05:17+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -103553,10 +103553,22 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Vem6jeELlFnkCOnVUo9VqoTiUjLP7vxBCawyC8ETiIXHG74Gan4mZjE9aN4iTrDUlcvPm_xKEXIM0PrGJRDgMGkEahFHxNgV4eNta71C3eD6Tx6m4Co-sB_id6MaA53rayGmltTMcXNP6i_WunHEHxEGNurVKSfCSbQlrdojn3PLOmr5W7hZjZXomWj3K3gfI-ueVbiNZC5IY89YXmbzdnFJCba-TEJK7aed_ibGVyLlfsTFB8mu0uRRoYhZIZshASKn-hRZElNrivEA64V7CoDw_5GjJoGE2UPc8rFwE-iZ9NHsk-xJPL22MsJkEON8Ch0U74G9ssKUmf0oKc3mHg.jpg"
+},
+{
+"ch":"astrapress",
+"id":134749,
+"t":"2026-12-23T15:05:17+00:00",
+"url":"https://t.me/astrapress/134749",
+"text":"В результате российской атаки на Днепр погибли два человека, еще шестеро пострадали, — власти\n\nОдин из ударов пришелся по гражданскому автомобилю в Синельниковском районе. От полученных ранений на месте погибла 22-летняя женщина. Ее годовалый сын получил тяжелые травмы. 47-летний мужчина получил многочисленные осколочные ранения.\n\nПовреждено административное здание, выбиты окна в жилом доме. Сгоре",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/RnBNec2MTQRFeS7JYXHBindPr45ukM7RESU_ZYZ2qqB2BTzN5LBhZn0sB6JNHZ-7y15w2jnc9siwEixcq3XTuCzSoLkR4idA__caeK24YjMZUYF_tSYRpfZZeaHABCXgeJss52HJ73mLUE_iVU_kATqtEt6SjVSl9_S0gRCcfWHDIX1LnnQ4yOwJM6_Fwa0od4QNaah-VDkODbKui6dKAOs8YXndQWZZHZJwoxNza80YHR3SMRoRmTuZbp1LGnr5IGrMVc4B8zDQFSOytZe-sqOkCfDWwr03gWYKKVs579266ZSkPSX6q8g9syWOhhgNHI_PJc-cQ1SXb5uQ5-ogAw.jpg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne_kharkiv/109162/region:Kharkiv",
@@ -103590,7 +103602,7 @@
 {
 "id":"VA_Kyiv/23602/kyiv",
 "first_t":"2026-12-23T14:50:33+00:00",
-"last_t":"2026-12-23T14:50:33+00:00",
+"last_t":"2026-12-23T15:00:31+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -103600,7 +103612,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"VA_Kyiv",
@@ -103611,13 +103625,24 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134747,
+"t":"2026-12-23T15:00:31+00:00",
+"url":"https://t.me/astrapress/134747",
+"text":"В Шевченковском районе Киева российский дрон упал на трехэтажное здание международной организации, — мэр\n\nМестные каналы пишут, что попадание пришлось на офис Международного комитета Красного Креста.",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn1.telesco.pe/file/CK7MSjXsppdIPHF-i9WCHlkLC9BFuNEA-wDqLOOu7j-uCCtbvmqKSR2PpdGKFUEbTeWJL72XIBRb2_w0V5Kh43BhBuik7hv0cyDvnY4zP0FYUjk8pslvR4TnlcljIrVrcCkWuxuVlxfZqB_b5RfBoXBnxZfCQ39Q_CCGu0IF9V841oDKsr223zVXCrzghgOg7oUqpeYU3XtGxPvYjbzj5bQjMvnjQlxdLGuBUCKBDt-I_lT_JPte-5k5-s-VoxbksC7FfTQQIL9nN8iwtxXl8xzKGp9CdkGIk2srho4jRjADl1el2tivit8Nt10jVbjEBlJROBXYOS0FnTKVg80UZQ"
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "VA_Kyiv"
-]
+],
+"sources":2
 }
 },
 {

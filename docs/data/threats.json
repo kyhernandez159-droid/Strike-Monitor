@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T15:00:30Z",
+"updated":"2026-12-23T15:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T15:01:13+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105570",
-"text":"🏍 Харківщина: Реактивний БпЛА повз Печеніги, курс південний"
-},
-{
-"t":"2026-12-16T15:00:42+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81036",
-"text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — ПС"
 },
 {
 "t":"2026-12-16T15:10:05+00:00",
@@ -67840,6 +67812,18 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/215704",
 "text":"Реактивні:\n1 на Розумівку\n1 на Новомиколаївку"
+},
+{
+"t":"2026-12-23T15:01:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215711",
+"text":"Реактивні:\n1 Новоолександрівка \n\nНевстановлені:\n1 Новомиколаївка\n1 Новотавричеське"
 }
 ]
 }
