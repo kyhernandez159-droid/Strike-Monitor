@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:05:17Z",
+"updated":"2026-12-23T04:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T04:08:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205368",
-"text":"Реактивний на Вищетарасівку з ТОТ Нововодяне"
 },
 {
 "t":"2026-12-16T04:19:06+00:00",
@@ -63555,6 +63543,32 @@
 ],
 "url":"https://t.me/operatyvnohlep/247473",
 "text":"Новий 🏍 БпЛА в бік Максимівки"
+},
+{
+"t":"2026-12-23T04:08:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215135",
+"text":"1 реактивний Вільноандріївка \n1 реактивний на Криничне"
+},
+{
+"t":"2026-12-23T04:06:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107212",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
 }
 ]
 }
