@@ -1,23 +1,23 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215687,
-"operatyvnohlep":247911,
+"eyes_everywhere_ua":215699,
+"operatyvnohlep":247921,
 "info_zp":180255,
 "suspilnezaporizhzhya":66671,
 "yuzhny_front_ZOV":29177,
-"kpszsu":107416,
+"kpszsu":107417,
 "suspilnenews":81505,
-"astrapress":134739,
+"astrapress":134745,
 "zoda_gov_ua":70294,
 "synegubov":28893,
 "dnipropetrovskaODA":34243,
 "odeskaODA":23331,
-"VA_Kyiv":23601,
+"VA_Kyiv":23602,
 "chernigivskaODA":33469,
 "khersonskaODA":74112,
 "dsns_telegram":83808,
 "Ukrenergo":5776,
-"truexanewsua":151013,
+"truexanewsua":151014,
 "monitorwarr":44434,
 "mod_russia":70230,
 "opershtab23":17362,
@@ -33,7 +33,7 @@
 "vilkul":19212,
 "suspilneodesa":85003,
 "odesa_infoo":80390,
-"vitaliy_klitschko":8521,
+"vitaliy_klitschko":8522,
 "suspilnesumy":50015,
 "suspilnemykolaiv":81262,
 "suspilnepoltava":56948,
@@ -44,14 +44,14 @@
 "belgorod01":106831,
 "kurskadm":114535,
 "ivan_fedorov_zp":49519,
-"prozaporizhzhia":5646,
+"prozaporizhzhia":5647,
 "AMK_Mapping":42390,
 "GeneralStaffZSU":43263
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-21T05:14:21+00:00",
-"last_t":"2026-12-23T14:39:38Z",
+"last_t":"2026-12-23T14:52:29Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -174,6 +174,7 @@
 "eyes_everywhere_ua/215587/zaporizhzhia",
 "eyes_everywhere_ua/215632/zaporizhzhia",
 "eyes_everywhere_ua/215646/zaporizhzhia",
+"eyes_everywhere_ua/215694/zaporizhzhia",
 "info_zp/179775/orikhiv",
 "info_zp/179775/zaporizhzhia",
 "info_zp/179782/zaporizhzhia",
@@ -444,7 +445,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-23T05:00:32+00:00",
-"last_t":"2026-12-23T12:51:07Z",
+"last_t":"2026-12-23T14:50:33Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -452,6 +453,7 @@
 ],
 "event_ids":[
 "VA_Kyiv/23583/kyiv",
+"VA_Kyiv/23602/kyiv",
 "astrapress/134702/kyiv",
 "dsns_telegram/83745/kyiv",
 "monitorwarr/44414/kyiv",
@@ -555,8 +557,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T14:50:19Z",
-"errors":[],
+"last_run":"2026-12-23T14:55:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-23T14:30:45Z",
 "archive_queue":[],
 "archived":{
