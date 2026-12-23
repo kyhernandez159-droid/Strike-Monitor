@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:45:22Z",
+"updated":"2026-12-23T19:50:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -105843,7 +105843,7 @@
 {
 "id":"suspilnezaporizhzhya/66695/zaporizhzhia",
 "first_t":"2026-12-23T19:41:46+00:00",
-"last_t":"2026-12-23T19:41:46+00:00",
+"last_t":"2026-12-23T19:44:46+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -105865,10 +105865,25 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/qQ6DBKIgeHbmizpu8__EuV9yEUkY8Xei7vaZUxuagDaVE0cvSjfpWwfrhol1i_J0QG33m4zhlHDcZ0CCLCG9ydKuv7LLcHEW5ABFRfVVMxB4DsuwW1Gsd9Gfi4nscMt2tp2gbJa2qwi-yppvOK1qYGnT2ADbaZ3Jk7hr823JyC-LliBOu1jTKUJpb7AiACpoFqygtO3gx1-APN0Qpu_aDbOhKrt-hxhqZzYFHQDxpngmSTulNW25quY4RvpciS4saiuCSLNaGl7jJ_SprgvQTfrEM0QWb6DSdDiGbS_m3I928qblwmLcU4KQzRpgyaUM1Iv5N45bAMGywQUO7O8KZA",
 "archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66695"
+},
+{
+"ch":"ivan_fedorov_zp",
+"id":49521,
+"t":"2026-12-23T19:44:46+00:00",
+"url":"https://t.me/ivan_fedorov_zp/49521",
+"text":"❗️Ворог вкотре атакував житловий сектор Запоріжжя. \n\nПонівечена багатоповерхівка. Сталася пожежа. \n\nЄ поранений чоловік. Йому надають медичну допомогу. \n\nНаслідки ворожої атаки уточнюються. \n\n~\n\nІван Федоров \nРада Оборони Запорізької області",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/P2fOAOlOpbG1fa8Slcx6LI4ENvLcOyIhg9JxzeEfv5ekypMMLF03khvFNZukPKFf7DXGaGWLR9tml1iRqZbfPMEfavkQT8bPkdj_o7lyw7loHsUue0iEzHoziMGhjBcuB6h4LU9WAOn-Q0XefF6UqJVdWYTCacYFsIlF3MYs5VtakK3A6eLNVTeTvkiu1Jmjw03Edv_SdIQgQdUWuygcA71u-SdGkXIRq1YcLsBnIae1Ilm3s5sC1YIjw9p_8dYIx3bCW0aOcrGOD1KHRdXBX9NHE3qCJo89U3u40FlanjFwKmiKWsoFr2p3Zxd8KIKc4lHzmH6v6c4tLXXj4jSvTQ"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"official":[
+"ivan_fedorov_zp"
+],
+"sources":2
+}
 }
 ]
 }

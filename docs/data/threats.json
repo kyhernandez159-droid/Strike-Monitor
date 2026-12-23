@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:45:22Z",
+"updated":"2026-12-23T19:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67842,6 +67842,34 @@
 ],
 "url":"https://t.me/kpszsu/107437",
 "text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-23T19:49:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248281",
+"text":"Молнія не Степне з півдня"
+},
+{
+"t":"2026-12-23T19:46:35+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107438",
+"text":"🏍 Реактивний БпЛА курсом на Житомир з півночі."
 }
 ]
 }
