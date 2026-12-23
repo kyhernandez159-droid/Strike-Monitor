@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:25:18Z",
+"updated":"2026-12-23T10:30:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T10:28:43+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105513",
-"text":"🏍 Київщина: реактивний БпЛА на Українку/Обухів"
-},
-{
-"t":"2026-12-16T10:29:51+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105514",
-"text":"🏍 Реактивний БпЛА курсом на Житомирщину з Київщини (Брусилів)"
-},
-{
-"t":"2026-12-16T10:29:51+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105514",
-"text":"🏍 Реактивний БпЛА курсом на Житомирщину з Київщини (Брусилів)"
 },
 {
 "t":"2026-12-16T10:33:09+00:00",
@@ -66322,6 +66280,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215393",
 "text":"Розумівка ФПВ"
+},
+{
+"t":"2026-12-23T10:26:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215394",
+"text":"БпЛА від с.Шевченківське на Степне"
+},
+{
+"t":"2026-12-23T10:27:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247642",
+"text":"Невстановлений БпЛА курсом на Степне/Ростуще"
 }
 ]
 }
