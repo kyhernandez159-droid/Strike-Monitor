@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T00:15:20Z",
+"updated":"2026-12-23T00:20:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T00:16:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/239911",
-"text":"Куди відбій, там БпЛА летять\n\nЗалишіть тривогу хоча б для області 🫠",
-"avn":null
-},
-{
-"t":"2026-12-16T00:16:29+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Konotop",
-"lat":51.24,
-"lon":33.202,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105409",
-"text":"🏍 Сумщина: реактивний БпЛА на Конотоп",
-"avn":null
-},
-{
-"t":"2026-12-16T00:16:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205324",
-"text":"Імовірно звичайний Шахед",
-"avn":null
 },
 {
 "t":"2026-12-16T00:24:31+00:00",
@@ -63431,6 +63389,18 @@
 ],
 "url":"https://t.me/kharkivlife/163842",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики з Брянська 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T00:18:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/214932",
+"text":"Реактивний взяв  курс на Червонодніпровку"
 }
 ]
 }
