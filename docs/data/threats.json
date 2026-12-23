@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:38:35Z",
+"updated":"2026-12-23T06:40:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,18 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T06:39:03+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/205540",
-"text":"Реактивний на Сторчове з Дніпропетровщини"
 },
 {
 "t":"2026-12-16T06:44:07+00:00",
@@ -63695,6 +63683,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80093",
 "text":"Другий реактивний УЛЬЯНІВКА\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:40:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80097",
+"text":"Другий реактивний на Кошари\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:38:41+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78223",
+"text":"❗️Реактивний БпЛА на заході Черкащини курсом на Київщину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-23T06:38:41+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78223",
+"text":"❗️Реактивний БпЛА на заході Черкащини курсом на Київщину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-23T06:39:09+00:00",
+"region":"Kursk",
+"country":"RU",
+"city":"Kursk",
+"lat":51.73,
+"lon":36.193,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kurskadm/114500",
+"text":"🎯 23 декабря отмечается День дальней авиации ВКС России. С праздником, воздушные стратеги! Русская дальняя авиация берет свое начало от эскадры воздушных корабл"
 }
 ]
 }
