@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T07:00:27Z",
+"updated":"2026-12-23T07:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,62 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T07:04:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/synegubov/28676",
-"text":"🔻Ще один ракетний удар - по Київському району. \n\nВстановлюємо всі обставини."
-},
-{
-"t":"2026-12-16T07:02:19+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilne_kharkiv/108613",
-"text":"Подвійним ракетним ударом росіяни повторно атакували Київський район Харкова, повідомив міський голова Ігор Терехов. Наслідки уточнюють"
-},
-{
-"t":"2026-12-16T07:01:17+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kharkivlife/163202",
-"text":"❗️Подвійним ракетним ударом ворог повторно атакував Київський район. Наслідки уточнюємо, — Терехов \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-16T07:01:08+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/ihor_terekhov/5202",
-"text":"Подвійним ракетним ударом ворог повторно атакував Київський район. Наслідки уточнюємо."
 },
 {
 "t":"2026-12-16T07:07:03+00:00",
@@ -63935,6 +63879,76 @@
 ],
 "url":"https://t.me/monitorwarr/44361",
 "text":"Балістика на Київ."
+},
+{
+"t":"2026-12-23T07:02:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247546",
+"text":"БпЛА «Молнія» над Біленьким"
+},
+{
+"t":"2026-12-23T07:00:30+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107246",
+"text":"🛵 БпЛА на Суми з півночі"
+},
+{
+"t":"2026-12-23T07:01:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107247",
+"text":"🏍 Реактивний БпЛА з Одещини - на Кіровоградщину, курс на північний захід."
+},
+{
+"t":"2026-12-23T07:01:49+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107247",
+"text":"🏍 Реактивний БпЛА з Одещини - на Кіровоградщину, курс на північний захід."
+},
+{
+"t":"2026-12-23T07:04:31+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vitaliy_klitschko/8511",
+"text":"Попередньо, ворог цілив у Північний міст.\n\nНа місто ще йдуть ракети. \nНе перебувайте на вулицях під час ракетної атаки!"
 }
 ]
 }
