@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:30:29Z",
+"updated":"2026-12-23T10:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -100954,7 +100954,7 @@
 {
 "id":"monitorwarr/44404/zaporizhzhia",
 "first_t":"2026-12-23T10:19:53+00:00",
-"last_t":"2026-12-23T10:19:53+00:00",
+"last_t":"2026-12-23T10:31:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -100976,10 +100976,22 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/m-0DC_O2fKMLtQo2nXIBycjiTiKeIdFcuALWuLBl7Jtsudb2iTRAEICvFzIUkzJJTocMDxCeg8ALSFfRsmjdUaM7n8hjB9zTLScLAVZs-heGmDB89U35wt7zvJA8tUSQ2pzkLHNyNa2CMcvSf8Rz_yLUQSZHU64mQTWSgeOH4pxSlwZPmYw5praY2LhNtcqqDaIvvJM82Q-Z-obN8Yr0XF6GnYqBjkrEK37aNg_YI_dhzyCWmOK7P-5aB2rewVUeKLXEbdDgqLIelVWdUILlHL5hAw6yxrIy1vv0VU5YWLLSRv7mFhKUTwZnWKWS1P4VRlEne_YaRydhCgBeTY-Eaw.jpg"
+},
+{
+"ch":"info_zp",
+"id":180198,
+"t":"2026-12-23T10:31:01+00:00",
+"url":"https://t.me/info_zp/180198",
+"text":"😱 Перші хвилини після атаки на Запоріжжя —  відео з бодікамер патрульних Запоріжжя\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Qi-Z8M8Hl53FuP7vABzHfXJ-7sAvSBTBsefsrwYgTgrl6uwTFVB0U8pMm_FxHGCD9CbsaaYLvBt-8mw_jmvxVD5zySuHCoNzxrVHZLUGkZBjgfVk46c__6BclbYeG1t_AM8puOSlvZPyMtcUVq9bqNnm_qYCsySHhLVykL3oKE9znNA-Nd5oJ2sTnEutM3lrOvKiS3EgSfziOzbUYj-6QC29n5uzFXAAHq_MPVjvAkROEkeW9wTxCZ3iqrQoGTBFPValZfvt5R9fqDUD1QH27fjWRr8GXGDS00nUci51nOxIrdegIlpRre9N7cEbN599fhyIZAxQ9Eh9Zyea-SE6fg"
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

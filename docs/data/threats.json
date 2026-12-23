@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:30:29Z",
+"updated":"2026-12-23T10:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T10:33:09+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105515",
-"text":"🏍 Житомирщина: реактивний БпЛА курсом на Попільню"
-},
-{
-"t":"2026-12-16T10:34:45+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105516",
-"text":"🏍 Реактивний БпЛА курсом на Кривий Ріг"
-},
-{
-"t":"2026-12-16T10:30:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163230",
-"text":"😰 Жінка стоїть на балконі в палаючій квартирі після удару Шахеда! Її намагаються врятувати\n\n🤫 маєте власні кадри - чекаємо в нашому боті @kharkiv_lifebot \nㅤ \nНа"
 },
 {
 "t":"2026-12-16T10:44:07+00:00",
@@ -66308,6 +66266,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/247642",
 "text":"Невстановлений БпЛА курсом на Степне/Ростуще"
+},
+{
+"t":"2026-12-23T10:34:14+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107348",
+"text":"🏍 Київщина: реактивний БпЛА на Макарів з півдня"
 }
 ]
 }
