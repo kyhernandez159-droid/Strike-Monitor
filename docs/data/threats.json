@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T08:25:26Z",
+"updated":"2026-12-23T08:30:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T08:28:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/205681",
-"text":"+ БпЛА космос."
-},
-{
-"t":"2026-12-16T08:28:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240139",
-"text":"Ще БпЛА на Космос летить"
-},
-{
-"t":"2026-12-16T08:28:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105486",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
 },
 {
 "t":"2026-12-16T08:32:27+00:00",
@@ -64809,6 +64767,148 @@
 ],
 "url":"https://t.me/poltavskaoda/79668",
 "text":"На жаль, досі триває масований удар по Україні – атака різними хвилями ще фактично з вчорашнього вечора.\n\nПід ударами Київ та область, Запоріжжя. Мішенями є так"
+},
+{
+"t":"2026-12-23T08:25:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107282",
+"text":"🏍 Одещина: реактивний БпЛА на Сарату."
+},
+{
+"t":"2026-12-23T08:28:11+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Shostka",
+"lat":51.866,
+"lon":33.48,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107283",
+"text":"Сумщина:\n🛵 БпЛА курсом на Шостку, Конотоп."
+},
+{
+"t":"2026-12-23T08:28:11+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Konotop",
+"lat":51.24,
+"lon":33.202,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107283",
+"text":"Сумщина:\n🛵 БпЛА курсом на Шостку, Конотоп."
+},
+{
+"t":"2026-12-23T08:28:54+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107284",
+"text":"🏍 Реактивний БпЛА на Київ із заходу."
+},
+{
+"t":"2026-12-23T08:29:27+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107285",
+"text":"🏍 Реактивний БпЛА з Донеччини - на Харківщину, курсом на Ізюм."
+},
+{
+"t":"2026-12-23T08:29:27+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107285",
+"text":"🏍 Реактивний БпЛА з Донеччини - на Харківщину, курсом на Ізюм."
+},
+{
+"t":"2026-12-23T08:29:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107286",
+"text":"🛵 БпЛА на Харків з півночі."
+},
+{
+"t":"2026-12-23T08:30:10+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109116",
+"text":"БпЛА на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-23T08:26:10+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/84980",
+"text":"❗️Реактивний БпЛА на Сарату — Повітряні сили."
+},
+{
+"t":"2026-12-23T08:27:43+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":"Lviv",
+"lat":49.839,
+"lon":24.029,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/suspilnelviv/30895",
+"text":"З учорашнього вечора РФ запустила по Україні майже 30 ракет, понад 140 ударних дронів та авіабомби. Про це повідомив президент Зеленський.\n\nПід ударами опинилис"
 }
 ]
 }
