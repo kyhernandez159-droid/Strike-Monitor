@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:55:21Z",
+"updated":"2026-12-23T15:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T14:57:24+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105568",
-"text":"🏍 Харківщина:реактивний БпЛА на Старий Салтів з півночі."
-},
-{
-"t":"2026-12-16T14:57:49+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108722",
-"text":"Реактивний БпЛА на Старий Салтів з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-16T14:59:49+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105569",
-"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Очаків з акваторії Чорного моря"
 },
 {
 "t":"2026-12-16T15:01:13+00:00",
@@ -67870,6 +67828,18 @@
 ],
 "url":"https://t.me/vitaliy_klitschko/8522",
 "text":"У Шевченківському районі, в середмісті столиці, падіння БпЛА на триповерхову будівлю міжнародної організації. \nЕкстрені служби прямують на місце."
+},
+{
+"t":"2026-12-23T14:57:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215704",
+"text":"Реактивні:\n1 на Розумівку\n1 на Новомиколаївку"
 }
 ]
 }
