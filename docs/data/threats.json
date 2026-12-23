@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:35:20Z",
+"updated":"2026-12-23T06:38:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1268,48 +1268,6 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/205540",
 "text":"Реактивний на Сторчове з Дніпропетровщини"
-},
-{
-"t":"2026-12-16T06:37:17+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105465",
-"text":"🛵  Ударний БпЛА на Харків з півночі"
-},
-{
-"t":"2026-12-16T06:37:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105466",
-"text":"🛵  Ударний БпЛА на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-16T06:37:50+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108607",
-"text":"Ударний БпЛА на Харків з півночі — Повітряні сили"
 },
 {
 "t":"2026-12-16T06:44:07+00:00",
@@ -63673,6 +63631,70 @@
 ],
 "url":"https://t.me/kpszsu/107232",
 "text":"🏍 Реактивний БпЛА на Київ з півночі."
+},
+{
+"t":"2026-12-23T06:37:46+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107234",
+"text":"🏍 Реактивний БпЛА на заході Черкащини, курс на Київщину."
+},
+{
+"t":"2026-12-23T06:37:46+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107234",
+"text":"🏍 Реактивний БпЛА на заході Черкащини, курс на Київщину."
+},
+{
+"t":"2026-12-23T06:36:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80090",
+"text":"Ще один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:37:35+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80092",
+"text":"Один реактивний на Миколаїв полетів\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:37:48+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80093",
+"text":"Другий реактивний УЛЬЯНІВКА\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
