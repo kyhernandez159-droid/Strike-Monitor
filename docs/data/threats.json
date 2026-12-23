@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T10:55:21Z",
+"updated":"2026-12-23T11:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T10:59:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240226",
-"text":"Піски – уважно по FPV"
 },
 {
 "t":"2026-12-16T11:02:36+00:00",
@@ -66360,6 +66346,70 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80209",
 "text":"Реактивний з Миколаєва курсом Петрівка Іванівка\nПоки він один\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T10:55:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215407",
+"text":"Виліз реактивний Українка курс Люцерна"
+},
+{
+"t":"2026-12-23T10:56:48+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107351",
+"text":"🏍 + Реактивні БпЛА з Чорного моря на південь Одещини (Вилкове)."
+},
+{
+"t":"2026-12-23T11:00:42+00:00",
+"region":"Leningrad",
+"country":"RU",
+"city":null,
+"lat":59.8,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/exilenova_plus/36263",
+"text":"Заявлено про ракету, яку нібито збили в Ленінградській області."
+},
+{
+"t":"2026-12-23T10:56:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80222",
+"text":"Два реактивних в морі\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T11:00:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80226",
+"text":"Вілкове обережно реактивний"
 }
 ]
 }
