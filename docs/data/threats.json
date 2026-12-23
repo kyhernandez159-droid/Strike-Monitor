@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T14:45:33Z",
+"updated":"2026-12-23T14:50:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,35 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T14:46:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240482",
-"text":"Пара FPV на Дослідну"
-},
-{
-"t":"2026-12-16T14:46:41+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/VA_Kyiv/23467",
-"text":"Поспілкувалися з медіа разом з Емманюелем Макроном про деталі зустрічі нашої Антибалістичної коаліції. \n\nНа зустрічах сьогодні в різних форматах ми визначили, щ"
 },
 {
 "t":"2026-12-16T14:52:05+00:00",
@@ -67781,6 +67752,84 @@
 ],
 "url":"https://t.me/khersonskaODA/74112",
 "text":"Херсонська область отримає 46 мільйонів гривень із резервного фонду держбюджету на паливо для генераторів.\n\nРосіяни систематично б'ють по Херсонській ТЕЦ, атаку"
+},
+{
+"t":"2026-12-23T14:44:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215681",
+"text":"Космос ФПВ Варус/кінотеатр"
+},
+{
+"t":"2026-12-23T14:45:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215684",
+"text":"Реактивні:\n1 на Світанок\n1 Юльївка"
+},
+{
+"t":"2026-12-23T14:46:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215685",
+"text":"+ Реактивний на Дніпрорудне з півдня"
+},
+{
+"t":"2026-12-23T14:48:24+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215686",
+"text":"Реактивні:\n1 на Вільнокурʼянівське з півночі\n1 повз Широке на Дніпропетровщину\n1 на Біленьке зі сходу\n2 на т.о. Василівку"
+},
+{
+"t":"2026-12-23T14:47:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247908",
+"text":"Кількісна акустика FPV Космос\n\nУважно!"
+},
+{
+"t":"2026-12-23T14:47:19+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8285",
+"text":"Внимание! Верхнемамонский и Петропавловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение,"
 }
 ]
 }
