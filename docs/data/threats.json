@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T17:45:22Z",
+"updated":"2026-12-23T17:50:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T17:46:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105584",
-"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-16T17:49:55+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163298",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА 🔴\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T17:55:19+00:00",
@@ -67801,6 +67773,46 @@
 ],
 "url":"https://t.me/kpszsu/107427",
 "text":"🏍 Полтавщина: реактивні БпЛа в напрямку Лубнів/Пирятина."
+},
+{
+"t":"2026-12-23T17:45:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215922",
+"text":"Реактивні:\n1 Листівка\n1 Смоляне"
+},
+{
+"t":"2026-12-23T17:45:56+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8288",
+"text":"Внимание! Грибановский, Борисоглебский и Поворинский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в п"
+},
+{
+"t":"2026-12-23T17:45:55+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/56954",
+"text":"Реактивні БпЛА в напрямку Лубен/Пирятина - Повітряні Сили ЗСУ"
 }
 ]
 }
