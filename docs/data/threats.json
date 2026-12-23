@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T16:25:17Z",
+"updated":"2026-12-23T16:30:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T16:26:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105577",
-"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-16T16:26:57+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105578",
-"text":"🏍 Харківщина: реактивний БпЛА повз Пролісне курсом на південь"
 },
 {
 "t":"2026-12-16T16:34:20+00:00",
@@ -67787,6 +67759,74 @@
 ],
 "url":"https://t.me/kpszsu/107422",
 "text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-23T16:25:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215853",
+"text":"Невстановлений БпЛА над Розумівкою"
+},
+{
+"t":"2026-12-23T16:27:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215857",
+"text":"Молнія, далі на с. Бабурку"
+},
+{
+"t":"2026-12-23T16:28:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215858",
+"text":"Реактивні: \n1 Лисогірка\n1 Червонодніпровка"
+},
+{
+"t":"2026-12-23T16:27:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248073",
+"text":"«Молнія» на село Бабурка"
+},
+{
+"t":"2026-12-23T16:28:03+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107423",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Коростень."
 }
 ]
 }
