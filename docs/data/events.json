@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:45:21Z",
+"updated":"2026-12-23T06:50:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -83584,7 +83584,7 @@
 "text":"ЗС РФ зруйнували міст на Нафтогавані.\n\nРосійскі телеграм-канали опублікували свіжі кадри мікрорайону Корабел, на яких видно пошкоджений міст на вулиці Марії Фортус.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/c_290f7qhipiBL5wHsVL3OUq7g0wnN6OF9XGQySfNJDnTt0s1jrLVcaa3dD86k4BdRKcCP9-j7S6TCUYbczYt3Uj1xoiax_RYA4pi7hiGF3Rrke-wT9FpmcoEy8a32m0o6fGzfu3clwzHWYcAsTi8i9l49GZfGVp0Zbdiw7LwdAOmy6PqacbVfYYHdnSOsPICMdUSkXp5xNF7V7Bq4zwbbr1mtXXpLNaDoNiTSg8ecTs0ooPnD4PtoRID2ny48R--g8hGGw77jShqWvgQloFD67uT0e75bFh27V32_vmPeuV5nLZUxzoxDIoYMsQiwlh24a-ulqzSW2Fp_xcRVsK5g.jpg"
+"thumb":"https://cdn4.telesco.pe/file/i9lhVZyVKmlL1AargslKRh4kE17irPbPQS-O6qVA6g72t3kcfpsv7PVwCJiO_0y1vyttxHFewvtJib45iy1OZZZAM5R7ZPS0Oa6k7Qu9kcLIa2esS9nsds0Q6EwQ78BuymhHez2RzF1NmoAwj6G76yFUacfO_ltp4zHqKcykUG9bFloMCQxZqxtvYUDryZrUxz8wXNuZPuZLCBr1x39T1PzAEubSoZkyit6k4tB9vCsonzw-n88rhjJeHltHUJG_0Z5ITVnrRCvpaxiY_HmHA84JjwzHAAhjWlJAVFjJ6djLPMFE0N_6AOoa0r5dtmppVj36YhJav1NPemdBVHvgBA.jpg"
 }
 ],
 "district":null,
@@ -99483,6 +99483,50 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"odeskaODA/23329/region:Odesa",
+"first_t":"2026-12-23T06:49:03+00:00",
+"last_t":"2026-12-23T06:50:37+00:00",
+"place_key":"region:Odesa",
+"city":null,
+"region":"Odesa",
+"country":"UA",
+"lat":46.8,
+"lon":30.0,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"odeskaODA",
+"id":23329,
+"t":"2026-12-23T06:49:03+00:00",
+"url":"https://t.me/odeskaODA/23329",
+"text":"❗️Внаслідок чергової ворожої атаки пошкоджено щонайменше сім приватних житлових будинків та побутовий газопровід на Одещині. \n\nОбійшлось без постраждалих. Триває ліквідація наслідків.",
+"role":"official",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilneodesa",
+"id":84976,
+"t":"2026-12-23T06:50:37+00:00",
+"url":"https://t.me/suspilneodesa/84976",
+"text":"На Одещині внаслідок атаки РФ пошкоджено щонайменше сім житлових будинків та побутовий газопровід, повідомили в ОВА. Поранених і загиблих немає.\n\n👉 Сайт | YouTube | Insta | TikTok | Fb | WhatsApp | Viber",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"odeskaODA"
+],
+"sources":2
+}
 }
 ]
 }

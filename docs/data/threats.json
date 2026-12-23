@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:45:21Z",
+"updated":"2026-12-23T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,62 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T06:45:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105470",
-"text":"🛵  Ударний БпЛА на Харків з півночі."
-},
-{
-"t":"2026-12-16T06:47:01+00:00",
-"region":"Crimea",
-"country":"UA-occ",
-"city":null,
-"lat":45.3,
-"lon":34.2,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/astrapress/134027",
-"text":"224 беспилотника сбиты за ночь над регионами РФ и аннексированным Крымом, — Минобороны России\n\n«В течение прошедшей ночи дежурными силами ПВО перехвачены и унич"
-},
-{
-"t":"2026-12-16T06:47:01+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/astrapress/134027",
-"text":"224 беспилотника сбиты за ночь над регионами РФ и аннексированным Крымом, — Минобороны России\n\n«В течение прошедшей ночи дежурными силами ПВО перехвачены и унич"
-},
-{
-"t":"2026-12-16T06:46:19+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108608",
-"text":"Ударний БпЛА на Харків з півночі — Повітряні сили"
 },
 {
 "t":"2026-12-16T06:52:19+00:00",
@@ -63681,6 +63625,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215229",
 "text":"Невстановлений БпЛА Кущове курс Новоіванівка"
+},
+{
+"t":"2026-12-23T06:46:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215232",
+"text":"Полуторка Фпв"
+},
+{
+"t":"2026-12-23T06:47:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/247536",
+"text":"БпЛА курсом на Райське"
 }
 ]
 }
