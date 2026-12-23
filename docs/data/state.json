@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":215643,
+"eyes_everywhere_ua":215644,
 "operatyvnohlep":247869,
 "info_zp":180251,
 "suspilnezaporizhzhya":66669,
@@ -23,16 +23,16 @@
 "opershtab23":17362,
 "gusev_36":8283,
 "exilenova_plus":36267,
-"bazabazon":51944,
+"bazabazon":51946,
 "shot_shot":103490,
 "suspilne_kharkiv":109152,
 "kharkivlife":163889,
 "ihor_terekhov":5246,
 "suspilnednipro":75960,
-"dnepr_operativ":120397,
+"dnepr_operativ":120398,
 "vilkul":19212,
 "suspilneodesa":84999,
-"odesa_infoo":80376,
+"odesa_infoo":80377,
 "vitaliy_klitschko":8521,
 "suspilnesumy":50015,
 "suspilnemykolaiv":81260,
@@ -303,13 +303,14 @@
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-23T12:24:17+00:00",
-"last_t":"2026-12-23T14:06:48Z",
+"last_t":"2026-12-23T14:19:21Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
 "dnepr_operativ/120394/dnipro",
+"dnepr_operativ/120398/dnipro",
 "suspilnednipro/75954/dnipro",
 "suspilnednipro/75958/dnipro",
 "suspilnednipro/75959/dnipro",
@@ -551,8 +552,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T14:19:45Z",
-"errors":[],
+"last_run":"2026-12-23T14:20:49Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-23T13:30:25Z",
 "archive_queue":[],
 "archived":{
@@ -1044,7 +1047,7 @@
 "suspilne.media":1469242
 },
 "frontline_last":"2026-12-23T10:30:29Z",
-"geoconfirmed_last":"2026-12-23T12:20:21Z",
+"geoconfirmed_last":"2026-12-23T14:20:49Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-23T08:00:00-05:00",
 "digest_last_sent":"2026-12-23T13:00:27Z",
