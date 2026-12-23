@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:25:20Z",
+"updated":"2026-12-23T06:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T06:28:10+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/240049",
-"text":"Трамп заявив, що путін «може знищити Київ»\n\nЗа словами президента США, у росії багато ракет і путін може «зробити щось справді жахливе»\n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-16T06:31:49+00:00",
@@ -63715,6 +63701,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80071",
 "text":"Вигон реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-23T06:27:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/215228",
+"text":"с.Бабурка ФПВ"
+},
+{
+"t":"2026-12-23T06:28:03+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107232",
+"text":"🏍 Реактивний БпЛА на Київ з півночі."
 }
 ]
 }
