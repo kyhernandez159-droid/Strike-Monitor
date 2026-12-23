@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T00:25:34Z",
+"updated":"2026-12-23T00:30:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,62 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T00:25:57+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105411",
-"text":"🏍 Чернігівщина: реактивний БпЛА на Бахмач",
-"avn":null
-},
-{
-"t":"2026-12-16T00:29:05+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163164",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-16T00:29:28+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163165",
-"text":"БПЛА на Питомник\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"avn":null
-},
-{
-"t":"2026-12-16T00:30:01+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/gusev_36/8212",
-"text":"Отбой ракетной опасности в регионе!",
-"avn":null
 },
 {
 "t":"2026-12-16T00:31:14+00:00",
