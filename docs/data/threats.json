@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T04:30:45Z",
+"updated":"2026-12-23T04:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63597,6 +63597,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/247493",
 "text":"Пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-23T04:31:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/247495",
+"text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
 }
 ]
 }
