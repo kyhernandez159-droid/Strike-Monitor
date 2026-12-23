@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T19:25:26Z",
+"updated":"2026-12-23T19:30:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -105645,7 +105645,7 @@
 {
 "id":"eyes_everywhere_ua/216093/zaporizhzhia",
 "first_t":"2026-12-23T19:19:16+00:00",
-"last_t":"2026-12-23T19:21:56+00:00",
+"last_t":"2026-12-23T19:29:45+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -105676,12 +105676,47 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":216096,
+"t":"2026-12-23T19:25:48+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216096",
+"text":"Наслідки атаки по Дніпровському району (навпроти Славутич арени) реактиву по багатоповерхівці",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/WQKguhNHYc6i8VK5PNzPYf89K7NpJAmeEkL5Mh7h8grY1xYGmednnTk6Km6S3TgUb9z7-3tBmywRP35aix4wRyGFd5t_qXn9PJXf_mGI9kXYV8GxL2a0TPcSBytL7rI5jHn2hKnlh9Yl5TLG4eP4TVYxXA7iaRjA0a0pBU2MpHiUT9bFUILXrB3ojId8lZQEzJanRLlf_bEOLswJjSmxPNjWDbXf9ZOPoWc0mXDRpM1uv24saBVIwe2Cq3rOiRAWx3dtUVM6Yvu-xhcto0uD5a4_ND4BzE8BFyaLxx9HAgxXTLkDzWDWlDewyyW9eqiR5sodamY_aD7rNwFWD3EXIg",
+"followup":true
+},
+{
+"ch":"zoda_gov_ua",
+"id":70303,
+"t":"2026-12-23T19:28:52+00:00",
+"url":"https://t.me/zoda_gov_ua/70303",
+"text":"росіяни атакували чотириповерховий житловий будинок у Дніпровському районі Запоріжжя.\n\nВнаслідок удару горять квартири на другому та третьому поверхах.\n\nІнформація щодо постраждалих уточнюється.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/DBLX_gtSpAsbrhoi9UggbHqZ9z69oo5n5FcURz1E-YZQb6UCZwkQ9qK-T7Z-MvjjMJevmH2AoRyCsSzOo3xPECH3fn-kTAAs47FaK5PImreLXKdBMAPTqfVAcCSZQN6gHT4x-X8NLq9mx2k9o29NDb19ghFhk6ZwoP52gORoXYYpVYoE404AylIdSShA-vpgyNr4zcqmpNTDwxgFPLWS9JqyHfdRgk-pF1TyptC8_Yw_eT1GtBCaZqXDIVLG6XzCXcUMZ31gBIAjJ_OvnKW51TdpfHicDGbIhwqnygHjrWvWRJt3_YSkICr32Oap7HuikDSm03wQTkVQFTIjibuHKg.jpg"
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5654,
+"t":"2026-12-23T19:29:45+00:00",
+"url":"https://t.me/ProZaporizhzhia/5654",
+"text":"росіяни атакували чотириповерховий житловий будинок у Дніпровському районі Запоріжжя – ОВА\n\nВнаслідок удару горять квартири на другому та третьому поверхах.\n\nІнформація щодо постраждалих уточнюється.\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nB-GhX-hQVmDyPp6U6UdKbFpwLDZpjsuSExL99o_DktxePN5NVjD63egmtM7QQA4MvnQqltNEUO2wtdVuS0BHRM4y4fGv-jD_nU1S0pkSu6jxPJkEi67qehXPjgbj0_anpob9gmNAcu-Xrnh2XAuxt9WsX2oVzcm2j7bb9wC-LwWfFdM9bGo01y8NmbGwRmhPQ_uv3KdgzywBgEGJrgoF5SeRUqWcK8QKbp09BqLTwEcrOAeQ7cZ05q73lc_ZLp9BSInA4Tb31FQn0TwCIXMOSk2ssXUgxNMg800__GLRSaEWVS6amDGV3fkD4HzSCDRwc-J7lhrX0iXETLKAS_WEQ.jpg"
 }
 ],
 "district":"Dniprovskyi",
 "confirm":{
-"sources":2
-}
+"sources":4,
+"official":[
+"zoda_gov_ua"
+]
+},
+"followups":1
 },
 {
 "id":"dsns_telegram/83840/kyiv",
