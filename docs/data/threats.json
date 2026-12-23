@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T21:35:18Z",
+"updated":"2026-12-23T21:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,34 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T21:36:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/240915",
-"text":"71 БпЛА за сьогодні 👻"
-},
-{
-"t":"2026-12-16T21:39:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163312",
-"text":"БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-16T21:41:32+00:00",
@@ -67567,6 +67539,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248308",
 "text":"Момент сьогоднішнього падіння балістичної ракети «Іскандер-М» в Подільському районі Києва \n\nЯкі ж тварюки"
+},
+{
+"t":"2026-12-23T21:38:54+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8291",
+"text":"Отбой опасности атаки БПЛА в регионе!"
 }
 ]
 }
