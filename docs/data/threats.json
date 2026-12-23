@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T13:25:18Z",
+"updated":"2026-12-23T13:30:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,60 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-16T13:25:26+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76245",
-"text":"Поки тримає курс попередніх новий реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-16T13:27:03+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105550",
-"text":"🏍 Реактивний БпЛА на півночі Чернігівщини вздовж кордону з Білоруссю, курс на південь"
-},
-{
-"t":"2026-12-16T13:29:09+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105551",
-"text":"🏍 Харківщина: реактивний БпЛА курсом на Савинці з півночі"
-},
-{
-"t":"2026-12-16T13:29:28+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108683",
-"text":"Реактивний БпЛА курсом на Савинці з півночі — Повітряні сили"
 },
 {
 "t":"2026-12-16T13:32:49+00:00",
@@ -67439,6 +67385,34 @@
 ],
 "url":"https://t.me/kharkivlife/163879",
 "text":"БПЛА на Пʼятихатки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-23T13:29:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/180235",
+"text":"❗️Імовірно здійснено пуски крилатих ракет Х-101 з літака стратегічної авіації Ту-160! — ПС"
+},
+{
+"t":"2026-12-23T13:25:11+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78247",
+"text":"❗️Імовірно здійснено пуски крилатих ракет Х-101 з літака стратегічної авіації Ту-160, повідомили у Повітряних силах."
 }
 ]
 }
