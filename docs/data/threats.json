@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T13:20:32Z",
+"updated":"2026-12-23T13:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,32 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-16T13:23:14+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105549",
-"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Кременчук."
-},
-{
-"t":"2026-12-16T13:23:43+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76242",
-"text":"Один реактивний кружить навпроти міста\n\n🇺🇦Канал | чат | связь"
-},
-{
 "t":"2026-12-16T13:25:26+00:00",
 "region":"Odesa",
 "country":"UA",
@@ -1294,20 +1268,6 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/76245",
 "text":"Поки тримає курс попередніх новий реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-16T13:24:21+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56739",
-"text":"Реактивний БпЛА курсом на Кременчук — ПС ЗСУ"
 },
 {
 "t":"2026-12-16T13:27:03+00:00",
@@ -67453,6 +67413,32 @@
 ],
 "url":"https://t.me/operatyvnohlep/247800",
 "text":"За попередньою інформацією, здійснено пусковий маневр бортом Ту-160 з району «Енгельса»\n\nЯкщо пуски реальні, очікуємо ракети Х-101 через 30 хв в ППУ"
+},
+{
+"t":"2026-12-23T13:22:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/215568",
+"text":"Реактивні:\n2 на Біленьке\n1 на ТОТ в напрямку русла"
+},
+{
+"t":"2026-12-23T13:21:32+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163879",
+"text":"БПЛА на Пʼятихатки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
