@@ -15,7 +15,7 @@
 "VA_Kyiv":23610,
 "chernigivskaODA":33479,
 "khersonskaODA":74152,
-"dsns_telegram":83897,
+"dsns_telegram":83907,
 "Ukrenergo":5779,
 "truexanewsua":151055,
 "monitorwarr":44436,
@@ -26,7 +26,7 @@
 "bazabazon":51976,
 "shot_shot":103548,
 "suspilne_kharkiv":109232,
-"kharkivlife":163941,
+"kharkivlife":163951,
 "ihor_terekhov":5246,
 "suspilnednipro":76021,
 "dnepr_operativ":120441,
@@ -37,7 +37,7 @@
 "suspilnesumy":50027,
 "suspilnemykolaiv":81284,
 "suspilnepoltava":56973,
-"poltavskaODA":79781,
+"poltavskaODA":79782,
 "suspilnecherkasy":78284,
 "suspilnekherson":85879,
 "suspilnelviv":30922,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46232,
 "VadymFilashkin":20319,
 "suspilnedonbas":48025,
-"vchasnoua":166619,
+"vchasnoua":166620,
 "kirovohradskaODA":54923
 },
 "series":{
@@ -324,7 +324,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T13:55:17Z",
+"last_run":"2026-12-24T14:00:29Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -867,9 +867,9 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"світлоітепловкожномудоміцерезультатщоденноїнелегкоїпрацінашихенергетиківпрофесійнихвідданихсвоїйсправісміливихворогсистемноатакуєенергетичну":{
-"ch":"Sumy_news_ODA",
-"t":"2026-12-22T12:44:56+00:00",
+"нашадонеччинатримаєтьсяіпокитамзалишаютьсялюдипокихтоськличенадопомогупокизарозбитимистінамищебютьсясерцярятувальникинезалишаютьсвійкрайросі":{
+"ch":"dsns_telegram",
+"t":"2026-12-24T13:58:44+00:00",
 "region":null
 }
 }
