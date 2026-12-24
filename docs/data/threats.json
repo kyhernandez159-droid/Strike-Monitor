@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T01:15:23Z",
+"updated":"2026-12-24T01:20:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,34 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-17T01:15:38+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163329",
-"text":"1 БпЛА на Балаклію/Донець\n1 БпЛА на В. Бурлук"
-},
-{
-"t":"2026-12-17T01:18:03+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163331",
-"text":"1 реактивний БПЛА на Дворічну \n1 реактивний БПЛА на Златопіль/Краснопавлівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
 "t":"2026-12-17T01:20:46+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -1296,20 +1268,6 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/206699",
 "text":"Реактивний з Донеччини на Гуляйполе"
-},
-{
-"t":"2026-12-17T01:19:42+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105647",
-"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Вендичани/Шаргород"
 },
 {
 "t":"2026-12-17T01:22:41+00:00",
