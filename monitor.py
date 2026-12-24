@@ -34,8 +34,8 @@ from genstaff import parse_genstaff
 from fine_places import fine_location
 
 # Separate events in one city when posts name different districts or villages.
-# Off until Kyle picks the new map (it changes event counts on the live page).
-SPLIT_BY_LOC = False
+# Kyle chose the precise map on 24 Dec 2026.
+SPLIT_BY_LOC = True
 from places import find_places_en, find_places, place_by_key, zp_district
 
 ROOT = os.path.dirname(os.path.abspath(__file__))

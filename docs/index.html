@@ -147,7 +147,12 @@ a { color: #84b9f3; }
     <h2>Map</h2>
     <div id="map"></div>
     <div class="legend">
-      <label><input type="checkbox" id="l-imp" checked><span class="sw" style="background:var(--series-2)"></span>Impacts (size = reports)</label>
+      <label><input type="checkbox" id="l-imp" checked>Impacts, one bubble per place (size = events):
+        <span class="sw" style="background:var(--series-2);border-radius:50%"></span>street area, village or town
+        <span class="sw" style="background:var(--series-2);opacity:.5;border-radius:50%"></span>city district
+        <span class="sw" style="border:2px dashed var(--series-2);border-radius:50%;background:transparent"></span>city centre only
+        <span class="sw" style="border:1.5px dashed #8b949e;border-radius:50%;background:transparent"></span>explosions heard only.
+        Oblast shading = impact events in range</label>
       <label><input type="checkbox" id="l-thr"><span class="sw" style="background:var(--series-1)"></span>Drone / missile tracks</label>
       <label><input type="checkbox" id="l-avn" checked><span class="tri" style="color:#a371f7">▲</span>Aviation warnings:
         <span class="tri" style="color:#a371f7">▲</span>KAB launch <span class="tri" style="color:#c48a1c">▲</span>tactical aviation <span class="tri" style="color:#db61a2">▲</span>bombers / MiG-31</label>
@@ -279,6 +284,7 @@ fetch('data/frontline.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).t
     onEachFeature: (f, l) => l.bindTooltip(f.properties.name || 'Frontline')}).addTo(layers.front);
   layers.front.eachLayer(l => l.bringToBack && l.bringToBack());
 });
+map.attributionControl.addAttribution('Districts and villages: © OpenStreetMap contributors (ODbL)');
 map.attributionControl.addAttribution('Geolocations: <a href="https://geoconfirmed.org">GeoConfirmed</a>');
 let GC = null;
 const gcCut = () => { const d = new Date(Date.now() - (+$('#gc-days').value) * 864e5); return d.toISOString().slice(0, 10); };
@@ -299,11 +305,14 @@ function gcNear(lat, lon, sinceIso, km = 5) {
 }
 fetch('data/geolocated.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(g => { GC = g; drawGC(); if (typeof render === 'function' && D.events) render(); });
 $('#gc-days').addEventListener('change', drawGC);
+let REGION_N = {}, REGION_MAX = 1;
+const shade = r => { const n = REGION_N[r] || 0; return n ? 0.06 + 0.42 * Math.sqrt(n / REGION_MAX) : 0; };
 const outlineStyle = f => f.properties.region === region
-  ? {color: '#0e3d7e', weight: 3, fillOpacity: 0.10, fillColor: '#338ced'}
-  : {color: '#7a7a7a', weight: 1, opacity: 0.6, fillOpacity: 0};
+  ? {color: '#0e3d7e', weight: 3, fillOpacity: Math.max(0.10, shade(f.properties.region)), fillColor: '#338ced'}
+  : {color: '#7a7a7a', weight: 1, opacity: 0.6, fillOpacity: shade(f.properties.region), fillColor: '#338ced'};
 const regionLayer = L.geoJSON(null, {style: outlineStyle,
-  onEachFeature: (f, l) => { l.bindTooltip(f.properties.region); l.on('click', () => selectRegion(f.properties.region)); }}).addTo(map);
+  onEachFeature: (f, l) => { l.bindTooltip(() => `${f.properties.region}: ${REGION_N[f.properties.region] || 0} impact event(s) in range`);
+    l.on('click', () => selectRegion(f.properties.region)); }}).addTo(map);
 fetch('geo/regions.geojson').then(r => r.json()).then(g => { geo = g; regionLayer.addData(g); regionLayer.bringToBack();
   const q = new URLSearchParams(location.search).get('region'); if (q) selectRegion(q); });
 map.attributionControl.addAttribution('Boundaries: <a href="https://www.geoboundaries.org">geoBoundaries</a> (CC BY 4.0)');
@@ -465,14 +474,7 @@ function render() {
     .bindPopup(`<b>${AVN[t.avn][0]}</b> ${fmt(t.t)} (${kyiv(t.t)} Kyiv)<br><a href="${t.url}" target="_blank">${esc(t.url.replace('https://t.me/', ''))}</a><br>${esc(t.text)}`)
     .addTo(layers.avn));
   drawAvnChart(ev, th, since, until);
-  ev.forEach(e => L.circleMarker([e.lat, e.lon], {radius: 5 + Math.min(10, 2 * e.reports.length), color: css('--surface-1'), weight: 2,
-      fillColor: css('--series-2'), fillOpacity: .85})
-    .bindTooltip(`${esc(e.city || e.region)}: ${fmt(e.first_t)}<br>${e.reports.length} report(s)${conf(e.confirm) ? '<br>' + conf(e.confirm) : ''}${e.targets.length ? '<br>Targets: ' + esc(e.targets.join(', ')) : ''}`)
-    .bindPopup(() => { const g = gcNear(e.lat, e.lon, e.first_t);
-      return e.reports.map(r => `<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a> ${esc(r.text.slice(0, 120))}`).join('<br>')
-        + (avnLinks(e) ? `<br><b>⚠ Likely linked warning (same region, shortly before):</b> ${avnLinks(e)}` : '')
-        + `<br><i>GeoConfirmed points within 5 km since ${e.first_t.slice(0, 10)}: ${g}${g ? ' (check before working it)' : ''}</i>`; })
-    .addTo(layers.imp));
+  drawSpots(ev);
   th.forEach(t => L.circleMarker([t.lat, t.lon], {radius: 5, color: css('--surface-1'), weight: 2, fillColor: css('--series-1'), fillOpacity: .7})
     .bindTooltip(`${esc(t.city || t.region)}: ${fmt(t.t)}<br>${esc(t.text.slice(0, 100))}`).addTo(layers.thr));
   fires.forEach(p => L.circleMarker([p[0], p[1]], {radius: 4, color: css('--surface-1'), weight: 1, fillColor: css('--series-3'), fillOpacity: .8})
@@ -570,6 +572,43 @@ function drawLast(inReg) {
     return `<div class="${Date.now() - Date.parse(e.first_t) < 3600e3 ? 'fresh' : ''}"><span class="ago">${ago(e.first_t)}</span>
       <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${e.followups ? ' (' + e.followups + ' follow-up)' : ''}${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span>${(w => w ? `<br><span class="muted" title="Same region and time window only: a likely link, not confirmed">⚠ ${esc(WK[w.kind][0])} warning ${w.mins} min before</span>` : '')(warnBefore(e)[0])}</span></div>`; }).join('')
     : '<span class="muted">None for this filter</span>';
+}
+// ---------------- map: one bubble per place, styled by how precisely the post located it
+const PREC = {
+  neighbourhood: ['street area / neighbourhood', 1], village: ['village', 1], town: ['town', 1],
+  district: ['city district (centre of the district)', 2], city: ['city centre (post named only the city)', 3]};
+function spotOf(e) {
+  if (e.loc && e.loc.lat != null) return {lat: e.loc.lat, lon: e.loc.lon, prec: e.loc.precision, name: e.loc.name, city: e.city};
+  if (e.city) return {lat: e.lat, lon: e.lon, prec: 'city', name: e.city, city: e.city};
+  return null;  // oblast only: shown by the oblast shading, not as a dot
+}
+function drawSpots(ev) {
+  REGION_N = {}; ev.forEach(e => { if (!isHeard(e)) REGION_N[e.region] = (REGION_N[e.region] || 0) + 1; });
+  REGION_MAX = Math.max(1, ...Object.values(REGION_N)); regionLayer.setStyle(outlineStyle);
+  const spots = {};
+  ev.forEach(e => { const s = spotOf(e); if (!s) return; const k = s.lat.toFixed(4) + ',' + s.lon.toFixed(4);
+    (spots[k] = spots[k] || {...s, evs: []}).evs.push(e); });
+  const col = css('--series-2');
+  Object.values(spots).sort((a, b) => PREC[b.prec][1] - PREC[a.prec][1]).forEach(sp => {
+    const conf = sp.evs.filter(e => !isHeard(e)), heard = sp.evs.length - conf.length;
+    const n = conf.length || heard, tier = PREC[sp.prec][1];
+    const style = !conf.length ? {color: '#8b949e', weight: 1.5, fillColor: '#8b949e', fillOpacity: 0.25, dashArray: '2 3'}
+      : tier === 1 ? {color: css('--surface-1'), weight: 2, fillColor: col, fillOpacity: 0.9}
+      : tier === 2 ? {color: col, weight: 2, fillColor: col, fillOpacity: 0.45}
+      : {color: col, weight: 2, fillColor: col, fillOpacity: 0.08, dashArray: '4 3'};
+    const label = `${esc(sp.city && sp.name !== sp.city ? sp.city + ' · ' + sp.name : sp.name)}`;
+    L.circleMarker([sp.lat, sp.lon], {radius: Math.min(24, 4 + 3 * Math.sqrt(n)), ...style})
+      .bindTooltip(`${label}<br>${conf.length} impact event(s)${heard ? `, ${heard} explosion(s) heard` : ''}<br><i>Located to: ${PREC[sp.prec][0]}</i>`)
+      .bindPopup(() => {
+        const g = gcNear(sp.lat, sp.lon, sp.evs.map(e => e.first_t).sort()[0], 5);
+        const rows = [...sp.evs].sort((a, b) => b.first_t.localeCompare(a.first_t)).map(e =>
+          `<div style="padding:4px 0;border-top:1px solid var(--grid)"><b>${fmt(e.first_t)}</b> (${kyiv(e.first_t)} Kyiv)${isHeard(e) ? ' · <i>explosion heard</i>' : ''}${avnLinks(e) ? '<br>⚠ Likely linked: ' + avnLinks(e) : ''}<br>` +
+          e.reports.slice(0, 4).map(r => `<a href="${r.url}" target="_blank">${esc(r.ch)}/${r.id}</a> ${esc(r.text.slice(0, 110))}`).join('<br>') + '</div>').join('');
+        return `<b>${label}</b><br><i>Located to: ${PREC[sp.prec][0]}</i>` +
+          `<div style="max-height:260px;overflow:auto;margin-top:4px;min-width:280px">${rows}</div>` +
+          `<i>GeoConfirmed points within 5 km in this period: ${g}${g ? ' (check before working it)' : ''}</i>`; }, {maxWidth: 420})
+      .addTo(layers.imp);
+  });
 }
 function drawLeads(ev) {
   const rows = [];
