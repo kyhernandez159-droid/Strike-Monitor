@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T16:30:28Z",
+"updated":"2026-12-24T16:35:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -104838,7 +104838,9 @@
 "targets":[
 "civilian"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"belgorod01",
@@ -104849,10 +104851,23 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/YKe66dcD9VJC8PRKwQ0BiOA0cTcATnA81lhEq8ll2JCQoo2jsNJz752SIUSx9h6HiUBxpG8Du3h4_ZKQkHLhLldSBo5m5XVhheSRJ6Ik4rDxmMTF4FHRMSTthNIylE51ubeH9tAj4Egm-mIk8yDaZaSVvnBXzsMYTds6AK-RbzyAU6Wo-VRvILgU69RZJvLeJ82yQyW95qZe7qzPD6NlZyjYOlGY5B6ITkBbK1r-2QjYuH3wMLLuqqEAV25_n8xbbqPgwOyfN6vVYkSAxFYcpvGeSOahe1dEoadc5eDAt8iC13X3C9WKBSni5L-BZFRuJz84NOrqCmPHki4ScDIWSg.jpg"
+},
+{
+"ch":"belgorod01",
+"id":106890,
+"t":"2026-12-24T16:33:01+00:00",
+"url":"https://t.me/belgorod01/106890",
+"text":"Сотрудник Борисовской ЦРБ погиб при детонации FPV-дрона вчера. \n\nЗавхоз Юрий Фомяченко был на рабочем месте и получил тяжёлые ранения. \n\nЗа его жизнь боролись хирурги ЦРБ и врачи областной больницы, но спасти мужчину не удалось. \n\n«Позавчера во время обхода Борисовской ЦРБ я лично общался с Юрием Александровичем. Он проявил себя как ответственный и добросовестный человек, который с полной отдачей ",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/mnGFq5Di_26tsj-sEnMzHAhjMGb_3l3OUd2b21sx3PqBqKUD3sLJwhoIGYZR6m5Ffp4t0dh11V8NwGqEGfU8kZ5MRdeQ-QOOaXR8hBoSf6kr71goBMugFQUv68eTBLzdTW3MDvVNyefbK9l0KvyMMBV14xL-ywVU8_RoZTEIcTpgtoer9q501AsU2nKJ-G53VpPaeXZeePB2cttsehVflegVp-8xLIdsc7y8bh9wnPcoTTO70rXEcor2Cft-otL5dAzi2FCitJUPGap08QNJrTqwkZ5YSoOUfWJp4FkU_WkbVsYsYIYGEFlo5dWgbUi7UcQ46nz_b-1CoKOx6mSTmg.jpg",
+"followup":true,
+"late":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"astrapress/134766/kyiv",
