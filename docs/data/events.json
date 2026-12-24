@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:35:19Z",
+"updated":"2026-12-24T10:40:37Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107458,6 +107458,37 @@
 "district":null,
 "confirm":{
 "sources":3
+}
+},
+{
+"id":"dsns_telegram/83885/kyiv",
+"first_t":"2026-12-24T10:38:53+00:00",
+"last_t":"2026-12-24T10:38:53+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":83885,
+"t":"2026-12-24T10:38:53+00:00",
+"url":"https://t.me/dsns_telegram/83885",
+"text":"🇺🇦Українська незламність не у гучних гаслах, а у руках людей, які під вибухами штовхають чужу машину, щоб звільнити дорогу рятувальникам Києва. Десятки свідків подій: правоохоронці, звичайні перехожі – усі, чия сміливість була гучнішою за інстинкт сховатися чи бігти, стали плечем до плеча. Бо там, де болить усім однаково, ніколи не працює приказка «моя хата скраю». \n\nУ цьому відео, 🇺🇦м проблеми за",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/JkBUcAHviIvNIX0y1uHBiWW_HRYOzolp-MYVN9FT4XZEMZxorfyfwroZ5IjR7ggBCZPunHfJ9HByw81k4rlITDcUWtaMcIfR0WtEIyijxL-P3zi5kgaTsZeUudAUo7AcuhbwWHKQJhsDarJUrEC5XMjFaW0pTcevBlM1SfqNAjugE71SA8y6vkOM9YGC47Im2l2FsP8iPPI83m1SJWKgR_ylBqzXjfvfooV1mUNYihyDiTkNuB_QM39b1qoihRDuBOpgXsaC98Dg4mjH2guEM_Kg1rZIw91rX9YnbBYMA4tQDKNKkzmabzM3PSjd41LeEMeTKuqUSjxyNPgZYcPZmg"
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
 }
 }
 ]
