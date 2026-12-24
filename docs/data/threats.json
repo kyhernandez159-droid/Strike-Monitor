@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T02:05:16Z",
+"updated":"2026-12-24T02:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,34 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-17T02:07:05+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105656",
-"text":"🏍 Київщина: реактивний БпЛА на Бородянку"
-},
-{
-"t":"2026-12-17T02:08:34+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105657",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА на Петропавлівку"
-},
-{
 "t":"2026-12-17T02:10:35+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -1310,18 +1282,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/206726",
 "text":"БПЛА з Острову на Малий"
-},
-{
-"t":"2026-12-17T02:10:18+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/241059",
-"text":"Реактивний з Донеччини курсом на Гуляйполе"
 },
 {
 "t":"2026-12-17T02:14:07+00:00",
