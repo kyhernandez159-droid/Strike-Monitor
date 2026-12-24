@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T00:40:20Z",
+"updated":"2026-12-24T00:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,48 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-17T00:43:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206662",
-"text":"БпЛА з підвня на Новооленівку"
-},
-{
-"t":"2026-12-17T00:40:56+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105641",
-"text":"🏍 Вінниччина: Реактивні БпЛА курсом на Муровані Курилівці."
-},
-{
-"t":"2026-12-17T00:41:57+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105642",
-"text":"🏍 Одещина: Реактивні БпЛА курсом на Раухівку/Ширяєве/Ананьїв."
-},
-{
 "t":"2026-12-17T00:47:51+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1312,20 +1270,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/206671",
 "text":"БпЛА без фіксації, уважно"
-},
-{
-"t":"2026-12-17T00:44:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241018",
-"text":"БпЛА від Новоолександрівки на Степне"
 },
 {
 "t":"2026-12-17T00:47:51+00:00",
