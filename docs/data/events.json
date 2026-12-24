@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T09:45:35Z",
+"updated":"2026-12-24T09:50:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107146,10 +107146,24 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":180345,
+"t":"2026-12-24T09:46:02+00:00",
+"url":"https://t.me/info_zp/180345",
+"text":"❤️‍🩹 Наслідки вчорашніх ударів по Дніпровському району Запоріжжя \n\nВідео: 5 Редакція\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/JLhgd2NFhieFY5cUnehDg1jmkOUKXCwkk60R0gf0Uz6cX7UP9QSSUEJ4NOmNmEF-xchqHYvAzKCPM_tMCr8BGEYAN06AfwVeGPCKYjfTi_liSfU8dBpTYBRoI83Gz2FTqC-ijke13KxN0flJDZApK_tZPUiERl7ipmE-n2CyzFBQIWMTUcSgTEZ2-7Igho__FLrD5yzT3w6zy1WvDwMBOtW_AsXyLF2lak9SD-L9ny6iVT-SjxlgwD0zr5no1El_9Glsi8idTt3DRJubqEk6gJp6KF5-EJ1isy3FPgfLrWRIbfE530qmq34K6uBeOTKotkKmuc256LH8e8BWpu20ew",
+"followup":true
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnemykolaiv/81279/kyiv",
