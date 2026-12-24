@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T12:25:25Z",
+"updated":"2026-12-24T12:30:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107939,7 +107939,7 @@
 {
 "id":"suspilnezaporizhzhya/66716/zaporizhzhia",
 "first_t":"2026-12-24T12:24:15+00:00",
-"last_t":"2026-12-24T12:24:37+00:00",
+"last_t":"2026-12-24T12:25:08+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -107968,11 +107968,21 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":248392,
+"t":"2026-12-24T12:25:08+00:00",
+"url":"https://t.me/operatyvnohlep/248392",
+"text":"Вибух на Космосі/Пісках",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
