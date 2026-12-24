@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T14:17:26Z",
+"updated":"2026-12-24T14:58:12Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3200,74 +3200,6 @@
 "text":"💣 КАБи на Харківщину."
 },
 {
-"t":"2026-12-17T14:17:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207574",
-"text":"Другий реактивний на Петро-Михайлівку з півночі"
-},
-{
-"t":"2026-12-17T14:19:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207577",
-"text":"БпЛА руслом на Острів"
-},
-{
-"t":"2026-12-17T14:19:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241637",
-"text":"«Молнія» між Островом та Гребним каналом"
-},
-{
-"t":"2026-12-17T14:24:40+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105761",
-"text":"🏍 Київщина: нові реактивні БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
-},
-{
-"t":"2026-12-17T14:25:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105762",
-"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
-},
-{
 "t":"2026-12-17T14:26:24+00:00",
 "region":"Kharkiv",
 "country":"UA",
@@ -3280,62 +3212,6 @@
 ],
 "url":"https://t.me/kpszsu/105763",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-17T14:30:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241650",
-"text":"Пара FPV над карʼєрами"
-},
-{
-"t":"2026-12-17T14:39:09+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105764",
-"text":"🏍 Житомирщина: Реактивний БпЛА повз Народичі, курс західний."
-},
-{
-"t":"2026-12-17T14:57:28+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105765",
-"text":"🏍 Реактивний БпЛА повз Степань на Рівненщині ➡️ курс Волинь"
-},
-{
-"t":"2026-12-17T14:57:28+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105765",
-"text":"🏍 Реактивний БпЛА повз Степань на Рівненщині ➡️ курс Волинь"
 },
 {
 "t":"2026-12-17T15:00:52+00:00",
@@ -69756,6 +69632,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248400",
 "text":"Піски/Космос – актуальна по увага FPV \n\nКанівське/Розумівка – також"
+},
+{
+"t":"2026-12-24T14:22:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248402",
+"text":"Розумівка – уважно по FPV"
+},
+{
+"t":"2026-12-24T14:46:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/ivan_fedorov_zp/49525",
+"text":"⏺Провів щотижневу нараду з військовими щодо подальшого посилення протиповітряної оборони Запоріжжя.\n\n ▶️ Зосередилися на трьох ключових питаннях:\n\n☑️Узгодили за"
 }
 ]
 }

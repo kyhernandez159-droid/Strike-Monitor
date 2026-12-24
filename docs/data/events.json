@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T14:17:26Z",
+"updated":"2026-12-24T14:58:12Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -2587,7 +2587,8 @@
 "lon":36.23,
 "targets":[],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -4309,8 +4310,8 @@
 "lon":35.139,
 "targets":[],
 "weapons":[
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -10906,8 +10907,8 @@
 "industry"
 ],
 "weapons":[
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -10943,8 +10944,8 @@
 "industry"
 ],
 "weapons":[
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -16260,8 +16261,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -16300,8 +16301,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -18570,7 +18571,9 @@
 "oil & gas",
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"dsns_telegram",
@@ -18805,7 +18808,8 @@
 "energy"
 ],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -23528,7 +23532,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dnipropetrovskaODA/33874/nikopol",
@@ -23874,7 +23879,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"gusev_36/8163/taganrog",
@@ -24145,7 +24151,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnezaporizhzhya/65873/zaporizhzhia",
@@ -24706,7 +24713,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnezaporizhzhya/65878/zaporizhzhia",
@@ -25410,7 +25418,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dsns_telegram/82909/zaporizhzhia",
@@ -25709,7 +25718,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnezaporizhzhya/65919/zaporizhzhia",
@@ -27318,7 +27328,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dnepr_operativ/119505/dnipro",
@@ -27909,7 +27920,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/178062/region:Zaporizhzhia",
@@ -27942,7 +27954,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dnepr_operativ/119517/dnipro",
@@ -28244,7 +28257,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"khersonskaODA",
@@ -29546,7 +29561,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"khersonskaODA/73273/kherson",
@@ -29693,7 +29709,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dsns_telegram/83016/cherkasy",
@@ -30364,7 +30381,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -34333,8 +34352,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -34349,7 +34368,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"kirovohradskaODA/54285/chernihiv",
@@ -34368,8 +34388,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -34384,7 +34404,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"kirovohradskaODA/54285/region:Chernivtsi",
@@ -34403,8 +34424,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -34419,7 +34440,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/178455/zaporizhzhia",
@@ -34530,8 +34552,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -34569,8 +34591,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -34618,7 +34640,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/178466/zaporizhzhia",
@@ -34776,7 +34799,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"operatyvnohlep/237402/zaporizhzhia",
@@ -35355,7 +35379,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/178496/zaporizhzhia",
@@ -36396,7 +36421,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dnepr_operativ/119715/dnipro",
@@ -37330,7 +37356,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dnepr_operativ/119740/region:Dnipropetrovsk",
@@ -37357,7 +37384,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"operatyvnohlep/238231/zaporizhzhia",
@@ -40897,7 +40925,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnesumy/49865/sumy",
@@ -41892,11 +41921,13 @@
 "text":"❗️ На Сумщині внаслідок російського удару по житловому будинку загинув чоловік, його 13-річна донька у тяжкому стані!\n\nВорог атакував приватний будинок у Річківській громаді Сумського району.\n\nСпівробітники ДСНС, попри постійну загрозу повторних ударів, працювали над ліквідацією наслідків. У палаючому будинку було виявлено тіло 51-річного чоловіка. Його 13-річна донька отримала тяжкі опіки. Дитину",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/NSdiLpb7Pni-1Mc4zCK1cyYDLOPhoSdaUU0ySRsRjr9cxiASHECbtd_75XWMCMVaQmTjuTMTXSOKE6CY3FLwbSzSnZD03nGBgekO0a1JoUtCFczK5WNDI5H-o-r_OnfrR11kpmhJjTo0TdDn2fwSQqjQ_bNthj_6jBt8YRDLn28Efbzy0tusNFteHirKWbB1tJb34tjk2GLNSCuAl_cWcitDwFsfiKzD-YpVez3d9AT5yLJw8oZ3LemYPBkGaaH1Wy1Uwqz8hy-rscqr-34F6QUUUXsFL5U0s2DmrcaXCfX2QMTbzKqOyH2KAWDJk6EHS9czUVSraSE2UcWfau6QKw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/NSdiLpb7Pni-1Mc4zCK1cyYDLOPhoSdaUU0ySRsRjr9cxiASHECbtd_75XWMCMVaQmTjuTMTXSOKE6CY3FLwbSzSnZD03nGBgekO0a1JoUtCFczK5WNDI5H-o-r_OnfrR11kpmhJjTo0TdDn2fwSQqjQ_bNthj_6jBt8YRDLn28Efbzy0tusNFteHirKWbB1tJb34tjk2GLNSCuAl_cWcitDwFsfiKzD-YpVez3d9AT5yLJw8oZ3LemYPBkGaaH1Wy1Uwqz8hy-rscqr-34F6QUUUXsFL5U0s2DmrcaXCfX2QMTbzKqOyH2KAWDJk6EHS9czUVSraSE2UcWfau6QKw.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83218"
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"odesa_infoo/75306/odesa",
@@ -42410,7 +42441,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"suspilnesumy",
@@ -43103,7 +43136,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -43147,7 +43182,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -43234,7 +43271,8 @@
 "lon":35.139,
 "targets":[],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -43315,7 +43353,8 @@
 "residential"
 ],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -44035,7 +44074,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/178831/zaporizhzhia",
@@ -45481,11 +45521,13 @@
 "text":"Громади Дніпропетровщини отримали чергову партію допомоги від Федеральної агенції з технічної допомоги Німеччини (THW).\n\nВерхівцевська, Самарівська та Нікопольська громади отримали автоцистерну та два потужні генератори. А рятувальники області – пожежну автодрабину з висотою підйому 32 метри. Ця техніка допоможе комунальним службам і надзвичайникам оперативніше реагувати на виклики, ліквідовувати ",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/cpdut8xIqp7EUJ9aoxHEBa--MSK5YNQ0W39ZEKtPBrA-jCx7uJuN2KjUBh-wAS8cPGkOJN_7W9lXe6vMpQu7g3Cmmpo4mKDNu8LFwuuk6HAltMaB0it3_R8eDlvIsabjVqgtP1hQXF9gaW5mz28IxIQi1aDwfPhho7mYsSQ5UpTYndQIwCUNglbOBvEphwsx_A25yhhoRo4QeeQuCx2693jyUXwEj_rRjacmT2Z9rMJ3-aD0ueuw_D_Du4DZn73dXghPgG8Zse0N-9EYLDHI-Nclasjkz9ksixhhkjhQphfbg8k5pT0xSjwUKqQz3gxMiTMSe8sqwKMdjEUQdN_ehQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/cpdut8xIqp7EUJ9aoxHEBa--MSK5YNQ0W39ZEKtPBrA-jCx7uJuN2KjUBh-wAS8cPGkOJN_7W9lXe6vMpQu7g3Cmmpo4mKDNu8LFwuuk6HAltMaB0it3_R8eDlvIsabjVqgtP1hQXF9gaW5mz28IxIQi1aDwfPhho7mYsSQ5UpTYndQIwCUNglbOBvEphwsx_A25yhhoRo4QeeQuCx2693jyUXwEj_rRjacmT2Z9rMJ3-aD0ueuw_D_Du4DZn73dXghPgG8Zse0N-9EYLDHI-Nclasjkz9ksixhhkjhQphfbg8k5pT0xSjwUKqQz3gxMiTMSe8sqwKMdjEUQdN_ehQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34020"
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnezaporizhzhya/66215/zaporizhzhia",
@@ -45643,7 +45685,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dnipropetrovskaODA/34027/dnipro",
@@ -45771,7 +45814,8 @@
 "industry"
 ],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -46288,7 +46332,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"kharkivlife/163132/kharkiv",
@@ -48405,7 +48450,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dsns_telegram/83289/region:Kirovohrad",
@@ -48936,7 +48982,8 @@
 "name":"Київський район",
 "lat":50.0416,
 "lon":36.293
-}
+},
+"confirm":{}
 },
 {
 "id":"suspilnesumy/49899/sumy",
@@ -49001,7 +49048,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"astrapress/134029/kyiv",
@@ -50289,7 +50337,8 @@
 "lat":50.0416,
 "lon":36.293
 },
-"followups":2
+"followups":2,
+"confirm":{}
 },
 {
 "id":"suspilne_kharkiv/108630/kharkiv",
@@ -52805,7 +52854,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilne_kharkiv/108677/kharkiv",
@@ -53816,7 +53866,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"eyes_everywhere_ua/206041/zaporizhzhia",
@@ -56573,7 +56624,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnesumy/49930/kyiv",
@@ -58425,11 +58477,13 @@
 "text":"📽 В Курске на большом экране показали документальный фильм «Служение» — проект продюсерского центра «Инсайт Люди». Премьеру посетили 170 зрителей: главные героини фильма, родные погибших бойцов СВО, заместитель губернатора Виктория Алимпиева, председатель комитета культуры и туризма города Курска Ирина Мазаева, ветераны СВО, студенты, волонтеры и общественники.\n\n⚔️ В фильм вошли истории трех герое",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Uvkk9RLDWejYnL7t36t6ccHG0PK5FGElT7JUEm7d_tyyiVvamKmhJu6WMoJ6TZDvl1iZjXD9DT13IWgCrPeV3YMp8RCDq9of3BPX1w-WjUTkhSkJSIcxsxXRCLvftg1EAzU31bAPTZ5O0Cu32bcoPyBJu_vF0uPGOZC_U1_6_YZmErlNw9f5Xwf-GGTcdHvVb_gBZ7SKmBSXasLnFbThdy0sAN9YjcpO5hKY8xads-ZMf7fYGC8yRZotBkm6sD6FXMhUrw_j8hgEBUcAvEj6I1SfL_6T4-ALjnhS3Zun01sChh8Gz6gn5VlGAVC_qSpGueuLo8X2ks2UwqXKQJHOeA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Uvkk9RLDWejYnL7t36t6ccHG0PK5FGElT7JUEm7d_tyyiVvamKmhJu6WMoJ6TZDvl1iZjXD9DT13IWgCrPeV3YMp8RCDq9of3BPX1w-WjUTkhSkJSIcxsxXRCLvftg1EAzU31bAPTZ5O0Cu32bcoPyBJu_vF0uPGOZC_U1_6_YZmErlNw9f5Xwf-GGTcdHvVb_gBZ7SKmBSXasLnFbThdy0sAN9YjcpO5hKY8xads-ZMf7fYGC8yRZotBkm6sD6FXMhUrw_j8hgEBUcAvEj6I1SfL_6T4-ALjnhS3Zun01sChh8Gz6gn5VlGAVC_qSpGueuLo8X2ks2UwqXKQJHOeA.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/kurskadm/114276"
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"eyes_everywhere_ua/207222/zaporizhzhia",
@@ -60101,7 +60155,8 @@
 "residential"
 ],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -61051,7 +61106,9 @@
 "targets":[
 "civilian"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -61557,6 +61614,7 @@
 "lon":35.139,
 "targets":[],
 "weapons":[
+"glide bomb",
 "missile"
 ],
 "reports":[
@@ -69199,7 +69257,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilne_kharkiv/108872/kharkiv",
@@ -71876,7 +71935,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"dsns_telegram/83528/bila_tserkva",
@@ -72546,7 +72606,8 @@
 "name":"Київський район",
 "lat":50.0416,
 "lon":36.293
-}
+},
+"confirm":{}
 },
 {
 "id":"synegubov/28802/kharkiv",
@@ -75481,7 +75542,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -77031,7 +77094,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -78676,7 +78741,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/179637/zaporizhzhia",
@@ -79469,7 +79535,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -79918,7 +79986,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilne_kharkiv/108952/kharkiv",
@@ -80341,7 +80410,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnecherkasy/78126/cherkasy",
@@ -82300,7 +82370,9 @@
 "lat":50.907,
 "lon":34.798,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"suspilnesumy",
@@ -84018,8 +84090,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -84536,7 +84608,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"operatyvnohlep/245748/zaporizhzhia",
@@ -85195,7 +85268,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -86074,7 +86149,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnezaporizhzhya/66561/zaporizhzhia",
@@ -86194,7 +86270,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -90524,7 +90602,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilne.media/1468540/region:Crimea",
@@ -91070,7 +91149,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"kharkivlife/163764/kharkiv",
@@ -92025,7 +92105,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"info_zp/180014/zaporizhzhia",
@@ -94237,7 +94318,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -94528,7 +94611,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -95002,7 +95087,9 @@
 "targets":[
 "energy"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -97193,7 +97280,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"eyes_everywhere_ua/214727/zaporizhzhia",
@@ -102012,7 +102100,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"eyes_everywhere_ua/215529/zaporizhzhia",
@@ -106139,7 +106228,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"suspilnezaporizhzhya/66698/zaporizhzhia",
@@ -107459,7 +107549,8 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
 },
 {
 "id":"operatyvnohlep/248361/zaporizhzhia",
@@ -107995,14 +108086,28 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/BYt_v7dJiXc4fE3xFdLGouV4HRvR5Aie03FG8U2kM7QrmATWcEY7QOZTuDR-bN9LD0gnuVGhyqwiMNzbrFK95bb7o6Zz7LcD3W7iv0o8aSVSWY1wjreeIbBaF9c6AaHYpRBdi3rFg5V9zB91tmF0LMirWowbV-wegtrn1uaB6luB0Oaw9gIlXSr4aogbzOBcZCkn3ES4Hz-vaLSEgBHTeYEqIkBvtCHciW4uuDCm7L1WEW5gFjGNxcRN1SSAK2NM091O8RkWA0I-ze3u34z9dNI1X_itWyqjzIi7T3F9p79kCtggWuEN_ya8SvUC0L1fjUhTgxq_3gDGRP11-sYA6w.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1469717,
+"t":"2026-12-24T14:38:34Z",
+"url":"https://suspilne.media/kherson/1469717-za-tizden-saperi-rozminuvali-ponad-275-gektariv-pravoberezza-hersonsini/",
+"text":"За тиждень сапери розмінували понад 275 гектарів правобережжя Херсонщини. Упродовж минулого тижня, з 17 по 23 грудня 2026 року, сапери розмінували ще 275 гектарів на правобережжі Херсонщини. Знешкодили майже 300 одиниць вибухівки",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true,
+"summary":true
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "khersonskaODA"
-]
-}
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnezaporizhzhya/66716/zaporizhzhia",
@@ -108234,8 +108339,8 @@
 "targets":[],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -108266,8 +108371,8 @@
 "targets":[],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -108350,8 +108455,8 @@
 "targets":[],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -108381,8 +108486,8 @@
 "targets":[],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -108522,7 +108627,94 @@
 }
 ],
 "district":null,
-"loc":null
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/248401/zaporizhzhia",
+"first_t":"2026-12-24T14:16:57+00:00",
+"last_t":"2026-12-24T14:16:57+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248401,
+"t":"2026-12-24T14:16:57+00:00",
+"url":"https://t.me/operatyvnohlep/248401",
+"text":"Зі Святвечором, рідні! \n\nНехай сьогодні в кожній домівці буде тепло, на душі – спокій, а за святковим столом – найдорожчі люди.\n\nОсобливо хочеться побажати, щоб усі, кого ми так сильно чекаємо, повернулися додому. Щоб наступний Святвечір ми зустріли в мирній Україні, без тривог, вибухів та розлуки.\n\nБережіть себе та обіймайте тих, хто поруч. Світлого й тихого Святвечора! 🕯️",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/248403/zaporizhzhia",
+"first_t":"2026-12-24T14:35:08+00:00",
+"last_t":"2026-12-24T14:35:08+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248403,
+"t":"2026-12-24T14:35:08+00:00",
+"url":"https://t.me/operatyvnohlep/248403",
+"text":"Вибухи від FPV на Пісках/Космосі",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnelviv/30924/region:Lviv",
+"first_t":"2026-12-24T14:43:12+00:00",
+"last_t":"2026-12-24T14:43:12+00:00",
+"place_key":"region:Lviv",
+"city":null,
+"region":"Lviv",
+"country":"UA",
+"lat":49.7,
+"lon":24.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnelviv",
+"id":30924,
+"t":"2026-12-24T14:43:12+00:00",
+"url":"https://t.me/suspilnelviv/30924",
+"text":"У селі Поршна на Львівщині переселенка з Маріуполя Оксана Дубик готує вечерю, де галицькі пампухи та грибна мачанка сусідять із пиріжками, кутею і киселем із порічки — стравами, знайомими ще з дитинства. Для родини це не лише кулінарна традиція, а й спосіб зберегти пам'ять про рідне місто та близьких, які загинули через повномасштабне вторгнення РФ.\n\nБільше дивіться та читайте у матеріалі Суспільн",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/jL48jc0Z8vcYpHWjqtqr9vvwquSj6StyUdkg_tTgTmVuyrbp-Uq-uwAjdJXroMRKgP9WaXjcCJ6FCmv67q5CZssngbLed8tkvIqV4Ez15fGkayMQy6IdmFIruA5vvxZ2MXs4hp78YXWKNDUPCys12Q7Do5gRH-Xa2f8TMSUU27MMQq4XNMFjB0wfW8Ya71ggI7HWhGzQT0qUgagi3JqwdRDT5mvcGQgMdeejnLVk2jbRqxBUEv0lc0SC4lsp06gKp3z7dVyLbE-P-Sk0ywJYgCuyPe0N7-vNnGc1_rsteB82Yh0cadYAIEId_Bt6OLywBfWbL0k5S9cDhIgysdgSWw.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
