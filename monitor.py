@@ -1060,6 +1060,10 @@ def main():
         events = regroup_followups(events, cfg["series"]["merge_minutes"], cfg["series"].get("merge_minutes_news", 45))
         state["followups_regrouped"] = True
         print(f"regrouped follow-up posts: {n0} -> {len(events)} events")
+    if not state.get("weapons_v2"):  # plural КАБи etc. were missed by the old glide-bomb tag
+        for e in events:
+            e["weapons"] = sorted(set(e.get("weapons") or []) | {w for r in e["reports"] for w in tags(r.get("text") or "", WEAPONS)})
+        state["weapons_v2"] = True
     if not state.get("fine_loc_v1"):
         n = 0
         for e in events:
