@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T20:50:21Z",
+"updated":"2026-12-24T20:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3394,18 +3394,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207824",
 "text":"Є група КАБ на Мостозагін"
-},
-{
-"t":"2026-12-17T20:53:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/208144",
-"text":"Реактивний до Червонодніпровки з ТОТ"
 },
 {
 "t":"2026-12-17T20:56:59+00:00",
@@ -68913,6 +68901,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248435",
 "text":"Соцмісто/Сагайдачного – акустика FPV"
+},
+{
+"t":"2026-12-24T20:51:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248437",
+"text":"Гучно на Космосі/Пісках від FPV"
 }
 ]
 }
