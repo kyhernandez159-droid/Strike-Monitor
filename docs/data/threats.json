@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T11:15:24Z",
+"updated":"2026-12-24T11:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1310,18 +1310,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207312",
 "text":"Пуски КАБ курсом на Таврійське."
-},
-{
-"t":"2026-12-17T11:19:11+00:00",
-"region":"Crimea",
-"country":"UA-occ",
-"city":null,
-"lat":45.3,
-"lon":34.2,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207324",
-"text":"+ новий реактивний з Криму на ТОТ Веселе"
 },
 {
 "t":"2026-12-17T11:25:29+00:00",
@@ -64373,6 +64361,76 @@
 ],
 "url":"https://t.me/kpszsu/107441",
 "text":"🛵  Запорізька область: декілька БпЛА (імовірно FPV) на схід від міста Запоріжжя"
+},
+{
+"t":"2026-12-24T11:16:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216188",
+"text":"Космос фпв\nЧумаченка"
+},
+{
+"t":"2026-12-24T11:17:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216189",
+"text":"Канівське Розумівка уважно по ФПВ"
+},
+{
+"t":"2026-12-24T11:18:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216190",
+"text":"Космос уважно до ФПВ"
+},
+{
+"t":"2026-12-24T11:19:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216192",
+"text":"Ще акустика ФПВ на Космосі !"
+},
+{
+"t":"2026-12-24T11:16:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248377",
+"text":"Канівське – уважно по FPV/«Молнії»"
 }
 ]
 }
