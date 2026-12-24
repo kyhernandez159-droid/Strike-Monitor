@@ -30,7 +30,7 @@
 "ihor_terekhov":5246,
 "suspilnednipro":76035,
 "dnepr_operativ":120459,
-"vilkul":19223,
+"vilkul":19233,
 "suspilneodesa":85035,
 "odesa_infoo":80416,
 "vitaliy_klitschko":8535,
@@ -60,10 +60,10 @@
 "butusovplus":35789,
 "rybar":85584,
 "dva_majors":103910,
-"wargonzo":39252,
+"wargonzo":39253,
 "voenacher":99948,
 "Brigada_VARYAG":600,
-"sashakots":66658
+"sashakots":66659
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -340,10 +340,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T17:45:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-24T17:50:24Z",
+"errors":[],
 "firms_last":"2026-12-24T17:00:48Z",
 "archive_queue":[],
 "archived":{
