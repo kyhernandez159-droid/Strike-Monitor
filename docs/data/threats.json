@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T05:00:45Z",
+"updated":"2026-12-24T05:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1268,46 +1268,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42075",
 "text":"Substantial damage seen to the Vantovyy Bridge across the Dnieper River in Zaporizhzhia City following several nights of Russian Geran-4 jet-drone and KAB glide"
-},
-{
-"t":"2026-12-17T05:04:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/206910",
-"text":"Новий реактивний з Донецька на Гуляйполе"
-},
-{
-"t":"2026-12-17T05:03:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105687",
-"text":"🏍 Харківщина:  Реактивний БпЛА курсом на Бірки."
-},
-{
-"t":"2026-12-17T05:03:11+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163361",
-"text":"БПЛА на Люботин\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T05:06:30+00:00",
@@ -65239,6 +65199,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248325",
 "text":"FPV південніше Пісків над руслом"
+},
+{
+"t":"2026-12-24T05:01:48+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248327",
+"text":"Ракети РФ під час масованої атаки на Україну 23 грудня пролітали над Білоруссю – Сибіга\n\nЗа словами глави МЗС, Україна отримала підтвердженні дані щодо цього та"
 }
 ]
 }
