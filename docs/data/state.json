@@ -576,9 +576,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-23T23:55:32Z",
-"errors":[],
-"firms_last":"2026-12-23T22:55:35Z",
+"last_run":"2026-12-24T00:00:30Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-24T00:00:30Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
