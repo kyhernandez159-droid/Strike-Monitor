@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T11:40:21Z",
+"updated":"2026-12-24T11:45:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107655,6 +107655,35 @@
 "url":"https://t.me/suspilne_kharkiv/109216",
 "text":"Від початку перемир'я станом на 13:00 російських ударів по населених пунктах Харківської області не фіксували, сказала Суспільному речниця ОВА Анна Гонтар",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/248388/zaporizhzhia",
+"first_t":"2026-12-24T11:40:55+00:00",
+"last_t":"2026-12-24T11:40:55+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248388,
+"t":"2026-12-24T11:40:55+00:00",
+"url":"https://t.me/operatyvnohlep/248388",
+"text":"Вибух від FPV Канівське, та ще пара FPV присутня",
+"role":"local",
 "media":null,
 "thumb":null
 }
