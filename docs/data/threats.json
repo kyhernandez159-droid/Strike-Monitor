@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:40:37Z",
+"updated":"2026-12-24T10:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,34 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T10:42:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207283",
-"text":"Невідомий БпЛА над Шевчіком, маневрує"
-},
-{
-"t":"2026-12-17T10:42:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241414",
-"text":"Ще 1 🏍 БпЛА від Вільнянська на Шевчік"
 },
 {
 "t":"2026-12-17T10:49:47+00:00",
@@ -64400,6 +64372,34 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81281",
 "text":"Що розповідають військові про різдвяне перемир’я на фронті:\n\n🔹 Херсонщина. На Придніпровському напрямку станом на 08:00 не фіксували обстрілів і застосування ар"
+},
+{
+"t":"2026-12-24T10:43:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216183",
+"text":"Момент атаки кацапської ФПВ по цивільному автомобілю про яку ми вам писали"
+},
+{
+"t":"2026-12-24T10:41:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248372",
+"text":"Канівське – уважно по FPV"
 }
 ]
 }
