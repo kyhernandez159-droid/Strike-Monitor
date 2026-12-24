@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T14:00:29Z",
+"updated":"2026-12-24T14:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -153,6 +153,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -277,6 +283,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
 }
 },
 {
@@ -417,6 +429,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Прилуки",
+"lat":50.5893,
+"lon":32.3683
 }
 },
 {
@@ -462,6 +480,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -556,7 +580,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"odeskaODA/22933/odesa",
@@ -688,6 +718,12 @@
 "khersonskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -860,6 +896,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -893,6 +935,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -940,6 +988,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -985,6 +1039,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -1109,6 +1169,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -1202,6 +1268,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -1268,6 +1340,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -1312,6 +1390,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -1357,6 +1441,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -1623,6 +1713,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -1665,6 +1761,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -1692,7 +1794,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"ihor_terekhov/5127/kharkiv",
@@ -1809,6 +1917,12 @@
 "dsns_telegram"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -1885,6 +1999,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -1944,6 +2064,12 @@
 "dsns_telegram"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
 }
 },
 {
@@ -2007,7 +2133,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Степногірськ",
+"lat":47.5857,
+"lon":35.3592
+}
 },
 {
 "id":"info_zp/176320/zaporizhzhia",
@@ -2081,6 +2213,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -2175,6 +2313,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -2210,6 +2354,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -2386,6 +2536,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -2461,6 +2617,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -2492,6 +2654,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
 }
 },
 {
@@ -2580,6 +2748,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -2634,6 +2808,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -2720,6 +2900,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -3235,6 +3421,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -3352,6 +3544,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Нововоронцовка",
+"lat":47.5023,
+"lon":33.9215
 }
 },
 {
@@ -3609,6 +3807,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -4178,6 +4382,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -4300,6 +4510,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -4331,6 +4547,12 @@
 "official":[
 "synegubov"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -4430,6 +4652,12 @@
 "followups":3,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -4484,6 +4712,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -4586,6 +4820,12 @@
 "poltavskaoda"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.0471,
+"lon":36.2154
 }
 },
 {
@@ -4746,6 +4986,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.0471,
+"lon":36.2154
 }
 },
 {
@@ -4781,6 +5027,12 @@
 "official":[
 "poltavskaoda"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Карлівка",
+"lat":49.4504,
+"lon":35.128
 }
 },
 {
@@ -4825,6 +5077,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Самар",
+"lat":48.6362,
+"lon":35.2472
 }
 },
 {
@@ -4854,7 +5112,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Самар",
+"lat":48.6362,
+"lon":35.2472
+}
 },
 {
 "id":"synegubov/28283/kharkiv",
@@ -4937,6 +5201,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
 }
 },
 {
@@ -5011,6 +5281,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
 }
 },
 {
@@ -5135,6 +5411,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -5197,6 +5479,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -5307,6 +5595,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
 }
 },
 {
@@ -5381,6 +5675,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -5468,6 +5768,12 @@
 "dsns_telegram"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -5559,6 +5865,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -5675,6 +5987,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -5737,6 +6055,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Петропавлівка",
+"lat":47.2924,
+"lon":33.5719
 }
 },
 {
@@ -5878,6 +6202,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
 }
 },
 {
@@ -6056,6 +6386,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
 }
 },
 {
@@ -6172,6 +6508,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Слобідський район",
+"lat":49.9454,
+"lon":36.291
 }
 },
 {
@@ -6199,7 +6541,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Слобідський район",
+"lat":49.9454,
+"lon":36.291
+}
 },
 {
 "id":"kharkivlife/162240/kharkiv",
@@ -6570,6 +6918,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -6613,6 +6967,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Слобідський район",
+"lat":49.9454,
+"lon":36.291
 }
 },
 {
@@ -6640,7 +7000,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Слобідський район",
+"lat":49.9454,
+"lon":36.291
+}
 },
 {
 "id":"dnipropetrovskaODA/33717/region:Dnipropetrovsk",
@@ -6970,6 +7336,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Софіївська Борщагівка",
+"lat":50.3867,
+"lon":30.4149
 }
 },
 {
@@ -7174,6 +7546,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -7296,6 +7674,12 @@
 "ivan_fedorov_zp"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -7336,6 +7720,12 @@
 "district":"Oleksandrivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -7426,6 +7816,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -7483,6 +7879,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -7513,7 +7915,13 @@
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"kharkivlife/162274/kharkiv",
@@ -7559,6 +7967,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -7647,6 +8061,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -7690,7 +8110,13 @@
 ],
 "district":null,
 "followups":1,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
+}
 },
 {
 "id":"info_zp/176586/zaporizhzhia",
@@ -7781,6 +8207,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -7953,6 +8385,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -7996,6 +8434,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -8053,6 +8497,12 @@
 "followups":2,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -8152,6 +8602,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -8333,6 +8789,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -8408,6 +8870,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -8498,6 +8966,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -8531,6 +9005,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Нововоскресенське",
+"lat":47.3307,
+"lon":33.5965
 }
 },
 {
@@ -8653,6 +9133,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -8702,6 +9188,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -8815,6 +9307,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -8874,6 +9372,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Софіївська Борщагівка",
+"lat":50.3867,
+"lon":30.4149
 }
 },
 {
@@ -8970,6 +9474,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -9048,6 +9558,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
 }
 },
 {
@@ -9142,6 +9658,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Чабани",
+"lat":50.3398,
+"lon":30.4279
 }
 },
 {
@@ -9348,6 +9870,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Золочів",
+"lat":50.2875,
+"lon":35.9781
 }
 },
 {
@@ -9458,6 +9986,12 @@
 "official":[
 "zoda_gov_ua"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Біленьке",
+"lat":47.625,
+"lon":35.0354
 }
 },
 {
@@ -9497,6 +10031,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Біленьке",
+"lat":47.625,
+"lon":35.0354
 }
 },
 {
@@ -9659,6 +10199,12 @@
 "official":[
 "vilkul"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Тернівський район",
+"lat":48.0559,
+"lon":33.5386
 }
 },
 {
@@ -9782,6 +10328,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -9873,6 +10425,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -9951,6 +10509,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -10028,6 +10592,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -10125,7 +10695,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Лежине",
+"lat":47.8083,
+"lon":35.3611
+}
 },
 {
 "id":"info_zp/176745/zaporizhzhia",
@@ -10157,7 +10733,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Біленьке",
+"lat":47.625,
+"lon":35.0354
+}
 },
 {
 "id":"khersonskaODA/72733/kherson",
@@ -10621,6 +11203,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Чарівне",
+"lat":47.0177,
+"lon":33.2667
 }
 },
 {
@@ -10911,6 +11499,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -10977,6 +11571,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -11052,6 +11652,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -11114,6 +11720,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -11175,6 +11787,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -11220,6 +11838,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -11282,6 +11906,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -11315,6 +11945,12 @@
 "official":[
 "VA_Kyiv"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Дарницький район",
+"lat":50.3847,
+"lon":30.7071
 }
 },
 {
@@ -11525,6 +12161,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Подільськ",
+"lat":47.7439,
+"lon":29.5358
 }
 },
 {
@@ -11658,6 +12300,12 @@
 "official":[
 "chernigivskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Семенівка",
+"lat":52.174,
+"lon":32.5891
 }
 },
 {
@@ -11804,6 +12452,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Нововоскресенське",
+"lat":47.3307,
+"lon":33.5965
 }
 },
 {
@@ -11894,7 +12548,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балабине",
+"lat":47.7416,
+"lon":35.2188
+}
 },
 {
 "id":"kharkivlife/162479/kharkiv",
@@ -11937,6 +12597,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -11979,6 +12645,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -12010,7 +12682,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балабине",
+"lat":47.7416,
+"lon":35.2188
+}
 },
 {
 "id":"info_zp/176909/zaporizhzhia",
@@ -12113,6 +12791,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -12180,6 +12864,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -12378,6 +13068,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -12413,6 +13109,12 @@
 "ivan_fedorov_zp"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -12484,6 +13186,12 @@
 "district":"Shevchenkivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -12515,6 +13223,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Канів",
+"lat":49.731,
+"lon":31.5192
 }
 },
 {
@@ -12623,6 +13337,12 @@
 "ivan_fedorov_zp"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Балабине",
+"lat":47.7416,
+"lon":35.2188
 }
 },
 {
@@ -12723,7 +13443,13 @@
 ],
 "district":null,
 "followups":1,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балабине",
+"lat":47.7416,
+"lon":35.2188
+}
 },
 {
 "id":"dsns_telegram/82604/region:Cherkasy",
@@ -12871,6 +13597,12 @@
 "dsns_telegram"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -12952,6 +13684,12 @@
 "official":[
 "poltavskaoda"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Пирятин",
+"lat":50.2363,
+"lon":32.5131
 }
 },
 {
@@ -13018,6 +13756,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Квасилів",
+"lat":50.5623,
+"lon":26.2661
 }
 },
 {
@@ -13085,7 +13829,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Зеленодольськ",
+"lat":47.5569,
+"lon":33.6503
+}
 },
 {
 "id":"dsns_telegram/82626/ivano_frankivsk",
@@ -13352,6 +14102,12 @@
 "followups":1,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -14345,6 +15101,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Прилуки",
+"lat":50.5893,
+"lon":32.3683
 }
 },
 {
@@ -14597,6 +15359,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -14660,6 +15428,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Нововоронцовка",
+"lat":47.5023,
+"lon":33.9215
 }
 },
 {
@@ -14956,6 +15730,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -15454,6 +16234,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -15561,7 +16347,13 @@
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"khersonskaODA/72903/kherson",
@@ -15942,6 +16734,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -15971,7 +16769,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"info_zp/177238/zaporizhzhia",
@@ -16057,6 +16861,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
 }
 },
 {
@@ -16227,6 +17037,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -16324,6 +17140,12 @@
 "official":[
 "synegubov"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Холодногірський район",
+"lat":50.0106,
+"lon":36.1544
 }
 },
 {
@@ -16921,6 +17743,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -16967,6 +17795,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -17043,6 +17877,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -17098,7 +17938,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
+}
 },
 {
 "id":"kharkivlife/162621/kharkiv",
@@ -17226,6 +18072,12 @@
 "official":[
 "chernigivskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Корюківка",
+"lat":51.776,
+"lon":32.2692
 }
 },
 {
@@ -17269,6 +18121,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -17311,6 +18169,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -17385,6 +18249,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -17451,6 +18321,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -17780,7 +18656,13 @@
 }
 ],
 "district":"Khortytskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 },
 {
 "id":"kharkivlife/162638/kharkiv",
@@ -18005,6 +18887,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -18032,7 +18920,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Слобідський район",
+"lat":49.9454,
+"lon":36.291
+}
 },
 {
 "id":"zoda_gov_ua/69722/zaporizhzhia",
@@ -18111,6 +19005,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -18219,6 +19119,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -18610,6 +19516,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -19159,6 +20071,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -19413,6 +20331,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -19466,6 +20390,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -19528,7 +20458,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"info_zp/177489/zaporizhzhia",
@@ -20013,6 +20949,12 @@
 "ivan_fedorov_zp"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -20316,7 +21258,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Новослобідка",
+"lat":47.8104,
+"lon":35.0076
+}
 },
 {
 "id":"info_zp/177532/zaporizhzhia",
@@ -20481,6 +21429,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -20551,6 +21505,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -20842,7 +21802,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Комишуваха",
+"lat":47.7183,
+"lon":35.5111
+}
 },
 {
 "id":"dsns_telegram/82759/region:Sumy",
@@ -20909,6 +21875,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Берислав",
+"lat":46.8404,
+"lon":33.4313
 }
 },
 {
@@ -21046,6 +22018,12 @@
 "official":[
 "chernigivskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Корюківка",
+"lat":51.776,
+"lon":32.2692
 }
 },
 {
@@ -21273,6 +22251,12 @@
 "official":[
 "zoda_gov_ua"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
 }
 },
 {
@@ -21343,7 +22327,13 @@
 }
 ],
 "district":"Zavodskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+}
 },
 {
 "id":"dnipropetrovskaODA/33861/nikopol",
@@ -21598,6 +22588,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -21664,7 +22660,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"neighbourhood",
+"name":"Північна Салтівка",
+"lat":50.0312,
+"lon":36.3575
+}
 },
 {
 "id":"dsns_telegram/82794/chernivtsi",
@@ -21750,6 +22752,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"village",
+"name":"Канівське",
+"lat":47.6842,
+"lon":35.1082
 }
 },
 {
@@ -21819,7 +22827,13 @@
 ],
 "district":null,
 "followups":1,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+}
 },
 {
 "id":"khersonskaODA/73155/kherson",
@@ -21854,6 +22868,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -21991,6 +23011,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -22045,6 +23071,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -22074,7 +23106,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnezaporizhzhya/65859/zaporizhzhia",
@@ -22101,7 +23139,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnezaporizhzhya/65860/zaporizhzhia",
@@ -22148,6 +23192,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -22401,6 +23451,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
 }
 },
 {
@@ -22513,7 +23569,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Зеленодольськ",
+"lat":47.5569,
+"lon":33.6503
+}
 },
 {
 "id":"dsns_telegram/82842/region:Volyn",
@@ -22545,6 +23607,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Ковель",
+"lat":51.2129,
+"lon":24.708
 }
 },
 {
@@ -23092,6 +24160,12 @@
 "dsns_telegram"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дарницький район",
+"lat":50.3847,
+"lon":30.7071
 }
 },
 {
@@ -23147,6 +24221,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
 }
 },
 {
@@ -23614,6 +24694,12 @@
 "followups":1,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
 }
 },
 {
@@ -23748,6 +24834,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -23783,6 +24875,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -23836,6 +24934,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -23879,6 +24983,12 @@
 "followups":1,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -23924,6 +25034,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -23977,6 +25093,12 @@
 "followups":1,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -24052,6 +25174,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -24292,6 +25420,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -24358,6 +25492,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -24529,6 +25669,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -24652,6 +25798,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"neighbourhood",
+"name":"Придніпровський",
+"lat":48.4085,
+"lon":35.1308
 }
 },
 {
@@ -25713,6 +26865,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -25755,6 +26913,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -25799,6 +26963,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.0471,
+"lon":36.2154
 }
 },
 {
@@ -25992,6 +27162,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -26079,6 +27255,12 @@
 "vilkul"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -26129,6 +27311,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -26476,6 +27664,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -26541,6 +27735,12 @@
 "official":[
 "chernigivskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Корюківка",
+"lat":51.776,
+"lon":32.2692
 }
 },
 {
@@ -26791,6 +27991,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Центральний район",
+"lat":46.6722,
+"lon":32.604
 }
 },
 {
@@ -26900,7 +28106,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Вільнянськ",
+"lat":47.9474,
+"lon":35.4335
+}
 },
 {
 "id":"dsns_telegram/82977/odesa",
@@ -26995,6 +28207,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Вільнянськ",
+"lat":47.9474,
+"lon":35.4335
 }
 },
 {
@@ -27516,6 +28734,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -27574,7 +28798,13 @@
 }
 ],
 "district":"Khortytskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 },
 {
 "id":"khersonskaODA/73262/kherson",
@@ -27609,6 +28839,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -27661,6 +28897,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -27688,7 +28930,13 @@
 }
 ],
 "district":"Oleksandrivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"suspilnezaporizhzhya/65953/zaporizhzhia",
@@ -27715,7 +28963,13 @@
 }
 ],
 "district":"Oleksandrivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"info_zp/178109/zaporizhzhia",
@@ -28144,6 +29398,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Золотоноша",
+"lat":49.6663,
+"lon":32.0516
 }
 },
 {
@@ -28173,7 +29433,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Верхня Самара",
+"lat":48.6402,
+"lon":36.622
+}
 },
 {
 "id":"kharkivlife/162909/samara",
@@ -28318,6 +29584,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Велика Олександрівка",
+"lat":47.3231,
+"lon":33.2957
 }
 },
 {
@@ -28680,6 +29952,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -29036,6 +30314,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -29075,6 +30359,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -29218,6 +30508,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -29286,6 +30582,12 @@
 "ivan_fedorov_zp"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -29328,6 +30630,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Кушугум",
+"lat":47.7107,
+"lon":35.2153
 }
 },
 {
@@ -29520,6 +30828,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -29584,7 +30898,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnezaporizhzhya/65990/zaporizhzhia",
@@ -29658,6 +30978,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -29840,7 +31166,13 @@
 }
 ],
 "district":"Oleksandrivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"info_zp/178261/zaporizhzhia",
@@ -30040,6 +31372,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -30543,6 +31881,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -30618,6 +31962,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -30854,6 +32204,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -30881,7 +32237,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"info_zp/178337/zaporizhzhia",
@@ -31170,7 +32532,13 @@
 }
 ],
 "district":"Zavodskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+}
 },
 {
 "id":"dnipropetrovskaODA/33967/dnipro",
@@ -31316,6 +32684,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -31408,6 +32782,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Центральний район",
+"lat":46.6722,
+"lon":32.604
 }
 },
 {
@@ -31462,6 +32842,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -31489,7 +32875,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 },
 {
 "id":"poltavskaoda/78737/poltava",
@@ -31928,6 +33320,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -31977,6 +33375,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -32667,6 +34071,12 @@
 "ivan_fedorov_zp"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -32987,6 +34397,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -33038,6 +34454,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -33119,6 +34541,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -33276,6 +34704,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -33396,7 +34830,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"info_zp/178496/zaporizhzhia",
@@ -33877,6 +35317,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -33916,6 +35362,12 @@
 "district":"Shevchenkivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -34053,7 +35505,13 @@
 }
 ],
 "district":"Shevchenkivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
 },
 {
 "id":"dnipropetrovskaODA/33973/nikopol",
@@ -34092,6 +35550,12 @@
 "official":[
 "dnipropetrovskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -34375,6 +35839,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -34481,6 +35951,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -34644,7 +36120,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
+}
 },
 {
 "id":"suspilnezaporizhzhya/66094/zaporizhzhia",
@@ -35096,6 +36578,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -35779,6 +37267,12 @@
 "official":[
 "chernigivskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Семенівка",
+"lat":52.174,
+"lon":32.5891
 }
 },
 {
@@ -35967,6 +37461,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Новокодацький район",
+"lat":48.451,
+"lon":34.8766
 }
 },
 {
@@ -36220,6 +37720,12 @@
 "official":[
 "dsns_telegram"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Петрівка Перша",
+"lat":48.7003,
+"lon":36.8907
 }
 },
 {
@@ -36780,7 +38286,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 },
 {
 "id":"suspilnezaporizhzhya/66130/zaporizhzhia",
@@ -37067,6 +38579,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -37156,7 +38674,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Золочів",
+"lat":50.2875,
+"lon":35.9781
+}
 },
 {
 "id":"operatyvnohlep/238657/zaporizhzhia",
@@ -37317,7 +38841,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"neighbourhood",
+"name":"Монастирська Гора",
+"lat":49.6058,
+"lon":34.576
+}
 },
 {
 "id":"operatyvnohlep/238669/zaporizhzhia",
@@ -37484,6 +39014,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Новокодацький район",
+"lat":48.451,
+"lon":34.8766
 }
 },
 {
@@ -37534,6 +39070,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Синельникове",
+"lat":48.3161,
+"lon":35.5089
 }
 },
 {
@@ -37658,7 +39200,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Синельникове",
+"lat":48.3161,
+"lon":35.5089
+}
 },
 {
 "id":"info_zp/178661/zaporizhzhia",
@@ -37800,6 +39348,12 @@
 "dsns_telegram"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Новокодацький район",
+"lat":48.451,
+"lon":34.8766
 }
 },
 {
@@ -38563,6 +40117,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -38688,6 +40248,12 @@
 "zoda_gov_ua"
 ],
 "sources":8
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -39262,6 +40828,12 @@
 "dsns_telegram"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -39387,6 +40959,12 @@
 "dsns_telegram"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Короп",
+"lat":51.5663,
+"lon":32.9522
 }
 },
 {
@@ -39766,7 +41344,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Юність",
+"lat":51.135,
+"lon":31.9036
+}
 },
 {
 "id":"suspilne.media/1465559/lutsk",
@@ -39873,6 +41457,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Маневичі",
+"lat":51.2928,
+"lon":25.5391
 }
 },
 {
@@ -40127,7 +41717,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Перемога",
+"lat":50.5402,
+"lon":30.8251
+}
 },
 {
 "id":"suspilnesumy/49870/sumy",
@@ -40816,7 +42412,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
+}
 },
 {
 "id":"operatyvnohlep/239570/zaporizhzhia",
@@ -41019,7 +42621,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Нововолинськ",
+"lat":50.7303,
+"lon":24.1624
+}
 },
 {
 "id":"info_zp/178814/zaporizhzhia",
@@ -41404,6 +43012,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -41511,6 +43125,12 @@
 "followups":4,
 "confirm":{
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -41664,6 +43284,12 @@
 "followups":4,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -42065,6 +43691,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -42111,6 +43743,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -42146,6 +43784,12 @@
 "dsns_telegram"
 ],
 "sources":3
+},
+"loc":{
+"precision":"village",
+"name":"Кир’яківка",
+"lat":47.0545,
+"lon":31.8464
 }
 },
 {
@@ -42236,6 +43880,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -42390,6 +44040,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -42495,6 +44151,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -42548,6 +44210,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -42630,6 +44298,12 @@
 "district":"Shevchenkivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -42867,6 +44541,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -42918,6 +44598,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -42969,6 +44655,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -43058,6 +44750,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -43333,7 +45031,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Коваленки",
+"lat":49.9566,
+"lon":35.8757
+}
 },
 {
 "id":"dnepr_operativ/119884/dnipro",
@@ -43617,6 +45321,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -43993,6 +45703,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -44040,6 +45756,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -44210,6 +45932,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
 }
 },
 {
@@ -44289,6 +46017,12 @@
 "ihor_terekhov"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
 }
 },
 {
@@ -44538,6 +46272,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -44694,6 +46434,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -44741,6 +46487,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -44825,6 +46577,12 @@
 "followups":1,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -45020,6 +46778,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -45195,7 +46959,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnenews/81111/kropyvnytskyi",
@@ -45429,6 +47199,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -45517,7 +47293,13 @@
 "dsns_telegram"
 ]
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"suspilnesumy/49894/region:Sumy",
@@ -45660,7 +47442,13 @@
 ],
 "sources":4
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Вільногірськ",
+"lat":48.4868,
+"lon":34.0236
+}
 },
 {
 "id":"dnipropetrovskaODA/34032/nikopol",
@@ -45712,6 +47500,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Вільногірськ",
+"lat":48.4868,
+"lon":34.0236
 }
 },
 {
@@ -45795,6 +47589,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":5
+},
+"loc":{
+"precision":"town",
+"name":"Вільногірськ",
+"lat":48.4868,
+"lon":34.0236
 }
 },
 {
@@ -45932,7 +47732,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"village",
+"name":"Кир’яківка",
+"lat":47.0545,
+"lon":31.8464
+}
 },
 {
 "id":"suspilnecherkasy/77906/cherkasy",
@@ -46143,7 +47949,13 @@
 "synegubov"
 ]
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"eyes_everywhere_ua/205549/zaporizhzhia",
@@ -46307,7 +48119,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Ямпіль",
+"lat":51.9502,
+"lon":33.7866
+}
 },
 {
 "id":"astrapress/134029/kyiv",
@@ -46485,6 +48303,12 @@
 "synegubov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -46670,7 +48494,13 @@
 "synegubov"
 ]
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"eyes_everywhere_ua/205608/zaporizhzhia",
@@ -46763,6 +48593,12 @@
 "ihor_terekhov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -46851,6 +48687,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -46918,6 +48760,12 @@
 "synegubov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -47026,6 +48874,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -47170,6 +49024,12 @@
 "district":null,
 "confirm":{
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":46.3859,
+"lon":30.7251
 }
 },
 {
@@ -47238,6 +49098,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Руська Лозова",
+"lat":50.1411,
+"lon":36.2757
 }
 },
 {
@@ -47326,6 +49192,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":46.3859,
+"lon":30.7251
 }
 },
 {
@@ -47367,6 +49239,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -47438,7 +49316,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
 },
 {
 "id":"suspilne_kharkiv/108628/kharkiv",
@@ -47510,6 +49394,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -47625,7 +49515,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"suspilne_kharkiv/108635/kharkiv",
@@ -47707,6 +49603,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -47840,6 +49742,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -47929,7 +49837,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
+}
 },
 {
 "id":"suspilne_kharkiv/108641/kharkiv",
@@ -47956,7 +49870,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+}
 },
 {
 "id":"eyes_everywhere_ua/205777/zaporizhzhia",
@@ -48041,6 +49961,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -48096,7 +50022,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Хотінь",
+"lat":51.0739,
+"lon":34.7744
+}
 },
 {
 "id":"suspilne_kharkiv/108644/kharkiv",
@@ -48173,6 +50105,12 @@
 "synegubov"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
 }
 },
 {
@@ -48422,6 +50360,12 @@
 "synegubov"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -48505,7 +50449,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Хотінь",
+"lat":51.0739,
+"lon":34.7744
+}
 },
 {
 "id":"suspilnesumy/49906/region:Sumy",
@@ -48812,7 +50762,13 @@
 "confirm":{
 "sources":4
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
 },
 {
 "id":"suspilnenews/81131/odesa",
@@ -48999,7 +50955,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Черкаська Лозова",
+"lat":50.1027,
+"lon":36.2242
+}
 },
 {
 "id":"suspilnednipro/75610/dnipro",
@@ -49114,6 +51076,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Затишшя",
+"lat":49.9384,
+"lon":36.4429
 }
 },
 {
@@ -49244,7 +51212,13 @@
 "synegubov"
 ]
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"eyes_everywhere_ua/205830/zaporizhzhia",
@@ -49423,6 +51397,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -49480,6 +51460,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -49527,6 +51513,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Гарбузи",
+"lat":50.2946,
+"lon":35.5508
 }
 },
 {
@@ -49721,7 +51713,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":46.3859,
+"lon":30.7251
+}
 },
 {
 "id":"suspilne_kharkiv/108674/kharkiv",
@@ -49777,7 +51775,13 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+}
 },
 {
 "id":"operatyvnohlep/240299/region:Dnipropetrovsk",
@@ -49914,7 +51918,13 @@
 ],
 "sources":4
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Холодногірський район",
+"lat":50.0106,
+"lon":36.1544
+}
 },
 {
 "id":"suspilne_kharkiv/108678/kharkiv",
@@ -49961,7 +51971,13 @@
 ],
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Холодногірський район",
+"lat":50.0106,
+"lon":36.1544
+}
 },
 {
 "id":"suspilne_kharkiv/108680/kharkiv",
@@ -50005,6 +52021,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Затишшя",
+"lat":49.9384,
+"lon":36.4429
 }
 },
 {
@@ -50064,7 +52086,13 @@
 ],
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Холодногірський район",
+"lat":50.0106,
+"lon":36.1544
+}
 },
 {
 "id":"operatyvnohlep/240336/zaporizhzhia",
@@ -50152,7 +52180,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Новогупалівка",
+"lat":48.0211,
+"lon":35.4236
+}
 },
 {
 "id":"eyes_everywhere_ua/205942/zaporizhzhia",
@@ -50424,6 +52458,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Самарський район",
+"lat":48.46,
+"lon":35.1708
 }
 },
 {
@@ -50671,6 +52711,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -50715,6 +52761,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
 }
 },
 {
@@ -50900,6 +52952,12 @@
 "ihor_terekhov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
 }
 },
 {
@@ -51025,6 +53083,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
 }
 },
 {
@@ -51221,7 +53285,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Салтівський район",
+"lat":49.9947,
+"lon":36.3011
+}
 },
 {
 "id":"suspilnezaporizhzhya/66265/region:Zaporizhzhia",
@@ -51295,7 +53365,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"village",
+"name":"Карасівка",
+"lat":50.2657,
+"lon":36.0766
+}
 },
 {
 "id":"operatyvnohlep/240542/zaporizhzhia",
@@ -51379,7 +53455,13 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"operatyvnohlep/240544/zaporizhzhia",
@@ -51487,7 +53569,13 @@
 ],
 "district":null,
 "confirm":{},
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Улянівка",
+"lat":50.9565,
+"lon":34.3355
+}
 },
 {
 "id":"odeskaODA/23223/region:Odesa",
@@ -51664,7 +53752,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Берислав",
+"lat":46.8404,
+"lon":33.4313
+}
 },
 {
 "id":"suspilnepoltava/56756/kremenchuk",
@@ -51744,6 +53838,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -51802,6 +53902,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -52080,6 +54186,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -52210,7 +54322,13 @@
 "dsns_telegram"
 ]
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"info_zp/179076/zaporizhzhia",
@@ -52662,6 +54780,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -52791,7 +54915,13 @@
 ],
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"village",
+"name":"Прилісне",
+"lat":48.8319,
+"lon":37.2971
+}
 },
 {
 "id":"suspilnezaporizhzhya/66281/zaporizhzhia",
@@ -52935,7 +55065,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Улянівка",
+"lat":50.9565,
+"lon":34.3355
+}
 },
 {
 "id":"operatyvnohlep/240861/zaporizhzhia",
@@ -53103,7 +55239,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 },
 {
 "id":"zoda_gov_ua/70075/zaporizhzhia",
@@ -53187,7 +55329,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"eyes_everywhere_ua/206481/zaporizhzhia",
@@ -53342,7 +55490,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"eyes_everywhere_ua/206516/zaporizhzhia",
@@ -53547,7 +55701,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 },
 {
 "id":"astrapress/134118/zaporizhzhia",
@@ -53624,7 +55784,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
 },
 {
 "id":"eyes_everywhere_ua/206725/zaporizhzhia",
@@ -53773,7 +55939,13 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Новобаварський район",
+"lat":49.9415,
+"lon":36.1743
+}
 },
 {
 "id":"astrapress/134122/ryazan",
@@ -53965,6 +56137,12 @@
 "district":"Shevchenkivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -54130,7 +56308,13 @@
 ],
 "sources":5
 },
-"followups":6
+"followups":6,
+"loc":{
+"precision":"district",
+"name":"Новобаварський район",
+"lat":49.9415,
+"lon":36.1743
+}
 },
 {
 "id":"belgorod01/106549/belgorod",
@@ -54194,6 +56378,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Глухів",
+"lat":51.6772,
+"lon":33.9042
 }
 },
 {
@@ -54252,6 +56442,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -54342,6 +56538,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Парутине",
+"lat":46.7043,
+"lon":31.9008
 }
 },
 {
@@ -54821,6 +57023,12 @@
 "khersonskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Зеленівка",
+"lat":46.716,
+"lon":32.6442
 }
 },
 {
@@ -54880,7 +57088,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Вільнянськ",
+"lat":47.9474,
+"lon":35.4335
+}
 },
 {
 "id":"eyes_everywhere_ua/207160/zaporizhzhia",
@@ -54953,6 +57167,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -55008,7 +57228,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Дергачі",
+"lat":50.1133,
+"lon":36.1013
+}
 },
 {
 "id":"suspilne_kharkiv/108776/region:Kharkiv",
@@ -55052,6 +57278,12 @@
 "synegubov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Дергачі",
+"lat":50.1133,
+"lon":36.1013
 }
 },
 {
@@ -55079,7 +57311,13 @@
 }
 ],
 "district":"Shevchenkivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
 },
 {
 "id":"eyes_everywhere_ua/207205/zaporizhzhia",
@@ -55401,6 +57639,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -55484,6 +57728,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -55612,7 +57862,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Черкаська Лозова",
+"lat":50.1027,
+"lon":36.2242
+}
 },
 {
 "id":"suspilnednipro/75657/region:Dnipropetrovsk",
@@ -55641,7 +57897,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Зеленодольськ",
+"lat":47.5569,
+"lon":33.6503
+}
 },
 {
 "id":"eyes_everywhere_ua/207277/zaporizhzhia",
@@ -55727,6 +57989,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Високе",
+"lat":46.9194,
+"lon":33.097
 }
 },
 {
@@ -55927,7 +58195,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Високе",
+"lat":46.9194,
+"lon":33.097
+}
 },
 {
 "id":"belgorod01/106558/belgorod",
@@ -56036,6 +58310,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -56322,7 +58602,13 @@
 "confirm":{
 "sources":8
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilne_kharkiv/108787/kharkiv",
@@ -56354,6 +58640,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Плоске",
+"lat":50.037,
+"lon":37.3433
 }
 },
 {
@@ -56439,7 +58731,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/207438/zaporizhzhia",
@@ -56519,6 +58817,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -56707,6 +59011,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -56784,6 +59094,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -57156,6 +59472,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -57720,6 +60042,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -58534,6 +60862,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -59367,7 +61701,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Комишуваха",
+"lat":47.7183,
+"lon":35.5111
+}
 },
 {
 "id":"suspilnednipro/75690/dnipro",
@@ -60300,7 +62640,13 @@
 ],
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+}
 },
 {
 "id":"eyes_everywhere_ua/208457/zaporizhzhia",
@@ -60512,6 +62858,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Самарський район",
+"lat":48.46,
+"lon":35.1708
 }
 },
 {
@@ -60595,6 +62947,12 @@
 "vilkul"
 ],
 "sources":5
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -60744,6 +63102,12 @@
 "official":[
 "vilkul"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -61319,7 +63683,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Самарський район",
+"lat":48.46,
+"lon":35.1708
+}
 },
 {
 "id":"info_zp/179306/zaporizhzhia",
@@ -61581,7 +63951,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+}
 },
 {
 "id":"eyes_everywhere_ua/208667/zaporizhzhia",
@@ -61746,6 +64122,12 @@
 "opershtab23"
 ],
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Крымское",
+"lat":45.1881,
+"lon":33.8013
 }
 },
 {
@@ -61908,6 +64290,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -61978,7 +64366,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Корабельний район",
+"lat":46.8897,
+"lon":32.0526
+}
 },
 {
 "id":"info_zp/179324/zaporizhzhia",
@@ -62060,7 +64454,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Новобаварський район",
+"lat":49.9415,
+"lon":36.1743
+}
 },
 {
 "id":"info_zp/179336/zaporizhzhia",
@@ -62368,7 +64768,13 @@
 ],
 "sources":7
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"odeskaODA/23260/region:Odesa",
@@ -62493,6 +64899,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Новорайськ",
+"lat":47.0116,
+"lon":33.4833
 }
 },
 {
@@ -62545,6 +64957,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -62616,7 +65034,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Новорайськ",
+"lat":47.0116,
+"lon":33.4833
+}
 },
 {
 "id":"suspilneodesa/84851/region:Odesa",
@@ -62894,6 +65318,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -63331,6 +65761,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -63497,7 +65933,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Хортиця",
+"lat":47.8422,
+"lon":35.0141
+}
 },
 {
 "id":"suspilnenews/81241/region:Sumy",
@@ -63626,7 +66068,13 @@
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"info_zp/179398/zaporizhzhia",
@@ -63699,6 +66147,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -63758,6 +66212,12 @@
 "district":null,
 "confirm":{
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":46.3859,
+"lon":30.7251
 }
 },
 {
@@ -63888,7 +66348,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Сіверськ",
+"lat":48.8632,
+"lon":38.0937
+}
 },
 {
 "id":"operatyvnohlep/243026/zaporizhzhia",
@@ -63983,7 +66449,13 @@
 ],
 "sources":4
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnezaporizhzhya/66403/zaporizhzhia",
@@ -64010,7 +66482,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"operatyvnohlep/243062/zaporizhzhia",
@@ -65164,7 +67642,13 @@
 ],
 "sources":8
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"info_zp/179430/zaporizhzhia",
@@ -65243,7 +67727,13 @@
 ],
 "sources":4
 },
-"followups":4
+"followups":4,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"astrapress/134306/rostov",
@@ -65388,6 +67878,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -65569,7 +68065,13 @@
 ],
 "sources":3
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"eyes_everywhere_ua/209752/zaporizhzhia",
@@ -65627,7 +68129,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"suspilne_kharkiv/108873/kharkiv",
@@ -65765,6 +68273,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Слобідський район",
+"lat":49.9454,
+"lon":36.291
 }
 },
 {
@@ -65827,6 +68341,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -65914,6 +68434,12 @@
 "synegubov"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -66000,7 +68526,13 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+}
 },
 {
 "id":"astrapress/134319/region:Volyn",
@@ -66029,7 +68561,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Нововолинськ",
+"lat":50.7303,
+"lon":24.1624
+}
 },
 {
 "id":"astrapress/134320/zaporizhzhia",
@@ -66238,7 +68776,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"astrapress/134327/region:Rostov",
@@ -66357,7 +68901,13 @@
 "confirm":{
 "sources":5
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnenews/81264/cherkasy",
@@ -66673,6 +69223,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":4
+},
+"loc":{
+"precision":"neighbourhood",
+"name":"Слобожанський",
+"lat":48.5222,
+"lon":35.0829
 }
 },
 {
@@ -66726,6 +69282,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"neighbourhood",
+"name":"Слобожанський",
+"lat":48.5222,
+"lon":35.0829
 }
 },
 {
@@ -66810,6 +69372,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
 }
 },
 {
@@ -67097,7 +69665,13 @@
 ],
 "district":null,
 "confirm":{},
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilnednipro/75797/nikopol",
@@ -67210,7 +69784,13 @@
 ],
 "district":null,
 "confirm":{},
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+}
 },
 {
 "id":"suspilnednipro/75799/dnipro",
@@ -67574,7 +70154,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnednipro/75808/dnipro",
@@ -67714,7 +70300,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"truexanewsua/150771/kyiv",
@@ -67837,7 +70429,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilnezaporizhzhya/66423/zaporizhzhia",
@@ -67864,7 +70462,13 @@
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"eyes_everywhere_ua/210209/zaporizhzhia",
@@ -68006,6 +70610,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -68091,6 +70701,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -68810,6 +71426,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -68976,7 +71598,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"operatyvnohlep/243888/zaporizhzhia",
@@ -69059,6 +71687,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
 }
 },
 {
@@ -69128,6 +71762,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -69212,6 +71852,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -69302,6 +71948,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -69612,7 +72264,13 @@
 "confirm":{
 "sources":3
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/210432/zaporizhzhia",
@@ -69665,7 +72323,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/210435/zaporizhzhia",
@@ -69843,7 +72507,13 @@
 ],
 "sources":6
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnenews/81282/region:Krasnodar",
@@ -70133,7 +72803,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 },
 {
 "id":"operatyvnohlep/244039/zaporizhzhia",
@@ -70440,6 +73116,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -70517,7 +73199,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"operatyvnohlep/244141/zaporizhzhia",
@@ -70705,7 +73393,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnenews/81288/region:Crimea",
@@ -71314,7 +74008,13 @@
 ],
 "sources":6
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"odeskaODA/23282/region:Odesa",
@@ -71772,6 +74472,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -71811,6 +74517,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -71998,6 +74710,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -72181,6 +74899,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -72403,7 +75127,13 @@
 }
 ],
 "district":"Dniprovskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne_kharkiv/108919/kharkiv",
@@ -72544,7 +75274,13 @@
 ],
 "sources":4
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"astrapress/134402/region:Crimea",
@@ -72913,6 +75649,12 @@
 "official":[
 "zoda_gov_ua"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -72980,6 +75722,12 @@
 "synegubov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
 }
 },
 {
@@ -73070,7 +75818,13 @@
 "ihor_terekhov"
 ]
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
+}
 },
 {
 "id":"suspilnenews/81304/rivne",
@@ -73177,6 +75931,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -73435,7 +76195,13 @@
 "confirm":{
 "sources":4
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
+}
 },
 {
 "id":"eyes_everywhere_ua/211478/zaporizhzhia",
@@ -74443,7 +77209,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/211682/zaporizhzhia",
@@ -74662,6 +77434,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
 }
 },
 {
@@ -74759,7 +77537,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Руська Лозова",
+"lat":50.1411,
+"lon":36.2757
+}
 },
 {
 "id":"eyes_everywhere_ua/211719/zaporizhzhia",
@@ -74831,6 +77615,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -74893,6 +77683,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -74961,6 +77757,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -75004,6 +77806,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Комишуваха",
+"lat":47.7183,
+"lon":35.5111
 }
 },
 {
@@ -75046,6 +77854,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -75187,7 +78001,13 @@
 "dsns_telegram"
 ]
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/211835/zaporizhzhia",
@@ -75294,7 +78114,13 @@
 "confirm":{
 "sources":6
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnecherkasy/78119/cherkasy",
@@ -75539,6 +78365,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -75604,6 +78436,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -75637,6 +78475,12 @@
 "official":[
 "vitaliy_klitschko"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
 }
 },
 {
@@ -75844,7 +78688,13 @@
 ],
 "sources":6
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne_kharkiv/108952/kharkiv",
@@ -75875,7 +78725,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Основ’янський район",
+"lat":49.9229,
+"lon":36.2346
+}
 },
 {
 "id":"khersonskaODA/73893/kherson",
@@ -75906,6 +78762,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Садок",
+"lat":47.1741,
+"lon":33.3387
 }
 },
 {
@@ -75959,6 +78821,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -76032,6 +78900,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Вільноуланівське",
+"lat":47.9577,
+"lon":35.1955
 }
 },
 {
@@ -76208,6 +79082,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -76644,7 +79524,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne_kharkiv/108960/kharkiv",
@@ -76671,7 +79557,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балаклія",
+"lat":49.4582,
+"lon":36.8453
+}
 },
 {
 "id":"astrapress/134472/moscow",
@@ -76886,7 +79778,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Нововоронцовка",
+"lat":47.5023,
+"lon":33.9215
+}
 },
 {
 "id":"suspilne_kharkiv/108965/kharkiv",
@@ -76916,7 +79814,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балаклія",
+"lat":49.4582,
+"lon":36.8453
+}
 },
 {
 "id":"zoda_gov_ua/70195/zaporizhzhia",
@@ -77053,7 +79957,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Довгалівка",
+"lat":49.3813,
+"lon":37.0718
+}
 },
 {
 "id":"operatyvnohlep/245220/zaporizhzhia",
@@ -77163,6 +80073,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -77346,6 +80262,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -77377,7 +80299,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Златопіль",
+"lat":49.3784,
+"lon":36.2363
+}
 },
 {
 "id":"suspilne.media/1467918/region:Kharkiv",
@@ -77406,7 +80334,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балаклія",
+"lat":49.4582,
+"lon":36.8453
+}
 },
 {
 "id":"eyes_everywhere_ua/212350/zaporizhzhia",
@@ -77489,6 +80423,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -77977,6 +80917,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
 }
 },
 {
@@ -78007,7 +80953,13 @@
 }
 ],
 "district":"Zavodskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+}
 },
 {
 "id":"suspilnezaporizhzhya/66515/zaporizhzhia",
@@ -78049,6 +81001,12 @@
 "district":"Zavodskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
 }
 },
 {
@@ -78103,7 +81061,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Білопілля",
+"lat":51.1492,
+"lon":34.3013
+}
 },
 {
 "id":"info_zp/179767/zaporizhzhia",
@@ -78398,7 +81362,13 @@
 ],
 "sources":3
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"village",
+"name":"Малий Кобелячок",
+"lat":49.3423,
+"lon":34.2113
+}
 },
 {
 "id":"suspilnecherkasy/78141/cherkasy",
@@ -78472,6 +81442,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Галицинове",
+"lat":46.8038,
+"lon":31.9634
 }
 },
 {
@@ -78905,6 +81881,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -78946,7 +81928,13 @@
 ],
 "district":null,
 "confirm":{},
-"followups":1
+"followups":1,
+"loc":{
+"precision":"village",
+"name":"Безруки",
+"lat":50.1736,
+"lon":36.1459
+}
 },
 {
 "id":"suspilnezaporizhzhya/66530/zaporizhzhia",
@@ -79032,7 +82020,13 @@
 ],
 "sources":6
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"zoda_gov_ua/70208/region:Zaporizhzhia",
@@ -79189,6 +82183,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -79433,7 +82433,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne.media/1468099/region:Kherson",
@@ -79462,7 +82468,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Берислав",
+"lat":46.8404,
+"lon":33.4313
+}
 },
 {
 "id":"suspilnezaporizhzhya/66537/region:Zaporizhzhia",
@@ -79526,6 +82538,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -79599,7 +82617,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
+}
 },
 {
 "id":"truexanewsua/150859/region:Crimea",
@@ -79715,6 +82739,12 @@
 "official":[
 "khersonskaODA"
 ]
+},
+"loc":{
+"precision":"village",
+"name":"Качкарівка",
+"lat":47.0968,
+"lon":33.7416
 }
 },
 {
@@ -79812,7 +82842,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Качкарівка",
+"lat":47.0968,
+"lon":33.7416
+}
 },
 {
 "id":"eyes_everywhere_ua/212904/zaporizhzhia",
@@ -79894,6 +82930,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -80165,7 +83207,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Високий",
+"lat":49.8903,
+"lon":36.1286
+}
 },
 {
 "id":"info_zp/179837/zaporizhzhia",
@@ -80290,6 +83338,12 @@
 "confirm":{
 "sources":3,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -80365,6 +83419,12 @@
 ],
 "sources":5,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -80471,6 +83531,12 @@
 ],
 "sources":5,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -80967,6 +84033,12 @@
 "khersonskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Білозерка",
+"lat":46.631,
+"lon":32.4425
 }
 },
 {
@@ -81447,7 +84519,13 @@
 "sources":4,
 "firms":3
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"suspilne.media/1468322/region:Vinnytsia",
@@ -81509,6 +84587,12 @@
 "district":null,
 "confirm":{
 "sources":4
+},
+"loc":{
+"precision":"town",
+"name":"Жмеринка",
+"lat":49.0368,
+"lon":28.1109
 }
 },
 {
@@ -81595,6 +84679,12 @@
 ],
 "sources":6,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -81669,6 +84759,12 @@
 "confirm":{
 "sources":2,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -81770,7 +84866,13 @@
 "sources":7,
 "firms":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+}
 },
 {
 "id":"eyes_everywhere_ua/213115/zaporizhzhia",
@@ -81831,7 +84933,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Жмеринка",
+"lat":49.0368,
+"lon":28.1109
+}
 },
 {
 "id":"suspilne.media/1468346/region:Ternopil",
@@ -81914,6 +85022,12 @@
 "confirm":{
 "sources":3,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -82249,7 +85363,13 @@
 "sources":3,
 "firms":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"operatyvnohlep/245929/zaporizhzhia",
@@ -82342,6 +85462,12 @@
 ],
 "sources":4,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -82469,6 +85595,12 @@
 ],
 "sources":6,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -82546,6 +85678,12 @@
 "zoda_gov_ua"
 ],
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -82606,6 +85744,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -82697,7 +85841,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Малий Кобелячок",
+"lat":49.3423,
+"lon":34.2113
+}
 },
 {
 "id":"ProZaporizhzhia/5579/zaporizhzhia",
@@ -82772,6 +85922,12 @@
 "confirm":{
 "sources":5,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -83160,6 +86316,12 @@
 ],
 "sources":5,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -83233,6 +86395,12 @@
 "confirm":{
 "sources":5,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -83284,6 +86452,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Ясногірка",
+"lat":48.7783,
+"lon":37.5534
 }
 },
 {
@@ -83702,6 +86876,12 @@
 "zoda_gov_ua"
 ],
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -83793,6 +86973,12 @@
 "confirm":{
 "sources":4,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -83822,6 +87008,12 @@
 "district":"Oleksandrivskyi",
 "confirm":{
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -84159,7 +87351,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
+}
 },
 {
 "id":"suspilnecherkasy/78168/cherkasy",
@@ -84323,7 +87521,13 @@
 ],
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Жмеринка",
+"lat":49.0368,
+"lon":28.1109
+}
 },
 {
 "id":"eyes_everywhere_ua/213417/zaporizhzhia",
@@ -84877,7 +88081,13 @@
 "sources":3,
 "firms":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"suspilnenews/81390/region:Vinnytsia",
@@ -84907,7 +88117,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Жмеринка",
+"lat":49.0368,
+"lon":28.1109
+}
 },
 {
 "id":"eyes_everywhere_ua/213649/zaporizhzhia",
@@ -84982,6 +88198,12 @@
 ],
 "sources":5,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -85165,6 +88387,12 @@
 "confirm":{
 "sources":3,
 "firms":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -85295,7 +88523,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балаклія",
+"lat":49.4582,
+"lon":36.8453
+}
 },
 {
 "id":"eyes_everywhere_ua/213741/zaporizhzhia",
@@ -85549,6 +88783,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -85609,6 +88849,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -85669,7 +88915,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Яселка",
+"lat":46.6465,
+"lon":31.6933
+}
 },
 {
 "id":"eyes_everywhere_ua/213850/zaporizhzhia",
@@ -86016,7 +89268,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Артемівка",
+"lat":49.93,
+"lon":37.0785
+}
 },
 {
 "id":"suspilne.media/1468478/region:Kirovohrad",
@@ -86120,7 +89378,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Артемівка",
+"lat":49.93,
+"lon":37.0785
+}
 },
 {
 "id":"info_zp/180001/zaporizhzhia",
@@ -86147,7 +89411,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilne_kharkiv/109027/kharkiv",
@@ -86176,7 +89446,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Балаклія",
+"lat":49.4582,
+"lon":36.8453
+}
 },
 {
 "id":"suspilne_kharkiv/109029/kharkiv",
@@ -86327,6 +89603,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -86384,6 +89666,12 @@
 "synegubov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -86473,6 +89761,12 @@
 "ihor_terekhov",
 "synegubov"
 ]
+},
+"loc":{
+"precision":"town",
+"name":"Золочів",
+"lat":50.2875,
+"lon":35.9781
 }
 },
 {
@@ -86678,6 +89972,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -86806,6 +90106,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -86905,6 +90211,12 @@
 "zoda_gov_ua"
 ],
 "sources":8
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -86945,6 +90257,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -86972,7 +90290,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
+}
 },
 {
 "id":"kharkivlife/163769/kharkiv",
@@ -87057,6 +90381,12 @@
 "khersonskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Центральний район",
+"lat":46.6722,
+"lon":32.604
 }
 },
 {
@@ -87099,6 +90429,12 @@
 "ihor_terekhov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -87283,7 +90619,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Крымское",
+"lat":45.1881,
+"lon":33.8013
+}
 },
 {
 "id":"info_zp/180014/zaporizhzhia",
@@ -87410,6 +90752,12 @@
 "synegubov"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -87519,6 +90867,12 @@
 "ihor_terekhov"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -87666,6 +91020,12 @@
 "synegubov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -87870,6 +91230,12 @@
 "synegubov"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Індустріальний район",
+"lat":49.9317,
+"lon":36.3908
 }
 },
 {
@@ -88263,7 +91629,13 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Чугуїв",
+"lat":49.8296,
+"lon":36.6793
+}
 },
 {
 "id":"operatyvnohlep/246601/zaporizhzhia",
@@ -88625,6 +91997,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Комишуваха",
+"lat":47.7183,
+"lon":35.5111
 }
 },
 {
@@ -88668,6 +92046,12 @@
 "VA_Kyiv"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
 }
 },
 {
@@ -88976,6 +92360,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -89050,6 +92440,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -89180,7 +92576,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Ромни",
+"lat":50.7465,
+"lon":33.4731
+}
 },
 {
 "id":"suspilne_kharkiv/109081/region:Kharkiv",
@@ -89388,7 +92790,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Золочів",
+"lat":50.2875,
+"lon":35.9781
+}
 },
 {
 "id":"info_zp/180058/zaporizhzhia",
@@ -89455,6 +92863,12 @@
 "district":"Shevchenkivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
 }
 },
 {
@@ -89512,7 +92926,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"operatyvnohlep/246729/zaporizhzhia",
@@ -89634,7 +93054,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Високий",
+"lat":49.8903,
+"lon":36.1286
+}
 },
 {
 "id":"suspilnezaporizhzhya/66612/zaporizhzhia",
@@ -89828,7 +93254,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Дубове",
+"lat":47.3063,
+"lon":36.634
+}
 },
 {
 "id":"operatyvnohlep/246780/zaporizhzhia",
@@ -89881,6 +93313,12 @@
 "district":"Oleksandrivskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -89991,7 +93429,13 @@
 ],
 "sources":6
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"zoda_gov_ua/70253/region:Zaporizhzhia",
@@ -90083,7 +93527,13 @@
 }
 ],
 "district":"Oleksandrivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"eyes_everywhere_ua/214270/zaporizhzhia",
@@ -90280,6 +93730,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
 }
 },
 {
@@ -90347,7 +93803,13 @@
 "confirm":{
 "sources":3
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
 },
 {
 "id":"suspilne_kharkiv/109087/kharkiv",
@@ -90626,6 +94088,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -90708,6 +94176,12 @@
 "vitaliy_klitschko"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -90825,6 +94299,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Синельникове",
+"lat":48.3161,
+"lon":35.5089
 }
 },
 {
@@ -90917,6 +94397,12 @@
 "zoda_gov_ua"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
 }
 },
 {
@@ -90959,7 +94445,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"suspilnezaporizhzhya/66630/zaporizhzhia",
@@ -91015,7 +94507,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"operatyvnohlep/246932/zaporizhzhia",
@@ -91216,6 +94714,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
 }
 },
 {
@@ -91472,7 +94976,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"astrapress/134639/moscow",
@@ -91614,7 +95124,13 @@
 }
 ],
 "district":"Voznesenivskyi",
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/214518/zaporizhzhia",
@@ -91743,6 +95259,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Печерський район",
+"lat":50.4333,
+"lon":30.5396
 }
 },
 {
@@ -91853,6 +95375,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -92133,7 +95661,13 @@
 ],
 "sources":6
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 },
 {
 "id":"info_zp/180126/zaporizhzhia",
@@ -92225,7 +95759,13 @@
 ],
 "sources":6
 },
-"followups":4
+"followups":4,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"eyes_everywhere_ua/214727/zaporizhzhia",
@@ -92330,7 +95870,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Черкаська Лозова",
+"lat":50.1027,
+"lon":36.2242
+}
 },
 {
 "id":"suspilne_kharkiv/109104/kharkiv",
@@ -92483,7 +96029,13 @@
 "confirm":{
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Вільнянськ",
+"lat":47.9474,
+"lon":35.4335
+}
 },
 {
 "id":"suspilnenews/81440/region:Donetsk",
@@ -92715,6 +96267,12 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
 }
 },
 {
@@ -92770,6 +96328,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -93041,7 +96605,13 @@
 "dsns_telegram"
 ]
 },
-"followups":4
+"followups":4,
+"loc":{
+"precision":"district",
+"name":"Дарницький район",
+"lat":50.3847,
+"lon":30.7071
+}
 },
 {
 "id":"info_zp/180137/zaporizhzhia",
@@ -93649,7 +97219,13 @@
 ],
 "sources":3
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Дарницький район",
+"lat":50.3847,
+"lon":30.7071
+}
 },
 {
 "id":"suspilneodesa/84973/odesa",
@@ -93793,6 +97369,12 @@
 "vilkul"
 ],
 "sources":4
+},
+"loc":{
+"precision":"village",
+"name":"Томаківське",
+"lat":47.8871,
+"lon":34.3831
 }
 },
 {
@@ -94013,7 +97595,13 @@
 ],
 "sources":8
 },
-"followups":6
+"followups":6,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne.media/1468946/region:Dnipropetrovsk",
@@ -94602,6 +98190,12 @@
 "vitaliy_klitschko"
 ],
 "sources":5
+},
+"loc":{
+"precision":"district",
+"name":"Оболонський район",
+"lat":50.5306,
+"lon":30.4301
 }
 },
 {
@@ -94632,7 +98226,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Жмеринка",
+"lat":49.0368,
+"lon":28.1109
+}
 },
 {
 "id":"eyes_everywhere_ua/215266/zaporizhzhia",
@@ -94758,6 +98358,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -94855,6 +98461,12 @@
 "district":"Dniprovskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -94943,6 +98555,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Дніпрове",
+"lat":48.3402,
+"lon":35.1376
 }
 },
 {
@@ -95228,7 +98846,13 @@
 ],
 "sources":9
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne.media/1469058/kramatorsk",
@@ -95349,7 +98973,13 @@
 "dsns_telegram"
 ]
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilne.media/1468986/region:Crimea",
@@ -95512,6 +99142,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Глухів",
+"lat":51.6772,
+"lon":33.9042
 }
 },
 {
@@ -95599,6 +99235,12 @@
 "dsns_telegram"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
 }
 },
 {
@@ -96023,6 +99665,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Каховка",
+"lat":46.8008,
+"lon":33.4888
 }
 },
 {
@@ -96137,6 +99785,12 @@
 "official":[
 "zoda_gov_ua"
 ]
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -96357,6 +100011,12 @@
 "district":"Voznesenivskyi",
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -96411,6 +100071,12 @@
 "vitaliy_klitschko"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
 }
 },
 {
@@ -96581,6 +100247,12 @@
 "vitaliy_klitschko"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
 }
 },
 {
@@ -96646,6 +100318,12 @@
 "followups":3,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -96732,6 +100410,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -96773,7 +100457,13 @@
 ],
 "district":"Khortytskyi",
 "confirm":{},
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 },
 {
 "id":"suspilnednipro/75954/dnipro",
@@ -96859,7 +100549,13 @@
 ],
 "district":"Khortytskyi",
 "followups":1,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 },
 {
 "id":"eyes_everywhere_ua/215529/zaporizhzhia",
@@ -97074,7 +100770,13 @@
 ],
 "sources":7
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
+}
 },
 {
 "id":"eyes_everywhere_ua/215536/zaporizhzhia",
@@ -97127,6 +100829,12 @@
 "district":"Khortytskyi",
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
 }
 },
 {
@@ -97210,7 +100918,13 @@
 ],
 "district":null,
 "confirm":{},
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 },
 {
 "id":"eyes_everywhere_ua/215554/zaporizhzhia",
@@ -97452,7 +101166,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Глухів",
+"lat":51.6772,
+"lon":33.9042
+}
 },
 {
 "id":"eyes_everywhere_ua/215569/zaporizhzhia",
@@ -97545,6 +101265,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Подільський район",
+"lat":50.4758,
+"lon":30.4832
 }
 },
 {
@@ -97679,6 +101405,12 @@
 "zoda_gov_ua"
 ],
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -97742,7 +101474,13 @@
 "confirm":{
 "sources":3
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 },
 {
 "id":"khersonskaODA/74108/kherson",
@@ -98131,6 +101869,12 @@
 "followups":1,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -98261,7 +102005,13 @@
 "confirm":{
 "sources":3
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"dsns_telegram/83808/region:Kyiv",
@@ -98307,7 +102057,13 @@
 ],
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"town",
+"name":"Вишгород",
+"lat":50.5974,
+"lon":30.4767
+}
 },
 {
 "id":"operatyvnohlep/247896/zaporizhzhia",
@@ -98508,7 +102264,13 @@
 ],
 "sources":5
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
+}
 },
 {
 "id":"eyes_everywhere_ua/215694/zaporizhzhia",
@@ -98705,7 +102467,13 @@
 ],
 "sources":6
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"village",
+"name":"Люцерна",
+"lat":47.9237,
+"lon":35.2476
+}
 },
 {
 "id":"dnepr_operativ/120410/dnipro",
@@ -98934,6 +102702,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -99027,6 +102801,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -99127,6 +102907,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -99420,7 +103206,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"village",
+"name":"Канівське",
+"lat":47.6842,
+"lon":35.1082
+}
 },
 {
 "id":"dnipropetrovskaODA/34244/nikopol",
@@ -99479,6 +103271,12 @@
 "dnipropetrovskaODA"
 ],
 "sources":3
+},
+"loc":{
+"precision":"town",
+"name":"Марганець",
+"lat":47.6458,
+"lon":34.6166
 }
 },
 {
@@ -99535,7 +103333,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
+}
 },
 {
 "id":"eyes_everywhere_ua/215882/zaporizhzhia",
@@ -99793,6 +103597,12 @@
 "poltavskaoda"
 ],
 "sources":2
+},
+"loc":{
+"precision":"town",
+"name":"Миргород",
+"lat":49.9678,
+"lon":33.6119
 }
 },
 {
@@ -99824,7 +103634,13 @@
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{},
+"loc":{
+"precision":"town",
+"name":"Миргород",
+"lat":49.9678,
+"lon":33.6119
+}
 },
 {
 "id":"gusev_36/8289/region:Voronezh",
@@ -99970,6 +103786,12 @@
 "zoda_gov_ua"
 ],
 "sources":6
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -100420,7 +104242,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"khersonskaODA/74125/kherson",
@@ -100561,7 +104389,13 @@
 "zoda_gov_ua"
 ]
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"dsns_telegram/83840/kyiv",
@@ -100610,6 +104444,12 @@
 "vitaliy_klitschko"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.4658,
+"lon":30.4865
 }
 },
 {
@@ -100674,6 +104514,12 @@
 "followups":2,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -100732,7 +104578,13 @@
 ],
 "sources":3
 },
-"followups":2
+"followups":2,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"eyes_everywhere_ua/216111/zaporizhzhia",
@@ -100794,6 +104646,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
 }
 },
 {
@@ -100860,6 +104718,12 @@
 "zoda_gov_ua"
 ],
 "sources":4
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -100975,7 +104839,13 @@
 ],
 "sources":5
 },
-"followups":3
+"followups":3,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"astrapress/134796/region:Rostov",
@@ -101048,6 +104918,12 @@
 "district":null,
 "confirm":{
 "sources":2
+},
+"loc":{
+"precision":"village",
+"name":"Домузли",
+"lat":46.8843,
+"lon":35.7051
 }
 },
 {
@@ -101240,7 +105116,13 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"astrapress/134798/rostov",
@@ -101315,6 +105197,12 @@
 "zoda_gov_ua"
 ],
 "sources":2
+},
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
 }
 },
 {
@@ -101954,7 +105842,13 @@
 "confirm":{
 "sources":2
 },
-"followups":1
+"followups":1,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 },
 {
 "id":"suspilnemykolaiv/81279/kyiv",
@@ -102175,7 +106069,13 @@
 "confirm":{
 "sources":5
 },
-"followups":4
+"followups":4,
+"loc":{
+"precision":"town",
+"name":"Балабине",
+"lat":47.7416,
+"lon":35.2188
+}
 },
 {
 "id":"khersonskaODA/74137/kherson",
@@ -102289,6 +106189,12 @@
 "district":null,
 "confirm":{
 "sources":3
+},
+"loc":{
+"precision":"village",
+"name":"Розумівка",
+"lat":47.7558,
+"lon":35.1387
 }
 },
 {
