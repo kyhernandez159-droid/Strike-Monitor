@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T01:45:21Z",
+"updated":"2026-12-24T01:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-17T01:49:10+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163333",
-"text":"БПЛА на Орільку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T01:52:15+00:00",
@@ -66271,6 +66257,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216148",
 "text":"ФПВ в районі Одарівки"
+},
+{
+"t":"2026-12-24T01:47:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216150",
+"text":"ФПВ від Плавні на Біленьке"
+},
+{
+"t":"2026-12-24T01:46:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248321",
+"text":"FPV на Калинівку з півдня"
 }
 ]
 }
