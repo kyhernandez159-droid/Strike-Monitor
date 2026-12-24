@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T22:20:23Z",
+"updated":"2026-12-24T22:25:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -109288,6 +109288,34 @@
 "url":"https://t.me/eyes_everywhere_ua/216284",
 "text":"Вибух на околицях, попередньо від ФПВ",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1469813/kyiv",
+"first_t":"2026-12-24T22:18:57Z",
+"last_t":"2026-12-24T22:18:57Z",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1469813,
+"t":"2026-12-24T22:18:57Z",
+"url":"https://suspilne.media/kyiv/1469813-u-kievi-rozgortaut-punkti-nezlamnosti-v-rajonah-bez-tepla/",
+"text":"У Києві розгортають пункти незламності в районах без тепла. У Києві розгортають пункти незламності в районах, де після російської атаки й пошкодження кількох обʼєктів критичної інфраструктури відсутнє теплопостачання",
+"role":"web",
 "media":null,
 "thumb":null
 }
