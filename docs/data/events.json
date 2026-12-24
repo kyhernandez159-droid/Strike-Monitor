@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T13:00:27Z",
+"updated":"2026-12-24T13:05:37Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107741,7 +107741,7 @@
 {
 "id":"suspilnezaporizhzhya/66714/dnipro",
 "first_t":"2026-12-24T11:58:23+00:00",
-"last_t":"2026-12-24T12:20:33+00:00",
+"last_t":"2026-12-24T13:00:02+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -107776,11 +107776,24 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76017"
+},
+{
+"ch":"dnipropetrovskaODA",
+"id":34261,
+"t":"2026-12-24T13:00:02+00:00",
+"url":"https://t.me/dnipropetrovskaODA/34261",
+"text":"Станом на цей час від початку доби не зафіксовано російських ракетних ударів, застосування авіабомб і масованих дронових атак. \n\nНа більшості напрямків фронту ситуація залишається спокійною. Але, на жаль, фіксуються і порушення з російського боку. Були удари FPV, артилерійські обстріли, скиди з дронів, застосування стрілецької зброї. \n\n🛑 Фактично всі порушення – на території прифронтових громад і ",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"dnipropetrovskaODA"
+]
 }
 },
 {
