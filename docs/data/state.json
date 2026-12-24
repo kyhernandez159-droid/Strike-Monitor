@@ -6,7 +6,7 @@
 "suspilnezaporizhzhya":66705,
 "yuzhny_front_ZOV":29184,
 "kpszsu":107439,
-"suspilnenews":81531,
+"suspilnenews":81532,
 "astrapress":134817,
 "zoda_gov_ua":70312,
 "synegubov":28908,
@@ -24,8 +24,8 @@
 "gusev_36":8292,
 "exilenova_plus":36307,
 "bazabazon":51960,
-"shot_shot":103513,
-"suspilne_kharkiv":109192,
+"shot_shot":103521,
+"suspilne_kharkiv":109194,
 "kharkivlife":163921,
 "ihor_terekhov":5246,
 "suspilnednipro":76005,
@@ -576,8 +576,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T08:00:26Z",
-"errors":[],
+"last_run":"2026-12-24T08:05:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-24T07:20:35Z",
 "archive_queue":[],
 "archived":{
