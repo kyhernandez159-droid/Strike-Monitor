@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:10:19Z",
+"updated":"2026-12-24T10:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107306,13 +107306,24 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":248365,
+"t":"2026-12-24T10:14:41+00:00",
+"url":"https://t.me/operatyvnohlep/248365",
+"text":"Ще фото наслідків атаки FPV\n\n@operatyvnohlep",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/tyTzVjlNObeD8WXhDP_P6LguWMr76qGVaFFRjEcfwrJ9zoYjih-LobveM2fJtd-IgrxFjWkqoega_NwBIIW_kJfLD2saau65K-FefKXktlsHrU29l0mCV-kpmS8Lyzrn-DOj22sG_A5CG1SGJ0CEPt71nnQFs0_6zznFosfnjYCoGImDIBRscxDCkFyhNN0mKw4bTQqrRn4aAERwJb352ndbmXNvbUv6ckiZlJ4XElCe1lONo_-ZLxP2z7AAQZ3IwL224hV1V94gsCdmRsm0ZhFIE7Dc-2NazbuNWnkWXOOC8qO02Hx1MKk8n9FXT7lenkNCJ5PjVCx2peseL2DBoQ.jpg",
+"followup":true
 }
 ],
 "district":null,
 "confirm":{
 "sources":5
 },
-"followups":1
+"followups":2
 },
 {
 "id":"synegubov/28918/region:Kharkiv",
