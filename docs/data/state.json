@@ -19,7 +19,7 @@
 "Ukrenergo":5777,
 "truexanewsua":151030,
 "monitorwarr":44436,
-"mod_russia":70241,
+"mod_russia":70242,
 "opershtab23":17362,
 "gusev_36":8291,
 "exilenova_plus":36305,
@@ -576,8 +576,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T02:00:29Z",
-"errors":[],
+"last_run":"2026-12-24T02:05:16Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-24T01:05:19Z",
 "archive_queue":[],
 "archived":{
