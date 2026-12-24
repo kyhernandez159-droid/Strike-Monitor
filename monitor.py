@@ -534,6 +534,23 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
 
 
 # Only these channels can start an alert; national/regional news, Russian media, claims and websites only confirm.
+LEAD_WORD_RX = re.compile(r"удар|уражен|поражен|уничтож|знищ|вибух|взрыв|прил[еі]т|атак|влуч|попадан|горит|палає|fpv|фпв|дрон|бпла|каб|ракет|артилер|арт\w* удар|hit|strike")
+
+
+def frontline_lead(post, ch):
+    """A footage post from a vetted front-line or military channel, kept as a geolocation lead.
+    Needs a video or photo and a strike word; unit self-promotion with no strike in it is dropped."""
+    text = post.get("text") or ""
+    t = text.lower()
+    if not post.get("media") or SKIP_RX.search(t) or UNIT_PROMO_RX.search(t) or not LEAD_WORD_RX.search(t):
+        return None
+    places = find_places(text)
+    return {"t": post["t"], "ch": ch["handle"], "side": ch.get("side"), "url": post.get("url") or f"https://t.me/{ch['handle']}/{post['id']}",
+            "media": post.get("media"), "thumb": post.get("thumb"), "text": text[:300],
+            "place": (places[0].get("city") or places[0]["region"]) if places else None,
+            "lat": places[0]["lat"] if places else None, "lon": places[0]["lon"] if places else None}
+
+
 TRIGGER_ROLES = {"local", "official", "airforce", "russia_official"}
 CASUALTY_RX = re.compile(r"загин|загибл|погиб|жертв|вбит|убит")  # deaths ping instantly; injuries go to the rollup
 
@@ -1068,6 +1085,7 @@ def main():
             t["avn"] = aviation_kind(t.get("text", ""))
     tallies = load("tallies.json", {})
     genstaff_days = load("genstaff.json", {})
+    leads = load("leads.json", {"leads": []})["leads"]
     last_ids = state.setdefault("last_ids", {})
     errors = []
     prev_run = state.get("last_run")
@@ -1094,6 +1112,11 @@ def main():
                     tl.update({"url": f"https://t.me/{h}/{p['id']}", "t": p["t"]})
                     tallies[day] = tl
                     continue
+            if ch.get("role") == "frontline":  # footage leads only: never events, alerts or counts
+                ld = frontline_lead(p, ch)
+                if ld:
+                    leads.append(ld)
+                continue
             kind = classify(p["text"], ch.get("role"))
             if not kind:
                 continue
@@ -1246,6 +1269,11 @@ def main():
     state["errors"] = errors[-20:]
     save("state.json", state)
     save("events.json", {"updated": iso(now), "events": events})
+    seen, kept = set(), []
+    for ld in sorted(leads, key=lambda x: x["t"], reverse=True):
+        if ld["url"] not in seen and (now - parse_t(ld["t"])).days < 7:
+            seen.add(ld["url"]); kept.append(ld)
+    save("leads.json", {"updated": iso(now), "leads": kept[:400]})
     save("threats.json", {"updated": iso(now), "threats": threats})
     save("tallies.json", dict(sorted(tallies.items())[-120:]))
     save("genstaff.json", dict(sorted(genstaff_days.items())[-120:]))

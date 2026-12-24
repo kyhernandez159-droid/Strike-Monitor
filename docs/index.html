@@ -173,6 +173,13 @@ a { color: #84b9f3; }
     <button class="copy" id="copy-leads">Copy as SIERRA leads</button></h2>
     <div class="scroll" style="max-height:340px;overflow:auto"><table id="leads"></table></div></div>
 
+  <div class="card" style="grid-column: span 12"><h2>Front-line and military footage <span class="muted" style="font-weight:400;font-size:12px">· photo and video posts with a strike word from vetted unit, analyst and war-correspondent channels, labelled by side. Leads only: never counted as impacts. A side's channel posts its own claims; treat them as claims until verified.</span>
+    <button class="copy" id="copy-fl">Copy as SIERRA leads</button></h2>
+    <div class="filters" style="padding:0 0 6px" role="group" aria-label="Side"><span class="muted">Side:</span>
+      <button data-fs="all" aria-pressed="true">Both</button><button data-fs="UA">Ukrainian channels</button><button data-fs="RU">Russian channels</button>
+      <label class="muted" style="margin-left:10px"><input type="checkbox" id="fl-nogc" checked> hide if GeoConfirmed point within 10 km since the day before</label></div>
+    <div class="scroll" style="max-height:380px;overflow:auto"><table id="fl-leads"></table></div></div>
+
   <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
     <div class="muted" style="font-size:12px">Source: Air Force morning summaries. Drones only where missile count is not given.</div></div>
   <div class="card full"><h2>Aviation warnings vs. impacts <span class="muted" id="avn-scope"></span></h2>
@@ -330,6 +337,7 @@ async function load() {
     get('events.json', {events: []}), get('threats.json', {threats: []}), get('tallies.json', {}),
     get('fires.json', {points: []}), get('air_alerts.json', null), get('alerts.json', {alerts: []}), get('state.json', {}),
     get('genstaff.json', {})]);
+  D.leads = await get('leads.json', {leads: []});
   render();
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
@@ -493,6 +501,7 @@ function render() {
       <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td>
       <td>${esc((a.why || []).join('; '))}${(a.posts || []).slice(0, 3).map(p => ` <a href="${p.url}" target="_blank">${esc(p.ch)}</a>`).join('')}</td></tr>`).join('');
   drawLeads(ev);
+  drawFrontline(since, until);
   drawCharts();
 }
 
@@ -581,6 +590,24 @@ function drawLeads(ev) {
   $('#copy-leads').onclick = () => navigator.clipboard.writeText(top.map(({e, r}) =>
     [r.url, 'Telegram', r.t, e.city + ', ' + e.country, r.archive || ''].join('\t')).join('\n'));
 }
+let flSide = 'all';
+document.querySelectorAll('[data-fs]').forEach(b => b.addEventListener('click', () => {
+  flSide = b.dataset.fs; document.querySelectorAll('[data-fs]').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); }));
+function drawFrontline(since, until) {
+  if (!$('#fl-leads')) return;
+  const nogc = $('#fl-nogc').checked, SIDE = {UA: '🇺🇦 UA channel', RU: '🇷🇺 RU channel'};
+  const rows = ((D.leads || {}).leads || []).filter(l => { const x = Date.parse(l.t); return x >= since && x <= until; })
+    .filter(l => flSide === 'all' || l.side === flSide)
+    .filter(l => !region || !l.place || (l.lat != null && inRegionPoly(l.lat, l.lon)))
+    .filter(l => !nogc || l.lat == null || !gcNear(l.lat, l.lon, new Date(Date.parse(l.t) - 864e5).toISOString(), 10))
+    .slice(0, 40);
+  $('#fl-leads').innerHTML = '<tr><th>Media</th><th>Your time</th><th>Side</th><th>Place named</th><th>Source</th><th>Text</th></tr>' + (rows.length ? rows.map(l =>
+    `<tr><td>${thumbCell(l)}</td><td class="nw">${fmt(l.t)}</td><td class="nw">${SIDE[l.side] || ''}</td><td>${esc(l.place || 'not named')}</td>
+     <td><a href="${l.url}" target="_blank">${esc(l.ch)}/${l.url.split('/').pop()}</a></td><td>${esc(l.text.slice(0, 160))}</td></tr>`).join('')
+    : '<tr><td colspan="6" class="muted">No footage posts in this range yet (collection started 24 Dec)</td></tr>');
+  $('#copy-fl').onclick = () => navigator.clipboard.writeText(rows.map(l => [l.url, 'Telegram', l.t, l.place || '', (l.side || '') + ' channel'].join('\t')).join('\n'));
+}
+$('#fl-nogc') && $('#fl-nogc').addEventListener('change', () => render());
 function drawGS() {
   const days = Object.keys(D.gs || {}).sort();
   if (!days.length) { $('#gs-body').textContent = 'Waiting for the first report'; return; }
