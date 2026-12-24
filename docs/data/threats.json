@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T00:45:25Z",
+"updated":"2026-12-24T00:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,48 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-17T00:47:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/206671",
-"text":"БпЛА без фіксації, уважно"
-},
-{
-"t":"2026-12-17T00:47:51+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105643",
-"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Дунаївці."
-},
-{
-"t":"2026-12-17T00:47:41+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163326",
-"text":"Реактивний БПЛА на Близнюки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T00:56:35+00:00",
@@ -66447,6 +66405,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216142",
 "text":"Був БпЛА в районі Черепіське, одразу локаційно зник"
+},
+{
+"t":"2026-12-24T00:49:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248314",
+"text":"«Молнія» від Новотаврійського на Черепівське"
 }
 ]
 }
