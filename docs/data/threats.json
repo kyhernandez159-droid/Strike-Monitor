@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:05:18Z",
+"updated":"2026-12-24T10:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,34 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T10:09:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207230",
-"text":"Балабине БпЛА."
-},
-{
-"t":"2026-12-17T10:09:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241383",
-"text":"БпЛА над Балабине"
 },
 {
 "t":"2026-12-17T10:13:41+00:00",
@@ -64436,6 +64408,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216175",
 "text":"Молнія між Розумівкою та НХ\n\nНе фіксується"
+},
+{
+"t":"2026-12-24T10:06:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/dnepr_operativ/120436",
+"text":"❗️ Повітряну тривогу через загрозу БпЛА оголосили у Запоріжжі та на Нікопольщині.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot"
 }
 ]
 }
