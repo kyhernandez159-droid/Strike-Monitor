@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T02:50:20Z",
+"updated":"2026-12-24T02:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,20 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-17T02:54:42+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105669",
-"text":"🏍 Реактивний БпЛА на Андрушівку з півночі на Житомирщині."
 },
 {
 "t":"2026-12-17T02:56:50+00:00",
@@ -65761,6 +65747,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248321",
 "text":"FPV на Калинівку з півдня"
+},
+{
+"t":"2026-12-24T02:54:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216153",
+"text":"Молнія кружляє східніше Юліївки"
+},
+{
+"t":"2026-12-24T02:50:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248323",
+"text":"«Молнія» на Комишуваху з півдня"
 }
 ]
 }
