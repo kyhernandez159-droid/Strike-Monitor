@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:15:23Z",
+"updated":"2026-12-24T10:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,30 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T10:17:53+00:00",
-"region":"Luhansk",
-"country":"UA",
-"city":null,
-"lat":48.8,
-"lon":39.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207236",
-"text":"3 реактивних з Луганщини змійкою повз Донеччину на Запорізьку область."
-},
-{
-"t":"2026-12-17T10:17:53+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207236",
-"text":"3 реактивних з Луганщини змійкою повз Донеччину на Запорізьку область."
 },
 {
 "t":"2026-12-17T10:24:11+00:00",
@@ -64394,6 +64370,48 @@
 ],
 "url":"https://t.me/dnepr_operativ/120436",
 "text":"❗️ Повітряну тривогу через загрозу БпЛА оголосили у Запоріжжі та на Нікопольщині.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot"
+},
+{
+"t":"2026-12-24T10:19:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216176",
+"text":"Піски акустика ФПВ"
+},
+{
+"t":"2026-12-24T10:17:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248366",
+"text":"Повідомляють про атаку FPV на цивільне авто в Розумівці\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-24T10:19:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248367",
+"text":"Розумівка прямо зараз під атакою FPV\n\n@operatyvnohlep"
 }
 ]
 }
