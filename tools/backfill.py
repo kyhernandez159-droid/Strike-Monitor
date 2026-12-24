@@ -86,7 +86,7 @@ for ch in cfg["channels"]:
                 avn = m.aviation_kind(p["text"])
                 if not avn:
                     continue  # keep the file small: only aviation warnings are backfilled
-                for pl in rep["places"][:2]:
+                for pl in rep["places"][:3]:
                     if (rep["url"], pl["region"]) in known_thr:
                         continue
                     new_threats.append({"t": rep["t"], "region": pl["region"], "country": pl["country"], "city": pl["city"],

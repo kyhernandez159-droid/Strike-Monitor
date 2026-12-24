@@ -51,7 +51,7 @@ IMPACT_RX = re.compile(
     r"|удар\w* по\b|удар\w* рф по|атак\w* на\b|атакован|работали по|відпрацювал|отработал"
 )
 THREAT_RX = re.compile(
-    r"бпла|шахед|shahed|герань|гербер|дрон|ракет|реактивн|балістик|баллист|крилат|крылат|\bкаб\b|молні|ланцет|\bfpv\b|\bфпв\b"
+    r"бпла|шахед|shahed|герань|гербер|дрон|ракет|реактивн|балістик|баллист|крилат|крылат|\bкаб(?:и|ів|ами|ам|ах|ы|ов|а)?\b|авіабомб|авиабомб|молні|ланцет|\bfpv\b|\bфпв\b"
 )
 SKIP_RX = re.compile(
     # everyday news that the city channels post: ceremonies, funerals, exchanges, crashes, court, digests, ads
@@ -126,7 +126,7 @@ TARGETS = [(n, re.compile(r)) for n, r in TARGETS]
 WEAPONS = [
     ("drone",     r"бпла|шахед|shahed|герань|гербер|дрон|молні|ланцет|\bfpv\b|\bфпв\b"),
     ("missile",   r"ракет|балістик|баллист|крилат|крылат|іскандер|искандер|кинджал|кинжал|калібр|калибр|х-101|х-22|циркон"),
-    ("glide bomb", r"\bкаб\b|авіабомб|авиабомб|\bкабами\b"),
+    ("glide bomb", r"\bкаб(?:и|ів|ами|ам|ах|ы|ов|а)?\b|авіабомб|авиабомб|\bkabs?\b|glide[- ]?bombs?"),
 ]
 WEAPONS = [(n, re.compile(r)) for n, r in WEAPONS]
 
@@ -151,7 +151,7 @@ def classify(text, role):
 
 # Aviation warnings: launches of guided bombs, tactical aviation activity, strategic bombers / MiG-31K.
 AVIATION = [
-    ("kab_launch", r"пуск\w* каб|скид\w* каб|\bкаб\w* (?:на|в напрямку|курсом|по)\b|каб\w* з-під|запуск\w* каб|пуски кабов|\bкабы?\b на"
+    ("kab_launch", r"пуск\w* каб|скид\w* каб|\bкаб\w* (?:на|в напрямку|курсом|по)\b|каб\w* з-під|запуск\w* каб|пуски кабов|\bкабы?\b на|\bкаб\w*\s*/\s*кар"
                    r"|glide[- ]?bombs?|\bkabs?\b|guided bombs?"),
     ("tactical",   r"тактичн\w* авіац|тактическ\w* авиац|активн\w* (?:ворожої )?авіац|\bсу-(?:34|35|30|25|24)\b|\bsu-(?:34|35|30|25|24)s?\b"
                    r"|tactical aviation"),
@@ -1108,7 +1108,7 @@ def main():
             else:
                 places = rep["places"] or (find_places_en(p["text"]) if ch.get("lang") == "en" else [])
                 avn = aviation_kind(p["text"])
-                for pl in places[:2]:
+                for pl in places[:3]:
                     threats.append({"t": rep["t"], "region": pl["region"], "country": pl["country"],
                                     "city": pl["city"], "lat": pl["lat"], "lon": pl["lon"], "avn": avn,
                                     "weapons": rep["weapons"], "url": rep["url"], "text": rep["text"][:160]})
