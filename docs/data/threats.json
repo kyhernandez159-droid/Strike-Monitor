@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T12:20:22Z",
+"updated":"2026-12-24T12:25:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1366,20 +1366,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207398",
 "text":"Пуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-17T12:20:27+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":"Kropyvnytskyi",
-"lat":48.508,
-"lon":32.262,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105740",
-"text":"🏍 Реактивний БпЛА на Кропивницький з півдня."
 },
 {
 "t":"2026-12-17T12:37:22+00:00",
@@ -64385,6 +64371,50 @@
 ],
 "url":"https://t.me/exilenova_plus/36315",
 "text":"🟡UPD. Короткий огляд щодо так званого «пєрімірія» \n\n🚫 Недовго вартувало чекати оновлення ситуації з «режимом тиші». Після додаткового опрацювання з’явилися нові"
+},
+{
+"t":"2026-12-24T12:23:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216207",
+"text":"Космос/мирне  уважно, молнія скоро буде падати"
+},
+{
+"t":"2026-12-24T12:22:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248390",
+"text":"Станом на цей час від початку доби не зафіксовано російських ракетних ударів, застосування авіабомб і масованих дронових атак\n\nНа більшості напрямків фронту сит"
+},
+{
+"t":"2026-12-24T12:24:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248391",
+"text":"Молочна/Мирне/Космос – уважно по «Молнії»"
 }
 ]
 }
