@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T08:40:24Z",
+"updated":"2026-12-24T08:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1298,34 +1298,6 @@
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
 },
 {
-"t":"2026-12-17T08:40:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207189",
-"text":"Ланцет."
-},
-{
-"t":"2026-12-17T08:40:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241351",
-"text":"Встановлено як БпЛА «Ланцет»"
-},
-{
 "t":"2026-12-17T08:48:23+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1352,34 +1324,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/241357",
 "text":"Ще БпЛА виліз над Розумівкою"
-},
-{
-"t":"2026-12-17T08:45:19+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105709",
-"text":"🏍 Реактивний БпЛА курсом на Житомир."
-},
-{
-"t":"2026-12-17T08:45:07+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163397",
-"text":"FPV на кільцеву Немишлянського р-ну\n\nХарків бути уважними, стежити за небом та перебувати в укриттях за можливості.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИС"
 },
 {
 "t":"2026-12-17T08:51:26+00:00",
@@ -64394,6 +64338,20 @@
 ],
 "url":"https://t.me/dsns_telegram/83870",
 "text":"Учора внаслідок російської ракетної атаки пошкоджений житловий двір у Солом’янському районі столиці. Упродовж дня рятувальники працювали на місці — допомагали м"
+},
+{
+"t":"2026-12-24T08:40:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248345",
+"text":"Загроза FPV ще актуальна"
 }
 ]
 }
