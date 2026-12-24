@@ -6,7 +6,7 @@
 "suspilnezaporizhzhya":66711,
 "yuzhny_front_ZOV":29187,
 "kpszsu":107440,
-"suspilnenews":81539,
+"suspilnenews":81540,
 "astrapress":134828,
 "zoda_gov_ua":70314,
 "synegubov":28918,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23607,
 "chernigivskaODA":33473,
 "khersonskaODA":74138,
-"dsns_telegram":83885,
+"dsns_telegram":83886,
 "Ukrenergo":5778,
 "truexanewsua":151045,
 "monitorwarr":44436,
@@ -37,7 +37,7 @@
 "suspilnesumy":50026,
 "suspilnemykolaiv":81281,
 "suspilnepoltava":56966,
-"poltavskaODA":79744,
+"poltavskaODA":79751,
 "suspilnecherkasy":78277,
 "suspilnekherson":85875,
 "suspilnelviv":30919,
@@ -301,7 +301,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T11:05:19Z",
+"last_run":"2026-12-24T11:10:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
