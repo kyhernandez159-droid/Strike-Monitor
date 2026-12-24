@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216272,
+"eyes_everywhere_ua":216273,
 "operatyvnohlep":248446,
 "info_zp":180432,
 "suspilnezaporizhzhya":66744,
@@ -55,7 +55,7 @@
 "robert_magyar":3089,
 "usf_army":2743,
 "ab3army":7767,
-"DeepStateUA":24318,
+"DeepStateUA":24319,
 "ssternenko":67671,
 "butusovplus":35789,
 "rybar":85587,
@@ -73,8 +73,8 @@
 "why":[],
 "event_ids":[
 "eyes_everywhere_ua/216266/zaporizhzhia",
-"operatyvnohlep/248442/zaporizhzhia",
-"eyes_everywhere_ua/216271/zaporizhzhia"
+"eyes_everywhere_ua/216271/zaporizhzhia",
+"operatyvnohlep/248442/zaporizhzhia"
 ],
 "alerted_at":"2026-12-24T21:25:23Z",
 "updates_sent":[]
@@ -319,7 +319,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T21:25:23Z",
+"last_run":"2026-12-24T21:30:27Z",
 "errors":[],
 "firms_last":"2026-12-24T21:10:23Z",
 "archive_queue":[],
