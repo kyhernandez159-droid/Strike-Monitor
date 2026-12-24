@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T09:55:19Z",
+"updated":"2026-12-24T10:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107234,7 +107234,7 @@
 {
 "id":"operatyvnohlep/248361/zaporizhzhia",
 "first_t":"2026-12-24T09:51:56+00:00",
-"last_t":"2026-12-24T09:54:53+00:00",
+"last_t":"2026-12-24T09:59:56+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -107265,11 +107265,31 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/MjFxK35QAfPzDr01G3m4TzSsAeNazZqiam2E5V_u08Qf7PF1Aq2tjG8dbEBjf76BjCloDrRJS1zlQUoIlY_DqOwgIbcGhUQjvmlByeESGMJtSmBm1Fn2_hZtWs2g_1tKvZ8UzCUqtwIcHp_8VlI1ZhkUtkELqADUHc5Q6c3Dx6FDl7ste56-Xkjm7lGlb3mXpA8YUOuaAfmyctfZsMuwaHoX_pjvmewxRXFL38E4Z5JOz702skB4tfuuCtF0pg1t0-4yNCw8ytjQtje63BuepmyNY3_SLDvx2wJbdrj1HingG6tZbGbMo9F2ArWdvHDSZgnUuXeahqVvFk6yC-Mm1Q"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":216173,
+"t":"2026-12-24T09:56:44+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216173",
+"text":"Влучання фпв в автівку",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/jULjmQb8K1SB0MA3e_2Kp84cIUZnhZJ9awFzQkiaG3XudAaX1EDIFJlYVrZ_Flezxj0G2FOcszcFXvBrRyOtQ2TJIMl2E27lG7Yr7mX6SBpHIdZ7domv4klCXcsGaQySNJ1AgIm0TpyJCiFaFRs8Zv8ak2hZAAbxUygRk4j7XlBhaj2LUgn_REOguRmuee0Eh_GGpF3vOQmsBguraIYDWKa302Gf4MXML07348zg2kz_Y0kAdf3zbnN4Jgrj2V7aQPNqxrWzPfjxjxWXcFdvf3pKq7MY3FCXLSbYOYW8wxAtFtkAyUNZi2NuJfOjbgBHOkWDTwvb2i-8l7Zjhi_1ug.jpg"
+},
+{
+"ch":"info_zp",
+"id":180350,
+"t":"2026-12-24T09:59:56+00:00",
+"url":"https://t.me/info_zp/180350",
+"text":"🤬 узкоє пєрємириє виглядає десь так — було влучаня фпв",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/upV-BhkmmT1Q5iuJfUvd5YU8ulXT7_N8evSVDl8RsNYXLABdQALshBNAozWeVLI-RozRhHWp_Y7A88SS4Mxte8BiRA78j8c5l_Ql9jX1e6k7n_ulBg3rMtIPc-sDhpje-CqVDYy9l70TmwBnO6glxdf35CFX8h22g2x16tMNnotYKJUb1wjBS9-1kCehcIPtGvGb00klZgakO91iN3QF_u8DENTe72NXrgb_8dLXbRkXi-KsRbTB2LKoBOc2zBXVVTLSJQXE9LcAKdp1r9xxCcR0gxmJCn7EMLqBo0SIXg6IeIl_F-3qiDcsypFpP6c5zoytVkUV-1svV_389CkCdA.jpg"
 }
 ],
 "district":null,
 "confirm":{
-"sources":2
+"sources":4
 }
 },
 {
