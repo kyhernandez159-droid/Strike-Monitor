@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T16:55:21Z",
+"updated":"2026-12-24T17:00:48Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3380,62 +3380,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207811",
 "text":"Пуски КАБ з-під ТОТ Михайлівки курсом на Запоріжжя"
-},
-{
-"t":"2026-12-17T16:55:45+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/khersonskaODA/73709",
-"text":"📦 Мешканці тимчасово окупованої Чулаківської громади отримали вантаж гуманітарної допомоги.\n\nПровести цю складну місію вдалось завдяки спільній роботі Херсонськ"
-},
-{
-"t":"2026-12-17T16:56:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207819",
-"text":"Фпв руслом на розумівку"
-},
-{
-"t":"2026-12-17T16:56:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/truexanewsua/150706",
-"text":"❗️Запоріжжя атакували незвичайні безпілотники, які майже не чути під час польоту, – радник Зеленського «Флеш».\n\nЇх випускає компанія «Укушуйник». Завдяки констр"
-},
-{
-"t":"2026-12-17T16:56:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/207820",
-"text":"Курс КАБ захід Розумівки"
 },
 {
 "t":"2026-12-17T16:57:57+00:00",
@@ -69345,6 +69289,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216229",
 "text":"Кушугум Балабине фпв"
+},
+{
+"t":"2026-12-24T16:57:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248408",
+"text":"Правий уважно по FPV"
 }
 ]
 }

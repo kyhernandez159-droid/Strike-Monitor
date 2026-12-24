@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216229,
-"operatyvnohlep":248407,
+"eyes_everywhere_ua":216230,
+"operatyvnohlep":248409,
 "info_zp":180410,
 "suspilnezaporizhzhya":66738,
 "yuzhny_front_ZOV":29189,
@@ -24,12 +24,12 @@
 "gusev_36":8296,
 "exilenova_plus":36320,
 "bazabazon":51983,
-"shot_shot":103556,
+"shot_shot":103557,
 "suspilne_kharkiv":109246,
-"kharkivlife":163962,
+"kharkivlife":163964,
 "ihor_terekhov":5246,
 "suspilnednipro":76033,
-"dnepr_operativ":120451,
+"dnepr_operativ":120452,
 "vilkul":19223,
 "suspilneodesa":85034,
 "odesa_infoo":80416,
@@ -57,18 +57,18 @@
 "ab3army":7767,
 "DeepStateUA":24316,
 "ssternenko":67667,
-"butusovplus":35786,
+"butusovplus":35789,
 "rybar":85583,
 "dva_majors":103909,
-"wargonzo":39251,
+"wargonzo":39252,
 "voenacher":99948,
 "Brigada_VARYAG":600,
-"sashakots":66654
+"sashakots":66655
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-24T08:37:26+00:00",
-"last_t":"2026-12-24T16:50:07Z",
+"last_t":"2026-12-24T16:55:36Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -81,6 +81,7 @@
 "eyes_everywhere_ua/216211/zaporizhzhia",
 "eyes_everywhere_ua/216215/zaporizhzhia",
 "eyes_everywhere_ua/216216/zaporizhzhia",
+"eyes_everywhere_ua/216230/zaporizhzhia",
 "info_zp/180373/zaporizhzhia",
 "operatyvnohlep/248344/zaporizhzhia",
 "operatyvnohlep/248351/zaporizhzhia",
@@ -339,11 +340,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T16:55:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-24T16:00:35Z",
+"last_run":"2026-12-24T17:00:48Z",
+"errors":[],
+"firms_last":"2026-12-24T17:00:48Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -871,10 +870,10 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469759
+"suspilne.media":1469764
 },
 "frontline_last":"2026-12-24T16:45:29Z",
-"geoconfirmed_last":"2026-12-24T14:58:12Z",
+"geoconfirmed_last":"2026-12-24T17:00:48Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-24T08:00:00-05:00",
 "digest_last_sent":"2026-12-24T13:00:27Z",
