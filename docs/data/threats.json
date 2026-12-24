@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T21:45:23Z",
+"updated":"2026-12-24T21:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3394,60 +3394,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207824",
 "text":"Є група КАБ на Мостозагін"
-},
-{
-"t":"2026-12-17T21:46:03+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163445",
-"text":"Реактивний БпЛА курсом на Шарівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-17T21:46:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242234",
-"text":"Невідомий БпЛА над ЗАЗом"
-},
-{
-"t":"2026-12-17T21:48:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/208193",
-"text":"Новий реактивний до Августинівки з півночі"
-},
-{
-"t":"2026-12-17T21:50:07+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163446",
-"text":"Реактивний БпЛА курсом на Старий Мерчик"
 },
 {
 "t":"2026-12-17T21:53:29+00:00",
@@ -68765,6 +68711,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/248449",
 "text":"«Молнія» повз Троянди на Нововасилівку/Вільнянськ"
+},
+{
+"t":"2026-12-24T21:47:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216278",
+"text":"Молнія східніше Троянд кружляє"
+},
+{
+"t":"2026-12-24T21:48:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216280",
+"text":"ФПВ руслом на Розумівку"
+},
+{
+"t":"2026-12-24T21:48:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216281",
+"text":"Молнія західніше Смоляне на Долинське"
+},
+{
+"t":"2026-12-24T21:47:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248450",
+"text":"По цій без фіксації \n\nЩе «Молнія» повз Смоляне в бік Долинського"
 }
 ]
 }
