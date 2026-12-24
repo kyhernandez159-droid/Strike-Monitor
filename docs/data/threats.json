@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T20:40:22Z",
+"updated":"2026-12-24T20:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3394,34 +3394,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207824",
 "text":"Є група КАБ на Мостозагін"
-},
-{
-"t":"2026-12-17T20:41:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105796",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя"
-},
-{
-"t":"2026-12-17T20:42:24+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105797",
-"text":"🏍 Реактивний БпЛА курсом на Житомир з півночі."
 },
 {
 "t":"2026-12-17T20:46:13+00:00",
@@ -68885,6 +68857,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248433",
 "text":"«Молнія» з півдня на Розумівку та ще одна в районі Новосергіївики"
+},
+{
+"t":"2026-12-24T20:40:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216258",
+"text":"Космос/ Піски акустика ФПВ"
+},
+{
+"t":"2026-12-24T20:41:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248434",
+"text":"По цим без фіксації \n\nКосмос/Піски уважно по FPV"
 }
 ]
 }
