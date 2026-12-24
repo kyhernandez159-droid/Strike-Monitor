@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T08:20:22Z",
+"updated":"2026-12-24T08:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1282,58 +1282,6 @@
 ],
 "url":"https://t.me/kpszsu/105697",
 "text":"💣 КАБ на Суми!"
-},
-{
-"t":"2026-12-17T08:20:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207153",
-"text":"БпЛА на Вільнянськ"
-},
-{
-"t":"2026-12-17T08:20:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207154",
-"text":"Реактивний підлітає до Розумівки\n\nДругий за ним на Новоолександрівку наразі"
-},
-{
-"t":"2026-12-17T08:22:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207158",
-"text":"Реактивні:\n\nНовотаврійське\nВирва"
-},
-{
-"t":"2026-12-17T08:22:58+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnecherkasy/77977",
-"text":"Трьом офіцерам Збройних Сил Росії, які, за даними слідства, командували ракетним ударом по багатоповерхівці в Умані у квітні 2023 року, СБУ та прокуратура Черка"
 },
 {
 "t":"2026-12-17T08:29:07+00:00",
@@ -64430,6 +64378,34 @@
 ],
 "url":"https://t.me/info_zp/180336",
 "text":"🤨 А фпв в Запорізькому районі бачать тільки Очі, американці не бачать?\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
+},
+{
+"t":"2026-12-24T08:20:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216162",
+"text":"Піски уважно по фпв"
+},
+{
+"t":"2026-12-24T08:20:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248339",
+"text":"Космос/Піски – уважно по FPV"
 }
 ]
 }
