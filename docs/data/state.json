@@ -26,7 +26,7 @@
 "bazabazon":51958,
 "shot_shot":103509,
 "suspilne_kharkiv":109186,
-"kharkivlife":163918,
+"kharkivlife":163919,
 "ihor_terekhov":5246,
 "suspilnednipro":76000,
 "dnepr_operativ":120432,
@@ -36,14 +36,14 @@
 "vitaliy_klitschko":8524,
 "suspilnesumy":50022,
 "suspilnemykolaiv":81274,
-"suspilnepoltava":56959,
+"suspilnepoltava":56961,
 "poltavskaODA":79731,
 "suspilnecherkasy":78270,
 "suspilnekherson":85869,
 "suspilnelviv":30913,
 "belgorod01":106847,
-"kurskadm":114564,
-"ivan_fedorov_zp":49523,
+"kurskadm":114574,
+"ivan_fedorov_zp":49524,
 "prozaporizhzhia":5665,
 "AMK_Mapping":42431,
 "GeneralStaffZSU":43267
@@ -524,16 +524,16 @@
 "updates_sent":[]
 },
 "RU|Kursk":{
-"first_t":"2026-12-19T06:15:16+00:00",
-"last_t":"2026-12-19T06:15:16Z",
+"first_t":"2026-12-24T06:17:30+00:00",
+"last_t":"2026-12-24T06:17:30Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"kurskadm/114375/region:Kursk"
+"kurskadm/114574/region:Kursk"
 ],
-"alerted_at":"2026-12-19T06:15:21Z",
+"alerted_at":"2026-12-24T06:20:19Z",
 "updates_sent":[]
 },
 "UA-occ|Crimea":{
@@ -576,7 +576,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T06:15:24Z",
+"last_run":"2026-12-24T06:20:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1068,7 +1068,8 @@
 "https://t.me/khersonskaODA/74125":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74125",
 "https://t.me/dsns_telegram/83840":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83840",
 "https://t.me/suspilnezaporizhzhya/66695":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66695",
-"https://t.me/vitaliy_klitschko/8524":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8524"
+"https://t.me/vitaliy_klitschko/8524":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8524",
+"https://t.me/kurskadm/114574":"https://web.archive.org/web/2/https://t.me/kurskadm/114574"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
