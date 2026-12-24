@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T11:10:20Z",
+"updated":"2026-12-24T11:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1312,20 +1312,6 @@
 "text":"Пуски КАБ курсом на Таврійське."
 },
 {
-"t":"2026-12-17T11:11:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105726",
-"text":"🛵 БпЛА на Запоріжжя з півдня."
-},
-{
 "t":"2026-12-17T11:19:11+00:00",
 "region":"Crimea",
 "country":"UA-occ",
@@ -1336,34 +1322,6 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/207324",
 "text":"+ новий реактивний з Криму на ТОТ Веселе"
-},
-{
-"t":"2026-12-17T11:15:09+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105727",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
-},
-{
-"t":"2026-12-17T11:15:09+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105727",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
 },
 {
 "t":"2026-12-17T11:25:29+00:00",
@@ -64373,6 +64331,48 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109215",
 "text":"«Пшениця очищена, горіхи, мак, мед, узвар… І родзинки. Стараємося хлопцям побільше положити чогось домашнього, приготованого. Не тільки ж там тушонку їсти». \n\nД"
+},
+{
+"t":"2026-12-24T11:14:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216187",
+"text":"Балабине уважно фпв"
+},
+{
+"t":"2026-12-24T11:14:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66712",
+"text":"Запорізька область: декілька БпЛА (імовірно FPV) на схід від міста Запоріжжя, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-24T11:14:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107441",
+"text":"🛵  Запорізька область: декілька БпЛА (імовірно FPV) на схід від міста Запоріжжя"
 }
 ]
 }
