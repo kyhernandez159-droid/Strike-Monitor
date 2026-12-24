@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":216209,
 "operatyvnohlep":248394,
-"info_zp":180373,
+"info_zp":180374,
 "suspilnezaporizhzhya":66717,
 "yuzhny_front_ZOV":29187,
 "kpszsu":107441,
@@ -17,7 +17,7 @@
 "khersonskaODA":74149,
 "dsns_telegram":83887,
 "Ukrenergo":5778,
-"truexanewsua":151049,
+"truexanewsua":151050,
 "monitorwarr":44436,
 "mod_russia":70253,
 "opershtab23":17362,
@@ -29,7 +29,7 @@
 "kharkivlife":163941,
 "ihor_terekhov":5246,
 "suspilnednipro":76018,
-"dnepr_operativ":120439,
+"dnepr_operativ":120440,
 "vilkul":19223,
 "suspilneodesa":85026,
 "odesa_infoo":80400,
@@ -52,8 +52,11 @@
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-24T08:37:26+00:00",
 "last_t":"2026-12-24T12:24:15Z",
-"major":false,
-"why":[],
+"major":true,
+"why":[
+"deaths reported",
+"missile / ballistic strike on Zaporizhzhia"
+],
 "event_ids":[
 "eyes_everywhere_ua/216166/zaporizhzhia",
 "eyes_everywhere_ua/216179/zaporizhzhia",
@@ -69,7 +72,9 @@
 "suspilnezaporizhzhya/66716/zaporizhzhia"
 ],
 "alerted_at":"2026-12-24T09:10:19Z",
-"updates_sent":[]
+"updates_sent":[
+12
+]
 },
 "UA|Dnipropetrovsk":{
 "first_t":"2026-12-24T11:24:35+00:00",
@@ -295,14 +300,42 @@
 ],
 "alerted_at":"2026-12-21T19:35:18Z",
 "updates_sent":[]
+},
+"UA|Donetsk":{
+"first_t":"2026-12-24T12:43:08+00:00",
+"last_t":"2026-12-24T12:43:08Z",
+"major":true,
+"why":[
+"deaths reported",
+"missile / ballistic strike on Kramatorsk"
+],
+"event_ids":[
+"dnepr_operativ/120440/kramatorsk"
+],
+"alerted_at":"2026-12-24T12:45:24Z",
+"updates_sent":[]
 }
 },
-"last_run":"2026-12-24T12:40:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-24T12:45:24Z",
+"errors":[],
 "firms_last":"2026-12-24T12:35:17Z",
-"archive_queue":[],
+"archive_queue":[
+"https://t.me/operatyvnohlep/248365",
+"https://t.me/ProZaporizhzhia/5673",
+"https://t.me/eyes_everywhere_ua/216177",
+"https://t.me/eyes_everywhere_ua/216179",
+"https://t.me/operatyvnohlep/248370",
+"https://t.me/suspilnezaporizhzhya/66710",
+"https://t.me/eyes_everywhere_ua/216191",
+"https://t.me/operatyvnohlep/248378",
+"https://t.me/operatyvnohlep/248388",
+"https://t.me/info_zp/180373",
+"https://t.me/suspilnezaporizhzhya/66716",
+"https://t.me/suspilnenews/81545",
+"https://t.me/operatyvnohlep/248392",
+"https://t.me/eyes_everywhere_ua/216209",
+"https://t.me/dnepr_operativ/120440"
+],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -804,14 +837,20 @@
 "https://t.me/dsns_telegram/83885":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83885",
 "https://suspilne.media/1469586-kandidatka-u-prezidenti-francii-le-pen-zasudila-rosijskij-udar-po-ofisu-mkch-u-kievi/":"https://web.archive.org/web/2/https://suspilne.media/1469586-kandidatka-u-prezidenti-francii-le-pen-zasudila-rosijskij-udar-po-ofisu-mkch-u-kievi/",
 "https://t.me/VA_Kyiv/23609":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23609",
-"https://t.me/suspilnednipro/76017":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76017"
+"https://t.me/suspilnednipro/76017":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76017",
+"https://t.me/operatyvnohlep/248361":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248361",
+"https://t.me/ProZaporizhzhia/5670":"https://web.archive.org/web/2/https://t.me/ProZaporizhzhia/5670",
+"https://t.me/eyes_everywhere_ua/216173":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/216173",
+"https://t.me/info_zp/180350":"https://web.archive.org/web/2/https://t.me/info_zp/180350",
+"https://t.me/operatyvnohlep/248364":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248364",
+"https://t.me/suspilnenews/81536":"https://web.archive.org/web/20261224103151/https://t.me/suspilnenews/81536"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469651
+"suspilne.media":1469653
 },
 "frontline_last":"2026-12-24T10:40:37Z",
-"geoconfirmed_last":"2026-12-24T10:40:37Z",
+"geoconfirmed_last":"2026-12-24T12:45:24Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-23T20:00:00-05:00",
 "digest_last_sent":"2026-12-24T01:00:24Z",
