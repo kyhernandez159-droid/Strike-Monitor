@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T09:20:42Z",
+"updated":"2026-12-24T09:25:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -64338,6 +64338,34 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109205",
 "text":"Станом на 11:00 в зоні відповідальності 33 окремої механізованої бригади імені Дмитра «Байди» Вишневецького Російська Федерація частково дотримується умов перем"
+},
+{
+"t":"2026-12-24T09:21:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216169",
+"text":"Розумівка ФПВ"
+},
+{
+"t":"2026-12-24T09:22:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248355",
+"text":"Розумівка/НХ – уважно по FPV"
 }
 ]
 }
