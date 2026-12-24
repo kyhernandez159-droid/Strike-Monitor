@@ -6,10 +6,10 @@
 "suspilnezaporizhzhya":66715,
 "yuzhny_front_ZOV":29187,
 "kpszsu":107441,
-"suspilnenews":81543,
+"suspilnenews":81544,
 "astrapress":134834,
 "zoda_gov_ua":70314,
-"synegubov":28918,
+"synegubov":28919,
 "dnipropetrovskaODA":34251,
 "odeskaODA":23347,
 "VA_Kyiv":23608,
@@ -31,7 +31,7 @@
 "suspilnednipro":76016,
 "dnepr_operativ":120439,
 "vilkul":19223,
-"suspilneodesa":85025,
+"suspilneodesa":85026,
 "odesa_infoo":80400,
 "vitaliy_klitschko":8525,
 "suspilnesumy":50026,
@@ -42,7 +42,7 @@
 "suspilnekherson":85876,
 "suspilnelviv":30919,
 "belgorod01":106883,
-"kurskadm":114589,
+"kurskadm":114599,
 "ivan_fedorov_zp":49524,
 "prozaporizhzhia":5675,
 "AMK_Mapping":42457,
@@ -94,17 +94,17 @@
 "updates_sent":[]
 },
 "UA|Kharkiv":{
-"first_t":"2026-12-22T18:56:12+00:00",
-"last_t":"2026-12-22T20:05:25Z",
+"first_t":"2026-12-24T09:53:13+00:00",
+"last_t":"2026-12-24T12:16:00Z",
 "major":true,
 "why":[
-"deaths reported"
+"missile / ballistic strike on Kharkiv"
 ],
 "event_ids":[
-"dsns_telegram/83730/region:Kharkiv",
-"kharkivlife/163832/lozova"
+"synegubov/28918/region:Kharkiv",
+"synegubov/28919/kharkiv"
 ],
-"alerted_at":"2026-12-22T19:00:27Z",
+"alerted_at":"2026-12-24T12:20:22Z",
 "updates_sent":[]
 },
 "UA|Mykolaiv":{
@@ -291,7 +291,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T12:15:23Z",
+"last_run":"2026-12-24T12:20:22Z",
 "errors":[],
 "firms_last":"2026-12-24T11:35:17Z",
 "archive_queue":[],
@@ -790,11 +790,13 @@
 "https://t.me/operatyvnohlep/248351":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248351",
 "https://t.me/dnepr_operativ/120439":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120439",
 "https://t.me/suspilnezaporizhzhya/66714":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66714",
-"https://t.me/poltavskaoda/79767":"https://web.archive.org/web/2/https://t.me/poltavskaoda/79767"
+"https://t.me/poltavskaoda/79767":"https://web.archive.org/web/2/https://t.me/poltavskaoda/79767",
+"https://t.me/synegubov/28918":"https://web.archive.org/web/2/https://t.me/synegubov/28918",
+"https://t.me/synegubov/28919":"https://web.archive.org/web/2/https://t.me/synegubov/28919"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469619
+"suspilne.media":1469625
 },
 "frontline_last":"2026-12-24T10:40:37Z",
 "geoconfirmed_last":"2026-12-24T10:40:37Z",
