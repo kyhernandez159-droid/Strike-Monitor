@@ -17,7 +17,7 @@
 "khersonskaODA":74142,
 "dsns_telegram":83886,
 "Ukrenergo":5778,
-"truexanewsua":151047,
+"truexanewsua":151048,
 "monitorwarr":44436,
 "mod_russia":70249,
 "opershtab23":17362,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120439,
 "vilkul":19223,
 "suspilneodesa":85025,
-"odesa_infoo":80398,
+"odesa_infoo":80399,
 "vitaliy_klitschko":8524,
 "suspilnesumy":50026,
 "suspilnemykolaiv":81282,
@@ -291,10 +291,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T12:00:28Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-24T12:05:19Z",
+"errors":[],
 "firms_last":"2026-12-24T11:35:17Z",
 "archive_queue":[],
 "archived":{
@@ -795,7 +793,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469616
+"suspilne.media":1469619
 },
 "frontline_last":"2026-12-24T10:40:37Z",
 "geoconfirmed_last":"2026-12-24T10:40:37Z",
