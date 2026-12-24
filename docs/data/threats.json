@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T19:05:20Z",
+"updated":"2026-12-24T19:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -69071,6 +69071,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216245",
 "text":"Балабине падає ФПВ\n... почули"
+},
+{
+"t":"2026-12-24T19:05:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248424",
+"text":"Ймовірно «Молнія» від Бекарівки на Яковлеве"
+},
+{
+"t":"2026-12-24T19:08:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248425",
+"text":"Не фіксується \n\nЩе «Молнія» руслом на Біленьке"
 }
 ]
 }
