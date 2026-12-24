@@ -54,7 +54,49 @@ SKIP_RX = re.compile(
     r"|повертаються \d+ наших|\bдтп\b|автопригод|наїхал|сбила|сбил[аи]? (?:пешеход|семью)|чадн|угарн|пауэрбанк|павербанк"
     r"|суд засуд|засудив|приговор|підозр\w* в організац|подали жалоб|дайджест|головні новини|головні події|главные новости"
     r"|конкурс|грант|вифлеєм|вебінар|розклад руху|"
-    r"(?:упродовж|протягом|за минулу|минулої) доб[иу]|за добу\b|за сутки|за минувшие сутки|ударів по \d+ населен|#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин")
+    r"(?:упродовж|протягом|за минулу|минулої) доб[иу]|за добу\b|за сутки|за минувшие сутки|ударів по \d+ населен|#реклама|#ad\b|розіграш|промокод|минуло \d+|днів відтоді|років тому|роковин|річниц|годовщин"
+    # requests for tips, suspicious objects, arrests, evacuation plans, ice accidents, outage schedules, demining, traffic news
+    r"|надсилайте\s+(?:\S+\s+){0,3}бот|повідомляйте нам|оченята, (?:ваша|ви теж)|підозріл\w*\s+(?:валіз|предмет|сумк|пакунк)"
+    r"|сбу\s+(?:затрима|викри)|—\s*сбу\b|затримал\w*\s+(?:агент|колаборант|коригувальник)|підозрюван\w*\s+у\s+підрив"
+    r"|готу\w*\s+(?:термінов\w*\s+)?евакуац|під лід|на льоду|графік\w*\s+(?:погодинних\s+)?відключен|відключення (?:світла|електроенергії)"
+    r"|розмінован|не пов.язан\w*\s+з\s+(?:\S+\s+)?атак|не связан\w*\s+с\s+(?:\S+\s+)?атак|рух\w*\s+поїзд\w*\s+(?:відновлено|відкрито)|открыт\w* движени|возобновлен\w* движени|запущено движение")
+# National statements that regional administrations repost: they mention missiles or cities but report no strike.
+STATEMENT_RX = re.compile(
+    r"не зафіксовано\s+(?:\S+\s+){0,2}ракетн|наш\w*\s+(?:\S+\s+)?ракет|українськ\w*\s+(?:\S+\s+)?fp-\d|наша балістична"
+    r"|говорив із президент|розмов\w* з президент|уряд\w*\s+(?:додатково\s+)?спрямову|ризик масованої атаки|готують нові (?:ракетні )?удари"
+    r"|на більшості напрямків фронту")
+# Unit self-promotion with no specific strike (no place or time named) is dropped; any post reporting a specific strike stays.
+UNIT_PROMO_RX = re.compile(r"^\W*(?:бь[её]м на поражение|работа(?:ют)? (?:наших|расчет))")
+# Summaries: governor roundups, morning/weekly summaries, settlement tallies. Counted once, never alert.
+SUMMARY_RX = re.compile(
+    r"^\W*[а-яіїєґ'’ʼ-]+щина\s+\d{1,2}\s+[а-яіїє]+\s+\d{1,2}[:.]\d{2}"
+    r"|на ранок \d|станом на ранок|сводк\w* об оперативной обстановке"
+    r"|(?:упродовж|протягом|за)\s+минул\w*\s+тиж|за тиждень|за прошедшую неделю|за неделю"
+    r"|(?:понад|майже|близько)\s+\d+\s+раз\w*\s+(?:\S+\s+){0,2}атакува|внаслідок атак на (?:область|[\w'’ʼ-]+щину)"
+    r"|від\s?початку доби \d|з початку доби \d"
+    r"|(?:протягом|упродовж) дня\s+(?:\S+\s+){0,3}атакува\w*\s+(?:\S+\s+)?(?:райони|громади|населен)"
+    r"|\d+\s+удар\w*\s+по\s+\d+\s+населен|порушу\w*\s+(?:\S+\s+)?перемир|нарушает\s+(?:\S+\s+)?перемир", re.M)
+# "Explosion heard": a short post that names an explosion but no hit, damage, casualties, target or district.
+FOOTER_RX = re.compile(r"(?:надіслати новину|надіслати новину|підписатись|підписатися|підписуйтесь|ми в\s*📲|whatsapp|instagram|@\w+bot).*", re.S)
+HIT_DETAIL_RX = re.compile(
+    r"влуч|попадан|пошкодж|поврежд|руйн|разруш|пожеж|пожар|горить|горят|горі|загоран|постраждал|пострадав|поранен|ранен"
+    r"|загин|загибл|погиб|район|будин|будівл|дом\b|підприєм|предприят|об.єкт|авто|машин|\bкаб|ракет|шахед|герань|fpv|фпв|дрон|бпла|молні")
+
+
+def is_heard(text):
+    t = FOOTER_RX.sub("", (text or "").lower()).strip()
+    return len(t) <= 120 and bool(re.search(r"вибух|взрыв|прил[іе]т|бахкає|гучно", t)) and not HIT_DETAIL_RX.search(t)
+
+
+# Late news about an older strike: deaths in hospital, "yesterday", fire put out, a rising death toll.
+LATE_RX = re.compile(
+    r"\bвчора\b|\bучора\b|вчорашн|учорашн|напередодні|\bвчера\b|вчерашн"
+    r"|помер(?:ла|ли)?\s+(?:\S+\s+){0,3}(?:у|в)\s+лікарн|(?:у|в) лікарні помер|скончал\w*\s+в больниц"
+    r"|пожеж\w*\s+(?:\S+\s+){0,8}ліквідовано|ліквідовано пожеж"
+    r"|(?:кількість|число) (?:загиблих|погибших)\s+(?:\S+\s+){0,3}(?:зросла|збільшилась|возросло|увеличилось)"
+    r"|(?:зросла|збільшилась)\s+кількість загиблих|до \d+ (?:людей )?(?:зросла|збільшилась) кількість загиблих"
+    r"|стало відомо про загибель ще|ще (?:одн\w+|\d+) (?:загибл|тіл)")
+
 # An impact must also name an attack: plain fires, accidents and crime news don't count.
 ATTACK_RX = re.compile(
     r"атак|удар|обстріл|обстрел|вибух|взрыв|прил[іе]т|влучан|влучил|попадан|обломк|уламк|бпла|дрон|ракет|\bкаб|шахед|герань"
@@ -86,7 +128,7 @@ WEAPONS = [(n, re.compile(r)) for n, r in WEAPONS]
 
 def classify(text, role):
     t = text.lower()
-    if not t or SKIP_RX.search(t) or len(t) > 1500:
+    if not t or SKIP_RX.search(t) or STATEMENT_RX.search(t) or UNIT_PROMO_RX.search(t) or len(t) > 1500:
         return None
     impact = bool(IMPACT_RX.search(t))
     threat = bool(THREAT_RX.search(t))
@@ -286,15 +328,22 @@ def fmt_times(dt, tzs):
 def report_from_post(post, ch_cfg, kind):
     text = post["text"]
     places = find_places(text)
-    if not places and ch_cfg.get("default_place"):
-        p = place_by_key(ch_cfg["default_place"])
-        places = [p] if p else []
+    home = place_by_key(ch_cfg["default_place"]) if ch_cfg.get("default_place") else None
+    if home and text.count(",") >= 5:
+        # long comma lists of settlements are the channel's own oblast (a village named Рівне is not Rivne city)
+        places = [p for p in places if p["region"] == home["region"]] or [home]
+    if not places and home:
+        places = [home]
+    t = text.lower()
     return {
         "ch": post["ch"], "id": post["id"], "t": post["t"], "kind": kind, "role": ch_cfg.get("role"),
         "url": post.get("url") or f"https://t.me/{post['ch']}/{post['id']}", "media": post.get("media"), "thumb": post.get("thumb"),
         "text": text[:400], "places": places[:3],
         "targets": tags(text, TARGETS), "weapons": tags(text, WEAPONS),
         "district": zp_district(text),
+        "summary": bool(SUMMARY_RX.search(t)),
+        "late": bool(LATE_RX.search(PENDING_RX.sub(" ", t))),
+        "heard": is_heard(text),
     }
 
 
@@ -310,6 +359,8 @@ FOLLOWUP_RX = re.compile(
     r"\bupdate\b|aftermath|death toll (?:rises|rose|has risen)",
     re.I | re.M)
 FOLLOWUP_HOURS = 6
+LATE_HOURS = 36     # "died in hospital", "yesterday's attack": join a strike up to 36 h old
+SUMMARY_HOURS = 14  # governor roundups cover the last half day
 
 
 # First reports often say "consequences are being clarified"; that is not a follow-up.
@@ -319,6 +370,56 @@ PENDING_RX = re.compile(r"[^.!?\n]*(?:уточню|уточня|з.ясову|в
 def is_followup(text):
     return bool(FOLLOWUP_RX.search(PENDING_RX.sub(" ", text or "")))
 WEB_MERGE_MIN = 180  # website articles trail Telegram by up to a few hours
+
+
+def text_sig(text):
+    """Signature of a post's wording, to spot the same statement reposted by several channels."""
+    t = re.sub(r"[^\w]+", "", (text or "").lower())
+    return t[:140] if len(t) >= 80 else None
+
+
+def mark_broadcast(events, sigs, rep, home_region, now, hours=6):
+    """True if this post repeats, word for word, a post from a channel in another region (a national statement).
+    The earlier copies are marked too, so they stop counting as strikes."""
+    sig = text_sig(rep.get("text"))
+    if not sig:
+        return False
+    for k in [k for k, v in sigs.items() if now - parse_t(v["t"]) > timedelta(hours=24)]:
+        del sigs[k]
+    prev = sigs.get(sig)
+    if not prev:
+        sigs[sig] = {"ch": rep["ch"], "t": rep["t"], "region": home_region}
+        return False
+    if prev["ch"] == rep["ch"] or prev.get("region") == home_region or \
+            abs((parse_t(rep["t"]) - parse_t(prev["t"])).total_seconds()) > hours * 3600:
+        return False
+    for ev in events:
+        for r in ev["reports"]:
+            if text_sig(r.get("text")) == sig:
+                r["broadcast"] = True
+    return True
+
+
+def reflag_events(events):
+    """One-off after the 24 Dec rules: drop stored posts the new filters skip, flag summaries and late news."""
+    out = []
+    for e in events:
+        keep = []
+        for r in e["reports"]:
+            if r.get("role") not in ("web", None) and classify(r["text"], r.get("role")) is None:
+                continue
+            t = r["text"].lower()
+            if SUMMARY_RX.search(t):
+                r["summary"] = True
+            if LATE_RX.search(PENDING_RX.sub(" ", t)):
+                r["late"] = True
+            if is_heard(r["text"]):
+                r["heard"] = True
+            keep.append(r)
+        if keep:
+            e["reports"] = keep
+            out.append(e)
+    return out
 
 
 def regroup_followups(events, merge_min, merge_news_min=45):
@@ -360,17 +461,22 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
     """
     t = parse_t(rep["t"])
     fu = is_followup(rep.get("text"))
+    late, summ = rep.get("late"), rep.get("summary")
+    hours = LATE_HOURS if late else SUMMARY_HOURS if summ else FOLLOWUP_HOURS
     for pl in rep["places"]:
         hit = None
-        if fu:
-            # attach to the latest earlier event at this place within FOLLOWUP_HOURS, any channel
+        if fu or late or summ:
+            # attach to the latest earlier event at this place within the window, any channel
             for ev in reversed(events):
-                if ev["place_key"] == pl["key"] and timedelta(0) <= t - parse_t(ev["first_t"]) <= timedelta(hours=FOLLOWUP_HOURS):
+                if ev["place_key"] == pl["key"] and timedelta(0) <= t - parse_t(ev["first_t"]) <= timedelta(hours=hours):
                     hit = ev
                     break
             if hit:
                 r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media", "thumb")}
                 r["followup"] = True
+                for k in ("late", "summary", "heard"):
+                    if rep.get(k):
+                        r[k] = True
                 if r["url"] not in {x["url"] for x in hit["reports"]}:
                     hit["reports"].append(r)
                     hit["followups"] = hit.get("followups", 0) + 1
@@ -389,6 +495,9 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                 hit = ev
             break  # only compare with the latest event at that place
         r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media", "thumb")}
+        for k in ("late", "summary", "broadcast", "heard"):
+            if rep.get(k):
+                r[k] = True
         if hit:
             hit["reports"].append(r)
             hit["last_t"] = max(hit["last_t"], rep["t"])
@@ -413,17 +522,32 @@ TRIGGER_ROLES = {"local", "official", "airforce", "russia_official"}
 CASUALTY_RX = re.compile(r"загин|загибл|погиб|жертв|вбит|убит")  # deaths ping instantly; injuries go to the rollup
 
 
+# "no dead or injured", "без загиблих": not a death report
+NO_CASUALTY_RX = re.compile(r"загибл\w*\s+(?:(?:та|і|й)\s+\S+\s+)?(?:немає|нема|не виявлено)|без (?:жертв|загибл\w*)|обійшлося без|погибш\w*\s+(?:и\s+\S+\s+)?нет")
+NOT_ALERTABLE = ("followup", "late", "summary", "broadcast")
+# A missile counts as a strike on the city only when the post says it hit or struck something.
+MISSILE_HIT_RX = re.compile(
+    r"(?:ракет|балістик|баллистик|іскандер|искандер|кинджал|кинжал|х-\d)\w*\s+(?:\S+\s+){0,5}?(?:удар|влуч|атак|прилет|приліт|вибух|поціл|вдари|упал|впал)"
+    r"|(?:удар|влуч|атак|вдари|обстріля|обстреля)\w*\s+(?:\S+\s+){0,5}?(?:ракет|балістик|баллистик|іскандер|искандер|кинджал|кинжал)")
+
+
 def trigger_reports(ev):
     return [r for r in ev["reports"] if r.get("role") in TRIGGER_ROLES]
+
+
+def alertable_reports(ev):
+    """Trigger-channel reports of a NEW strike: not follow-ups, late news, summaries or reposted statements."""
+    return [r for r in trigger_reports(ev) if not any(r.get(k) for k in NOT_ALERTABLE)]
 
 
 def event_major(ev):
     """Why an event deserves an instant ping on its own (empty list = rollup only)."""
     why = []
-    txt = " ".join(r["text"].lower() for r in trigger_reports(ev))
+    reps = alertable_reports(ev)
+    txt = NO_CASUALTY_RX.sub(" ", " ".join(r["text"].lower() for r in reps))
     if CASUALTY_RX.search(txt):
         why.append("deaths reported")
-    if "missile" in ev.get("weapons", []) and ev.get("city"):
+    if ev.get("city") and any(MISSILE_HIT_RX.search(r["text"].lower()) for r in reps):
         why.append(f"missile / ballistic strike on {ev['city']}")
     return why
 
@@ -435,8 +559,8 @@ def detect(events, state, cfg, now):
     max_age = timedelta(minutes=s.get("alert_max_age_minutes", 90))
     alerts = []
     by_region = {}
-    # events need a report from a trigger channel (local / official / Air Force / Russian officials)
-    events = [e for e in events if trigger_reports(e)]
+    # events need a report of a new strike from a trigger channel (local / official / Air Force / Russian officials)
+    events = [e for e in events if alertable_reports(e)]
     for ev in events:
         by_region.setdefault((ev["country"], ev["region"]), []).append(ev)
     series_state = state.setdefault("series", {})
@@ -447,7 +571,7 @@ def detect(events, state, cfg, now):
             continue
         recent = [e for e in evs if latest - parse_t(e["first_t"]) <= win]
         majors = sorted({w for e in recent for w in event_major(e)})
-        chans = {r["ch"] for e in recent for r in trigger_reports(e)}
+        chans = {r["ch"] for e in recent for r in alertable_reports(e)}
         series_ok = len(recent) >= s.get("region_min_impacts", {}).get(region, s["min_impacts"]) and len(chans) >= 2
         key = f"{country}|{region}"
         st = series_state.get(key)
@@ -478,7 +602,7 @@ def detect(events, state, cfg, now):
     wwin = timedelta(minutes=s.get("wave_window_minutes", 60))
     fresh = [e for e in events if now - parse_t(e["first_t"]) <= wwin]
     regions = sorted({e["region"] for e in fresh})
-    wave_posts = {r["url"] for e in fresh for r in trigger_reports(e)}
+    wave_posts = {r["url"] for e in fresh for r in alertable_reports(e)}
     if len(wave_posts) < 2:
         regions = []  # one post naming many places is not a wave
     last_wave = state.get("wave_last")
@@ -900,6 +1024,11 @@ def main():
         events = regroup_followups(events, cfg["series"]["merge_minutes"], cfg["series"].get("merge_minutes_news", 45))
         state["followups_regrouped"] = True
         print(f"regrouped follow-up posts: {n0} -> {len(events)} events")
+    if not state.get("review2_reflagged"):
+        n0 = len(events)
+        events = reflag_events(events)
+        state["review2_reflagged"] = True
+        print(f"re-flagged stored events with the 24 Dec rules: {n0} -> {len(events)} events")
     threats = load("threats.json", {"threats": []})["threats"]
     for t in threats:  # tag older warnings too
         if "avn" not in t:
@@ -937,6 +1066,10 @@ def main():
                 continue
             rep = report_from_post(p, ch, kind)
             if kind == "impact":
+                home = place_by_key(ch["default_place"]) if ch.get("default_place") else None
+                if ch.get("role") in TRIGGER_ROLES and \
+                        mark_broadcast(events, state.setdefault("sigs", {}), rep, home and home["region"], now):
+                    continue  # a national statement reposted across regions, not a strike
                 add_to_events(events, rep, cfg["series"]["merge_minutes"],
                               cfg["series"].get("merge_minutes_news", 45))
             else:
@@ -1044,7 +1177,10 @@ def main():
     for a in alerts:
         text = render_alert(a, cfg, dash)
         history.append({"t": iso(now), "type": a["type"], "region": a.get("region"),
-                        "regions": a.get("regions"), "count": a["count"]})
+                        "regions": a.get("regions"), "count": a["count"], "why": a.get("why", []),
+                        "posts": [{"url": r["url"], "ch": r["ch"], "t": r["t"], "place": e.get("city") or e.get("region"),
+                                   "text": r["text"][:120]}
+                                  for e in a["events"][-6:] for r in alertable_reports(e)[:2]]})
         if dry or not (token and chat):
             print("---- ALERT (not sent) ----\n" + text)
             continue

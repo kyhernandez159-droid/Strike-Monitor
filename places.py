@@ -181,12 +181,29 @@ def _is_region_word(t, start):
     return w.endswith(_ADJ_ENDINGS)
 
 
+# Phrases that name a place without saying it was hit. They are blanked before matching.
+_MASK_RX = re.compile(
+    # launch points: "з Орла прилетів", "из Курска запустили"
+    r"\b(?:з|із|зі|из|с|со)\s+[\w'’ʼ-]+(?=(?:\s+[\w'’ʼ-]+){0,2}\s+(?:прилет|приліт|запущ|запуск|вилет|взлет|злет|летів|летіл|летит))"
+    r"|з напрямк\w*:?\s+[\w'’ʼ-]+(?:,\s*[\w'’ʼ-]+)*"
+    # front directions: "на Днепропетровском направлении", "на Запорізькому напрямку"
+    r"|[\w'’ʼ-]+(?:ському|ськім|ском|ском)\s+(?:напрям\w*|направлени\w*)"
+    # villages whose names contain a city or oblast word
+    r"|черкаськ\w*\s+лозов\w*|черкасск\w*\s+лозов\w*")
+# Samara in Russia vs the Samara river / Samarivskyi district near Dnipro
+_DNIPRO_CTX = re.compile(r"дніпр|днепр|самарівськ|самаровск|самарськ\w* (?:район|громад)|новомосковськ")
+# an oblast adjective counts only when it is followed by an oblast-type word ("Харківська область", "Сумської ОВА")
+_REGION_ADJ_NEXT = re.compile(r"\s+(?:обл|област|громад|ова\b|ода\b|мва\b|район|військов|адміністрац|влад|рад|напрям|кра[йїюяе]|республ|окру|міст|мост|півостр|полуостр|узбереж|побереж)")
+
+
 def find_places(text):
     """All places named in text, cities first, de-duplicated, in text order."""
-    t = text.lower()
+    t = _MASK_RX.sub(lambda m: " " * len(m.group(0)), text.lower())
     hits = []
     for c, rx in _CITY_RX:
         if c[0] in _NEEDS_CTX and bool(_LENINGRAD_CTX.search(t)) != _NEEDS_CTX[c[0]]:
+            continue
+        if c[0] == "samara" and _DNIPRO_CTX.search(t):
             continue
         for m in rx.finditer(t):
             if not _is_region_word(t, m.start()):
@@ -196,9 +213,13 @@ def find_places(text):
     for r, rx in _REGION_RX:
         if r[1] in city_regions:
             continue
-        m = rx.search(t)
-        if m:
+        for m in rx.finditer(t):
+            w = _WORD.match(t, m.start())
+            w = w.group(0) if w else ""
+            if "щин" not in w and w.endswith(_ADJ_ENDINGS) and not _REGION_ADJ_NEXT.match(t, m.start() + len(w)):
+                continue  # "Черкаська Лозова", "Черкасского" (a village), not the oblast
             hits.append((m.start(), _place(r[0], r[1], r[2], r[3])))
+            break
     hits.sort(key=lambda h: h[0])
     seen, out = set(), []
     for _, p in hits:

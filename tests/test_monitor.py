@@ -424,3 +424,44 @@ class TestTallyMissileWords(unittest.TestCase):
         self.assertEqual(m.parse_tally(t)["missiles_launched"], 3)
         t2 = "противник атакував 2 крилатими ракетами Х-101 та 5 ракетами, 90 ударними БпЛА. збито/подавлено 80"
         self.assertEqual(m.parse_tally(t2)["missiles_launched"], 7)
+
+
+class TestReview2Rules(unittest.TestCase):
+    pl = {"key": "kyiv", "city": "Kyiv", "region": "Kyiv city", "country": "UA", "lat": 0, "lon": 0}
+
+    def ev(self, text, **flags):
+        r = dict({"ch": "VA_Kyiv", "role": "official", "text": text, "url": "u", "t": "2026-12-22T08:00:00Z"}, **flags)
+        return {"city": "Kyiv", "region": "Kyiv city", "weapons": ["missile"], "reports": [r]}
+
+    def test_statements_dropped(self):
+        self.assertIsNone(m.classify("Українська FP-7 – наша балістична ракета – сьогодні була застосована проти російської військової цілі.", "official"))
+        self.assertIsNone(m.classify("Станом на цей час від початку доби не зафіксовано російських ракетних ударів, застосування авіабомб.", "official"))
+        self.assertIsNone(m.classify("Вибух не пов'язаний з атакою росії на Запоріжжя", "local"))
+
+    def test_missile_needs_hit(self):
+        self.assertEqual(m.event_major(self.ev("Росіяни готують нові удари, можливий удар по столиці")), [])
+        self.assertTrue(m.event_major(self.ev("Вибухи в столиці. Київ під атакою балістики.")))
+        self.assertEqual(m.event_major(self.ev("Пошкоджено гуртожиток. Загиблих та постраждалих немає.")), [])
+
+    def test_flags(self):
+        rep = m.report_from_post({"ch": "x", "id": 1, "t": "2026-12-22T05:30:00Z",
+                                  "text": "Дніпропетровщина 22 грудня 7:30  Загинула людина, одна травмована."}, {"role": "official"}, "impact")
+        self.assertTrue(rep["summary"])
+        rep = m.report_from_post({"ch": "x", "id": 2, "t": "2026-12-23T19:00:00Z",
+                                  "text": "У лікарні померла 52-річна херсонка, яку сьогодні атакували дроном."}, {"role": "official"}, "impact")
+        self.assertTrue(rep["late"])
+        self.assertEqual(m.event_major(self.ev("Помер ще один постраждалий внаслідок вчорашньої атаки", late=True)), [])
+
+    def test_broadcast(self):
+        sigs, events = {}, []
+        txt = "Уряд повідомляє про важливе рішення щодо підтримки громад у двадцяти областях країни сьогодні вранці, пошкоджено"
+        now = m.parse_t("2026-12-22T09:00:00Z")
+        a = {"ch": "VA_Kyiv", "t": "2026-12-22T08:17:00Z", "text": txt}
+        b = {"ch": "poltavskaoda", "t": "2026-12-22T08:42:00Z", "text": txt}
+        self.assertFalse(m.mark_broadcast(events, sigs, a, "Kyiv city", now))
+        self.assertTrue(m.mark_broadcast(events, sigs, b, "Poltava", now))
+
+    def test_places(self):
+        self.assertEqual(find_places("У селі Черкаська Лозова Харківського району"), [])
+        self.assertEqual([p["key"] for p in find_places("цей з Орла прилетів")], [])
+        self.assertEqual(find_places("арка Кримського мосту деформована")[0]["region"], "Crimea")

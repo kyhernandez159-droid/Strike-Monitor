@@ -122,12 +122,13 @@ a { color: #84b9f3; }
     <div class="card tile" id="k-int"><div class="l" id="int-head">Intensity · selected range vs same hours, last 14 days</div>
       <div class="int-row"><div class="badge" id="int-badge">–</div><div><div class="v" id="int-n">–</div><div class="l" id="int-sub"></div></div>
         <svg id="int-spark" class="spark" viewBox="0 0 150 40" preserveAspectRatio="none" aria-label="Same window on each of the last 14 days"></svg></div>
-      <div class="l" id="int-regs"></div></div>
-    <div class="card tile" id="k-last"><div class="l">Last impacts reported (local / official channels)</div><div id="last-list" class="last-list">–</div></div>
+      <div class="l" id="int-regs"></div>
+      <div class="l" style="margin-top:4px;font-style:italic">Measures how much city channels report, not total fire. For war-wide volume use the official picture.</div></div>
+    <div class="card tile" id="k-last"><div class="l">Last impacts reported (local / official channels, explosions heard left out)</div><div id="last-list" class="last-list">–</div></div>
     <div class="card tile" id="k-gs"><div class="l" id="gs-head">Official daily picture (General Staff, countrywide)</div><div id="gs-body" class="gs-grid">–</div></div>
   </div>
   <div class="tiles">
-    <div class="card tile"><div class="v" id="t-imp">–</div><div class="l">Impact events reported</div></div>
+    <div class="card tile"><div class="v" id="t-imp">–</div><div class="l" id="t-imp-l">Impact reports (city channels)</div></div>
     <div class="card tile"><div class="v" id="t-reg">–</div><div class="l">Regions hit</div></div>
     <div class="card tile"><div class="v" id="t-city">–</div><div class="l">Cities hit</div></div>
     <div class="card tile"><div class="v" id="t-thr">–</div><div class="l">Drone / missile tracks (Air Force + local)</div></div>
@@ -160,6 +161,10 @@ a { color: #84b9f3; }
         <label><input type="checkbox" id="tr-on"> translate to English</label> <span id="tr-note"></span></div>
       <div class="feed"><table id="feed"></table></div></div>
   </div>
+
+  <div class="card" style="grid-column: span 12"><h2>Lead opportunities <span class="muted" style="font-weight:400;font-size:12px">· photo and video reports in the selected range with no GeoConfirmed point within 10 km since the day before. Check X by hand and GeoConfirmed before you start.</span>
+    <button class="copy" id="copy-leads">Copy as SIERRA leads</button></h2>
+    <div class="scroll" style="max-height:340px;overflow:auto"><table id="leads"></table></div></div>
 
   <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
     <div class="muted" style="font-size:12px">Source: Air Force morning summaries. Drones only where missile count is not given.</div></div>
@@ -273,7 +278,7 @@ async function load() {
 }
 const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
 
-const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}${r.followup ? '<br><span class="muted" title="Aftermath or update about a strike already reported here, not a new strike">↪ follow-up</span>' : ''}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}${r.followup ? '<br><span class="muted" title="Aftermath or update about a strike already reported here, not a new strike">↪ follow-up</span>' : ''}${r.summary ? '<br><span class="muted" title="Governor or daily summary: counted once, never alerts">Σ summary</span>' : ''}${r.late ? '<br><span class="muted" title="News about an older strike (yesterday, died in hospital)">late news</span>' : ''}${r.heard && !r.followup ? '<br><span class="muted" title="Explosion heard; no hit, damage or casualties named">explosion heard</span>' : ''}${r.broadcast ? '<br><span class="muted" title="Same statement posted by channels in several regions: not a strike">reposted statement</span>' : ''}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
       <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}${avnNote(e) ? '<br><span class="muted">' + esc(avnNote(e)) + '</span>' : ''}</td></tr>
       <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt" data-k="${esc(r.url)}">${rtHtml(r)}</div></div></td>`;
 let showOlder = false;
@@ -347,7 +352,9 @@ function render() {
     if (e.city) cities[e.city] = (cities[e.city] || 0) + 1;
     (e.targets.length ? e.targets : ['not stated']).forEach(t => targets[t] = (targets[t] || 0) + 1);
   });
-  $('#t-imp').textContent = ev.length;
+  const heardN = ev.filter(e => isTrig(e) && isHeard(e)).length;
+  $('#t-imp').textContent = ev.length - heardN;
+  $('#t-imp-l').textContent = `Impact reports (city channels), plus ${heardN} explosion(s) heard with no damage named`;
   $('#per-day-scope').textContent = region ? '· ' + region : '';
   $('#t-reg').textContent = Object.keys(regions).length;
   $('#t-city').textContent = Object.keys(cities).length;
@@ -424,15 +431,22 @@ function render() {
   $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
     [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
 
-  $('#alerts').innerHTML = '<tr><th>Sent</th><th>Type</th><th>Where</th><th class="n">Events</th></tr>' +
+  $('#alerts').innerHTML = '<tr><th>Sent</th><th>Type</th><th>Where</th><th class="n">Events</th><th>Why</th></tr>' +
     [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>
-      <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td></tr>`).join('');
+      <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td>
+      <td>${esc((a.why || []).join('; '))}${(a.posts || []).slice(0, 3).map(p => ` <a href="${p.url}" target="_blank">${esc(p.ch)}</a>`).join('')}</td></tr>`).join('');
+  drawLeads(ev);
   drawCharts();
 }
 
 // ---------------- intensity, last impacts, official daily picture
 const TRIG = new Set(['local', 'official', 'airforce', 'russia_official']);
-const isTrig = e => e.reports.some(r => TRIG.has(r.role));
+// a report of a strike from a trigger channel: reposted national statements and late news don't count
+const trigRep = r => TRIG.has(r.role) && !r.broadcast && !r.late;
+const isTrig = e => e.reports.some(trigRep);
+// "explosion heard": every trigger report is a bare "Вибух" with no hit, damage or casualties named
+const isHeard = e => e.reports.filter(trigRep).every(r => r.heard);
+const isConfirmed = e => isTrig(e) && !isHeard(e);
 const median = a => { const b = [...a].sort((x, y) => x - y), n = b.length; return n ? (n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2) : 0; };
 const LEVELS = [['Quiet', '▽', '#8b949e'], ['Normal', '●', '#c9d1d9'], ['Elevated', '▲', '#d29922'], ['High', '▲▲', css('--critical') || '#eb6263']];
 function level(cur, med) {
@@ -442,7 +456,7 @@ function level(cur, med) {
 function drawIntensity(since, until, inReg) {
   const end = Math.min(until, Date.now()), L = end - since, H = 3600e3;
   const histFrom = D.state.history_from ? Date.parse(D.state.history_from) : Math.min(...D.events.events.map(e => Date.parse(e.first_t)));
-  const base = D.events.events.filter(e => isTrig(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district));
+  const base = D.events.events.filter(e => isConfirmed(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district));
   const cnt = (a, b, f = () => true) => base.filter(e => { const t = Date.parse(e.first_t); return t >= a && t < b && f(e); }).length;
   const daily = L > 24 * H + 120e3;                   // up to 24 h: same hours of day; longer: per-day rate vs prior days
   const shifts = [];
@@ -484,12 +498,31 @@ function drawIntensity(since, until, inReg) {
 function ago(t) { const m = Math.round((Date.now() - Date.parse(t)) / 60000);
   return m < 60 ? m + ' min ago' : m < 48 * 60 ? Math.floor(m / 60) + ' h ' + (m % 60) + ' m ago' : Math.floor(m / 1440) + ' d ago'; }
 function drawLast(inReg) {
-  const last = D.events.events.filter(e => isTrig(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district))
+  const last = D.events.events.filter(e => isConfirmed(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district))
     .sort((a, b) => b.first_t.localeCompare(a.first_t)).slice(0, 4);
   $('#last-list').innerHTML = last.length ? last.map(e => { const r = (e.reports.find(x => TRIG.has(x.role)) || e.reports[0]);
     return `<div class="${Date.now() - Date.parse(e.first_t) < 3600e3 ? 'fresh' : ''}"><span class="ago">${ago(e.first_t)}</span>
       <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${e.followups ? ' (' + e.followups + ' follow-up)' : ''}${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span></span></div>`; }).join('')
     : '<span class="muted">None for this filter</span>';
+}
+function drawLeads(ev) {
+  const rows = [];
+  ev.filter(e => e.lat != null && e.city).forEach(e => {
+    const dayBefore = new Date(Date.parse(e.first_t) - 864e5).toISOString();
+    if (gcNear(e.lat, e.lon, dayBefore, 10)) return;
+    const reps = e.reports.filter(r => r.media && r.role !== 'web' && !r.broadcast && !r.summary && !r.late);
+    if (!reps.length) return;
+    const r = reps.find(x => x.media === 'video') || reps[0];
+    rows.push({e, r, score: (r.media === 'video' ? 2 : 1) + (e.confirm && e.confirm.official ? 1 : 0) + Math.min(2, reps.length - 1)});
+  });
+  rows.sort((a, b) => b.score - a.score || b.r.t.localeCompare(a.r.t));
+  const top = rows.slice(0, 25);
+  $('#leads').innerHTML = '<tr><th>Media</th><th>Your time</th><th>Location</th><th>Source</th><th>Text</th></tr>' + (top.length ? top.map(({e, r}) =>
+    `<tr><td>${thumbCell(r)}</td><td class="nw">${fmt(r.t)}</td><td>${esc(e.city)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+     <td><a href="${r.url}" target="_blank">${esc(r.ch)}/${r.id}</a>${r.archive ? ` · <a href="${r.archive}" target="_blank">archive</a>` : ''}</td>
+     <td>${esc(r.text.slice(0, 140))}</td></tr>`).join('') : '<tr><td colspan="5" class="muted">No un-geolocated photo or video reports in this range</td></tr>');
+  $('#copy-leads').onclick = () => navigator.clipboard.writeText(top.map(({e, r}) =>
+    [r.url, 'Telegram', r.t, e.city + ', ' + e.country, r.archive || ''].join('\t')).join('\n'));
 }
 function drawGS() {
   const days = Object.keys(D.gs || {}).sort();
