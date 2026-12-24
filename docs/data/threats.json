@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:50:22Z",
+"updated":"2026-12-24T10:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,46 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T10:53:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207297",
-"text":"Реактивний повз Вільнянськ йде на Михайлівку/Люцерну"
-},
-{
-"t":"2026-12-17T10:53:58+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241422",
-"text":"🏍 БпЛА на Михайлівку від Вільнянська"
-},
-{
-"t":"2026-12-17T10:51:26+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105723",
-"text":"🏍 Реактивний БпЛА на Житомир з півночі."
 },
 {
 "t":"2026-12-17T11:00:06+00:00",
@@ -64372,6 +64332,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/248372",
 "text":"Канівське – уважно по FPV"
+},
+{
+"t":"2026-12-24T10:52:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216184",
+"text":"Невстановлений БпЛА Острів"
+},
+{
+"t":"2026-12-24T10:55:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216185",
+"text":"Акустика ФПВ Космос/Піски"
+},
+{
+"t":"2026-12-24T10:53:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248374",
+"text":"Виліз невстановлений БпЛА над Островом"
 }
 ]
 }
