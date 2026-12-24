@@ -6,7 +6,7 @@
 "suspilnezaporizhzhya":66705,
 "yuzhny_front_ZOV":29184,
 "kpszsu":107439,
-"suspilnenews":81532,
+"suspilnenews":81533,
 "astrapress":134818,
 "zoda_gov_ua":70312,
 "synegubov":28908,
@@ -35,7 +35,7 @@
 "odesa_infoo":80397,
 "vitaliy_klitschko":8524,
 "suspilnesumy":50026,
-"suspilnemykolaiv":81277,
+"suspilnemykolaiv":81278,
 "suspilnepoltava":56961,
 "poltavskaODA":79738,
 "suspilnecherkasy":78274,
@@ -45,7 +45,7 @@
 "kurskadm":114579,
 "ivan_fedorov_zp":49524,
 "prozaporizhzhia":5666,
-"AMK_Mapping":42450,
+"AMK_Mapping":42451,
 "GeneralStaffZSU":43269
 },
 "series":{
@@ -576,8 +576,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T08:15:40Z",
-"errors":[],
+"last_run":"2026-12-24T08:20:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-24T07:20:35Z",
 "archive_queue":[],
 "archived":{
