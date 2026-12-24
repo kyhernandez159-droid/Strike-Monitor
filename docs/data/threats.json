@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T20:35:17Z",
+"updated":"2026-12-24T20:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68857,6 +68857,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248430",
 "text":"«Молнія» на Біленьке з півдня"
+},
+{
+"t":"2026-12-24T20:37:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216257",
+"text":"Молнія від Новосергіївки на Новослобідку"
+},
+{
+"t":"2026-12-24T20:35:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248433",
+"text":"«Молнія» з півдня на Розумівку та ще одна в районі Новосергіївики"
 }
 ]
 }
