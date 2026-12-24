@@ -3,7 +3,7 @@
 "eyes_everywhere_ua":216214,
 "operatyvnohlep":248396,
 "info_zp":180378,
-"suspilnezaporizhzhya":66717,
+"suspilnezaporizhzhya":66718,
 "yuzhny_front_ZOV":29188,
 "kpszsu":107441,
 "suspilnenews":81546,
@@ -317,8 +317,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T13:15:19Z",
-"errors":[],
+"last_run":"2026-12-24T13:16:12Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-24T12:35:17Z",
 "archive_queue":[],
 "archived":{
