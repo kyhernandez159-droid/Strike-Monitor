@@ -25,11 +25,11 @@
 "exilenova_plus":36320,
 "bazabazon":51983,
 "shot_shot":103556,
-"suspilne_kharkiv":109236,
+"suspilne_kharkiv":109246,
 "kharkivlife":163962,
 "ihor_terekhov":5246,
-"suspilnednipro":76032,
-"dnepr_operativ":120450,
+"suspilnednipro":76033,
+"dnepr_operativ":120451,
 "vilkul":19223,
 "suspilneodesa":85033,
 "odesa_infoo":80416,
@@ -61,7 +61,7 @@
 "rybar":85583,
 "dva_majors":103909,
 "wargonzo":39251,
-"voenacher":99946,
+"voenacher":99948,
 "Brigada_VARYAG":600,
 "sashakots":66654
 },
@@ -338,7 +338,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T16:35:21Z",
+"last_run":"2026-12-24T16:40:24Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
