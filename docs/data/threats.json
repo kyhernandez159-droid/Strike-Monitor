@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T06:45:20Z",
+"updated":"2026-12-24T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1282,60 +1282,6 @@
 ],
 "url":"https://t.me/kpszsu/105697",
 "text":"💣 КАБ на Суми!"
-},
-{
-"t":"2026-12-17T06:45:29+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207032",
-"text":"І ще один реактивний на Сторчове з Дніпропетровщини"
-},
-{
-"t":"2026-12-17T06:48:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241251",
-"text":"🏍 БпЛА в бік Миролюбівки"
-},
-{
-"t":"2026-12-17T06:49:45+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105698",
-"text":"🏍 Реактивний БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
-},
-{
-"t":"2026-12-17T06:49:45+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105698",
-"text":"🏍 Реактивний БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини"
 },
 {
 "t":"2026-12-17T06:51:16+00:00",
@@ -64749,6 +64695,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248332",
 "text":"Кушугум/Балабине – уважно по FPV"
+},
+{
+"t":"2026-12-24T06:45:51+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78271",
+"text":"Україна має підтвердження, що під час учорашньої масованої атаки деякі російські ракети летіли через повітряний простір Білорусі. Про це повідомив очільник МЗС "
 }
 ]
 }
