@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T00:10:22Z",
+"updated":"2026-12-24T00:15:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,62 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-17T00:11:02+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105633",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА над Синельникове."
-},
-{
-"t":"2026-12-17T00:11:48+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105634",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Іванків."
-},
-{
-"t":"2026-12-17T00:12:35+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105635",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Слобожанське."
-},
-{
-"t":"2026-12-17T00:13:17+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105636",
-"text":"🏍 Вінниччина: Реактивні БпЛА курсом на Тростянець, Липовець."
 },
 {
 "t":"2026-12-17T00:20:45+00:00",
