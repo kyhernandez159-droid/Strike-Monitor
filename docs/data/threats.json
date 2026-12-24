@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T13:10:40Z",
+"updated":"2026-12-24T13:15:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1420,30 +1420,6 @@
 "weapons":[],
 "url":"https://t.me/info_zp/179202",
 "text":"❗ Реактивний над містом\nКАБи в напрямку Запоріжжя"
-},
-{
-"t":"2026-12-17T13:10:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207518",
-"text":"Реактивний на Микільське"
-},
-{
-"t":"2026-12-17T13:14:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207521",
-"text":"Момент збиття реактивного"
 },
 {
 "t":"2026-12-17T13:16:33+00:00",
@@ -64209,6 +64185,34 @@
 ],
 "url":"https://t.me/vitaliy_klitschko/8535",
 "text":"Передав від громади Києва захисникам на найгарячіші напрямки фронту нову партію необхідної допомоги.\n\nЩе 4000 FPV-дронів різних типів поїхали до бійців 11-го ар"
+},
+{
+"t":"2026-12-24T13:12:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216213",
+"text":"Канівське акустика ФПВ"
+},
+{
+"t":"2026-12-24T13:14:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216214",
+"text":"Космос ФПВ"
 }
 ]
 }
