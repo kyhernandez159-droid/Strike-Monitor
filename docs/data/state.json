@@ -13,7 +13,7 @@
 "dnipropetrovskaODA":34262,
 "odeskaODA":23347,
 "VA_Kyiv":23610,
-"chernigivskaODA":33480,
+"chernigivskaODA":33481,
 "khersonskaODA":74152,
 "dsns_telegram":83907,
 "Ukrenergo":5779,
@@ -35,8 +35,8 @@
 "odesa_infoo":80401,
 "vitaliy_klitschko":8535,
 "suspilnesumy":50027,
-"suspilnemykolaiv":81284,
-"suspilnepoltava":56973,
+"suspilnemykolaiv":81285,
+"suspilnepoltava":56974,
 "poltavskaODA":79782,
 "suspilnecherkasy":78285,
 "suspilnekherson":85879,
@@ -324,7 +324,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T14:05:19Z",
+"last_run":"2026-12-24T14:10:23Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
