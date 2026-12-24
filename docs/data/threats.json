@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T21:30:27Z",
+"updated":"2026-12-24T21:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3394,32 +3394,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207824",
 "text":"Є група КАБ на Мостозагін"
-},
-{
-"t":"2026-12-17T21:32:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/208172",
-"text":"Реактивний з Донецька на Гуляйполе"
-},
-{
-"t":"2026-12-17T21:33:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242216",
-"text":"Цей БпЛА на Гасанівку/аеропорт \n\nЙмовірно «Молнія»"
 },
 {
 "t":"2026-12-17T21:36:23+00:00",
@@ -68777,6 +68751,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/248446",
 "text":"Попередньо почули цю Молнію"
+},
+{
+"t":"2026-12-24T21:31:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216274",
+"text":"Зелений/Шевчик акустика ФПВ"
+},
+{
+"t":"2026-12-24T21:34:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216275",
+"text":"Молнія від Лежине на Аеропорт"
+},
+{
+"t":"2026-12-24T21:31:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248447",
+"text":"1/2 Шевчік – акустика FPV"
 }
 ]
 }
