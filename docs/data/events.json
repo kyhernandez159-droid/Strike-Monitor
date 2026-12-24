@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T09:05:19Z",
+"updated":"2026-12-24T09:10:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107000,7 +107000,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248344"
 },
 {
 "ch":"info_zp",
@@ -107010,7 +107011,8 @@
 "text":"🤬 Перемир’я почалося, але небезпека залишається...\nСьогодні були в Балабиному та Біленькому. Попри оголошене перемир’я, ситуація залишається небезпечною. FPV-дрони продовжують літати, і вже зранку було влучання в автівку.\nЯкщо ви раніше евакуювалися з прифронтових населених пунктів і зараз, сподіваючись на перемир’я, хочете повернутися до своїх домівок — не робіть цього, не наражайте себе та своїх",
 "role":"local",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/jqWUpVhJmf3p7Y0DwK4DORw1J0ZAZUK1TbJMPnC0pPy9U9tKsr9sEJVpnDlrfDhph9X_JMkgcFf2gEBPsUxnJYSsPibTfBDzghqM1Yp24d5qf1YfkCi2VWiQxGoBnhfweXLR_qi5EMVoyoc_dnZgHehifHJsuDp6O0zLFlhBURTuHHPzSE05fEXe6qPtPy_Q17pfCt3TfqVBsFpWb3Lw6id_spYm-z343yo5zXmuhHvgvM3LojDXgQ1PIqYDk43Hbv6TnpjFEYIU6fmSviBarte2Ag66rQe8wn2sIJdmxp2BI-d4eLcUVdAsC-7K2drvLLQ3QRCE7PJBn75G_O5bAw"
+"thumb":"https://cdn4.telesco.pe/file/jqWUpVhJmf3p7Y0DwK4DORw1J0ZAZUK1TbJMPnC0pPy9U9tKsr9sEJVpnDlrfDhph9X_JMkgcFf2gEBPsUxnJYSsPibTfBDzghqM1Yp24d5qf1YfkCi2VWiQxGoBnhfweXLR_qi5EMVoyoc_dnZgHehifHJsuDp6O0zLFlhBURTuHHPzSE05fEXe6qPtPy_Q17pfCt3TfqVBsFpWb3Lw6id_spYm-z343yo5zXmuhHvgvM3LojDXgQ1PIqYDk43Hbv6TnpjFEYIU6fmSviBarte2Ag66rQe8wn2sIJdmxp2BI-d4eLcUVdAsC-7K2drvLLQ3QRCE7PJBn75G_O5bAw",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/180341"
 }
 ],
 "district":null,
@@ -107041,7 +107043,8 @@
 "text":"Вибух ймовірно через ці фпв",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/216166"
 },
 {
 "ch":"operatyvnohlep",
@@ -107051,7 +107054,8 @@
 "text":"Вибухи чули в південному районі міста. Попередньо, від FPV",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248347"
 }
 ],
 "district":null,
@@ -107091,6 +107095,34 @@
 "khersonskaODA"
 ]
 }
+},
+{
+"id":"operatyvnohlep/248351/zaporizhzhia",
+"first_t":"2026-12-24T09:09:22+00:00",
+"last_t":"2026-12-24T09:09:22+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248351,
+"t":"2026-12-24T09:09:22+00:00",
+"url":"https://t.me/operatyvnohlep/248351",
+"text":"Повідомляють про вибух у Запоріжжі. Локаційно цілей не фіксувалось.",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248351"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
