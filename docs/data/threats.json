@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:55:19Z",
+"updated":"2026-12-24T11:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,21 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T11:00:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/241431",
-"text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
 },
 {
 "t":"2026-12-17T11:05:40+00:00",
@@ -64374,6 +64359,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248374",
 "text":"Виліз невстановлений БпЛА над Островом"
+},
+{
+"t":"2026-12-24T10:57:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216186",
+"text":"Кам'яне Бекарівка ФПВ"
+},
+{
+"t":"2026-12-24T10:55:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248375",
+"text":"Космос та Піски – актуальна загроза по FPV"
 }
 ]
 }
