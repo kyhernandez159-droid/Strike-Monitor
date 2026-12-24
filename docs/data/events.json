@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T13:05:37Z",
+"updated":"2026-12-24T13:10:40Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107932,18 +107932,20 @@
 {
 "id":"VA_Kyiv/23609/kyiv",
 "first_t":"2026-12-24T12:23:05+00:00",
-"last_t":"2026-12-24T12:23:05+00:00",
+"last_t":"2026-12-24T13:06:08+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"energy"
+],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -107956,13 +107958,25 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23609"
+},
+{
+"ch":"Ukrenergo",
+"id":5779,
+"t":"2026-12-24T13:06:08+00:00",
+"url":"https://t.me/Ukrenergo/5779",
+"text":"❗️У Києві та області зараз діють аварійні відключення світла через російські удари по енергетиці. \n\nПопередньо оприлюднені графіки погодинних відключень наразі не діють.\n\nАварійні відключення будуть скасовані, щойно це дозволить ситуація в енергосистемі.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
+"Ukrenergo",
 "VA_Kyiv"
-]
+],
+"sources":2
 }
 },
 {
@@ -108080,7 +108094,7 @@
 {
 "id":"eyes_everywhere_ua/216211/zaporizhzhia",
 "first_t":"2026-12-24T12:50:52+00:00",
-"last_t":"2026-12-24T12:53:10+00:00",
+"last_t":"2026-12-24T13:06:49+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -108089,7 +108103,9 @@
 "lon":35.139,
 "targets":[],
 "weapons":[
-"drone"
+"drone",
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -108121,11 +108137,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilneodesa",
+"id":85027,
+"t":"2026-12-24T13:06:49+00:00",
+"url":"https://t.me/suspilneodesa/85027",
+"text":"Зеленський повідомив, що від початку доби РФ не завдавала ракетних ударів, не застосовувала авіабомб та не здійснювала масованих дронових атак на Україну.\n\nЗа словами президента, на більшості ділянок фронту ситуація залишається спокійною. Водночас на деяких напрямках російська сторона порушує перемирʼя: завдає ударів FPV, обстрілює з артилерії та стрілецької зброї. Є загиблі та поранені, додав він",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
@@ -108162,6 +108188,68 @@
 "khersonskaODA"
 ]
 }
+},
+{
+"id":"suspilneodesa/85027/region:Donetsk",
+"first_t":"2026-12-24T13:06:49+00:00",
+"last_t":"2026-12-24T13:06:49+00:00",
+"place_key":"region:Donetsk",
+"city":null,
+"region":"Donetsk",
+"country":"UA",
+"lat":48.2,
+"lon":37.7,
+"targets":[],
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilneodesa",
+"id":85027,
+"t":"2026-12-24T13:06:49+00:00",
+"url":"https://t.me/suspilneodesa/85027",
+"text":"Зеленський повідомив, що від початку доби РФ не завдавала ракетних ударів, не застосовувала авіабомб та не здійснювала масованих дронових атак на Україну.\n\nЗа словами президента, на більшості ділянок фронту ситуація залишається спокійною. Водночас на деяких напрямках російська сторона порушує перемирʼя: завдає ударів FPV, обстрілює з артилерії та стрілецької зброї. Є загиблі та поранені, додав він",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
+},
+{
+"id":"suspilneodesa/85027/region:Dnipropetrovsk",
+"first_t":"2026-12-24T13:06:49+00:00",
+"last_t":"2026-12-24T13:06:49+00:00",
+"place_key":"region:Dnipropetrovsk",
+"city":null,
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.3,
+"lon":35.0,
+"targets":[],
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilneodesa",
+"id":85027,
+"t":"2026-12-24T13:06:49+00:00",
+"url":"https://t.me/suspilneodesa/85027",
+"text":"Зеленський повідомив, що від початку доби РФ не завдавала ракетних ударів, не застосовувала авіабомб та не здійснювала масованих дронових атак на Україну.\n\nЗа словами президента, на більшості ділянок фронту ситуація залишається спокійною. Водночас на деяких напрямках російська сторона порушує перемирʼя: завдає ударів FPV, обстрілює з артилерії та стрілецької зброї. Є загиблі та поранені, додав він",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
