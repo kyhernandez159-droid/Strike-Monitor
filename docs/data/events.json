@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T12:35:17Z",
+"updated":"2026-12-24T12:40:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107939,7 +107939,7 @@
 {
 "id":"suspilnezaporizhzhya/66716/zaporizhzhia",
 "first_t":"2026-12-24T12:24:15+00:00",
-"last_t":"2026-12-24T12:25:08+00:00",
+"last_t":"2026-12-24T12:38:18+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -107947,7 +107947,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnezaporizhzhya",
@@ -107978,11 +107980,21 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":216209,
+"t":"2026-12-24T12:38:18+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216209",
+"text":"Бабурка вибух ймовірно повʼязаний з ФПВ яка не фіксувалась",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 }
 ]

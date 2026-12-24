@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T12:35:17Z",
+"updated":"2026-12-24T12:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1368,74 +1368,6 @@
 "text":"Пуски КАБ курсом на Комишуваху"
 },
 {
-"t":"2026-12-17T12:37:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207446",
-"text":"Південніше Оріхова на Пришиб реактив\n\nПовз Андріївку реактивний на Володимирівське"
-},
-{
-"t":"2026-12-17T12:38:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207448",
-"text":"Невідомий БпЛА на село Бабурка."
-},
-{
-"t":"2026-12-17T12:36:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241525",
-"text":"НХ/Розумівка – уважно по FPV"
-},
-{
-"t":"2026-12-17T12:38:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241528",
-"text":"«Молнія» на село Бабурка"
-},
-{
-"t":"2026-12-17T12:35:53+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105741",
-"text":"🏍 Реактивний БпЛА курсом на Житомир."
-},
-{
 "t":"2026-12-17T12:44:02+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -1448,20 +1380,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207459",
 "text":"БпЛА невідомий ударний маневрує біля Новослобідки.\n\nРеактив з ТОТ на Вищетарасівку."
-},
-{
-"t":"2026-12-17T12:40:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241532",
-"text":"Реактив Острів\n«Молнія» на НХ"
 },
 {
 "t":"2026-12-17T12:41:03+00:00",
@@ -64429,6 +64347,62 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109218",
 "text":"Прикрашають ялинку та готуються натягувати антидронову сітку для захисту від FPV-дронів: так цього року готують до відкриття міську ковзанку у Харкові. \n\nЯк три"
+},
+{
+"t":"2026-12-24T12:34:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248393",
+"text":"В Канівському зникло світло після удару FPV \n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-24T12:38:42+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248394",
+"text":"Загалом на цей момент зафіксовано понад 100 порушень режиму тиші. Найбільше їх у Донецькій області, решта – у Запорізькій, Дніпропетровській, Сумській, Харківсь"
+},
+{
+"t":"2026-12-24T12:38:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248394",
+"text":"Загалом на цей момент зафіксовано понад 100 порушень режиму тиші. Найбільше їх у Донецькій області, решта – у Запорізькій, Дніпропетровській, Сумській, Харківсь"
+},
+{
+"t":"2026-12-24T12:38:59+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163941",
+"text":"❗️У Харкові готують до відкриття міську ковзанку: прикрашають ялинку та планують встановити антидронову сітку для захисту від FPV-дронів, — Суспільне\nㅤ \nНадісла"
 }
 ]
 }
