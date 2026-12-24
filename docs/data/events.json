@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T07:30:25Z",
+"updated":"2026-12-24T07:35:16Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106947,6 +106947,35 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"suspilnekherson/85872/kyiv",
+"first_t":"2026-12-24T07:31:01+00:00",
+"last_t":"2026-12-24T07:31:01+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnekherson",
+"id":85872,
+"t":"2026-12-24T07:31:01+00:00",
+"url":"https://t.me/suspilnekherson/85872",
+"text":"Під час атаки у Києві ракета влучила в автомобіль із родиною: батько попри поранення врятував дитину.\n\nПро це заявила Патрульна Поліція Киева.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/UVKlrHTM57xetKDGcYYBN6qW8Zu8oSnkaG-v0AAbPh3784a08PBI_wFXeG7lgY483fpRcx3LaDb7O_gnutByNZ9Yo50kLCXok96NYmLppxENu39lYW7QLnO-xiOstoboDd9Ukpc6JpBAO_XzhDmQ9Q9rQ-T1t3YY4qsEHtVqC4ITkhdJcNbyK1vmKPTO4jM-2J6HaKElLUqPsshwNvglXlVrucP9OwZFlj9mph3m03CfdmNdx3_flMs5cJnvL3NTJiqQ9c13p7GOtj8y4QmBjEp0woov0VLDthC8w0CdkC6U72xngd_qD_ym269gBP4F3tuhL4VLTHTwQfdgiLovng.jpg"
+}
+],
+"district":null,
+"confirm":{}
 }
 ]
 }
