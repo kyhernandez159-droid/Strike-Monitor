@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T09:40:21Z",
+"updated":"2026-12-24T09:45:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,34 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T09:41:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163400",
-"text":"1 реактивний БпЛА над Харковом вектор Центр\n\nupd: Вилетів з міста \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-17T09:45:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207225",
-"text":"БпЛА біля Села Бабурка"
 },
 {
 "t":"2026-12-17T09:46:30+00:00",
@@ -64366,6 +64338,90 @@
 ],
 "url":"https://t.me/kharkivlife/163924",
 "text":"😡 На Харківщині зафіксували порушення перемир’я: четверо російських піхотинців спробували штурмувати одне з українських сіл\n\nВійськові вчасно помітили їхні дії."
+},
+{
+"t":"2026-12-24T09:43:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216170",
+"text":"Космос ФПВ"
+},
+{
+"t":"2026-12-24T09:44:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248357",
+"text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-24T09:44:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66709",
+"text":"Запоріжжя: БпЛА в напрямку міста зі сходу, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-24T09:43:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107440",
+"text":"🛵  Запоріжжя: БпЛА в напрямку міста зі сходу"
+},
+{
+"t":"2026-12-24T09:42:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/zoda_gov_ua/70314",
+"text":"На Запорізькому напрямку розвідники щодня протидіють ворогу та підтримують піхоту на передовій. Виконувати ці завдання допомагають сучасні безпілотники.\n\nНа 12 "
+},
+{
+"t":"2026-12-24T09:40:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109208",
+"text":"Використання росіянами FPV-дрона зафіксували у зоні відповідальності 14-го армійського корпусу на Харківщині, розповів Суспільному речник Віталій Саранцев про с"
 }
 ]
 }
