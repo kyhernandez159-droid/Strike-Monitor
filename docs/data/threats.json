@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T08:55:19Z",
+"updated":"2026-12-24T09:00:45Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,20 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T08:55:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241361",
-"text":"Локаційно чисто по БпЛА"
 },
 {
 "t":"2026-12-17T09:03:31+00:00",
@@ -64380,6 +64366,48 @@
 ],
 "url":"https://t.me/Ukrenergo/5778",
 "text":"⚡️ Ситуація в енергосистемі станом на ранок 24 грудня\n\nЧерез значні пошкодження у низці регіонів є проблеми з електропостачанням.\n\n🔹Складною залишається ситуаці"
+},
+{
+"t":"2026-12-24T08:57:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216167",
+"text":"Кушугум ще фпв"
+},
+{
+"t":"2026-12-24T08:58:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248349",
+"text":"Актуальна загроза FPV для Кушугуму та Балабине"
+},
+{
+"t":"2026-12-24T08:55:43+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/yuzhny_front_ZOV/29185",
+"text":"‼️🇷🇺🇺🇦Срыв логистики противника в глубоком тылу - очередные кадры вчерашнего удара удара баллистической ракеты по Подольскому мосту в Киеве, попавший на камеру."
 }
 ]
 }
