@@ -119,6 +119,13 @@ a { color: #84b9f3; }
   </select>
 </div>
 <div class="grid">
+  <div class="card full" id="live-card">
+    <h2 style="margin-bottom:4px">Live picture · warnings by region, up to now <span class="muted" id="live-upd" style="font-weight:400"></span></h2>
+    <div class="muted" style="font-size:12px;margin-bottom:6px">Launch and movement warnings from the Air Force, monitoring and city channels, checked about every 5 minutes.
+      Warnings show where weapons are heading, usually by region. They are not confirmed strikes and not a weapon count.
+      <b>▲</b> = more than twice the usual for the same hours over the last 14 days. Click a region to filter the page.</div>
+    <div id="live-body" style="overflow-x:auto">–</div>
+  </div>
   <div class="tiles-top">
     <div class="card tile" id="k-int"><div class="l" id="int-head">Intensity · selected range vs same hours, last 14 days</div>
       <div class="int-row"><div class="badge" id="int-badge">–</div><div><div class="v" id="int-n">–</div><div class="l" id="int-sub"></div></div>
@@ -126,7 +133,7 @@ a { color: #84b9f3; }
       <div class="l" id="int-regs"></div>
       <div class="l" style="margin-top:4px;font-style:italic">Measures how much city channels report, not total fire. For war-wide volume use the official picture.</div></div>
     <div class="card tile" id="k-last"><div class="l">Last impacts reported (local / official channels, explosions heard left out)</div><div id="last-list" class="last-list">–</div></div>
-    <div class="card tile" id="k-gs"><div class="l" id="gs-head">Official daily picture (General Staff, countrywide)</div><div id="gs-body" class="gs-grid">–</div></div>
+    <div class="card tile" id="k-gs"><div class="l" id="gs-head">Yesterday's official totals (General Staff, countrywide)</div><div id="gs-body" class="gs-grid">–</div></div>
   </div>
   <div class="tiles">
     <div class="card tile"><div class="v" id="t-imp">–</div><div class="l" id="t-imp-l">Impact reports (city channels)</div></div>
@@ -201,17 +208,66 @@ const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Wo
 L.control.layers({'OpenStreetMap': osm, 'Satellite (Esri)': sat}, null, {position: 'topright'}).addTo(map);
 const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup(), front: L.layerGroup().addTo(map), gc: L.layerGroup().addTo(map), avn: L.layerGroup().addTo(map)};
 const AVN = {kab_launch: ['KAB launch', '#a371f7'], tactical: ['Tactical aviation', '#c48a1c'], strategic: ['Bombers / MiG-31', '#db61a2']};
-function avnBefore(e, mins = 45) {  // latest aviation warning in the same region shortly before the impact
-  const t0 = Date.parse(e.first_t);
-  let best = null;
-  for (const t of D.threats.threats) {
-    if (!t.avn || t.avn === 'strategic' || t.region !== e.region) continue;
-    const dt = (t0 - Date.parse(t.t)) / 60000;
-    if (dt >= 0 && dt <= mins && (!best || Date.parse(t.t) > Date.parse(best.t))) best = t;
-  }
-  return best ? {...best, minsBefore: Math.round((t0 - Date.parse(best.t)) / 60000)} : null;
+// Warning kinds. KAB = launch warnings (Air Force / monitoring); missile includes bomber and MiG-31 take-offs.
+const WK = {kab: ['KAB launch', 45], drone: ['Drones', 120], missile: ['Missiles', 60]};  // [label, link window in minutes]
+function warnKinds(t) {
+  const w = t.weapons || [], k = [];
+  if (t.avn === 'kab_launch' || w.includes('glide bomb')) k.push('kab');
+  if (w.includes('drone')) k.push('drone');
+  if (w.includes('missile') || t.avn === 'strategic') k.push('missile');
+  return k;
 }
-const avnNote = e => { const w = avnBefore(e); return w ? `✈ ${AVN[w.avn][0]} warned ${kyiv(w.t)} Kyiv (${w.minsBefore} min before)` : ''; };
+// The latest warning of each kind in the same region shortly before an impact. A match by region and time only:
+// shown as a likely link, never as confirmed.
+const _wb = new WeakMap();
+function warnBefore(e) {
+  if (_wb.has(e)) return _wb.get(e);
+  const t0 = Date.parse(e.first_t), best = {}, own = new Set(e.reports.map(r => r.url));
+  for (const t of D.threats.threats) {
+    if (t.region !== e.region || own.has(t.url)) continue;  // not the impact post itself
+    if (t.city && e.city && t.city !== e.city) continue;   // a warning for another town in the region
+    const dt = (t0 - Date.parse(t.t)) / 60000;
+    if (dt < 0) continue;
+    for (const k of warnKinds(t)) if (dt <= WK[k][1] && (!best[k] || dt < best[k].mins)) best[k] = {...t, kind: k, mins: Math.round(dt)};
+  }
+  const out = Object.values(best).sort((a, b) => a.mins - b.mins);
+  _wb.set(e, out);
+  return out;
+}
+const avnBefore = e => warnBefore(e).find(w => w.kind === 'kab') || null;
+const avnNote = e => { const ws = warnBefore(e); return ws.length ? '⚠ Likely linked warning: ' + ws.map(w => `${WK[w.kind][0]} ${w.mins} min before (${kyiv(w.t)} Kyiv)`).join('; ') : ''; };
+const avnLinks = e => warnBefore(e).map(w => `<a href="${w.url}" target="_blank">${esc(WK[w.kind][0])} warning, ${w.mins} min before</a>`).join(' · ');
+function drawLive() {
+  const now = Date.now(), H = 3600e3, wins = [1, 6, 24], kinds = ['kab', 'drone', 'missile'];
+  const th = D.threats.threats.filter(t => inCountry(t.country) && Date.parse(t.t) >= now - 15 * 24 * H);
+  const cnt = {}, base = {};
+  const key = (r, k, w) => r + '|' + k + '|' + w;
+  for (const t of th) {
+    const age = (now - Date.parse(t.t)) / H, ks = warnKinds(t);
+    for (const w of wins) {
+      if (age <= w) ks.forEach(k => cnt[key(t.region, k, w)] = (cnt[key(t.region, k, w)] || 0) + 1);
+      const d = Math.floor(age / 24);  // same clock window on each of the 14 previous days
+      if (d >= 1 && d <= 14 && age - d * 24 <= w) ks.forEach(k => base[key(t.region, k, w)] = (base[key(t.region, k, w)] || 0) + 1 / 14);
+    }
+  }
+  const imp = {};
+  D.events.events.filter(e => inCountry(e.country) && isTrig(e) && !isHeard(e) && now - Date.parse(e.first_t) <= 24 * H)
+    .forEach(e => { const x = imp[e.region] = imp[e.region] || {n: 0, linked: 0}; x.n++; if (warnBefore(e).length) x.linked++; });
+  const regs = [...new Set(th.filter(t => now - Date.parse(t.t) <= 24 * H).map(t => t.region).concat(Object.keys(imp)))]
+    .map(r => ({r, score: kinds.reduce((s, k) => s + 4 * (cnt[key(r, k, 1)] || 0) + 2 * (cnt[key(r, k, 6)] || 0) + (cnt[key(r, k, 24)] || 0), 0) + 3 * ((imp[r] || {}).n || 0)}))
+    .sort((a, b) => b.score - a.score).slice(0, 14);
+  const last = th.length ? th.reduce((a, b) => a.t > b.t ? a : b) : null;
+  $('#live-upd').textContent = last ? `· latest warning ${Math.round((now - Date.parse(last.t)) / 60000)} min ago (${last.region})` : '';
+  if (!regs.length) { $('#live-body').textContent = 'No warnings in the last 24 hours.'; return; }
+  const cell = (r, k, w) => { const n = cnt[key(r, k, w)] || 0, u = base[key(r, k, w)] || 0, hi = n >= 3 && n > 2 * u;
+    return `<td style="text-align:right${w === 24 ? ';border-right:1px solid var(--border)' : ''}" title="usual for these hours: ${u.toFixed(1)}">${n ? (hi ? '<b>▲ ' + n + '</b>' : n) : '<span class="muted">·</span>'}</td>`; };
+  $('#live-body').innerHTML = `<table><tr><th rowspan="2">Region</th>${kinds.map(k => `<th colspan="3" style="text-align:center;border-right:1px solid var(--border)">${WK[k][0]}</th>`).join('')}
+      <th rowspan="2" style="text-align:right">Impacts reported, 24 h<br><span class="muted" style="font-weight:400">(with a likely linked warning)</span></th></tr>
+    <tr>${kinds.map(() => wins.map(w => `<th style="text-align:right;font-weight:400${w === 24 ? ';border-right:1px solid var(--border)' : ''}" class="muted">${w} h</th>`).join('')).join('')}</tr>` +
+    regs.map(({r}) => `<tr class="live-row" data-r="${esc(r)}" style="cursor:pointer${r === region ? ';background:var(--surface-2)' : ''}"><td>${esc(r)}</td>${kinds.map(k => wins.map(w => cell(r, k, w)).join('')).join('')}
+      <td style="text-align:right">${imp[r] ? imp[r].n + ` <span class="muted">(${imp[r].linked})</span>` : '<span class="muted">·</span>'}</td></tr>`).join('') + '</table>';
+  document.querySelectorAll('.live-row').forEach(tr => tr.addEventListener('click', () => selectRegion(tr.dataset.r)));
+}
 map.attributionControl.addAttribution('Frontline: Project Owl / <a href="https://uacontrolmap.com">UA Control Map</a>');
 fetch('data/frontline.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(fc => {
   if (!fc) return;
@@ -370,6 +426,7 @@ function render() {
   $('#t-city').textContent = Object.keys(cities).length;
   $('#t-thr').textContent = th.length;
   $('#t-conf').textContent = ev.filter(e => (e.confirm || {}).official).length + ' / ' + ev.length;
+  drawLive();
   drawIntensity(since, until, inReg);
   drawLast(inReg);
   drawGS();
@@ -505,7 +562,7 @@ function drawLast(inReg) {
     .sort((a, b) => b.first_t.localeCompare(a.first_t)).slice(0, 4);
   $('#last-list').innerHTML = last.length ? last.map(e => { const r = (e.reports.find(x => TRIG.has(x.role)) || e.reports[0]);
     return `<div class="${Date.now() - Date.parse(e.first_t) < 3600e3 ? 'fresh' : ''}"><span class="ago">${ago(e.first_t)}</span>
-      <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${e.followups ? ' (' + e.followups + ' follow-up)' : ''}${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span></span></div>`; }).join('')
+      <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${e.followups ? ' (' + e.followups + ' follow-up)' : ''}${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span>${(w => w ? `<br><span class="muted" title="Same region and time window only: a likely link, not confirmed">⚠ ${esc(WK[w.kind][0])} warning ${w.mins} min before</span>` : '')(warnBefore(e)[0])}</span></div>`; }).join('')
     : '<span class="muted">None for this filter</span>';
 }
 // ---------------- map: one bubble per place, styled by how precisely the post located it
@@ -537,7 +594,7 @@ function drawSpots(ev) {
       .bindPopup(() => {
         const g = gcNear(sp.lat, sp.lon, sp.evs.map(e => e.first_t).sort()[0], 5);
         const rows = [...sp.evs].sort((a, b) => b.first_t.localeCompare(a.first_t)).map(e =>
-          `<div style="padding:4px 0;border-top:1px solid var(--grid)"><b>${fmt(e.first_t)}</b> (${kyiv(e.first_t)} Kyiv)${isHeard(e) ? ' · <i>explosion heard</i>' : ''}${avnNote(e) ? ' · ' + esc(avnNote(e)) : ''}<br>` +
+          `<div style="padding:4px 0;border-top:1px solid var(--grid)"><b>${fmt(e.first_t)}</b> (${kyiv(e.first_t)} Kyiv)${isHeard(e) ? ' · <i>explosion heard</i>' : ''}${avnLinks(e) ? '<br>⚠ Likely linked: ' + avnLinks(e) : ''}<br>` +
           e.reports.slice(0, 4).map(r => `<a href="${r.url}" target="_blank">${esc(r.ch)}/${r.id}</a> ${esc(r.text.slice(0, 110))}`).join('<br>') + '</div>').join('');
         return `<b>${label}</b><br><i>Located to: ${PREC[sp.prec][0]}</i>` +
           `<div style="max-height:260px;overflow:auto;margin-top:4px;min-width:280px">${rows}</div>` +
@@ -574,7 +631,7 @@ function drawGS() {
     const arr = a == null ? '' : v > a * 1.25 ? ' <span style="color:#d29922">▲</span>' : v < a * 0.75 ? ' <span style="color:#8b949e">▼</span>' : ' <span class="muted">•</span>';
     return `<div title="7-day average ${a == null ? 'n/a' : Math.round(a)}"><b>${v.toLocaleString()}${arr}</b>${lab}</div>`; };
   const dirs = Object.entries(g.directions || {}).sort((a, b) => b[1] - a[1]).filter(x => x[1] > 0).slice(0, 3);
-  $('#gs-head').innerHTML = `Official daily picture · General Staff, countrywide, report of ${g.date} (covers the previous day) · <a href="${g.url}" target="_blank">source</a>`;
+  $('#gs-head').innerHTML = `Yesterday's official totals, for scale only · General Staff, countrywide, report of ${g.date} (covers the previous day) · <a href="${g.url}" target="_blank">source</a>`;
   $('#gs-body').innerHTML = F.map(cell).join('') + `<div><b style="font-size:13px">${dirs.map(d => esc(d[0]) + ' ' + d[1]).join(' · ') || '–'}</b>Most attacked directions</div>`;
 }
 
