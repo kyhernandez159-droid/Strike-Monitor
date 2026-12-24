@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T13:30:24Z",
+"updated":"2026-12-24T13:35:16Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1434,49 +1434,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207532",
 "text":"Пуски КАБ курсом на Комишуваху."
-},
-{
-"t":"2026-12-17T13:34:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241608",
-"text":"FPV над Космосом"
-},
-{
-"t":"2026-12-17T13:32:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/info_zp/179214",
-"text":"🤡 Панятна?? \n\nВбивати людей в автобусах та будинках — норм, бити по містах ракетами, бомбами та дронами 24/7— норм, красти дітей, катувати дорослих — норм. А ос"
-},
-{
-"t":"2026-12-17T13:32:05+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":"Sloviansk",
-"lat":48.852,
-"lon":37.605,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105749",
-"text":"🏍 Донеччина: реактивний БпЛА на Слов'янськ"
 },
 {
 "t":"2026-12-17T13:41:19+00:00",
@@ -64129,6 +64086,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248397",
 "text":"FPV атакував автівку в Марʼївці\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-24T13:32:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109231",
+"text":"У Харкові біля спортивного комплексу «Металіст» з 25 грудня має запрацювати безкоштовна ковзанка — щоб убезпечити відвідувачів у разі атаки російських FPV-дроні"
 }
 ]
 }
