@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T06:55:19Z",
+"updated":"2026-12-24T07:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1282,32 +1282,6 @@
 ],
 "url":"https://t.me/kpszsu/105697",
 "text":"💣 КАБ на Суми!"
-},
-{
-"t":"2026-12-17T06:58:30+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105699",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Ніжин."
-},
-{
-"t":"2026-12-17T07:00:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207052",
-"text":"Новий реактивний з Донецька на Гуляйполе"
 },
 {
 "t":"2026-12-17T07:09:30+00:00",
@@ -64695,6 +64669,20 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78271",
 "text":"Україна має підтвердження, що під час учорашньої масованої атаки деякі російські ракети летіли через повітряний простір Білорусі. Про це повідомив очільник МЗС "
+},
+{
+"t":"2026-12-24T06:54:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216160",
+"text":"Фпв по трасі до Полуторки"
 }
 ]
 }
