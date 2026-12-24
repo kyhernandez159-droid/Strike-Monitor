@@ -31,6 +31,11 @@ from zoneinfo import ZoneInfo
 from frontline import fetch_frontline
 from geoconfirmed import fetch_geoconfirmed
 from genstaff import parse_genstaff
+from fine_places import fine_location
+
+# Separate events in one city when posts name different districts or villages.
+# Off until Kyle picks the new map (it changes event counts on the live page).
+SPLIT_BY_LOC = False
 from places import find_places_en, find_places, place_by_key, zp_district
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -344,6 +349,7 @@ def report_from_post(post, ch_cfg, kind):
         "summary": bool(SUMMARY_RX.search(t)),
         "late": bool(LATE_RX.search(PENDING_RX.sub(" ", t))),
         "heard": is_heard(text),
+        "loc": fine_location(text, places[0]) if places else None,
     }
 
 
@@ -477,6 +483,8 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                 for k in ("late", "summary", "heard"):
                     if rep.get(k):
                         r[k] = True
+                if rep.get("loc") and pl is rep["places"][0] and not hit.get("loc"):
+                    hit["loc"] = rep["loc"]
                 if r["url"] not in {x["url"] for x in hit["reports"]}:
                     hit["reports"].append(r)
                     hit["followups"] = hit.get("followups", 0) + 1
@@ -495,10 +503,17 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                 hit = ev
             break  # only compare with the latest event at that place
         r = {k: rep.get(k) for k in ("ch", "id", "t", "url", "text", "role", "media", "thumb")}
+        loc = rep.get("loc") if pl is rep["places"][0] else None
+        if loc:
+            r["loc"] = loc
+        if SPLIT_BY_LOC and hit and loc and hit.get("loc") and hit["loc"]["name"] != loc["name"]:
+            hit = None  # same city, different district or village: a separate strike site
         for k in ("late", "summary", "broadcast", "heard"):
             if rep.get(k):
                 r[k] = True
         if hit:
+            if loc and not hit.get("loc"):
+                hit["loc"] = loc
             hit["reports"].append(r)
             hit["last_t"] = max(hit["last_t"], rep["t"])
             hit["first_t"] = min(hit["first_t"], rep["t"])
@@ -514,6 +529,7 @@ def add_to_events(events, rep, merge_min, merge_news_min=45):
                 "country": pl["country"], "lat": pl["lat"], "lon": pl["lon"],
                 "targets": rep["targets"], "weapons": rep["weapons"], "reports": [r],
                 "district": rep.get("district") if pl["key"] == "zaporizhzhia" else None,
+                "loc": loc,
             })
 
 
@@ -1027,6 +1043,20 @@ def main():
         events = regroup_followups(events, cfg["series"]["merge_minutes"], cfg["series"].get("merge_minutes_news", 45))
         state["followups_regrouped"] = True
         print(f"regrouped follow-up posts: {n0} -> {len(events)} events")
+    if not state.get("fine_loc_v1"):
+        n = 0
+        for e in events:
+            if e.get("loc"):
+                continue
+            pl = {"key": e["place_key"], "city": e["city"], "region": e["region"]}
+            for r in e["reports"]:
+                loc = fine_location(r["text"], pl)
+                if loc:
+                    e["loc"] = loc
+                    n += 1
+                    break
+        state["fine_loc_v1"] = True
+        print(f"finer locations found for {n} stored events")
     if not state.get("review2_reflagged"):
         n0 = len(events)
         events = reflag_events(events)

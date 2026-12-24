@@ -465,3 +465,22 @@ class TestReview2Rules(unittest.TestCase):
         self.assertEqual(find_places("У селі Черкаська Лозова Харківського району"), [])
         self.assertEqual([p["key"] for p in find_places("цей з Орла прилетів")], [])
         self.assertEqual(find_places("арка Кримського мосту деформована")[0]["region"], "Crimea")
+
+
+class TestFineLocation(unittest.TestCase):
+    def setUp(self):
+        from fine_places import fine_location
+        self.f = fine_location
+        self.zp = {"key": "zaporizhzhia", "city": "Zaporizhzhia", "region": "Zaporizhzhia"}
+
+    def test_district(self):
+        l = self.f("Ворог атакував безпілотником багатоповерхівку у Хортицькому районі Запоріжжя.", self.zp)
+        self.assertEqual((l["precision"], l["name"]), ("district", "Хортицький район"))
+
+    def test_city_only(self):
+        self.assertIsNone(self.f("Вибух у Запоріжжі. Будьте в укритті.", self.zp))
+
+    def test_district_adjective_is_not_village(self):
+        dn = {"key": "kryvyi_rih", "city": "Kryvyi Rih", "region": "Dnipropetrovsk"}
+        l = self.f("Ворог атакував шахедами у Криворізькому районі.", dn)
+        self.assertTrue(l is None or l["precision"] != "village")

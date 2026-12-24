@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strike monitor</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<style>
+.viz-root {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --surface-2: #242424; --border: #333333;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2c2c2c;
+  --series-1: #338ced;  /* threats / launched */
+  --series-2: #e76624;  /* impacts / downed  */
+  --series-3: #00a888;  /* fires */
+  --critical: #eb6263;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 24px; padding: 16px 20px 8px; }
+h1 { font-size: 18px; margin: 0; font-weight: 600; }
+h2 { font-size: 13px; margin: 0 0 10px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .04em; }
+.muted { color: var(--text-secondary); }
+.filters { display: flex; gap: 6px; padding: 0 20px 12px; flex-wrap: wrap; align-items: center; }
+.filters button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 6px; padding: 5px 12px; cursor: pointer; font: inherit; }
+.thumb { flex: 0 0 auto; width: 92px; font-size: 11.5px; }
+.nw { white-space: nowrap; }
+#feed tr:not(.body-row):not(.older-bar) td { border-bottom: none; padding-bottom: 2px; }
+#feed tr.body-row td { padding-top: 2px; padding-bottom: 10px; }
+.rb { display: flex; gap: 10px; align-items: flex-start; }
+.rt { color: var(--text-primary); }
+.tw { position: relative; display: inline-block; }
+.tw img { width: 88px; height: 62px; object-fit: cover; border-radius: 4px; display: block; background: var(--surface-2); }
+.tw.vid::after { content: '▶'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 20px; text-shadow: 0 0 4px #000; }
+body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none; }
+.older-bar td { background: var(--surface-2); text-align: center; }
+.filters .dt { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; font: inherit; color-scheme: dark; }
+.filters button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-0); }
+.grid { display: grid; gap: 12px; padding: 0 20px 20px; grid-template-columns: repeat(12, 1fr); }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.tiles { grid-column: span 12; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tiles-top { grid-column: span 12; display: grid; grid-template-columns: 1.25fr 1fr 1.25fr; gap: 12px; }
+@media (max-width: 1000px) { .tiles-top { grid-template-columns: 1fr; } }
+.int-row { display: flex; align-items: center; gap: 14px; margin: 6px 0; }
+.badge { font-weight: 700; font-size: 15px; padding: 6px 12px; border-radius: 8px; white-space: nowrap; border: 1px solid var(--border); }
+.spark { width: 150px; height: 40px; flex: 0 0 auto; margin-left: auto; }
+.last-list div { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--grid); font-size: 13px; }
+.last-list .ago { min-width: 92px; white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; }
+.last-list .fresh .ago { color: var(--critical); }
+.gs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 12px; margin-top: 6px; font-size: 13px; }
+.gs-grid b { font-size: 18px; font-variant-numeric: tabular-nums; display: block; }
+.tile .v { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .l { color: var(--text-secondary); font-size: 12px; }
+#map { height: 460px; border-radius: 8px; }
+.map-card { grid-column: span 7; }
+.side { grid-column: span 5; position: relative; min-height: 400px; }
+.feed-card { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.feed-card .feed { flex: 1 1 0; min-height: 0; max-height: none; overflow: auto; }
+.feed-card table { font-size: 12.5px; }
+.feed-card th { position: sticky; top: 0; background: var(--surface-1); z-index: 1; }
+.feed-opts label { white-space: nowrap; }
+.feed-opts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--text-secondary); margin: -4px 0 8px; }
+.under-map { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; margin-top: 14px; }
+.under-map .scroll { max-height: 260px; overflow: auto; }
+.half { grid-column: span 6; }
+.full { grid-column: span 12; }
+@media (max-width: 1000px) { .map-card, .side, .half { grid-column: span 12; } .side { min-height: 0; } .feed-card { position: static; max-height: 80vh; } .under-map { grid-template-columns: 1fr; } }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
+td.n { text-align: right; }
+#regions tr[data-r] { cursor: pointer; }
+#regions tr[data-r]:hover td { background: var(--surface-2); }
+#regions tr.sel td { background: var(--surface-2); font-weight: 600; }
+a { color: #84b9f3; }
+.legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin-top: 8px; flex-wrap: wrap; }
+.legend label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.tri { font-size: 11px; line-height: 1; }
+.avn-ic { font-size: 14px; line-height: 14px; text-align: center; text-shadow: 0 0 2px #000, 0 0 2px #000; }
+.sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.feed { max-height: 520px; overflow: auto; }
+.bar { height: 8px; border-radius: 4px; background: var(--series-2); }
+.err { color: var(--critical); }
+.copy { background: none; border: 1px solid var(--border); color: var(--text-secondary); border-radius: 4px; cursor: pointer; font-size: 11px; }
+.chart-box { position: relative; height: 240px; }
+</style>
+</head>
+<body class="viz-root">
+<header>
+  <div style="background:#3d2e00;color:#f0d78c;padding:6px 10px;border-radius:6px;margin-bottom:8px;font-size:13px">Preview of the new map. The live dashboard is <a href="./" style="color:#f0d78c">here</a>.</div>
+<h1>Strike monitor: Ukraine 70 / Russia 30</h1>
+  <span class="muted" id="updated">loading…</span>
+  <span class="err" id="errors"></span>
+</header>
+<div class="filters" role="group" aria-label="Time range">
+  <span class="muted">Range:</span>
+  <button data-h="1">1 h</button><button data-h="6">6 h</button><button data-h="24" aria-pressed="true">24 h</button>
+  <button data-h="72">3 d</button><button data-h="168">7 d</button><button data-h="720">30 d</button>
+  <span class="muted" style="margin-left:8px">or from</span>
+  <input type="datetime-local" id="r-from" class="dt" aria-label="From (your time)">
+  <span class="muted">to</span>
+  <input type="datetime-local" id="r-to" class="dt" aria-label="To (your time), blank = now">
+  <button id="r-apply" data-custom="1">Apply</button>
+  <span class="muted" id="r-note">your time; leave "to" blank for now</span>
+  <span style="flex-basis:100%;height:0"></span>
+  <span class="muted">Country:</span>
+  <button data-c="all" aria-pressed="true">All</button><button data-c="UA">Ukraine</button><button data-c="RU">Russia</button>
+  <span class="muted" style="margin-left:12px">Region:</span>
+  <span id="region-label">All (click a region in the table or on the map)</span>
+  <button id="region-clear" hidden>Show all regions</button>
+  <span class="muted" style="margin-left:12px">Zaporizhzhia district:</span>
+  <select id="district" style="background:var(--surface-2);color:var(--text-primary);border:1px solid var(--border);border-radius:6px;padding:4px 8px;font:inherit">
+    <option value="">All</option>
+  </select>
+</div>
+<div class="grid">
+  <div class="tiles-top">
+    <div class="card tile" id="k-int"><div class="l" id="int-head">Intensity · selected range vs same hours, last 14 days</div>
+      <div class="int-row"><div class="badge" id="int-badge">–</div><div><div class="v" id="int-n">–</div><div class="l" id="int-sub"></div></div>
+        <svg id="int-spark" class="spark" viewBox="0 0 150 40" preserveAspectRatio="none" aria-label="Same window on each of the last 14 days"></svg></div>
+      <div class="l" id="int-regs"></div>
+      <div class="l" style="margin-top:4px;font-style:italic">Measures how much city channels report, not total fire. For war-wide volume use the official picture.</div></div>
+    <div class="card tile" id="k-last"><div class="l">Last impacts reported (local / official channels, explosions heard left out)</div><div id="last-list" class="last-list">–</div></div>
+    <div class="card tile" id="k-gs"><div class="l" id="gs-head">Official daily picture (General Staff, countrywide)</div><div id="gs-body" class="gs-grid">–</div></div>
+  </div>
+  <div class="tiles">
+    <div class="card tile"><div class="v" id="t-imp">–</div><div class="l" id="t-imp-l">Impact reports (city channels)</div></div>
+    <div class="card tile"><div class="v" id="t-reg">–</div><div class="l">Regions hit</div></div>
+    <div class="card tile"><div class="v" id="t-city">–</div><div class="l">Cities hit</div></div>
+    <div class="card tile"><div class="v" id="t-thr">–</div><div class="l">Drone / missile tracks (Air Force + local)</div></div>
+    <div class="card tile"><div class="v" id="t-af">–</div><div class="l" id="t-af-l">Last night: launched / downed (Air Force)</div></div>
+    <div class="card tile"><div class="v" id="t-conf">–</div><div class="l">Events confirmed by an official channel</div></div>
+  </div>
+
+  <div class="card map-card">
+    <h2>Map</h2>
+    <div id="map"></div>
+    <div class="legend">
+      <label><input type="checkbox" id="l-imp" checked>Impacts, one bubble per place (size = events):
+        <span class="sw" style="background:var(--series-2);border-radius:50%"></span>street area, village or town
+        <span class="sw" style="background:var(--series-2);opacity:.5;border-radius:50%"></span>city district
+        <span class="sw" style="border:2px dashed var(--series-2);border-radius:50%;background:transparent"></span>city centre only
+        <span class="sw" style="border:1.5px dashed #8b949e;border-radius:50%;background:transparent"></span>explosions heard only.
+        Oblast shading = impact events in range</label>
+      <label><input type="checkbox" id="l-thr"><span class="sw" style="background:var(--series-1)"></span>Drone / missile tracks</label>
+      <label><input type="checkbox" id="l-avn" checked><span class="tri" style="color:#a371f7">▲</span>Aviation warnings:
+        <span class="tri" style="color:#a371f7">▲</span>KAB launch <span class="tri" style="color:#c48a1c">▲</span>tactical aviation <span class="tri" style="color:#db61a2">▲</span>bombers / MiG-31</label>
+      <label><input type="checkbox" id="l-fire"><span class="sw" style="background:var(--series-3)"></span>FIRMS fires</label>
+      <label><input type="checkbox" id="l-front" checked><span class="sw" style="background:#A52714;border-radius:1px;height:3px;width:14px"></span>Frontline (<a href="https://uacontrolmap.com" target="_blank">UA Control Map</a>) <span id="front-upd"></span></label>
+      <label><input type="checkbox" id="l-gc" checked><span class="sw" style="background:transparent;border:2px solid #E00000"></span>Already geolocated (<a href="https://geoconfirmed.org/ukraine" target="_blank">GeoConfirmed</a>), last
+        <select id="gc-days"><option value="3">3</option><option value="7" selected>7</option><option value="30">30</option></select> days, ring colour = side shown (red Russian, blue Ukrainian) <span id="gc-upd"></span></label>
+    </div>
+    <div class="under-map">
+      <div><h2>Regions hit</h2><div class="scroll"><table id="regions"></table></div></div>
+      <div><h2>Active air-raid alerts</h2><div class="scroll"><div id="air" class="muted">Add an alerts.in.ua token to show these.</div></div></div>
+    </div>
+  </div>
+  <div class="side">
+    <div class="card feed-card"><h2>Impact reports <button class="copy" id="sort-btn" title="Change sort order">Newest first ↓</button> <button class="copy" id="copy-all">Copy as SIERRA leads</button></h2>
+      <div class="feed-opts"><label><input type="checkbox" id="vid-only"> 🎥 video only</label>
+        <label><input type="checkbox" id="blur-th"> blur thumbnails (hover to view)</label>
+        <label><input type="checkbox" id="tr-on"> translate to English</label> <span id="tr-note"></span></div>
+      <div class="feed"><table id="feed"></table></div></div>
+  </div>
+
+  <div class="card" style="grid-column: span 12"><h2>Lead opportunities <span class="muted" style="font-weight:400;font-size:12px">· photo and video reports in the selected range with no GeoConfirmed point within 10 km since the day before. Check X by hand and GeoConfirmed before you start.</span>
+    <button class="copy" id="copy-leads">Copy as SIERRA leads</button></h2>
+    <div class="scroll" style="max-height:340px;overflow:auto"><table id="leads"></table></div></div>
+
+  <div class="card half"><h2>Air Force nightly tally (launched vs. shot down / suppressed)</h2><div class="chart-box"><canvas id="c-af"></canvas></div>
+    <div class="muted" style="font-size:12px">Source: Air Force morning summaries. Drones only where missile count is not given.</div></div>
+  <div class="card full"><h2>Aviation warnings vs. impacts <span class="muted" id="avn-scope"></span></h2>
+    <div class="chart-box"><canvas id="c-avn"></canvas></div>
+    <div class="muted" style="font-size:12px">Warnings: Air Force, local channels and AMK Mapping posts about KAB launches, tactical aviation and bombers. Impacts: impact events in the same filter.</div></div>
+  <div class="card half"><h2>Impact events per day <span class="muted" id="per-day-scope"></span></h2><div class="chart-box"><canvas id="c-imp"></canvas></div></div>
+
+  <div class="card half"><h2>Cities hit</h2><table id="cities"></table></div>
+  <div class="card half"><h2>Alerts sent</h2><table id="alerts"></table></div>
+
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+const esc = s => (s ?? '').toString().replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = iso => { const d = new Date(iso); return d.toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}); };
+const conf = c => { c = c || {}; const o = [];
+  if (c.official) o.push('✓ official'); if (c.air_alert) o.push('✓ air-raid alert'); if (c.firms) o.push('✓ FIRMS ×' + c.firms);
+  if (c.sources) o.push(c.sources + ' channels'); return o.join(' · '); };
+const kyiv = iso => new Date(iso).toLocaleTimeString('en-GB', {timeZone:'Europe/Kyiv', hour:'2-digit', minute:'2-digit'});
+let D = {}, hours = 24, rFrom = null, rTo = null, newestFirst = true, country = 'all', region = null, district = '', charts = {}, geo = null;
+const map = L.map('map', {worldCopyJump: true}).setView([49, 33], 5);
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19}).addTo(map);
+const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  {attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 19});
+L.control.layers({'OpenStreetMap': osm, 'Satellite (Esri)': sat}, null, {position: 'topright'}).addTo(map);
+const layers = {imp: L.layerGroup().addTo(map), thr: L.layerGroup(), fire: L.layerGroup(), front: L.layerGroup().addTo(map), gc: L.layerGroup().addTo(map), avn: L.layerGroup().addTo(map)};
+const AVN = {kab_launch: ['KAB launch', '#a371f7'], tactical: ['Tactical aviation', '#c48a1c'], strategic: ['Bombers / MiG-31', '#db61a2']};
+function avnBefore(e, mins = 45) {  // latest aviation warning in the same region shortly before the impact
+  const t0 = Date.parse(e.first_t);
+  let best = null;
+  for (const t of D.threats.threats) {
+    if (!t.avn || t.avn === 'strategic' || t.region !== e.region) continue;
+    const dt = (t0 - Date.parse(t.t)) / 60000;
+    if (dt >= 0 && dt <= mins && (!best || Date.parse(t.t) > Date.parse(best.t))) best = t;
+  }
+  return best ? {...best, minsBefore: Math.round((t0 - Date.parse(best.t)) / 60000)} : null;
+}
+const avnNote = e => { const w = avnBefore(e); return w ? `✈ ${AVN[w.avn][0]} warned ${kyiv(w.t)} Kyiv (${w.minsBefore} min before)` : ''; };
+map.attributionControl.addAttribution('Frontline: Project Owl / <a href="https://uacontrolmap.com">UA Control Map</a>');
+fetch('data/frontline.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(fc => {
+  if (!fc) return;
+  $('#front-upd').textContent = fc.updated ? '· fetched ' + new Date(fc.updated).toLocaleDateString() : '';
+  L.geoJSON(fc, {interactive: true, style: f => f.properties.kind === 'frontline'
+      ? {color: f.properties.color, weight: 2.5, opacity: 0.9}
+      : {color: f.properties.color, weight: 1, opacity: 0.6, fillColor: f.properties.color, fillOpacity: 0.12},
+    onEachFeature: (f, l) => l.bindTooltip(f.properties.name || 'Frontline')}).addTo(layers.front);
+  layers.front.eachLayer(l => l.bringToBack && l.bringToBack());
+});
+map.attributionControl.addAttribution('Districts and villages: © OpenStreetMap contributors (ODbL)');
+map.attributionControl.addAttribution('Geolocations: <a href="https://geoconfirmed.org">GeoConfirmed</a>');
+let GC = null;
+const gcCut = () => { const d = new Date(Date.now() - (+$('#gc-days').value) * 864e5); return d.toISOString().slice(0, 10); };
+function drawGC() {
+  layers.gc.clearLayers(); if (!GC) return;
+  const cut = gcCut(); let n = 0;
+  GC.points.forEach(([id, d, la, lo, fi]) => { if (d < cut) return; n++;
+    const f = GC.factions[fi] || {name: '?', color: '#666666'};
+    L.circleMarker([la, lo], {radius: 5, color: f.color, weight: 2, fill: true, fillOpacity: 0.05})
+      .bindTooltip(`GeoConfirmed · ${esc(f.name)} · ${d}`)
+      .bindPopup(`<b>Already geolocated</b> (${esc(f.name)}, ${d})<br><a href="${GC.link.replace('{id}', id)}" target="_blank">Open on GeoConfirmed</a>`)
+      .addTo(layers.gc); });
+  $('#gc-upd').textContent = `· ${n} points, fetched ` + new Date(GC.updated).toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'});
+}
+function gcNear(lat, lon, sinceIso, km = 5) {
+  if (!GC) return 0; const since = sinceIso.slice(0, 10), k = Math.cos(lat * Math.PI / 180);
+  return GC.points.filter(([, d, la, lo]) => d >= since && Math.hypot((la - lat) * 111, (lo - lon) * 111 * k) <= km).length;
+}
+fetch('data/geolocated.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(g => { GC = g; drawGC(); if (typeof render === 'function' && D.events) render(); });
+$('#gc-days').addEventListener('change', drawGC);
+let REGION_N = {}, REGION_MAX = 1;
+const shade = r => { const n = REGION_N[r] || 0; return n ? 0.06 + 0.42 * Math.sqrt(n / REGION_MAX) : 0; };
+const outlineStyle = f => f.properties.region === region
+  ? {color: '#0e3d7e', weight: 3, fillOpacity: Math.max(0.10, shade(f.properties.region)), fillColor: '#338ced'}
+  : {color: '#7a7a7a', weight: 1, opacity: 0.6, fillOpacity: shade(f.properties.region), fillColor: '#338ced'};
+const regionLayer = L.geoJSON(null, {style: outlineStyle,
+  onEachFeature: (f, l) => { l.bindTooltip(() => `${f.properties.region}: ${REGION_N[f.properties.region] || 0} impact event(s) in range`);
+    l.on('click', () => selectRegion(f.properties.region)); }}).addTo(map);
+fetch('geo/regions.geojson').then(r => r.json()).then(g => { geo = g; regionLayer.addData(g); regionLayer.bringToBack();
+  const q = new URLSearchParams(location.search).get('region'); if (q) selectRegion(q); });
+map.attributionControl.addAttribution('Boundaries: <a href="https://www.geoboundaries.org">geoBoundaries</a> (CC BY 4.0)');
+function selectRegion(r) {
+  region = (r === region) ? null : r;
+  $('#region-label').textContent = region || 'All (click a region in the table or on the map)';
+  $('#region-clear').hidden = !region;
+  regionLayer.setStyle(outlineStyle);
+  if (region) {
+    const ls = regionLayer.getLayers().filter(l => l.feature.properties.region === region);
+    if (ls.length) map.fitBounds(L.featureGroup(ls).getBounds(), {padding: [20, 20]});
+  } else map.setView([49, 33], 5);
+  if (region) history.replaceState(null, '', '?region=' + encodeURIComponent(region)); else history.replaceState(null, '', location.pathname);
+  render();
+}
+function inRegionPoly(lat, lon) {
+  if (!region || !geo) return true;
+  const pip = (ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) c = !c; } return c; };
+  return geo.features.some(f => f.properties.region === region && f.geometry.coordinates.some(poly => pip(poly[0])));
+}
+[['l-imp','imp'],['l-thr','thr'],['l-fire','fire'],['l-front','front'],['l-gc','gc'],['l-avn','avn']].forEach(([id,k]) =>
+  $('#'+id).addEventListener('change', e => e.target.checked ? layers[k].addTo(map) : map.removeLayer(layers[k])));
+
+async function get(name, dflt) {
+  try { const r = await fetch('data/' + name + '?t=' + Date.now()); return r.ok ? await r.json() : dflt; } catch { return dflt; }
+}
+async function load() {
+  [D.events, D.threats, D.tallies, D.fires, D.air, D.alerts, D.state, D.gs] = await Promise.all([
+    get('events.json', {events: []}), get('threats.json', {threats: []}), get('tallies.json', {}),
+    get('fires.json', {points: []}), get('air_alerts.json', null), get('alerts.json', {alerts: []}), get('state.json', {}),
+    get('genstaff.json', {})]);
+  render();
+}
+const inCountry = c => country === 'all' || (country === 'UA' ? c.startsWith('UA') : c === country);
+
+const rowCells = (e, r) => `<td class="nw">${fmt(r.t)}${r.followup ? '<br><span class="muted" title="Aftermath or update about a strike already reported here, not a new strike">↪ follow-up</span>' : ''}${r.summary ? '<br><span class="muted" title="Governor or daily summary: counted once, never alerts">Σ summary</span>' : ''}${r.late ? '<br><span class="muted" title="News about an older strike (yesterday, died in hospital)">late news</span>' : ''}${r.heard && !r.followup ? '<br><span class="muted" title="Explosion heard; no hit, damage or casualties named">explosion heard</span>' : ''}${r.broadcast ? '<br><span class="muted" title="Same statement posted by channels in several regions: not a strike">reposted statement</span>' : ''}</td><td class="nw">${kyiv(r.t)}</td><td>${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+      <td>${r.media === 'video' ? '🎥 ' : ''}<a href="${r.url}" target="_blank">${r.ch}/${r.id}</a>${r.archive ? ` <a href="${r.archive}" target="_blank" title="Wayback Machine copy">[archived]</a>` : ''}</td><td>${esc(conf(e.confirm))}${avnNote(e) ? '<br><span class="muted">' + esc(avnNote(e)) + '</span>' : ''}</td></tr>
+      <tr class="body-row"><td colspan="5"><div class="rb"><div class="thumb">${thumbCell(r)}</div><div class="rt" data-k="${esc(r.url)}">${rtHtml(r)}</div></div></td>`;
+let showOlder = false;
+// ---- translation (Impact reports only). Chrome/Edge desktop: built-in on-device Translator API; elsewhere: Google Translate links.
+let trOn = localStorage.getItem('translate') === '1', trMode = null; const TR = {}, trs = {};
+const srcLang = t => /[іїєґІЇЄҐ]/.test(t) ? 'uk' : /[ыэъёЫЭЪЁ]/.test(t) ? 'ru' : /[а-яА-Я]/.test(t) ? 'uk' : null;
+const gtLink = t => `https://translate.google.com/?sl=auto&tl=en&op=translate&text=${encodeURIComponent(t.slice(0, 1500))}`;
+function rtHtml(r) {
+  const t = r.text.slice(0, 320);
+  if (!trOn || !srcLang(t)) return esc(t);
+  if (TR[r.url]) return `${esc(TR[r.url])} <span class="muted" title="${esc(t)}">[EN · hover for original]</span>`;
+  if (trMode === 'api') return `${esc(t)} <span class="muted">[translating…]</span>`;
+  return `${esc(t)} <a class="muted" href="${gtLink(t)}" target="_blank">[translate ↗]</a>`;
+}
+async function setupTranslator() {  // must run inside the click (model download needs a user gesture)
+  if (!('Translator' in self)) { trMode = 'link'; return; }
+  try {
+    for (const sl of ['uk', 'ru']) {
+      const a = await Promise.race([Translator.availability({sourceLanguage: sl, targetLanguage: 'en'}), new Promise(r => setTimeout(() => r('timeout'), 4000))]);
+      if (a === 'timeout') break;
+      if (a === 'unavailable') continue;
+      if (!trs[sl]) trs[sl] = Translator.create({sourceLanguage: sl, targetLanguage: 'en',
+        monitor(m) { m.addEventListener('downloadprogress', e => $('#tr-note').textContent = `downloading ${sl}→en model ${Math.round(e.loaded * 100)}%`); }});
+    }
+    trMode = Object.keys(trs).length ? 'api' : 'link';
+  } catch (e) { trMode = 'link'; }
+}
+const findReport = k => { for (const e of D.events.events) for (const r of e.reports) if (r.url === k) return r; };
+async function translateVisible() {
+  if (!trOn) return;
+  if (trMode !== 'api') { $('#tr-note').textContent = trMode === 'link' ? 'click [translate ↗] on a report' : ''; return; }
+  for (const el of document.querySelectorAll('#feed .rt[data-k]')) {
+    const k = el.dataset.k; if (TR[k]) continue;
+    const r = findReport(k); if (!r) continue;
+    const sl = srcLang(r.text); if (!sl || !trs[sl]) continue;
+    try { TR[k] = await (await trs[sl]).translate(r.text.slice(0, 320)); }
+    catch (e) { trMode = 'link'; }
+    el.innerHTML = rtHtml(r);
+  }
+  $('#tr-note').textContent = trMode === 'api' ? 'translated on your device' : 'click [translate ↗] on a report';
+}
+function thumbCell(r) {
+  const kind = r.media === 'video' ? 'video' : r.media === 'photo' ? 'photo' : null;
+  if (r.thumb) return `<a href="${r.url}" target="_blank" class="tw${kind === 'video' ? ' vid' : ''}"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(r.thumb)}" alt="${kind || 'preview'}"
+    onerror="this.parentNode.outerHTML='<span class=&quot;muted&quot;>${kind ? (kind === 'video' ? '🎥' : '📷') + ' ' + kind + ' (thumbnail unavailable, open post)' : 'preview unavailable'}</span>'"></a>`;
+  if (r.role === 'web') return '<span class="muted">web article</span>';
+  if (kind) return `<span class="muted">${kind === 'video' ? '🎥 video' : '📷 photo'}<br>(no thumbnail yet)</span>`;
+  return '<span class="muted">text only</span>';
+}
+function render() {
+  if (!D.events) return;
+  const since = rFrom ?? Date.now() - hours * 3600e3, until = rTo ?? Infinity;
+  const inT = t => { const x = Date.parse(t); return x >= since && x <= until; };
+  const inEv = e => Date.parse(e.last_t) >= since && Date.parse(e.first_t) <= until;
+  const inReg = x => !region || x.region === region;
+  const zpDistricts = {};
+  D.events.events.filter(e => inEv(e) && e.district).forEach(e => zpDistricts[e.district] = (zpDistricts[e.district] || 0) + 1);
+  $('#district').innerHTML = '<option value="">All</option>' + Object.entries(zpDistricts).sort((a, b) => b[1] - a[1])
+    .map(([k, v]) => `<option value="${esc(k)}" ${k === district ? 'selected' : ''}>${esc(k)} (${v})</option>`).join('')
+    + (district && !zpDistricts[district] ? `<option value="${esc(district)}" selected>${esc(district)} (0)</option>` : '');
+  const ev = D.events.events.filter(e => inEv(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district));
+  const th = D.threats.threats.filter(t => inT(t.t) && inCountry(t.country) && inReg(t));
+  const fires = (D.fires.points || []).filter(p => inT(p[2]) && inRegionPoly(p[0], p[1]));
+  $('#updated').textContent = D.state.last_run ? 'Updated ' + fmt(D.state.last_run) + ' (your time)' : 'No data yet';
+  $('#errors').textContent = (D.state.errors || []).length ? (D.state.errors.length + ' source error(s): ' + D.state.errors[0]) : '';
+
+  const regions = {}, cities = {}, targets = {};
+  ev.forEach(e => {
+    const rk = e.region + ' (' + e.country + ')';
+    regions[rk] = (regions[rk] || 0) + 1;
+    if (e.city) cities[e.city] = (cities[e.city] || 0) + 1;
+    (e.targets.length ? e.targets : ['not stated']).forEach(t => targets[t] = (targets[t] || 0) + 1);
+  });
+  const heardN = ev.filter(e => isTrig(e) && isHeard(e)).length;
+  $('#t-imp').textContent = ev.length - heardN;
+  $('#t-imp-l').textContent = `Impact reports (city channels), plus ${heardN} explosion(s) heard with no damage named`;
+  $('#per-day-scope').textContent = region ? '· ' + region : '';
+  $('#t-reg').textContent = Object.keys(regions).length;
+  $('#t-city').textContent = Object.keys(cities).length;
+  $('#t-thr').textContent = th.length;
+  $('#t-conf').textContent = ev.filter(e => (e.confirm || {}).official).length + ' / ' + ev.length;
+  drawIntensity(since, until, inReg);
+  drawLast(inReg);
+  drawGS();
+  const days = Object.keys(D.tallies).sort();
+  if (days.length) {
+    const t = D.tallies[days.at(-1)];
+    const launched = (t.drones_launched || 0) + (t.missiles_launched || 0);
+    $('#t-af').textContent = launched + ' / ' + (t.downed_total ?? '?');
+    $('#t-af-l').innerHTML = `Night of ${days.at(-1)}: launched / downed. Hits at ${t.hit_locations ?? '?'} locations. <a href="${t.url}" target="_blank">source</a>`;
+  }
+
+  const sortTop = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
+  const allReg = {};
+  D.events.events.filter(e => inEv(e) && inCountry(e.country))
+    .forEach(e => { allReg[e.region] = allReg[e.region] || {n: 0, c: e.country}; allReg[e.region].n++; });
+  $('#regions').innerHTML = '<tr><th>Region (click to zoom)</th><th class="n">Events</th></tr>' +
+    Object.entries(allReg).sort((a, b) => b[1].n - a[1].n).slice(0, 20).map(([k, v]) =>
+      `<tr data-r="${esc(k)}" class="${k === region ? 'sel' : ''}"><td>${esc(k)} (${v.c})</td><td class="n">${v.n}</td></tr>`).join('');
+  document.querySelectorAll('#regions tr[data-r]').forEach(tr => tr.onclick = () => selectRegion(tr.dataset.r));
+  $('#cities').innerHTML = '<tr><th>City</th><th class="n">Events</th></tr>' +
+    sortTop(cities).slice(0, 15).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n">${v}</td></tr>`).join('');
+  const tmax = Math.max(1, ...Object.values(targets));
+  if ($('#targets')) $('#targets').innerHTML = sortTop(targets).map(([k, v]) =>
+    `<div style="display:grid;grid-template-columns:110px 1fr 32px;gap:8px;align-items:center;margin:4px 0" title="${esc(k)}: ${v}">
+      <span>${esc(k)}</span><div class="bar" style="width:${Math.max(3, 100 * v / tmax)}%"></div><span class="n">${v}</span></div>`).join('') || '<span class="muted">None in range</span>';
+
+  if (D.air) {
+    const a = D.air.alerts || [];
+    $('#air').innerHTML = a.length ? '<table><tr><th>Area</th><th>Type</th><th>Since</th></tr>' + a.slice(0, 25).map(x =>
+      `<tr><td>${esc(x.title)}</td><td>${esc(x.type)}</td><td>${x.started_at ? kyiv(x.started_at) + ' Kyiv' : ''}</td></tr>`).join('') + '</table>'
+      : 'No active alerts.';
+  }
+
+  layers.imp.clearLayers(); layers.thr.clearLayers(); layers.fire.clearLayers(); layers.avn.clearLayers();
+  th.filter(t => t.avn && AVN[t.avn]).forEach(t => L.marker([t.lat, t.lon], {icon: L.divIcon({className: 'avn-ic',
+      html: `<span style="color:${AVN[t.avn][1]}">▲</span>`, iconSize: [14, 14]})})
+    .bindTooltip(`${AVN[t.avn][0]} · ${esc(t.city || t.region)} · ${fmt(t.t)}<br>${esc(t.text.slice(0, 120))}`)
+    .bindPopup(`<b>${AVN[t.avn][0]}</b> ${fmt(t.t)} (${kyiv(t.t)} Kyiv)<br><a href="${t.url}" target="_blank">${esc(t.url.replace('https://t.me/', ''))}</a><br>${esc(t.text)}`)
+    .addTo(layers.avn));
+  drawAvnChart(ev, th, since, until);
+  drawSpots(ev);
+  th.forEach(t => L.circleMarker([t.lat, t.lon], {radius: 5, color: css('--surface-1'), weight: 2, fillColor: css('--series-1'), fillOpacity: .7})
+    .bindTooltip(`${esc(t.city || t.region)}: ${fmt(t.t)}<br>${esc(t.text.slice(0, 100))}`).addTo(layers.thr));
+  fires.forEach(p => L.circleMarker([p[0], p[1]], {radius: 4, color: css('--surface-1'), weight: 1, fillColor: css('--series-3'), fillOpacity: .8})
+    .bindTooltip(`FIRMS ${fmt(p[2])}, FRP ${p[3]}`).addTo(layers.fire));
+
+  const vidOnly = $('#vid-only').checked;
+  const feed = [...ev].sort((a, b) => newestFirst ? b.first_t.localeCompare(a.first_t) : a.first_t.localeCompare(b.first_t))
+    .map(e => ({...e, reports: e.reports.filter(r => !vidOnly || r.media === 'video')})).filter(e => e.reports.length);
+  const OLD_MS = 32 * 3600e3, oldCut = Date.now() - OLD_MS;
+  const row = (e, r) => `<tr>${rowCells(e, r)}</tr>`;
+  const allRows = feed.flatMap(e => e.reports.map(r => ({e, r}))).sort((a, b) => newestFirst ? b.r.t.localeCompare(a.r.t) : a.r.t.localeCompare(b.r.t));
+  const recent = allRows.filter(x => Date.parse(x.r.t) >= oldCut), older = allRows.filter(x => Date.parse(x.r.t) < oldCut);
+  const olderBar = older.length ? `<tr class="older-bar"><td colspan="5"><button class="copy" id="older-btn">${showOlder ? '▾ Hide' : '▸ Show'} ${older.length} older report(s), more than 32 h old</button></td></tr>` : '';
+  const olderRows = showOlder ? older.map(x => row(x.e, x.r)).join('') : '';
+  $('#feed').innerHTML = '<tr><th>Your time</th><th>Kyiv</th><th>Location</th><th>Source</th><th>Confirmation</th></tr>' +
+    (newestFirst ? recent.map(x => row(x.e, x.r)).join('') + olderBar + olderRows
+                 : olderBar + olderRows + recent.map(x => row(x.e, x.r)).join(''))
+    + (recent.length || older.length ? '' : '<tr><td colspan="5" class="muted">No reports in this range</td></tr>');
+  translateVisible();
+  if ($('#older-btn')) $('#older-btn').onclick = () => { showOlder = !showOlder; render(); };
+  $('#copy-all').onclick = () => navigator.clipboard.writeText(feed.flatMap(e => e.reports.map(r =>
+    [r.url, r.role === 'web' ? 'Web' : 'Telegram', r.t, (e.city || e.region) + ', ' + e.country, r.archive || ''].join('\t'))).join('\n'));
+
+  $('#alerts').innerHTML = '<tr><th>Sent</th><th>Type</th><th>Where</th><th class="n">Events</th><th>Why</th></tr>' +
+    [...D.alerts.alerts].reverse().slice(0, 12).map(a => `<tr><td>${fmt(a.t)}</td><td>${a.type}</td>
+      <td>${esc(a.region || (a.regions || []).join(', '))}</td><td class="n">${a.count}</td>
+      <td>${esc((a.why || []).join('; '))}${(a.posts || []).slice(0, 3).map(p => ` <a href="${p.url}" target="_blank">${esc(p.ch)}</a>`).join('')}</td></tr>`).join('');
+  drawLeads(ev);
+  drawCharts();
+}
+
+// ---------------- intensity, last impacts, official daily picture
+const TRIG = new Set(['local', 'official', 'airforce', 'russia_official']);
+// a report of a strike from a trigger channel: reposted national statements and late news don't count
+const trigRep = r => TRIG.has(r.role) && !r.broadcast && !r.late;
+const isTrig = e => e.reports.some(trigRep);
+// "explosion heard": every trigger report is a bare "Вибух" with no hit, damage or casualties named
+const isHeard = e => e.reports.filter(trigRep).every(r => r.heard);
+const isConfirmed = e => isTrig(e) && !isHeard(e);
+const median = a => { const b = [...a].sort((x, y) => x - y), n = b.length; return n ? (n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2) : 0; };
+const LEVELS = [['Quiet', '▽', '#8b949e'], ['Normal', '●', '#c9d1d9'], ['Elevated', '▲', '#d29922'], ['High', '▲▲', css('--critical') || '#eb6263']];
+function level(cur, med) {
+  const m = Math.max(med, 1);
+  return cur <= 0.5 * med ? 0 : cur <= 1.5 * m ? 1 : cur <= 2.5 * m ? 2 : 3;
+}
+function drawIntensity(since, until, inReg) {
+  const end = Math.min(until, Date.now()), L = end - since, H = 3600e3;
+  const histFrom = D.state.history_from ? Date.parse(D.state.history_from) : Math.min(...D.events.events.map(e => Date.parse(e.first_t)));
+  const base = D.events.events.filter(e => isConfirmed(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district));
+  const cnt = (a, b, f = () => true) => base.filter(e => { const t = Date.parse(e.first_t); return t >= a && t < b && f(e); }).length;
+  const daily = L > 24 * H + 120e3;                   // up to 24 h: same hours of day; longer: per-day rate vs prior days
+  const shifts = [];
+  if (!daily) { for (let k = 1; k <= 14; k++) if (since - k * 24 * H >= histFrom) shifts.push(k * 24 * H); }
+  const nd = L / (24 * H), cur = cnt(since, end);
+  const win = s => daily ? [since - s, since - s + 24 * H] : [since - s, end - s];
+  if (daily) for (let k = 1; k <= 14; k++) if (since - k * 24 * H >= histFrom) shifts.push(k * 24 * H);
+  const counts = shifts.map(s => cnt(...win(s)));
+  $('#int-head').textContent = daily ? 'Intensity · daily rate vs the 14 days before this range' : 'Intensity · vs the same hours on each of the last 14 days';
+  const curN = daily ? cur / nd : cur;                  // compare like with like
+  $('#int-n').textContent = cur;
+  const span = daily ? (Math.round(nd * 10) / 10) + ' d' : Math.max(1, Math.round(L / H)) + ' h';
+  if (counts.length < 3) {
+    $('#int-badge').textContent = 'Baseline forming'; $('#int-badge').style.color = '#8b949e'; $('#int-badge').style.borderColor = '';
+    $('#int-sub').textContent = `impact events in ${span}; needs 3+ days of history before this window`;
+    $('#int-spark').innerHTML = ''; $('#int-regs').textContent = ''; return;
+  }
+  const med = median(counts), lv = level(curN, med), [name, icon, col] = LEVELS[lv];
+  const top = !daily && cur > Math.max(...counts) ? ' · most in ' + counts.length + ' days' : '';
+  const f1 = x => x.toFixed(x % 1 ? 1 : 0);
+  $('#int-badge').textContent = `${icon} ${name}`; $('#int-badge').style.color = col; $('#int-badge').style.borderColor = col;
+  $('#int-sub').textContent = daily
+    ? `impact events in ${span} · ${f1(curN)}/day vs normal ${f1(med)}/day (${(curN / Math.max(med, 1)).toFixed(1)}×)`
+    : `impact events in ${span} · same hours normally ${f1(med)} (${(cur / Math.max(med, 1)).toFixed(1)}×)${top}`;
+  // sparkline: oldest -> newest comparable windows, then the current one
+  const vals = [...counts].reverse().concat([daily ? Math.round(curN * 10) / 10 : cur]), mx = Math.max(...vals, 1), w = 150 / vals.length;
+  $('#int-spark').innerHTML = vals.map((v, i) => `<rect x="${i * w + 1}" y="${40 - 38 * v / mx}" width="${Math.max(1, w - 2)}" height="${38 * v / mx || 0.5}"
+    rx="1.5" fill="${i === vals.length - 1 ? col : '#4b5563'}"><title>${i === vals.length - 1 ? (daily ? 'Selected range, per day' : 'Now') : (vals.length - 1 - i) + ' day(s) ago'}: ${v}</title></rect>`).join('');
+  // regions most above their own normal for this window
+  if (!region) {
+    const regs = [...new Set(base.map(e => e.region))].map(r => {
+      const f = e => e.region === r, c = cnt(since, end, f), m = median(shifts.map(s => cnt(...win(s), f))) * (daily ? nd : 1);
+      return {r, c, m, lv: level(c, m)};
+    }).filter(x => x.c >= (daily ? 5 : 3) && x.lv >= 2).sort((a, b) => b.c / Math.max(b.m, 1) - a.c / Math.max(a.m, 1)).slice(0, 3);
+    $('#int-regs').innerHTML = regs.length ? 'Above normal: ' + regs.map(x => `<a href="#" data-reg="${esc(x.r)}">${esc(x.r)}</a> ${x.c} vs ${x.m.toFixed(x.m % 1 ? 1 : 0)}`).join(' · ') : 'No region well above its normal';
+    $('#int-regs').querySelectorAll('a[data-reg]').forEach(a => a.onclick = ev => { ev.preventDefault(); selectRegion(a.dataset.reg); });
+  } else $('#int-regs').textContent = '';
+}
+function ago(t) { const m = Math.round((Date.now() - Date.parse(t)) / 60000);
+  return m < 60 ? m + ' min ago' : m < 48 * 60 ? Math.floor(m / 60) + ' h ' + (m % 60) + ' m ago' : Math.floor(m / 1440) + ' d ago'; }
+function drawLast(inReg) {
+  const last = D.events.events.filter(e => isConfirmed(e) && inCountry(e.country) && inReg(e) && (!district || e.district === district))
+    .sort((a, b) => b.first_t.localeCompare(a.first_t)).slice(0, 4);
+  $('#last-list').innerHTML = last.length ? last.map(e => { const r = (e.reports.find(x => TRIG.has(x.role)) || e.reports[0]);
+    return `<div class="${Date.now() - Date.parse(e.first_t) < 3600e3 ? 'fresh' : ''}"><span class="ago">${ago(e.first_t)}</span>
+      <span><a href="${r.url}" target="_blank">${esc(e.city || e.region)}${e.district ? ' · ' + esc(e.district) : ''}</a> <span class="muted">${kyiv(e.first_t)} Kyiv · ${e.reports.length} rep.${e.followups ? ' (' + e.followups + ' follow-up)' : ''}${(e.weapons || []).length ? ' · ' + esc(e.weapons.join(', ')) : ''}</span></span></div>`; }).join('')
+    : '<span class="muted">None for this filter</span>';
+}
+// ---------------- map: one bubble per place, styled by how precisely the post located it
+const PREC = {
+  neighbourhood: ['street area / neighbourhood', 1], village: ['village', 1], town: ['town', 1],
+  district: ['city district (centre of the district)', 2], city: ['city centre (post named only the city)', 3]};
+function spotOf(e) {
+  if (e.loc && e.loc.lat != null) return {lat: e.loc.lat, lon: e.loc.lon, prec: e.loc.precision, name: e.loc.name, city: e.city};
+  if (e.city) return {lat: e.lat, lon: e.lon, prec: 'city', name: e.city, city: e.city};
+  return null;  // oblast only: shown by the oblast shading, not as a dot
+}
+function drawSpots(ev) {
+  REGION_N = {}; ev.forEach(e => { if (!isHeard(e)) REGION_N[e.region] = (REGION_N[e.region] || 0) + 1; });
+  REGION_MAX = Math.max(1, ...Object.values(REGION_N)); regionLayer.setStyle(outlineStyle);
+  const spots = {};
+  ev.forEach(e => { const s = spotOf(e); if (!s) return; const k = s.lat.toFixed(4) + ',' + s.lon.toFixed(4);
+    (spots[k] = spots[k] || {...s, evs: []}).evs.push(e); });
+  const col = css('--series-2');
+  Object.values(spots).sort((a, b) => PREC[b.prec][1] - PREC[a.prec][1]).forEach(sp => {
+    const conf = sp.evs.filter(e => !isHeard(e)), heard = sp.evs.length - conf.length;
+    const n = conf.length || heard, tier = PREC[sp.prec][1];
+    const style = !conf.length ? {color: '#8b949e', weight: 1.5, fillColor: '#8b949e', fillOpacity: 0.25, dashArray: '2 3'}
+      : tier === 1 ? {color: css('--surface-1'), weight: 2, fillColor: col, fillOpacity: 0.9}
+      : tier === 2 ? {color: col, weight: 2, fillColor: col, fillOpacity: 0.45}
+      : {color: col, weight: 2, fillColor: col, fillOpacity: 0.08, dashArray: '4 3'};
+    const label = `${esc(sp.city && sp.name !== sp.city ? sp.city + ' · ' + sp.name : sp.name)}`;
+    L.circleMarker([sp.lat, sp.lon], {radius: Math.min(24, 4 + 3 * Math.sqrt(n)), ...style})
+      .bindTooltip(`${label}<br>${conf.length} impact event(s)${heard ? `, ${heard} explosion(s) heard` : ''}<br><i>Located to: ${PREC[sp.prec][0]}</i>`)
+      .bindPopup(() => {
+        const g = gcNear(sp.lat, sp.lon, sp.evs.map(e => e.first_t).sort()[0], 5);
+        const rows = [...sp.evs].sort((a, b) => b.first_t.localeCompare(a.first_t)).map(e =>
+          `<div style="padding:4px 0;border-top:1px solid var(--grid)"><b>${fmt(e.first_t)}</b> (${kyiv(e.first_t)} Kyiv)${isHeard(e) ? ' · <i>explosion heard</i>' : ''}${avnNote(e) ? ' · ' + esc(avnNote(e)) : ''}<br>` +
+          e.reports.slice(0, 4).map(r => `<a href="${r.url}" target="_blank">${esc(r.ch)}/${r.id}</a> ${esc(r.text.slice(0, 110))}`).join('<br>') + '</div>').join('');
+        return `<b>${label}</b><br><i>Located to: ${PREC[sp.prec][0]}</i>` +
+          `<div style="max-height:260px;overflow:auto;margin-top:4px;min-width:280px">${rows}</div>` +
+          `<i>GeoConfirmed points within 5 km in this period: ${g}${g ? ' (check before working it)' : ''}</i>`; }, {maxWidth: 420})
+      .addTo(layers.imp);
+  });
+}
+function drawLeads(ev) {
+  const rows = [];
+  ev.filter(e => e.lat != null && e.city).forEach(e => {
+    const dayBefore = new Date(Date.parse(e.first_t) - 864e5).toISOString();
+    if (gcNear(e.lat, e.lon, dayBefore, 10)) return;
+    const reps = e.reports.filter(r => r.media && r.role !== 'web' && !r.broadcast && !r.summary && !r.late);
+    if (!reps.length) return;
+    const r = reps.find(x => x.media === 'video') || reps[0];
+    rows.push({e, r, score: (r.media === 'video' ? 2 : 1) + (e.confirm && e.confirm.official ? 1 : 0) + Math.min(2, reps.length - 1)});
+  });
+  rows.sort((a, b) => b.score - a.score || b.r.t.localeCompare(a.r.t));
+  const top = rows.slice(0, 25);
+  $('#leads').innerHTML = '<tr><th>Media</th><th>Your time</th><th>Location</th><th>Source</th><th>Text</th></tr>' + (top.length ? top.map(({e, r}) =>
+    `<tr><td>${thumbCell(r)}</td><td class="nw">${fmt(r.t)}</td><td>${esc(e.city)}${e.district ? ' · ' + esc(e.district) : ''} (${e.country})</td>
+     <td><a href="${r.url}" target="_blank">${esc(r.ch)}/${r.id}</a>${r.archive ? ` · <a href="${r.archive}" target="_blank">archive</a>` : ''}</td>
+     <td>${esc(r.text.slice(0, 140))}</td></tr>`).join('') : '<tr><td colspan="5" class="muted">No un-geolocated photo or video reports in this range</td></tr>');
+  $('#copy-leads').onclick = () => navigator.clipboard.writeText(top.map(({e, r}) =>
+    [r.url, 'Telegram', r.t, e.city + ', ' + e.country, r.archive || ''].join('\t')).join('\n'));
+}
+function drawGS() {
+  const days = Object.keys(D.gs || {}).sort();
+  if (!days.length) { $('#gs-body').textContent = 'Waiting for the first report'; return; }
+  const g = D.gs[days.at(-1)], prev = days.slice(-8, -1).map(d => D.gs[d]);
+  const F = [['kabs', 'KABs dropped'], ['airstrikes', 'Air strikes'], ['drones', 'Kamikaze drones'], ['shelling', 'Shelling attacks'], ['clashes', 'Combat clashes']];
+  const cell = ([k, lab]) => { const v = g[k]; if (v == null) return `<div><b>–</b>${lab}</div>`;
+    const vals = prev.map(x => x[k]).filter(x => x != null), a = vals.length ? vals.reduce((x, y) => x + y, 0) / vals.length : null;
+    const arr = a == null ? '' : v > a * 1.25 ? ' <span style="color:#d29922">▲</span>' : v < a * 0.75 ? ' <span style="color:#8b949e">▼</span>' : ' <span class="muted">•</span>';
+    return `<div title="7-day average ${a == null ? 'n/a' : Math.round(a)}"><b>${v.toLocaleString()}${arr}</b>${lab}</div>`; };
+  const dirs = Object.entries(g.directions || {}).sort((a, b) => b[1] - a[1]).filter(x => x[1] > 0).slice(0, 3);
+  $('#gs-head').innerHTML = `Official daily picture · General Staff, countrywide, report of ${g.date} (covers the previous day) · <a href="${g.url}" target="_blank">source</a>`;
+  $('#gs-body').innerHTML = F.map(cell).join('') + `<div><b style="font-size:13px">${dirs.map(d => esc(d[0]) + ' ' + d[1]).join(' · ') || '–'}</b>Most attacked directions</div>`;
+}
+
+function drawAvnChart(ev, th, since, until) {
+  const end = Math.min(until, Date.now()), span = end - since;
+  const step = span <= 72 * 3600e3 ? 3600e3 : 86400e3;
+  const n = Math.max(1, Math.ceil(span / step)), labels = [], warn = Array(n).fill(0), kab = Array(n).fill(0), imp = Array(n).fill(0);
+  for (let i = 0; i < n; i++) { const d = new Date(since + i * step);
+    labels.push(step === 3600e3 ? d.toLocaleString([], {day: 'numeric', hour: '2-digit'}) : d.toLocaleDateString([], {month: 'short', day: 'numeric'})); }
+  const bin = t => Math.floor((Date.parse(t) - since) / step);
+  th.filter(t => t.avn && t.avn !== 'strategic').forEach(t => { const i = bin(t.t); if (i >= 0 && i < n) warn[i]++; });
+  ev.forEach(e => { const i = bin(e.first_t); if (i < 0 || i >= n) return; imp[i]++; if ((e.weapons || []).includes('glide bomb')) kab[i]++; });
+  $('#avn-scope').textContent = (region ? '· ' + region + ' ' : '') + '· per ' + (step === 3600e3 ? 'hour' : 'day') + ' (your time)';
+  charts.avn?.destroy();
+  charts.avn = new Chart($('#c-avn'), {type: 'bar', data: {labels, datasets: [
+      {label: 'Aviation warnings (KAB launch + tactical)', data: warn, backgroundColor: '#a371f7', borderRadius: 4, borderSkipped: 'start'},
+      {label: 'Impact events', data: imp, backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'},
+      {label: 'of which KAB mentioned', data: kab, type: 'line', borderColor: '#e8e8e8', backgroundColor: '#e8e8e8', borderWidth: 2, pointRadius: 2, tension: 0}]},
+    options: {responsive: true, maintainAspectRatio: false, interaction: {mode: 'index', intersect: false},
+      scales: {x: {grid: {display: false}, ticks: {maxTicksLimit: 16}}, y: {beginAtZero: true, ticks: {precision: 0}}},
+      plugins: {legend: {position: 'top', align: 'start'}}}});
+}
+
+function drawCharts() {
+  Chart.defaults.color = css('--text-secondary'); Chart.defaults.borderColor = css('--grid');
+  const days = Object.keys(D.tallies).sort().slice(-30);
+  const base = {responsive: true, maintainAspectRatio: false, interaction: {mode: 'index', intersect: false},
+    scales: {x: {grid: {display: false}}, y: {beginAtZero: true}}};
+  charts.af?.destroy();
+  charts.af = new Chart($('#c-af'), {type: 'bar', data: {labels: days.map(d => d.slice(5)), datasets: [
+      {label: 'Launched', data: days.map(d => (D.tallies[d].drones_launched || 0) + (D.tallies[d].missiles_launched || 0)),
+       backgroundColor: css('--series-1'), borderRadius: 4, borderSkipped: 'start'},
+      {label: 'Shot down / suppressed', data: days.map(d => D.tallies[d].downed_total),
+       backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'}]},
+    options: {...base, plugins: {legend: {position: 'top', align: 'start'}}}});
+  const per = {};
+  D.events.events.filter(e => inCountry(e.country) && (!region || e.region === region)).forEach(e => {
+    const k = new Date(e.first_t).toLocaleDateString('sv', {timeZone: 'Europe/Kyiv'}); per[k] = (per[k] || 0) + 1; });
+  const pd = Object.keys(per).sort().slice(-30);
+  charts.imp?.destroy();
+  charts.imp = new Chart($('#c-imp'), {type: 'bar', data: {labels: pd.map(d => d.slice(5)),
+      datasets: [{label: 'Impact events', data: pd.map(d => per[d]), backgroundColor: css('--series-2'), borderRadius: 4, borderSkipped: 'start'}]},
+    options: {...base, plugins: {legend: {display: false}}}});
+}
+
+$('#region-clear').addEventListener('click', () => selectRegion(region));
+$('#vid-only').addEventListener('change', render);
+$('#tr-on').checked = trOn;
+$('#tr-on').addEventListener('change', async e => { trOn = e.target.checked; localStorage.setItem('translate', trOn ? '1' : '0');
+  if (trOn && !trMode) { $('#tr-note').textContent = 'checking for on-device translation…'; await setupTranslator(); } if (!trOn) $('#tr-note').textContent = ''; render(); });
+if (trOn) {  // remembered from last visit: on-device works without a click only once the model is downloaded
+  if ('Translator' in self) Translator.availability({sourceLanguage: 'uk', targetLanguage: 'en'})
+    .then(a => a === 'available' ? setupTranslator().then(render) : (trMode = 'link', render())).catch(() => {});
+  else trMode = 'link';
+}
+$('#blur-th').checked = localStorage.getItem('blurThumbs') === '1'; document.body.classList.toggle('blur', $('#blur-th').checked);
+$('#blur-th').addEventListener('change', e => { document.body.classList.toggle('blur', e.target.checked); localStorage.setItem('blurThumbs', e.target.checked ? '1' : '0'); });
+$('#district').addEventListener('change', e => { district = e.target.value; render(); });
+document.querySelectorAll('.filters button[data-h], .filters button[data-c]').forEach(b => b.addEventListener('click', () => {
+  const grp = b.dataset.h ? '[data-h], .filters button[data-custom]' : '[data-c]';
+  document.querySelectorAll('.filters button' + grp).forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.dataset.h) { hours = +b.dataset.h; rFrom = rTo = null; $('#r-note').textContent = 'your time; leave "to" blank for now'; }
+  else country = b.dataset.c;
+  render();
+}));
+$('#r-apply').addEventListener('click', () => {
+  const f = $('#r-from').value, t = $('#r-to').value;
+  if (!f) { $('#r-note').textContent = 'pick a "from" date first'; return; }
+  rFrom = new Date(f).getTime(); rTo = t ? new Date(t).getTime() : null;
+  if (rTo !== null && rTo < rFrom) [rFrom, rTo] = [rTo, rFrom];
+  document.querySelectorAll('.filters button[data-h]').forEach(x => x.setAttribute('aria-pressed', false));
+  $('#r-apply').setAttribute('aria-pressed', true);
+  const oldest = D.events && D.events.events.length ? Math.min(...D.events.events.map(e => Date.parse(e.first_t))) : null;
+  $('#r-note').textContent = 'custom range, your time' + (oldest && rFrom < oldest ? ` (data starts ${fmt(new Date(oldest).toISOString())}; the bot keeps 30 days)` : '');
+  render();
+});
+$('#sort-btn').addEventListener('click', () => { newestFirst = !newestFirst;
+  $('#sort-btn').textContent = newestFirst ? 'Newest first ↓' : 'Oldest first ↑'; render(); });
+load(); setInterval(load, 5 * 60e3);
+</script>
+</body>
+</html>
