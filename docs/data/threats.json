@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T00:00:30Z",
+"updated":"2026-12-24T00:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1256,62 +1256,6 @@
 "url":"https://t.me/kharkivlife/163153",
 "text":"КАБ на Веселе\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "avn":"kab_launch"
-},
-{
-"t":"2026-12-17T00:01:23+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105630",
-"text":"🏍 Харківщина: Реактивні БпЛА курсом на Люботин, Дергачі."
-},
-{
-"t":"2026-12-17T00:02:06+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105631",
-"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
-},
-{
-"t":"2026-12-17T00:02:06+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105631",
-"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
-},
-{
-"t":"2026-12-17T00:04:55+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163322",
-"text":"БПЛА на Мерефу"
 },
 {
 "t":"2026-12-17T00:06:08+00:00",
