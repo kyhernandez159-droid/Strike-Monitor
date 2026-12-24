@@ -536,14 +536,17 @@ def trigger_reports(ev):
 
 
 def alertable_reports(ev):
-    """Trigger-channel reports of a NEW strike: not follow-ups, late news, summaries or reposted statements."""
-    return [r for r in trigger_reports(ev) if not any(r.get(k) for k in NOT_ALERTABLE)]
+    """Trigger-channel reports of a NEW strike: not follow-ups, late news, summaries or reposted statements.
+    Inside Russia, Russian independent media (Astra) also count, but only toward a series confirmed by a second channel."""
+    ru = str(ev.get("country", "")).startswith("RU")
+    return [r for r in ev["reports"] if (r.get("role") in TRIGGER_ROLES or (ru and r.get("role") == "russia"))
+            and not any(r.get(k) for k in NOT_ALERTABLE)]
 
 
 def event_major(ev):
     """Why an event deserves an instant ping on its own (empty list = rollup only)."""
     why = []
-    reps = alertable_reports(ev)
+    reps = [r for r in alertable_reports(ev) if r.get("role") in TRIGGER_ROLES]  # Astra alone never pings
     txt = NO_CASUALTY_RX.sub(" ", " ".join(r["text"].lower() for r in reps))
     if CASUALTY_RX.search(txt):
         why.append("deaths reported")

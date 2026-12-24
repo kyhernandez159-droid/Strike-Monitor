@@ -283,6 +283,36 @@
       "role": "genstaff",
       "default_place": null,
       "note": "Ukraine General Staff: 08:00 report with daily clashes, air strikes, KABs, kamikaze drones, shelling"
+    },
+    {
+      "handle": "Sumy_news_ODA",
+      "role": "official",
+      "default_place": null,
+      "note": "Sumy OVA (official, listed on kmu.gov.ua). Mostly morning summaries + strike posts"
+    },
+    {
+      "handle": "VadymFilashkin",
+      "role": "official",
+      "default_place": null,
+      "note": "Vadym Filashkin, head of Donetsk OVA: morning situation by district"
+    },
+    {
+      "handle": "suspilnedonbas",
+      "role": "regional",
+      "default_place": null,
+      "note": "Suspilne Donbas"
+    },
+    {
+      "handle": "vchasnoua",
+      "role": "regional",
+      "default_place": null,
+      "note": "Vchasno: Donbas news, fast"
+    },
+    {
+      "handle": "kirovohradskaODA",
+      "role": "official",
+      "default_place": null,
+      "note": "Kirovohrad OVA"
     }
   ],
   "feeds": [
@@ -335,7 +365,8 @@
     "wave_min_regions": 4,
     "wave_window_minutes": 60,
     "_comment_alerts": "Instant alert only if a local/official/Air Force channel reports deaths or a missile strike on a city, or 2+ independent trigger channels report a series. One update per series, only if it turns deadly/missile. Everything else goes to the rollups.",
-    "wave_alerts": false
+    "wave_alerts": false,
+    "_comment_russia": "Astra (role russia) can count toward a Russian series when a second channel agrees; it never alerts alone."
   },
   "weights": {
     "_comment": "Not used for filtering yet; recorded for the dashboard so you can tune later.",
