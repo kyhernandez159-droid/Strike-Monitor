@@ -19,19 +19,19 @@
 "Ukrenergo":5778,
 "truexanewsua":151039,
 "monitorwarr":44436,
-"mod_russia":70246,
+"mod_russia":70248,
 "opershtab23":17362,
 "gusev_36":8292,
 "exilenova_plus":36309,
 "bazabazon":51963,
 "shot_shot":103522,
-"suspilne_kharkiv":109205,
+"suspilne_kharkiv":109206,
 "kharkivlife":163923,
 "ihor_terekhov":5246,
 "suspilnednipro":76012,
 "dnepr_operativ":120434,
 "vilkul":19222,
-"suspilneodesa":85021,
+"suspilneodesa":85022,
 "odesa_infoo":80397,
 "vitaliy_klitschko":8524,
 "suspilnesumy":50026,
@@ -299,8 +299,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T09:25:33Z",
-"errors":[],
+"last_run":"2026-12-24T09:30:27Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-24T09:25:33Z",
 "archive_queue":[],
 "archived":{
