@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T02:25:37Z",
+"updated":"2026-12-24T02:30:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1258,20 +1258,6 @@
 "avn":"kab_launch"
 },
 {
-"t":"2026-12-17T02:26:13+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105664",
-"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Сновськ/Березну"
-},
-{
 "t":"2026-12-17T02:30:45+00:00",
 "region":"Chernihiv",
 "country":"UA",
@@ -1298,20 +1284,6 @@
 ],
 "url":"https://t.me/kpszsu/105666",
 "text":"🏍 Реактивний БпЛА на Житомирщині, курс  н.п.Баранівка"
-},
-{
-"t":"2026-12-17T02:29:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163344",
-"text":"БПЛА на Аеропорт\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T02:40:02+00:00",
