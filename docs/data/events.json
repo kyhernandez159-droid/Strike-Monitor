@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T11:35:17Z",
+"updated":"2026-12-24T11:40:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107463,7 +107463,7 @@
 {
 "id":"dsns_telegram/83885/kyiv",
 "first_t":"2026-12-24T10:38:53+00:00",
-"last_t":"2026-12-24T10:38:53+00:00",
+"last_t":"2026-12-24T11:26:30Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -107482,13 +107482,24 @@
 "role":"official",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/JkBUcAHviIvNIX0y1uHBiWW_HRYOzolp-MYVN9FT4XZEMZxorfyfwroZ5IjR7ggBCZPunHfJ9HByw81k4rlITDcUWtaMcIfR0WtEIyijxL-P3zi5kgaTsZeUudAUo7AcuhbwWHKQJhsDarJUrEC5XMjFaW0pTcevBlM1SfqNAjugE71SA8y6vkOM9YGC47Im2l2FsP8iPPI83m1SJWKgR_ylBqzXjfvfooV1mUNYihyDiTkNuB_QM39b1qoihRDuBOpgXsaC98Dg4mjH2guEM_Kg1rZIw91rX9YnbBYMA4tQDKNKkzmabzM3PSjd41LeEMeTKuqUSjxyNPgZYcPZmg"
+},
+{
+"ch":"suspilne.media",
+"id":1469586,
+"t":"2026-12-24T11:26:30Z",
+"url":"https://suspilne.media/1469586-kandidatka-u-prezidenti-francii-le-pen-zasudila-rosijskij-udar-po-ofisu-mkch-u-kievi/",
+"text":"Кандидатка у президенти Франції Ле Пен засудила російський удар по офісу МКЧХ у Києві. Кандидатка у президенти Франції Марін Ле Пен засудила російський удар по офісу МКЧХ у Києві та наголосила на необхідності захисту гуманітарних працівників",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {

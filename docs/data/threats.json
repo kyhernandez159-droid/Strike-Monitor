@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T11:35:17Z",
+"updated":"2026-12-24T11:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1310,46 +1310,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207312",
 "text":"Пуски КАБ курсом на Таврійське."
-},
-{
-"t":"2026-12-17T11:36:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/207356",
-"text":"Реактивний повз Новотаврійське на Аеропорт"
-},
-{
-"t":"2026-12-17T11:36:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207357",
-"text":"Піски нвт БпЛА (нвт - невстановлений)"
-},
-{
-"t":"2026-12-17T11:38:49+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105728",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Іванків з півночі"
 },
 {
 "t":"2026-12-17T11:43:05+00:00",
@@ -64561,6 +64521,34 @@
 ],
 "url":"https://t.me/info_zp/180366",
 "text":"❗️ Дуже підло хоч і очікувано: Біленьке, Лисогірка, Канівське, Розумівка за самого ранку під атакою фпв, люди чекали перемир'я щоб приїхати додому, але фпв атак"
+},
+{
+"t":"2026-12-24T11:38:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248387",
+"text":"«Молнія» село Бабурка"
+},
+{
+"t":"2026-12-24T11:39:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180367",
+"text":"❗️Бабурка, уважно через БПЛА"
 }
 ]
 }
