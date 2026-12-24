@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T10:30:27Z",
+"updated":"2026-12-24T10:35:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -23367,7 +23367,7 @@
 "text":"Из-за атаки БПЛА в ночь с 8 на 9 декабря в Динском районе повреждены 12 частных домовладений\n\nВ домах повреждены кровли и остекление. В муниципалитете завершают работу комиссии по оценке ущерба. Сотрудники муниципальной службы спасения помогают жильцам пострадавших домов закрывать окна и расчищать дворы от обломков.\n\nВ медучреждения Краснодара перевели еще двоих пострадавших при атаке БПЛА на Динс",
 "role":"russia_official",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/GWIT1wtyBsmRyKkJ6Or8ZKJzhIPoQjHV_xetE-HDjcHnr9-oNZoABh4Ggz6tVAFeApX4skwVvpDTFrk13V9XpU-c6yqaw9l59xhN8Wmwonra81NyD4Z65a5g0vEf1QtmdB0MlU1wmD9zQI9cKUgaHml6W2BBTMnV2CExynOpiLKI5lZCbzyWMIC3J6rz3xeah2ug0ffTO22xe1pNTS0hRITA7CfN6sfim1R8aei88kci_R4i-uyRzcOoqapF4UL3bPfCujpBQH5kbcN0AJL9YUMppY47VV-S8Af8noEx3WCc-P_2iMc6LKeCZrK4pEu0gJ8gFwjFpQlzIX4YD3uTCA"
+"thumb":"https://cdn4.telesco.pe/file/Jm8StQJO8ACoECrmS5sUEXzi95r2HGKHKC55UhoMiFOYq3yz2dhvr3eThAahhG0pbjPC1mWRX7BEWcno8ktLk1fbHsqtd4COKIs8Eg5hgVts7w7DecQBfMqA7tgW4fiU3t8I-vzHMQ7BIyGhImd6ota1GStXHD2cHijJI29Htq1j53jTsN45bzvy9hJ1ZjcJSz7b9PJby1Ixzk1ajTbOQlMo2R6yISCTYPpVcfEu_Zc8V9Mra2Uf6xHgdEglRRMIlVDZNvu1Bk-GkhoGHY7D6IXW3cxVihTlCzkByWIGv6mQXF-bOWVTrIM05XrOfGQTQViPUJLLKdSZnmpiEPDdJw"
 }
 ],
 "district":null,
@@ -107412,7 +107412,7 @@
 {
 "id":"eyes_everywhere_ua/216179/zaporizhzhia",
 "first_t":"2026-12-24T10:27:36+00:00",
-"last_t":"2026-12-24T10:27:36+00:00",
+"last_t":"2026-12-24T10:32:11+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -107433,10 +107433,32 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Vf9hspXXqbGfGRRrzkmVq8ZhUuCc9kPLwsVuVx9ya7sKhuTySDJCKLaPKpyCyhaOYZYPFmW7TcFcpneY0NEe6LbM3mrOQSWf9DX2ECuICGrJj544m_U2O2yqkY9hzFxwrGpVulwh6kB4fA0yD7tWCjL0GLrU-t_eFAS9K5szk7eLtXCKDIFEZugz9iqlUZ4H62qgrUYKOZoc4eZW6TqkVMNpYwKzrYpHWpI2gggxy2MaGUUu5qUDkWJLwf94uFFJki9f3_zcC4i9HW9SIsV-5myPdtZduCGzOoZuvSs6ASNRJVzqlWQqWK8zMwPxZUNBP3E11hJkeQjtOKCIedXE4A"
+},
+{
+"ch":"operatyvnohlep",
+"id":248370,
+"t":"2026-12-24T10:32:11+00:00",
+"url":"https://t.me/operatyvnohlep/248370",
+"text":"Вибух у Запоріжжі від FPV",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66710,
+"t":"2026-12-24T10:31:57+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66710",
+"text":"У Запоріжжі пролунав вибух, повідомили наші кореспонденти.\n\nЦе не перший вибух за сьогодні, що чутно попри режим припинення вогню, який триває з 23:00 23 грудня.\n\nУ місті триває повітряна тривога.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
-"confirm":{}
+"confirm":{
+"sources":3
+}
 }
 ]
 }
