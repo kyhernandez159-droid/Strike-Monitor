@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T21:50:21Z",
+"updated":"2026-12-24T21:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3394,20 +3394,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207824",
 "text":"Є група КАБ на Мостозагін"
-},
-{
-"t":"2026-12-17T21:53:29+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163447",
-"text":"Реактивний БпЛА курсом на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T21:56:34+00:00",
@@ -68767,6 +68753,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248450",
 "text":"По цій без фіксації \n\nЩе «Молнія» повз Смоляне в бік Долинського"
+},
+{
+"t":"2026-12-24T21:51:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216283",
+"text":"ФПВ в бік гребного каналу\nвпав"
+},
+{
+"t":"2026-12-24T21:52:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248452",
+"text":"Піски – уважно по FPV"
 }
 ]
 }
