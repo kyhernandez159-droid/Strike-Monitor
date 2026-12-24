@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T23:05:19Z",
+"updated":"2026-12-24T23:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3450,34 +3450,6 @@
 ],
 "url":"https://t.me/kpszsu/105811",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-17T23:05:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242319",
-"text":"Наразі без акустики та локаційної фіксації над містом \n\nВ області фіксується «Молнія» від Степного на Наталівку"
-},
-{
-"t":"2026-12-17T23:08:20+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163454",
-"text":"1 БпЛА на Козачу Лопань\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T23:16:38+00:00",
@@ -68565,6 +68537,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248461",
 "text":"Гучно на південних околицях міста \n\nЛокаційно без цілей, ймовірно FPV"
+},
+{
+"t":"2026-12-24T23:09:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216287",
+"text":"Молнія західніше Марʼївки на Долинське"
+},
+{
+"t":"2026-12-24T23:09:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248463",
+"text":"«Молнія» західніше Мар'ївки курсом на Запорізьку Балку/Долинське"
 }
 ]
 }
