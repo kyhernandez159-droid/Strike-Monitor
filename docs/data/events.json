@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T12:50:20Z",
+"updated":"2026-12-24T12:55:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -107575,7 +107575,8 @@
 "text":"Вибух",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/216191"
 },
 {
 "ch":"operatyvnohlep",
@@ -107585,7 +107586,8 @@
 "text":"Вибух від FPV на Космосі",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248378"
 }
 ],
 "district":null,
@@ -107701,7 +107703,8 @@
 "text":"Вибух від FPV Канівське, та ще пара FPV присутня",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248388"
 }
 ],
 "district":null,
@@ -107803,7 +107806,8 @@
 "text":"🤬 рашистські покидьки знущаються з постраждалих вчора запоріжців та нахабно брешуть, що б'ють по військових \n\nДуже сподіваємось, що хлопці пана Роберта прикончать руснявих дроноводів\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/R2Ry6PMxieJsQcTyYvX80MT4NVB2Hl3wP8cVyW6DVKF2ivLIPo8whATTAXhrwB9vvVMMUdX7HoKi8N6vMuLRAFjBhnZyrc9vfw3RJDF9J1kbhj7oW9ebepUPEwfDVHjGzs8VfVw55MhnvNqK_OGZioOGLgImMq0VsKIM1v_e66HwWo-X06-EPGhia9w8_NyrUUBHCSLRRF03KWJ8zrRFP8T2StIiZTxClmtAtt1QS5WCuN6OBxiUgPvH0EaSMTtsXjucCPh-iutRJb1_BKmCFyuJWdNZiTCzFFPRC4WP4Eu0DeXc2fMiaGKlJJKgy5W672RoT4dznp0rsl0vwzC2vQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/R2Ry6PMxieJsQcTyYvX80MT4NVB2Hl3wP8cVyW6DVKF2ivLIPo8whATTAXhrwB9vvVMMUdX7HoKi8N6vMuLRAFjBhnZyrc9vfw3RJDF9J1kbhj7oW9ebepUPEwfDVHjGzs8VfVw55MhnvNqK_OGZioOGLgImMq0VsKIM1v_e66HwWo-X06-EPGhia9w8_NyrUUBHCSLRRF03KWJ8zrRFP8T2StIiZTxClmtAtt1QS5WCuN6OBxiUgPvH0EaSMTtsXjucCPh-iutRJb1_BKmCFyuJWdNZiTCzFFPRC4WP4Eu0DeXc2fMiaGKlJJKgy5W672RoT4dznp0rsl0vwzC2vQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/180373"
 }
 ],
 "district":null,
@@ -107974,7 +107978,8 @@
 "text":"У Запоріжжі пролунав вибух, повідомили наші кореспонденти.",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66716"
 },
 {
 "ch":"suspilnenews",
@@ -107984,7 +107989,8 @@
 "text":"У Запоріжжі пролунав вибух, повідомляють кореспонденти Суспільного.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/20261224123143/https://t.me/suspilnenews/81545"
 },
 {
 "ch":"operatyvnohlep",
@@ -108053,6 +108059,92 @@
 ],
 "district":null,
 "confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/216211/zaporizhzhia",
+"first_t":"2026-12-24T12:50:52+00:00",
+"last_t":"2026-12-24T12:53:10+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":216211,
+"t":"2026-12-24T12:53:10+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216211",
+"text":"Після вибуху горить батареї кацапського ФПВ на Космосі\n\nПопередньо без постраждалих",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/TpQqmUFl_ilDjpr4Cn8CIr96j9HAoYg5rn1080xJMJYFQOk0tKjkMau0vqTIeQSKOf_92dTr-U3fU-HaHo42RVSmpf8hajtORct5A-pxcyKKu9e9Bl7Fe43e7qKkNdyC30qOfQMvWgsJebb-NidTUwp9J7gEtxUPOHQ0skKjKqrbDm7oM4fQCBZSJgSYNsWwL8xfqZnknl3J2PTP3fe6HZGm8r3lUCcKU209_iVq7FlxsPelf1bw3QDaHP3Oa8Vu44_HHRMQkQBRjDfn-fus3Kex8hyX6FJGiU9-H1woGNqPiCCG3pZfq48DmOepq5DMvrLFkzHq4CFcJhvDXhClVA"
+},
+{
+"ch":"operatyvnohlep",
+"id":248395,
+"t":"2026-12-24T12:51:14+00:00",
+"url":"https://t.me/operatyvnohlep/248395",
+"text":"Вибух на Пісках/Космосі від FPV\n\nТа ще є акустика",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"info_zp",
+"id":180376,
+"t":"2026-12-24T12:50:52+00:00",
+"url":"https://t.me/info_zp/180376",
+"text":"❗ Вибух на Пісках",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"sources":3
+}
+},
+{
+"id":"khersonskaODA/74150/kherson",
+"first_t":"2026-12-24T12:51:49+00:00",
+"last_t":"2026-12-24T12:51:49+00:00",
+"place_key":"kherson",
+"city":"Kherson",
+"region":"Kherson",
+"country":"UA",
+"lat":46.636,
+"lon":32.617,
+"targets":[
+"civilian"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"khersonskaODA",
+"id":74150,
+"t":"2026-12-24T12:51:49+00:00",
+"url":"https://t.me/khersonskaODA/74150",
+"text":"❗️Сьогодні орієнтовно о 13:20 росіяни атакували дроном чоловіка у Корабельному районі Херсона. \n\nУ 66-річного містянина діагностували вибухову травму, відкритий перелом кістки та пальця ноги. \n\nПостраждалого доставили до лікарні.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"confirm":{
+"official":[
+"khersonskaODA"
+]
+}
 }
 ]
 }
