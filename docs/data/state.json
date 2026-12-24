@@ -10,7 +10,7 @@
 "astrapress":134834,
 "zoda_gov_ua":70314,
 "synegubov":28918,
-"dnipropetrovskaODA":34250,
+"dnipropetrovskaODA":34251,
 "odeskaODA":23347,
 "VA_Kyiv":23608,
 "chernigivskaODA":33473,
@@ -33,11 +33,11 @@
 "vilkul":19223,
 "suspilneodesa":85025,
 "odesa_infoo":80400,
-"vitaliy_klitschko":8524,
+"vitaliy_klitschko":8525,
 "suspilnesumy":50026,
 "suspilnemykolaiv":81282,
 "suspilnepoltava":56968,
-"poltavskaODA":79762,
+"poltavskaODA":79767,
 "suspilnecherkasy":78279,
 "suspilnekherson":85876,
 "suspilnelviv":30919,
@@ -165,17 +165,16 @@
 "updates_sent":[]
 },
 "UA|Poltava":{
-"first_t":"2026-12-23T13:56:05+00:00",
-"last_t":"2026-12-23T13:56:05Z",
+"first_t":"2026-12-24T12:15:14+00:00",
+"last_t":"2026-12-24T12:15:14Z",
 "major":true,
 "why":[
-"deaths reported",
 "missile / ballistic strike on Poltava"
 ],
 "event_ids":[
-"poltavskaoda/79694/poltava"
+"poltavskaoda/79767/poltava"
 ],
-"alerted_at":"2026-12-23T14:00:30Z",
+"alerted_at":"2026-12-24T12:15:23Z",
 "updates_sent":[]
 },
 "RU|Rostov":{
@@ -292,7 +291,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T12:10:32Z",
+"last_run":"2026-12-24T12:15:23Z",
 "errors":[],
 "firms_last":"2026-12-24T11:35:17Z",
 "archive_queue":[],
@@ -790,7 +789,8 @@
 "https://t.me/operatyvnohlep/248347":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248347",
 "https://t.me/operatyvnohlep/248351":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248351",
 "https://t.me/dnepr_operativ/120439":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120439",
-"https://t.me/suspilnezaporizhzhya/66714":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66714"
+"https://t.me/suspilnezaporizhzhya/66714":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66714",
+"https://t.me/poltavskaoda/79767":"https://web.archive.org/web/2/https://t.me/poltavskaoda/79767"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
