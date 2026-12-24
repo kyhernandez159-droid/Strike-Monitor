@@ -44,6 +44,14 @@ body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none;
 .grid { display: grid; gap: 12px; padding: 0 20px 20px; grid-template-columns: repeat(12, 1fr); }
 .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; min-width: 0; }
 .tiles { grid-column: span 12; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.live-head { font-size: 17px; font-weight: 600; line-height: 1.4; }
+.live-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.chip { display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); cursor: pointer; font-size: 14px; }
+.chip .lv { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 2px 7px; border-radius: 999px; }
+.chip.high { border-color: #f85149; } .chip.high .lv { background: #f85149; color: #fff; }
+.chip.elev { border-color: #d29922; } .chip.elev .lv { background: #d29922; color: #111; }
+.chip.act .lv { background: var(--grid); color: var(--text-primary); }
+.chip.sel { outline: 2px solid #338ced; }
 .tiles-top { grid-column: span 12; display: grid; grid-template-columns: 1.25fr 1fr 1.25fr; gap: 12px; }
 @media (max-width: 1000px) { .tiles-top { grid-template-columns: 1fr; } }
 .int-row { display: flex; align-items: center; gap: 14px; margin: 6px 0; }
@@ -119,11 +127,13 @@ a { color: #84b9f3; }
 </div>
 <div class="grid">
   <div class="card full" id="live-card">
-    <h2 style="margin-bottom:4px">Live picture · warnings by region, up to now <span class="muted" id="live-upd" style="font-weight:400"></span></h2>
-    <div class="muted" style="font-size:12px;margin-bottom:6px">Launch and movement warnings from the Air Force, monitoring and city channels, checked about every 5 minutes.
-      Warnings show where weapons are heading, usually by region. They are not confirmed strikes and not a weapon count.
-      <b>▲</b> = more than twice the usual for the same hours over the last 14 days. Click a region to filter the page.</div>
-    <div id="live-body" style="overflow-x:auto">–</div>
+    <h2 style="margin-bottom:6px">Right now <span class="muted" id="live-upd" style="font-weight:400"></span></h2>
+    <div id="live-head" class="live-head">–</div>
+    <div id="live-chips" class="live-chips"></div>
+    <div class="muted" style="font-size:12px;margin-top:8px" id="live-foot"></div>
+    <details style="margin-top:6px"><summary class="muted" style="cursor:pointer;font-size:12px">Show the numbers (warnings per region, 1 / 6 / 24 h)</summary>
+      <div class="muted" style="font-size:12px;margin:6px 0">Warnings show where weapons are heading, usually by region. They are not confirmed strikes or a weapon count. ▲ = more than twice the usual for these hours over the last 14 days.</div>
+      <div id="live-body" style="overflow-x:auto">–</div></details>
   </div>
   <div class="tiles-top">
     <div class="card tile" id="k-int"><div class="l" id="int-head">Intensity · selected range vs same hours, last 14 days</div>
@@ -264,6 +274,34 @@ function drawLive() {
     .sort((a, b) => b.score - a.score).slice(0, 14);
   const last = th.length ? th.reduce((a, b) => a.t > b.t ? a : b) : null;
   $('#live-upd').textContent = last ? `· latest warning ${Math.round((now - Date.parse(last.t)) / 60000)} min ago (${last.region})` : '';
+  // ---- at-a-glance: one headline, then only the regions active in the last 6 h
+  const ICON = {kab: '💣', drone: '🛩️', missile: '🚀'};
+  const hot = (r, k, w) => { const n = cnt[key(r, k, w)] || 0; return n >= 3 && n > 2 * (base[key(r, k, w)] || 0); };
+  const imp6 = {};
+  D.events.events.filter(e => inCountry(e.country) && isTrig(e) && !isHeard(e) && now - Date.parse(e.first_t) <= 6 * H)
+    .forEach(e => imp6[e.region] = (imp6[e.region] || 0) + 1);
+  const act = regs.map(({r}) => {
+    const k6 = kinds.filter(k => cnt[key(r, k, 6)]), k1 = kinds.filter(k => cnt[key(r, k, 1)]);
+    const above = kinds.filter(k => hot(r, k, 1) || hot(r, k, 6));
+    const lvl = above.length ? 'high' : (k1.length || imp6[r]) ? 'elev' : k6.length ? 'act' : null;
+    return {r, k6, k1, above, lvl, imp: imp6[r] || 0};
+  }).filter(x => x.lvl).sort((a, b) => ({high: 0, elev: 1, act: 2}[a.lvl] - {high: 0, elev: 1, act: 2}[b.lvl]));
+  const LV = {high: 'Above usual', elev: 'Active now', act: 'Last 6 h'};
+  const list = xs => xs.length <= 2 ? xs.join(' and ') : xs.slice(0, -1).join(', ') + ' and ' + xs.at(-1);
+  const now1 = act.filter(x => x.k1.length);
+  const parts = kinds.map(k => { const rs = now1.filter(x => x.k1.includes(k)).map(x => x.r);
+    return rs.length ? `${ICON[k]} ${WK[k][0].toLowerCase()} warned for ${list(rs.slice(0, 3))}${rs.length > 3 ? ` (+${rs.length - 3})` : ''}` : null; }).filter(Boolean);
+  const hi = act.filter(x => x.lvl === 'high').map(x => x.r);
+  $('#live-head').innerHTML = (parts.length ? 'Last hour: ' + esc(parts.join(' · ')) : 'No warnings in the last hour.')
+    + (hi.length ? `<br><span style="color:#f85149">Above usual: ${esc(list(hi))}</span>` : '');
+  $('#live-chips').innerHTML = act.length ? act.map(x => `<span class="chip ${x.lvl}${x.r === region ? ' sel' : ''}" data-r="${esc(x.r)}" title="Click to filter the page">
+      <span class="lv">${LV[x.lvl]}</span><b>${esc(x.r)}</b><span>${x.k6.map(k => `<span title="${WK[k][0]} warnings in the last 6 h">${ICON[k]}</span>`).join(' ')}</span>
+      ${x.imp ? `<span class="muted" title="Impacts reported in the last 6 h">💥 ${x.imp}</span>` : ''}</span>`).join('')
+    : '<span class="muted">No region has had warnings in the last 6 hours.</span>';
+  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => selectRegion(c.dataset.r)));
+  const quiet = regs.length - act.length;
+  $('#live-foot').innerHTML = `💣 KAB · 🛩️ drones · 🚀 missiles (warned in the last 6 h) · 💥 impacts reported in the last 6 h.${quiet > 0 ? ` ${quiet} more region(s) had warnings earlier in the day.` : ''}
+    <b>Quiet does not mean all clear:</b> this uses Telegram warnings only (no air-raid alert feed yet), and KAB warnings are often posted by oblast, not by town.`;
   if (!regs.length) { $('#live-body').textContent = 'No warnings in the last 24 hours.'; return; }
   const cell = (r, k, w) => { const n = cnt[key(r, k, w)] || 0, u = base[key(r, k, w)] || 0, hi = n >= 3 && n > 2 * u;
     return `<td style="text-align:right${w === 24 ? ';border-right:1px solid var(--border)' : ''}" title="usual for these hours: ${u.toFixed(1)}">${n ? (hi ? '<b>▲ ' + n + '</b>' : n) : '<span class="muted">·</span>'}</td>`; };
