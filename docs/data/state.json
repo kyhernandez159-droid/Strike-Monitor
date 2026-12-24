@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216268,
-"operatyvnohlep":248441,
+"operatyvnohlep":248442,
 "info_zp":180432,
 "suspilnezaporizhzhya":66744,
 "yuzhny_front_ZOV":29191,
@@ -36,7 +36,7 @@
 "vitaliy_klitschko":8535,
 "suspilnesumy":50033,
 "suspilnemykolaiv":81295,
-"suspilnepoltava":56980,
+"suspilnepoltava":56981,
 "poltavskaODA":79798,
 "suspilnecherkasy":78294,
 "suspilnekherson":85880,
@@ -341,7 +341,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T21:15:20Z",
+"last_run":"2026-12-24T21:20:23Z",
 "errors":[],
 "firms_last":"2026-12-24T21:10:23Z",
 "archive_queue":[],
@@ -901,6 +901,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-24T18:05:12+00:00",
 "region":"Dnipropetrovsk"
+},
+"упершийденьрежимуприпиненнявогнюросійськівійськаздійснили99атакнапозиціїсилоборониукраїнизастосували2537дронівкамікадзетаздійснили502обстріл":{
+"ch":"operatyvnohlep",
+"t":"2026-12-24T21:14:40+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
