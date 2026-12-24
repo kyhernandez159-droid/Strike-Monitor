@@ -47,10 +47,13 @@ body.blur .tw img { filter: blur(8px); } body.blur .tw:hover img { filter: none;
 .live-head { font-size: 17px; font-weight: 600; line-height: 1.4; }
 .live-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .chip { display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); cursor: pointer; font-size: 14px; }
-.chip .lv { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 2px 7px; border-radius: 999px; }
-.chip.high { border-color: #f85149; } .chip.high .lv { background: #f85149; color: #fff; }
-.chip.elev { border-color: #d29922; } .chip.elev .lv { background: #d29922; color: #111; }
-.chip.act .lv { background: var(--grid); color: var(--text-primary); }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.chip.high .dot { background: #f85149; } .chip.elev .dot { background: #d29922; } .chip.act .dot { background: #8b949e; }
+.chip .lv { font-size: 11px; color: var(--text-secondary, #8b949e); text-transform: uppercase; letter-spacing: .04em; }
+.chip.high { border-color: #f85149; }
+.ic { width: 20px; height: 20px; vertical-align: -5px; color: var(--text-primary); }
+.ic.sm { width: 15px; height: 15px; vertical-align: -3px; }
+.icons { display: inline-flex; gap: 4px; align-items: center; }
 .chip.sel { outline: 2px solid #338ced; }
 .tiles-top { grid-column: span 12; display: grid; grid-template-columns: 1.25fr 1fr 1.25fr; gap: 12px; }
 @media (max-width: 1000px) { .tiles-top { grid-template-columns: 1fr; } }
@@ -275,7 +278,14 @@ function drawLive() {
   const last = th.length ? th.reduce((a, b) => a.t > b.t ? a : b) : null;
   $('#live-upd').textContent = last ? `· latest warning ${Math.round((now - Date.parse(last.t)) / 60000)} min ago (${last.region})` : '';
   // ---- at-a-glance: one headline, then only the regions active in the last 6 h
-  const ICON = {kab: '💣', drone: '🛩️', missile: '🚀'};
+  const svg = (shape, extra, label, cls = 'ic') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="${label}"><title>${label}</title><g fill="currentColor">${shape}</g>${extra}</svg>`;
+  const SH = {
+    kab: ['<path d="M12 22c-2.8-1.8-4-4.3-4-7 0-2.5 1.3-4.5 2.5-6h3c1.2 1.5 2.5 3.5 2.5 6 0 2.7-1.2 5.2-4 7z"/><path d="M8 2h8v4l-2.5 3h-3L8 6z"/><path d="M8.2 13L1.5 11v2.5l6.5 2zM15.8 13l6.7-2v2.5l-6.5 2z"/>', '', 'KAB'],
+    drone: ['<path d="M12 3l9 17-9-3.5L3 20z"/>', '', 'Drones'],
+    missile: ['<g transform="rotate(45 12 12)"><path d="M12 0c1.5 1.8 2 3.5 2 5.5V17h-4V5.5C10 3.5 10.5 1.8 12 0z"/><path d="M10 12.5L7 17h3zM14 12.5l3 4.5h-3z"/></g>', '<g transform="rotate(45 12 12)"><path d="M12 19.5V24M9.8 19.5v2M14.2 19.5v2"/></g>', 'Missiles'],
+    impact: ['<circle cx="12" cy="12" r="3"/>', '<path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2L19 19M19 5l-2.8 2.8M7.8 16.2L5 19"/>', 'Impact reported']};
+  const ICON = Object.fromEntries(Object.entries(SH).map(([k, [a, b, l]]) => [k, svg(a, b, l)]));
+  const ICS = Object.fromEntries(Object.entries(SH).map(([k, [a, b, l]]) => [k, svg(a, b, l, 'ic sm')]));
   const hot = (r, k, w) => { const n = cnt[key(r, k, w)] || 0; return n >= 3 && n > 2 * (base[key(r, k, w)] || 0); };
   const imp6 = {};
   D.events.events.filter(e => inCountry(e.country) && isTrig(e) && !isHeard(e) && now - Date.parse(e.first_t) <= 6 * H)
@@ -290,17 +300,17 @@ function drawLive() {
   const list = xs => xs.length <= 2 ? xs.join(' and ') : xs.slice(0, -1).join(', ') + ' and ' + xs.at(-1);
   const now1 = act.filter(x => x.k1.length);
   const parts = kinds.map(k => { const rs = now1.filter(x => x.k1.includes(k)).map(x => x.r);
-    return rs.length ? `${ICON[k]} ${WK[k][0].toLowerCase()} warned for ${list(rs.slice(0, 3))}${rs.length > 3 ? ` (+${rs.length - 3})` : ''}` : null; }).filter(Boolean);
+    return rs.length ? `${ICON[k]} ${WK[k][0].replace('KAB launch', 'KAB')} warned for ${esc(list(rs.slice(0, 3)))}${rs.length > 3 ? ` (+${rs.length - 3})` : ''}` : null; }).filter(Boolean);
   const hi = act.filter(x => x.lvl === 'high').map(x => x.r);
-  $('#live-head').innerHTML = (parts.length ? 'Last hour: ' + esc(parts.join(' · ')) : 'No warnings in the last hour.')
+  $('#live-head').innerHTML = (parts.length ? 'Last hour: ' + parts.join(' <span class="muted">·</span> ') : 'No warnings in the last hour.')
     + (hi.length ? `<br><span style="color:#f85149">Above usual: ${esc(list(hi))}</span>` : '');
   $('#live-chips').innerHTML = act.length ? act.map(x => `<span class="chip ${x.lvl}${x.r === region ? ' sel' : ''}" data-r="${esc(x.r)}" title="Click to filter the page">
-      <span class="lv">${LV[x.lvl]}</span><b>${esc(x.r)}</b><span>${x.k6.map(k => `<span title="${WK[k][0]} warnings in the last 6 h">${ICON[k]}</span>`).join(' ')}</span>
-      ${x.imp ? `<span class="muted" title="Impacts reported in the last 6 h">💥 ${x.imp}</span>` : ''}</span>`).join('')
+      <span class="dot" aria-hidden="true"></span><b>${esc(x.r)}</b><span class="lv">${LV[x.lvl]}</span><span class="icons">${x.k6.map(k => ICON[k]).join('')}</span>
+      ${x.imp ? `<span class="icons muted" title="Impacts reported in the last 6 h">${ICON.impact} ${x.imp}</span>` : ''}</span>`).join('')
     : '<span class="muted">No region has had warnings in the last 6 hours.</span>';
   document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => selectRegion(c.dataset.r)));
   const quiet = regs.length - act.length;
-  $('#live-foot').innerHTML = `💣 KAB · 🛩️ drones · 🚀 missiles (warned in the last 6 h) · 💥 impacts reported in the last 6 h.${quiet > 0 ? ` ${quiet} more region(s) had warnings earlier in the day.` : ''}
+  $('#live-foot').innerHTML = `${ICS.kab} KAB · ${ICS.drone} drones · ${ICS.missile} missiles (warned in the last 6 h) · ${ICS.impact} impacts reported in the last 6 h · <span style="color:#f85149">●</span> above usual <span style="color:#d29922">●</span> active now <span style="color:#8b949e">●</span> last 6 h.${quiet > 0 ? ` ${quiet} more region(s) had warnings earlier in the day.` : ''}
     <b>Quiet does not mean all clear:</b> this uses Telegram warnings only (no air-raid alert feed yet), and KAB warnings are often posted by oblast, not by town.`;
   if (!regs.length) { $('#live-body').textContent = 'No warnings in the last 24 hours.'; return; }
   const cell = (r, k, w) => { const n = cnt[key(r, k, w)] || 0, u = base[key(r, k, w)] || 0, hi = n >= 3 && n > 2 * u;
