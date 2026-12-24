@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216228,
-"operatyvnohlep":248406,
-"info_zp":180407,
+"eyes_everywhere_ua":216229,
+"operatyvnohlep":248407,
+"info_zp":180410,
 "suspilnezaporizhzhya":66738,
 "yuzhny_front_ZOV":29189,
 "kpszsu":107442,
@@ -19,7 +19,7 @@
 "Ukrenergo":5780,
 "truexanewsua":151070,
 "monitorwarr":44437,
-"mod_russia":70261,
+"mod_russia":70262,
 "opershtab23":17362,
 "gusev_36":8296,
 "exilenova_plus":36320,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46234,
 "VadymFilashkin":20323,
 "suspilnedonbas":48028,
-"vchasnoua":166636,
+"vchasnoua":166646,
 "kirovohradskaODA":54940,
 "robert_magyar":3089,
 "usf_army":2742,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-24T08:37:26+00:00",
-"last_t":"2026-12-24T14:35:08Z",
+"last_t":"2026-12-24T16:50:07Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -90,6 +90,7 @@
 "operatyvnohlep/248388/zaporizhzhia",
 "operatyvnohlep/248401/zaporizhzhia",
 "operatyvnohlep/248403/zaporizhzhia",
+"operatyvnohlep/248407/zaporizhzhia",
 "suspilnezaporizhzhya/66714/zaporizhzhia",
 "suspilnezaporizhzhya/66716/zaporizhzhia"
 ],
@@ -338,7 +339,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T16:50:24Z",
+"last_run":"2026-12-24T16:55:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
