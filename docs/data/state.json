@@ -13,7 +13,7 @@
 "dnipropetrovskaODA":34261,
 "odeskaODA":23347,
 "VA_Kyiv":23610,
-"chernigivskaODA":33478,
+"chernigivskaODA":33479,
 "khersonskaODA":74151,
 "dsns_telegram":83897,
 "Ukrenergo":5779,
@@ -319,8 +319,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T13:40:20Z",
-"errors":[],
+"last_run":"2026-12-24T13:42:28Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-24T13:40:20Z",
 "archive_queue":[],
 "archived":{
@@ -857,5 +859,6 @@
 "digest_slot":"2026-12-24T08:00:00-05:00",
 "digest_last_sent":"2026-12-24T13:00:27Z",
 "history_from":"2026-12-01T02:24:40Z",
-"followups_regrouped":true
+"followups_regrouped":true,
+"review2_reflagged":true
 }
