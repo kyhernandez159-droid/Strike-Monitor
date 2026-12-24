@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T09:50:20Z",
+"updated":"2026-12-24T09:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1310,20 +1310,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/108779",
 "text":"Сьогодні вночі російська армія завдала масованого удару «Геранями» по Дергачах, ще один дрон влучив у Безруках, повідомив очільник Дергачівської МВА Вячеслав За"
-},
-{
-"t":"2026-12-17T09:51:25+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163401",
-"text":"2 реактивні БпЛА кружляють над Харковом/передмісті \n\nперебувайте в укриттях\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-17T09:57:10+00:00",
@@ -64408,6 +64394,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216171",
 "text":"Фпв між Канівське та Розумівкою"
+},
+{
+"t":"2026-12-24T09:51:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216172",
+"text":"Космос Піски уважно по ФПВ"
+},
+{
+"t":"2026-12-24T09:50:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248359",
+"text":"Фіксувалась БпЛА «Молнія» в бік Аеропорту, вже нема локаційно"
+},
+{
+"t":"2026-12-24T09:52:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248360",
+"text":"Космос та Піски – досі актуальна загроза по FPV"
 }
 ]
 }
