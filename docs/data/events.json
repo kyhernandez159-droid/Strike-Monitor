@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T05:30:27Z",
+"updated":"2026-12-24T05:35:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -106612,7 +106612,7 @@
 {
 "id":"dnipropetrovskaODA/34250/region:Dnipropetrovsk",
 "first_t":"2026-12-24T05:30:01+00:00",
-"last_t":"2026-12-24T05:30:01+00:00",
+"last_t":"2026-12-24T05:33:10+00:00",
 "place_key":"region:Dnipropetrovsk",
 "city":null,
 "region":"Dnipropetrovsk",
@@ -106633,13 +106633,34 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/jeRts2s4zrYvriXYmJaEnWxXeAw9SgWSzyikgH2lf4Ie6aYtnmxTPQM659FNOOgIrmvDnYKkH-HaJl67k-xPUFeEbYXqbeV2DAtVGdsU_ElZGA3q2_1gaERZ0hPFVIF73f4SQZC9CG5M-9XrloKQaNPRGISnAdfi5aY0Zwofl27mlLKB-tJf6PM2XNFbn9S54y5FuudQ3tlxbejyKHd9vVK95TzzebNA6Z4PugWt64vgoPv1GCXVvkK73CsyODdEtk5eYO4Ec4CRCVYfouf6IKsL8zmvnRM5s-dsAm89IuIsNMv5vOWQ0SAvyQBlxKHQ7bfOcYsP-qDQ3PzNJw5HOA.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":75998,
+"t":"2026-12-24T05:33:10+00:00",
+"url":"https://t.me/suspilnednipro/75998",
+"text":"Увечері 23 грудня, близько 19:00, війська РФ вдарили по Нікопольському району трьома FPV-дронами. Пошкоджено станцію швидкої допомоги. Ніч на Дніпропетровщині минула без атак, повідомив начальник ОВА Ганжа.\n\nФото: Telegram/Микола Лукашук",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/E7v8fnSgsHgUXWLWuEeswR0x_qS5XMoPNTQBH_SV0ixzueDdfkCUkNIAkqIiUHxQ42pigaGEWSsoiJm5LsOXHH4CdRTSA3iUNQAnvJwXuNeA_-QDSJ9sPe2Ggn1nhJSSPlmvEdAVuXkhuMI2FfeMUYwIsflCmEm3LxfMnQQGOPqbEbO6qQcYykBjOT5UuNLcdBFS0cQMnBKDf_iJiVgOMHiS6TvPxWgSGqrD7wY50RWjvW9UU-QuJXuyrGVGFSq52VKca7Z4qbN6_7Yvf1NMQvWTHFicj3KRa4bpIecYo9sY3NRFveUfXNhWtMnfICK3j6eoahIwg48uMItgOGp2fg.jpg"
+},
+{
+"ch":"dnepr_operativ",
+"id":120432,
+"t":"2026-12-24T05:32:35+00:00",
+"url":"https://t.me/dnepr_operativ/120432",
+"text":"🙏🏻 Без ворожих атак минула ніч на Дніпропетровщині — ДніпроОВА \n\nУвечері, близько 19:00, противник спрямував по Нікопольському району три FPV-дрони. Пошкоджено станцію швидкої допомоги.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "confirm":{
 "official":[
 "dnipropetrovskaODA"
-]
+],
+"sources":3
 }
 }
 ]
