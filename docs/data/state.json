@@ -23,7 +23,7 @@
 "opershtab23":17362,
 "gusev_36":8293,
 "exilenova_plus":36316,
-"bazabazon":51975,
+"bazabazon":51976,
 "shot_shot":103541,
 "suspilne_kharkiv":109231,
 "kharkivlife":163941,
@@ -37,10 +37,10 @@
 "suspilnesumy":50027,
 "suspilnemykolaiv":81283,
 "suspilnepoltava":56973,
-"poltavskaODA":79775,
+"poltavskaODA":79776,
 "suspilnecherkasy":78283,
 "suspilnekherson":85876,
-"suspilnelviv":30921,
+"suspilnelviv":30922,
 "belgorod01":106886,
 "kurskadm":114599,
 "ivan_fedorov_zp":49524,
@@ -319,11 +319,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-24T13:35:16Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-24T12:35:17Z",
+"last_run":"2026-12-24T13:40:20Z",
+"errors":[],
+"firms_last":"2026-12-24T13:40:20Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -851,7 +849,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469677
+"suspilne.media":1469691
 },
 "frontline_last":"2026-12-24T10:40:37Z",
 "geoconfirmed_last":"2026-12-24T12:45:24Z",
