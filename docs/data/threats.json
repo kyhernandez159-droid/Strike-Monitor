@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T08:45:23Z",
+"updated":"2026-12-24T08:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -1296,34 +1296,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/207168",
 "text":"Пуски КАБ з-під ТОТ Малинівки курсом на Микільське"
-},
-{
-"t":"2026-12-17T08:48:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/207195",
-"text":"БпЛА над Розумівкою."
-},
-{
-"t":"2026-12-17T08:48:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/241357",
-"text":"Ще БпЛА виліз над Розумівкою"
 },
 {
 "t":"2026-12-17T08:51:26+00:00",
@@ -64352,6 +64324,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248345",
 "text":"Загроза FPV ще актуальна"
+},
+{
+"t":"2026-12-24T08:46:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216164",
+"text":"Кушугум Балабине ФПВ"
+},
+{
+"t":"2026-12-24T08:47:16+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/exilenova_plus/36308",
+"text":"Волонтер, який займається евакуацією цивільного населення, повідомляє, що росіяни дронами спалили чотири цивільні автівки в Бериславському районі Херсонської об"
 }
 ]
 }
