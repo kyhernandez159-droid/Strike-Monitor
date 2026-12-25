@@ -1,14 +1,14 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216377,
-"operatyvnohlep":248557,
+"operatyvnohlep":248558,
 "info_zp":180511,
 "suspilnezaporizhzhya":66760,
-"yuzhny_front_ZOV":29202,
+"yuzhny_front_ZOV":29203,
 "kpszsu":107445,
 "suspilnenews":81604,
 "astrapress":134897,
-"zoda_gov_ua":70347,
+"zoda_gov_ua":70356,
 "synegubov":28934,
 "dnipropetrovskaODA":34273,
 "odeskaODA":23359,
@@ -17,9 +17,9 @@
 "khersonskaODA":74191,
 "dsns_telegram":83960,
 "Ukrenergo":5783,
-"truexanewsua":151110,
+"truexanewsua":151111,
 "monitorwarr":44438,
-"mod_russia":70286,
+"mod_russia":70287,
 "opershtab23":17364,
 "gusev_36":8297,
 "exilenova_plus":36351,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46241,
 "VadymFilashkin":20346,
 "suspilnedonbas":48050,
-"vchasnoua":166734,
+"vchasnoua":166735,
 "kirovohradskaODA":54959,
 "robert_magyar":3091,
 "usf_army":2744,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T17:54:19Z",
+"last_t":"2026-12-25T18:34:20Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -78,6 +78,7 @@
 "info_zp/180476/zaporizhzhia",
 "info_zp/180506/zaporizhzhia",
 "mod_russia/70283/region:Zaporizhzhia",
+"mod_russia/70287/region:Zaporizhzhia",
 "operatyvnohlep/248532/zaporizhzhia",
 "operatyvnohlep/248535/zaporizhzhia",
 "operatyvnohlep/248539/zaporizhzhia",
@@ -338,7 +339,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T18:30:30Z",
+"last_run":"2026-12-25T18:35:21Z",
 "errors":[],
 "firms_last":"2026-12-25T17:50:37Z",
 "archive_queue":[],
@@ -895,7 +896,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470118
+"suspilne.media":1470123
 },
 "frontline_last":"2026-12-25T17:00:30Z",
 "geoconfirmed_last":"2026-12-25T17:45:32Z",
@@ -1030,6 +1031,11 @@
 "ch":"zoda_gov_ua",
 "t":"2026-12-25T18:11:28+00:00",
 "region":"Zaporizhzhia"
+},
+"главноезаденьвтечениесутокукраинскойстороной3210разнарушалсярежимпрекращенияогнянавсенарушениявсурежимапрекращенияогнявооруженнымисиламиросс":{
+"ch":"mod_russia",
+"t":"2026-12-25T18:34:20+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
