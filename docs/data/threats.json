@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:45:23Z",
+"updated":"2026-12-25T22:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4942,48 +4942,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209705",
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-18T22:47:35+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106163",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-18T22:47:35+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106163",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-18T22:47:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243405",
-"text":"Мар'ївка під атакою FPV"
 },
 {
 "t":"2026-12-18T22:51:44+00:00",
@@ -60559,6 +60517,118 @@
 ],
 "url":"https://t.me/gusev_36/8299",
 "text":"Внимание! Богучарский и  Кантемировский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, ото"
+},
+{
+"t":"2026-12-25T22:47:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216525",
+"text":"Марʼївка під атакою ФПВ/Молній"
+},
+{
+"t":"2026-12-25T22:47:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216526",
+"text":"Реактивний на Юліївку"
+},
+{
+"t":"2026-12-25T22:46:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248681",
+"text":"КАБи на Новомиколаївку/сусідів"
+},
+{
+"t":"2026-12-25T22:46:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248683",
+"text":"Гучно на Космосі від FPV"
+},
+{
+"t":"2026-12-25T22:47:09+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107475",
+"text":"💣 КАБи на Донеччину, Дніпропетровщину та Запорізьку область."
+},
+{
+"t":"2026-12-25T22:47:09+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107475",
+"text":"💣 КАБи на Донеччину, Дніпропетровщину та Запорізьку область."
+},
+{
+"t":"2026-12-25T22:47:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107475",
+"text":"💣 КАБи на Донеччину, Дніпропетровщину та Запорізьку область."
+},
+{
+"t":"2026-12-25T22:46:36+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/exilenova_plus/36354",
+"text":"Ракети, Каби, шахеди, полетіло все і схоже темп тільки нарощується.\n\nТяжко кацапу не зайобувати нас, руки чухаються, спина потіє, нігті гризе, аби тільки гроші "
 }
 ]
 }
