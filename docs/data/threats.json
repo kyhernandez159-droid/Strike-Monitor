@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T17:05:16Z",
+"updated":"2026-12-25T17:10:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4508,90 +4508,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209192",
 "text":"Пуск КАБ у бік Новопавлівки"
-},
-{
-"t":"2026-12-18T17:05:25+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":"Lutsk",
-"lat":50.747,
-"lon":25.325,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106078",
-"text":"Волинь:\n🏍 реактивний БпЛА на Луцьк зі сходу"
-},
-{
-"t":"2026-12-18T17:05:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106079",
-"text":"🏍 Група реактивних БпЛА на Запоріжжя з півночі."
-},
-{
-"t":"2026-12-18T17:06:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66399",
-"text":"Група реактивних БпЛА на Запоріжжя з півночі — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-18T17:08:09+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163515",
-"text":"БпЛА на Нову Водолагу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-18T17:09:57+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106080",
-"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на південь Сумщини, північ Харківщини."
-},
-{
-"t":"2026-12-18T17:09:57+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106080",
-"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на південь Сумщини, північ Харківщини."
 },
 {
 "t":"2026-12-18T17:10:41+00:00",
@@ -61678,6 +61594,20 @@
 ],
 "url":"https://t.me/vchasnoua/166731",
 "text":"🤬росіяни зруйнували Святвечір родини в Херсоні, – в багатоповерхівку влетів дрон\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину"
+},
+{
+"t":"2026-12-25T17:10:03+00:00",
+"region":"Leningrad",
+"country":"RU",
+"city":"St Petersburg",
+"lat":59.939,
+"lon":30.316,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/astrapress/134895",
+"text":"Сбитая в Финляндии российская ракета летела в сторону склада вооружений, — командующий ВВС Финляндии Тимо Херранен\n\nПредположительно, речь идет о крылатой ракет"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T17:05:16Z",
+"updated":"2026-12-25T17:10:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110828,7 +110828,7 @@
 },
 {
 "id":"suspilnezaporizhzhya/66759/zaporizhzhia",
-"first_t":"2026-12-25T16:53:47+00:00",
+"first_t":"2026-12-25T16:52:13Z",
 "last_t":"2026-12-25T16:53:47+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
@@ -110851,11 +110851,23 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66759"
+},
+{
+"ch":"suspilne.media",
+"id":1470104,
+"t":"2026-12-25T16:52:13Z",
+"url":"https://suspilne.media/zaporizhzhia/1470104-rosiani-popri-rizdvane-peremira-atakuvali-civilnu-avtivku-u-tavrijskomu-na-zaporizzi-e-zagibla-ta-poraneni/",
+"text":"Росіяни попри різдвяне перемир'я атакували цивільну автівку у Таврійському на Запоріжжі: є загибла та поранені. 25 грудня російські військові, попри оголошене «різвяне» перемир'я, атакували цивільну автівку у селищі Таврійське на Запоріжжі: одна людина загинула, двоє — поранені",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
