@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:15:33Z",
+"updated":"2026-12-25T22:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4900,18 +4900,6 @@
 ],
 "url":"https://t.me/kpszsu/106151",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-18T22:16:22+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209698",
-"text":"Реактивний з Дніпропетровщини на Софіївку"
 },
 {
 "t":"2026-12-18T22:22:18+00:00",
@@ -60269,6 +60257,226 @@
 ],
 "url":"https://t.me/monitorwarr/44447",
 "text":"❗️ Авіабомби на Запоріжжя."
+},
+{
+"t":"2026-12-25T22:15:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216472",
+"text":"КАБ повз Розумівку на Отсрів"
+},
+{
+"t":"2026-12-25T22:15:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216473",
+"text":"КАБ на Мостозагін!"
+},
+{
+"t":"2026-12-25T22:17:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216477",
+"text":"Пуск КАБ з під Пришибу на Малокатеринівку"
+},
+{
+"t":"2026-12-25T22:18:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216479",
+"text":"КАБ проходять ТОТ Першотравневе на русло в бік Розумівки"
+},
+{
+"t":"2026-12-25T22:18:51+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216480",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-25T22:19:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216481",
+"text":"КАБ проходять руслом ТОТ Плавні на Розумівку/Мостозагін"
+},
+{
+"t":"2026-12-25T22:19:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216482",
+"text":"Реактивний на Степногірськ"
+},
+{
+"t":"2026-12-25T22:14:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248636",
+"text":"КАБи повз Розумівку на Острів/Мости/Мостозагін"
+},
+{
+"t":"2026-12-25T22:15:01+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248637",
+"text":"Пара ракет на столицю"
+},
+{
+"t":"2026-12-25T22:17:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248642",
+"text":"Нові КАБи в бік Запоріжжя!"
+},
+{
+"t":"2026-12-25T22:14:39+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107460",
+"text":"🚀 Балістика повз Ромни на Сумщині, курсом на Чернігівщину/Київщину."
+},
+{
+"t":"2026-12-25T22:14:39+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107460",
+"text":"🚀 Балістика повз Ромни на Сумщині, курсом на Чернігівщину/Київщину."
+},
+{
+"t":"2026-12-25T22:14:39+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107460",
+"text":"🚀 Балістика повз Ромни на Сумщині, курсом на Чернігівщину/Київщину."
+},
+{
+"t":"2026-12-25T22:15:35+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/107461",
+"text":"🚀 Балістика курсом на Київ!"
+},
+{
+"t":"2026-12-25T22:17:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107462",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-25T22:17:52+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107462",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
 }
 ]
 }

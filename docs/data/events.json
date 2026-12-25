@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:15:33Z",
+"updated":"2026-12-25T22:20:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111376,7 +111376,7 @@
 {
 "id":"suspilnenews/81611/kyiv",
 "first_t":"2026-12-25T22:09:57+00:00",
-"last_t":"2026-12-25T22:16:17Z",
+"last_t":"2026-12-25T22:18:04+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -111421,6 +111421,17 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://suspilne.media/kyiv/1470140-u-kievi-prolunali-vibuhi-povitrani-sili-poperedzali-pro-balistiku/"
+},
+{
+"ch":"monitorwarr",
+"id":44452,
+"t":"2026-12-25T22:18:04+00:00",
+"url":"https://t.me/monitorwarr/44452",
+"text":"💥 Пролунали вибухи у Києві.",
+"role":"national",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
@@ -111429,7 +111440,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
