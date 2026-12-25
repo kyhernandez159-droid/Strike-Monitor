@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:05:59Z",
+"updated":"2026-12-25T22:10:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111372,6 +111372,36 @@
 ],
 "sources":3
 }
+},
+{
+"id":"suspilnenews/81611/kyiv",
+"first_t":"2026-12-25T22:09:57+00:00",
+"last_t":"2026-12-25T22:09:57+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81611,
+"t":"2026-12-25T22:09:57+00:00",
+"url":"https://t.me/suspilnenews/81611",
+"text":"У Києві пролунали вибухи, повідомили кореспонденти Суспільного.\n\nВ столиці оголошена повітряна тривога через ракетну небезпеку.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
