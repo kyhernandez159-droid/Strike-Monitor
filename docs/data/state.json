@@ -15,7 +15,7 @@
 "VA_Kyiv":23616,
 "chernigivskaODA":33486,
 "khersonskaODA":74187,
-"dsns_telegram":83945,
+"dsns_telegram":83949,
 "Ukrenergo":5782,
 "truexanewsua":151098,
 "monitorwarr":44438,
@@ -42,7 +42,7 @@
 "suspilnekherson":85886,
 "suspilnelviv":30931,
 "belgorod01":106920,
-"kurskadm":114642,
+"kurskadm":114650,
 "ivan_fedorov_zp":49528,
 "prozaporizhzhia":5684,
 "AMK_Mapping":42493,
@@ -72,9 +72,9 @@
 "major":false,
 "why":[],
 "event_ids":[
-"suspilne.media/1469991/zaporizhzhia",
+"info_zp/180476/zaporizhzhia",
 "operatyvnohlep/248532/zaporizhzhia",
-"info_zp/180476/zaporizhzhia"
+"suspilne.media/1469991/zaporizhzhia"
 ],
 "alerted_at":"2026-12-25T13:50:40Z",
 "updates_sent":[]
@@ -322,8 +322,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T13:50:40Z",
-"errors":[],
+"last_run":"2026-12-25T13:55:16Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T13:45:21Z",
 "archive_queue":[],
 "archived":{
