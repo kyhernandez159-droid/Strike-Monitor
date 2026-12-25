@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T19:25:21Z",
+"updated":"2026-12-25T19:30:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4550,48 +4550,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209428",
 "text":"Пуски КАБ курсом на Оріхів."
-},
-{
-"t":"2026-12-18T19:29:40+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106096",
-"text":"Кіровоградщина: \n🏍 Реактивний БпЛА на Новоукраїнку зі сходу."
-},
-{
-"t":"2026-12-18T19:30:13+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106097",
-"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на південь Сумщини, північ Харківщини."
-},
-{
-"t":"2026-12-18T19:30:13+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106097",
-"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на південь Сумщини, північ Харківщини."
 },
 {
 "t":"2026-12-18T19:30:34+00:00",
@@ -61384,6 +61342,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248567",
 "text":"Космос/Піски – уважно по FPV"
+},
+{
+"t":"2026-12-25T19:25:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248569",
+"text":"Гучно на Космосі/Пісках\n\nЙмовірно FPV"
 }
 ]
 }
