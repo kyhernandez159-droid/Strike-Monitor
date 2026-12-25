@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216355,
-"operatyvnohlep":248547,
+"operatyvnohlep":248548,
 "info_zp":180494,
 "suspilnezaporizhzhya":66758,
 "yuzhny_front_ZOV":29202,
@@ -33,15 +33,15 @@
 "vilkul":19235,
 "suspilneodesa":85065,
 "odesa_infoo":80425,
-"vitaliy_klitschko":8535,
+"vitaliy_klitschko":8538,
 "suspilnesumy":50042,
 "suspilnemykolaiv":81331,
 "suspilnepoltava":56995,
 "poltavskaODA":79814,
-"suspilnecherkasy":78320,
+"suspilnecherkasy":78321,
 "suspilnekherson":85896,
 "suspilnelviv":30933,
-"belgorod01":106923,
+"belgorod01":106924,
 "kurskadm":114660,
 "ivan_fedorov_zp":49528,
 "prozaporizhzhia":5686,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46241,
 "VadymFilashkin":20336,
 "suspilnedonbas":48048,
-"vchasnoua":166728,
+"vchasnoua":166730,
 "kirovohradskaODA":54959,
 "robert_magyar":3090,
 "usf_army":2744,
@@ -58,7 +58,7 @@
 "DeepStateUA":24324,
 "ssternenko":67690,
 "butusovplus":35808,
-"rybar":85597,
+"rybar":85598,
 "dva_majors":103947,
 "wargonzo":39268,
 "voenacher":99968,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T16:02:00Z",
+"last_t":"2026-12-25T16:33:20Z",
 "major":false,
 "why":[],
 "event_ids":[
@@ -81,6 +81,7 @@
 "operatyvnohlep/248542/zaporizhzhia",
 "operatyvnohlep/248543/zaporizhzhia",
 "operatyvnohlep/248546/zaporizhzhia",
+"operatyvnohlep/248548/zaporizhzhia",
 "suspilne.media/1469991/zaporizhzhia"
 ],
 "alerted_at":"2026-12-25T13:50:40Z",
@@ -330,7 +331,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T16:30:27Z",
+"last_run":"2026-12-25T16:35:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],

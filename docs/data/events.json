@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T16:30:27Z",
+"updated":"2026-12-25T16:35:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110775,6 +110775,47 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/248548/zaporizhzhia",
+"first_t":"2026-12-25T16:33:20+00:00",
+"last_t":"2026-12-25T16:33:20+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248548,
+"t":"2026-12-25T16:33:20+00:00",
+"url":"https://t.me/operatyvnohlep/248548",
+"text":"Повідомляють про вибух в Заводському районі, цілей не фіксували локаційно",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+}
+}
+],
+"district":"Zavodskyi",
+"loc":{
+"precision":"district",
+"name":"Заводський район",
+"lat":47.8918,
+"lon":35.1811
+},
 "confirm":{}
 }
 ]
