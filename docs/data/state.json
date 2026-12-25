@@ -31,7 +31,7 @@
 "suspilnednipro":76047,
 "dnepr_operativ":120470,
 "vilkul":19234,
-"suspilneodesa":85045,
+"suspilneodesa":85046,
 "odesa_infoo":80420,
 "vitaliy_klitschko":8535,
 "suspilnesumy":50035,
@@ -40,7 +40,7 @@
 "poltavskaODA":79799,
 "suspilnecherkasy":78302,
 "suspilnekherson":85881,
-"suspilnelviv":30928,
+"suspilnelviv":30929,
 "belgorod01":106907,
 "kurskadm":114606,
 "ivan_fedorov_zp":49528,
@@ -320,7 +320,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T07:20:21Z",
+"last_run":"2026-12-25T07:25:18Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
