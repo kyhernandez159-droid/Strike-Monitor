@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:40:22Z",
+"updated":"2026-12-25T23:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4970,18 +4970,6 @@
 ],
 "url":"https://t.me/kpszsu/106168",
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину."
-},
-{
-"t":"2026-12-18T23:40:48+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243429",
-"text":"Ще реактивний з Донеччини на Гуляйполе"
 },
 {
 "t":"2026-12-18T23:48:04+00:00",
@@ -60639,6 +60627,156 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/216588",
 "text":"Реактивний далі на Одарівку"
+},
+{
+"t":"2026-12-25T23:42:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216590",
+"text":"Пуск КАБ з Гуляйпільшіни на Тернувате/Новомиколаївку"
+},
+{
+"t":"2026-12-25T23:42:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216591",
+"text":"Реактивний завертає на Ясну Поляну"
+},
+{
+"t":"2026-12-25T23:44:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216595",
+"text":"Реактивний на Новоіванівку"
+},
+{
+"t":"2026-12-25T23:42:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248733",
+"text":"КАБи на Новомиколаївку/сусідів \n\n⚠️ На Ясну Поляну"
+},
+{
+"t":"2026-12-25T23:41:59+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107492",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Ріпки/Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-25T23:41:59+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107492",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Ріпки/Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-25T23:43:09+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107493",
+"text":"🏍 Реактивні БпЛА на півночі Київщини, курсом на Житомирщину (Малин, Чоповичі)."
+},
+{
+"t":"2026-12-25T23:43:09+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107493",
+"text":"🏍 Реактивні БпЛА на півночі Київщини, курсом на Житомирщину (Малин, Чоповичі)."
+},
+{
+"t":"2026-12-25T23:43:43+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107494",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Новомиргород."
+},
+{
+"t":"2026-12-25T23:44:32+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107495",
+"text":"💣 КАБи на Донеччину та Запорізьку область."
+},
+{
+"t":"2026-12-25T23:44:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107495",
+"text":"💣 КАБи на Донеччину та Запорізьку область."
 }
 ]
 }
