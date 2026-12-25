@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T07:45:20Z",
+"updated":"2026-12-25T07:50:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -109675,7 +109675,7 @@
 {
 "id":"suspilnekherson/85882/kherson",
 "first_t":"2026-12-25T07:30:28+00:00",
-"last_t":"2026-12-25T07:32:15Z",
+"last_t":"2026-12-25T07:46:17+00:00",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -109683,6 +109683,7 @@
 "lat":46.636,
 "lon":32.617,
 "targets":[
+"civilian",
 "residential"
 ],
 "weapons":[
@@ -109726,6 +109727,34 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"khersonskaODA",
+"id":74170,
+"t":"2026-12-25T07:46:17+00:00",
+"url":"https://t.me/khersonskaODA/74170",
+"text":"Опівночі на Різдво російські терористи атакували безпілотником типу «Молнія» багатоповерхівку у Центральному районі Херсона.\n\nОкупанти спрямували ударний дрон в одну з квартир. Внаслідок влучання виникла пожежа у двох оселях загальною площею 120 квадратних метрів.\n\nФахівці ДСНС ліквідували займання, врятували двох із задимлених квартир і передали їх медикам.\n\nУ сусідній багатоповерхівці вибило вік",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/NMkhPA1O95okE3DBajEYtHtQ3-v9-difOTb9pO1tuRgCR_R-iSNyJHkUj2bI-kNtAgaO2hq7PubSrnJcvh1YgQwAZtPH2mWSNrLNVKXFnUz6B0HVZfr9KEEH3xdfET8iZmgMXCvYFgQz2QtKxKg-2AfLX1WvS4paTbK5Ex_rmhRKhU29eb2Td8AD8_P4CSY7qhQhaTauI_AZymmzxS7Gid3pAZN8jmt82H1ZO4j7uUZLhziIPR48F3rYLM9rBvghDNCUujA8Q1eyBPzNqQLzvKp086EVZhMQmD3db2Ebns9Fsmk-eN2Gqj5NcKiwEuqAoQy3vIHuFWt8NyOyyypUMw",
+"loc":{
+"precision":"district",
+"name":"Центральний район",
+"lat":46.6722,
+"lon":32.604
+}
+},
+{
+"ch":"khersonskaODA",
+"id":74171,
+"t":"2026-12-25T07:49:06+00:00",
+"url":"https://t.me/khersonskaODA/74171",
+"text":"❗️До лікарні звернулась жителька Комишан, яка напередодні близько 19:00 постраждала через атаку російського дрона. \n\nУ 55-річної жінки діагностували контузію, вибухову та закриту черепно-мозкову травми. \n\nПотерпіла лікуватиметься амбулаторно.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true,
+"late":true
 }
 ],
 "district":null,
@@ -109736,9 +109765,12 @@
 "lon":32.604
 },
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"khersonskaODA"
+]
 },
-"followups":1
+"followups":2
 }
 ]
 }

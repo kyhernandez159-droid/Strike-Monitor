@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":216328,
 "operatyvnohlep":248507,
-"info_zp":180443,
+"info_zp":180446,
 "suspilnezaporizhzhya":66748,
 "yuzhny_front_ZOV":29194,
 "kpszsu":107443,
@@ -14,7 +14,7 @@
 "odeskaODA":23351,
 "VA_Kyiv":23614,
 "chernigivskaODA":33485,
-"khersonskaODA":74169,
+"khersonskaODA":74171,
 "dsns_telegram":83934,
 "Ukrenergo":5781,
 "truexanewsua":151081,
@@ -52,7 +52,7 @@
 "suspilnedonbas":48039,
 "vchasnoua":166695,
 "kirovohradskaODA":54942,
-"robert_magyar":3089,
+"robert_magyar":3090,
 "usf_army":2743,
 "ab3army":7767,
 "DeepStateUA":24320,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T07:45:20Z",
-"errors":[],
+"last_run":"2026-12-25T07:50:20Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T07:30:28Z",
 "archive_queue":[],
 "archived":{
@@ -919,6 +921,16 @@
 "ch":"dsns_telegram",
 "t":"2026-12-25T06:21:29+00:00",
 "region":null
+},
+"опівночінаріздворосійськітерористиатакувалибезпілотникомтипумолніябагатоповерхівкууцентральномурайоніхерсонаокупантиспрямувалиударнийдронвод":{
+"ch":"khersonskaODA",
+"t":"2026-12-25T07:46:17+00:00",
+"region":"Kherson"
+},
+"долікарнізвернуласьжителькакомишаняканапередодніблизько1900постраждалачерезатакуросійськогодронау55річноїжінкидіагностуваликонтузіювибуховут":{
+"ch":"khersonskaODA",
+"t":"2026-12-25T07:49:06+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
