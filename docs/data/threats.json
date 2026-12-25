@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:50:23Z",
+"updated":"2026-12-25T22:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4942,48 +4942,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209705",
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-18T22:51:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209762",
-"text":"БпЛА над Кушугумом на Балабине"
-},
-{
-"t":"2026-12-18T22:52:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243411",
-"text":"«Молнія» від Кушугуму на Балабине"
-},
-{
-"t":"2026-12-18T22:52:44+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108870",
-"text":"Росіяни вдарили двома «Шахедами» по Салтівському та Київському районах Харкова, повідомив міський голова Ігор Терехов. Наслідки зʼясовують"
 },
 {
 "t":"2026-12-18T22:55:38+00:00",
@@ -60629,6 +60587,182 @@
 ],
 "url":"https://t.me/exilenova_plus/36354",
 "text":"Ракети, Каби, шахеди, полетіло все і схоже темп тільки нарощується.\n\nТяжко кацапу не зайобувати нас, руки чухаються, спина потіє, нігті гризе, аби тільки гроші "
+},
+{
+"t":"2026-12-25T22:50:08+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216530",
+"text":"Ще пуск КАБ з Донеччини на Новомиколаївку"
+},
+{
+"t":"2026-12-25T22:51:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216531",
+"text":"Реактивний на Ясна Поляна"
+},
+{
+"t":"2026-12-25T22:52:03+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216533",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-25T22:53:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216535",
+"text":"Реактивний завертає на Троянди"
+},
+{
+"t":"2026-12-25T22:54:11+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216536",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-25T22:50:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248686",
+"text":"Ці КАБи впали \n\nЩе пуск тим самим вектором"
+},
+{
+"t":"2026-12-25T22:50:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107476",
+"text":"💣 КАБи на північ Харківщини"
+},
+{
+"t":"2026-12-25T22:52:47+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107477",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-25T22:52:47+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107477",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-25T22:54:21+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107479",
+"text":"🏍 Київщина: Реактивний БпЛА повз Володарку, курсом на Вінниччину."
+},
+{
+"t":"2026-12-25T22:54:21+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107479",
+"text":"🏍 Київщина: Реактивний БпЛА повз Володарку, курсом на Вінниччину."
+},
+{
+"t":"2026-12-25T22:52:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/truexanewsua/151122",
+"text":"Запоріжжя під масованою атакою КАБів.\n\nТакож є пуски ракет по Харківщині.\n\nЗахисти себе та близьких. Всі сповіщення про небезпеку тут: https://t.me/monitor_ua"
+},
+{
+"t":"2026-12-25T22:52:21+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/truexanewsua/151122",
+"text":"Запоріжжя під масованою атакою КАБів.\n\nТакож є пуски ракет по Харківщині.\n\nЗахисти себе та близьких. Всі сповіщення про небезпеку тут: https://t.me/monitor_ua"
 }
 ]
 }
