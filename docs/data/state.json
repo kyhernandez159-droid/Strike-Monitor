@@ -2,9 +2,9 @@
 "last_ids":{
 "eyes_everywhere_ua":216333,
 "operatyvnohlep":248523,
-"info_zp":180468,
+"info_zp":180470,
 "suspilnezaporizhzhya":66752,
-"yuzhny_front_ZOV":29197,
+"yuzhny_front_ZOV":29199,
 "kpszsu":107444,
 "suspilnenews":81590,
 "astrapress":134873,
@@ -18,8 +18,8 @@
 "dsns_telegram":83941,
 "Ukrenergo":5782,
 "truexanewsua":151091,
-"monitorwarr":44437,
-"mod_russia":70279,
+"monitorwarr":44438,
+"mod_russia":70281,
 "opershtab23":17364,
 "gusev_36":8296,
 "exilenova_plus":36343,
@@ -32,10 +32,10 @@
 "dnepr_operativ":120481,
 "vilkul":19235,
 "suspilneodesa":85053,
-"odesa_infoo":80422,
+"odesa_infoo":80423,
 "vitaliy_klitschko":8535,
 "suspilnesumy":50037,
-"suspilnemykolaiv":81313,
+"suspilnemykolaiv":81314,
 "suspilnepoltava":56990,
 "poltavskaODA":79806,
 "suspilnecherkasy":78312,
@@ -321,7 +321,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T12:00:44Z",
+"last_run":"2026-12-25T12:05:20Z",
 "errors":[],
 "firms_last":"2026-12-25T11:40:19Z",
 "archive_queue":[],
@@ -953,6 +953,11 @@
 "ch":"dsns_telegram",
 "t":"2026-12-25T11:01:04+00:00",
 "region":null
+},
+"убіленьківськійгромадічоловіквчорапідірвавсянавласномуподвірїтазазнавважкихпораненьподіясталасявранцівселіканівське70річниймісцевийжительнав":{
+"ch":"info_zp",
+"t":"2026-12-25T12:03:02+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T12:00:44Z",
+"updated":"2026-12-25T12:05:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -93415,7 +93415,7 @@
 "text":"🔥Понад 13 тонн російської вибухівки не досягли своїх цілей – новий рекорд наших сил ППО.\n\nЗа тиждень у небі над Запоріжжям знищено 409 ворожих дронів.\n\nДякуємо за цілодобову роботу Захисникам та Захисницям! 🇺🇦",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Jzi3hDdkaSAsTze5htqTRT9es9GjTFpP9nhebYVQhMtkglt2FAJ4u6MfrLUGWATl244nyT7a-9ovMvPq6_gxwwpuDqpj92iTWYHisJbb_QnN94rMoJXZzcNSSudkAW8sNw6WjI0LfXvFEQ3OXojlQLWFAZJZsO1M6CWfSADss37oF-mw9aHWSoKUFYGGctN-b6NbMaOfZOcfc_WR6ryzjIYJDXEPbW6PU0Avijxxcg7jSCp9R4XAw0Qh731JLs-BXjEmeW1_vlCfJtujqOJkjPpNMaxT60pIS_PGycf7cRRqVUntS1XPdfzA_eL8u5PfB6_rD0aMJ1aMX-roNJACMw.jpg",
+"thumb":"https://cdn4.telesco.pe/file/ISFdczIlOCnDhkXcc-J-F6J7mVjpU3eTCh4Pzhx2teZ_slGgqRHS7waCRtnGX53K0xMoc9wyGD4O5-MrG0MB4uGwrCGb5YWo43U6OYhnwodd6M1VEmSSJjCgQBlshayfo0_OOUWk1DqsdtRy7fyXuNuef04f-MArdBpD2RnnkSlA2lSRYOkV-2yuiKor4fUnCVkXvk48iBl1VmoHMCf03JEvoeNDzzkNqcVCgL4ny1G8gFkAlf4hBoA8H0zmUT8XtTSOHtmevFfVRI82I_xmdlaIwYm5yB7GOGpMX1G3DFOSOUAREeJMxOTl0J5PD8gof22o-VLgbd_3TeoFjwSWtA.jpg",
 "summary":true
 }
 ],
@@ -108992,6 +108992,18 @@
 "lat":47.7107,
 "lon":35.2153
 }
+},
+{
+"ch":"info_zp",
+"id":180469,
+"t":"2026-12-25T12:03:02+00:00",
+"url":"https://t.me/info_zp/180469",
+"text":"❗️ У Біленьківській громаді чоловік вчора підірвався на власному подвір’ї та зазнав важких поранень \n\nПодія сталася вранці в селі Канівське. 70-річний місцевий житель на власному подвір’ї наступив на невідомий вибухонебезпечний предмет, імовірно скинутий ворожим дроном.\nЧоловіка госпіталізували.\n\nЗапорізькі поліцейські вкотре нагадують: ворог дедалі частіше дистанційно мінує прифронтові території ",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true,
+"late":true
 }
 ],
 "district":null,
@@ -109001,7 +109013,10 @@
 "lat":47.7107,
 "lon":35.2153
 },
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"dnepr_operativ/120460/kyiv",
