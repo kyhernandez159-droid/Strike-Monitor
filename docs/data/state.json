@@ -2,19 +2,19 @@
 "last_ids":{
 "eyes_everywhere_ua":216336,
 "operatyvnohlep":248526,
-"info_zp":180470,
+"info_zp":180471,
 "suspilnezaporizhzhya":66752,
 "yuzhny_front_ZOV":29199,
 "kpszsu":107445,
 "suspilnenews":81590,
-"astrapress":134875,
+"astrapress":134876,
 "zoda_gov_ua":70333,
 "synegubov":28934,
 "dnipropetrovskaODA":34272,
 "odeskaODA":23352,
 "VA_Kyiv":23616,
 "chernigivskaODA":33486,
-"khersonskaODA":74185,
+"khersonskaODA":74186,
 "dsns_telegram":83941,
 "Ukrenergo":5782,
 "truexanewsua":151092,
@@ -29,7 +29,7 @@
 "kharkivlife":163987,
 "ihor_terekhov":5247,
 "suspilnednipro":76053,
-"dnepr_operativ":120481,
+"dnepr_operativ":120482,
 "vilkul":19235,
 "suspilneodesa":85053,
 "odesa_infoo":80423,
@@ -59,7 +59,7 @@
 "ssternenko":67686,
 "butusovplus":35800,
 "rybar":85594,
-"dva_majors":103943,
+"dva_majors":103944,
 "wargonzo":39261,
 "voenacher":99959,
 "Brigada_VARYAG":603,
@@ -242,7 +242,7 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-25T07:30:28+00:00",
-"last_t":"2026-12-25T12:10:28Z",
+"last_t":"2026-12-25T12:16:37Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kherson"
@@ -250,6 +250,7 @@
 "event_ids":[
 "khersonskaODA/74174/kherson",
 "khersonskaODA/74185/kherson",
+"khersonskaODA/74186/kherson",
 "suspilnekherson/85882/kherson"
 ],
 "alerted_at":"2026-12-25T11:05:18Z",
@@ -322,10 +323,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T12:15:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T12:20:40Z",
+"errors":[],
 "firms_last":"2026-12-25T11:40:19Z",
 "archive_queue":[],
 "archived":{
@@ -866,7 +865,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469990
+"suspilne.media":1470000
 },
 "frontline_last":"2026-12-25T10:55:23Z",
 "geoconfirmed_last":"2026-12-25T11:35:20Z",
@@ -965,6 +964,11 @@
 "орієнтовноо1300російськіокупантиатакувалидрономавтівкунеподаліккомишанпостраждав75річнийчоловіквіндіставвибуховутравмутапораненняобличчяпоте":{
 "ch":"khersonskaODA",
 "t":"2026-12-25T12:10:28+00:00",
+"region":"Kherson"
+},
+"долікарнізвернуласьщеоднапостраждалачерезударросійськогодронапоавтівцінеподаліккомишану66річноїжінкидіагностувалиструсголовногомозкувибухову":{
+"ch":"khersonskaODA",
+"t":"2026-12-25T12:16:37+00:00",
 "region":"Kherson"
 }
 },
