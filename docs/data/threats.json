@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:25:17Z",
+"updated":"2026-12-25T20:30:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4802,34 +4802,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209538",
 "text":"Пусковий маневр \n\nПуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-18T20:30:29+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106117",
-"text":"🏍 Група реактивних БпЛА з Кіровоградщини - на Вінниччину, курсом на Ладижин."
-},
-{
-"t":"2026-12-18T20:30:29+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106117",
-"text":"🏍 Група реактивних БпЛА з Кіровоградщини - на Вінниччину, курсом на Ладижин."
 },
 {
 "t":"2026-12-18T20:31:17+00:00",
@@ -60662,6 +60634,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248578",
 "text":"Ще невідомий БпЛА над Ручаївкою"
+},
+{
+"t":"2026-12-25T20:26:13+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216403",
+"text":"Невстановлений БпЛА поблизу с. Широке, вилітає на Дніпропетровщину"
+},
+{
+"t":"2026-12-25T20:25:41+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248579",
+"text":"Цей не фіксується \n\nБпЛА від Ручаївки на Дніпропетровщину курсує"
 }
 ]
 }
