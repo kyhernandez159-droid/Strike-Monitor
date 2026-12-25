@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T02:15:24Z",
+"updated":"2026-12-25T02:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3576,20 +3576,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/242420",
 "text":"Ще пуск КАБ вектором попередніх"
-},
-{
-"t":"2026-12-18T02:19:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/208409",
-"text":"Піски уважно по Молнії"
 },
 {
 "t":"2026-12-18T02:23:08+00:00",
@@ -68069,6 +68055,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248476",
 "text":"FPV над Новотаврійським"
+},
+{
+"t":"2026-12-25T02:17:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216299",
+"text":"Балабине уважно по ФПВ"
+},
+{
+"t":"2026-12-25T02:18:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248477",
+"text":"Гучно на південних околицях міста \n\nПопередньо FPV"
 }
 ]
 }
