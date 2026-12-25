@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216320,
-"operatyvnohlep":248493,
+"operatyvnohlep":248494,
 "info_zp":180432,
 "suspilnezaporizhzhya":66744,
 "yuzhny_front_ZOV":29191,
@@ -28,8 +28,8 @@
 "suspilne_kharkiv":109266,
 "kharkivlife":163968,
 "ihor_terekhov":5247,
-"suspilnednipro":76043,
-"dnepr_operativ":120467,
+"suspilnednipro":76044,
+"dnepr_operativ":120468,
 "vilkul":19233,
 "suspilneodesa":85043,
 "odesa_infoo":80419,
@@ -43,7 +43,7 @@
 "suspilnelviv":30928,
 "belgorod01":106900,
 "kurskadm":114604,
-"ivan_fedorov_zp":49526,
+"ivan_fedorov_zp":49527,
 "prozaporizhzhia":5680,
 "AMK_Mapping":42482,
 "GeneralStaffZSU":43274,
@@ -62,7 +62,7 @@
 "dva_majors":103914,
 "wargonzo":39257,
 "voenacher":99948,
-"Brigada_VARYAG":600,
+"Brigada_VARYAG":602,
 "sashakots":66659
 },
 "series":{
@@ -320,10 +320,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T05:00:31Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T05:05:38Z",
+"errors":[],
 "firms_last":"2026-12-25T04:20:38Z",
 "archive_queue":[],
 "archived":{
@@ -895,6 +893,11 @@
 "друзіінодісамевашіфоточивідеодопомагаютьпершимизрозумітищосталосятаповідомитилюдейпронебезпекуякщовисталисвідкомважливоїподіїнадсилайтематер":{
 "ch":"operatyvnohlep",
 "t":"2026-12-25T04:25:34+00:00",
+"region":"Zaporizhzhia"
+},
+"4людинизазналипораненьвнаслідокворожихатакпозапоріжжютазапорізькомурайонувпродовждобиокупантизавдали516ударівпо47населенихпунктахзапорізької":{
+"ch":"ivan_fedorov_zp",
+"t":"2026-12-25T05:00:05+00:00",
 "region":"Zaporizhzhia"
 }
 },
