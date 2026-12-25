@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T14:45:22Z",
+"updated":"2026-12-25T14:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4370,62 +4370,6 @@
 "text":"Пуск КАБ у бік Оріхова"
 },
 {
-"t":"2026-12-18T14:48:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242926",
-"text":"Марʼївка вкотре під атакою FPV"
-},
-{
-"t":"2026-12-18T14:48:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179385",
-"text":"❗️Загроза КАБ — Комишуваха та навколо, увага"
-},
-{
-"t":"2026-12-18T14:48:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106040",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
-},
-{
-"t":"2026-12-18T14:49:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/179386",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
-},
-{
 "t":"2026-12-18T14:49:41+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4438,20 +4382,6 @@
 ],
 "url":"https://t.me/kpszsu/106041",
 "text":"🚀КАБи на Запорізьку область."
-},
-{
-"t":"2026-12-18T14:49:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66389",
-"text":"Реактивні БпЛА на Запоріжжя з півночі, повідомили в Повітряних Силах ЗСУ."
 },
 {
 "t":"2026-12-18T14:50:10+00:00",
@@ -62658,6 +62588,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248538",
 "text":"Чуєте/бачите FPV – пишіть @info_operatyvno_hlep_bot"
+},
+{
+"t":"2026-12-25T14:49:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/180481",
+"text":"❗ Ракета летіла на склад зброї, - повідомив генерал-майор Тімо Олаві Херранен, командувач Військово-повітряних сил Фінляндії.\n\nНАТО продовжує робити вигляд, що "
 }
 ]
 }
