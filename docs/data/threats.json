@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T00:55:36Z",
+"updated":"2026-12-25T01:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3464,34 +3464,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208286",
 "text":"Пуск КАБ з під Гуляйполя на Омельник"
-},
-{
-"t":"2026-12-18T00:55:48+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105821",
-"text":"🏍 Чернігівщина: реактивні БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-18T00:55:48+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105821",
-"text":"🏍 Чернігівщина: реактивні БпЛА повз Славутич курсом на Київщину."
 },
 {
 "t":"2026-12-18T01:11:00+00:00",
@@ -68219,6 +68191,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/248468",
 "text":"«Молнія» на Лежине зі сходу"
+},
+{
+"t":"2026-12-25T00:55:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216290",
+"text":"Молнія в районі Карʼєрів кружляє\nПо ній тривога"
+},
+{
+"t":"2026-12-25T00:58:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216293",
+"text":"Молнія далі на Гортоп"
+},
+{
+"t":"2026-12-25T00:59:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248473",
+"text":"Вільнянськ – уважно по FPV"
 }
 ]
 }
