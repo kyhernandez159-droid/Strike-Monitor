@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216343,
-"operatyvnohlep":248541,
+"operatyvnohlep":248542,
 "info_zp":180483,
 "suspilnezaporizhzhya":66758,
 "yuzhny_front_ZOV":29199,
@@ -40,7 +40,7 @@
 "poltavskaODA":79814,
 "suspilnecherkasy":78318,
 "suspilnekherson":85886,
-"suspilnelviv":30931,
+"suspilnelviv":30932,
 "belgorod01":106921,
 "kurskadm":114660,
 "ivan_fedorov_zp":49528,
@@ -56,19 +56,19 @@
 "usf_army":2744,
 "ab3army":7775,
 "DeepStateUA":24324,
-"ssternenko":67688,
+"ssternenko":67689,
 "butusovplus":35803,
 "rybar":85596,
 "dva_majors":103946,
 "wargonzo":39265,
-"voenacher":99965,
+"voenacher":99966,
 "Brigada_VARYAG":604,
 "sashakots":66671
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T14:35:02Z",
+"last_t":"2026-12-25T15:08:51Z",
 "major":false,
 "why":[],
 "event_ids":[
@@ -78,6 +78,7 @@
 "operatyvnohlep/248532/zaporizhzhia",
 "operatyvnohlep/248535/zaporizhzhia",
 "operatyvnohlep/248539/zaporizhzhia",
+"operatyvnohlep/248542/zaporizhzhia",
 "suspilne.media/1469991/zaporizhzhia"
 ],
 "alerted_at":"2026-12-25T13:50:40Z",
@@ -327,10 +328,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T15:05:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T15:10:21Z",
+"errors":[],
 "firms_last":"2026-12-25T14:45:22Z",
 "archive_queue":[],
 "archived":{
@@ -877,7 +876,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470063
+"suspilne.media":1470077
 },
 "frontline_last":"2026-12-25T10:55:23Z",
 "geoconfirmed_last":"2026-12-25T13:40:21Z",
