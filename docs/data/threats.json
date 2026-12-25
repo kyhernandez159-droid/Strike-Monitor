@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T11:45:22Z",
+"updated":"2026-12-25T11:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4214,32 +4214,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42163",
 "text":"In recent months, Su-57s have actually been carrying out more sorties involving Kh-59/69 cruise missiles than Su-35s, which used to be the main platform for thi"
-},
-{
-"t":"2026-12-18T11:49:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/208798",
-"text":"Реактивний від Щасливе на Новотаврійське"
-},
-{
-"t":"2026-12-18T11:50:13+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vitaliy_klitschko/8459",
-"text":"Передали на фронт від громади столиці нову партію необхідного оснащення.\n\nЩе 4 000 БпЛА різних типів відправили бійцям 19-го армійського корпусу.  \n\nВід початку"
 },
 {
 "t":"2026-12-18T11:56:30+00:00",
@@ -63696,6 +63670,48 @@
 "missile"
 ],
 "url":"https://t.me/suspilnemykolaiv/81313",
+"text":"🇫🇮 Фінляндія 23 грудня збила у своєму повітряному просторі, ймовірно, російську крилату ракету Х-101. Про це на пресконференції заявив президент країни Стубб, п"
+},
+{
+"t":"2026-12-25T11:44:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216332",
+"text":"Розумівка уважно по фпв"
+},
+{
+"t":"2026-12-25T11:46:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/180468",
+"text":"🫤 Над Фінляндією збили російську крилату ракету Х-101, — повідомив президент Александр Стубб.\nРакета у середу перетнула кордон із південного сходу та перебувала"
+},
+{
+"t":"2026-12-25T11:46:25+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78312",
 "text":"🇫🇮 Фінляндія 23 грудня збила у своєму повітряному просторі, ймовірно, російську крилату ракету Х-101. Про це на пресконференції заявив президент країни Стубб, п"
 }
 ]
