@@ -14,7 +14,7 @@
 "odeskaODA":23351,
 "VA_Kyiv":23616,
 "chernigivskaODA":33485,
-"khersonskaODA":74174,
+"khersonskaODA":74175,
 "dsns_telegram":83940,
 "Ukrenergo":5782,
 "truexanewsua":151090,
@@ -23,13 +23,13 @@
 "opershtab23":17364,
 "gusev_36":8296,
 "exilenova_plus":36340,
-"bazabazon":51995,
+"bazabazon":51996,
 "shot_shot":103583,
 "suspilne_kharkiv":109279,
 "kharkivlife":163987,
 "ihor_terekhov":5247,
 "suspilnednipro":76052,
-"dnepr_operativ":120479,
+"dnepr_operativ":120480,
 "vilkul":19235,
 "suspilneodesa":85051,
 "odesa_infoo":80422,
@@ -37,10 +37,10 @@
 "suspilnesumy":50036,
 "suspilnemykolaiv":81312,
 "suspilnepoltava":56989,
-"poltavskaODA":79805,
+"poltavskaODA":79806,
 "suspilnecherkasy":78309,
 "suspilnekherson":85885,
-"suspilnelviv":30929,
+"suspilnelviv":30930,
 "belgorod01":106912,
 "kurskadm":114625,
 "ivan_fedorov_zp":49528,
@@ -59,7 +59,7 @@
 "ssternenko":67685,
 "butusovplus":35798,
 "rybar":85593,
-"dva_majors":103933,
+"dva_majors":103943,
 "wargonzo":39261,
 "voenacher":99959,
 "Brigada_VARYAG":603,
@@ -248,8 +248,8 @@
 "missile / ballistic strike on Kherson"
 ],
 "event_ids":[
-"suspilnekherson/85882/kherson",
-"khersonskaODA/74174/kherson"
+"khersonskaODA/74174/kherson",
+"suspilnekherson/85882/kherson"
 ],
 "alerted_at":"2026-12-25T11:05:18Z",
 "updates_sent":[]
@@ -321,15 +321,12 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T11:05:18Z",
+"last_run":"2026-12-25T11:10:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
 "firms_last":"2026-12-25T10:35:45Z",
-"archive_queue":[
-"https://t.me/suspilnekherson/85885",
-"https://t.me/dsns_telegram/83940"
-],
+"archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -862,7 +859,9 @@
 "https://suspilne.media/kherson/1469842-u-rizdvanu-nic-vijska-rf-atakuvali-dronom-bagatopoverhivku-v-hersoni-z-pozezi-vratuvali-dvoh-zinok/":"https://web.archive.org/web/2/https://suspilne.media/kherson/1469842-u-rizdvanu-nic-vijska-rf-atakuvali-dronom-bagatopoverhivku-v-hersoni-z-pozezi-vratuvali-dvoh-zinok/",
 "https://t.me/khersonskaODA/74170":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74170",
 "https://t.me/khersonskaODA/74171":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74171",
-"https://t.me/khersonskaODA/74174":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74174"
+"https://t.me/khersonskaODA/74174":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74174",
+"https://t.me/suspilnekherson/85885":"https://web.archive.org/web/2/https://t.me/suspilnekherson/85885",
+"https://t.me/dsns_telegram/83940":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83940"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
