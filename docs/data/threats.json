@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:00:42Z",
+"updated":"2026-12-25T22:04:55Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4900,60 +4900,6 @@
 ],
 "url":"https://t.me/kpszsu/106151",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-18T22:01:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209683",
-"text":"Реактивний на Балабине"
-},
-{
-"t":"2026-12-18T22:02:06+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":"Rivne",
-"lat":50.619,
-"lon":26.251,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106153",
-"text":"🏍 Реактивний БпЛА на Рівне зі сходу."
-},
-{
-"t":"2026-12-18T22:02:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106154",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-18T22:03:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66418",
-"text":"Реактивні БпЛА на Запоріжжя з півдня, повідомили в Повітряних Силах ЗСУ."
 },
 {
 "t":"2026-12-18T22:07:05+00:00",
@@ -59815,6 +59761,128 @@
 ],
 "url":"https://t.me/kpszsu/107450",
 "text":"💣 КАБи на Донеччину."
+},
+{
+"t":"2026-12-25T22:01:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216440",
+"text":"Реактивний Заводи/Скворцова"
+},
+{
+"t":"2026-12-25T22:02:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216443",
+"text":"Реактивний на Вільнянськ"
+},
+{
+"t":"2026-12-25T22:03:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216444",
+"text":"Пуск КАБ з під Пришибу на Малокатеринівку"
+},
+{
+"t":"2026-12-25T22:03:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216445",
+"text":"КАБ проходять ТОТ Василівку на русло в бік Запоріжжя"
+},
+{
+"t":"2026-12-25T22:03:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248613",
+"text":"Ще КАБи на Запоріжжя"
+},
+{
+"t":"2026-12-25T22:03:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248614",
+"text":"Загроза балістики з Воронєжа"
+},
+{
+"t":"2026-12-25T22:01:39+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107451",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Кегичівку/Берестин."
+},
+{
+"t":"2026-12-25T22:02:21+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109311",
+"text":"Реактивний БпЛА на Кегичівку/Берестин — Повітряні сили"
+},
+{
+"t":"2026-12-25T22:02:25+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/164003",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
