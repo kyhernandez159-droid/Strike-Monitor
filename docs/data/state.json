@@ -2,13 +2,13 @@
 "last_ids":{
 "eyes_everywhere_ua":216376,
 "operatyvnohlep":248550,
-"info_zp":180496,
+"info_zp":180497,
 "suspilnezaporizhzhya":66759,
 "yuzhny_front_ZOV":29202,
 "kpszsu":107445,
 "suspilnenews":81602,
 "astrapress":134895,
-"zoda_gov_ua":70335,
+"zoda_gov_ua":70336,
 "synegubov":28934,
 "dnipropetrovskaODA":34273,
 "odeskaODA":23359,
@@ -41,9 +41,9 @@
 "suspilnecherkasy":78321,
 "suspilnekherson":85897,
 "suspilnelviv":30934,
-"belgorod01":106924,
+"belgorod01":106928,
 "kurskadm":114660,
-"ivan_fedorov_zp":49528,
+"ivan_fedorov_zp":49529,
 "prozaporizhzhia":5686,
 "AMK_Mapping":42493,
 "GeneralStaffZSU":43279,
@@ -61,7 +61,7 @@
 "rybar":85598,
 "dva_majors":103947,
 "wargonzo":39270,
-"voenacher":99968,
+"voenacher":99969,
 "Brigada_VARYAG":604,
 "sashakots":66674
 },
@@ -336,8 +336,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T17:10:32Z",
-"errors":[],
+"last_run":"2026-12-25T17:15:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T16:50:24Z",
 "archive_queue":[],
 "archived":{
@@ -1017,6 +1019,11 @@
 "жінказагинуладвоєчоловіківдісталипораненьвнаслідокщонайменшедвохдроновихударіврфпоцивільнійавтівцівселищітаврійськеназапоріжжісьогодні25груд":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-25T16:53:47+00:00",
+"region":"Zaporizhzhia"
+},
+"наслідкиударівпохортиціуламкидвигунтанерозірванийкабфотовалерійкємєновмивwhatsappinstagramtiktokthreads":{
+"ch":"info_zp",
+"t":"2026-12-25T17:10:36+00:00",
 "region":"Zaporizhzhia"
 }
 },

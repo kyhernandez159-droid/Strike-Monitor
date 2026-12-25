@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T17:10:32Z",
+"updated":"2026-12-25T17:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110838,7 +110838,8 @@
 "lon":35.139,
 "targets":[],
 "weapons":[
-"drone"
+"drone",
+"glide bomb"
 ],
 "reports":[
 {
@@ -110861,13 +110862,30 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":180497,
+"t":"2026-12-25T17:10:36+00:00",
+"url":"https://t.me/info_zp/180497",
+"text":"💔 Наслідки ударів по Хортиці: уламки, двигун та ... нерозірваний КАБ \n\nФото: Валерій Кємєнов\n\n Ми в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/eI1upAycrpS9HUE4d7DCft0zGA0Wf_NGOAF5_ESzFi7S0_ZZUcld_syaiqohdPO2FYwI4yv7kKyQBpCYFVzk4ObuCHEBbxA6TrG94Lp4EgcJnMqgxafy0S5idvm0psX5w8fP3tOJZScmHrfU_3vFvT7iIPSEbLTaOJU13eUnjbmLBERvd0d4Xw2qy4LwgAH9UgVxU946gcPwDJyU_S70jZAyDN5Tf2kSS4UlFm66tn7tyYvItUf9BfwuDFacSLuEwXUCTPOkSYBSUXwP7RBGcbzGvi9qS8DRvwfJiyDz-vcDPZZiamANnGUnoaWDa4D3Yu9M5fWB-67Z2ReDC44GWg.jpg",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"village",
+"name":"Хортиця",
+"lat":47.8422,
+"lon":35.0141
+},
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 }
 ]
 }
