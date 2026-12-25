@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T18:50:22Z",
+"updated":"2026-12-25T18:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4522,20 +4522,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209237",
 "text":"Пуск КАБ на Новопавлівку"
-},
-{
-"t":"2026-12-18T18:50:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66406",
-"text":"Реактивні БпЛА на Запоріжжя з півночі, повідомили в Повітряних Силах ЗСУ."
 },
 {
 "t":"2026-12-18T18:56:13+00:00",
@@ -61348,6 +61334,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216378",
 "text":"Дослідна уважно по ФПВ"
+},
+{
+"t":"2026-12-25T18:53:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216380",
+"text":"Невстановлений БпЛА на Степне"
+},
+{
+"t":"2026-12-25T18:50:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248560",
+"text":"Космос/Дослідна – уважно по FPV"
+},
+{
+"t":"2026-12-25T18:54:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248562",
+"text":"«Молнія» з півдня на Степне/кар'єри"
 }
 ]
 }
