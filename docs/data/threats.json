@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:45:22Z",
+"updated":"2026-12-25T23:50:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4970,34 +4970,6 @@
 ],
 "url":"https://t.me/kpszsu/106168",
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину."
-},
-{
-"t":"2026-12-18T23:48:04+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106176",
-"text":"🏍Реактивний БпЛА з Донеччини - на південь Харківщини, курсом на Лозову."
-},
-{
-"t":"2026-12-18T23:48:04+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Lozova",
-"lat":48.889,
-"lon":36.317,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106176",
-"text":"🏍Реактивний БпЛА з Донеччини - на південь Харківщини, курсом на Лозову."
 },
 {
 "t":"2026-12-18T23:50:30+00:00",
@@ -60777,6 +60749,46 @@
 ],
 "url":"https://t.me/kpszsu/107495",
 "text":"💣 КАБи на Донеччину та Запорізьку область."
+},
+{
+"t":"2026-12-25T23:45:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216596",
+"text":"КАБи на Підгірне/Зелений Гай"
+},
+{
+"t":"2026-12-25T23:48:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216600",
+"text":"Реактивний на Михайло-Лукашеве"
+},
+{
+"t":"2026-12-25T23:46:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248736",
+"text":"КАБи впали"
 }
 ]
 }
