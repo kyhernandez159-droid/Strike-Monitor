@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:30:27Z",
+"updated":"2026-12-25T23:35:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4970,48 +4970,6 @@
 ],
 "url":"https://t.me/kpszsu/106168",
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину."
-},
-{
-"t":"2026-12-18T23:33:29+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106171",
-"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Овруч."
-},
-{
-"t":"2026-12-18T23:33:29+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106171",
-"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Овруч."
-},
-{
-"t":"2026-12-18T23:34:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106172",
-"text":"🏍 Реактивний БпЛА  на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-18T23:36:42+00:00",
@@ -60719,6 +60677,42 @@
 ],
 "url":"https://t.me/gusev_36/8302",
 "text":"Внимание! Россошанский район — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от окон. Есл"
+},
+{
+"t":"2026-12-25T23:31:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216577",
+"text":"Реактивний далі на Річне"
+},
+{
+"t":"2026-12-25T23:33:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216579",
+"text":"Реактивний на Кічкас!"
+},
+{
+"t":"2026-12-25T23:34:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/248727",
+"text":"Реактивний над Кічкасом в бік Лівого"
 }
 ]
 }
