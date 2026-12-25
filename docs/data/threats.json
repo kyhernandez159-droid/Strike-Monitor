@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T06:10:36Z",
+"updated":"2026-12-25T06:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3714,34 +3714,6 @@
 ],
 "url":"https://t.me/kpszsu/105887",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-18T06:11:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105888",
-"text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
-},
-{
-"t":"2026-12-18T06:12:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66348",
-"text":"Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя — Повітряні Сили ЗСУ."
 },
 {
 "t":"2026-12-18T06:17:14+00:00",
@@ -66553,6 +66525,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248498",
 "text":"Кушугум/Балабине – уважно по БпЛА «Молнія»"
+},
+{
+"t":"2026-12-25T06:11:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216323",
+"text":"Молнія руслом з підвня на Розумівку"
+},
+{
+"t":"2026-12-25T06:12:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248501",
+"text":"БпЛА «Молнія» на Розумівку/НХ"
 }
 ]
 }

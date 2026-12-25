@@ -1,10 +1,10 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216322,
-"operatyvnohlep":248499,
-"info_zp":180435,
+"eyes_everywhere_ua":216323,
+"operatyvnohlep":248501,
+"info_zp":180436,
 "suspilnezaporizhzhya":66747,
-"yuzhny_front_ZOV":29191,
+"yuzhny_front_ZOV":29194,
 "kpszsu":107443,
 "suspilnenews":81580,
 "astrapress":134859,
@@ -17,7 +17,7 @@
 "khersonskaODA":74168,
 "dsns_telegram":83918,
 "Ukrenergo":5781,
-"truexanewsua":151079,
+"truexanewsua":151080,
 "monitorwarr":44437,
 "mod_russia":70271,
 "opershtab23":17362,
@@ -25,8 +25,8 @@
 "exilenova_plus":36327,
 "bazabazon":51988,
 "shot_shot":103569,
-"suspilne_kharkiv":109268,
-"kharkivlife":163979,
+"suspilne_kharkiv":109269,
+"kharkivlife":163980,
 "ihor_terekhov":5247,
 "suspilnednipro":76045,
 "dnepr_operativ":120470,
@@ -60,7 +60,7 @@
 "butusovplus":35789,
 "rybar":85589,
 "dva_majors":103915,
-"wargonzo":39257,
+"wargonzo":39259,
 "voenacher":99948,
 "Brigada_VARYAG":602,
 "sashakots":66659
@@ -320,7 +320,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T06:10:36Z",
+"last_run":"2026-12-25T06:15:21Z",
 "errors":[],
 "firms_last":"2026-12-25T05:25:24Z",
 "archive_queue":[],
@@ -903,6 +903,11 @@
 "516ударівпо47населенихпунктахзапорізькоїобласті4людинизазналипораненьвнаслідокворожихатакпозапоріжжютазапорізькомурайону465бплапереважноfpvа":{
 "ch":"info_zp",
 "t":"2026-12-25T06:02:56+00:00",
+"region":"Zaporizhzhia"
+},
+"трампневіритьщоросіястоїтьзавибухомнаоборонномузаводівсербіїпоприповідомленнярозвідкисшачомуцемалаббутиросіячибувцевибухякийможливоставсявип":{
+"ch":"operatyvnohlep",
+"t":"2026-12-25T06:11:46+00:00",
 "region":"Zaporizhzhia"
 }
 },
