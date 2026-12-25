@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T21:55:23Z",
+"updated":"2026-12-25T22:00:42Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4900,18 +4900,6 @@
 ],
 "url":"https://t.me/kpszsu/106151",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-18T21:59:30+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209680",
-"text":"Реактивний повертається з Дніпропетровщини на Солоне"
 },
 {
 "t":"2026-12-18T22:01:59+00:00",
@@ -59622,6 +59610,211 @@
 ],
 "url":"https://t.me/kpszsu/107448",
 "text":"🚀КАБи на Запорізьку область."
+},
+{
+"t":"2026-12-25T21:54:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216425",
+"text":"КАБ пролітають ТОТ Василівку на русло"
+},
+{
+"t":"2026-12-25T21:56:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216428",
+"text":"КАБ проходять руслом повз Степногірськ на Канівське"
+},
+{
+"t":"2026-12-25T21:57:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216429",
+"text":"Реактивний на Хортицький"
+},
+{
+"t":"2026-12-25T21:57:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216430",
+"text":"КАБ проходять руслом повз Біленьке на Розумівку"
+},
+{
+"t":"2026-12-25T21:58:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216432",
+"text":"КАБ проходять Канівське на Розумівку"
+},
+{
+"t":"2026-12-25T21:58:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216433",
+"text":"Реактивний Соцмісто/ГЕС"
+},
+{
+"t":"2026-12-25T21:59:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216434",
+"text":"КАБ проходять Розумівку на НХ/Острів/Мости"
+},
+{
+"t":"2026-12-25T21:59:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216436",
+"text":"КАБ проходять західніше НХ на Острів/Мостозагін"
+},
+{
+"t":"2026-12-25T21:59:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216437",
+"text":"КАБ довертають на Мостозагін!"
+},
+{
+"t":"2026-12-25T22:00:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216438",
+"text":"Реактивний Бородок"
+},
+{
+"t":"2026-12-25T21:56:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248600",
+"text":"КАБи руслом на Канівське/Лисогірку"
+},
+{
+"t":"2026-12-25T21:58:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248603",
+"text":"Група КАБ повз Канівське на Розумівку/НХ"
+},
+{
+"t":"2026-12-25T21:59:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248606",
+"text":"Мостозагін/Хортицький уважно по КАБ"
+},
+{
+"t":"2026-12-25T21:57:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107449",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з заходу.\n💣 КАБ на Запоріжжя."
+},
+{
+"t":"2026-12-25T21:58:24+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107450",
+"text":"💣 КАБи на Донеччину."
 }
 ]
 }
