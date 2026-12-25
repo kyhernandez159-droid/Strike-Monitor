@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T19:50:21Z",
+"updated":"2026-12-25T19:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4566,48 +4566,6 @@
 "text":"💣КАБи на Донеччину."
 },
 {
-"t":"2026-12-18T19:51:16+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106103",
-"text":"Дніпропетровщина:\n🏍 реактивні БпЛА курсом на Дніпро, Кам’янське, Кривий Ріг, Павлоград."
-},
-{
-"t":"2026-12-18T19:51:16+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106103",
-"text":"Дніпропетровщина:\n🏍 реактивні БпЛА курсом на Дніпро, Кам’янське, Кривий Ріг, Павлоград."
-},
-{
-"t":"2026-12-18T19:51:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243200",
-"text":"Невідомий БпЛА в бік Хортицького з півдня"
-},
-{
 "t":"2026-12-18T19:51:48+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -4634,76 +4592,6 @@
 ],
 "url":"https://t.me/kpszsu/106104",
 "text":"💣 КАБи на Донеччину, південь Харківщини."
-},
-{
-"t":"2026-12-18T19:52:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209479",
-"text":"БпЛА від Смоляне на Бабурку"
-},
-{
-"t":"2026-12-18T19:52:17+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106105",
-"text":"🏍 Група реактивних БпЛА з Донеччини - на Харківщину, курсом на Лозову."
-},
-{
-"t":"2026-12-18T19:52:17+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Lozova",
-"lat":48.889,
-"lon":36.317,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106105",
-"text":"🏍 Група реактивних БпЛА з Донеччини - на Харківщину, курсом на Лозову."
-},
-{
-"t":"2026-12-18T19:52:46+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106106",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-18T19:52:46+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106106",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 },
 {
 "t":"2026-12-18T19:53:16+00:00",
@@ -4734,34 +4622,6 @@
 "text":"💣КАБи на Дніпропетровщину."
 },
 {
-"t":"2026-12-18T19:53:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209481",
-"text":"Космос уважно по ФПВ"
-},
-{
-"t":"2026-12-18T19:53:48+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Lozova",
-"lat":48.889,
-"lon":36.317,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108863",
-"text":"Група реактивних БпЛА курсом на Лозову — Повітряні сили"
-},
-{
 "t":"2026-12-18T19:53:53+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4774,48 +4634,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66409",
 "text":"КАБи на Запоріжжя, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-18T19:54:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179418",
-"text":"❗ Загроза КАБ"
-},
-{
-"t":"2026-12-18T19:54:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106109",
-"text":"Запоріжжя:\n🏍 Реактивні БпЛА курсом на Запоріжжя, Вільнянськ, Новомиколаївку."
-},
-{
-"t":"2026-12-18T19:55:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66410",
-"text":"Запоріжжя: реактивні БпЛА курсом на Запоріжжя, Вільнянськ, Новомиколаївку — Повітряні Сили ЗСУ."
 },
 {
 "t":"2026-12-18T19:55:42+00:00",

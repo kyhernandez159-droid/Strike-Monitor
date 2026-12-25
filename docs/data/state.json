@@ -28,7 +28,7 @@
 "suspilne_kharkiv":109309,
 "kharkivlife":163998,
 "ihor_terekhov":5247,
-"suspilnednipro":76061,
+"suspilnednipro":76062,
 "dnepr_operativ":120487,
 "vilkul":19235,
 "suspilneodesa":85071,
@@ -339,10 +339,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T19:50:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T19:55:18Z",
+"errors":[],
 "firms_last":"2026-12-25T18:55:20Z",
 "archive_queue":[],
 "archived":{
@@ -898,7 +896,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470130
+"suspilne.media":1470132
 },
 "frontline_last":"2026-12-25T17:00:30Z",
 "geoconfirmed_last":"2026-12-25T19:50:21Z",
