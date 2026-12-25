@@ -19,7 +19,7 @@
 "Ukrenergo":5782,
 "truexanewsua":151108,
 "monitorwarr":44438,
-"mod_russia":70285,
+"mod_russia":70286,
 "opershtab23":17364,
 "gusev_36":8297,
 "exilenova_plus":36351,
@@ -29,7 +29,7 @@
 "kharkivlife":163993,
 "ihor_terekhov":5247,
 "suspilnednipro":76060,
-"dnepr_operativ":120486,
+"dnepr_operativ":120487,
 "vilkul":19235,
 "suspilneodesa":85068,
 "odesa_infoo":80426,
@@ -63,7 +63,7 @@
 "wargonzo":39270,
 "voenacher":99969,
 "Brigada_VARYAG":604,
-"sashakots":66680
+"sashakots":66681
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -337,9 +337,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T17:45:32Z",
-"errors":[],
-"firms_last":"2026-12-25T16:50:24Z",
+"last_run":"2026-12-25T17:50:37Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-25T17:50:37Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
