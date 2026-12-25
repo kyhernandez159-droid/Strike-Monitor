@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216299,
-"operatyvnohlep":248477,
+"eyes_everywhere_ua":216300,
+"operatyvnohlep":248478,
 "info_zp":180432,
 "suspilnezaporizhzhya":66744,
 "yuzhny_front_ZOV":29191,
@@ -59,7 +59,7 @@
 "ssternenko":67671,
 "butusovplus":35789,
 "rybar":85587,
-"dva_majors":103913,
+"dva_majors":103914,
 "wargonzo":39257,
 "voenacher":99948,
 "Brigada_VARYAG":600,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T03:40:25Z",
-"errors":[],
+"last_run":"2026-12-25T03:45:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T03:20:24Z",
 "archive_queue":[],
 "archived":{
