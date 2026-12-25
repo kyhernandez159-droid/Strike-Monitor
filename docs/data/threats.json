@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T19:10:24Z",
+"updated":"2026-12-25T19:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61392,6 +61392,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/248565",
 "text":"Кружляє тут\n\nЩе БПЛА, ймовірно також розвідник, з півдня до Пісків"
+},
+{
+"t":"2026-12-25T19:12:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216395",
+"text":"Далі у бік Степного цей невстановлений\n\nТакож невст. БпЛА поблизу Кушугума, руслом на Піски"
+},
+{
+"t":"2026-12-25T19:12:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216396",
+"text":"Акустично ФПВ Піски"
+},
+{
+"t":"2026-12-25T19:11:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248567",
+"text":"Космос/Піски – уважно по FPV"
 }
 ]
 }
