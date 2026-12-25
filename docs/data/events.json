@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T14:00:27Z",
+"updated":"2026-12-25T14:05:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110400,6 +110400,36 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/KwKnyiAGaDiFgrqpGrdyfA22DA_4JuwAweV5fohp1VcIuCIb5ez_7WhHnpHVXgPEHXaEYlEJAG4qMeQrsbducm_W54rZua-Jw62OV7p--xu3hLdthi6k9RZ6hMijY8YB01Hc7CwjNWuLTEFqvm3r7a4OHNA6v43-9OqqaPpjo1a9QWBNGKD9Z874PL1ssaSQ1SHQSSnSOON3dkFvSbkICaX9Kl4W4eCkExzAPhSA1xF2kItcle9WE36B5dMF-CeUq3BycNvvtxNjBq45hQ32GZDgyMxstz7Ko9Lj7LThqJaXCEUrW3HMDI4FZiczNbxH6Fmjzs6qsMgjx22-2L-hWg.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/info_zp/180476"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/134880/kyiv",
+"first_t":"2026-12-25T14:01:13+00:00",
+"last_t":"2026-12-25T14:01:13+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134880,
+"t":"2026-12-25T14:01:13+00:00",
+"url":"https://t.me/astrapress/134880",
+"text":"В Киеве на территории кладбища нашли обломки российской ракеты и около 70 кассетных боеприпасов\n\nОбломки ракеты обнаружили на левом берегу Киева после массированного обстрела 23 декабря, сообщила Нацполиция Украины. На площади около одного гектара были разбросаны кассетные боеприпасы. В результате взрыва пострадали надгробия, памятники и прилегающая территория.\n\nПолицейские оцепили место происшест",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/cAtDbDyICoF8K0c-8UhRqc1mR39QF1dqcscyaSZOeHANTC9xeivKdvZ5wGrtrfz0dtBK8pNVOrEBgFJR7qCgnLPKBeH901snaenD4F9AqL9GkL-fYYnuLB7HowxrKsUcYUSQ0v550xyoWJdZv92RSSCZKLsPfJkC6SYc2NKMutMX5c9TiHG4uQVLADmSfp0INSkMnjKt76JtFPDs8nfNTVf2cpKbGCeWOUp-3TuSzimLVdEFlxUf85eQkQKrNFnqzkzRfOY3pOa06BxYzJ5TJoQm0hveEwQMwEeHYSy6HO8Ny8oY1qOuy2DWzacFR6A-KYxN71rWnApW-JNNQNEdAw.jpg"
 }
 ],
 "district":null,
