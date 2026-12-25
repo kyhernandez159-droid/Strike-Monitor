@@ -23,10 +23,10 @@
 "opershtab23":17362,
 "gusev_36":8296,
 "exilenova_plus":36327,
-"bazabazon":51986,
+"bazabazon":51987,
 "shot_shot":103568,
 "suspilne_kharkiv":109267,
-"kharkivlife":163978,
+"kharkivlife":163979,
 "ihor_terekhov":5247,
 "suspilnednipro":76044,
 "dnepr_operativ":120468,
@@ -35,7 +35,7 @@
 "odesa_infoo":80419,
 "vitaliy_klitschko":8535,
 "suspilnesumy":50034,
-"suspilnemykolaiv":81295,
+"suspilnemykolaiv":81296,
 "suspilnepoltava":56981,
 "poltavskaODA":79798,
 "suspilnecherkasy":78298,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T05:45:25Z",
-"errors":[],
+"last_run":"2026-12-25T05:50:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T05:25:24Z",
 "archive_queue":[],
 "archived":{
