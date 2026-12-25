@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:10:37Z",
+"updated":"2026-12-25T23:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4942,60 +4942,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209705",
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-18T23:12:15+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209774",
-"text":"Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-18T23:12:33+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163545",
-"text":"Шахед на ХТЗ\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-18T23:14:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209775",
-"text":"БпЛА повз Біленьке на Матвіївку"
-},
-{
-"t":"2026-12-18T23:14:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106166",
-"text":"🛵 БпЛА на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-18T23:15:24+00:00",
@@ -60733,6 +60679,48 @@
 ],
 "url":"https://t.me/kpszsu/107481",
 "text":"🏍 Кіровоградщина: Реактивні БпЛА курсом на Гайдамацьке/Новомиргород."
+},
+{
+"t":"2026-12-25T23:10:48+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107482",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Чуднів/Миропіль."
+},
+{
+"t":"2026-12-25T23:11:15+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107483",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Малин."
+},
+{
+"t":"2026-12-25T23:11:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107484",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
 }
 ]
 }
