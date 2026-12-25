@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T12:30:27Z",
+"updated":"2026-12-25T12:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4312,104 +4312,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66381",
 "text":"КАБи на Запоріжжя — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-18T12:31:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/208866",
-"text":"Ймовірно Герань-5 К5-К"
-},
-{
-"t":"2026-12-18T12:31:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/208868",
-"text":"Полуторка ФПВ по трасі в бік космосу"
-},
-{
-"t":"2026-12-18T12:33:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/208871",
-"text":"Уважно. ФПВ залітає по трасі на космос з кільця\nвздовж космічної летить\nаТБ на кт Космос"
-},
-{
-"t":"2026-12-18T12:34:19+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106008",
-"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
-},
-{
-"t":"2026-12-18T12:34:19+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106008",
-"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
-},
-{
-"t":"2026-12-18T12:35:00+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106009",
-"text":"🏍 Реактивні БпЛА на Дніпропетровщину та Запоріжжя з півдня."
-},
-{
-"t":"2026-12-18T12:35:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106009",
-"text":"🏍 Реактивні БпЛА на Дніпропетровщину та Запоріжжя з півдня."
 },
 {
 "t":"2026-12-18T12:39:31+00:00",
@@ -63551,6 +63453,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248527",
 "text":"Акустика FPV Молочна/Космос"
+},
+{
+"t":"2026-12-25T12:31:29+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163988",
+"text":"❗️До Харкова стало долітати менше FPV-дронів на оптоволокні, однак з’явилася нова загроза — дрони на оптоволокні, — Терехов\n\nЗа його словами, у листопаді в міст"
 }
 ]
 }
