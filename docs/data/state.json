@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":216338,
 "operatyvnohlep":248530,
-"info_zp":180472,
+"info_zp":180473,
 "suspilnezaporizhzhya":66756,
 "yuzhny_front_ZOV":29199,
 "kpszsu":107445,
@@ -22,7 +22,7 @@
 "mod_russia":70281,
 "opershtab23":17364,
 "gusev_36":8296,
-"exilenova_plus":36348,
+"exilenova_plus":36350,
 "bazabazon":51999,
 "shot_shot":103588,
 "suspilne_kharkiv":109290,
@@ -34,9 +34,9 @@
 "suspilneodesa":85056,
 "odesa_infoo":80423,
 "vitaliy_klitschko":8535,
-"suspilnesumy":50037,
+"suspilnesumy":50038,
 "suspilnemykolaiv":81315,
-"suspilnepoltava":56990,
+"suspilnepoltava":56992,
 "poltavskaODA":79809,
 "suspilnecherkasy":78315,
 "suspilnekherson":85885,
@@ -60,10 +60,10 @@
 "butusovplus":35801,
 "rybar":85594,
 "dva_majors":103945,
-"wargonzo":39264,
+"wargonzo":39265,
 "voenacher":99959,
 "Brigada_VARYAG":603,
-"sashakots":66668
+"sashakots":66669
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -323,7 +323,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T13:05:17Z",
+"last_run":"2026-12-25T13:10:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
