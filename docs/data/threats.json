@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:20:24Z",
+"updated":"2026-12-25T20:25:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4790,20 +4790,6 @@
 "text":"Пуски КАБ з-під ТОТ Малинівки на Новомиколаївку"
 },
 {
-"t":"2026-12-18T20:21:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179427",
-"text":"❗ Актуальні загроза реактивів для міста та загроза КАБ для області"
-},
-{
 "t":"2026-12-18T20:21:54+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4816,18 +4802,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209538",
 "text":"Пусковий маневр \n\nПуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-18T20:24:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209544",
-"text":"Реактивний над Ліве"
 },
 {
 "t":"2026-12-18T20:30:29+00:00",
@@ -60660,6 +60634,34 @@
 ],
 "url":"https://t.me/info_zp/180523",
 "text":"❗ На Гуляйпільському напрямку зафіксовано шість атак окупантів у районах Воздвижівки, Чарівного та Червоної Криниці. Один бій триває.\n\nНа Оріхівському напрямку "
+},
+{
+"t":"2026-12-25T20:20:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248576",
+"text":"Канівське - уважно по FPV"
+},
+{
+"t":"2026-12-25T20:23:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248578",
+"text":"Ще невідомий БпЛА над Ручаївкою"
 }
 ]
 }
