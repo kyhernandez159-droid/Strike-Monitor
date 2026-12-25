@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:20:23Z",
+"updated":"2026-12-25T23:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4970,48 +4970,6 @@
 ],
 "url":"https://t.me/kpszsu/106168",
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину."
-},
-{
-"t":"2026-12-18T23:21:07+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163548",
-"text":"БПЛА на Центр\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-18T23:22:11+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106170",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
-},
-{
-"t":"2026-12-18T23:22:11+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106170",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
 },
 {
 "t":"2026-12-18T23:33:29+00:00",
@@ -60651,6 +60609,62 @@
 ],
 "url":"https://t.me/gusev_36/8301",
 "text":"Внимание! Борисоглебск и Бутурлиновский район — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отой"
+},
+{
+"t":"2026-12-25T23:19:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107485",
+"text":"🏍 Реактивний БпЛА курсом на Дніпро з півдня."
+},
+{
+"t":"2026-12-25T23:20:55+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107486",
+"text":"🏍 Черкащина: Реактивні БпЛА курсом на Звенигородку."
+},
+{
+"t":"2026-12-25T23:21:23+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107487",
+"text":"🏍 Реактивний БпЛА курсом на Житомир з півночі."
+},
+{
+"t":"2026-12-25T23:21:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107488",
+"text":"💣 КАБи на схід Харківщини."
 }
 ]
 }

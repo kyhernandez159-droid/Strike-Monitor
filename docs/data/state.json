@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216565,
-"operatyvnohlep":248713,
+"eyes_everywhere_ua":216569,
+"operatyvnohlep":248718,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107484,
+"kpszsu":107488,
 "suspilnenews":81612,
 "astrapress":134906,
 "zoda_gov_ua":70363,
@@ -343,8 +343,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T23:20:23Z",
-"errors":[],
+"last_run":"2026-12-25T23:25:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T23:15:22Z",
 "archive_queue":[],
 "archived":{
