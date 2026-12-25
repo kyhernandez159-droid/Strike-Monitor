@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:35:18Z",
+"updated":"2026-12-25T22:40:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111481,7 +111481,7 @@
 "text":"Сразу после окончания «Рождественского перемирия» ВС РФ атаковали Киев баллистикой\n\nМэр украинской столицы Виталий Кличко сообщил, что удары пришлись по энергообъектам города. В Киеве прозвучало несколько взрывов, и в некоторых районах пропал свет. \n\nПо информации Воздушных сил ВС Украины, все еще сохраняется угроза баллистических атак. Кроме того, ВС РФ запустили дроны-камикадзе в сторону Запорож",
 "role":"russia",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/v70wMlj5X3PCT7Gn-xPkC8Y6RH3zEHMAj3-aoUmPQXx9xFkOPq6yujBJCGV71GjTjzWfireUpPxKllfLAp-2ueIRZs_vIy_SOMti49fAdifq80u5AUzjBpyLBa23-f8_WcJOknz8VV3MFA-SZeGDGjrKAw32iPifNDIDGS-thkmrkDaSKwWfs3d2EWw-RHIBogpMxO6m3b2hMwjWMD-9TlcaBaC3JrlvlYkBFEH0_Sq8J3Czu4vKseGaQ-21pz-ncUABm2aNZ0WwGjYqTVYe6KRwpZhqqnOTN8LSKWeM58pIT9wvHFSHHhN_Wke8AqevLlMPBWM_b3JLSFjt57epKg"
 }
 ],
 "district":null,
@@ -111525,7 +111525,7 @@
 "text":"Сразу после окончания «Рождественского перемирия» ВС РФ атаковали Киев баллистикой\n\nМэр украинской столицы Виталий Кличко сообщил, что удары пришлись по энергообъектам города. В Киеве прозвучало несколько взрывов, и в некоторых районах пропал свет. \n\nПо информации Воздушных сил ВС Украины, все еще сохраняется угроза баллистических атак. Кроме того, ВС РФ запустили дроны-камикадзе в сторону Запорож",
 "role":"russia",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/v70wMlj5X3PCT7Gn-xPkC8Y6RH3zEHMAj3-aoUmPQXx9xFkOPq6yujBJCGV71GjTjzWfireUpPxKllfLAp-2ueIRZs_vIy_SOMti49fAdifq80u5AUzjBpyLBa23-f8_WcJOknz8VV3MFA-SZeGDGjrKAw32iPifNDIDGS-thkmrkDaSKwWfs3d2EWw-RHIBogpMxO6m3b2hMwjWMD-9TlcaBaC3JrlvlYkBFEH0_Sq8J3Czu4vKseGaQ-21pz-ncUABm2aNZ0WwGjYqTVYe6KRwpZhqqnOTN8LSKWeM58pIT9wvHFSHHhN_Wke8AqevLlMPBWM_b3JLSFjt57epKg"
 }
 ],
 "district":null,
@@ -111559,12 +111559,44 @@
 "text":"Сразу после окончания «Рождественского перемирия» ВС РФ атаковали Киев баллистикой\n\nМэр украинской столицы Виталий Кличко сообщил, что удары пришлись по энергообъектам города. В Киеве прозвучало несколько взрывов, и в некоторых районах пропал свет. \n\nПо информации Воздушных сил ВС Украины, все еще сохраняется угроза баллистических атак. Кроме того, ВС РФ запустили дроны-камикадзе в сторону Запорож",
 "role":"russia",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/v70wMlj5X3PCT7Gn-xPkC8Y6RH3zEHMAj3-aoUmPQXx9xFkOPq6yujBJCGV71GjTjzWfireUpPxKllfLAp-2ueIRZs_vIy_SOMti49fAdifq80u5AUzjBpyLBa23-f8_WcJOknz8VV3MFA-SZeGDGjrKAw32iPifNDIDGS-thkmrkDaSKwWfs3d2EWw-RHIBogpMxO6m3b2hMwjWMD-9TlcaBaC3JrlvlYkBFEH0_Sq8J3Czu4vKseGaQ-21pz-ncUABm2aNZ0WwGjYqTVYe6KRwpZhqqnOTN8LSKWeM58pIT9wvHFSHHhN_Wke8AqevLlMPBWM_b3JLSFjt57epKg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"vitaliy_klitschko/8562/kyiv",
+"first_t":"2026-12-25T22:37:35+00:00",
+"last_t":"2026-12-25T22:37:35+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8562,
+"t":"2026-12-25T22:37:35+00:00",
+"url":"https://t.me/vitaliy_klitschko/8562",
+"text":"Влучання в обʼєкт інфраструктури.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+]
+}
 }
 ]
 }

@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216508,
-"operatyvnohlep":248665,
+"eyes_everywhere_ua":216514,
+"operatyvnohlep":248671,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107470,
-"suspilnenews":81611,
+"kpszsu":107471,
+"suspilnenews":81612,
 "astrapress":134901,
 "zoda_gov_ua":70363,
 "synegubov":28934,
@@ -33,7 +33,7 @@
 "vilkul":19244,
 "suspilneodesa":85072,
 "odesa_infoo":80429,
-"vitaliy_klitschko":8561,
+"vitaliy_klitschko":8562,
 "suspilnesumy":50051,
 "suspilnemykolaiv":81337,
 "suspilnepoltava":56999,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20346,
 "suspilnedonbas":48053,
 "vchasnoua":166741,
-"kirovohradskaODA":54970,
+"kirovohradskaODA":54971,
 "robert_magyar":3091,
 "usf_army":2744,
 "ab3army":7775,
@@ -233,13 +233,14 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-25T22:09:57+00:00",
-"last_t":"2026-12-25T22:09:57Z",
+"last_t":"2026-12-25T22:37:35Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kyiv"
 ],
 "event_ids":[
-"suspilnenews/81611/kyiv"
+"suspilnenews/81611/kyiv",
+"vitaliy_klitschko/8562/kyiv"
 ],
 "alerted_at":"2026-12-25T22:15:33Z",
 "updates_sent":[]
@@ -341,7 +342,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T22:35:18Z",
+"last_run":"2026-12-25T22:40:26Z",
 "errors":[],
 "firms_last":"2026-12-25T22:05:59Z",
 "archive_queue":[],
