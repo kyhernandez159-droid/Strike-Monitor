@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216405,
-"operatyvnohlep":248582,
+"eyes_everywhere_ua":216406,
+"operatyvnohlep":248584,
 "info_zp":180524,
 "suspilnezaporizhzhya":66763,
 "yuzhny_front_ZOV":29204,
@@ -56,7 +56,7 @@
 "usf_army":2744,
 "ab3army":7775,
 "DeepStateUA":24325,
-"ssternenko":67698,
+"ssternenko":67699,
 "butusovplus":35813,
 "rybar":85603,
 "dva_majors":103951,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T18:34:20Z",
+"last_t":"2026-12-25T20:45:20Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -87,6 +87,7 @@
 "operatyvnohlep/248546/zaporizhzhia",
 "operatyvnohlep/248548/zaporizhzhia",
 "operatyvnohlep/248554/zaporizhzhia",
+"operatyvnohlep/248583/zaporizhzhia",
 "suspilne.media/1469991/zaporizhzhia",
 "suspilnezaporizhzhya/66759/zaporizhzhia"
 ],
@@ -339,10 +340,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T20:45:23Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T20:50:22Z",
+"errors":[],
 "firms_last":"2026-12-25T20:00:31Z",
 "archive_queue":[],
 "archived":{
