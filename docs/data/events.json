@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:20:20Z",
+"updated":"2026-12-25T22:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111376,14 +111376,16 @@
 {
 "id":"suspilnenews/81611/kyiv",
 "first_t":"2026-12-25T22:09:57+00:00",
-"last_t":"2026-12-25T22:18:04+00:00",
+"last_t":"2026-12-25T22:22:03+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"energy"
+],
 "weapons":[
 "missile"
 ],
@@ -111432,6 +111434,16 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"kharkivlife",
+"id":164004,
+"t":"2026-12-25T22:22:03+00:00",
+"url":"https://t.me/kharkivlife/164004",
+"text":"🤬 Київ під обстрілом балістики: масові знеструмлення в столиці внаслідок вибухів\n\nСтежити за обстановкою в Києві можна тут - t.me/Kyiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/h5oIbRuRSJxiRelR9c3tl3Tx8-Wkx_utu2WV1QlsF83myPi6DHLd8O1_PVej_kSFtPx4vciR6nP8V0woksb3uxlqCXUQhLL2Goij9tw6SL0Ky9p6jOxsxTJpMg5yJiBGztIlcWJILG2qEixv0-FzWztLws8Pwjp7t-BLGxhQlENthxklNpLjoWNbIof7qicw1IknM__2icOtr3d6Ex_3DLEHHi8HMhh_LF2vnpxRDIW_KDr5ZDcw_r_9pTWryOot-ly_kKzvYn18OPH58L0yAnSfIoKFMF8hWmK3t1UnLAr1GY_nkF0CVGH3FQ2iTze8dpPgDDcXy-K4-OL7ax0uyA"
 }
 ],
 "district":null,
@@ -111440,7 +111452,7 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":4
+"sources":5
 }
 }
 ]

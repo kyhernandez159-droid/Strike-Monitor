@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216482,
-"operatyvnohlep":248643,
+"eyes_everywhere_ua":216490,
+"operatyvnohlep":248651,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107462,
+"kpszsu":107463,
 "suspilnenews":81611,
 "astrapress":134900,
 "zoda_gov_ua":70363,
@@ -26,7 +26,7 @@
 "bazabazon":52004,
 "shot_shot":103602,
 "suspilne_kharkiv":109311,
-"kharkivlife":164003,
+"kharkivlife":164004,
 "ihor_terekhov":5247,
 "suspilnednipro":76063,
 "dnepr_operativ":120489,
@@ -61,7 +61,7 @@
 "rybar":85603,
 "dva_majors":103952,
 "wargonzo":39272,
-"voenacher":99971,
+"voenacher":99972,
 "Brigada_VARYAG":604,
 "sashakots":66681
 },
@@ -341,8 +341,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T22:20:20Z",
-"errors":[],
+"last_run":"2026-12-25T22:25:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T22:05:59Z",
 "archive_queue":[],
 "archived":{
@@ -1051,6 +1053,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-25T21:40:31+00:00",
 "region":"Zaporizhzhia"
+},
+"київпідобстріломбалістикимасовізнеструмленнявстолицівнаслідоквибухівстежитизаобстановкоювкиєвіможнатутtmekyivㅤнадіслатиновинуkharkiv_lifebot":{
+"ch":"kharkivlife",
+"t":"2026-12-25T22:22:03+00:00",
+"region":"Kharkiv"
 }
 },
 "fine_loc_v1":true,
