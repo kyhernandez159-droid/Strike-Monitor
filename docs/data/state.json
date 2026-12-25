@@ -3,10 +3,10 @@
 "eyes_everywhere_ua":216336,
 "operatyvnohlep":248526,
 "info_zp":180471,
-"suspilnezaporizhzhya":66752,
+"suspilnezaporizhzhya":66756,
 "yuzhny_front_ZOV":29199,
 "kpszsu":107445,
-"suspilnenews":81590,
+"suspilnenews":81591,
 "astrapress":134876,
 "zoda_gov_ua":70333,
 "synegubov":28934,
@@ -22,7 +22,7 @@
 "mod_russia":70281,
 "opershtab23":17364,
 "gusev_36":8296,
-"exilenova_plus":36344,
+"exilenova_plus":36345,
 "bazabazon":51998,
 "shot_shot":103587,
 "suspilne_kharkiv":109288,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81314,
 "suspilnepoltava":56990,
 "poltavskaODA":79806,
-"suspilnecherkasy":78312,
+"suspilnecherkasy":78313,
 "suspilnekherson":85885,
 "suspilnelviv":30930,
 "belgorod01":106914,
@@ -323,8 +323,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T12:20:40Z",
-"errors":[],
+"last_run":"2026-12-25T12:25:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T11:40:19Z",
 "archive_queue":[],
 "archived":{
@@ -970,6 +972,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-25T12:16:37+00:00",
 "region":"Kherson"
+},
+"70річнийчоловікдіставпораненьуселіканівськеназапоріжжівчора24груднявіннаступивнавласномуподвірїнаневідомийпредметімовірноскинутийросійськимд":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-25T12:22:14+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
