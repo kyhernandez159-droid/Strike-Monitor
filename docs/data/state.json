@@ -3,13 +3,13 @@
 "eyes_everywhere_ua":216328,
 "operatyvnohlep":248507,
 "info_zp":180446,
-"suspilnezaporizhzhya":66748,
+"suspilnezaporizhzhya":66749,
 "yuzhny_front_ZOV":29194,
 "kpszsu":107443,
 "suspilnenews":81582,
-"astrapress":134863,
+"astrapress":134864,
 "zoda_gov_ua":70331,
-"synegubov":28924,
+"synegubov":28925,
 "dnipropetrovskaODA":34271,
 "odeskaODA":23351,
 "VA_Kyiv":23614,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78303,
 "suspilnekherson":85883,
 "suspilnelviv":30929,
-"belgorod01":106907,
+"belgorod01":106909,
 "kurskadm":114606,
 "ivan_fedorov_zp":49528,
 "prozaporizhzhia":5681,
@@ -56,14 +56,14 @@
 "usf_army":2743,
 "ab3army":7767,
 "DeepStateUA":24320,
-"ssternenko":67677,
+"ssternenko":67678,
 "butusovplus":35791,
 "rybar":85590,
 "dva_majors":103927,
 "wargonzo":39259,
 "voenacher":99950,
 "Brigada_VARYAG":602,
-"sashakots":66660
+"sashakots":66661
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -320,7 +320,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T07:50:20Z",
+"last_run":"2026-12-25T07:55:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
