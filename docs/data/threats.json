@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:40:26Z",
+"updated":"2026-12-25T22:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60477,6 +60477,88 @@
 ],
 "url":"https://t.me/kpszsu/107471",
 "text":"🏍 Харківщина: Реактивні БпЛА курсом на Сахновщину/Зачепилівку."
+},
+{
+"t":"2026-12-25T22:43:02+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216519",
+"text":"Пуск КАБ з Донеччини на Новомиколаївку"
+},
+{
+"t":"2026-12-25T22:43:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216521",
+"text":"Реактивний Торпеда/Піски"
+},
+{
+"t":"2026-12-25T22:41:48+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107472",
+"text":"🏍 Реактивні БпЛА курсом на Житомир з півночі."
+},
+{
+"t":"2026-12-25T22:42:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107473",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-25T22:41:03+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8298",
+"text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
+},
+{
+"t":"2026-12-25T22:42:04+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8299",
+"text":"Внимание! Богучарский и  Кантемировский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, ото"
 }
 ]
 }
