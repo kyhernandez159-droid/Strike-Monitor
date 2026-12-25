@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T08:50:22Z",
+"updated":"2026-12-25T08:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -109883,7 +109883,7 @@
 {
 "id":"vchasnoua/166698/sloviansk",
 "first_t":"2026-12-25T08:16:02+00:00",
-"last_t":"2026-12-25T08:16:02+00:00",
+"last_t":"2026-12-25T08:39:13Z",
 "place_key":"sloviansk",
 "city":"Sloviansk",
 "region":"Donetsk",
@@ -109891,8 +109891,8 @@
 "lat":48.852,
 "lon":37.605,
 "targets":[
-"residential",
-"commercial"
+"commercial",
+"residential"
 ],
 "weapons":[
 "drone"
@@ -109907,11 +109907,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/QnjDBBwZRXDLGQ7tfvkqcoOVVPHkz7s0689Qvb9sFt34bAvOL6e0YMaUdVYn4zLlBGtvJUZ7RI8YhMlXoNVicrm9EHVF1083osA4T_46PO88Wf8OFw_FMj6yDPeIKE4niUY_d_ga2lVUJZnuhG9OXs1ICIoSgyUHoQAiEduZNa0DIqnYjwaHepOVCduGYd_fGkc4-kTBWZv0MHq3BME5BfiNU7v_va88tyJQBUzRzbopnCwpElR0IeWIhIJdP2qDel5T8od3oGubhtI580COkH3XzGxixKGJMBTyvlNsoSdNBXD1rSz_RJ7BXX9fObiJin35hVYty02bKbGXZnZ0nQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1469864,
+"t":"2026-12-25T08:39:13Z",
+"url":"https://suspilne.media/donbas/1469864-na-doneccini-zaginuli-dvoe-ludej-cerez-rosijski-obstrili-u-persij-den-rizdvanogo-peremira/",
+"text":"На Донеччині загинули двоє людей через російські обстріли у перший день різдвяного «перемирʼя». Двоє людей загинули через російські обстріли Донеччини у перший день «перемирʼя» на Різдво між Україною та Росією. Окупанти вбили людей у Словʼянську та Малотаранівці",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
