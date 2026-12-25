@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:35:18Z",
+"updated":"2026-12-25T20:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4802,102 +4802,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209538",
 "text":"Пусковий маневр \n\nПуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-18T20:35:50+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106122",
-"text":"Миколаївщина:\n🏍  реактивні БпЛА курсом на Миколаїв з півдня."
-},
-{
-"t":"2026-12-18T20:36:25+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81133",
-"text":"Реактивні БпЛА курсом на Миколаїв з півдня — Повітряні сили ЗСУ."
-},
-{
-"t":"2026-12-18T20:36:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209567",
-"text":"Реактивний  вздовж перетину на Солоне"
-},
-{
-"t":"2026-12-18T20:39:55+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106124",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-18T20:39:55+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106124",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-18T20:40:22+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106125",
-"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
-},
-{
-"t":"2026-12-18T20:40:22+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106125",
-"text":"🏍 Група реактивних БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
 },
 {
 "t":"2026-12-18T20:42:20+00:00",
@@ -60594,6 +60498,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248580",
 "text":"Невстановлений БпЛА зі сходу на Степне"
+},
+{
+"t":"2026-12-25T20:39:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216405",
+"text":"Невстановлений БпЛА в районі Наталівки, кружляє."
 }
 ]
 }
