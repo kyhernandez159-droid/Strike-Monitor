@@ -14,8 +14,8 @@
 "odeskaODA":23351,
 "VA_Kyiv":23615,
 "chernigivskaODA":33485,
-"khersonskaODA":74173,
-"dsns_telegram":83935,
+"khersonskaODA":74174,
+"dsns_telegram":83939,
 "Ukrenergo":5782,
 "truexanewsua":151086,
 "monitorwarr":44437,
@@ -24,7 +24,7 @@
 "gusev_36":8296,
 "exilenova_plus":36340,
 "bazabazon":51995,
-"shot_shot":103581,
+"shot_shot":103582,
 "suspilne_kharkiv":109277,
 "kharkivlife":163985,
 "ihor_terekhov":5247,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46236,
 "VadymFilashkin":20326,
 "suspilnedonbas":48043,
-"vchasnoua":166706,
+"vchasnoua":166707,
 "kirovohradskaODA":54952,
 "robert_magyar":3090,
 "usf_army":2744,
@@ -63,7 +63,7 @@
 "wargonzo":39260,
 "voenacher":99957,
 "Brigada_VARYAG":603,
-"sashakots":66665
+"sashakots":66666
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -320,7 +320,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T10:20:23Z",
+"last_run":"2026-12-25T10:25:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -936,6 +936,11 @@
 "ch":"zoda_gov_ua",
 "t":"2026-12-25T08:01:48+00:00",
 "region":"Zaporizhzhia"
+},
+"сьогодніблизько1050російськівійськовіатакувалибезпілотникомчоловікаякийїхавнамопедівдарївціу55річногомісцевогожителядіагностувалиуламковіпор":{
+"ch":"khersonskaODA",
+"t":"2026-12-25T10:22:17+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
