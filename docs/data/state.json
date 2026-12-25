@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216419,
-"operatyvnohlep":248596,
+"eyes_everywhere_ua":216424,
+"operatyvnohlep":248599,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107446,
+"kpszsu":107448,
 "suspilnenews":81610,
 "astrapress":134900,
 "zoda_gov_ua":70363,
@@ -59,7 +59,7 @@
 "ssternenko":67699,
 "butusovplus":35813,
 "rybar":85603,
-"dva_majors":103951,
+"dva_majors":103952,
 "wargonzo":39272,
 "voenacher":99971,
 "Brigada_VARYAG":604,
@@ -342,8 +342,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T21:50:19Z",
-"errors":[],
+"last_run":"2026-12-25T21:55:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T21:05:22Z",
 "archive_queue":[],
 "archived":{
@@ -902,7 +904,7 @@
 "suspilne.media":1470136
 },
 "frontline_last":"2026-12-25T17:00:30Z",
-"geoconfirmed_last":"2026-12-25T19:50:21Z",
+"geoconfirmed_last":"2026-12-25T21:55:23Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-25T14:00:00-05:00",
 "digest_last_sent":"2026-12-25T19:00:32Z",

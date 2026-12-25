@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T21:50:19Z",
+"updated":"2026-12-25T21:55:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4900,74 +4900,6 @@
 ],
 "url":"https://t.me/kpszsu/106151",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-18T21:51:04+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243357",
-"text":"Реактивний з Міллєрово через Дніпропетровщину курсом на нашу область \n\nЗалітає до Софіївки"
-},
-{
-"t":"2026-12-18T21:52:02+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106152",
-"text":"🏍 Реактивний БпЛА з Бєлгородської обл., рф - нга північ Харківщину, курсом на Старий Салтів."
-},
-{
-"t":"2026-12-18T21:52:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106152",
-"text":"🏍 Реактивний БпЛА з Бєлгородської обл., рф - нга північ Харківщину, курсом на Старий Салтів."
-},
-{
-"t":"2026-12-18T21:52:37+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108867",
-"text":"Реактивний БпЛА з Бєлгородської області РФ курсом на Старий Салтів — Повітряні сили"
-},
-{
-"t":"2026-12-18T21:54:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209676",
-"text":"БпЛА з півдня на Новотаврійське"
 },
 {
 "t":"2026-12-18T21:59:30+00:00",
@@ -59594,6 +59526,102 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/216419",
 "text":"Реактивний через Василівку на Енергодар наразі"
+},
+{
+"t":"2026-12-25T21:54:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216424",
+"text":"Пуск КАБ з під Пришибу на Малокатеринівку"
+},
+{
+"t":"2026-12-25T21:53:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248598",
+"text":"Пуск КАБ вектором на Запоріжжя/передмістя"
+},
+{
+"t":"2026-12-25T21:54:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/248599",
+"text":"Реактивний далі на Червонодніпровку"
+},
+{
+"t":"2026-12-25T21:52:01+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107447",
+"text":"🏍 Реактивні БпЛА з Брянщини (рф) курсом на Чернігівщину.\n🏍 Харківщина: Реактивний БпЛА південніше Ізюма, курсом на Краснопавлівку."
+},
+{
+"t":"2026-12-25T21:52:01+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107447",
+"text":"🏍 Реактивні БпЛА з Брянщини (рф) курсом на Чернігівщину.\n🏍 Харківщина: Реактивний БпЛА південніше Ізюма, курсом на Краснопавлівку."
+},
+{
+"t":"2026-12-25T21:52:01+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107447",
+"text":"🏍 Реактивні БпЛА з Брянщини (рф) курсом на Чернігівщину.\n🏍 Харківщина: Реактивний БпЛА південніше Ізюма, курсом на Краснопавлівку."
+},
+{
+"t":"2026-12-25T21:54:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107448",
+"text":"🚀КАБи на Запорізьку область."
 }
 ]
 }
