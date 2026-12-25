@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T05:30:26Z",
+"updated":"2026-12-25T05:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3630,74 +3630,6 @@
 ],
 "url":"https://t.me/kpszsu/105867",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-18T05:31:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/208464",
-"text":"Степне ФПВ"
-},
-{
-"t":"2026-12-18T05:31:14+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105873",
-"text":"🏍 Реактивні БпЛА на сході Дніпропетровщини ➡️ курсом на Василівку."
-},
-{
-"t":"2026-12-18T05:31:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/208465",
-"text":"БпЛА Молнія на Космос"
-},
-{
-"t":"2026-12-18T05:32:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/208467",
-"text":"Реактивний з півночі до Новомиколаївки"
-},
-{
-"t":"2026-12-18T05:32:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242508",
-"text":"Космос/Піски – уважно по БпЛА «Молнія»"
 },
 {
 "t":"2026-12-18T05:36:47+00:00",
@@ -67045,6 +66977,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/248495",
 "text":"У перший день режиму припинення вогню російські війська здійснили 99 атак, застосували понад 2,5 тис дронів-камікадзе та 502 рази відкривали вогонь – Генштаб\n\nН"
+},
+{
+"t":"2026-12-25T05:33:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/248497",
+"text":"Президент США Дональд Трамп заявив, що Україна отримає нову партію американських ракет для Patriot через союзників по НАТО. Він додав, що Київ «відчайдушно» пот"
+},
+{
+"t":"2026-12-25T05:34:56+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109267",
+"text":"У Харкові пролунала повітряна тривога через загрозу ударних БпЛА — перша від початку святкового перемир'я"
+},
+{
+"t":"2026-12-25T05:33:15+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/163978",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА невизначеного типу на Північну Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
