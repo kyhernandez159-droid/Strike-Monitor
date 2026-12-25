@@ -14,7 +14,7 @@
 "odeskaODA":23351,
 "VA_Kyiv":23614,
 "chernigivskaODA":33485,
-"khersonskaODA":74172,
+"khersonskaODA":74173,
 "dsns_telegram":83934,
 "Ukrenergo":5782,
 "truexanewsua":151083,
@@ -25,11 +25,11 @@
 "exilenova_plus":36328,
 "bazabazon":51992,
 "shot_shot":103575,
-"suspilne_kharkiv":109274,
+"suspilne_kharkiv":109275,
 "kharkivlife":163985,
 "ihor_terekhov":5247,
 "suspilnednipro":76050,
-"dnepr_operativ":120471,
+"dnepr_operativ":120473,
 "vilkul":19234,
 "suspilneodesa":85048,
 "odesa_infoo":80420,
@@ -51,10 +51,10 @@
 "VadymFilashkin":20326,
 "suspilnedonbas":48040,
 "vchasnoua":166701,
-"kirovohradskaODA":54943,
+"kirovohradskaODA":54944,
 "robert_magyar":3090,
 "usf_army":2743,
-"ab3army":7767,
+"ab3army":7775,
 "DeepStateUA":24320,
 "ssternenko":67679,
 "butusovplus":35792,
@@ -63,7 +63,7 @@
 "wargonzo":39260,
 "voenacher":99954,
 "Brigada_VARYAG":603,
-"sashakots":66663
+"sashakots":66664
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -320,10 +320,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T09:00:31Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T09:05:25Z",
+"errors":[],
 "firms_last":"2026-12-25T08:35:20Z",
 "archive_queue":[],
 "archived":{
@@ -856,7 +854,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469876
+"suspilne.media":1469887
 },
 "frontline_last":"2026-12-25T04:55:19Z",
 "geoconfirmed_last":"2026-12-25T07:30:28Z",
