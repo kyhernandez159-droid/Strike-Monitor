@@ -4,7 +4,7 @@
 "operatyvnohlep":248514,
 "info_zp":180462,
 "suspilnezaporizhzhya":66751,
-"yuzhny_front_ZOV":29196,
+"yuzhny_front_ZOV":29197,
 "kpszsu":107444,
 "suspilnenews":81587,
 "astrapress":134870,
@@ -12,14 +12,14 @@
 "synegubov":28925,
 "dnipropetrovskaODA":34272,
 "odeskaODA":23351,
-"VA_Kyiv":23615,
+"VA_Kyiv":23616,
 "chernigivskaODA":33485,
 "khersonskaODA":74174,
 "dsns_telegram":83939,
 "Ukrenergo":5782,
 "truexanewsua":151086,
 "monitorwarr":44437,
-"mod_russia":70277,
+"mod_russia":70278,
 "opershtab23":17364,
 "gusev_36":8296,
 "exilenova_plus":36340,
@@ -320,10 +320,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T10:50:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T10:55:23Z",
+"errors":[],
 "firms_last":"2026-12-25T10:35:45Z",
 "archive_queue":[],
 "archived":{
@@ -856,9 +854,9 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1469944
+"suspilne.media":1469949
 },
-"frontline_last":"2026-12-25T04:55:19Z",
+"frontline_last":"2026-12-25T10:55:23Z",
 "geoconfirmed_last":"2026-12-25T09:30:33Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-24T20:00:00-05:00",
