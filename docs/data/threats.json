@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:25:21Z",
+"updated":"2026-12-25T23:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60665,6 +60665,60 @@
 ],
 "url":"https://t.me/kpszsu/107488",
 "text":"💣 КАБи на схід Харківщини."
+},
+{
+"t":"2026-12-25T23:26:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216571",
+"text":"Реактивний на Бекарівка/Наталівка"
+},
+{
+"t":"2026-12-25T23:28:30+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107489",
+"text":"🏍 Реактивний БпЛА курсом на Дніпро з півдня."
+},
+{
+"t":"2026-12-25T23:29:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107490",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-25T23:29:44+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8302",
+"text":"Внимание! Россошанский район — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от окон. Есл"
 }
 ]
 }
