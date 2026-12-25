@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T05:55:33Z",
+"updated":"2026-12-25T06:00:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3686,60 +3686,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208511",
 "text":"Пуск КАБ з під Гуляйполя вектор на Новомиколаївку"
-},
-{
-"t":"2026-12-18T05:58:21+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105884",
-"text":"🏍Київщина реактивний БпЛА повз Козин на Київ"
-},
-{
-"t":"2026-12-18T05:58:21+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105884",
-"text":"🏍Київщина реактивний БпЛА повз Козин на Київ"
-},
-{
-"t":"2026-12-18T05:59:26+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/76978",
-"text":"Савранське другий реактивний вилітає\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-18T05:59:30+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105885",
-"text":"🏍 Київ: реактивний БпЛА на Бортничі"
 },
 {
 "t":"2026-12-18T06:00:58+00:00",
@@ -66633,6 +66579,34 @@
 ],
 "url":"https://t.me/kharkivlife/163978",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА невизначеного типу на Північну Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-25T05:58:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216321",
+"text":"Молнія над руслом повз Кушугум на Балабине"
+},
+{
+"t":"2026-12-25T05:59:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248498",
+"text":"Кушугум/Балабине – уважно по БпЛА «Молнія»"
 }
 ]
 }
