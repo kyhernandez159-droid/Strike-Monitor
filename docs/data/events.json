@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:55:17Z",
+"updated":"2026-12-25T23:00:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111569,15 +111569,19 @@
 {
 "id":"vitaliy_klitschko/8562/kyiv",
 "first_t":"2026-12-25T22:37:35+00:00",
-"last_t":"2026-12-25T22:37:35+00:00",
+"last_t":"2026-12-25T22:59:06+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
-"weapons":[],
+"targets":[
+"energy"
+],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"vitaliy_klitschko",
@@ -111588,6 +111592,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"shot_shot",
+"id":103604,
+"t":"2026-12-25T22:59:06+00:00",
+"url":"https://t.me/shot_shot/103604",
+"text":"Момент отключения электричества в Киеве. После мощного удара по Дарницкой ТЭЦ в небе начали мелькать рыже-голубые вспышки, и свет погас в нескольких районах города. Всего было слышно не менее 10 взрывов.\n\nРанее мы писали, что атака велась ракетами «Оникс» и «Циркон» по энергетической инфраструктуре Киева.\n\n☺ Подписаться на SHOT: MAX, Telegram",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/NUo8Lar8pD3uFuDHnMYBc9TfE48QI2bO-fgaU8kgHgV0kSlPrVCvIuHy1g0KEsjePfMVNLOneFDznO3_lF_ufIdGxGcfqQfT7K0LbYAnU8qrUSzdsXivB67nsMgaKfzexHMLsvm5Bc6GKRFcChoxONr7v5DxC7RRGC-drOnhIiU8AUH_RyDY3XDSWsBMgDpZfcXvG7sQ2_eUuTXrsm_OdQd2cRvbuF0_u9tCXFFAvQtua8-m2kthgdafWDMNl_MMEwXeZnfD7OdZSbieiNV-KUIZFH_HakEWouyJAtymHjaFx83lM0Ykm4prTcTZoFxMPuefM9UKVDvPnMY4rsEE2g"
 }
 ],
 "district":null,
@@ -111595,7 +111609,8 @@
 "confirm":{
 "official":[
 "vitaliy_klitschko"
-]
+],
+"sources":2
 }
 }
 ]

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:55:17Z",
+"updated":"2026-12-25T23:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4942,62 +4942,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209705",
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-18T22:55:38+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106164",
-"text":"🛵 Група БпЛА на Харків з півночі."
-},
-{
-"t":"2026-12-18T22:56:12+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108871",
-"text":"Група БпЛА на Харків з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-18T22:56:46+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163542",
-"text":"Група БпЛА на Харків з півночі\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-18T22:59:52+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163543",
-"text":"Шахед упав між будинками\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-18T23:01:18+00:00",
@@ -60763,6 +60707,88 @@
 ],
 "url":"https://t.me/truexanewsua/151122",
 "text":"Запоріжжя під масованою атакою КАБів.\n\nТакож є пуски ракет по Харківщині.\n\nЗахисти себе та близьких. Всі сповіщення про небезпеку тут: https://t.me/monitor_ua"
+},
+{
+"t":"2026-12-25T22:55:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216538",
+"text":"КАБ на Тернівка/Новомиколаївка"
+},
+{
+"t":"2026-12-25T22:55:20+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216539",
+"text":"Ще пуск КАБ з Донеччини на Новомиколаївку"
+},
+{
+"t":"2026-12-25T22:56:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216541",
+"text":"Реактивний Селище Будівельників"
+},
+{
+"t":"2026-12-25T22:56:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248691",
+"text":"Підгірне/сусіди уважно по КАБ"
+},
+{
+"t":"2026-12-25T22:54:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107480",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-25T22:57:42+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8300",
+"text":"Внимание! Калачеевский район — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от окон. Есл"
 }
 ]
 }
