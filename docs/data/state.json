@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216343,
-"operatyvnohlep":248539,
+"operatyvnohlep":248540,
 "info_zp":180480,
 "suspilnezaporizhzhya":66757,
 "yuzhny_front_ZOV":29199,
@@ -14,7 +14,7 @@
 "odeskaODA":23359,
 "VA_Kyiv":23616,
 "chernigivskaODA":33486,
-"khersonskaODA":74187,
+"khersonskaODA":74190,
 "dsns_telegram":83950,
 "Ukrenergo":5782,
 "truexanewsua":151098,
@@ -63,7 +63,7 @@
 "wargonzo":39265,
 "voenacher":99963,
 "Brigada_VARYAG":604,
-"sashakots":66670
+"sashakots":66671
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -245,7 +245,7 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-25T07:30:28+00:00",
-"last_t":"2026-12-25T12:10:28Z",
+"last_t":"2026-12-25T14:44:08Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kherson"
@@ -254,6 +254,7 @@
 "khersonskaODA/74174/kherson",
 "khersonskaODA/74185/kherson",
 "khersonskaODA/74186/kherson",
+"khersonskaODA/74190/kherson",
 "suspilnekherson/85882/kherson"
 ],
 "alerted_at":"2026-12-25T11:05:18Z",
@@ -326,9 +327,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T14:40:19Z",
+"last_run":"2026-12-25T14:45:22Z",
 "errors":[],
-"firms_last":"2026-12-25T13:45:21Z",
+"firms_last":"2026-12-25T14:45:22Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -984,6 +985,11 @@
 "ch":"mod_russia",
 "t":"2026-12-25T14:35:02+00:00",
 "region":null
+},
+"долікарнізвернуласьжінкаякаопівночіпостраждалачерезударросійськогодронапобагатоповерхівціуцентральномурайоніхерсонау51річноїхерсонкидіагност":{
+"ch":"khersonskaODA",
+"t":"2026-12-25T14:44:08+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
