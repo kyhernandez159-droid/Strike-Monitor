@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T07:25:18Z",
+"updated":"2026-12-25T07:30:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -65239,7 +65239,7 @@
 "text":"⚡Движение поездов по Крымскому мосту временно приостановлено\n\nВ результате ночной атаки украинских БПЛА временно приостановлено движение поездов по железнодорожной составляющей Крымского моста. Пострадавших в результате происшествия нет.\n\nСпециалисты проводят обследование конструкций моста. Восстановить движение планируется в ближайшие несколько часов.\n\n🦅Минтранс в MAКС",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/XVWoBxjXpmKblsxV0NXZ3SkqSojmH78sm1tBQh9p874mjx5Ty_bRj_gNQo6V1h8bYHLLty_gIiMsW63kXZt69Nieazbk3FV6y5gNozqtfrjsj-oO5MehJA1csXo8OTpDtcRGBEQ0MfDzXWDhiRiXRpugnypQ6H8SH0-x-3grQDA7YvwA-MIimHMMon3iZ76lC6DKeffpCD2RtOoJaYLuGysRr6lCKUpHxGahOtz4-lCvXBqaWJJDqSSLVfNmoZwBp1lbB9T9Ce9qmyJF9xrU8tNOv0tjU04i644BxU6Km4Ew9Yy7hhkfCsgEwVMA2xgCeEH69GxDP6fzBaxa01QE7Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/HPl2uuzUgSGZS_WWcHvWgBEphMrNy1r34pEiuQktBSFdftKujyijz7RarNKyPO732GRvC5OUCNWXwFPFnOIiiJIuc_aiOTC9DCWX9zrd3b92PfQHl5I1wZoo0VLzQk_Y7G1Sxea7Fh87ZiboxEnokSpsd6Zb4RYZ0RNkxack3rSXeFZQBtz4dpRracLQjN94aLMG3UpRZpWKvmBo9kaJaGNdBcNxGcJhby_h51g3bmYTkEfc0Vnsle8BE8j_ltpuz4uv4P--0DNz71yYaMNtCT6CTpjsZU5ngRSsnW7Yzowjd07ytlm9YJ1jyJ6hAK0kKH33GtReGpImHPpWeiH4Cw.jpg"
 }
 ],
 "district":null,
@@ -109670,6 +109670,49 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnekherson/85882/kherson",
+"first_t":"2026-12-25T07:30:28+00:00",
+"last_t":"2026-12-25T07:30:28+00:00",
+"place_key":"kherson",
+"city":"Kherson",
+"region":"Kherson",
+"country":"UA",
+"lat":46.636,
+"lon":32.617,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnekherson",
+"id":85882,
+"t":"2026-12-25T07:30:28+00:00",
+"url":"https://t.me/suspilnekherson/85882",
+"text":"Квартира майже повністю вигоріла через нічну атаку на Херсон, – МВА.\n\nНа Різдво росіяни атакували дронами багатоповерхівку в Центральному районі. Спалахнула пожежа, рятувальники не дали вогню перекинутися на сусідні квартири.\n\nНа щастя, обійшлося без загиблих.",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/W37RPPaLGjCafSI0dbdtkloNdcESMj3rLIMQQr04Wer-QABcFa_de74uvV-DzGLaLWyCQ239_n1n-xtoJloiqDVjX246nzy_StbCHhRvjwFFHzH2_O5mKKwYmt2E5it5mrTx97Qy09bMPzLeNNN5GAhDo6Zaee3Km-qyBp8ayHRCPErccomwci1uob_aPcZm0By0Xlrgj4yjZU7n3b2uZYqV88i5qoFdlAskSWU0X6A79yI8NH4noanns7u1CFGVijqxaqqiRTTZ-zFNP1BnJldHd_prerh_QgAXGh65LAQu8InnZl5qaTk97OQL8jOncZeji05eCom3lurMoz7whg",
+"loc":{
+"precision":"district",
+"name":"Центральний район",
+"lat":46.6722,
+"lon":32.604
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Центральний район",
+"lat":46.6722,
+"lon":32.604
+},
 "confirm":{}
 }
 ]
