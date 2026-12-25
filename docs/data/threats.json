@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T13:00:32Z",
+"updated":"2026-12-25T13:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4340,34 +4340,6 @@
 ],
 "url":"https://t.me/kpszsu/106010",
 "text":"💣 КАБи на Дніпропетровщину, Донеччину."
-},
-{
-"t":"2026-12-18T13:04:02+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106014",
-"text":"🏍 Реактивний БпЛА на північ Рівненщини з Житомирщини."
-},
-{
-"t":"2026-12-18T13:04:02+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106014",
-"text":"🏍 Реактивний БпЛА на північ Рівненщини з Житомирщини."
 },
 {
 "t":"2026-12-18T13:05:40+00:00",
@@ -63367,6 +63339,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248528",
 "text":"FPV над Канівським"
+},
+{
+"t":"2026-12-25T13:00:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248530",
+"text":"Космос – уважно по «Молнії»"
 }
 ]
 }
