@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T07:35:18Z",
+"updated":"2026-12-25T07:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -109675,7 +109675,7 @@
 {
 "id":"suspilnekherson/85882/kherson",
 "first_t":"2026-12-25T07:30:28+00:00",
-"last_t":"2026-12-25T07:30:28+00:00",
+"last_t":"2026-12-25T07:32:15Z",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -109716,6 +109716,16 @@
 "thumb":null,
 "followup":true,
 "late":true
+},
+{
+"ch":"suspilne.media",
+"id":1469842,
+"t":"2026-12-25T07:32:15Z",
+"url":"https://suspilne.media/kherson/1469842-u-rizdvanu-nic-vijska-rf-atakuvali-dronom-bagatopoverhivku-v-hersoni-z-pozezi-vratuvali-dvoh-zinok/",
+"text":"У різдвяну ніч війська РФ атакували дроном багатоповерхівку в Херсоні: з пожежі врятували двох жінок. У різдвяну ніч російські війська атакували дроном багатоповерхівку в Херсоні. На дев'ятому поверсі загорілися дві квартири. Рятувальники врятували двох жінок",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -109725,7 +109735,9 @@
 "lat":46.6722,
 "lon":32.604
 },
-"confirm":{},
+"confirm":{
+"sources":2
+},
 "followups":1
 }
 ]
