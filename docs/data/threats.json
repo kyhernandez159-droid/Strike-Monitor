@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T18:55:20Z",
+"updated":"2026-12-25T19:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4522,20 +4522,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209237",
 "text":"Пуск КАБ на Новопавлівку"
-},
-{
-"t":"2026-12-18T18:56:13+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106094",
-"text":"🏍 Реактивний БпЛА на Дніпро з півдня."
 },
 {
 "t":"2026-12-18T19:01:46+00:00",
@@ -61376,6 +61362,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248562",
 "text":"«Молнія» з півдня на Степне/кар'єри"
+},
+{
+"t":"2026-12-25T18:55:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248563",
+"text":"Канівське/Мар'ївка також уважно по FPV"
 }
 ]
 }
