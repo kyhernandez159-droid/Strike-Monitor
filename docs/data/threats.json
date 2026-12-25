@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T08:15:24Z",
+"updated":"2026-12-25T08:20:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4008,62 +4008,6 @@
 ],
 "url":"https://t.me/kpszsu/105933",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-18T08:18:20+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105940",
-"text":"🏍 Реактивний БпЛА на Миколаїв зі сходу."
-},
-{
-"t":"2026-12-18T08:19:13+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81097",
-"text":"Реактивний БпЛА на Миколаїв зі сходу —  Повітряні сили ЗСУ"
-},
-{
-"t":"2026-12-18T08:19:17+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":null,
-"lat":50.7,
-"lon":37.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105941",
-"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на Харківщину, курсом на Печеніги."
-},
-{
-"t":"2026-12-18T08:19:17+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105941",
-"text":"🏍 Група реактивних БпЛА з Бєлгородської обл., рф - на Харківщину, курсом на Печеніги."
 },
 {
 "t":"2026-12-18T08:22:46+00:00",
@@ -65359,6 +65303,20 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
+},
+{
+"t":"2026-12-25T08:18:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248508",
+"text":"Піски – уважно по FPV"
 }
 ]
 }
