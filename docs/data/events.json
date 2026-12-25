@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:15:22Z",
+"updated":"2026-12-25T23:20:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111501,7 +111501,7 @@
 {
 "id":"astrapress/134901/zaporizhzhia",
 "first_t":"2026-12-25T22:34:23+00:00",
-"last_t":"2026-12-25T22:34:23+00:00",
+"last_t":"2026-12-25T23:16:13+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -111513,8 +111513,8 @@
 ],
 "weapons":[
 "drone",
-"missile",
-"glide bomb"
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -111526,11 +111526,24 @@
 "role":"russia",
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/v70wMlj5X3PCT7Gn-xPkC8Y6RH3zEHMAj3-aoUmPQXx9xFkOPq6yujBJCGV71GjTjzWfireUpPxKllfLAp-2ueIRZs_vIy_SOMti49fAdifq80u5AUzjBpyLBa23-f8_WcJOknz8VV3MFA-SZeGDGjrKAw32iPifNDIDGS-thkmrkDaSKwWfs3d2EWw-RHIBogpMxO6m3b2hMwjWMD-9TlcaBaC3JrlvlYkBFEH0_Sq8J3Czu4vKseGaQ-21pz-ncUABm2aNZ0WwGjYqTVYe6KRwpZhqqnOTN8LSKWeM58pIT9wvHFSHHhN_Wke8AqevLlMPBWM_b3JLSFjt57epKg"
+},
+{
+"ch":"operatyvnohlep",
+"id":248708,
+"t":"2026-12-25T23:16:13+00:00",
+"url":"https://t.me/operatyvnohlep/248708",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"astrapress/134901/region:Sumy",

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:15:22Z",
+"updated":"2026-12-25T23:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4944,34 +4944,6 @@
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
 },
 {
-"t":"2026-12-18T23:15:24+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163546",
-"text":"Шахед на Салтівське Шосе"
-},
-{
-"t":"2026-12-18T23:15:29+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106167",
-"text":"🛵 Група БпЛА на Харків зі сходу."
-},
-{
 "t":"2026-12-18T23:15:53+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4998,62 +4970,6 @@
 ],
 "url":"https://t.me/kpszsu/106168",
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину."
-},
-{
-"t":"2026-12-18T23:16:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243419",
-"text":"«Молнія» на Мар'ївку з півдня"
-},
-{
-"t":"2026-12-18T23:17:20+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163547",
-"text":"Впав. Інший на Єдності\n\nОнлайн мапа ворожих БпЛА у Харкові ➡️ radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-18T23:19:37+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106169",
-"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Овруч."
-},
-{
-"t":"2026-12-18T23:19:37+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106169",
-"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Овруч."
 },
 {
 "t":"2026-12-18T23:21:07+00:00",
@@ -60721,6 +60637,20 @@
 ],
 "url":"https://t.me/kpszsu/107484",
 "text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-25T23:16:18+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8301",
+"text":"Внимание! Борисоглебск и Бутурлиновский район — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отой"
 }
 ]
 }

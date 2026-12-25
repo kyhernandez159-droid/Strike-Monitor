@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216559,
-"operatyvnohlep":248707,
+"eyes_everywhere_ua":216565,
+"operatyvnohlep":248713,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
@@ -21,7 +21,7 @@
 "monitorwarr":44455,
 "mod_russia":70288,
 "opershtab23":17364,
-"gusev_36":8300,
+"gusev_36":8301,
 "exilenova_plus":36355,
 "bazabazon":52004,
 "shot_shot":103604,
@@ -68,12 +68,13 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T21:10:12Z",
+"last_t":"2026-12-25T22:34:23Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
+"astrapress/134901/zaporizhzhia",
 "eyes_everywhere_ua/216342/zaporizhzhia",
 "eyes_everywhere_ua/216407/zaporizhzhia",
 "info_zp/180476/zaporizhzhia",
@@ -342,7 +343,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T23:15:22Z",
+"last_run":"2026-12-25T23:20:23Z",
 "errors":[],
 "firms_last":"2026-12-25T23:15:22Z",
 "archive_queue":[],
