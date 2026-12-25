@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T13:45:21Z",
+"updated":"2026-12-25T13:50:40Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110292,7 +110292,8 @@
 "name":"Канівське",
 "lat":47.6842,
 "lon":35.1082
-}
+},
+"archive":"https://web.archive.org/web/2/https://suspilne.media/zaporizhzhia/1469991-u-kanivskomu-na-zaporizzi-cerez-detonaciu-nevidomogo-predmeta-poranenij-70-ricnij-colovik/"
 },
 {
 "ch":"suspilnezaporizhzhya",
@@ -110304,7 +110305,8 @@
 "media":null,
 "thumb":null,
 "followup":true,
-"late":true
+"late":true,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnezaporizhzhya/66756"
 },
 {
 "ch":"eyes_everywhere_ua",
@@ -110314,7 +110316,8 @@
 "text":"Вибух в одному з районів \nЙмовірно ФПВ",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/216337"
 },
 {
 "ch":"operatyvnohlep",
@@ -110325,7 +110328,8 @@
 "role":"local",
 "media":null,
 "thumb":null,
-"heard":true
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248529"
 }
 ],
 "district":null,
@@ -110363,7 +110367,39 @@
 "text":"Вибух від FPV на Пісках/Космосі",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248532"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"info_zp/180476/zaporizhzhia",
+"first_t":"2026-12-25T13:49:01+00:00",
+"last_t":"2026-12-25T13:49:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"civilian"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":180476,
+"t":"2026-12-25T13:49:01+00:00",
+"url":"https://t.me/info_zp/180476",
+"text":"❤️‍🩹 \"Проходили повз школу, приліт в яку був у неділю, і в купі згорілого сміття дитина побачила свій вцілілий (!) малюнок, який колись малювала\", - розповіла читачка.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/KwKnyiAGaDiFgrqpGrdyfA22DA_4JuwAweV5fohp1VcIuCIb5ez_7WhHnpHVXgPEHXaEYlEJAG4qMeQrsbducm_W54rZua-Jw62OV7p--xu3hLdthi6k9RZ6hMijY8YB01Hc7CwjNWuLTEFqvm3r7a4OHNA6v43-9OqqaPpjo1a9QWBNGKD9Z874PL1ssaSQ1SHQSSnSOON3dkFvSbkICaX9Kl4W4eCkExzAPhSA1xF2kItcle9WE36B5dMF-CeUq3BycNvvtxNjBq45hQ32GZDgyMxstz7Ko9Lj7LThqJaXCEUrW3HMDI4FZiczNbxH6Fmjzs6qsMgjx22-2L-hWg.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/180476"
 }
 ],
 "district":null,
