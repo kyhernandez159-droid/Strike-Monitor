@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T19:05:20Z",
+"updated":"2026-12-25T19:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4522,20 +4522,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209237",
 "text":"Пуск КАБ на Новопавлівку"
-},
-{
-"t":"2026-12-18T19:07:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243145",
-"text":"FPV повз Степне на кар'єри"
 },
 {
 "t":"2026-12-18T19:16:46+00:00",
@@ -61378,6 +61364,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/248564",
 "text":"Невідомий БпЛА над аеропортом\n\nМожливо розвідник"
+},
+{
+"t":"2026-12-25T19:09:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216394",
+"text":"Розвід. БпЛА на Піски"
+},
+{
+"t":"2026-12-25T19:09:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248565",
+"text":"Кружляє тут\n\nЩе БПЛА, ймовірно також розвідник, з півдня до Пісків"
 }
 ]
 }
