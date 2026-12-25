@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T08:05:20Z",
+"updated":"2026-12-25T08:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4008,34 +4008,6 @@
 ],
 "url":"https://t.me/kpszsu/105933",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-18T08:07:01+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81096",
-"text":"Реактивні БпЛА на Вознесенськ, Новий Буг — ПС ЗСУ."
-},
-{
-"t":"2026-12-18T08:09:43+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105938",
-"text":"🏍 Реактивний БпЛА на Київ з півночі."
 },
 {
 "t":"2026-12-18T08:11:32+00:00",
@@ -65415,6 +65387,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248507",
 "text":"Космос та Піски – уважно по FPV"
+},
+{
+"t":"2026-12-25T08:07:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42489",
+"text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
 }
 ]
 }
