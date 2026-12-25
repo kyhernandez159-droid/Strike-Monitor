@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:25:18Z",
+"updated":"2026-12-25T22:30:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111376,7 +111376,7 @@
 {
 "id":"suspilnenews/81611/kyiv",
 "first_t":"2026-12-25T22:09:57+00:00",
-"last_t":"2026-12-25T22:22:03+00:00",
+"last_t":"2026-12-25T22:26:09+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -111444,15 +111444,46 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/h5oIbRuRSJxiRelR9c3tl3Tx8-Wkx_utu2WV1QlsF83myPi6DHLd8O1_PVej_kSFtPx4vciR6nP8V0woksb3uxlqCXUQhLL2Goij9tw6SL0Ky9p6jOxsxTJpMg5yJiBGztIlcWJILG2qEixv0-FzWztLws8Pwjp7t-BLGxhQlENthxklNpLjoWNbIof7qicw1IknM__2icOtr3d6Ex_3DLEHHi8HMhh_LF2vnpxRDIW_KDr5ZDcw_r_9pTWryOot-ly_kKzvYn18OPH58L0yAnSfIoKFMF8hWmK3t1UnLAr1GY_nkF0CVGH3FQ2iTze8dpPgDDcXy-K4-OL7ax0uyA"
+},
+{
+"ch":"truexanewsua",
+"id":151121,
+"t":"2026-12-25T22:26:05+00:00",
+"url":"https://t.me/truexanewsua/151121",
+"text":"Після вибухів в Києві почало зникати світло. \n\nЙдуть нові пуски ракет.\n\nДеталі https://t.me/+Sv1FuC5oq9E0YzBi",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/jkxyoPdjPUlbTrU-icQjSA_xVM-QCoE3Qi6uU-bPItc5CKOvivRJeNDIN2UcNJGHGB3XQbOY42IXMFwYTpog_jh_MvnOSr_o9FWt3mR8yW-6iGkpTmuBwgkHlM-rtm1sg-lmlKxOJ82eHccFpg1_mzxrZPq5aRkO2VWwFXDdoLmdWPH2p3VqK6i0xYXUti4A-b2THe2zHiLoblaK6EyhimEohZ-9P31nEYKTeI99nCUuqNILvkiqhQhziPZ-7krA7QSc1CMh-nxXbG76F2nzVb1jYiaguRHF5fa4SWl1IcsoU7xPl29tMMHzM21u29nwgMaSlK839f4FRO09YqujGg"
+},
+{
+"ch":"shot_shot",
+"id":103603,
+"t":"2026-12-25T22:26:09+00:00",
+"url":"https://t.me/shot_shot/103603",
+"text":"Мощные взрывы раздались в Киеве. В некоторых районах отключилось электричество.\n\nКак стало известно SHOT, первые взрывы в Киеве прогремели около 00:40 ночи в разных частях города. Атака велась ракетами «Оникс» и «Циркон». Взрывы и яркие вспышки были видны со стороны энергетической инфраструктуры в Днепровском районе. Предварительно, под ударом была Дарницкая ТЭЦ. Местные пишут, что в некоторых рай",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/BHxs-NB8SKIGOAAwGrMRoNoFc0fVS5croIALF9jqth0OOl-lC168SvT6Fvt3szj1dwo1VuI4WFqbmCRgx_qk31J4Z2ZfCGCstWWcTIhqpCDxHsCzDkkZfcqxkJTGk9FpIGJrde7qA1CJzE6MFs8vj9l31VQap99zb0IxKArDSLVWS9aTxp6khBQYhzxPup6WzF2BWthdxE5WfEEkpMTeZZkiKMtPmsplKLJnxniBxiBE-Wpuw8e8oWSI4H4kd-LeEMQjZcF8nnxw5hU-7A4M8b6UUS_7ji68qTE-fCJp2FePgYcpREoxOmvg3J9BwEihTpWPTVbN34qvhQmRGfC0bg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
 "confirm":{
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":5
+"sources":7
 }
 }
 ]
