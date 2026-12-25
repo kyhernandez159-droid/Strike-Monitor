@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T14:10:23Z",
+"updated":"2026-12-25T14:15:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110458,6 +110458,36 @@
 "url":"https://t.me/suspilneodesa/85060",
 "text":"У Біляївській громаді Одещини 25 грудня в будинку вибухнула граната. Жінка загинула, а двоє чоловіків зазнали травм. Боєприпас підірвав військовий. Йому загрожує до семи років ув'язнення.\n\n👉 Сайт | YouTube | Insta | TikTok | Fb | WhatsApp | Viber",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/248535/zaporizhzhia",
+"first_t":"2026-12-25T14:13:31+00:00",
+"last_t":"2026-12-25T14:13:31+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248535,
+"t":"2026-12-25T14:13:31+00:00",
+"url":"https://t.me/operatyvnohlep/248535",
+"text":"Вибух від FPV на Пісках/Космосі",
+"role":"local",
 "media":null,
 "thumb":null
 }

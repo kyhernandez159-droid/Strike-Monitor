@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216341,
-"operatyvnohlep":248534,
+"operatyvnohlep":248535,
 "info_zp":180478,
 "suspilnezaporizhzhya":66757,
 "yuzhny_front_ZOV":29199,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78317,
 "suspilnekherson":85886,
 "suspilnelviv":30931,
-"belgorod01":106920,
+"belgorod01":106921,
 "kurskadm":114650,
 "ivan_fedorov_zp":49528,
 "prozaporizhzhia":5684,
@@ -68,12 +68,13 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T13:49:01Z",
+"last_t":"2026-12-25T14:13:31Z",
 "major":false,
 "why":[],
 "event_ids":[
 "info_zp/180476/zaporizhzhia",
 "operatyvnohlep/248532/zaporizhzhia",
+"operatyvnohlep/248535/zaporizhzhia",
 "suspilne.media/1469991/zaporizhzhia"
 ],
 "alerted_at":"2026-12-25T13:50:40Z",
@@ -322,7 +323,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T14:10:23Z",
+"last_run":"2026-12-25T14:15:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
