@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:30:26Z",
+"updated":"2026-12-25T22:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4942,74 +4942,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209705",
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-18T22:31:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209716",
-"text":"Загальна:\nБпЛА на Новосергіївку \nРеактивний на НХ/Острів \nМолнія на Аеропорт"
-},
-{
-"t":"2026-12-18T22:31:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209717",
-"text":"Реактивний на Мости!"
-},
-{
-"t":"2026-12-18T22:31:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209718",
-"text":"БпЛА на Канівське"
-},
-{
-"t":"2026-12-18T22:32:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209723",
-"text":"Молнія на Камʼяне"
-},
-{
-"t":"2026-12-18T22:34:27+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163538",
-"text":"БПЛА на Лісопарк\n\nОнлайн мапа ворожих БпЛА у Харкові ➡️radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-18T22:39:38+00:00",
@@ -60517,6 +60449,48 @@
 ],
 "url":"https://t.me/kpszsu/107466",
 "text":"🏍 Київщина: Реактивні БпЛА курсом на Іванків."
+},
+{
+"t":"2026-12-25T22:30:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107467",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-25T22:32:46+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107468",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Олександрівку."
+},
+{
+"t":"2026-12-25T22:34:14+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107470",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Малин/Чоповичі."
 }
 ]
 }
