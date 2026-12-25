@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T18:00:46Z",
+"updated":"2026-12-25T18:05:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110973,7 +110973,7 @@
 {
 "id":"operatyvnohlep/248554/zaporizhzhia",
 "first_t":"2026-12-25T17:54:19+00:00",
-"last_t":"2026-12-25T17:54:19+00:00",
+"last_t":"2026-12-25T18:03:47+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -110994,11 +110994,23 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"vchasnoua",
+"id":166733,
+"t":"2026-12-25T18:03:47+00:00",
+"url":"https://t.me/vchasnoua/166733",
+"text":"🤬У Таврійському на Запоріжжі росіяни, попри різдвяне перемир'я, атакували автівку з цивільними, які евакуювалися з Преображенки, – повідомили у 65-й ОМБр\n\nНа жаль, загинула жінка, а двоє чоловіків поранені.\n\n\"Такі порушення перемир'я з російської сторони ще раз свідчать: окупантам вірити ніколи не можна, а обіцянки не варті навіть паперу, на якому написані\",\n– відреагували у бригаді.\n\nПідписатись ",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/CSd9K_Fi5g4lk0-Czv1PMYQKyVfvuxZFm_DGt1qsqJczc2Lh0DRz29i6S30qmTFl7DGnd8KGjC93bR0WHostm5WpiHBbLhk6rSdYYU7-zYCD38NqSiU8s7mUNL3gVc51rGOAZ3dM7-0LxYRUgAA7sH_dPgU1UW99uSwUk4kSA1JDrI6Y_og2n6JIB9aqJbezVBS8B8bL8_H-OSvkKFrQg7DzF5xTO9X84S03h5r0U1YE64FaNawMmKHxIDjhFqYXR8RoO8yaa4QxgmR6CCbVB4zESjaIbundVjI-lDgfM96UOAOBfiCA5UzBh5lhrbr5AQlBzKwNlHa7fChBADdyjg.jpg"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
