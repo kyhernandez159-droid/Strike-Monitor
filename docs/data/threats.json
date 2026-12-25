@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T01:10:26Z",
+"updated":"2026-12-25T01:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3464,20 +3464,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/208286",
 "text":"Пуск КАБ з під Гуляйполя на Омельник"
-},
-{
-"t":"2026-12-18T01:11:00+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105822",
-"text":"🏍 Реактивний БпЛА повз Яворницьке у напрямку Дніпра"
 },
 {
 "t":"2026-12-18T01:22:13+00:00",
@@ -68247,6 +68233,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216296",
 "text":"Вільнянськ, ФПВ на південних околицях, уважно"
+},
+{
+"t":"2026-12-25T01:10:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248474",
+"text":"Гучно у Вільнянську від FPV"
 }
 ]
 }
