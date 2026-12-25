@@ -1,9 +1,9 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216412,
-"operatyvnohlep":248592,
+"eyes_everywhere_ua":216417,
+"operatyvnohlep":248594,
 "info_zp":180525,
-"suspilnezaporizhzhya":66763,
+"suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
 "kpszsu":107445,
 "suspilnenews":81609,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120488,
 "vilkul":19244,
 "suspilneodesa":85072,
-"odesa_infoo":80428,
+"odesa_infoo":80429,
 "vitaliy_klitschko":8555,
 "suspilnesumy":50051,
 "suspilnemykolaiv":81337,
@@ -342,7 +342,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T21:40:22Z",
+"last_run":"2026-12-25T21:45:24Z",
 "errors":[],
 "firms_last":"2026-12-25T21:05:22Z",
 "archive_queue":[],
@@ -1044,6 +1044,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-25T21:14:21+00:00",
 "region":"Dnipropetrovsk"
+},
+"зауточненимиданими78річнажінказагинулащедвоєчоловіківвіком48та88роківпораненівнаслідокросійськоїатакиназапорізькийрайонfpvдронвлучиввавтомоб":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-25T21:40:31+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

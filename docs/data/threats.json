@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T21:40:22Z",
+"updated":"2026-12-25T21:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4886,46 +4886,6 @@
 ],
 "url":"https://t.me/kpszsu/106138",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-18T21:40:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243352",
-"text":"Ймовірно «Герань-2»/«Гербера» з русла на Річне\n\nUPD. Без фіксації"
-},
-{
-"t":"2026-12-18T21:43:14+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243353",
-"text":"Реактивний з Донеччини курсом на Гуляйполе"
-},
-{
-"t":"2026-12-18T21:45:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209671",
-"text":"Біленьке уважно по Молнії"
 },
 {
 "t":"2026-12-18T21:49:15+00:00",
@@ -59620,6 +59580,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248589",
 "text":"Невідомий БпЛА з півдня на кар'єри"
+},
+{
+"t":"2026-12-25T21:41:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216415",
+"text":"Акустика БпЛА на Шевчику"
 }
 ]
 }

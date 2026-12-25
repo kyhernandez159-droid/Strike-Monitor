@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T21:40:22Z",
+"updated":"2026-12-25T21:45:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111321,7 +111321,7 @@
 {
 "id":"zoda_gov_ua/70363/region:Zaporizhzhia",
 "first_t":"2026-12-25T21:10:12+00:00",
-"last_t":"2026-12-25T21:16:12+00:00",
+"last_t":"2026-12-25T21:40:31+00:00",
 "place_key":"region:Zaporizhzhia",
 "city":null,
 "region":"Zaporizhzhia",
@@ -111352,6 +111352,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66764,
+"t":"2026-12-25T21:40:31+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66764",
+"text":"За уточненими даними, 78-річна жінка загинула, ще двоє чоловіків віком 48 та 88 років поранені внаслідок російської атаки на Запорізький район. \n\nFPV-дрон влучив в автомобіль у селі Таврійське, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -111360,7 +111370,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":3
 }
 }
 ]
