@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T05:40:19Z",
+"updated":"2026-12-25T05:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -3660,20 +3660,6 @@
 "text":"💣 КАБи на Запорізьку область"
 },
 {
-"t":"2026-12-18T05:41:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/208480",
-"text":"Ще КАБ з під Токмаку на Оріхів"
-},
-{
 "t":"2026-12-18T05:41:14+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -3686,102 +3672,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66345",
 "text":"КАБи на Запорізьку область — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-18T05:42:45+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105878",
-"text":"🏍 Черкащина: Реактивні БпЛА курсом на Кам'янку/Смілу."
-},
-{
-"t":"2026-12-18T05:43:20+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78005",
-"text":"❗️ Реактивні БпЛА курсом на Кам’янку/Смілу, повідомили у Повітряних силах."
-},
-{
-"t":"2026-12-18T05:43:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242518",
-"text":"Ще 🏍 БпЛА на Комишуваху"
-},
-{
-"t":"2026-12-18T05:44:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/208486",
-"text":"Ще один реактивний до Новофедорівки з півночі"
-},
-{
-"t":"2026-12-18T05:44:07+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23485",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
-},
-{
-"t":"2026-12-18T05:44:11+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105879",
-"text":"🏍 Київщина: реактивний БпЛА повз Велику Димерку курсом на Київ."
-},
-{
-"t":"2026-12-18T05:44:11+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/105879",
-"text":"🏍 Київщина: реактивний БпЛА повз Велику Димерку курсом на Київ."
 },
 {
 "t":"2026-12-18T05:45:51+00:00",
