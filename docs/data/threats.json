@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:30:40Z",
+"updated":"2026-12-25T20:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4802,88 +4802,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209538",
 "text":"Пусковий маневр \n\nПуски КАБ курсом на Комишуваху"
-},
-{
-"t":"2026-12-18T20:31:17+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106118",
-"text":"Чернігівщина:\n🏍  реактивний БпЛА курсом на Ніжин."
-},
-{
-"t":"2026-12-18T20:32:20+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106119",
-"text":"Харківщина:\n🏍  реактивні БпЛА курсом на Златопіль, Нову Водолагу."
-},
-{
-"t":"2026-12-18T20:33:00+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108864",
-"text":"Реактивні БпЛА курсом на Златопіль, Нову Водолагу — Повітряні сили"
-},
-{
-"t":"2026-12-18T20:33:09+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106120",
-"text":"Дніпропетровщина:\n🏍  реактивні БпЛА курсом на Дніпро, Покровське."
-},
-{
-"t":"2026-12-18T20:33:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106121",
-"text":"Запоріжжя:\n🏍  реактивні БпЛА курсом на Запоріжжя, Вільнянськ."
-},
-{
-"t":"2026-12-18T20:33:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77236",
-"text":"Гербене пролітає реактивний\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-18T20:35:50+00:00",
@@ -60662,6 +60580,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248579",
 "text":"Цей не фіксується \n\nБпЛА від Ручаївки на Дніпропетровщину курсує"
+},
+{
+"t":"2026-12-25T20:32:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248580",
+"text":"Невстановлений БпЛА зі сходу на Степне"
 }
 ]
 }
