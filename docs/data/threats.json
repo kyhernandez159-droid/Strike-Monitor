@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:15:20Z",
+"updated":"2026-12-25T20:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4734,20 +4734,6 @@
 "text":"КАБи на Запоріжжя — Повітряні Сили ЗСУ."
 },
 {
-"t":"2026-12-18T20:17:24+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163532",
-"text":"БпЛА на Ізюм\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
 "t":"2026-12-18T20:17:30+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4802,62 +4788,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209531",
 "text":"Пуски КАБ з-під ТОТ Малинівки на Новомиколаївку"
-},
-{
-"t":"2026-12-18T20:18:12+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106115",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
-},
-{
-"t":"2026-12-18T20:18:12+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106115",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
-},
-{
-"t":"2026-12-18T20:19:53+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106116",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-18T20:19:53+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106116",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 },
 {
 "t":"2026-12-18T20:21:47+00:00",
@@ -60674,6 +60604,62 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66762",
 "text":"«Використовують паузу для накопичення сил»: яка ситуація на Запорізькому напрямку під час «різдвяного» перемир'я\n\nЯк повідомили у 118 ОМБр, 413 полку «Рейд» та "
+},
+{
+"t":"2026-12-25T20:16:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216399",
+"text":"Невстановлений БпЛА на Новослобідку з півдня"
+},
+{
+"t":"2026-12-25T20:16:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248574",
+"text":"Невідомий БпЛА з півдня в бік Хортицького"
+},
+{
+"t":"2026-12-25T20:17:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248575",
+"text":"Попри оголошений режим тиші, противник 38 разів атакував позиції Сил оборони України впродовж доби – Генштаб\n\nТакож ворог застосував 2949 дронів-камікадзе та 14"
+},
+{
+"t":"2026-12-25T20:20:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180523",
+"text":"❗ На Гуляйпільському напрямку зафіксовано шість атак окупантів у районах Воздвижівки, Чарівного та Червоної Криниці. Один бій триває.\n\nНа Оріхівському напрямку "
 }
 ]
 }
