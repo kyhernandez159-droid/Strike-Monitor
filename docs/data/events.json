@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T22:10:22Z",
+"updated":"2026-12-25T22:15:33Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111376,7 +111376,7 @@
 {
 "id":"suspilnenews/81611/kyiv",
 "first_t":"2026-12-25T22:09:57+00:00",
-"last_t":"2026-12-25T22:09:57+00:00",
+"last_t":"2026-12-25T22:16:17Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -111396,12 +111396,41 @@
 "text":"У Києві пролунали вибухи, повідомили кореспонденти Суспільного.\n\nВ столиці оголошена повітряна тривога через ракетну небезпеку.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81611"
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8561,
+"t":"2026-12-25T22:11:04+00:00",
+"url":"https://t.me/vitaliy_klitschko/8561",
+"text":"Вибухи в Києві. Столиця під атакою балістики. Перебувайте в укриттях!",
+"role":"official",
+"media":null,
+"thumb":null,
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8561"
+},
+{
+"ch":"suspilne.media",
+"id":1470140,
+"t":"2026-12-25T22:16:17Z",
+"url":"https://suspilne.media/kyiv/1470140-u-kievi-prolunali-vibuhi-povitrani-sili-poperedzali-pro-balistiku/",
+"text":"У Києві пролунали вибухи: Повітряні сили попереджали про балістику. У Києві вночі 26 грудня пролунали вибухи. Повітряні сили попереджали про російську балістику, яка летіла в напрямку столиці. Про вибухи повідомили кореспонденти Суспільного, про балістику написали в Telegram Повітряні сили Збройни",
+"role":"web",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/kyiv/1470140-u-kievi-prolunali-vibuhi-povitrani-sili-poperedzali-pro-balistiku/"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+],
+"sources":3
+}
 }
 ]
 }
