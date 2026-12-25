@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T12:55:28Z",
+"updated":"2026-12-25T13:00:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110266,7 +110266,7 @@
 {
 "id":"suspilne.media/1469991/zaporizhzhia",
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T12:24:50+00:00",
+"last_t":"2026-12-25T12:55:03+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -110315,6 +110315,17 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":248529,
+"t":"2026-12-25T12:55:03+00:00",
+"url":"https://t.me/operatyvnohlep/248529",
+"text":"Вибухнув",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
@@ -110325,7 +110336,7 @@
 "lon":35.1082
 },
 "confirm":{
-"sources":3
+"sources":4
 },
 "followups":1
 }
