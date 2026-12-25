@@ -5,9 +5,9 @@
 "info_zp":180462,
 "suspilnezaporizhzhya":66751,
 "yuzhny_front_ZOV":29196,
-"kpszsu":107443,
+"kpszsu":107444,
 "suspilnenews":81587,
-"astrapress":134869,
+"astrapress":134870,
 "zoda_gov_ua":70333,
 "synegubov":28925,
 "dnipropetrovskaODA":34272,
@@ -57,11 +57,11 @@
 "ab3army":7775,
 "DeepStateUA":24322,
 "ssternenko":67684,
-"butusovplus":35797,
+"butusovplus":35798,
 "rybar":85592,
-"dva_majors":103932,
+"dva_majors":103933,
 "wargonzo":39261,
-"voenacher":99957,
+"voenacher":99959,
 "Brigada_VARYAG":603,
 "sashakots":66666
 },
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T10:40:27Z",
-"errors":[],
+"last_run":"2026-12-25T10:45:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T10:35:45Z",
 "archive_queue":[],
 "archived":{
