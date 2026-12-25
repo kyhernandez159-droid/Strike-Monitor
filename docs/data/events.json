@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T11:35:20Z",
+"updated":"2026-12-25T11:40:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110080,6 +110080,38 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/dS6PAyrfI70h6pz3CKR6o4DZaXaobJccC514wChEO4YUSHU2SmKn6xhReiov9_fMcg0vbym_UuF0moXq8YidpJQa5fzTw_qQGqtD6egxdgPP9InJdEjiU3vuUGn8bpmElhZftKjfOLSfmZkwzdLa8gZuec6YMVxrBOnrjee-kUY0QC0OxCQAjDvUwvm9kf7bf7hjC74Mk2qoUlugOS8ZtqkXNQP5181GCAVOIiVog_5Tdn4OdnXHXJyhcCKX6rxOOV5xG9mNP1YkBXkA83_3JZn5EiQulKcGiUdDdOXyKPWULQ7AKI8oo7jG5c7C9SNbtRPs5NQoSXOUkkfO8l0jIw.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/50037/sumy",
+"first_t":"2026-12-25T11:35:26+00:00",
+"last_t":"2026-12-25T11:35:26+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[
+"residential"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":50037,
+"t":"2026-12-25T11:35:26+00:00",
+"url":"https://t.me/suspilnesumy/50037",
+"text":"«Сьогодні ми хочемо, щоб якомога більше людей почули її голос», — написали в легіоні «Свобода Росії», опублікувавши відео з 63-річною Валентиною Боровик із села Гнилиця Миропільської громади.\n\nЖінка загинула 18 грудня внаслідок удару російської авіабомби по її будинку. Разом із нею загинув чоловік Сергій.\n\nВалентина залишалася в селі, допомагала військовим легіону, спілкувалася з ними. Під час одн",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/sU6U_qEL2oJA7mZA_eqI0p-THHsZ4ZRcpQCKh1T0b7SVNKZeIvQYJ6CQYEWPs_ngfD-ywk6qDEzG7hwWwVLI3JWQAdNZFcDzudDJe_VemrO_Im_xXRzzfes7jVkOT9zE45DR1BeR_K-j_1sMxK5aBxW1gN-m0c0dhuOQDiV1GUlU7-xj567els2Oq5B-PQDoBgVpKedIY9HmcUXv4FhE7PY-EVIM1_aETJY-G_iQ72b-lw__qgN_pPWX4Fxd_xbZLzpfTCCkLS-dZu1ukMlKBQlaXj0MAy3Ermj16nVkjavrnEM2xxVqqcD2GQOmsW7dfyo4yvt6DqXgCLFgk5EXGA"
 }
 ],
 "district":null,
