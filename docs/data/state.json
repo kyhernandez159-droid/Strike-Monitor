@@ -31,8 +31,8 @@
 "suspilnednipro":76059,
 "dnepr_operativ":120486,
 "vilkul":19235,
-"suspilneodesa":85065,
-"odesa_infoo":80425,
+"suspilneodesa":85066,
+"odesa_infoo":80426,
 "vitaliy_klitschko":8538,
 "suspilnesumy":50042,
 "suspilnemykolaiv":81331,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43278,
 "Sumy_news_ODA":46241,
 "VadymFilashkin":20336,
-"suspilnedonbas":48048,
+"suspilnedonbas":48049,
 "vchasnoua":166730,
 "kirovohradskaODA":54959,
 "robert_magyar":3090,
@@ -60,7 +60,7 @@
 "butusovplus":35808,
 "rybar":85598,
 "dva_majors":103947,
-"wargonzo":39268,
+"wargonzo":39269,
 "voenacher":99968,
 "Brigada_VARYAG":604,
 "sashakots":66673
@@ -331,7 +331,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T16:35:21Z",
+"last_run":"2026-12-25T16:40:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T16:35:21Z",
+"updated":"2026-12-25T16:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4480,46 +4480,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66396",
 "text":"КАБи на Запорізьку область — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-18T16:35:51+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106069",
-"text":"🏍 Реактивний БпЛА на Озерне/Житомир з півдня."
-},
-{
-"t":"2026-12-18T16:39:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209186",
-"text":"1 невідомий на аеропорт\n\nРеактивні:\n2 на т.о. Орлянське\n1 на Біленьке"
-},
-{
-"t":"2026-12-18T16:39:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/242973",
-"text":"«Молнія» + FPV на Гасанівку/летовище"
 },
 {
 "t":"2026-12-18T16:40:30+00:00",
@@ -61878,6 +61838,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/248545",
 "text":"Ймовірне застосування ворогом балістики після завершення перемирʼя о 23:00\n\nОсновна увага – Київщина \n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-25T16:36:21+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48049",
+"text":"Російські окупанти дроном вбили літнього чоловіка на дорозі між Дружківкою та Краматорськом, розповіла речниця обласної прокуратури Анастасія Мєдвєдєва."
 }
 ]
 }
