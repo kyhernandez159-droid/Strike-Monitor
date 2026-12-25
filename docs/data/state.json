@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216343,
+"eyes_everywhere_ua":216344,
 "operatyvnohlep":248542,
 "info_zp":180485,
 "suspilnezaporizhzhya":66758,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23616,
 "chernigivskaODA":33486,
 "khersonskaODA":74190,
-"dsns_telegram":83950,
+"dsns_telegram":83960,
 "Ukrenergo":5782,
 "truexanewsua":151100,
 "monitorwarr":44438,
@@ -328,7 +328,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T15:25:17Z",
+"last_run":"2026-12-25T15:30:36Z",
 "errors":[],
 "firms_last":"2026-12-25T14:45:22Z",
 "archive_queue":[],
@@ -991,6 +991,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-25T14:44:08+00:00",
 "region":"Kherson"
+},
+"допомога_що_рятуєфедеральнеагентствотехнічноїдопомогинімеччиниthwсистемнопідтримуєдснсукраїнивіднімецькихпартнерівукраїнськірятувальникивжео":{
+"ch":"dsns_telegram",
+"t":"2026-12-25T15:30:01+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
