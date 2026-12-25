@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T23:05:22Z",
+"updated":"2026-12-25T23:10:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4942,46 +4942,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209705",
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-18T23:09:05+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243418",
-"text":"Реактивний на Донеччині в бік Гуляйполя"
-},
-{
-"t":"2026-12-18T23:09:05+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106165",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
-},
-{
-"t":"2026-12-18T23:09:05+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106165",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на північ Київщини."
 },
 {
 "t":"2026-12-18T23:12:15+00:00",
@@ -60759,6 +60719,20 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/216550",
 "text":"Реактивний на Комишуваху"
+},
+{
+"t":"2026-12-25T23:10:02+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107481",
+"text":"🏍 Кіровоградщина: Реактивні БпЛА курсом на Гайдамацьке/Новомиргород."
 }
 ]
 }
