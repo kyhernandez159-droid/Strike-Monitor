@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:00:31Z",
+"updated":"2026-12-25T20:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4650,30 +4650,6 @@
 "text":"КАБи впали \n\nНові борти на пускові КАБ"
 },
 {
-"t":"2026-12-18T20:02:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209498",
-"text":"Реактивний над містом!"
-},
-{
-"t":"2026-12-18T20:02:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243217",
-"text":"Реактивний над Старим Містом виліз"
-},
-{
 "t":"2026-12-18T20:03:07+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4686,34 +4662,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209502",
 "text":"Ще пуски КАБ з-під Токмаку курс Комишуваха"
-},
-{
-"t":"2026-12-18T20:04:21+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106110",
-"text":"🏍 Група реактивних БпЛА з Дніпропетровщини - на Кіровоградщину, курсом на Кропивницький."
-},
-{
-"t":"2026-12-18T20:04:21+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":"Kropyvnytskyi",
-"lat":48.508,
-"lon":32.262,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106110",
-"text":"🏍 Група реактивних БпЛА з Дніпропетровщини - на Кіровоградщину, курсом на Кропивницький."
 },
 {
 "t":"2026-12-18T20:04:54+00:00",
