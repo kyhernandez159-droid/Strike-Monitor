@@ -23,8 +23,8 @@
 "opershtab23":17362,
 "gusev_36":8296,
 "exilenova_plus":36327,
-"bazabazon":51984,
-"shot_shot":103564,
+"bazabazon":51986,
+"shot_shot":103568,
 "suspilne_kharkiv":109266,
 "kharkivlife":163968,
 "ihor_terekhov":5247,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T05:05:38Z",
-"errors":[],
+"last_run":"2026-12-25T05:10:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T04:20:38Z",
 "archive_queue":[],
 "archived":{
