@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":216377,
 "operatyvnohlep":248558,
-"info_zp":180511,
+"info_zp":180514,
 "suspilnezaporizhzhya":66760,
 "yuzhny_front_ZOV":29203,
 "kpszsu":107445,
@@ -42,9 +42,9 @@
 "suspilnekherson":85898,
 "suspilnelviv":30934,
 "belgorod01":106928,
-"kurskadm":114669,
+"kurskadm":114673,
 "ivan_fedorov_zp":49540,
-"prozaporizhzhia":5691,
+"prozaporizhzhia":5692,
 "AMK_Mapping":42493,
 "GeneralStaffZSU":43279,
 "Sumy_news_ODA":46241,
@@ -339,8 +339,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T18:35:21Z",
-"errors":[],
+"last_run":"2026-12-25T18:40:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T17:50:37Z",
 "archive_queue":[],
 "archived":{
