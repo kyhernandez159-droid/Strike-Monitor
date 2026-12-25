@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T16:50:24Z",
+"updated":"2026-12-25T16:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110489,7 +110489,8 @@
 "text":"Вибух від FPV на Пісках/Космосі",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248535"
 }
 ],
 "district":null,
@@ -110519,7 +110520,8 @@
 "text":"Вибух в одному з районів міста \nЙмовірно ФПВ",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/216342"
 }
 ],
 "district":null,
@@ -110555,7 +110557,8 @@
 "name":"Канівське",
 "lat":47.6842,
 "lon":35.1082
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248539"
 }
 ],
 "district":null,
@@ -110588,7 +110591,8 @@
 "text":"Вдвойне ответственно: как идёт разминирование в Запорожской области\n\n▫️ Инженеры группировки «Восток» обследуют ранее освобождённые населённые пункты и очищают местность от взрывоопасных предметов.\n\nТот же вайб, en français ➡️",
 "role":"russia_official",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/kxi1I1HxdCCZAvh0B3SLqMmLyeWjjOMs0W042_ig0OWomjlGTwp2CtMEnKcyTuhYlRYs_NdX90IqgRu9AQONJDpF5cRN4FU9mtr_JtrpzRNUQKKTZNaJaZ8A_oao4S_5XmkaGeikgCnqDQzAgiCmdM32nGeCy7uOafg2FrkUK3jD13GzuelIr4cP9ipw3-Cs9OXbIO5hrePTI2TtM0qR4onefj_dluIXKDpUC4sfgVUdirdmtlQ-GnnLhyjNvnAZ5cyL3SXMmWk7GUJIGL7c_jjzMZyRCbZYVggT-bPUoyu1rcBXcIe3Nmtex4BEybBMIMGBSKaBpO7-nUGMsmRoOw"
+"thumb":"https://cdn4.telesco.pe/file/kxi1I1HxdCCZAvh0B3SLqMmLyeWjjOMs0W042_ig0OWomjlGTwp2CtMEnKcyTuhYlRYs_NdX90IqgRu9AQONJDpF5cRN4FU9mtr_JtrpzRNUQKKTZNaJaZ8A_oao4S_5XmkaGeikgCnqDQzAgiCmdM32nGeCy7uOafg2FrkUK3jD13GzuelIr4cP9ipw3-Cs9OXbIO5hrePTI2TtM0qR4onefj_dluIXKDpUC4sfgVUdirdmtlQ-GnnLhyjNvnAZ5cyL3SXMmWk7GUJIGL7c_jjzMZyRCbZYVggT-bPUoyu1rcBXcIe3Nmtex4BEybBMIMGBSKaBpO7-nUGMsmRoOw",
+"archive":"https://web.archive.org/web/2/https://t.me/mod_russia/70283"
 }
 ],
 "district":null,
@@ -110676,7 +110680,8 @@
 "name":"Канівське",
 "lat":47.6842,
 "lon":35.1082
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248542"
 }
 ],
 "district":null,
@@ -110711,7 +110716,8 @@
 "text":"Вибух від FPV на Пісках/Космосі\n\nТа ще присутня акустика \n\n@operatyvnohlep",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/248543"
 }
 ],
 "district":null,
@@ -110816,6 +110822,36 @@
 "lat":47.8918,
 "lon":35.1811
 },
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66759/zaporizhzhia",
+"first_t":"2026-12-25T16:53:47+00:00",
+"last_t":"2026-12-25T16:53:47+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66759,
+"t":"2026-12-25T16:53:47+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66759",
+"text":"Жінка загинула, двоє чоловіків дістали поранень внаслідок щонайменше двох дронових ударів РФ по цивільній автівці в селищі Таврійське на Запоріжжі сьогодні, 25 грудня.\n\nЛюди, сподіваючись на різдвяне припинення вогню, намагались евакуюватись з прифронтової Преображенки, повідомили в 65 ОМБр «Великий Луг».",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
 "confirm":{}
 }
 ]
