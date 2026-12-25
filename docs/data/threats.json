@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T11:50:21Z",
+"updated":"2026-12-25T11:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63713,6 +63713,34 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78312",
 "text":"🇫🇮 Фінляндія 23 грудня збила у своєму повітряному просторі, ймовірно, російську крилату ракету Х-101. Про це на пресконференції заявив президент країни Стубб, п"
+},
+{
+"t":"2026-12-25T11:52:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216333",
+"text":"Кушугум ФПВ в бік Балабине"
+},
+{
+"t":"2026-12-25T11:53:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248523",
+"text":"Балабине/Дослідна – уважно по FPV"
 }
 ]
 }
