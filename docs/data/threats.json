@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T20:05:18Z",
+"updated":"2026-12-25T20:10:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4706,18 +4706,6 @@
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину, Донеччину."
 },
 {
-"t":"2026-12-18T20:07:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243224",
-"text":"Реактивний над Пісками!"
-},
-{
 "t":"2026-12-18T20:08:01+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -4744,48 +4732,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66411",
 "text":"КАБи на Запоріжжя — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-18T20:08:27+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/gusev_36/8242",
-"text":"Отбой ракетной опасности в регионе!"
-},
-{
-"t":"2026-12-18T20:09:38+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106112",
-"text":"🏍 Група реактивних БпЛА з Херсонщини - на Миколаїв."
-},
-{
-"t":"2026-12-18T20:09:38+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106112",
-"text":"🏍 Група реактивних БпЛА з Херсонщини - на Миколаїв."
 },
 {
 "t":"2026-12-18T20:10:53+00:00",
