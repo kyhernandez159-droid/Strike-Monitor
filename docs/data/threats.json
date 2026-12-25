@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T04:15:25Z",
+"updated":"2026-12-25T04:20:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -67431,6 +67431,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216303",
 "text":"Молнія далі на Новослобідку"
+},
+{
+"t":"2026-12-25T04:17:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216305",
+"text":"Молнія через Ростуще на Мокрянку"
+},
+{
+"t":"2026-12-25T04:20:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216307",
+"text":"Молнія далі на Зелений Яр"
+},
+{
+"t":"2026-12-25T04:19:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248482",
+"text":"БпЛА «Молнія» над Шевчіком"
 }
 ]
 }
