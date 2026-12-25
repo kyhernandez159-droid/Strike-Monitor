@@ -8,7 +8,7 @@
 "kpszsu":107443,
 "suspilnenews":81582,
 "astrapress":134864,
-"zoda_gov_ua":70331,
+"zoda_gov_ua":70332,
 "synegubov":28925,
 "dnipropetrovskaODA":34271,
 "odeskaODA":23351,
@@ -24,9 +24,9 @@
 "gusev_36":8296,
 "exilenova_plus":36328,
 "bazabazon":51991,
-"shot_shot":103572,
+"shot_shot":103575,
 "suspilne_kharkiv":109273,
-"kharkivlife":163983,
+"kharkivlife":163984,
 "ihor_terekhov":5247,
 "suspilnednipro":76049,
 "dnepr_operativ":120470,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20325,
 "suspilnedonbas":48039,
 "vchasnoua":166695,
-"kirovohradskaODA":54942,
+"kirovohradskaODA":54943,
 "robert_magyar":3090,
 "usf_army":2743,
 "ab3army":7767,
@@ -59,7 +59,7 @@
 "ssternenko":67678,
 "butusovplus":35791,
 "rybar":85590,
-"dva_majors":103927,
+"dva_majors":103930,
 "wargonzo":39259,
 "voenacher":99950,
 "Brigada_VARYAG":602,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T08:00:33Z",
-"errors":[],
+"last_run":"2026-12-25T08:05:20Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T07:30:28Z",
 "archive_queue":[],
 "archived":{
@@ -929,6 +931,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-25T07:49:06+00:00",
 "region":"Kherson"
+},
+"різдвянівітаннявідтиххтотримаєоборонузапорізькогокраюнавітьусвятковіднінашізахисникитазахисниціпродовжуютьвиконуватибойовізавданнявідбивають":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-25T08:01:48+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
