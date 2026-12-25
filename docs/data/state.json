@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":216376,
-"operatyvnohlep":248553,
+"operatyvnohlep":248554,
 "info_zp":180506,
 "suspilnezaporizhzhya":66759,
 "yuzhny_front_ZOV":29202,
@@ -16,7 +16,7 @@
 "chernigivskaODA":33486,
 "khersonskaODA":74191,
 "dsns_telegram":83960,
-"Ukrenergo":5782,
+"Ukrenergo":5783,
 "truexanewsua":151108,
 "monitorwarr":44438,
 "mod_russia":70286,
@@ -59,7 +59,7 @@
 "ssternenko":67696,
 "butusovplus":35810,
 "rybar":85599,
-"dva_majors":103948,
+"dva_majors":103949,
 "wargonzo":39270,
 "voenacher":99969,
 "Brigada_VARYAG":604,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-25T12:19:31Z",
-"last_t":"2026-12-25T17:23:09Z",
+"last_t":"2026-12-25T17:54:19Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -85,6 +85,7 @@
 "operatyvnohlep/248543/zaporizhzhia",
 "operatyvnohlep/248546/zaporizhzhia",
 "operatyvnohlep/248548/zaporizhzhia",
+"operatyvnohlep/248554/zaporizhzhia",
 "suspilne.media/1469991/zaporizhzhia",
 "suspilnezaporizhzhya/66759/zaporizhzhia"
 ],
@@ -337,10 +338,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T17:50:37Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-25T17:55:22Z",
+"errors":[],
 "firms_last":"2026-12-25T17:50:37Z",
 "archive_queue":[],
 "archived":{
@@ -1030,6 +1029,11 @@
 "злочинпідчасперемиряросійськіокупантиуразиливтаврійськомуавтівкузцивільнимисьогоднівранцінаріздвотроєлюдейвпреображенцізавантажиливцілілимма":{
 "ch":"info_zp",
 "t":"2026-12-25T17:23:59+00:00",
+"region":"Zaporizhzhia"
+},
+"сьогодніпідчассвятковогоперемирʼятрилюдининамагалисьевакуюватисьзприфронтовоїпреображенкиназапоріжжіїхатакувалидронамиросіянивнаслідокчогоод":{
+"ch":"operatyvnohlep",
+"t":"2026-12-25T17:54:19+00:00",
 "region":"Zaporizhzhia"
 }
 },
