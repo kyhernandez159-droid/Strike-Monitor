@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216445,
-"operatyvnohlep":248614,
+"eyes_everywhere_ua":216447,
+"operatyvnohlep":248616,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107452,
+"kpszsu":107453,
 "suspilnenews":81610,
 "astrapress":134900,
 "zoda_gov_ua":70363,
@@ -17,8 +17,8 @@
 "khersonskaODA":74191,
 "dsns_telegram":83960,
 "Ukrenergo":5783,
-"truexanewsua":151115,
-"monitorwarr":44442,
+"truexanewsua":151118,
+"monitorwarr":44443,
 "mod_russia":70288,
 "opershtab23":17364,
 "gusev_36":8297,
@@ -29,7 +29,7 @@
 "kharkivlife":164003,
 "ihor_terekhov":5247,
 "suspilnednipro":76063,
-"dnepr_operativ":120488,
+"dnepr_operativ":120489,
 "vilkul":19244,
 "suspilneodesa":85072,
 "odesa_infoo":80429,
@@ -342,9 +342,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T22:04:55Z",
+"last_run":"2026-12-25T22:05:59Z",
 "errors":[],
-"firms_last":"2026-12-25T21:05:22Z",
+"firms_last":"2026-12-25T22:05:59Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -899,7 +899,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470136
+"suspilne.media":1470137
 },
 "frontline_last":"2026-12-25T17:00:30Z",
 "geoconfirmed_last":"2026-12-25T21:55:23Z",
