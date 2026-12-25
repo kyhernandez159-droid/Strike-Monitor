@@ -15,7 +15,7 @@
 "VA_Kyiv":23614,
 "chernigivskaODA":33485,
 "khersonskaODA":74173,
-"dsns_telegram":83934,
+"dsns_telegram":83935,
 "Ukrenergo":5782,
 "truexanewsua":151083,
 "monitorwarr":44437,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81305,
 "suspilnepoltava":56986,
 "poltavskaODA":79801,
-"suspilnecherkasy":78306,
+"suspilnecherkasy":78307,
 "suspilnekherson":85884,
 "suspilnelviv":30929,
 "belgorod01":106910,
@@ -58,7 +58,7 @@
 "DeepStateUA":24320,
 "ssternenko":67679,
 "butusovplus":35792,
-"rybar":85590,
+"rybar":85591,
 "dva_majors":103930,
 "wargonzo":39260,
 "voenacher":99954,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T09:05:25Z",
-"errors":[],
+"last_run":"2026-12-25T09:10:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T08:35:20Z",
 "archive_queue":[],
 "archived":{
