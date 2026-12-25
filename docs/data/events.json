@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T17:40:21Z",
+"updated":"2026-12-25T17:45:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110890,7 +110890,7 @@
 {
 "id":"info_zp/180506/zaporizhzhia",
 "first_t":"2026-12-25T17:23:09+00:00",
-"last_t":"2026-12-25T17:23:59+00:00",
+"last_t":"2026-12-25T17:40:12+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -110921,12 +110921,23 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":248553,
+"t":"2026-12-25T17:40:12+00:00",
+"url":"https://t.me/operatyvnohlep/248553",
+"text":"Вибух в Запоріжжі, цілей не фіксувалося \n\nМаєте інформацію – в бот @info_operatyvno_hlep_bot",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
