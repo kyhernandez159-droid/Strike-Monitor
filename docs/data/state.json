@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216335,
-"operatyvnohlep":248525,
+"eyes_everywhere_ua":216336,
+"operatyvnohlep":248526,
 "info_zp":180470,
 "suspilnezaporizhzhya":66752,
 "yuzhny_front_ZOV":29199,
@@ -9,12 +9,12 @@
 "suspilnenews":81590,
 "astrapress":134875,
 "zoda_gov_ua":70333,
-"synegubov":28925,
+"synegubov":28934,
 "dnipropetrovskaODA":34272,
 "odeskaODA":23352,
 "VA_Kyiv":23616,
 "chernigivskaODA":33486,
-"khersonskaODA":74179,
+"khersonskaODA":74185,
 "dsns_telegram":83941,
 "Ukrenergo":5782,
 "truexanewsua":151092,
@@ -22,7 +22,7 @@
 "mod_russia":70281,
 "opershtab23":17364,
 "gusev_36":8296,
-"exilenova_plus":36343,
+"exilenova_plus":36344,
 "bazabazon":51998,
 "shot_shot":103587,
 "suspilne_kharkiv":109288,
@@ -242,13 +242,14 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-25T07:30:28+00:00",
-"last_t":"2026-12-25T10:22:17Z",
+"last_t":"2026-12-25T12:10:28Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kherson"
 ],
 "event_ids":[
 "khersonskaODA/74174/kherson",
+"khersonskaODA/74185/kherson",
 "suspilnekherson/85882/kherson"
 ],
 "alerted_at":"2026-12-25T11:05:18Z",
@@ -321,8 +322,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T12:10:40Z",
-"errors":[],
+"last_run":"2026-12-25T12:15:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T11:40:19Z",
 "archive_queue":[],
 "archived":{
@@ -958,6 +961,11 @@
 "ch":"info_zp",
 "t":"2026-12-25T12:03:02+00:00",
 "region":"Zaporizhzhia"
+},
+"орієнтовноо1300російськіокупантиатакувалидрономавтівкунеподаліккомишанпостраждав75річнийчоловіквіндіставвибуховутравмутапораненняобличчяпоте":{
+"ch":"khersonskaODA",
+"t":"2026-12-25T12:10:28+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
