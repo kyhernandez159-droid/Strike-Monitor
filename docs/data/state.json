@@ -11,7 +11,7 @@
 "zoda_gov_ua":70331,
 "synegubov":28923,
 "dnipropetrovskaODA":34271,
-"odeskaODA":23350,
+"odeskaODA":23351,
 "VA_Kyiv":23613,
 "chernigivskaODA":33484,
 "khersonskaODA":74168,
@@ -45,11 +45,11 @@
 "kurskadm":114605,
 "ivan_fedorov_zp":49527,
 "prozaporizhzhia":5681,
-"AMK_Mapping":42482,
+"AMK_Mapping":42483,
 "GeneralStaffZSU":43275,
 "Sumy_news_ODA":46234,
 "VadymFilashkin":20324,
-"suspilnedonbas":48038,
+"suspilnedonbas":48039,
 "vchasnoua":166692,
 "kirovohradskaODA":54940,
 "robert_magyar":3089,
@@ -320,8 +320,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-25T06:45:28Z",
-"errors":[],
+"last_run":"2026-12-25T06:50:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-25T06:30:26Z",
 "archive_queue":[],
 "archived":{
