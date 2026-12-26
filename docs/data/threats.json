@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:20:20Z",
+"updated":"2026-12-26T07:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5332,116 +5332,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210147",
 "text":"Пуск КАБ з під Токмаку Вектор Оріхів"
-},
-{
-"t":"2026-12-19T07:20:28+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106325",
-"text":"🏍 Одещина: реактивний БпЛА курсом на Одесу з півночі"
-},
-{
-"t":"2026-12-19T07:21:23+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vilkul/19156",
-"text":"Ворог атакував реактивним БпЛА промислове підприємство міста."
-},
-{
-"t":"2026-12-19T07:21:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243750",
-"text":"Ще фото наслідків від падіння БпЛА"
-},
-{
-"t":"2026-12-19T07:21:58+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84866",
-"text":"❗️Реактивний БпЛА курсом на Одесу з півночі, повідомили у Повітряних силах."
-},
-{
-"t":"2026-12-19T07:22:16+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnednipro/75805",
-"text":"Армія РФ вдарила БпЛА по промисловому підприємству у Кривому Розі, повідомив керівник Ради оброни міста Олександр Вілкул."
-},
-{
-"t":"2026-12-19T07:22:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210153",
-"text":"Реактивний БпЛА з Донецька на Гуляйполе"
-},
-{
-"t":"2026-12-19T07:22:47+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77752",
-"text":"Велика балка 1й\nМіжлиманське 2й\nЗалишилось два реактивних на цю хвилину\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-19T07:23:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163577",
-"text":"БпЛА на Прудянку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-19T07:25:24+00:00",
@@ -60658,6 +60548,32 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78346",
 "text":"❗️Група реактивних БпЛА через Кіровоградщину курсом на Звенигородку, Вільшанку, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T07:21:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216795",
+"text":"Пара реактивних вздовж північного перетину курс Славгород"
+},
+{
+"t":"2026-12-26T07:22:22+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107600",
+"text":"🛵 БпЛА на Суми з півночі."
 }
 ]
 }

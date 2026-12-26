@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216794,
+"eyes_everywhere_ua":216795,
 "operatyvnohlep":248869,
-"info_zp":180541,
+"info_zp":180542,
 "suspilnezaporizhzhya":66766,
 "yuzhny_front_ZOV":29205,
-"kpszsu":107599,
+"kpszsu":107600,
 "suspilnenews":81630,
 "astrapress":134923,
 "zoda_gov_ua":70363,
@@ -28,8 +28,8 @@
 "suspilne_kharkiv":109320,
 "kharkivlife":164015,
 "ihor_terekhov":5247,
-"suspilnednipro":76076,
-"dnepr_operativ":120502,
+"suspilnednipro":76078,
+"dnepr_operativ":120503,
 "vilkul":19245,
 "suspilneodesa":85076,
 "odesa_infoo":80689,
@@ -326,10 +326,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T07:20:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T07:25:18Z",
+"errors":[],
 "firms_last":"2026-12-26T06:35:21Z",
 "archive_queue":[],
 "archived":{
@@ -1093,6 +1091,11 @@
 "масштабнапожежаналівомуберезімістапісляранковоговибухупідписатисьinstagramнадіслатиновинуdnepr_operativbot":{
 "ch":"dnepr_operativ",
 "t":"2026-12-26T07:17:17+00:00",
+"region":"Dnipropetrovsk"
+},
+"жахфотозмісцяранковоїатакиподніпрувируєсильнапожежарятувальникивжеприборкуютьполумʼяпідписатисьinstagramнадіслатиновинуdnepr_operativbot":{
+"ch":"dnepr_operativ",
+"t":"2026-12-26T07:24:46+00:00",
 "region":"Dnipropetrovsk"
 }
 },
