@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:25:18Z",
+"updated":"2026-12-26T15:30:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5514,48 +5514,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210552",
 "text":"Пуск КАБ у бік Новопавлівки"
-},
-{
-"t":"2026-12-19T15:28:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210616",
-"text":"Невстановлений (молнія/шах) Бабурка"
-},
-{
-"t":"2026-12-19T15:29:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244116",
-"text":"«Молнія» Новослобідка"
-},
-{
-"t":"2026-12-19T15:29:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210619",
-"text":"Молнія Бабурка"
 },
 {
 "t":"2026-12-19T15:30:43+00:00",
@@ -60572,6 +60530,60 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81363",
 "text":"Реактивні БпЛА на південь Миколаївщини, курс на північ — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-26T15:28:09+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217080",
+"text":"Реактивний на Самійлівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-26T15:27:54+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107707",
+"text":"🏍 Реактивні БпЛА на Миколаїв з півдня."
+},
+{
+"t":"2026-12-26T15:28:26+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81364",
+"text":"Реактивні БпЛА на Миколаїв з півдня — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-26T15:25:48+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78370",
+"text":"«Я знаю від побратимів, скількох людей він врятував. Вважаю, що він заслуговує на звання Героя України. Але найголовніше для мене — зробити це заради сина, щоб "
 }
 ]
 }
