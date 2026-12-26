@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:55:20Z",
+"updated":"2026-12-26T19:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5682,62 +5682,6 @@
 ],
 "url":"https://t.me/kpszsu/106454",
 "text":"💣 КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-19T18:55:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108916",
-"text":"Реактивний БпЛА курсом на Шарівку — Повітряні сили"
-},
-{
-"t":"2026-12-19T18:58:25+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106464",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Згурівку."
-},
-{
-"t":"2026-12-19T18:59:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106465",
-"text":"🏍 Реактивні БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-19T18:59:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66458",
-"text":"Реактивні БпЛА над Запоріжжям, повідомили у Повітряних Силах ЗСУ."
 },
 {
 "t":"2026-12-19T19:02:56+00:00",
@@ -61366,6 +61310,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/217234",
 "text":"Новий реактивний БпЛА на Самійлівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-26T18:58:24+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8317",
+"text":"Внимание! Новохоперский и Таловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдит"
 }
 ]
 }

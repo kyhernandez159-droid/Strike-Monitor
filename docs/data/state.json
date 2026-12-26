@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217234,
-"operatyvnohlep":249240,
+"eyes_everywhere_ua":217235,
+"operatyvnohlep":249242,
 "info_zp":180614,
 "suspilnezaporizhzhya":66799,
 "yuzhny_front_ZOV":29208,
@@ -21,7 +21,7 @@
 "monitorwarr":44475,
 "mod_russia":70309,
 "opershtab23":17364,
-"gusev_36":8316,
+"gusev_36":8317,
 "exilenova_plus":36378,
 "bazabazon":52020,
 "shot_shot":103625,
@@ -29,7 +29,7 @@
 "kharkivlife":164042,
 "ihor_terekhov":5247,
 "suspilnednipro":76109,
-"dnepr_operativ":120547,
+"dnepr_operativ":120548,
 "vilkul":19296,
 "suspilneodesa":85090,
 "odesa_infoo":81193,
@@ -51,14 +51,14 @@
 "VadymFilashkin":20355,
 "suspilnedonbas":48079,
 "vchasnoua":166842,
-"kirovohradskaODA":55036,
+"kirovohradskaODA":55038,
 "robert_magyar":3091,
 "usf_army":2747,
 "ab3army":7778,
 "DeepStateUA":24328,
 "ssternenko":67730,
 "butusovplus":35832,
-"rybar":85631,
+"rybar":85632,
 "dva_majors":103993,
 "wargonzo":39291,
 "voenacher":99994,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-26T04:22:47+00:00",
-"last_t":"2026-12-26T18:39:11Z",
+"last_t":"2026-12-26T18:55:12Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -91,6 +91,7 @@
 "operatyvnohlep/249018/zaporizhzhia",
 "operatyvnohlep/249136/zaporizhzhia",
 "operatyvnohlep/249227/zaporizhzhia",
+"operatyvnohlep/249241/zaporizhzhia",
 "suspilnezaporizhzhya/66768/zaporizhzhia",
 "suspilnezaporizhzhya/66769/zaporizhzhia",
 "suspilnezaporizhzhya/66770/zaporizhzhia",
@@ -357,7 +358,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T18:55:20Z",
+"last_run":"2026-12-26T19:00:28Z",
 "errors":[],
 "firms_last":"2026-12-26T18:05:23Z",
 "archive_queue":[],
@@ -944,17 +945,12 @@
 "frontline_last":"2026-12-26T17:15:22Z",
 "geoconfirmed_last":"2026-12-26T18:25:18Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-26T08:00:00-05:00",
-"digest_last_sent":"2026-12-26T13:00:32Z",
+"digest_slot":"2026-12-26T14:00:00-05:00",
+"digest_last_sent":"2026-12-26T19:00:28Z",
 "history_from":"2026-12-09T14:17:26Z",
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"главноезаденьвтечениесутокукраинскойстороной3210разнарушалсярежимпрекращенияогнянавсенарушениявсурежимапрекращенияогнявооруженнымисиламиросс":{
-"ch":"mod_russia",
-"t":"2026-12-25T18:34:20+00:00",
-"region":null
-},
 "78річнажінказагинулащедвоєчоловіківвіком48та88роківпораненівнаслідокросійськоїатакиназапорізькийрайонfpvдронвлучиввавтомобільуселітаврійське":{
 "ch":"zoda_gov_ua",
 "t":"2026-12-25T21:10:12+00:00",
@@ -1274,6 +1270,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-26T18:21:55+00:00",
 "region":"Dnipropetrovsk"
+},
+"польщаактивуваласистемупротиповітряноїобороничерезросійськуатакунаукраїнуоперативнекомандуваннязскраїниoperatyvnohlep":{
+"ch":"operatyvnohlep",
+"t":"2026-12-26T18:55:12+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
