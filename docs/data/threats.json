@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:25:17Z",
+"updated":"2026-12-26T11:30:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5430,34 +5430,6 @@
 ],
 "url":"https://t.me/kpszsu/106373",
 "text":"💣 Пуски КАБ на Запорізьку область (Комишуваха/Вільнянськ)."
-},
-{
-"t":"2026-12-19T11:26:10+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106378",
-"text":"🏍 Полтавщина: реактивний БпЛА повз Лубни, курс південно-західний"
-},
-{
-"t":"2026-12-19T11:26:45+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56826",
-"text":"Реактивний БпЛА повз Лубни, курс південно-західний. Про це повідомили Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-19T11:33:03+00:00",
@@ -60428,6 +60400,76 @@
 ],
 "url":"https://t.me/kpszsu/107664",
 "text":"🏍 Реактивний БпЛА у напрямку центру Києва."
+},
+{
+"t":"2026-12-26T11:27:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216956",
+"text":"Ще пуски КАБ курсом на Комишуваху /сусідів"
+},
+{
+"t":"2026-12-26T11:28:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216959",
+"text":"Невстановлений БпЛА над НХ"
+},
+{
+"t":"2026-12-26T11:28:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248981",
+"text":"Ще КАБи на Комишуваху/Щасливе"
+},
+{
+"t":"2026-12-26T11:29:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248982",
+"text":"«Молнія» НХ на Острів"
+},
+{
+"t":"2026-12-26T11:30:46+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78355",
+"text":"Черкаський район, Черкаси — підвищена небезпека застосування ударних БПЛА, повідомив керівник ОВА Ігор Табурець."
 }
 ]
 }
