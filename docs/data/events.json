@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:45:20Z",
+"updated":"2026-12-26T21:50:34Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117886,7 +117886,7 @@
 {
 "id":"suspilnelviv/30958/lviv",
 "first_t":"2026-12-26T21:35:26+00:00",
-"last_t":"2026-12-26T21:35:26+00:00",
+"last_t":"2026-12-26T21:46:16Z",
 "place_key":"lviv",
 "city":"Lviv",
 "region":"Lviv",
@@ -117894,8 +117894,8 @@
 "lat":49.839,
 "lon":24.029,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -117908,11 +117908,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/LdId_uVA7ySYf3YugsasuBPmpsio2mxSnp9h9yvvihMx9GWL5_tSFg-GSJ82YAXcw6Si0eZ_QvtL2N3-u0nXTjvzNw4hyuhOun7zNnY21XPHUbILShdlqnMOn0DL9obALdR13WYO1Yjx58gNGN5eOn1Mc9wlHYj_LAothsUfG1FvFcuA5DrR2kAfAZK9O_o4n6O_c1oSkAitfE_UDsgG6j6vfvSn3v2CdtB5vkWMPCGZsOf5GrRzDtJQo61dekHp7LA85gNF_EJvv3GOV-z2s9CUdm9FjRmwfGde02r2hk33Q9sVksm7dIx5yK_gD-nSCcyZ_YkcBHv5Da_wJYvMQw.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1470374,
+"t":"2026-12-26T21:46:16Z",
+"url":"https://suspilne.media/lviv/1470374-u-lvovi-vnaslidok-vibuhu-v-kvartiri-zaginuv-colovik-zinka-otrimala-travmi/",
+"text":"У Львові внаслідок вибуху в квартирі загинув чоловік, жінка отримала травми. Пізно ввечері 26 грудня у квартирі багатоповерхівки на вулиці Виговського трапився вибух боєприпасу. Внаслідок події загинув власник квартири, а його співмешканка отримала поранення. Що відомо?",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
