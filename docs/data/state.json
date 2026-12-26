@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217064,
-"operatyvnohlep":249093,
+"eyes_everywhere_ua":217066,
+"operatyvnohlep":249094,
 "info_zp":180575,
 "suspilnezaporizhzhya":66788,
 "yuzhny_front_ZOV":29207,
@@ -14,8 +14,8 @@
 "odeskaODA":23373,
 "VA_Kyiv":23644,
 "chernigivskaODA":33495,
-"khersonskaODA":74206,
-"dsns_telegram":84014,
+"khersonskaODA":74207,
+"dsns_telegram":84015,
 "Ukrenergo":5783,
 "truexanewsua":151136,
 "monitorwarr":44466,
@@ -26,7 +26,7 @@
 "bazabazon":52015,
 "shot_shot":103620,
 "suspilne_kharkiv":109342,
-"kharkivlife":164035,
+"kharkivlife":164037,
 "ihor_terekhov":5247,
 "suspilnednipro":76088,
 "dnepr_operativ":120518,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43285,
 "Sumy_news_ODA":46244,
 "VadymFilashkin":20353,
-"suspilnedonbas":48068,
+"suspilnedonbas":48069,
 "vchasnoua":166819,
 "kirovohradskaODA":55014,
 "robert_magyar":3091,
@@ -123,12 +123,13 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-26T12:09:45+00:00",
-"last_t":"2026-12-26T12:09:45Z",
+"last_t":"2026-12-26T13:08:02Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
+"kharkivlife/164036/kharkiv",
 "synegubov/28952/kharkiv"
 ],
 "alerted_at":"2026-12-26T12:10:21Z",
@@ -349,10 +350,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T13:05:23Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T13:10:22Z",
+"errors":[],
 "firms_last":"2026-12-26T12:55:20Z",
 "archive_queue":[],
 "archived":{
@@ -929,7 +928,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470273
+"suspilne.media":1470274
 },
 "frontline_last":"2026-12-26T11:10:32Z",
 "geoconfirmed_last":"2026-12-26T12:15:23Z",
@@ -1249,6 +1248,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-26T12:45:55+00:00",
 "region":"Zaporizhzhia"
+},
+"херсонпідчасліквідаціїпожежіпісляатакиросійськогоfpvдронарятувальникиврятували2людинидронвлучивубагатоповерхівкузагорілисяквартиритабалконин":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T13:06:57+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

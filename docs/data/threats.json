@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T13:05:23Z",
+"updated":"2026-12-26T13:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5458,48 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T13:05:48+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106388",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Ніжин."
-},
-{
-"t":"2026-12-19T13:06:54+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Brovary",
-"lat":50.511,
-"lon":30.79,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106389",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Бориспіль/Бровари."
-},
-{
-"t":"2026-12-19T13:09:12+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":"Belgorod",
-"lat":50.596,
-"lon":36.587,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/belgorod01/106708",
-"text":"О движении БПЛА в сторону Ватутина, Щорса сообщают мониторинговые каналы. \n\nОбъявлена опасность атаки БПЛА. Оставайтесь в укрытии. \n\nСледим здесь: @BelgorodDRON"
 },
 {
 "t":"2026-12-19T13:11:51+00:00",
@@ -60714,6 +60672,34 @@
 ],
 "url":"https://t.me/kpszsu/107688",
 "text":"🏍 Реактивний БпЛА на Житомирщині в р-ні Коронину курс західний"
+},
+{
+"t":"2026-12-26T13:07:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249094",
+"text":"Зник \n\nВ області тільки пара FPV біля Комишувахи"
+},
+{
+"t":"2026-12-26T13:09:17+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164037",
+"text":"БПЛА на Пʼятихатки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
