@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:30:26Z",
+"updated":"2026-12-26T09:35:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114065,7 +114065,7 @@
 {
 "id":"suspilne.media/1470213/sloviansk",
 "first_t":"2026-12-26T09:15:26Z",
-"last_t":"2026-12-26T09:16:48+00:00",
+"last_t":"2026-12-26T09:34:44+00:00",
 "place_key":"sloviansk",
 "city":"Sloviansk",
 "region":"Donetsk",
@@ -114096,12 +114096,22 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"vchasnoua",
+"id":166774,
+"t":"2026-12-26T09:34:44+00:00",
+"url":"https://t.me/vchasnoua/166774",
+"text":"❗️ У Слов’янську внаслідок російського авіаудару загинула людина, під завалами можуть бути люди, — повідомив міський голова Вадим Лях\n\nСьогодні, 26 грудня, близько 08:50 росіяни завдали авіаудару по місту. Ймовірно, застосували ФАБи.\n\nЄ влучання в багатоповерхівку в центральній частині Слов’янська, також — у приватному секторі.\n\nНа місцях працюють ДСНС, поліція та комунальні служби. Обставини атак",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/rNDSg10Gas8FRnc4cjhzNbwB3QEZIGw5SBnChyeSLoBC02jgjIXdWNlOdbQhoK9-0JULvIL-Qrx-0DdmVM5-vVAC1j-emUTIVIvwoWeEoN-DlbspA00S4q-9cuJGCZBtLv0sF6R4G3ZlWaz7YNBMFRPn4K8zK3iXOegcxApjx7kx-aeKL7n58tAOBxeUTySdlG2dgrFiyid32L0k9cieizwCNhXZ7bFYoqrsPkJZS1hsRLwKTd6N4LHt6bDDeguUWpo2gaa1cVe0yZ6nfBYNf5OcNwKCBB9dkiLc8ndWA_5vZA9KeA3OgMYxOedLVQj_oG_fd-lHuC9z8IvjhHtvbA"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
