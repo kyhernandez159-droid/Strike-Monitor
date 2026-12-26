@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:45:24Z",
+"updated":"2026-12-26T07:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5346,58 +5346,6 @@
 ],
 "url":"https://t.me/kpszsu/106328",
 "text":"💣 КАБи на сході Харківщини"
-},
-{
-"t":"2026-12-19T07:45:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210167",
-"text":"Другий реактивний до Лисогірки"
-},
-{
-"t":"2026-12-19T07:45:58+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243760",
-"text":"До цього 🏍 БпЛА ще 1 🏍 БпЛА летить"
-},
-{
-"t":"2026-12-19T07:48:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106334",
-"text":"🏍 Реактивні БпЛА на Запоріжжя."
-},
-{
-"t":"2026-12-19T07:49:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210175",
-"text":"Другий реактивний на Вантовий"
 },
 {
 "t":"2026-12-19T07:50:24+00:00",
@@ -60388,6 +60336,76 @@
 ],
 "url":"https://t.me/kpszsu/107604",
 "text":"🏍 Кіровоградщина: реактивні БпЛА в р-ні Тишкова, Знам'янки та Павлишу курсом на захід."
+},
+{
+"t":"2026-12-26T07:48:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216800",
+"text":"Невстановлений БпЛА до Новосергіївки з півдня"
+},
+{
+"t":"2026-12-26T07:45:29+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107605",
+"text":"🏍 Реактивний БпЛА у напрямку Володарки (Київщина) зі сходу."
+},
+{
+"t":"2026-12-26T07:46:39+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107606",
+"text":"🏍 Полтавщина: реактивний БпЛА в р-ні Решетилівки у напрямку Семенівки."
+},
+{
+"t":"2026-12-26T07:47:47+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107607",
+"text":"🏍 Реактивні БпЛА із заходу Дніпрпетровщини на схід Кіровоградщини."
+},
+{
+"t":"2026-12-26T07:47:43+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/57005",
+"text":"Реактивний БпЛА в районі Решетилівки у напрямку Семенівки, повідомляють Повітряні Сили ЗС України"
 }
 ]
 }
