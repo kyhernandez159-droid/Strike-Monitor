@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T03:40:23Z",
+"updated":"2026-12-26T03:45:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111858,6 +111858,36 @@
 "media":null,
 "thumb":null,
 "heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/134913/kyiv",
+"first_t":"2026-12-26T03:41:32+00:00",
+"last_t":"2026-12-26T03:41:32+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134913,
+"t":"2026-12-26T03:41:32+00:00",
+"url":"https://t.me/astrapress/134913",
+"text":"11 человек пострадали в Киеве после удара баллистикой РФ. В городе проблема с водой и отоплением, — власти\n\nВ результате ночной атаки в Деснянском районе Киева поврежден 5-этажный дом. ВС РФ атаковал объект городской инфраструктуры, из-за чего отсутствует вода на левом и частично правом берегу, сообщил мэр Киева Виталий Кличко. По его словам, все соответствующие службы заняты ремонтом, чтобы возоб",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/lyEsxOZIwF3Df2gD8cvoqPznsoLW4MPCp7nk2LcelIqEIJvaOH88GIPgeIN1vzVRk6eBoJd-j-cYhjojnh1wXBW2ZUuGJtmkk__pBm7OLgkafrPCV0cVY6i6VdSlVjDOLlzy0mKdxbLp-jLP8g6Uwm2DeXyOiSgFv4PvnkRqyywiYmeiGvarEtguB6WYEOpgEcoR7B4YTlklqDOxQyGE-Bgyp4jHQ4kYUNeZ3TRwEQrAfHvtOrkji6cbV8O4A9eKHrHXJiZvysf_mKRc7Zi8D3wyE75LztK-Aek1nrO__tB99P9tG2HxqldntSaafi8XmJlpzb6u5AEH4GtH0fl1rQ"
 }
 ],
 "district":null,
