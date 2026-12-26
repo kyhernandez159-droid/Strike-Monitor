@@ -107,6 +107,17 @@ a { color: #84b9f3; }
   <span class="muted" id="updated">loading…</span>
   <span class="err" id="errors"></span>
 </header>
+<div style="padding:0 20px 12px">
+  <div class="card" id="live-card">
+    <h2 style="margin-bottom:6px">Right now <span class="muted" id="live-upd" style="font-weight:400"></span></h2>
+    <div id="live-head" class="live-head">–</div>
+    <div id="live-chips" class="live-chips"></div>
+    <div class="muted" style="font-size:12px;margin-top:8px" id="live-foot"></div>
+    <details style="margin-top:6px"><summary class="muted" style="cursor:pointer;font-size:12px">Show the numbers (warnings per region, 1 / 6 / 24 h)</summary>
+      <div class="muted" style="font-size:12px;margin:6px 0">Warnings show where weapons are heading, usually by region. They are not confirmed strikes or a weapon count. ▲ = more than twice the usual for these hours over the last 14 days.</div>
+      <div id="live-body" style="overflow-x:auto">–</div></details>
+  </div>
+</div>
 <div class="filters" role="group" aria-label="Time range">
   <span class="muted">Range:</span>
   <button data-h="1">1 h</button><button data-h="6">6 h</button><button data-h="24" aria-pressed="true">24 h</button>
@@ -129,15 +140,6 @@ a { color: #84b9f3; }
   </select>
 </div>
 <div class="grid">
-  <div class="card full" id="live-card">
-    <h2 style="margin-bottom:6px">Right now <span class="muted" id="live-upd" style="font-weight:400"></span></h2>
-    <div id="live-head" class="live-head">–</div>
-    <div id="live-chips" class="live-chips"></div>
-    <div class="muted" style="font-size:12px;margin-top:8px" id="live-foot"></div>
-    <details style="margin-top:6px"><summary class="muted" style="cursor:pointer;font-size:12px">Show the numbers (warnings per region, 1 / 6 / 24 h)</summary>
-      <div class="muted" style="font-size:12px;margin:6px 0">Warnings show where weapons are heading, usually by region. They are not confirmed strikes or a weapon count. ▲ = more than twice the usual for these hours over the last 14 days.</div>
-      <div id="live-body" style="overflow-x:auto">–</div></details>
-  </div>
   <div class="tiles-top">
     <div class="card tile" id="k-int"><div class="l" id="int-head">Intensity · selected range vs same hours, last 14 days</div>
       <div class="int-row"><div class="badge" id="int-badge">–</div><div><div class="v" id="int-n">–</div><div class="l" id="int-sub"></div></div>
