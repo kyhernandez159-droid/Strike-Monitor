@@ -19,7 +19,7 @@
 "Ukrenergo":5783,
 "truexanewsua":151123,
 "monitorwarr":44464,
-"mod_russia":70289,
+"mod_russia":70290,
 "opershtab23":17364,
 "gusev_36":8304,
 "exilenova_plus":36355,
@@ -37,7 +37,7 @@
 "suspilnesumy":50051,
 "suspilnemykolaiv":81337,
 "suspilnepoltava":56999,
-"poltavskaODA":79842,
+"poltavskaODA":79843,
 "suspilnecherkasy":78330,
 "suspilnekherson":85898,
 "suspilnelviv":30936,
@@ -346,8 +346,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T03:35:17Z",
-"errors":[],
+"last_run":"2026-12-26T03:40:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T03:20:24Z",
 "archive_queue":[],
 "archived":{
