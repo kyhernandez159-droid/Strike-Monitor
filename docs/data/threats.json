@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T00:45:20Z",
+"updated":"2026-12-26T00:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5054,90 +5054,6 @@
 ],
 "url":"https://t.me/kpszsu/106194",
 "text":"💣 КАБи на північ Харківщини."
-},
-{
-"t":"2026-12-19T00:46:49+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106198",
-"text":"🛵 БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-19T00:46:49+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106198",
-"text":"🛵 БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-19T00:48:17+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106199",
-"text":"🏍 Реактивний БпЛА  на Миколаївщину з півдня."
-},
-{
-"t":"2026-12-19T00:49:11+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106200",
-"text":"🏍 Реактивний БпЛА з півночі Житомирщини - на північ Рівненщини, курсом на Дубровицю, Сарни."
-},
-{
-"t":"2026-12-19T00:49:11+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106200",
-"text":"🏍 Реактивний БпЛА з півночі Житомирщини - на північ Рівненщини, курсом на Дубровицю, Сарни."
-},
-{
-"t":"2026-12-19T00:49:52+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106201",
-"text":"🛵 БпЛА на Харків з півночі."
 },
 {
 "t":"2026-12-19T00:51:03+00:00",
@@ -60643,6 +60559,48 @@
 ],
 "url":"https://t.me/kpszsu/107506",
 "text":"🏍 Рівненщина: Реактивний БпЛА курсом на Клевань."
+},
+{
+"t":"2026-12-26T00:48:08+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107508",
+"text":"🏍 Львівщина: Реактивний БпЛА курсом на Броди."
+},
+{
+"t":"2026-12-26T00:48:50+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107509",
+"text":"🏍 Тернопільщина: Реактивний БпЛА курсом на Гримайлів."
+},
+{
+"t":"2026-12-26T00:49:27+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107510",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Бучмани."
 }
 ]
 }
