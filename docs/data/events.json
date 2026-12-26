@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T08:05:21Z",
+"updated":"2026-12-26T08:10:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113495,7 +113495,7 @@
 {
 "id":"dsns_telegram/83975/region:Zhytomyr",
 "first_t":"2026-12-26T08:00:41+00:00",
-"last_t":"2026-12-26T08:00:41+00:00",
+"last_t":"2026-12-26T08:07:53Z",
 "place_key":"region:Zhytomyr",
 "city":null,
 "region":"Zhytomyr",
@@ -113505,7 +113505,9 @@
 "targets":[
 "industry"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"dsns_telegram",
@@ -113516,6 +113518,16 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/WvnE1a-KIlYYedIDLZ38yPPpcz88RfdSXu6B7tIBvldcisJqXLC-OnZrn6-ujMFrB_ve8GIE-3qr3pqve1lP4hf5FmbTCD67fTSUuMRbLlkggJuX32HrJEsNEOED5IU6_TzqpXQo2X_eedIKFb1o4gCbEOdy4baQ0QKagfW4Rwj-qkvNChzXXfdQf6-S2584RUYgMWUIBlEnps9G25R_edE_h3SGtyRcX7uaVKFwB0qmEKGu19QaTjRIPi3PVq2k5elt_1MgJdc86YdZ6os31EmyuGEUiiTrd07SQfPOGYyup7v-zbVOBjEjacoMACW7OuBqju_a2uPCl9ol-Zbumw.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1470191,
+"t":"2026-12-26T08:07:53Z",
+"url":"https://suspilne.media/zhytomyr/1470191-na-zitomirsini-armia-rf-atakuvala-pidpriemstvo-i-sto/",
+"text":"На Житомирщині армія РФ атакувала підприємство і СТО. 26 грудня армія РФ атакувала Коростенський район Житомирщини. Внаслідок дронового удару виникли пожежі на підприємстві і на СТО: що відомо",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -113523,8 +113535,50 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
+},
+{
+"id":"suspilnezaporizhzhya/66769/zaporizhzhia",
+"first_t":"2026-12-26T08:09:09+00:00",
+"last_t":"2026-12-26T08:09:09+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66769,
+"t":"2026-12-26T08:09:09+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66769",
+"text":"До 5 збільшилася кількість поранених внаслідок обстрілу житлового будинку в Хортицькому районі, повідомив т.в.о. керівника ОВА Михайло Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/fpzwjC7-bd4-q6JT9eGgxV7N9g9JHbpPLbWITRpvcTR3Z9sG4Ef2fViq0XOJraNrdfbxFkL30CYjFs-EZluXMsYNkTTvDgEco_yRuw3fZFniKC-9nYZ0S9rqRq7mLT9_fC14AlKi4RpshK4-AwG7vuL51M73PTJBOdmqrE78aiPE2wZSq0Y8z1qeJyMmCYJOk1w_WRNDoqcfmiiwtH6KxaTrh8Ep6hnJNt19P56eWQs_k0xAxV2uUs7hYWQ19acRkNCGN1qdaSL3YSVdgsKxtVA0J38doJ_WiQsy9YGlx1GGmDbUsByPQA_sf6y4u64gIyKcpd5N5S5JHJlBBX-t3A.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
+"confirm":{}
 }
 ]
 }
