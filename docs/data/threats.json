@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T19:55:20Z",
+"updated":"2026-12-26T20:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5710,18 +5710,6 @@
 ],
 "url":"https://t.me/kpszsu/106474",
 "text":"💣 КАБи на Дніпропетровщину"
-},
-{
-"t":"2026-12-19T19:57:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211072",
-"text":"Виліз Реактивний на Піски з русла!"
 },
 {
 "t":"2026-12-19T19:59:23+00:00",
@@ -61671,6 +61659,102 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109368",
 "text":"⛸ У Харкові 26 грудня відкрилася безкоштовна ковзанка біля спорткомплексу «Металург» — покататися на ковзанах зібралися діти, підлітки та дорослі.\n\nЗ міркувань "
+},
+{
+"t":"2026-12-26T19:54:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217305",
+"text":"1 Шахед почули попередньо \n1 Шахед на Нове Запоріжжя"
+},
+{
+"t":"2026-12-26T19:55:08+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217306",
+"text":"Ще 1-2 Шахеда з Дніпропетровщини на Долинське довертають"
+},
+{
+"t":"2026-12-26T19:55:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217308",
+"text":"1 Шахед Долинське/Хортицький/Бабурка"
+},
+{
+"t":"2026-12-26T19:56:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217309",
+"text":"1 Шахед Хортицький"
+},
+{
+"t":"2026-12-26T19:57:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217310",
+"text":"1 Шахед над Хортицьким, уважно!"
+},
+{
+"t":"2026-12-26T19:56:44+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107778",
+"text":"🏍 Реактивний БпЛА на Житомир з півночі."
+},
+{
+"t":"2026-12-26T19:56:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81236",
+"text":"НАГАДУВАННЯ ОДИН РЕАКТИВНИЙ ПОДІЛЬСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

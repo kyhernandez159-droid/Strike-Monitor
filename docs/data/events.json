@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T19:55:20Z",
+"updated":"2026-12-26T20:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117370,7 +117370,7 @@
 {
 "id":"operatyvnohlep/249292/zaporizhzhia",
 "first_t":"2026-12-26T19:42:01+00:00",
-"last_t":"2026-12-26T19:54:21+00:00",
+"last_t":"2026-12-26T19:55:21+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117434,6 +117434,22 @@
 "lat":47.8143,
 "lon":35.0572
 }
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":217307,
+"t":"2026-12-26T19:55:21+00:00",
+"url":"https://t.me/eyes_everywhere_ua/217307",
+"text":"Ворог атакував багатоповерхівку у Хортицькому районі Запоріжжя.\n\nВнаслідок ворожого удару пошкоджено житловий будинок. На балконах 7-го, 8-го та 9-го поверхів виникла пожежа.\n\nІнформація щодо постраждалих та наслідків атаки уточнюється.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/KJu_doUgqJ6ZFYyVTXPh57b5M9hMVH_nvCWzZb0lJ62pbGcGuCuee7pdOPlkh1wiKJB4YmveX5A8E090DvpSdqERUbpvEe2_3nerFFmp-LfGDBZrZFu_ttyM6RytRtlzu4BNjBQN-PNuaZHD__8SuZZ_loUlSuBSftvmjZJrcgzypRz-msCxsnXqHtr0TOtPGhW0WtVze1PZ2zP0y-XWLFoeWg1zYqq7OyXWPOJ-E8prHmgQeEL_bqQdwubvC_FC08sfcZqFpoe3G323omiDey3QL1w4KswvEmevGjg3fods_FoK5-p4WYS4_W9ZMkCQBw9mCprQDPXWgUXIOOZAPw.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 }
 ],
 "district":"Khortytskyi",
@@ -117448,7 +117464,77 @@
 "dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
+}
+},
+{
+"id":"operatyvnohlep/249310/zaporizhzhia",
+"first_t":"2026-12-26T19:55:32+00:00",
+"last_t":"2026-12-26T19:57:52+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":249310,
+"t":"2026-12-26T19:57:52+00:00",
+"url":"https://t.me/operatyvnohlep/249310",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66801,
+"t":"2026-12-26T19:56:46+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66801",
+"text":"Російські війська атакували багатоповерхівку у Хортицькому районі Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nВнаслідок російського удару виникла пожежа на сьомому, восьмому та дев'ятому поверхах.  Інформацію щодо наслідків атаки та постраждалих уточнюють.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/O9SHzfocDCFQMbMCsSCRPnIJYWGYIXAPGg3FcSzklXf19MvaU-EThCx3IagglxIlvq2MsM8_YaJ_TKNjDi_4npBiMo0UxQnv1QVPTNN6hs0tx9AT4YLDCME28tHKAiBkgr9nYsnRT3JlYyd134VzL1fKQNzaHqQaYTxfyMJg9g8aRo9QnBzKN-Cs0Dk79zIUxKRIDbLZNCmKALsrpShhr9FqeBGfq8IEFaHta6SW8-GEcVMVubv6VVl7bIUesmB8JNRm7yEckvgBRcICCo7RYxYhMAC3prTQJBz1ni1i1Qq4_xUxsLLvcmHgfQXXBOYmu6Svcf29vu6M6bOMlZdhCg.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"astrapress",
+"id":134996,
+"t":"2026-12-26T19:55:32+00:00",
+"url":"https://t.me/astrapress/134996",
+"text":"ВС РФ ударили по жилой многоэтажке в Запорожье, — ОВА\n\n«Враг атаковал многоэтажный дом в Хортицком районе Запорожья. В результате вражеского удара поврежден жилой дом. На балконах 7-го, 8-го и 9-го этажей возник пожар. Информация о пострадавших и последствиях атаки уточняется», — сообщил и.о. главы Запорожского района Михаил Семикин.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/quoeWOFV_XtbpL6SpCuhUBMbikgR_4jBH2kslOywqlaV9NCCNk4Xvn6aJtq20MRD3znQAVwDbCiZ7jEaGKGnGStgzgzEsTvrG4E7RS6JLM_MHdUj-CHI_rm_iID1Ee7koqv3JEXnnQ8xy7lfYK2THyz9coAdAwXLXVKtu06PpCYorwTqXBLPxpi04EoKkAVPNs30IyTVcM4A_WEEkMNW7VhwctmnF6KBU5pV4Tmbr4JBYLC5hK6bMBy3Ktq1kPXz25G26dy3M2oI6_fhOnlxQeR7BSxgHaB1Sc8IfVhwLMOAGqBuIfD3pBwiv3cyA15Yik6Xn5rx4tcD1Nk91u2tsw.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
+"confirm":{
+"sources":3
 }
 }
 ]
