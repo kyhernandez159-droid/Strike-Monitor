@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:45:20Z",
+"updated":"2026-12-26T05:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60222,6 +60222,160 @@
 ],
 "url":"https://t.me/kpszsu/107571",
 "text":"🏍 Житомирщина: реактивний БпЛА повз Овруч курсом на захід."
+},
+{
+"t":"2026-12-26T05:46:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216738",
+"text":"Пуск КАБів з під Бурчак курсом на русло"
+},
+{
+"t":"2026-12-26T05:47:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216739",
+"text":"КАБи пролітають східніше Верхні Криниці курс наразі Лисогірка"
+},
+{
+"t":"2026-12-26T05:45:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248828",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-26T05:46:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248829",
+"text":"Пуски КАБ вектором на Канівське/Лисогірку"
+},
+{
+"t":"2026-12-26T05:46:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66765",
+"text":"КАБ на Запоріжжя, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-26T05:44:46+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107572",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА повз Олександрію курсом на захід"
+},
+{
+"t":"2026-12-26T05:45:43+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107573",
+"text":"🏍 Реактивні БпЛА з Чорного моря - на південь Одещини, курсом на Татарбунари."
+},
+{
+"t":"2026-12-26T05:46:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107574",
+"text":"💣 КАБ на Запоріжжя."
+},
+{
+"t":"2026-12-26T05:45:37+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":null,
+"lat":47.8,
+"lon":40.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134920",
+"text":"Минобороны РФ: силы ПВО за ночь сбили 87 украинских БПЛА\n\nДроны сбили над территориями Астраханской, Белгородской, Брянской, Воронежской, Саратовской, Нижегород"
+},
+{
+"t":"2026-12-26T05:45:37+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134920",
+"text":"Минобороны РФ: силы ПВО за ночь сбили 87 украинских БПЛА\n\nДроны сбили над территориями Астраханской, Белгородской, Брянской, Воронежской, Саратовской, Нижегород"
+},
+{
+"t":"2026-12-26T05:46:56+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85074",
+"text":"❗️Реактивні БпЛА з Чорного моря — на південь Одещини, курсом на Татарбунари, повідомили у Повітряних силах."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:45:20Z",
+"updated":"2026-12-26T05:50:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112133,7 +112133,7 @@
 {
 "id":"suspilnednipro/76069/nikopol",
 "first_t":"2026-12-26T05:35:23+00:00",
-"last_t":"2026-12-26T05:35:23+00:00",
+"last_t":"2026-12-26T05:48:26+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -112156,11 +112156,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/AbAYsvirR-WhCKZxYxqLTa6TUbSoQpFBcVEZ5DTxY7xzjqw56C9exAQ9Pf0Zr0y_QlnbQGRmrVqNdO3Q2mEOSQJ72mx9MZh_6LCes_oHeBzK5HhCW0Bzhowc1GKy-v3jW1dEu_RsxIEVI-POLqEpV-F2ZYcvFCT03A415nXjwG75w5855fpOeVEIc619otvAOwE-FAg7hyN84Z7ZdenQilz8PPsdupDMQsYvIy7yivpTQousRqc_7a2wNSjmthfbsU8N-BxZW2KrjplqfZNfZ7knuPZG9Z-a_YFf7WPWXG6R_-6auFaks4wN4flUOMYvZey-iitnUoo-0vE8zsmWfw.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81621,
+"t":"2026-12-26T05:48:26+00:00",
+"url":"https://t.me/suspilnenews/81621",
+"text":"Троє поранених внаслідок атак армії РФ на Нікопольщині в ніч проти 26 грудня. FPV-дронами вдарили по Нікополю та Марганецькій громаді. Пошкоджено п’ятиповерхівку, продуктовий магазин і легковик.\n\nУ Славгородській громаді Синельниківщини внаслідок атаки безпілотника пошкоджено господарську споруду та газогін.\n\nФото: Telegram/Микола Лукашук",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/N85n4l2fzHN7QsIoBINJeEjySE0hOsUrgZq7EImCGiXQ_fVrTmU1jY9is28-G2kOuNhqzcZFqZi1E0MZlqzvMVSI89RUjis6KtDHQPrhKwHfCbL3DPgl6Ay-evBKGJ7Ll9sObOOMnsYir6uwAS9HURZ-6v4snyHp4Ih0O1TMZ4f-bn-Bl-kvby92Dy5kvydbWkTKouqaRBCvVB68OCB3N9Pgpbi5fhhhQmxCk_bBQpKnJvQTrZGdbtaUnoWPa3vQR4_ALVLNaxGjhGGmG-jxwB0wImkomXRmesGsOXBGKeXn5Uth6JwYQQsRJqxXWE7cMayEoaUe81ivFY46PjChGA.jpg"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne.media/1470156/region:Dnipropetrovsk",
