@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T14:25:18Z",
+"updated":"2026-12-26T14:30:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5486,46 +5486,6 @@
 ],
 "url":"https://t.me/kpszsu/106405",
 "text":"💣 КАБ на Суми."
-},
-{
-"t":"2026-12-19T14:27:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244048",
-"text":"«Молнія» на летовище"
-},
-{
-"t":"2026-12-19T14:27:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210506",
-"text":"Вилізла молнія повз Наталівку на аеропорт"
-},
-{
-"t":"2026-12-19T14:29:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210508",
-"text":"Реактивні:\n1 на Марʼянівку\n1 на т.о. Василівку"
 },
 {
 "t":"2026-12-19T14:34:05+00:00",
@@ -60691,6 +60651,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81361",
 "text":"РФ готується до нового масованого удару по Україні, накопичуючи ракети на останні дні цього року, заявив президент Зеленський за результатами селекторної наради"
+},
+{
+"t":"2026-12-26T14:27:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217075",
+"text":"😮‍💨 Те, на що ви чекали, вже тут!\n\nПовний випуск нашого подкасту вже доступний! 🎬\n\nПоговорили про роботу ворожих FPV-дронів, реальні загрози, особливості роботи"
+},
+{
+"t":"2026-12-26T14:27:01+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107700",
+"text":"🚀КАБи на Харківщину."
+},
+{
+"t":"2026-12-26T14:27:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109345",
+"text":"КАБи на Харківщину — Повітряні сили"
 }
 ]
 }
