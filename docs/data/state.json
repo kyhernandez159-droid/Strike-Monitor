@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217282,
-"operatyvnohlep":249288,
+"eyes_everywhere_ua":217291,
+"operatyvnohlep":249296,
 "info_zp":180621,
 "suspilnezaporizhzhya":66800,
 "yuzhny_front_ZOV":29208,
-"kpszsu":107775,
+"kpszsu":107776,
 "suspilnenews":81682,
 "astrapress":134995,
 "zoda_gov_ua":70396,
@@ -15,11 +15,11 @@
 "VA_Kyiv":23650,
 "chernigivskaODA":33496,
 "khersonskaODA":74222,
-"dsns_telegram":84061,
+"dsns_telegram":84067,
 "Ukrenergo":5784,
-"truexanewsua":151163,
+"truexanewsua":151164,
 "monitorwarr":44475,
-"mod_russia":70310,
+"mod_russia":70311,
 "opershtab23":17364,
 "gusev_36":8318,
 "exilenova_plus":36381,
@@ -29,13 +29,13 @@
 "kharkivlife":164044,
 "ihor_terekhov":5247,
 "suspilnednipro":76109,
-"dnepr_operativ":120550,
+"dnepr_operativ":120551,
 "vilkul":19296,
 "suspilneodesa":85091,
-"odesa_infoo":81209,
+"odesa_infoo":81219,
 "vitaliy_klitschko":8569,
-"suspilnesumy":50062,
-"suspilnemykolaiv":81382,
+"suspilnesumy":50065,
+"suspilnemykolaiv":81383,
 "suspilnepoltava":57016,
 "poltavskaODA":79905,
 "suspilnecherkasy":78385,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20355,
 "suspilnedonbas":48080,
 "vchasnoua":166847,
-"kirovohradskaODA":55041,
+"kirovohradskaODA":55042,
 "robert_magyar":3091,
 "usf_army":2747,
 "ab3army":7778,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-26T04:22:47+00:00",
-"last_t":"2026-12-26T19:33:38Z",
+"last_t":"2026-12-26T19:42:01Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -94,6 +94,7 @@
 "operatyvnohlep/249227/zaporizhzhia",
 "operatyvnohlep/249241/zaporizhzhia",
 "operatyvnohlep/249282/zaporizhzhia",
+"operatyvnohlep/249292/zaporizhzhia",
 "suspilnezaporizhzhya/66768/zaporizhzhia",
 "suspilnezaporizhzhya/66769/zaporizhzhia",
 "suspilnezaporizhzhya/66770/zaporizhzhia",
@@ -360,8 +361,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T19:40:24Z",
-"errors":[],
+"last_run":"2026-12-26T19:45:27Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T19:10:21Z",
 "archive_queue":[],
 "archived":{
@@ -1281,6 +1284,11 @@
 "рівненщинавнаслідокросійськоїатакипостраждала1людиназагорівсявантажнийавтомобільрятувальникиоперативноліквідувализайманнятакожпошкодженодоро":{
 "ch":"dsns_telegram",
 "t":"2026-12-26T19:10:47+00:00",
+"region":null
+},
+"длядопомогизапоріжжюдснсзалучаєдодатковісилитазасобизокремаумістівжепрацює3медичнірозрахункиприданихсилякідопомагаютьнамісцяхросійськихвлуча":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T19:43:35+00:00",
 "region":null
 }
 },
