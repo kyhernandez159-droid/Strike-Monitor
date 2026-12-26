@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:15:25Z",
+"updated":"2026-12-26T15:18:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5514,90 +5514,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210552",
 "text":"Пуск КАБ у бік Новопавлівки"
-},
-{
-"t":"2026-12-19T15:15:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210587",
-"text":"Звичайний шах / молнія повз Кушугум на Піски"
-},
-{
-"t":"2026-12-19T15:15:37+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106415",
-"text":"🛵 БпЛА курсом на Суми."
-},
-{
-"t":"2026-12-19T15:15:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244099",
-"text":"+ «Молнія»-матка на Балабине"
-},
-{
-"t":"2026-12-19T15:16:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210588",
-"text":"Реактивні:\n1 на Вільнянськ зі сходу\n1 на Біленьке\n\nНевстановлені, ймовірно молнії:\n1 Космос\n1 Піски"
-},
-{
-"t":"2026-12-19T15:17:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244100",
-"text":"Зникла, по FPV уважно"
-},
-{
-"t":"2026-12-19T15:18:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210589",
-"text":"Реактивні:\n1 на Українку зі сходу\n1 на Лисогірка\n\nМолнія Піски"
 },
 {
 "t":"2026-12-19T15:19:12+00:00",
@@ -60525,6 +60441,90 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78369",
 "text":"❗️Реактивний БпЛА на півночі від Умані, курс на Вінниччину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T15:18:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217078",
+"text":"Пуск КАБів на Покровське !"
+},
+{
+"t":"2026-12-26T15:15:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249105",
+"text":"Загроза КАБів"
+},
+{
+"t":"2026-12-26T15:15:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180590",
+"text":"ТРИВОГА\nЗагроза КАБ"
+},
+{
+"t":"2026-12-26T15:17:12+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166825",
+"text":"🤡Наміру дати людям в Україні реально видихнути та відпочити від проблем війни путін не має, – заявив Зеленський у зверненні.\n\nЗа його словами, диктатор не погод"
+},
+{
+"t":"2026-12-26T15:17:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166825",
+"text":"🤡Наміру дати людям в Україні реально видихнути та відпочити від проблем війни путін не має, – заявив Зеленський у зверненні.\n\nЗа його словами, диктатор не погод"
+},
+{
+"t":"2026-12-26T15:17:12+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166825",
+"text":"🤡Наміру дати людям в Україні реально видихнути та відпочити від проблем війни путін не має, – заявив Зеленський у зверненні.\n\nЗа його словами, диктатор не погод"
 }
 ]
 }

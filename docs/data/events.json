@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:15:25Z",
+"updated":"2026-12-26T15:18:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115960,11 +115960,25 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/OigCcEPNSzIsjfOvT5wA_LPiKMoqWTO5qUHhc9Iz1hO6ZS99_az0FfYqsfGU3WesV90s6GycN1-wBDpRaRbt62jk-56WWUKVFpvSMotEEfW4-Zk_LoSxFU-bYmtBGn9I8hQLKgSSK4BugLEJeRKYxf36OV0FvIenlqiCQdBV1Z4cS50tw1CUGeluv13Jxn34EFWqW_WdAbkoDJSmVENb9ZSND5R4RobiVvpNiQLyi4FQWyNIzRvmllSH7tFKvpRLez-6kUNYmgHk6HSXu6ALCpe14hCA0Wd1GS2A0AhjLCyCBfluaNZbTnU2PLQuhMyleXlYkT7d0xIfciM1xnIlWA"
+},
+{
+"ch":"suspilnedonbas",
+"id":48076,
+"t":"2026-12-26T15:16:26+00:00",
+"url":"https://t.me/suspilnedonbas/48076",
+"text":"Понад двадцять будинків були пошкоджені чи зруйновані внаслідок російських авіаударів по Слов'янську 26 грудня. Вранці наступного дня після заявленого на Різдво перемир'я російські війська почали масовано атакувати місто Донеччини, повідомив начальник МВА Вадим Лях на сторінці у Facebook. Відомо про щонайменше двох загиблих, пораненого чоловіка та врятовану з-під завалів жінку.\n\nДивіться |Читайте\n",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Ncw2yL_-i9qntCmhm7DpgJ8kdvyP-GkQE4OT41nVJ5x1XN66yHlv2F1MdUNVhG6fQCZJEqnOvY13go2Sxb9L9lsX435Xi3Jtp3PNYa9NJ2odW0AYl3Szi7KffimT9aFmCPS00b54PE9iJ01mgwdZOqtQeryt8d1wQglvYvkYMFaZCmRyHwJNhGJASQY4TWH8LkffHvGimit__r-24aai0VNAnVFr2gWPX7Zj4Z7GIYr-xthLtPacXWcbfEoaXI0IYrIObWGrCPNHo93tn5RoHQz4R_o05UgytRk-QT4W3bPowxDVnXrDlszmgEYntdzAr1y_VXhDcahgfr8UxDtTOA.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnenews/81670/chernihiv",
