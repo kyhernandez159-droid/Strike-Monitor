@@ -19,7 +19,7 @@
 "Ukrenergo":5783,
 "truexanewsua":151137,
 "monitorwarr":44466,
-"mod_russia":70300,
+"mod_russia":70301,
 "opershtab23":17364,
 "gusev_36":8312,
 "exilenova_plus":36364,
@@ -32,12 +32,12 @@
 "dnepr_operativ":120519,
 "vilkul":19256,
 "suspilneodesa":85086,
-"odesa_infoo":80972,
+"odesa_infoo":80978,
 "vitaliy_klitschko":8568,
 "suspilnesumy":50053,
 "suspilnemykolaiv":81360,
 "suspilnepoltava":57011,
-"poltavskaODA":79875,
+"poltavskaODA":79879,
 "suspilnecherkasy":78362,
 "suspilnekherson":85923,
 "suspilnelviv":30942,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43285,
 "Sumy_news_ODA":46244,
 "VadymFilashkin":20354,
-"suspilnedonbas":48069,
+"suspilnedonbas":48073,
 "vchasnoua":166823,
 "kirovohradskaODA":55016,
 "robert_magyar":3091,
@@ -59,10 +59,10 @@
 "ssternenko":67719,
 "butusovplus":35825,
 "rybar":85621,
-"dva_majors":103979,
+"dva_majors":103980,
 "wargonzo":39287,
 "voenacher":99986,
-"Brigada_VARYAG":606,
+"Brigada_VARYAG":607,
 "sashakots":66686
 },
 "series":{
@@ -351,11 +351,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T13:55:30Z",
+"last_run":"2026-12-26T14:00:30Z",
 "errors":[
-"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
+"suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-26T12:55:20Z",
+"firms_last":"2026-12-26T14:00:30Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
