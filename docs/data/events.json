@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:20:23Z",
+"updated":"2026-12-26T18:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -116797,7 +116797,7 @@
 {
 "id":"suspilnednipro/76108/dnipro",
 "first_t":"2026-12-26T17:52:33+00:00",
-"last_t":"2026-12-26T17:52:33+00:00",
+"last_t":"2026-12-26T18:21:55+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -116818,11 +116818,23 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120545,
+"t":"2026-12-26T18:21:55+00:00",
+"url":"https://t.me/dnepr_operativ/120545",
+"text":"🔥 На тюках із сіном досі триває масштабна пожежа після атаки. Вогонь приборкують понад 100 рятувальників.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Pj0cdFmyT3DZNUVuy4RBD1btIScqkbB4DDQ5a8xRkLyOI_wKU_k_wcuuXfh1BdKQGYSfbksodq4CTlPQLybd0m9Yl9NU8mmAv5Xtf-PKnP8-8GeyYb2olHs2u2tAMFND7FTAngn4nwIeUDb4GjGK1wD74vhb_F7NSyvK38hcvDMZp39_UILQeT1Spk9MzZgGLa14_w2XzVv0DVAZBqRdH9e6YRoB6sAO7YQhSwmlvf09aLfrDomJotuLcf5gfZ9fYDxkSXbrEaAfp2O__C0vnM4fMQaK3jFNnUWK9QUAlpIlnXi-4927CRVVCm6EWgbCI2ax_HC1yFozC76XjNAniw"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnednipro/76108/kryvyi_rih",
@@ -116902,7 +116914,7 @@
 {
 "id":"suspilne_kharkiv/109365/kharkiv",
 "first_t":"2026-12-26T18:05:15+00:00",
-"last_t":"2026-12-26T18:09:04+00:00",
+"last_t":"2026-12-26T18:22:53Z",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -116947,6 +116959,22 @@
 "lat":49.9478,
 "lon":36.0369
 }
+},
+{
+"ch":"suspilne.media",
+"id":1470352,
+"t":"2026-12-26T18:22:53Z",
+"url":"https://suspilne.media/kharkiv/1470352-rosiani-vdarili-po-koroticu-banderollu-zinka-zvernulasa-za-dopomogou-do-medikiv/",
+"text":"Росіяни вдарили по Коротичу «Бандероллю»: жінка звернулася за допомогою до медиків. Вранці 26 грудня росіяни вдарили «Бандероллю» по Коротичу у передмісті Харкова. Внаслідок атаки 68-річна жінка мала гостру реакцію на стрес, повідомили в облпрокуратурі",
+"role":"web",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"town",
+"name":"Коротич",
+"lat":49.9478,
+"lon":36.0369
+}
 }
 ],
 "district":null,
@@ -116957,7 +116985,7 @@
 "lon":36.0369
 },
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

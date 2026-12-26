@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:20:23Z",
+"updated":"2026-12-26T18:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5682,48 +5682,6 @@
 ],
 "url":"https://t.me/kpszsu/106454",
 "text":"💣 КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-19T18:20:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210946",
-"text":"Невстановлений БпЛА в районі Широкого"
-},
-{
-"t":"2026-12-19T18:23:20+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106457",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Краснокутськ."
-},
-{
-"t":"2026-12-19T18:24:59+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108915",
-"text":"Реактивний БпЛА курсом на Краснокутськ — Повітряні сили"
 },
 {
 "t":"2026-12-19T18:25:31+00:00",
@@ -61022,6 +60980,76 @@
 "weapons":[],
 "url":"https://t.me/suspilnezaporizhzhya/66799",
 "text":"ППО Запоріжжя посилять засобами радіоелектронної боротьби, роботизованою зенітною артилерією та реактивними перехоплювачами, уточнили ввечері у Міноборони, опри"
+},
+{
+"t":"2026-12-26T18:20:36+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107753",
+"text":"🏍 Реактивний БпЛА на Володимир з півночі на Волині."
+},
+{
+"t":"2026-12-26T18:21:08+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107754",
+"text":"🏍 Реактивний БпЛА на сході Хмельниччини, курс на Хмельницький."
+},
+{
+"t":"2026-12-26T18:21:49+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107755",
+"text":"🚀КАБи на Донеччину."
+},
+{
+"t":"2026-12-26T18:24:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107757",
+"text":"🏍 Реактивні БпЛА на півночі Дніпропетровщини, курс на Полтавщину."
+},
+{
+"t":"2026-12-26T18:24:04+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107757",
+"text":"🏍 Реактивні БпЛА на півночі Дніпропетровщини, курс на Полтавщину."
 }
 ]
 }
