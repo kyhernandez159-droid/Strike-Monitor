@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T08:30:24Z",
+"updated":"2026-12-26T08:35:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112324,7 +112324,7 @@
 "text":"У Вінниці внаслідок атаки є пошкодження на кількох цивільних підприємствах, пошкоджено житлові будинки. У багатоповерхівках та приватних будинках вибито вікна, у деяких пошкоджено покрівлі. Відомо про двох постраждалих, в яких виникла гостра реакція на стрес, повідомили в ОВА. Щонайменше 15 авто пошкоджено на одній з автостоянок.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/sU38u4C9de1VzkDRJEL2JtL0Uk4zLJRoQ2EaF2HpMj2Pmm7-xQlRs4kV7mQgRGnG8ZaMfa5SqOqfkWcmiJ8WwEuOxpDtIMwbMAMa_1Kk_-YuLC8Vo1jo1VJ0gp4DWfYFk-hIVCCC-sMvPqxcwvyu8X7yljEIQpKnL4uZGk1jj-tze-OnYP6y7JaP1fnXiSlS7TZZTk7kjb6V_2jfV6SxyQXL7W85khso-oLbQYJn7NxZOE8vBbrIXRRVZf0MHu3FSHch2MW5hMbJHE4TJPVHJiCqm09Yc7peIdsVqYA_eUousnKP_TL2Sw1LHn1UBRi_Ao44leCyhilmmswJ42J_JQ.jpg"
 },
 {
 "ch":"vchasnoua",
@@ -112482,7 +112482,7 @@
 "text":"У Тернополі пошкоджено дах багатоповерхівки на масиві Східний внаслідок атаки РФ. Відомо про одну поранену жінку: її травмувало уламками вікна, повідомив міський голова Надал.",
 "role":"national",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/qeS7miQMWqer_zfXtBASTvq6zZa8CdwIW7zC6RRwgU-0WTlkZjlc6sRpuPID3ncJUe0HIEOjVUk2164IaUKV75kG00lUTXpJSg7WMcPRf5XH6GiBGBUiCGDViwa5QNvifHS1b7Vovgk--6rqfF-4jIHZfdM_HYltQz5gzewrZIiooimZm1yK_9U0qX-6ttM5ZhsBT3P9YJ500lztH1ulDANSrEVIWbN2b5flvqr0c6RUNEZIcnk9nZITyshY8mRC_cPwMG6x62O8jVk9dFwjn_YB9wwc_Xa404AfPSNdFZOkWFb7HlE7cpWujwS4Ql-Q5dFNR899HBCqZylv8je2ZA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/HCdOX5JhmIs2NYTQtnXevHSMbCNWha5MV5PO6Ur10DL7ncwfHpg7-rhIljUozAmdiepl7zRg48EzeBUGTSJX9nmGp6pq-QWgWNNtFkeABCS1eEfKDgekZxNBgKdhA0yr2oD9jpb4DJwTSuutym31aTRHnpp1eXRqC_LEouexPWKzH1aYdNO7IaiprJv8xrLulA2R6-iqR9dYrGW7hT-1x29dFvTJETvAedfWKfx4YoGruLRHbaRR_ZYGqMqUew5v2e3QtNS4XGnJFxBB5JHgdZlbe68fnRFgLOSyTNPFciEEuUlxIC5qbq6eWMZwPPszStKJzV-0P9NVK6ygTZthKg.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -112603,6 +112603,34 @@
 "t":"2026-12-26T06:26:14Z",
 "url":"https://suspilne.media/ternopil/1470166-na-ternopilsini-e-vlucanna-v-obekt-energeticnoi-infrastrukturi/",
 "text":"На Тернопільщині є влучання в об'єкт енергетичної інфраструктури. На Тернопільщині є влучання в об'єкт енергетичної інфраструктури. Тривають роботи з ліквідації наслідків атаки. Про це повідомив начальник Тернопільської ОВА Тарас Пастух",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1470197/dobropillia",
+"first_t":"2026-12-26T06:32:41Z",
+"last_t":"2026-12-26T06:32:41Z",
+"place_key":"dobropillia",
+"city":"Dobropillia",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.468,
+"lon":37.085,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1470197,
+"t":"2026-12-26T06:32:41Z",
+"url":"https://suspilne.media/donbas/1470197-rosiani-namagalisa-prorvatisa-do-druzkivki-v-azovi-rozpovili-ak-vidbili-sturm-u-napramku-dobropilla/",
+"text":"Росіяни намагалися прорватися до Дружківки: в «Азові» розповіли, як відбили штурм у напрямку Добропілля. 21 грудня росіяни намагалися прорватися до Дружківки через Добропільський напрямок. «Азов» повідомив про 350 окупантів убитими й пораненими та 142 одиниці втраченої техніки",
 "role":"web",
 "media":null,
 "thumb":null
@@ -112888,6 +112916,7 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
+"civilian",
 "energy",
 "residential"
 ],
@@ -112983,6 +113012,18 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Gh8mcAirhT3Lx_21jB0vfMvvp1ENDFNWTWPwhm5eBsdt2ikzyGhi96Vr8Rh__A5lnDTpgapY6hsOxkfZ44guYH1DWCpFHs7C4kph5Wp8t4_3Kalyn08_Xolm2kL5qBEsl3_MrB2Bd5EfIn2AjIzq5KxtP3zuZTYZinPnReC2n_zre1OrYQPBzwmQWEja82Fbjx75QFj3Bw91zCVpSES_vbvBpo9Ma14RkBRASyiTBa6FzvGgUzsCuV-JNgYxuBqlfmQ4JJ1HhVzrF9ZMB1cU4KvHzIS7h7-t3d3T7NenlzCJUGGVtfNHvj0x7G1oQLnCiAOjm4i6Zo_jTW_Nat8X3w.jpg"
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8564,
+"t":"2026-12-26T08:35:08+00:00",
+"url":"https://t.me/vitaliy_klitschko/8564",
+"text":"Внаслідок ворожої атаки 14 постраждалих у столиці. 11 поранених медики госпіталізували. Семеро людей перебувають у тяжкому стані. \nОдин поранений вранці помер у лікарні.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true,
+"late":true
 }
 ],
 "district":null,
@@ -112995,10 +113036,12 @@
 "confirm":{
 "official":[
 "VA_Kyiv",
-"dsns_telegram"
+"dsns_telegram",
+"vitaliy_klitschko"
 ],
-"sources":6
-}
+"sources":7
+},
+"followups":1
 },
 {
 "id":"info_zp/180540/zaporizhzhia",
