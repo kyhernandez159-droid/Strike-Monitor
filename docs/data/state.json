@@ -345,8 +345,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T00:55:20Z",
-"errors":[],
+"last_run":"2026-12-26T01:00:30Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T00:15:24Z",
 "archive_queue":[],
 "archived":{
@@ -910,8 +912,8 @@
 "frontline_last":"2026-12-25T23:05:22Z",
 "geoconfirmed_last":"2026-12-25T23:55:32Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-25T14:00:00-05:00",
-"digest_last_sent":"2026-12-25T19:00:32Z",
+"digest_slot":"2026-12-25T20:00:00-05:00",
+"digest_last_sent":"2026-12-26T01:00:30Z",
 "history_from":"2026-12-09T14:17:26Z",
 "followups_regrouped":true,
 "review2_reflagged":true,
