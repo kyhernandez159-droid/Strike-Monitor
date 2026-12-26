@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:30:30Z",
+"updated":"2026-12-26T10:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5388,20 +5388,6 @@
 ],
 "url":"https://t.me/kpszsu/106362",
 "text":"💣 КАБи на півночі Сумщини"
-},
-{
-"t":"2026-12-19T10:31:02+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8247",
-"text":"Отбой опасности атаки БПЛА в регионе!"
 },
 {
 "t":"2026-12-19T10:38:02+00:00",
@@ -60074,6 +60060,74 @@
 ],
 "url":"https://t.me/suspilnedonbas/48063",
 "text":"З-під завалів багатоповерхівки, зруйнованій сьогодні російською авіабомбою у Слов'янську, дістали жінку, повідомив начальник МВА Вадим Лях. Її госпіталізували. "
+},
+{
+"t":"2026-12-26T10:32:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216858",
+"text":"Ще два реактивних по ТОТ на Василівку"
+},
+{
+"t":"2026-12-26T10:30:20+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107637",
+"text":"🏍 Реактивний БпЛА на Дніпропетровщині південніше Павлограда в напрямку Дніпра"
+},
+{
+"t":"2026-12-26T10:30:20+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107637",
+"text":"🏍 Реактивний БпЛА на Дніпропетровщині південніше Павлограда в напрямку Дніпра"
+},
+{
+"t":"2026-12-26T10:31:28+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107638",
+"text":"🏍 Реактивний БпЛА з півночі курсом на Дніпро"
+},
+{
+"t":"2026-12-26T10:33:19+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107639",
+"text":"🏍 Реактивний БпЛА південніше Харкова курсом на захід"
 }
 ]
 }
