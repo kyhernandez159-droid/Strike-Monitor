@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T08:15:22Z",
+"updated":"2026-12-26T08:20:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113542,7 +113542,7 @@
 {
 "id":"suspilnezaporizhzhya/66769/zaporizhzhia",
 "first_t":"2026-12-26T08:09:09+00:00",
-"last_t":"2026-12-26T08:09:09+00:00",
+"last_t":"2026-12-26T08:18:28+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -113569,6 +113569,16 @@
 "lat":47.8143,
 "lon":35.0572
 }
+},
+{
+"ch":"vchasnoua",
+"id":166759,
+"t":"2026-12-26T08:18:28+00:00",
+"url":"https://t.me/vchasnoua/166759",
+"text":"😢 У Запоріжжі щонайменше четверо людей постраждали внаслідок російського удару по дев’ятиповерхівці\n\nЧерез влучання виникла пожежа з 7-го по 9-й поверхи. У квартирах можуть залишатися заблоковані люди, повідомили в ОВА.\n\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/X-trUm7DQVwJJYAG46ecUeXZNr5qImu7NrH_UjCVkxARIJ8o-o5gfebpRIN85jPvcPMeR4QL8R1ZknyKKM6KeDaOAG9Rd7yA9zdMEIFdcHgNL-MzULBMvVyYBldE-QGjek_AzmSzBGWYC5Tj2SVtgPEM8P6l4CYyX-NkosArokIoNKY10AP54trKWTNtIGjbcyydXpLPm4uU_8pEiOS4F_SWVnPC5DkWB8Nn_eN2IDGrZ3mWvtTh-37aSz7gVjZP6Oj4LYA2amsyti49gmJ2ZXm9XxtT9GsSYwn2_o_5SsbBpA_s-dcYMa-YGefzxcfIl7J_nOyfQjbaCeqTVzU8IA.jpg"
 }
 ],
 "district":"Khortytskyi",
@@ -113578,7 +113588,9 @@
 "lat":47.8143,
 "lon":35.0572
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
