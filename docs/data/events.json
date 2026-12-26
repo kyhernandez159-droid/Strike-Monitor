@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T19:50:21Z",
+"updated":"2026-12-26T19:55:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117370,7 +117370,7 @@
 {
 "id":"operatyvnohlep/249292/zaporizhzhia",
 "first_t":"2026-12-26T19:42:01+00:00",
-"last_t":"2026-12-26T19:43:35+00:00",
+"last_t":"2026-12-26T19:54:21+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117402,15 +117402,53 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/YdZEUBTie9IRTcNk_6HLGUBHW4dNqRcX19lp2nVWDqXW9Rmq3-gF7u7ESyOoc8VSZAa5SCNtvBaIMIT6kgpel8Y5eOS-MgYBYne9vgczQ8GeB6t59WdD10BVYS6zZPs3JO-2Iz3L5ALNF9nOdxBVE4PCQk12DNdzK6wxHcvQh14EIwld4AMZkhPRi3F8lfIi-ox6JhRRkGEN4WP-DordjZoTeNddgovtkm9htiMp7qFWFnr4Verm2opRHXY1U-rjaXFTJP-W8PYJp0ldHPWzEI_cZDcan6vLWaunbH4kE-kwRYwW7EL6MU6Plaj6qI6thgeasq8wSkqcOOqAuKa9GQ.jpg"
+},
+{
+"ch":"info_zp",
+"id":180625,
+"t":"2026-12-26T19:54:21+00:00",
+"url":"https://t.me/info_zp/180625",
+"text":"😱Ворог атакував багатоповерхівку у Хортицькому районі Запоріжжя.\n\nВнаслідок ворожого удару пошкоджено житловий будинок. На балконах 7-го, 8-го та 9-го поверхів виникла пожежа.\n\nІнформація щодо постраждалих уточнюється, — ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/uE8vtiITZR-OxYE2JLX2uFT9Cv8gVp1AMPf6hLzpYpTbkcrGhR2DUWjZ5dU9kaX113W9xpYnBA2C1LpDL-oGJQYVXuqpUh7j2zTazuHK4wvrLW25K0JGqevGP_pRqQtrBIUWCC4r_N9jaCTawLVzJqZkBkcP8BThRCK79d2b08w2PnQAJ6OVlamwvJlDbGN3OzeAwdOuSis-kvH3eJFB0Llhjr8CQIAMCEOVLWCs-IaSqn1oI1vm9TCbO26WWgqWwVsIkYMhckDZsojiF4UXAO8HBo3bHoNpDklxpivL_1nbgERoig54zWl9jDKlrN5F-4-ZlU5tjU6GTPCXCtfAFQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"zoda_gov_ua",
+"id":70397,
+"t":"2026-12-26T19:53:38+00:00",
+"url":"https://t.me/zoda_gov_ua/70397",
+"text":"Ворог атакував багатоповерхівку у Хортицькому районі Запоріжжя.\n\nВнаслідок ворожого удару пошкоджено житловий будинок. На балконах 7-го, 8-го та 9-го поверхів виникла пожежа.\n\nІнформація щодо постраждалих та наслідків атаки уточнюється.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/OLX7phyCIY0RJjZQdN8lZ9zsNV9B1DUoGjHicidGD5ZZFnh0w5WtobdfkpXG6kHmtRsYZfv0mwpce3wtVxfGdwYtYyFjg0M575V4sV8jCUWPTpg9MhSIpBC43wmUNa5DZTmWLpXOZc9icAMfcDMe7AKfA3CU8eRed3_adQNklettLj-HbS-FUgsikpL0LoejWtbmL1X26etT5VDfOpW4AJRH1Ov9FGWeHDVK-4VIhD-kZbvRFxd_UmpJUSwlDoenltV-lvnXnCdWDegBtvBPVGAoyTth7xBGrhnfu6wG7k0KHzgtVIfeFMYYRFf5pmrjww9ncD63CgSHEa9gQRCJHQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 }
 ],
-"district":null,
-"loc":null,
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
 "confirm":{
 "official":[
-"dsns_telegram"
+"dsns_telegram",
+"zoda_gov_ua"
 ],
-"sources":2
+"sources":4
 }
 }
 ]
