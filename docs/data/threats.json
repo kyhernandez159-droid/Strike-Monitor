@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:05:17Z",
+"updated":"2026-12-26T07:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,116 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T07:06:09+00:00",
-"region":"Rostov",
-"country":"RU",
-"city":null,
-"lat":47.8,
-"lon":40.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnenews/81270",
-"text":"Уночі дрони атакували Ростовську область РФ. Мер Ростова-на-Дону Слюсар повідомив, що внаслідок падіння безпілотника є «наслідки на землі», не уточнивши, про що"
-},
-{
-"t":"2026-12-19T07:06:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106319",
-"text":"🛵  БпЛА в напрямку м.Харків з півночі"
-},
-{
-"t":"2026-12-19T07:07:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163575",
-"text":"БпЛА на Харків\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-19T07:07:32+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108883",
-"text":"БпЛА в напрямку Харкова з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-19T07:08:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/243743",
-"text":"Загроза КАБ"
-},
-{
-"t":"2026-12-19T07:08:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210138",
-"text":"Біленьке під атакою ФПВ/ Молній"
-},
-{
-"t":"2026-12-19T07:09:48+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106320",
-"text":"🏍 Реактивний БпЛА  курсом на м.Кривий Ріг з півдня"
-},
-{
-"t":"2026-12-19T07:09:57+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77705",
-"text":"НАГАДУВАННЯ ТРИ РЕАКТИВНИХ❗️❗️❗️"
 },
 {
 "t":"2026-12-19T07:12:36+00:00",
@@ -60728,6 +60618,32 @@
 ],
 "url":"https://t.me/gusev_36/8307",
 "text":"Внимание! Уважаемые жители Воронежской области, на территории региона вновь объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели"
+},
+{
+"t":"2026-12-26T07:07:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216791",
+"text":"Виліз реактивний Новосергіївка"
+},
+{
+"t":"2026-12-26T07:08:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248867",
+"text":"🏍 БпЛА на Новослобідку"
 }
 ]
 }
