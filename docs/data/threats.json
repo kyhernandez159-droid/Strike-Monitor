@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:25:18Z",
+"updated":"2026-12-26T05:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,48 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T05:25:23+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Brovary",
-"lat":50.511,
-"lon":30.79,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106295",
-"text":"🏍 Реактивні БпЛА на Велику Димерку та Бровари на Київщині."
-},
-{
-"t":"2026-12-19T05:25:36+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23498",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
-},
-{
-"t":"2026-12-19T05:28:35+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106296",
-"text":"🏍 Реактивні БпЛА на Київ зі сходу."
 },
 {
 "t":"2026-12-19T05:33:05+00:00",
@@ -60180,6 +60138,132 @@
 ],
 "url":"https://t.me/operatyvnohlep/248810",
 "text":"КАБи летять на Веселий Гай"
+},
+{
+"t":"2026-12-26T05:26:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216719",
+"text":"КАБи пролітають східніше Омельника курсом до Жовтої Кручи"
+},
+{
+"t":"2026-12-26T05:29:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216724",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-26T05:26:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248817",
+"text":"КАБи повз Омельник на Жовту Кручу"
+},
+{
+"t":"2026-12-26T05:26:37+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107567",
+"text":"🏍 Львівщина: Реактивний БпЛА курсом на Броди."
+},
+{
+"t":"2026-12-26T05:27:16+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107568",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-26T05:27:16+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107568",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-26T05:28:48+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107569",
+"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Павлоград/Дніпро."
+},
+{
+"t":"2026-12-26T05:28:48+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107569",
+"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Павлоград/Дніпро."
+},
+{
+"t":"2026-12-26T05:27:22+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":"Lviv",
+"lat":49.839,
+"lon":24.029,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30937",
+"text":"Реактивний БпЛА курсом на Броди, повідомили у Повітряних силах."
 }
 ]
 }
