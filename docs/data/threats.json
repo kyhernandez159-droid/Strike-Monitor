@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:40:22Z",
+"updated":"2026-12-26T20:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,20 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T20:42:21+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106484",
-"text":"🏍 Чернігівщина: реактивні БпЛА на Остер"
 },
 {
 "t":"2026-12-19T20:46:54+00:00",
@@ -62141,6 +62127,68 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109379",
 "text":"Ковзанка під антидроновою сіткою — як на такий захист реагують жителі Харкова"
+},
+{
+"t":"2026-12-26T20:44:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217351",
+"text":"Реактивний повз Василівку на Червонодніпровку"
+},
+{
+"t":"2026-12-26T20:43:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/249335",
+"text":"Реактивний повз Кам'янське на Біленьке/Червонодніпровку"
+},
+{
+"t":"2026-12-26T20:43:59+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107784",
+"text":"🏍 Реактивний БпЛА в р-ні Дережні (Хмельниччина) у західному напрямку."
+},
+{
+"t":"2026-12-26T20:40:38+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81335",
+"text":"Летить курсом першого реактивного один в один\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T20:43:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81344",
+"text":"Березівський район \nНовий реактивний \nГуляївка\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
