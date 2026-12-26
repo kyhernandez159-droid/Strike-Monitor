@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T14:50:22Z",
+"updated":"2026-12-26T14:55:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115818,7 +115818,9 @@
 "lat":49.444,
 "lon":32.06,
 "targets":[
+"civilian",
 "energy",
+"industry",
 "residential",
 "transport"
 ],
@@ -115836,11 +115838,25 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134965,
+"t":"2026-12-26T14:51:04+00:00",
+"url":"https://t.me/astrapress/134965",
+"text":"Один человек пострадал при российской атаке в Черкассах, повреждена музыкальная школа. В Минобороны РФ заявили о поражении военного предприятия \n\n«После полудня враг атаковал областной центр реактивными БПЛА. На данный момент последствия зафиксированы в двух местах. В первом случае загорелось складское помещение частного предприятия. Ведется ликвидация пожара. В другом месте вражеская цель упала н",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/E3yA_PeLN_i3tw2_FsWaI8-EY-w7Z-shnMNTCKW0i07CVQqeIfXjBoqH8S2VaoXNLbDCv1DqQPgSVcxUEQLnvA2Gu7sDqPBDrUh65vy3SZvOdJ7yn8gUoC1Lx9jdNq-BtA4LTaBXdHuLAzffHRZaqU7lU_d5VtDdCqODwY7DvK8jNOg7obFPLnBW21W8H9nEdPF1Afc7zKAe-GTQRLr7VNiGfCtbusGCTq4fEvqCnsTlnYVGswUNJSH35e1rDLCLPiv8ETOLIOuBkcE5Q44we70whQqOX0BnuKK9EiJadZVX3cEVa18gd9_qV1pEZ_dTOtdyDGpqt7bOMrGMMV-3BQ.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"dsns_telegram/84030/region:Rivne",
