@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:45:41Z",
+"updated":"2026-12-26T11:50:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5446,20 +5446,6 @@
 "text":"Пуски КАБ курсом на Комишуваху"
 },
 {
-"t":"2026-12-19T11:46:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106381",
-"text":"🏍 Реактивні БпЛА на Запоріжжя."
-},
-{
 "t":"2026-12-19T11:47:42+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -5472,62 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T11:48:02+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Bila Tserkva",
-"lat":49.796,
-"lon":30.131,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106382",
-"text":"🏍 Біла Церква: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-19T11:48:34+00:00",
-"region":"Rostov",
-"country":"RU",
-"city":null,
-"lat":47.8,
-"lon":40.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnesumy/49959",
-"text":"Уночі дрони атакували Ростовську область РФ. Мер Ростова-на-Дону Слюсар повідомив, що внаслідок падіння безпілотника «є наслідки на землі», не уточнивши, про що"
-},
-{
-"t":"2026-12-19T11:48:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210377",
-"text":"БпЛА над Кушугумом"
-},
-{
-"t":"2026-12-19T11:50:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243908",
-"text":"Пара FPV Піски"
 },
 {
 "t":"2026-12-19T11:51:54+00:00",
@@ -60494,6 +60424,90 @@
 ],
 "url":"https://t.me/kpszsu/107673",
 "text":"🛵 БпЛА над Києвом повернувся в р-н Нижніх Садів."
+},
+{
+"t":"2026-12-26T11:49:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66783",
+"text":"Реактивні БпЛА на Запоріжжя, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-26T11:46:37+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107674",
+"text":"🏍 Реактивний БпЛА з Київщини на північ Житомирщини західним курсом."
+},
+{
+"t":"2026-12-26T11:46:37+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107674",
+"text":"🏍 Реактивний БпЛА з Київщини на північ Житомирщини західним курсом."
+},
+{
+"t":"2026-12-26T11:49:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107677",
+"text":"🏍 Реактивні БпЛА на м. Запоріжжя."
+},
+{
+"t":"2026-12-26T11:49:36+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107678",
+"text":"🏍 Реактивний БпЛА на Черкаси з півдня"
+},
+{
+"t":"2026-12-26T11:50:07+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78356",
+"text":"❗️Реактивний БпЛА на Черкаси з півдня, повідомили у Повітряних силах."
 }
 ]
 }
