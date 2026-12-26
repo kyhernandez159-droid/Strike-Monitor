@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T04:15:20Z",
+"updated":"2026-12-26T04:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5166,20 +5166,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/243656",
 "text":"Пуски КАБ вектором на Комишуваху"
-},
-{
-"t":"2026-12-19T04:17:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243657",
-"text":"По 🏍 БпЛА\nНовогупалівка \nУділенське"
 },
 {
 "t":"2026-12-19T04:18:12+00:00",
@@ -60026,6 +60012,118 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80442",
 "text":"Новий реактивний \nТихе\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T04:15:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248769",
+"text":"🏍 БпЛА на Гнаровське з Півночі"
+},
+{
+"t":"2026-12-26T04:16:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248770",
+"text":"🏍 БпЛА на Кушугум/Балабине"
+},
+{
+"t":"2026-12-26T04:16:24+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107546",
+"text":"🏍 Реактивний БпЛА на Черкащині, повз Монастирище в напрямку Вінниччини (Дашів/Немирів)."
+},
+{
+"t":"2026-12-26T04:16:24+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107546",
+"text":"🏍 Реактивний БпЛА на Черкащині, повз Монастирище в напрямку Вінниччини (Дашів/Немирів)."
+},
+{
+"t":"2026-12-26T04:17:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107547",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-26T04:18:54+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107548",
+"text":"🏍 Реактивний БпЛА з Житомирщини на Рівненщину, курсом на Сарни."
+},
+{
+"t":"2026-12-26T04:18:54+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107548",
+"text":"🏍 Реактивний БпЛА з Житомирщини на Рівненщину, курсом на Сарни."
+},
+{
+"t":"2026-12-26T04:19:19+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107549",
+"text":"💣 КАБи на Харківщину."
 }
 ]
 }
