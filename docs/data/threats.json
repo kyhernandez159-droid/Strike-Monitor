@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T17:40:20Z",
+"updated":"2026-12-26T17:45:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5598,34 +5598,6 @@
 ],
 "url":"https://t.me/kpszsu/106440",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-19T17:40:45+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8251",
-"text":"Внимание! Бутурлиновский, Калачеевский и Ольховатский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в "
-},
-{
-"t":"2026-12-19T17:44:51+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Korosten",
-"lat":50.951,
-"lon":28.639,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106448",
-"text":"🏍 Житомирщина: реактивний БпЛА повз Коростень курсом на захід"
 },
 {
 "t":"2026-12-19T17:45:40+00:00",
@@ -60660,6 +60632,88 @@
 ],
 "url":"https://t.me/ivan_fedorov_zp/49567",
 "text":"Разом із Міністром оборони Євгенієм Хмарою відвідали командний пункт тактичної групи протиповітряної оборони в Запорізькій області.\n\nРосіяни тероризують Запоріж"
+},
+{
+"t":"2026-12-26T17:41:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217167",
+"text":"СУчки на пуск КАБів в напрямку Покровське"
+},
+{
+"t":"2026-12-26T17:42:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249184",
+"text":"Знову загроза КАБів"
+},
+{
+"t":"2026-12-26T17:43:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249185",
+"text":"КАБи на Самійлівку/Новомиколаївку"
+},
+{
+"t":"2026-12-26T17:44:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107741",
+"text":"🚀КАБи на Запоріжжя(область), курс на Дніпропетровщину."
+},
+{
+"t":"2026-12-26T17:44:26+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107741",
+"text":"🚀КАБи на Запоріжжя(область), курс на Дніпропетровщину."
+},
+{
+"t":"2026-12-26T17:43:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81169",
+"text":"Подільський район \nПокровка один реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
