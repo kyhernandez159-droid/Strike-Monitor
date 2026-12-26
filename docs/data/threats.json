@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T19:30:32Z",
+"updated":"2026-12-26T19:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5682,20 +5682,6 @@
 ],
 "url":"https://t.me/kpszsu/106454",
 "text":"💣 КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-19T19:31:54+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106471",
-"text":"🏍 Реактивний БпЛА на Рівненщині, курсом на Дубно/Млинів"
 },
 {
 "t":"2026-12-19T19:36:56+00:00",
@@ -61470,6 +61456,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/217264",
 "text":"Ще Реактивний з Дніпропетровщини на Долинське"
+},
+{
+"t":"2026-12-26T19:34:31+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107774",
+"text":"🏍 Реактивні БпЛА на Миколаїв"
+},
+{
+"t":"2026-12-26T19:35:34+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81382",
+"text":"Реактивні БпЛА на Миколаїв — Повітряні сили ЗСУ"
 }
 ]
 }
