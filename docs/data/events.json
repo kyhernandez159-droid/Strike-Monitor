@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:50:34Z",
+"updated":"2026-12-26T21:55:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117768,14 +117768,17 @@
 {
 "id":"operatyvnohlep/249346/zaporizhzhia",
 "first_t":"2026-12-26T21:02:25+00:00",
-"last_t":"2026-12-26T21:33:46+00:00",
+"last_t":"2026-12-26T21:54:06+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"energy",
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -117834,6 +117837,22 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81687,
+"t":"2026-12-26T21:54:06+00:00",
+"url":"https://t.me/suspilnenews/81687",
+"text":"Російські війська атакували багатоповерхівку у Хортицькому районі Запоріжжя. Внаслідок удару виникла пожежа на сьомому, восьмому та дев'ятому поверхах. 48-річна жінка отримала поранення. Їй надають необхідну медичну допомогу.\n\nТакож через атаку знеструмлено Хортицький район Запоріжжя та частково Запорізький район. Загалом понад 50 тисяч споживачів залишилися без електропостачання, повідомив т.в.о.",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ga42nLRm-6rf_ZYK6RFAjzKILbYopNrPhJ3YqdJZ1XhHWp3LprItkyI9rxVVOl4EmcWNaeEMNYuRxJIJcbmZ1uxSTRAT2TE80fhwPiCJ79aUWYcfsolQkuWDdurBDLvKpzUJgSjnXKoG9M687PRFPysT0npWhuADkEAg0E9A6Q7bqFuOMq3sVsF86R6Uv1P3TJlNMAQMeX-JKeYH3EukRcgy3U7lsJm7415k9aksZdb2w89A-JMOHoPJj9NkgaqmeMvn5bybux2-gqnvAPNF7nxkAv0YfMT4MKhb9YgXLM2KuiuJ37PptAP6KnZH2EbtC_h_0Vqia4H3GLt-gujKBw.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 }
 ],
 "district":"Khortytskyi",
@@ -117847,7 +117866,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":5
+"sources":6
 }
 },
 {
