@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:25:18Z",
+"updated":"2026-12-26T07:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5334,58 +5334,6 @@
 "text":"Пуск КАБ з під Токмаку Вектор Оріхів"
 },
 {
-"t":"2026-12-19T07:25:24+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106326",
-"text":"🏍 Чернігівщина: реактивний БпЛА курсом на Любеч/ Славутич"
-},
-{
-"t":"2026-12-19T07:26:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210155",
-"text":"+ 1 реактивний з Донецька курсом Гуляйполе"
-},
-{
-"t":"2026-12-19T07:27:28+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77771",
-"text":"НАРАЗІ ДВА РЕАКТИВНИХ У НАС\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-19T07:27:50+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106327",
-"text":"🛵 Суми: БпЛА з півночі"
-},
-{
 "t":"2026-12-19T07:28:40+00:00",
 "region":"Kharkiv",
 "country":"UA",
@@ -5398,20 +5346,6 @@
 ],
 "url":"https://t.me/kpszsu/106328",
 "text":"💣 КАБи на сході Харківщини"
-},
-{
-"t":"2026-12-19T07:29:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210156",
-"text":"Фпв на Автовокзал"
 },
 {
 "t":"2026-12-19T07:30:32+00:00",
@@ -60574,6 +60508,48 @@
 ],
 "url":"https://t.me/kpszsu/107600",
 "text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2026-12-26T07:26:42+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107601",
+"text":"🏍 Реактивний БпЛА із заходу Черкащини на Вінниччину."
+},
+{
+"t":"2026-12-26T07:26:42+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107601",
+"text":"🏍 Реактивний БпЛА із заходу Черкащини на Вінниччину."
+},
+{
+"t":"2026-12-26T07:26:09+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnekherson/85900",
+"text":"Україна щойно приєдналася до клубу країн, які мають балістичні ракети. До нього входять 13 держав, – Fire Point."
 }
 ]
 }

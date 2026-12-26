@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:25:18Z",
+"updated":"2026-12-26T07:30:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112170,7 +112170,8 @@
 "text":"❗️Після опівночі ворог атакував безпілотником Синельниківський район — ДніпроОВА \n\nУ Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120497"
 }
 ],
 "district":null,
@@ -112676,7 +112677,8 @@
 "role":"regional",
 "media":null,
 "thumb":null,
-"heard":true
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76075"
 },
 {
 "ch":"dnepr_operativ",
@@ -112686,7 +112688,8 @@
 "text":"❗️Масштабна пожежа на лівому березі міста після ранкового вибуху\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120502"
 }
 ],
 "district":null,
@@ -113090,14 +113093,16 @@
 {
 "id":"dnepr_operativ/120503/dnipro",
 "first_t":"2026-12-26T07:24:46+00:00",
-"last_t":"2026-12-26T07:24:46+00:00",
+"last_t":"2026-12-26T07:28:52+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
 "country":"UA",
 "lat":48.465,
 "lon":35.046,
-"targets":[],
+"targets":[
+"industry"
+],
 "weapons":[],
 "reports":[
 {
@@ -113108,7 +113113,165 @@
 "text":"🔴 Жах! Фото з місця ранкової атаки по Дніпру. Вирує сильна пожежа. \n\nРятувальники вже приборкують полумʼя.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/cG4YZrSSO90oyV12GnPQfOYhIWtAh4lqNJovpHUzAg8W4Fp7Rt1FOoveN3ERPSRb4RW9VE14Cr1p6Z0VVYwEZHXElmzWmIuSBBCpsdY2-ss_EjSQiG0FotdRGEhKcdF5t8OQfW8sVD9otjbqmJb9O6Dl0dvAZRssd4zRKncpCiAFb3BhLLS3AF8HQM2FE5PXXDLNrVycmCPwkkElBHScqqlJB2qjE6-56cfhT7jRKGem8xWT8yMGLLhaVMqVumxSMg_TXTS2QQ2DE0WKCj2ecV9u3FUwqHqNhKOaz6BZoUG0cO_lMMFYRzDzH60VaC9kM4GQQom5m_gbVuAHEPLESg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/cG4YZrSSO90oyV12GnPQfOYhIWtAh4lqNJovpHUzAg8W4Fp7Rt1FOoveN3ERPSRb4RW9VE14Cr1p6Z0VVYwEZHXElmzWmIuSBBCpsdY2-ss_EjSQiG0FotdRGEhKcdF5t8OQfW8sVD9otjbqmJb9O6Dl0dvAZRssd4zRKncpCiAFb3BhLLS3AF8HQM2FE5PXXDLNrVycmCPwkkElBHScqqlJB2qjE6-56cfhT7jRKGem8xWT8yMGLLhaVMqVumxSMg_TXTS2QQ2DE0WKCj2ecV9u3FUwqHqNhKOaz6BZoUG0cO_lMMFYRzDzH60VaC9kM4GQQom5m_gbVuAHEPLESg.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120503"
+},
+{
+"ch":"dnipropetrovskaODA",
+"id":34284,
+"t":"2026-12-26T07:28:52+00:00",
+"url":"https://t.me/dnipropetrovskaODA/34284",
+"text":"❗️Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства.  \n\nНа місці працюють надзвичайники. Триває ліквідація пожежі.",
+"role":"official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34284"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"dnipropetrovskaODA"
+],
+"sources":2
+}
+},
+{
+"id":"eyes_everywhere_ua/216797/zaporizhzhia",
+"first_t":"2026-12-26T07:28:15+00:00",
+"last_t":"2026-12-26T07:29:45+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":216797,
+"t":"2026-12-26T07:28:31+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216797",
+"text":"Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя \n\nЧерез влучання зайнялась пожежа від 7 по 9 поверх. \n\nПопередньо, у квартирах можуть бути заблоковані люди.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/MoDxgNYpljjcRe80n9cyns29rg1pn6-9DsF9S1DxpQJZTbq1KibYY_MHWJGZc4s_LEnAbc6ijTmiurq2-sG7w8TGzedOuPcUM89TK4iqT7ZBWQdpV9fjGd5RjGLacZA_f9t-E4SaY4U6Z1t4QfvPoT7jP1aD3ZnxDmEM9cR9iWxoWsJfDl6U651h9ZvRIsxZPHgapmIfdNEo3hOoWVMLMqBRFTaqRpW6CYbMcyNWpd3UzwyhA45DyG310WPG3pEHlk80eVC1w3i3-3-kj88jibbFBzscHiW6jBnQtiQI6avaMyTp9v6EkVuRWJZ_SPlpmrZGDfBsNxeI_YkDGF_56Q.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"operatyvnohlep",
+"id":248870,
+"t":"2026-12-26T07:29:45+00:00",
+"url":"https://t.me/operatyvnohlep/248870",
+"text":"Ворог вдарив по 9-поверхівці в Хортицькому районі Запоріжжя. Пожежа охопила 7–9 поверхи. Можливі заблоковані люди в квартирах – ЗОВА\n\n@prozaporizhzhia",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vDSS6XQZ6RM-A417N0BqJrH8Geh27D1HQAwQx75VKoHK_QHPK3CydLUyBxmUg-aegkdJMS2XLp3Ty2dUkvuhpRbVnRm3EHvwUIvJs210X2nIeGJDJUYVomv1iSOV38DyqD9M-CMvIh2k5vDs5KPqViJWsK_cGSGXalfLJHOZnxQS5wSGUeUKPNCzXN-TU7P8EqZqbxjko4OM3C7TXxcC8CAtL_yikfenDUKU5lyLR5MBrqIVeBYsRheBfSvKhqFW-YQ7nH03w1KcS61HBD9Jg0M2UJs32h_VCUxj1DJ6Qm9v1iajLR6feSciw2cKV0qf5O46myB5L0DkJq7YjlPkdg.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"info_zp",
+"id":180543,
+"t":"2026-12-26T07:28:51+00:00",
+"url":"https://t.me/info_zp/180543",
+"text":"❗ Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя \n\nЧерез влучання зайнялась пожежа від 7 по 9 поверх. \n\nПопередньо, у квартирах можуть бути заблоковані люди, - ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/rzkcaqiH1MwI7in7EoroUozMubvLC2RYz41LMTutMl4SPCe9PC9gC-N5PHeJOGkdHDRPR3xctQcT56Gr2_leVd7ylJqnpFdASQNLFCiL12HO9mGoxWrPylTxRBeSsOZqzgLBp4A2TiOeQlcy-779UBv0FI84iqeO0nczCIAVCKshf_pIquNiG8hE77EVPMak_u7VpovhOX9giHGPJgjhsUG9tb_OIexLR7sD9lzUQlbY0knThzB907eVQVolchk-kHYaNa1S4wBD2YmckIH_DfQs0SkRdnVskQ2UhxH5qmyeXfo_OX_rDBJ4NGPIB8QFMbFWrU2BdtFhb9ThMzg8mg.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"zoda_gov_ua",
+"id":70364,
+"t":"2026-12-26T07:28:15+00:00",
+"url":"https://t.me/zoda_gov_ua/70364",
+"text":"Ворог вдарив по 9-поверхівці у Хортицькому районі Запоріжжя \n\nЧерез влучання зайнялась пожежа від 7 по 9 поверх. \n\nПопередньо, у квартирах можуть бути заблоковані люди.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/QvSqzNHTAPKLZVzaf6uIupLOcavMqDlXpnzHLFkp1ViMeercU7kmIGDRwWaRvc5RUG9luGoMar2rgYQB_UybQx2m_EFnYU8-etTOHcB3R2MmVU4Vit02fcc48m7VelKmx2A120elsuev4F3PjCpSpj6eBbDH6wkcQA5_Gn6QVVZe5pmFZnav5fliX_Z6XRKzAPiVGgyj_7QrvyBtvORZq97EyrJUGjFOWxhL8iz06tmTDfAlaquG3t_GybvL6YeWxmKVD0tpOYe-i-oeNltKQMTagEuL8lN7V5wFxDvZjbQRDN3tnDkFKIatU2tKqcVghjxmupWe0S3XQdDoBTAUrQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5698,
+"t":"2026-12-26T07:29:41+00:00",
+"url":"https://t.me/ProZaporizhzhia/5698",
+"text":"Ворог вдарив по 9-поверхівці в Хортицькому районі Запоріжжя. Пожежа охопила 7–9 поверхи. Можливі заблоковані люди в квартирах – ЗОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/RwtsG47VTn2fzdXd5xYvoEX5yolovKbQpDaXAGoTvxWA8yORMqSfpw4F0mJDU8jUUD1qGqOyMVWlpvMnCMPvm7kkDZqsDKxqFKhI1FaZdbMMRRgOfqYBF2hkdw9T0OWJ5DjCeacIUQ50ZcEHcC45o6XlnsC8edhmcz-eRi8mKTye6M7PKfUPRPPkSY9ljY5QhDiNIH6i_3ZZNz3PyPZbVVEoPZz0T0qZ1fSuA92gVoHZUu-gsBnDRnW0_6V8MLYIzMFO79LOwcnyfzY5vRgk4zGOabbibH_7zWAbJQk_WRd4pV6iArhB-I9kCByiwZbNRtqlqiO20dN-Rn7yJJcI3w.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":5
+}
+},
+{
+"id":"dnepr_operativ/120504/dnipro",
+"first_t":"2026-12-26T07:29:43+00:00",
+"last_t":"2026-12-26T07:29:43+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":120504,
+"t":"2026-12-26T07:29:43+00:00",
+"url":"https://t.me/dnepr_operativ/120504",
+"text":"❗️Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. - ДніпроОВА \n\nНа місці працюють надзвичайники. Триває ліквідація пожежі.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120504"
 }
 ],
 "district":null,
