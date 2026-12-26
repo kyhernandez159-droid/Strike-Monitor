@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:10:24Z",
+"updated":"2026-12-26T21:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,48 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T21:10:50+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106493",
-"text":"🏍 Реактивний БпЛА на заході Хмельниччини повз Теофіполь, курс на північ Тернопільщини."
-},
-{
-"t":"2026-12-19T21:10:50+00:00",
-"region":"Ternopil",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":25.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106493",
-"text":"🏍 Реактивний БпЛА на заході Хмельниччини повз Теофіполь, курс на північ Тернопільщини."
-},
-{
-"t":"2026-12-19T21:11:55+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106494",
-"text":"🛵 Сумщина: ударні БпЛА курсом на Путивль"
 },
 {
 "t":"2026-12-19T21:15:30+00:00",
@@ -62375,6 +62333,86 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/217376",
 "text":"Реактивний на Дніпропетровщині на Смоляне/Долинське"
+},
+{
+"t":"2026-12-26T21:11:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217378",
+"text":"Реактивний на Смоляне"
+},
+{
+"t":"2026-12-26T21:12:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217379",
+"text":"Реактивний повз Долинське на Бабурку/Мостозагін"
+},
+{
+"t":"2026-12-26T21:11:21+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107789",
+"text":"🏍 Реактивний БпЛА на Коростень з півночі."
+},
+{
+"t":"2026-12-26T21:12:32+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107790",
+"text":"🏍 Реактивний БпЛА в р-ні Летичева у напрямку Хмельницького."
+},
+{
+"t":"2026-12-26T21:13:25+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107791",
+"text":"🏍 Реактивний БпЛА в у напрямку Києва із заходу.."
+},
+{
+"t":"2026-12-26T21:13:53+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107792",
+"text":"🏍 Реактивний БпЛА на Одесу з півночі"
 }
 ]
 }

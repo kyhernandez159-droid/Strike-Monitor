@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:10:24Z",
+"updated":"2026-12-26T21:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117768,7 +117768,7 @@
 {
 "id":"operatyvnohlep/249346/zaporizhzhia",
 "first_t":"2026-12-26T21:02:25+00:00",
-"last_t":"2026-12-26T21:02:25+00:00",
+"last_t":"2026-12-26T21:13:59+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117788,11 +117788,26 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"zoda_gov_ua",
+"id":70398,
+"t":"2026-12-26T21:13:59+00:00",
+"url":"https://t.me/zoda_gov_ua/70398",
+"text":"48-річна жінка постраждала внаслідок ворожої атаки на Запоріжжя.\n\nЇй надають необхідну медичну допомогу.\n\nТакож зафіксовано ще дві локації ворожих влучань. Пошкоджено скління будівель, на місцях виникли пожежі.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":2
+}
 }
 ]
 }
