@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T23:50:20Z",
+"updated":"2026-12-26T23:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117917,6 +117917,17 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilnenews",
+"id":81690,
+"t":"2026-12-26T23:54:01+00:00",
+"url":"https://t.me/suspilnenews/81690",
+"text":"У Слов’янську на Донеччині внаслідок російського авіаудару загинула жінка, ще одного чоловіка врятували з-під завалів, повідомили в ДСНС.\n\nУдар частково зруйнував п’ятиповерховий житловий будинок. Надзвичайники дістали з-під завалів чоловіка та передали його медикам, а також виявили тіло загиблої жінки. Ще трьом постраждалим надали домедичну допомогу.\n\nАварійно-рятувальні роботи завершені.\n\nФото: ",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/IwNtNtzZnhAjkFSxJPzyLoaVe2G8hik5op0Sx6HnKdTLhUPQdysByxgKSl7Ch1MfHnGxFYYux89oIl5AeLoSB_la7NdLSFy0r11XejJ1Gpbv116Aes5jk9HAi51GKWq6FbM-Jf6jr2d4EwrAReBs3SGj7I2N9hkgJpU34YiFzhbqHtF6ObrGC8QJqFQJjVO0QB5jMYssbjW6-4ceC_scLYa6mMIQX-ghBSPYSAENeN5k5lIF9fCbdk3oIzUYhDiEtoP-3X6I6849O6fvOPXoQymZf3jv1uAVnaryd1u1G9j8WEky5wFJIJO9TJEEQULmlIb1J8YlOv4QOZbjN8KyQw.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -117925,9 +117936,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 },
-"followups":1
+"followups":2
 },
 {
 "id":"suspilnelviv/30958/lviv",
