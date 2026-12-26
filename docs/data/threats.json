@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T03:00:28Z",
+"updated":"2026-12-26T03:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5082,62 +5082,6 @@
 ],
 "url":"https://t.me/kpszsu/106244",
 "text":"🚀КАБи на Донеччину."
-},
-{
-"t":"2026-12-19T03:02:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243599",
-"text":"Біленьке/Мар'ївка уважно по FPV"
-},
-{
-"t":"2026-12-19T03:03:03+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106248",
-"text":"🏍 Реактивний БпЛА на Турійськ зі сходу на Волині."
-},
-{
-"t":"2026-12-19T03:04:01+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106249",
-"text":"🏍 Реактивні БпЛА на півдні Черкащини та Полтавщини, курс на захід."
-},
-{
-"t":"2026-12-19T03:04:01+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106249",
-"text":"🏍 Реактивні БпЛА на півдні Черкащини та Полтавщини, курс на захід."
 },
 {
 "t":"2026-12-19T03:05:21+00:00",
@@ -60065,6 +60009,46 @@
 ],
 "url":"https://t.me/kpszsu/107527",
 "text":"🏍 Київщина: реактивний БпЛА повз Красятичі курсом на Житомирщину"
+},
+{
+"t":"2026-12-26T03:01:20+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216622",
+"text":"Реактивний з Херсонщини на Дніпрорудне"
+},
+{
+"t":"2026-12-26T03:03:16+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107528",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Немирів."
+},
+{
+"t":"2026-12-26T03:04:14+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107529",
+"text":"🏍 Харківщина: Реактивні БпЛА курсом на Барвінкове"
 }
 ]
 }

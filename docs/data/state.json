@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216621,
+"eyes_everywhere_ua":216622,
 "operatyvnohlep":248759,
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107527,
+"kpszsu":107529,
 "suspilnenews":81616,
 "astrapress":134912,
 "zoda_gov_ua":70363,
@@ -346,9 +346,20 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T03:00:28Z",
+"last_run":"2026-12-26T03:05:20Z",
 "errors":[
-"operatyvnohlep: The read operation timed out"
+"suspilnemykolaiv: HTTP Error 502: Bad Gateway",
+"suspilnepoltava: HTTP Error 502: Bad Gateway",
+"poltavskaODA: HTTP Error 502: Bad Gateway",
+"suspilnecherkasy: HTTP Error 502: Bad Gateway",
+"suspilnelviv: HTTP Error 502: Bad Gateway",
+"belgorod01: HTTP Error 502: Bad Gateway",
+"kurskadm: HTTP Error 502: Bad Gateway",
+"AMK_Mapping: HTTP Error 502: Bad Gateway",
+"Sumy_news_ODA: HTTP Error 502: Bad Gateway",
+"VadymFilashkin: HTTP Error 502: Bad Gateway",
+"suspilnedonbas: HTTP Error 502: Bad Gateway",
+"vchasnoua: HTTP Error 502: Bad Gateway"
 ],
 "firms_last":"2026-12-26T02:20:24Z",
 "archive_queue":[],
