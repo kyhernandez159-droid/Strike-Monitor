@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:00:32Z",
+"updated":"2026-12-26T11:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114517,6 +114517,45 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66776/zaporizhzhia",
+"first_t":"2026-12-26T11:00:06+00:00",
+"last_t":"2026-12-26T11:00:06+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66776,
+"t":"2026-12-26T11:00:06+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66776",
+"text":"До шести зросла кількість поранених унаслідок російської атаки по Хортицькому району Запоріжжя 26 грудня. \n\nСеред постраждалих — троє чоловіків, дві жінки та одна дитина, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/U_fYjYs6plTs1cFQXS-K8ckJcJ_axz9V3Rm2M08gOxpKAx6eqKGtP3ebbpYxrq7Eef1VS7RzsHeo_3AFQASZZH1r2PCTfeDb_oVS6Jj7wV1LYmIAn2c8s5cmjwblwdTdJEHG9q6fpfFd7ieWBXfzx2U3WgkMdZZvTXl0i0Go4BVNKyyN9f8M0QipghAZN5EV1bk1j9VB6-e_hGOQJ8pWAAdfZebzJI7ZHGVnuXVxCcWwPeIqFM7afMB-U-kPmjUffO5NxUd7SWskfLkifd9m_EaLR9qFHn4emIfqFJfB30lTdOz6il6VaEkqrHcR-MDLp5WfmXsD-M93Srjt0RlAqQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
 "confirm":{}
 }
 ]

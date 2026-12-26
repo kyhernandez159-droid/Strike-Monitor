@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:00:32Z",
+"updated":"2026-12-26T11:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5402,62 +5402,6 @@
 ],
 "url":"https://t.me/kpszsu/106370",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-19T11:00:33+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108903",
-"text":"БпЛА курсом на Циркуни — Повітряні сили"
-},
-{
-"t":"2026-12-19T11:02:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210332",
-"text":"ГЕС фпв"
-},
-{
-"t":"2026-12-19T11:04:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106372",
-"text":"🏍 Запоріжжя: Реактивні БпЛА курсом на Вільнянськ/Запоріжжя."
-},
-{
-"t":"2026-12-19T11:05:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243862",
-"text":"Акустично FPV в районі Станіславського/Силова"
 },
 {
 "t":"2026-12-19T11:15:36+00:00",
@@ -60306,6 +60250,58 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80792",
 "text":"Лиманка реактивный1, 20 км берег"
+},
+{
+"t":"2026-12-26T11:01:39+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107656",
+"text":"🏍 Реактивний БпЛА на захід від Миколаєва північним курсом"
+},
+{
+"t":"2026-12-26T11:00:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80797",
+"text":"411, реактивный теряет свою высоту\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T11:01:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80798",
+"text":"Бурлача, 411, Лиманка будет падать реактивный \nЧЕРНОМОРКА УКРЫТИЕ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T11:02:10+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81353",
+"text":"Реактивний БпЛА на захід від Миколаєва північним курсом — Повітряні сили ЗСУ"
 }
 ]
 }
