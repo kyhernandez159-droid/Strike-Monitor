@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T17:05:20Z",
+"updated":"2026-12-26T17:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60668,6 +60668,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81377",
 "text":"Реактивні БпЛА на півдні Миколаївщини, курс на північ — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-26T17:07:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107727",
+"text":"🏍 Реактивний БпЛА в напрямку м. Запоріжжя з півдня"
+},
+{
+"t":"2026-12-26T17:08:08+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107728",
+"text":"🏍 Київщина: реактивний БпЛА у напрямку Тетіва з півдня."
+},
+{
+"t":"2026-12-26T17:09:07+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107729",
+"text":"🏍 Реактивний БпЛА в р-ні Вапнярки (Вінниччина) курс західний"
 }
 ]
 }
