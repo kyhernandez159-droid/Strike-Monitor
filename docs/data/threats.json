@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:05:29Z",
+"updated":"2026-12-26T12:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60436,6 +60436,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80840",
 "text":"Саме так два нових реактивних⚠️⚠️⚠️"
+},
+{
+"t":"2026-12-26T12:05:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217017",
+"text":"Ще пуски КАБ східніше Токмаку курсом на Таврійське"
+},
+{
+"t":"2026-12-26T12:05:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249036",
+"text":"Ще пуски КАБів на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-26T12:07:23+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80859",
+"text":"З коси 3РШ,попередньо на Очаків реактивні"
 }
 ]
 }
