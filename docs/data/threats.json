@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:15:35Z",
+"updated":"2026-12-26T06:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,48 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T06:16:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210097",
-"text":"Невстановлений БпЛА на Високогірне із заходу"
-},
-{
-"t":"2026-12-19T06:18:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210099",
-"text":"Невстановлений БпЛА від Канівського курс Розумівка"
-},
-{
-"t":"2026-12-19T06:19:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243718",
-"text":"Невстановлений БпЛА на Осіпок летить"
 },
 {
 "t":"2026-12-19T06:20:36+00:00",
@@ -60594,6 +60552,70 @@
 ],
 "url":"https://t.me/kpszsu/107582",
 "text":"🏍 Реактивний БпЛА курсом на Рівне."
+},
+{
+"t":"2026-12-26T06:17:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248841",
+"text":"🏍 БпЛА на Комишуваху"
+},
+{
+"t":"2026-12-26T06:18:48+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":"Lutsk",
+"lat":50.747,
+"lon":25.325,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107583",
+"text":"🏍 Реактивний БпЛА курсом на Луцьк."
+},
+{
+"t":"2026-12-26T06:16:59+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80582",
+"text":"Садове чує реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T06:17:42+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80588",
+"text":"ПИШУ ПРО ОДИН РЕАКТИВНИЙ. ДРУГИЙ ЛОКАЦІЙНО ВТРАЧЕНО\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T06:19:59+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80594",
+"text":"Плахтіївка носом на вас реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
