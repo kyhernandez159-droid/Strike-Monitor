@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T04:55:19Z",
+"updated":"2026-12-26T05:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5236,46 +5236,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210007",
 "text":"Пуск КАБ з під Токмаку на Одарівку"
-},
-{
-"t":"2026-12-19T04:57:22+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":"Lutsk",
-"lat":50.747,
-"lon":25.325,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106285",
-"text":"🏍 Реактивні БпЛА у напрямку Луцька з півночі."
-},
-{
-"t":"2026-12-19T04:58:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106286",
-"text":"🏍 Реактивні БпЛА над Запоріжжям. Перебувайте в укриттях!"
-},
-{
-"t":"2026-12-19T04:59:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210062",
-"text":"По реактивних \n1 Володимирівське \n1 Зелений"
 },
 {
 "t":"2026-12-19T05:03:18+00:00",
@@ -60146,6 +60106,18 @@
 ],
 "url":"https://t.me/kpszsu/107559",
 "text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморськ"
+},
+{
+"t":"2026-12-26T04:55:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216682",
+"text":"Ще один реактивний з півдня до Ясної Поляни"
 }
 ]
 }
