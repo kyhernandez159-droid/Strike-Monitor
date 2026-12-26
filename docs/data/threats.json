@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:10:20Z",
+"updated":"2026-12-26T20:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5724,20 +5724,6 @@
 ],
 "url":"https://t.me/kpszsu/106475",
 "text":"💣 КАБи на північ Харківщини"
-},
-{
-"t":"2026-12-19T20:13:01+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106476",
-"text":"🏍 Чернігів: реактивний БпЛА в напрямку міста"
 },
 {
 "t":"2026-12-19T20:14:50+00:00",
@@ -61957,6 +61943,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/249317",
 "text":"Локаційно чисто наразі по БпЛА над містом"
+},
+{
+"t":"2026-12-26T20:09:50+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217326",
+"text":"1 Шахед з Дніпропетровщини на Долинське"
+},
+{
+"t":"2026-12-26T20:10:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217327",
+"text":"Ще 1-2 Шахеда З Дніпропетровщини на Смоляне/Долинське"
+},
+{
+"t":"2026-12-26T20:12:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217328",
+"text":"1 Шахед через Долинське на Хортицький"
+},
+{
+"t":"2026-12-26T20:14:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217329",
+"text":"1 Шахед Новослобідка/Бабурка"
 }
 ]
 }
