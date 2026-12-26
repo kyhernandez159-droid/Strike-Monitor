@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T02:25:19Z",
+"updated":"2026-12-26T02:30:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111741,6 +111741,38 @@
 "VA_Kyiv"
 ],
 "sources":2
+}
+},
+{
+"id":"VA_Kyiv/23623/kyiv",
+"first_t":"2026-12-26T02:29:08+00:00",
+"last_t":"2026-12-26T02:29:08+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"VA_Kyiv",
+"id":23623,
+"t":"2026-12-26T02:29:08+00:00",
+"url":"https://t.me/VA_Kyiv/23623",
+"text":"Наразі відомо по 11 постраждалих внаслідок ворожої атаки.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"VA_Kyiv"
+]
 }
 }
 ]
