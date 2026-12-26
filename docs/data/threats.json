@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T17:35:20Z",
+"updated":"2026-12-26T17:40:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5598,46 +5598,6 @@
 ],
 "url":"https://t.me/kpszsu/106440",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-19T17:37:59+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106447",
-"text":"🏍 Полтавщина: реактивний БпЛА курсом на Диканьку/Полтаву"
-},
-{
-"t":"2026-12-19T17:38:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210843",
-"text":"Реактивний далі ВХ"
-},
-{
-"t":"2026-12-19T17:38:34+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56843",
-"text":"Реактивний БпЛА курсом на Диканьку/Полтаву. Про це повідомили Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-19T17:40:45+00:00",
@@ -60625,6 +60585,80 @@
 "glide bomb"
 ],
 "url":"https://t.me/zoda_gov_ua/70394",
+"text":"Разом із Міністром оборони Євгенієм Хмарою відвідали командний пункт тактичної групи протиповітряної оборони в Запорізькій області.\n\nРосіяни тероризують Запоріж"
+},
+{
+"t":"2026-12-26T17:37:31+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107738",
+"text":"🛵 БпЛА на півночі та півдні від Чернігова, курс на захід."
+},
+{
+"t":"2026-12-26T17:38:43+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107739",
+"text":"🏍 Реактивний БпЛА на сході Житомирщини, курс на Коростень."
+},
+{
+"t":"2026-12-26T17:39:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107740",
+"text":"🚀КАБи на Харківщину."
+},
+{
+"t":"2026-12-26T17:36:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/zoda_gov_ua/70396",
+"text":"Разом із Міністром оборони Євгенієм Хмарою відвідали командний пункт тактичної групи протиповітряної оборони в Запорізькій області.\n\nРосіяни тероризують Запоріж"
+},
+{
+"t":"2026-12-26T17:36:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/ivan_fedorov_zp/49567",
 "text":"Разом із Міністром оборони Євгенієм Хмарою відвідали командний пункт тактичної групи протиповітряної оборони в Запорізькій області.\n\nРосіяни тероризують Запоріж"
 }
 ]
