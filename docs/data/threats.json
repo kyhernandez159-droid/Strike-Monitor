@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:40:19Z",
+"updated":"2026-12-26T09:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5376,34 +5376,6 @@
 "text":"💣 КАБи на Донеччину"
 },
 {
-"t":"2026-12-19T09:42:19+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106361",
-"text":"🏍 Реактивний БпЛА на півночі Житомирщини, курс Рівненщина"
-},
-{
-"t":"2026-12-19T09:42:19+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106361",
-"text":"🏍 Реактивний БпЛА на півночі Житомирщини, курс Рівненщина"
-},
-{
 "t":"2026-12-19T09:42:55+00:00",
 "region":"Sumy",
 "country":"UA",
@@ -5416,48 +5388,6 @@
 ],
 "url":"https://t.me/kpszsu/106362",
 "text":"💣 КАБи на півночі Сумщини"
-},
-{
-"t":"2026-12-19T09:44:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210274",
-"text":"Зі сходу БПЛА на Аеропорт"
-},
-{
-"t":"2026-12-19T09:44:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210275",
-"text":"фпв Піски"
-},
-{
-"t":"2026-12-19T09:45:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243818",
-"text":"Піски – уважно по FPV"
 },
 {
 "t":"2026-12-19T09:45:46+00:00",
@@ -60120,6 +60050,62 @@
 ],
 "url":"https://t.me/kpszsu/107628",
 "text":"🏍 Реактивний БпЛА на Полтавщині в р-ні Оржиці курсом на Київщину."
+},
+{
+"t":"2026-12-26T09:44:12+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107629",
+"text":"🏍 Реактивні БпЛА в р-ні Шепетівки у напрямку Рівненщини."
+},
+{
+"t":"2026-12-26T09:45:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vitaliy_klitschko/8565",
+"text":"Ворог продовжує руйнувати інфраструктуру столиці. Бʼє по обʼєктах, які відновлюємо, намагається паралізувати їх роботу.\n\nЗараз усі комунальні служби, енергетики"
+},
+{
+"t":"2026-12-26T09:42:02+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166779",
+"text":"🙏❤️Масштабна евакуація зі Слов’янська та Черкаської громади: за два дні поліція врятувала 246 людей, з них 45 дітей\n \nРятувальну операцію на різдвяні свята пров"
+},
+{
+"t":"2026-12-26T09:42:02+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166779",
+"text":"🙏❤️Масштабна евакуація зі Слов’янська та Черкаської громади: за два дні поліція врятувала 246 людей, з них 45 дітей\n \nРятувальну операцію на різдвяні свята пров"
 }
 ]
 }

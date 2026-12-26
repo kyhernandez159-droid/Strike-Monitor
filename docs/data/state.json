@@ -5,10 +5,10 @@
 "info_zp":180557,
 "suspilnezaporizhzhya":66772,
 "yuzhny_front_ZOV":29205,
-"kpszsu":107628,
+"kpszsu":107629,
 "suspilnenews":81643,
-"astrapress":134933,
-"zoda_gov_ua":70371,
+"astrapress":134934,
+"zoda_gov_ua":70378,
 "synegubov":28943,
 "dnipropetrovskaODA":34284,
 "odeskaODA":23373,
@@ -17,7 +17,7 @@
 "khersonskaODA":74203,
 "dsns_telegram":83981,
 "Ukrenergo":5783,
-"truexanewsua":151129,
+"truexanewsua":151130,
 "monitorwarr":44464,
 "mod_russia":70297,
 "opershtab23":17364,
@@ -26,18 +26,18 @@
 "bazabazon":52009,
 "shot_shot":103614,
 "suspilne_kharkiv":109328,
-"kharkivlife":164020,
+"kharkivlife":164021,
 "ihor_terekhov":5247,
 "suspilnednipro":76081,
 "dnepr_operativ":120508,
 "vilkul":19256,
 "suspilneodesa":85082,
 "odesa_infoo":80778,
-"vitaliy_klitschko":8564,
+"vitaliy_klitschko":8565,
 "suspilnesumy":50052,
 "suspilnemykolaiv":81349,
 "suspilnepoltava":57009,
-"poltavskaODA":79865,
+"poltavskaODA":79866,
 "suspilnecherkasy":78351,
 "suspilnekherson":85900,
 "suspilnelviv":30939,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46243,
 "VadymFilashkin":20353,
 "suspilnedonbas":48059,
-"vchasnoua":166774,
+"vchasnoua":166779,
 "kirovohradskaODA":54993,
 "robert_magyar":3091,
 "usf_army":2745,
@@ -68,10 +68,11 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-26T04:22:47+00:00",
-"last_t":"2026-12-26T08:46:57Z",
+"last_t":"2026-12-26T09:43:30Z",
 "major":true,
 "why":[
-"deaths reported"
+"deaths reported",
+"missile / ballistic strike on Zaporizhzhia"
 ],
 "event_ids":[
 "eyes_everywhere_ua/216679/zaporizhzhia",
@@ -82,7 +83,8 @@
 "operatyvnohlep/248775/zaporizhzhia",
 "suspilnezaporizhzhya/66768/zaporizhzhia",
 "suspilnezaporizhzhya/66769/zaporizhzhia",
-"suspilnezaporizhzhya/66770/zaporizhzhia"
+"suspilnezaporizhzhya/66770/zaporizhzhia",
+"zoda_gov_ua/70378/zaporizhzhia"
 ],
 "alerted_at":"2026-12-26T05:55:30Z",
 "updates_sent":[]
@@ -341,11 +343,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T09:40:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-26T08:40:23Z",
+"last_run":"2026-12-26T09:45:24Z",
+"errors":[],
+"firms_last":"2026-12-26T09:45:24Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -917,7 +917,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470213
+"suspilne.media":1470216
 },
 "frontline_last":"2026-12-26T05:05:34Z",
 "geoconfirmed_last":"2026-12-26T08:10:22Z",
@@ -1197,6 +1197,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-26T09:38:10+00:00",
 "region":"Dnipropetrovsk"
+},
+"першещозробиларосіяпісляріздвяногоприпиненнявогнювдарилабалістикоютадронамипотеплусвітлуйводіголовноюціллюзновубулаенергетикатецівисоковольт":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-26T09:43:30+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
