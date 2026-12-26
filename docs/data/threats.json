@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:05:34Z",
+"updated":"2026-12-26T05:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,60 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T05:05:48+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106287",
-"text":"🏍 Реактивний БпЛА на Одесу з півночі"
-},
-{
-"t":"2026-12-19T05:08:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243703",
-"text":"Відьми Запоріжжя. Ну я же знаю, що тут такі є. А ну, потрібна ваша магія. Потрібно чаклунство, магія, отвороти-привороти на дизентерію руснявим пілотам шахедів."
-},
-{
-"t":"2026-12-19T05:08:37+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77362",
-"text":"+1 реактивний Очаків\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-19T05:09:44+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Izmail",
-"lat":45.351,
-"lon":28.837,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84862",
-"text":"У територіальних водах Румунії дрони атакували три торгівельні судна. Наразі відомо, що один моряк загинув, а ще один — зник безвісти. \n\nСпочатку було уражене с"
 },
 {
 "t":"2026-12-19T05:11:35+00:00",
@@ -60204,6 +60150,20 @@
 ],
 "url":"https://t.me/shot_shot/103606",
 "text":"ВС РФ нанесли групповой удар высокоточным оружием по целям на Украине, сообщили в Минобороны РФ.\n\nВ Киеве поражена теплоэлектроцентраль ТЭЦ-4 «Дарницкая», обесп"
+},
+{
+"t":"2026-12-26T05:08:16+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107563",
+"text":"🏍 Реактивний БпЛА повз Яворницьке у напрямку Дніпра"
 }
 ]
 }
