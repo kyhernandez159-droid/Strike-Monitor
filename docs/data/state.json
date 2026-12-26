@@ -15,11 +15,11 @@
 "VA_Kyiv":23640,
 "chernigivskaODA":33490,
 "khersonskaODA":74204,
-"dsns_telegram":83981,
+"dsns_telegram":83990,
 "Ukrenergo":5783,
 "truexanewsua":151130,
 "monitorwarr":44464,
-"mod_russia":70297,
+"mod_russia":70298,
 "opershtab23":17364,
 "gusev_36":8307,
 "exilenova_plus":36363,
@@ -28,7 +28,7 @@
 "suspilne_kharkiv":109328,
 "kharkivlife":164021,
 "ihor_terekhov":5247,
-"suspilnednipro":76082,
+"suspilnednipro":76083,
 "dnepr_operativ":120508,
 "vilkul":19256,
 "suspilneodesa":85082,
@@ -39,7 +39,7 @@
 "suspilnepoltava":57009,
 "poltavskaODA":79867,
 "suspilnecherkasy":78351,
-"suspilnekherson":85901,
+"suspilnekherson":85908,
 "suspilnelviv":30939,
 "belgorod01":106939,
 "kurskadm":114686,
@@ -56,10 +56,10 @@
 "usf_army":2745,
 "ab3army":7776,
 "DeepStateUA":24326,
-"ssternenko":67709,
+"ssternenko":67715,
 "butusovplus":35820,
 "rybar":85612,
-"dva_majors":103961,
+"dva_majors":103962,
 "wargonzo":39280,
 "voenacher":99980,
 "Brigada_VARYAG":606,
@@ -343,10 +343,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T10:00:28Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T10:05:19Z",
+"errors":[],
 "firms_last":"2026-12-26T09:45:24Z",
 "archive_queue":[],
 "archived":{
@@ -919,7 +917,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470216
+"suspilne.media":1470222
 },
 "frontline_last":"2026-12-26T05:05:34Z",
 "geoconfirmed_last":"2026-12-26T08:10:22Z",
@@ -1204,6 +1202,11 @@
 "ch":"zoda_gov_ua",
 "t":"2026-12-26T09:43:30+00:00",
 "region":"Zaporizhzhia"
+},
+"запоріжжявнаслідокросійськогоударупобагатоповерхівцізагинула1людинаще4травмованіпідрозділидснсврятували2людинижінкуякурятувальникивинеслизне":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T10:03:21+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
