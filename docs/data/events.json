@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T08:43:08Z",
+"updated":"2026-12-26T08:45:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113787,6 +113787,38 @@
 "media":null,
 "thumb":null,
 "heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnenews/81641/kyiv",
+"first_t":"2026-12-26T08:42:56+00:00",
+"last_t":"2026-12-26T08:42:56+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81641,
+"t":"2026-12-26T08:42:56+00:00",
+"url":"https://t.me/suspilnenews/81641",
+"text":"Цієї ночі, одразу після різдвяного перемир’я, РФ атакувала Київ балістичними ракетами. У Дніпровському районі пошкоджено житловий будинок. Момент вибуху потрапив на відео.\n\n«Нам подзвонила сестра чоловіка в істериці. Усе в склі, усе побите, двері знесло з петель. Залишатися там неможливо. У під’їзді набагато тепліше, ніж у квартирі», — розповіла Олександра.\n\nВнаслідок атаки у Києві вже один загибл",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/FevLC5APZhxbjqUfkdsm53NxtvWlH5ezlQLHQkRAjzk4P8IUI6HtoxKVfoLRz2K6MLt3-AqsOguti826_jv59lq8RQm3Krlq8knhIL1B5YTBAI0TEHXeWKtpFAIJQ91_qaZZ_OLdHUWXa7D2mZMNgVcQybflG76zXdIP4U-ZQ1krDkRiVrgHpHZ1f5PjJhv2R7cuXkBsmv0YsC7AL1mtSWHLkrx-AQ7ud9n9kvlOGfLIvjVZomlkEIp1lLNIRRMhbCXZKLF75q4SqkZRVREVxmODfk2U3L8nXDWfl3Cytcvsfk8-Y-3F-WiuuN-d2QStpzgIA60K4iiQ3YB-pt5mPA"
 }
 ],
 "district":null,
