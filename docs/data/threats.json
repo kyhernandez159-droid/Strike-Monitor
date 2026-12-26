@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:20:24Z",
+"updated":"2026-12-26T20:25:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5738,20 +5738,6 @@
 ],
 "url":"https://t.me/kpszsu/106477",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-19T20:24:16+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106478",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА  на Магдалинівку"
 },
 {
 "t":"2026-12-19T20:24:34+00:00",
@@ -62097,6 +62083,60 @@
 ],
 "url":"https://t.me/suspilnelviv/30953",
 "text":"Реактивні БпЛа з Волині на Львівщину курс південний, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T20:20:39+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217334",
+"text":"1 Шахед без фіксації \n2 Шахеда кружляють на Дніпропетровщині"
+},
+{
+"t":"2026-12-26T20:23:42+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217335",
+"text":"2 Шахеда з Дніпропетровщини на Долинське"
+},
+{
+"t":"2026-12-26T20:24:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217336",
+"text":"2 Шахеда через Долинське на Хортицький!"
+},
+{
+"t":"2026-12-26T20:23:18+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81293",
+"text":"Другий реактивний.з Миколаєва залетів на Ульянівку"
 }
 ]
 }
