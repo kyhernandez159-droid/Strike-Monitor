@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217418,
-"operatyvnohlep":249387,
+"eyes_everywhere_ua":217421,
+"operatyvnohlep":249389,
 "info_zp":180640,
 "suspilnezaporizhzhya":66805,
 "yuzhny_front_ZOV":29208,
@@ -37,7 +37,7 @@
 "suspilnesumy":50065,
 "suspilnemykolaiv":81386,
 "suspilnepoltava":57017,
-"poltavskaODA":79906,
+"poltavskaODA":79907,
 "suspilnecherkasy":78388,
 "suspilnekherson":85942,
 "suspilnelviv":30958,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20355,
 "suspilnedonbas":48082,
 "vchasnoua":166849,
-"kirovohradskaODA":55050,
+"kirovohradskaODA":55051,
 "robert_magyar":3091,
 "usf_army":2747,
 "ab3army":7778,
@@ -365,10 +365,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T23:00:32Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T23:05:18Z",
+"errors":[],
 "firms_last":"2026-12-26T22:20:23Z",
 "archive_queue":[],
 "archived":{
