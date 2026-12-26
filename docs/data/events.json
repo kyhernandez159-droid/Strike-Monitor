@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T14:20:21Z",
+"updated":"2026-12-26T14:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115534,9 +115534,12 @@
 "lat":49.444,
 "lon":32.06,
 "targets":[
-"industry"
+"industry",
+"residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnecherkasy",
@@ -115547,11 +115550,23 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnecherkasy",
+"id":78363,
+"t":"2026-12-26T14:24:00+00:00",
+"url":"https://t.me/suspilnecherkasy/78363",
+"text":"Показуємо наслідки дронової атаки армії РФ на обласний центр, внаслідок якої пошкоджено приватний будинок, дорожнє покриття, лінію електропередач, складське приміщення приватного підприємства.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Sxg8vdiwTbi3AAviTUzMSFPH6zq55gSe__0jkj7hN5n__gCnzZjhS1lkbZylCmJS_LY-uGx3KBZyiD48wVAPjaWNrl15b8gXXaaKvkj1JLsFwjOUJ7Jmq-cpKqv9RFcFCz3-MLGBeN06qJEHRoaXx6AWuUv8xiA1DoddlsZT00g7FrCXiHx46HbAWOcFcydRViESRDoom3huSxYtwXaKVDw-iUZ75qtsbWTmpeTScqXrhcqQ3NvVUvRuLBAWC_KksyZK7xNa1jpjfpbF6sxBxxxqrwVD32fLWqGOae-CXPVH6c72G6aR3-QIoicUaji3Z1sM7ok-SSkiNKaw1gzpeA.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"dsns_telegram/84020/region:Rivne",
