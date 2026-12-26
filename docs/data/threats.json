@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T16:55:21Z",
+"updated":"2026-12-26T17:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5572,48 +5572,6 @@
 "text":"КАБ курсом на Запоріжжя, повідомили у Повітряних Силах ЗСУ."
 },
 {
-"t":"2026-12-19T16:55:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106439",
-"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-19T16:57:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210763",
-"text":"ДД / Ліве, це шахед"
-},
-{
-"t":"2026-12-19T16:58:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244215",
-"text":"Ймовірно «Шахед» над ДД курсом на Ліве/Скворцова"
-},
-{
 "t":"2026-12-19T16:58:17+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -5640,20 +5598,6 @@
 ],
 "url":"https://t.me/kpszsu/106440",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-19T16:59:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179560",
-"text":"❗️Загроза КАБ"
 },
 {
 "t":"2026-12-19T17:04:53+00:00",
@@ -60604,6 +60548,70 @@
 ],
 "url":"https://t.me/kpszsu/107720",
 "text":"🏍 Реактивні БпЛА в напрямку Запоріжжя з півдня та зі сходу."
+},
+{
+"t":"2026-12-26T16:55:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217149",
+"text":"Реактивні:\n1 на Оріхів\n1 на Любицьке\n1 на Долинське з Дніпропетровщини"
+},
+{
+"t":"2026-12-26T16:55:19+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217149",
+"text":"Реактивні:\n1 на Оріхів\n1 на Любицьке\n1 на Долинське з Дніпропетровщини"
+},
+{
+"t":"2026-12-26T16:59:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217153",
+"text":"Реактивні:\n1 на Приморське зі сходу\n1 повз Омельник на Оріхів"
+},
+{
+"t":"2026-12-26T16:54:37+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107721",
+"text":"🏍 Реактивний БпЛА на Олександрію на Кіровоградщині зі сходу.\n🏍 Реактивний БпЛА на Шепетівку з півночі на Хмельниччині."
+},
+{
+"t":"2026-12-26T16:54:37+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107721",
+"text":"🏍 Реактивний БпЛА на Олександрію на Кіровоградщині зі сходу.\n🏍 Реактивний БпЛА на Шепетівку з півночі на Хмельниччині."
 }
 ]
 }
