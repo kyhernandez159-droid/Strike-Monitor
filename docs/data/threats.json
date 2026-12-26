@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:05:23Z",
+"updated":"2026-12-26T18:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60890,6 +60890,102 @@
 ],
 "url":"https://t.me/gusev_36/8315",
 "text":"Внимание! Богучарский, Верхнемамонский, Каменский, Острогожский, Подгоренский и Павловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Рабо"
+},
+{
+"t":"2026-12-26T18:08:03+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217181",
+"text":"2 групи КАБ на Дніпропетровщину, на нашу область не завертають."
+},
+{
+"t":"2026-12-26T18:08:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217182",
+"text":"Реактивні:\n2 на Червонодніпровку\n1 повз Пологи у бік Токмаку\n1 на Таврійське від Вільнянки"
+},
+{
+"t":"2026-12-26T18:06:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107747",
+"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півдня та сходу."
+},
+{
+"t":"2026-12-26T18:07:08+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107748",
+"text":"🏍 Реактивний БпЛА в напрямку Гнівані/Вінниці з півдня."
+},
+{
+"t":"2026-12-26T18:07:48+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107749",
+"text":"🛵 БпЛА на Чернігів з півночі."
+},
+{
+"t":"2026-12-26T18:08:26+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107750",
+"text":"🏍 Реактивний БпЛА в напрямку Ковеля зі сходу Волині."
+},
+{
+"t":"2026-12-26T18:09:00+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107751",
+"text":"🛵 БпЛА на Коростень зі сходу."
 }
 ]
 }

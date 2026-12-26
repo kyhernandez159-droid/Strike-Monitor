@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217180,
-"operatyvnohlep":249192,
-"info_zp":180608,
+"eyes_everywhere_ua":217183,
+"operatyvnohlep":249195,
+"info_zp":180609,
 "suspilnezaporizhzhya":66798,
 "yuzhny_front_ZOV":29208,
-"kpszsu":107746,
-"suspilnenews":81679,
+"kpszsu":107751,
+"suspilnenews":81680,
 "astrapress":134992,
 "zoda_gov_ua":70396,
 "synegubov":28954,
@@ -26,19 +26,19 @@
 "bazabazon":52020,
 "shot_shot":103623,
 "suspilne_kharkiv":109365,
-"kharkivlife":164041,
+"kharkivlife":164042,
 "ihor_terekhov":5247,
 "suspilnednipro":76108,
 "dnepr_operativ":120543,
 "vilkul":19296,
 "suspilneodesa":85090,
-"odesa_infoo":81190,
+"odesa_infoo":81191,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50060,
 "suspilnemykolaiv":81379,
 "suspilnepoltava":57014,
 "poltavskaODA":79902,
-"suspilnecherkasy":78377,
+"suspilnecherkasy":78378,
 "suspilnekherson":85931,
 "suspilnelviv":30946,
 "belgorod01":106983,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20355,
 "suspilnedonbas":48079,
 "vchasnoua":166833,
-"kirovohradskaODA":55029,
+"kirovohradskaODA":55031,
 "robert_magyar":3091,
 "usf_army":2745,
 "ab3army":7778,
@@ -125,14 +125,16 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-26T12:09:45+00:00",
-"last_t":"2026-12-26T15:41:43Z",
+"last_t":"2026-12-26T18:05:15Z",
 "major":true,
 "why":[
-"deaths reported"
+"deaths reported",
+"missile / ballistic strike on Kharkiv"
 ],
 "event_ids":[
 "kharkivlife/164036/kharkiv",
 "kharkivlife/164039/kharkiv",
+"suspilne_kharkiv/109365/kharkiv",
 "synegubov/28952/kharkiv"
 ],
 "alerted_at":"2026-12-26T12:10:21Z",
@@ -353,8 +355,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T18:05:23Z",
-"errors":[],
+"last_run":"2026-12-26T18:10:25Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T18:05:23Z",
 "archive_queue":[],
 "archived":{
@@ -1265,6 +1269,11 @@
 "ch":"dsns_telegram",
 "t":"2026-12-26T18:01:03+00:00",
 "region":null
+},
+"російськаракетабандерольвлучилавбудинокукоротичіпрокуратураунаслідокударупошкодженожитловібудинкитагосподарськіспорудижінкаотрималагоструреа":{
+"ch":"kharkivlife",
+"t":"2026-12-26T18:09:04+00:00",
+"region":"Kharkiv"
 }
 },
 "fine_loc_v1":true,
