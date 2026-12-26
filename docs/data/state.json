@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217169,
-"operatyvnohlep":249185,
+"eyes_everywhere_ua":217172,
+"operatyvnohlep":249188,
 "info_zp":180607,
 "suspilnezaporizhzhya":66798,
 "yuzhny_front_ZOV":29208,
-"kpszsu":107742,
+"kpszsu":107744,
 "suspilnenews":81679,
 "astrapress":134990,
 "zoda_gov_ua":70396,
@@ -28,11 +28,11 @@
 "suspilne_kharkiv":109364,
 "kharkivlife":164041,
 "ihor_terekhov":5247,
-"suspilnednipro":76107,
-"dnepr_operativ":120540,
+"suspilnednipro":76108,
+"dnepr_operativ":120542,
 "vilkul":19286,
 "suspilneodesa":85089,
-"odesa_infoo":81184,
+"odesa_infoo":81188,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50060,
 "suspilnemykolaiv":81379,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20355,
 "suspilnedonbas":48079,
 "vchasnoua":166833,
-"kirovohradskaODA":55027,
+"kirovohradskaODA":55029,
 "robert_magyar":3091,
 "usf_army":2745,
 "ab3army":7778,
@@ -353,8 +353,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T17:50:25Z",
-"errors":[],
+"last_run":"2026-12-26T17:55:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T17:05:20Z",
 "archive_queue":[],
 "archived":{
