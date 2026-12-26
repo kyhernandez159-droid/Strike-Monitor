@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:05:19Z",
+"updated":"2026-12-26T10:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5388,76 +5388,6 @@
 ],
 "url":"https://t.me/kpszsu/106362",
 "text":"💣 КАБи на півночі Сумщини"
-},
-{
-"t":"2026-12-19T10:05:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210297",
-"text":"Ще акустика ФПВ Малий"
-},
-{
-"t":"2026-12-19T10:06:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210298",
-"text":"БпЛА Малий"
-},
-{
-"t":"2026-12-19T10:06:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243829",
-"text":"Додатково БпЛА на Центр від Малого"
-},
-{
-"t":"2026-12-19T10:07:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210300",
-"text":"Космос ФПВ"
-},
-{
-"t":"2026-12-19T10:08:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243831",
-"text":"Калантирівка/Гортоп – уважно по FPV"
 },
 {
 "t":"2026-12-19T10:13:28+00:00",
@@ -60154,6 +60084,48 @@
 ],
 "url":"https://t.me/vchasnoua/166792",
 "text":"😤 Після \"різдвяного перемир'я\" Росія одразу вдарила балістикою та дронами по теплу, світлу й воді, — Корецький\n\nГоловною ціллю атак знову була енергетика: ТЕЦ і"
+},
+{
+"t":"2026-12-26T10:07:41+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107634",
+"text":"🏍 Реактивний БпЛА в р-ні Нижніх Садів (Київ) курс західний"
+},
+{
+"t":"2026-12-26T10:08:22+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48060",
+"text":"Поліцейські «Білого Янгола» спільно з волонтерами та іншими службами за 24 і 25 грудня вивезли зі Слов’янської та Черкаської громад 246 людей, серед яких 45 діт"
+},
+{
+"t":"2026-12-26T10:08:22+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48060",
+"text":"Поліцейські «Білого Янгола» спільно з волонтерами та іншими службами за 24 і 25 грудня вивезли зі Слов’янської та Черкаської громад 246 людей, серед яких 45 діт"
 }
 ]
 }
