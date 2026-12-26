@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T00:05:36Z",
+"updated":"2026-12-26T00:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -4984,34 +4984,6 @@
 ],
 "url":"https://t.me/kpszsu/106182",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-19T00:06:22+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106185",
-"text":"🛵 БпЛА на Дніпро з північного сходу."
-},
-{
-"t":"2026-12-19T00:07:26+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":"Lutsk",
-"lat":50.747,
-"lon":25.325,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106186",
-"text":"Волинь:\n🏍 Реактивні БпЛА на Луцьк, Володимир з півночі."
 },
 {
 "t":"2026-12-19T00:19:33+00:00",
@@ -60607,6 +60579,76 @@
 ],
 "url":"https://t.me/kpszsu/107497",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Гайсин/Ситківці."
+},
+{
+"t":"2026-12-26T00:06:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216609",
+"text":"Канівське під атакою ФПВ/Молній"
+},
+{
+"t":"2026-12-26T00:08:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248744",
+"text":"Гучно в Канівському від FPV"
+},
+{
+"t":"2026-12-26T00:05:23+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107498",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Пулини."
+},
+{
+"t":"2026-12-26T00:06:09+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107499",
+"text":"🏍 Реактивні БпЛА з Київщини, курсом на Житомирщину (Малин/Чоповичі)"
+},
+{
+"t":"2026-12-26T00:06:09+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107499",
+"text":"🏍 Реактивні БпЛА з Київщини, курсом на Житомирщину (Малин/Чоповичі)"
 }
 ]
 }
