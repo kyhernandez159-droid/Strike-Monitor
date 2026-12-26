@@ -37,7 +37,7 @@
 "suspilnesumy":50051,
 "suspilnemykolaiv":81337,
 "suspilnepoltava":56999,
-"poltavskaODA":79839,
+"poltavskaODA":79841,
 "suspilnecherkasy":78330,
 "suspilnekherson":85898,
 "suspilnelviv":30936,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20346,
 "suspilnedonbas":48053,
 "vchasnoua":166741,
-"kirovohradskaODA":54979,
+"kirovohradskaODA":54980,
 "robert_magyar":3091,
 "usf_army":2744,
 "ab3army":7775,
@@ -346,8 +346,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T02:55:17Z",
-"errors":[],
+"last_run":"2026-12-26T03:00:28Z",
+"errors":[
+"operatyvnohlep: The read operation timed out"
+],
 "firms_last":"2026-12-26T02:20:24Z",
 "archive_queue":[],
 "archived":{
