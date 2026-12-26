@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217084,
-"operatyvnohlep":249109,
-"info_zp":180592,
+"eyes_everywhere_ua":217089,
+"operatyvnohlep":249113,
+"info_zp":180593,
 "suspilnezaporizhzhya":66792,
 "yuzhny_front_ZOV":29208,
 "kpszsu":107707,
@@ -18,7 +18,7 @@
 "dsns_telegram":84030,
 "Ukrenergo":5783,
 "truexanewsua":151143,
-"monitorwarr":44466,
+"monitorwarr":44467,
 "mod_russia":70303,
 "opershtab23":17364,
 "gusev_36":8313,
@@ -26,7 +26,7 @@
 "bazabazon":52018,
 "shot_shot":103623,
 "suspilne_kharkiv":109350,
-"kharkivlife":164038,
+"kharkivlife":164039,
 "ihor_terekhov":5247,
 "suspilnednipro":76091,
 "dnepr_operativ":120524,
@@ -34,7 +34,7 @@
 "suspilneodesa":85087,
 "odesa_infoo":80992,
 "vitaliy_klitschko":8568,
-"suspilnesumy":50054,
+"suspilnesumy":50055,
 "suspilnemykolaiv":81366,
 "suspilnepoltava":57014,
 "poltavskaODA":79895,
@@ -47,7 +47,7 @@
 "prozaporizhzhia":5710,
 "AMK_Mapping":42546,
 "GeneralStaffZSU":43292,
-"Sumy_news_ODA":46244,
+"Sumy_news_ODA":46245,
 "VadymFilashkin":20355,
 "suspilnedonbas":48076,
 "vchasnoua":166826,
@@ -57,7 +57,7 @@
 "ab3army":7778,
 "DeepStateUA":24328,
 "ssternenko":67722,
-"butusovplus":35827,
+"butusovplus":35828,
 "rybar":85624,
 "dva_majors":103981,
 "wargonzo":39289,
@@ -124,13 +124,14 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-26T12:09:45+00:00",
-"last_t":"2026-12-26T13:08:02Z",
+"last_t":"2026-12-26T15:41:43Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
 "kharkivlife/164036/kharkiv",
+"kharkivlife/164039/kharkiv",
 "synegubov/28952/kharkiv"
 ],
 "alerted_at":"2026-12-26T12:10:21Z",
@@ -351,7 +352,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T15:40:20Z",
+"last_run":"2026-12-26T15:45:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -942,11 +943,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"допомога_що_рятуєфедеральнеагентствотехнічноїдопомогинімеччиниthwсистемнопідтримуєдснсукраїнивіднімецькихпартнерівукраїнськірятувальникивжео":{
-"ch":"dsns_telegram",
-"t":"2026-12-25T15:30:01+00:00",
-"region":null
-},
 "жінказагинуладвоєчоловіківдісталипораненьвнаслідокщонайменшедвохдроновихударіврфпоцивільнійавтівцівселищітаврійськеназапоріжжісьогодні25груд":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-25T16:53:47+00:00",
@@ -1256,6 +1252,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-26T14:20:10+00:00",
 "region":"Dnipropetrovsk"
+},
+"подробиціатакирфнакиївськийрайонхарковавлучаннябезпілотниказафіксованопоблизуазсврезультатівибухузагинувводійавтомобілязнищенотранспортнийза":{
+"ch":"kharkivlife",
+"t":"2026-12-26T15:41:43+00:00",
+"region":"Kharkiv"
 }
 },
 "fine_loc_v1":true,
