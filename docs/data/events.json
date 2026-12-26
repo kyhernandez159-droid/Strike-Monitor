@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T01:55:22Z",
+"updated":"2026-12-26T02:00:30Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -109523,11 +109523,24 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/shHBHXYF4I1O5PUOLb64gMU98KrSjnxGwTktDY0fT3GzQGIMElG9FWH9hPmtDdbeAnN_x5njA_8cEww-9MOR-avMoD10tQrpQs4wPM7HXo6yxzwt_7YhGSggXsr29Z76C0_hP1Hgv4Ozh5al1Esq0YtkLdlIAMOvlnbI34wo9PQUoS0w6Zzk8k4WZwNA8jwlh_7BAco9D-F1wDLtsjPEDREpLnRyPQ7A8b4So9ZFHIBRPQBw4jQxtd1KOctv-Fp-yPSdSDiEARXnnMkb_fMhkLGysVlaB51gCNmCc2kJlSG1go8CjhfcVz_sytu0Kieyn2t0e8lCu1aIIiWFHSDgJQ"
+},
+{
+"ch":"shot_shot",
+"id":103605,
+"t":"2026-12-26T01:59:33+00:00",
+"url":"https://t.me/shot_shot/103605",
+"text":"Электросамокат взорвался в пиццерии в центре Москвы.\n\nПо данным SHOT, вчера вечером в Хамовниках на улице Льва Толстого работники пиццерии услышали сильный гул и звуки взрывов. Сразу после этого они увидели чёрный дым, который быстро распространялся по помещению. Взорвались батареи у припаркованного внутри электросамоката. Сильное пламя обожгло интерьер пиццерии и вещи. Работники быстро среагирова",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/UBvSZ1H9LaVN9I9ri0BZvkVmkx6Gr8hbiwxK7VqpEY6h5TEn_-xtDZvjtxCOAOB4auOa8yHFdi3RI9zCakR08RRWSc_-iFGI_oJne32CiXV1V1aaJEemH_4FueH7P_PZnrQ9M4VT4nZ41MVH2vGLVKPQ843wSJZDFV665jYbPEAauvVzFGo0FunH2pNoClmq8VMRBEtQJ5pD7Oj3wQhqec6sZa76mYFJyHaJ4gL_lPCH0xFXiEUU0i5KZoVnKOdgH1g_tB-pkBdbzYbi6DUPPaoygakHIIMNMDHrroT_-6lpgIVvz-opif4z7Y_l0K4oXs4NCsZKDdYWgOQCevm-SQ.jpg",
+"followup":true,
+"late":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"shot_shot/103569/st_petersburg",
