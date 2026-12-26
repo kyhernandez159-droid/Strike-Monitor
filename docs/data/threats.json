@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:15:21Z",
+"updated":"2026-12-26T05:20:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,60 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T05:16:54+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106288",
-"text":"🏍 Реактивний БпЛА на Дніпро з півночі."
-},
-{
-"t":"2026-12-19T05:18:38+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106289",
-"text":"🛵 БпЛА на Сумщині на півночі від Путивля та на півдні від н.п.Кролевець, курс на захід."
-},
-{
-"t":"2026-12-19T05:18:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210086",
-"text":"Момент збиття реактивного ❤️"
-},
-{
-"t":"2026-12-19T05:19:33+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106290",
-"text":"🏍 Реактивний БпЛА на сході Харківщини, курс на південь."
 },
 {
 "t":"2026-12-19T05:20:45+00:00",
@@ -60164,6 +60110,102 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78333",
 "text":"У Польщі заявили про повну солідарність із Фінляндією, над якою 23 грудня збили ймовірно російську ракету. Як стверджує міністр оборони Польщі Косіняк-Камиш, за"
+},
+{
+"t":"2026-12-26T05:15:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216701",
+"text":"Пуск КАБів з під Гуляйполе курсом на Тернувате"
+},
+{
+"t":"2026-12-26T05:19:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216707",
+"text":"Реактивний з півночі до Томаківки"
+},
+{
+"t":"2026-12-26T05:19:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248808",
+"text":"КАБи летять вектором на Новомиколаївку"
+},
+{
+"t":"2026-12-26T05:17:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107564",
+"text":"🚀КАБи на Запорізьку область."
+},
+{
+"t":"2026-12-26T05:18:01+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107565",
+"text":"🏍 Реактивний БпЛА на заході Хмельниччини повз Теофіполь, курс на північ Тернопільщини."
+},
+{
+"t":"2026-12-26T05:18:01+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107565",
+"text":"🏍 Реактивний БпЛА на заході Хмельниччини повз Теофіполь, курс на північ Тернопільщини."
+},
+{
+"t":"2026-12-26T05:18:54+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107566",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Городню, курс південно-західний"
 }
 ]
 }
