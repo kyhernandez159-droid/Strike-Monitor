@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216920,
-"operatyvnohlep":248962,
+"eyes_everywhere_ua":216934,
+"operatyvnohlep":248969,
 "info_zp":180570,
 "suspilnezaporizhzhya":66777,
 "yuzhny_front_ZOV":29206,
-"kpszsu":107662,
-"suspilnenews":81656,
-"astrapress":134943,
+"kpszsu":107663,
+"suspilnenews":81657,
+"astrapress":134944,
 "zoda_gov_ua":70383,
 "synegubov":28943,
 "dnipropetrovskaODA":34285,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23642,
 "chernigivskaODA":33490,
 "khersonskaODA":74204,
-"dsns_telegram":84000,
+"dsns_telegram":84010,
 "Ukrenergo":5783,
 "truexanewsua":151132,
 "monitorwarr":44466,
@@ -26,10 +26,10 @@
 "bazabazon":52010,
 "shot_shot":103618,
 "suspilne_kharkiv":109329,
-"kharkivlife":164029,
+"kharkivlife":164030,
 "ihor_terekhov":5247,
 "suspilnednipro":76087,
-"dnepr_operativ":120511,
+"dnepr_operativ":120512,
 "vilkul":19256,
 "suspilneodesa":85084,
 "odesa_infoo":80808,
@@ -40,9 +40,9 @@
 "poltavskaODA":79872,
 "suspilnecherkasy":78353,
 "suspilnekherson":85910,
-"suspilnelviv":30939,
+"suspilnelviv":30940,
 "belgorod01":106947,
-"kurskadm":114686,
+"kurskadm":114687,
 "ivan_fedorov_zp":49556,
 "prozaporizhzhia":5705,
 "AMK_Mapping":42546,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46243,
 "VadymFilashkin":20353,
 "suspilnedonbas":48063,
-"vchasnoua":166814,
+"vchasnoua":166815,
 "kirovohradskaODA":54996,
 "robert_magyar":3091,
 "usf_army":2745,
@@ -346,7 +346,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T11:15:22Z",
+"last_run":"2026-12-26T11:20:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1222,6 +1222,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-26T11:00:06+00:00",
 "region":"Zaporizhzhia"
+},
+"київрятувальникирозгорнулипунктинаданнядопомогинамісціросійськогоударуудніпровськомурайоніунаметахмешканцібудинківпошкодженихвнаслідокатакит":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T11:16:58+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

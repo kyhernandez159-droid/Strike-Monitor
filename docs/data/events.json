@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:15:22Z",
+"updated":"2026-12-26T11:20:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110243,7 +110243,7 @@
 "text":"«Сьогодні ми хочемо, щоб якомога більше людей почули її голос», — написали в легіоні «Свобода Росії», опублікувавши відео з 63-річною Валентиною Боровик із села Гнилиця Миропільської громади.\n\nЖінка загинула 18 грудня внаслідок удару російської авіабомби по її будинку. Разом із нею загинув чоловік Сергій.\n\nВалентина залишалася в селі, допомагала військовим легіону, спілкувалася з ними. Під час одн",
 "role":"regional",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/sU6U_qEL2oJA7mZA_eqI0p-THHsZ4ZRcpQCKh1T0b7SVNKZeIvQYJ6CQYEWPs_ngfD-ywk6qDEzG7hwWwVLI3JWQAdNZFcDzudDJe_VemrO_Im_xXRzzfes7jVkOT9zE45DR1BeR_K-j_1sMxK5aBxW1gN-m0c0dhuOQDiV1GUlU7-xj567els2Oq5B-PQDoBgVpKedIY9HmcUXv4FhE7PY-EVIM1_aETJY-G_iQ72b-lw__qgN_pPWX4Fxd_xbZLzpfTCCkLS-dZu1ukMlKBQlaXj0MAy3Ermj16nVkjavrnEM2xxVqqcD2GQOmsW7dfyo4yvt6DqXgCLFgk5EXGA"
+"thumb":"https://cdn4.telesco.pe/file/UnOwndHzSIvjmJFdMjWbLvS8ur2rrhvAxVhZWNBOh04ybwQ663hf_SkhapG3oYghMm9KzPHDuedLkfgqZYFYApSl_fBL47FVoxmk_M-epm1_BvtFgL9lV2V4juvtJzM9dmhFrg6QYEVBRqDRYEvFjqnxg88yPIM98i6o5hSGM0gLKdB2j1AESeX7cwvrtPSlqW7bHbLnGIbeg-SHcFTNJfWxlQARzUJEOQkMJpwotXctkaPOYOEnvfM1WQQJAYf27hINAXn582k2WJ8B_f-GQwmhdvCoXjyyDAc955P3GiMikjOtRTWVt2zOhh8tXIzsVcdqmFwE-hT7w8VaR77N6A"
 }
 ],
 "district":null,
@@ -114122,6 +114122,7 @@
 "lat":48.852,
 "lon":37.605,
 "targets":[
+"civilian",
 "residential"
 ],
 "weapons":[],
@@ -114155,13 +114156,25 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/rNDSg10Gas8FRnc4cjhzNbwB3QEZIGw5SBnChyeSLoBC02jgjIXdWNlOdbQhoK9-0JULvIL-Qrx-0DdmVM5-vVAC1j-emUTIVIvwoWeEoN-DlbspA00S4q-9cuJGCZBtLv0sF6R4G3ZlWaz7YNBMFRPn4K8zK3iXOegcxApjx7kx-aeKL7n58tAOBxeUTySdlG2dgrFiyid32L0k9cieizwCNhXZ7bFYoqrsPkJZS1hsRLwKTd6N4LHt6bDDeguUWpo2gaa1cVe0yZ6nfBYNf5OcNwKCBB9dkiLc8ndWA_5vZA9KeA3OgMYxOedLVQj_oG_fd-lHuC9z8IvjhHtvbA"
+},
+{
+"ch":"vchasnoua",
+"id":166815,
+"t":"2026-12-26T11:17:08+00:00",
+"url":"https://t.me/vchasnoua/166815",
+"text":"🙏 У Слов’янську з-під завалів зруйнованої будівлі врятували жінку, яка пережила російський авіаудар\n\nПостраждалу знайшли серед уламків і передали медикам. Наразі вона перебуває в лікарні, де їй надають необхідну допомогу, повідомив начальник Слов’янської МВА Вадим Лях.\n\nПошуково-рятувальна операція триває. Під завалами ще можуть бути люди, тож рятувальники продовжують розбирати зруйновані конструк",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/gU5Ya1lTtQ3DPbsAkMJnK3x-hF9Ay7-8IlHMLu9AMl6JTvh-5AlfsUXnJSL6HYPCUCfJkR7sXW2S-TCKBzpSfQrXlNq2kFEFYq4s2300dhbnG4K4P0clav66ouFZwFSxQrcwxcMtBMkWfCv7S4P900gYoLqBIW-bs6nxsZlYtTxlUTrhLcFad2EjYBDASfe0Y70FLrK7nb81S34zF_Jzcwaa_rFzIP3IQbKcyjqYkgQS0ToiK5AkinDA5VhTe_vS9zorDv-RyWMtWzcnVt3JPvRrA5L1bEsHNUAs_P_Zfa_9EMqIEqBIUeJT90Y8QvS1arYzoP7ETC7vrCcQ87jHvQ",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
 "sources":3
-}
+},
+"followups":1
 },
 {
 "id":"suspilne.media/1470214/ternopil",
@@ -114492,14 +114505,16 @@
 {
 "id":"suspilnenews/81656/kyiv",
 "first_t":"2026-12-26T10:59:17+00:00",
-"last_t":"2026-12-26T10:59:17+00:00",
+"last_t":"2026-12-26T11:16:58+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
 "drone"
 ],
@@ -114513,11 +114528,37 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":84010,
+"t":"2026-12-26T11:16:58+00:00",
+"url":"https://t.me/dsns_telegram/84010",
+"text":"#Київ: рятувальники розгорнули пункти надання допомоги на місці російського удару у Дніпровському районі\n\nУ наметах мешканці будинків, пошкоджених внаслідок атаки, та всі охочі можуть зігрітися, зарядити мобільні пристрої та випити гарячого чаю.\n\nНагадаємо, нічний російський удар забрав життя однієї людини у Дніпровському районі. Загалом постраждали 13 людей.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/EDTIgX7mc9oT7Igh7Guxyz05vW7c18LEjMo5prC7YLcOmg08maH-cZszteMoTUhlAAzZLEopni4upK5eEH6Sna5PMv-baSYMCkdRVGqFu-vL-PSRC29Y_CPTCR-zQ1efoO19aRsCbLY-73NGWaqxVLzGARsyUOF_JLQtufaBdkuIeD-u_Q3cu7np8KxmCIi2LFCgyvd0XjFARIL6C6Dn1U6bbONlWWTzC2WMQVstBKnIWqq21V4-BNwrzZ-WFWF-l2h7JecorpVheVhjDQ3TYNZvxlZoCL-GaITfxBGEvCRSTh7b80N8t50OjEQliK8WZz0aGAQooqjftiWCOIeILA.jpg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
 }
 ],
 "district":null,
-"loc":null,
-"confirm":{}
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+}
 },
 {
 "id":"suspilnezaporizhzhya/66776/zaporizhzhia",
