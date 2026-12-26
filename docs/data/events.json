@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:25:19Z",
+"updated":"2026-12-26T06:30:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112321,7 +112321,7 @@
 "text":"❗️Ворог атакував Вінницю, відомо про 2 поранених, повідомили в ОВА\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/vu0GnRU0LyCW-ucwnRGoHxlMh_RCKcxVqUsp0_zur3PaHMZxhPXy1nMTnciD49qwUYS2F9ez6CAFZYihvGzsxRRGSwiUBHSd_frVTzEVorZ-yMEoc4XDR5d111QFvk7CUKmzlQl7qXvfeWKZv3bURnIluAt1ZGrRUFRkgc_40mGyGBcKaVeCVLjttaIh6GOylqP9-q3RpDLyMK0RnOQAsmOL1cr7-oqDerLhjNKzFzY2zpUC2nOk2z2hDA15KLm0n9R5LSo_QGU53dqu-66aopccf6SpYT3Pe2-Jizeje8fvpeV-LTgxcA5mdeX_uUW8HLd0MBLgBMgjxpRMs4Zqdg"
 }
 ],
 "district":null,
@@ -112556,6 +112556,36 @@
 "kurskadm"
 ]
 }
+},
+{
+"id":"suspilne.media/1470166/region:Ternopil",
+"first_t":"2026-12-26T06:26:14Z",
+"last_t":"2026-12-26T06:26:14Z",
+"place_key":"region:Ternopil",
+"city":null,
+"region":"Ternopil",
+"country":"UA",
+"lat":49.5,
+"lon":25.5,
+"targets":[
+"energy"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1470166,
+"t":"2026-12-26T06:26:14Z",
+"url":"https://suspilne.media/ternopil/1470166-na-ternopilsini-e-vlucanna-v-obekt-energeticnoi-infrastrukturi/",
+"text":"На Тернопільщині є влучання в об'єкт енергетичної інфраструктури. На Тернопільщині є влучання в об'єкт енергетичної інфраструктури. Тривають роботи з ліквідації наслідків атаки. Про це повідомив начальник Тернопільської ОВА Тарас Пастух",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
