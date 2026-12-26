@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:10:19Z",
+"updated":"2026-12-26T09:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5374,58 +5374,6 @@
 ],
 "url":"https://t.me/kpszsu/106354",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-19T09:12:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210241",
-"text":"Новий реактивний на Пологи"
-},
-{
-"t":"2026-12-19T09:13:32+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106355",
-"text":"🏍 Харківщина:  реактивний БпЛА курсом на Зачепилівку"
-},
-{
-"t":"2026-12-19T09:14:08+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108895",
-"text":"Реактивний БпЛА курсом на Зачепилівку — Повітряні сили"
-},
-{
-"t":"2026-12-19T09:14:33+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77921",
-"text":"НАГАДУВАННЯ ДВА РЕАКТИВНИХ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-19T09:15:43+00:00",
@@ -60238,6 +60186,63 @@
 ],
 "url":"https://t.me/kpszsu/107626",
 "text":"🏍 Реактивний БпЛА в р-ні Іллінців у напрямку Вінниці."
+},
+{
+"t":"2026-12-26T09:11:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216825",
+"text":"Цей не фіксується \n\nЩе невстановлений БпЛА Сонячне"
+},
+{
+"t":"2026-12-26T09:09:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248884",
+"text":"Невстановлений БпЛА с. Бабурка"
+},
+{
+"t":"2026-12-26T09:12:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248885",
+"text":"Додатково БпЛА в районі Сонячного"
+},
+{
+"t":"2026-12-26T09:15:06+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilnesumy/50052",
+"text":"Вночі Росія атакувала Україну балістичними ракетами Іскандер-М/С-400/KN-23 та 73 безпілотниками. ППО знешкодила 56 дронів, повідомляють Повітряні сили ЗСУ."
 }
 ]
 }
