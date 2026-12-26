@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:25:19Z",
+"updated":"2026-12-26T12:30:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5458,74 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T12:25:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210414",
-"text":"Реактивний повз Терсянку на Запоріжжя"
-},
-{
-"t":"2026-12-19T12:25:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243952",
-"text":"FPV Дослідна \n\nПіски/Космос – уважно"
-},
-{
-"t":"2026-12-19T12:27:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210415",
-"text":"Загальна:\n\nБпЛА НХ\nБпЛА Канівське\nБпЛА Кушугум \n\nРеактивний повз Листівку на Запоріжжя"
-},
-{
-"t":"2026-12-19T12:30:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243954",
-"text":"FPV Наталівка"
-},
-{
-"t":"2026-12-19T12:30:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210416",
-"text":"Загальна\n\nБпЛА Новослобідка\nБпЛА Кушугум\nБпЛА Гребний Канал\n\nРеактивний повз Бекарівку на аеропорт"
 },
 {
 "t":"2026-12-19T12:34:51+00:00",
@@ -60602,6 +60534,20 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81354",
 "text":"Група реактивних БпЛА курсом на Очаків з акваторії Чорного моря — ПС"
+},
+{
+"t":"2026-12-26T12:29:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249061",
+"text":"КАБи впали усі"
 }
 ]
 }

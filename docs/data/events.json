@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:25:19Z",
+"updated":"2026-12-26T12:30:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114956,7 +114956,7 @@
 {
 "id":"synegubov/28952/kharkiv",
 "first_t":"2026-12-26T12:09:45+00:00",
-"last_t":"2026-12-26T12:12:05+00:00",
+"last_t":"2026-12-26T12:25:55Z",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -115016,6 +115016,22 @@
 "lat":50.0416,
 "lon":36.293
 }
+},
+{
+"ch":"suspilne.media",
+"id":1470264,
+"t":"2026-12-26T12:25:55Z",
+"url":"https://suspilne.media/kharkiv/1470264-rosiani-atakuvali-dronom-kiivskij-rajon-harkova-zaginula-ludina/",
+"text":"Росіяни атакували дроном Київський район Харкова: загинула людина. У Київському районі Харкова 26 грудня внаслідок удару російського дрона загорівся легковий автомобіль. Попередньо, одна людина загинула внаслідок влучання",
+"role":"web",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 }
 ],
 "district":null,
@@ -115029,7 +115045,7 @@
 "official":[
 "synegubov"
 ],
-"sources":3
+"sources":4
 }
 },
 {
