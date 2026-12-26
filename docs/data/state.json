@@ -26,7 +26,7 @@
 "bazabazon":52004,
 "shot_shot":103605,
 "suspilne_kharkiv":109311,
-"kharkivlife":164007,
+"kharkivlife":164008,
 "ihor_terekhov":5247,
 "suspilnednipro":76063,
 "dnepr_operativ":120492,
@@ -45,7 +45,7 @@
 "kurskadm":114673,
 "ivan_fedorov_zp":49555,
 "prozaporizhzhia":5695,
-"AMK_Mapping":42511,
+"AMK_Mapping":42512,
 "GeneralStaffZSU":43280,
 "Sumy_news_ODA":46241,
 "VadymFilashkin":20346,
@@ -345,8 +345,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T02:20:24Z",
-"errors":[],
+"last_run":"2026-12-26T02:25:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T02:20:24Z",
 "archive_queue":[],
 "archived":{
