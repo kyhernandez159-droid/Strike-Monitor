@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:35:20Z",
+"updated":"2026-12-26T10:40:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114387,6 +114387,60 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/216870/zaporizhzhia",
+"first_t":"2026-12-26T10:36:34+00:00",
+"last_t":"2026-12-26T10:37:27+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":216870,
+"t":"2026-12-26T10:37:27+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216870",
+"text":"Попередньо вибухнула",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66774,
+"t":"2026-12-26T10:36:34+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66774",
+"text":"За даними прокуратури, багатоповерхівку в Хортицькому районі Запоріжжя російські війська атакували близько 9:10 ударним безпілотником.\n\nВідомо про одного загиблого та п'ятьох поранених, серед яких — 16-річна дівчина.\n\nПрокурори розпочали розслідування за фактом вчинення воєнного злочину, що спричинив загибель людини (ч. 2 ст. 438 КК України).",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/mtcJex7dPQZR2eQ0LlY4cEEPF7l0epD9eOzTHABL005gr1bR0RxDYqzXpyuX4aJZoQxh0Jjs4GdOTamEEiSCrFaY0PZKFzRtEpcaLwjqqQHj0cYucgW7X1WdZXwdGv5OH60cVEJqVXkvN6L6jw7PKUrB6DDlsytpocFZWWvz2xcSsOs6OaKC_uzGvcUx3aEeGV5E1Q8hHUOjaGIUJaUaYma95sV_6v766iyTpK6fWS7MLLtBqvTTRoGrLahHYNVZIJhYIN8Nm_vtK2YFdT8FrlE7e8gLgU-CyLJswd2xOOBNRtJdLF0xmgywmsCboRv5wee_fNj89W2R5tV-Llqq1g.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
+"confirm":{
+"sources":2
+}
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:35:20Z",
+"updated":"2026-12-26T10:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5388,32 +5388,6 @@
 ],
 "url":"https://t.me/kpszsu/106362",
 "text":"💣 КАБи на півночі Сумщини"
-},
-{
-"t":"2026-12-19T10:38:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163593",
-"text":"⚡️У Харкові тривають цілодобові роботи з відновлення електропостачання в мікрорайоні П’ятихатки\n\nЧерез російський удар було пошкоджено енергооб’єкт, який забезп"
-},
-{
-"t":"2026-12-19T10:39:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210321",
-"text":"Реактивний від Комишувахи на Степне/Ростуще"
 },
 {
 "t":"2026-12-19T10:40:28+00:00",
@@ -60128,6 +60102,90 @@
 ],
 "url":"https://t.me/kpszsu/107639",
 "text":"🏍 Реактивний БпЛА південніше Харкова курсом на захід"
+},
+{
+"t":"2026-12-26T10:35:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216864",
+"text":"Молнія південніше Обласної"
+},
+{
+"t":"2026-12-26T10:35:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248917",
+"text":"Ще 🏍 БпЛА на Малокатеринівку"
+},
+{
+"t":"2026-12-26T10:37:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66775",
+"text":"Реактивні БпЛА на Запоріжжя, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-26T10:35:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107640",
+"text":"🏍 Реактивні БпЛА із Дніпропетровщини на схід Полтавщини"
+},
+{
+"t":"2026-12-26T10:35:29+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107640",
+"text":"🏍 Реактивні БпЛА із Дніпропетровщини на схід Полтавщини"
+},
+{
+"t":"2026-12-26T10:36:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107641",
+"text":"🏍 Реактивні БпЛА на Запоріжжя"
 }
 ]
 }
