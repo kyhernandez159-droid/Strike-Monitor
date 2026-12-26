@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:55:19Z",
+"updated":"2026-12-26T07:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,74 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T06:57:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243741",
-"text":"Над Дубовкою БпЛА виліз"
-},
-{
-"t":"2026-12-19T06:57:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210134",
-"text":"Невстановлений БпЛА Дубовка"
-},
-{
-"t":"2026-12-19T06:58:27+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81141",
-"text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — Повітряні сили ЗСУ"
-},
-{
-"t":"2026-12-19T06:58:42+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77660",
-"text":"Тут один реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-19T06:59:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210135",
-"text":"Наслідки падіння БпЛА"
 },
 {
 "t":"2026-12-19T07:01:34+00:00",
@@ -60670,6 +60602,104 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78339",
 "text":"❗️Реактивні БпЛА повз Лисянку курсом на Київщину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T06:57:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216778",
+"text":"Невстановлений БпЛА із заходу на Долинське"
+},
+{
+"t":"2026-12-26T06:58:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248856",
+"text":"БпЛА «Молнія» в бік Долинського"
+},
+{
+"t":"2026-12-26T06:59:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248857",
+"text":"В бік Розумівки 🏍 БпЛА"
+},
+{
+"t":"2026-12-26T06:54:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107593",
+"text":"🏍 Харківщина: реактивні БпЛА курсом на Сахновщину"
+},
+{
+"t":"2026-12-26T06:58:44+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107594",
+"text":"🏍 Київ - реактивний БпЛА над містом. (Дарниця)"
+},
+{
+"t":"2026-12-26T06:55:12+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109317",
+"text":"Реактивні БпЛА курсом на Сахновщину — Повітряні сили"
+},
+{
+"t":"2026-12-26T06:55:58+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166755",
+"text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
 }
 ]
 }
