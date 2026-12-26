@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T02:50:20Z",
+"updated":"2026-12-26T02:55:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5082,62 +5082,6 @@
 ],
 "url":"https://t.me/kpszsu/106244",
 "text":"🚀КАБи на Донеччину."
-},
-{
-"t":"2026-12-19T02:50:40+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163559",
-"text":"БПЛА на ХТЗ"
-},
-{
-"t":"2026-12-19T02:53:44+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163560",
-"text":"БПЛА на Барабашова\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-19T02:54:48+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163561",
-"text":"БПЛА на Циркуни\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-19T02:55:15+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":"Lutsk",
-"lat":50.747,
-"lon":25.325,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106245",
-"text":"🏍 Реактивний БпЛА на Ківерці/Луцьк з півночі."
 },
 {
 "t":"2026-12-19T02:55:59+00:00",
@@ -60107,6 +60051,62 @@
 ],
 "url":"https://t.me/kharkivlife/164008",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-26T02:53:13+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107526",
+"text":"🏍 Реактивний БпЛА на Черкащині, повз Монастирище в напрямку Вінниччини."
+},
+{
+"t":"2026-12-26T02:53:13+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107526",
+"text":"🏍 Реактивний БпЛА на Черкащині, повз Монастирище в напрямку Вінниччини."
+},
+{
+"t":"2026-12-26T02:54:17+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107527",
+"text":"🏍 Київщина: реактивний БпЛА повз Красятичі курсом на Житомирщину"
+},
+{
+"t":"2026-12-26T02:54:17+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107527",
+"text":"🏍 Київщина: реактивний БпЛА повз Красятичі курсом на Житомирщину"
 }
 ]
 }
