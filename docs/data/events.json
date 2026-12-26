@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:10:21Z",
+"updated":"2026-12-26T10:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114173,11 +114173,25 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"vchasnoua",
+"id":166797,
+"t":"2026-12-26T10:11:02+00:00",
+"url":"https://t.me/vchasnoua/166797",
+"text":"😡 У Тернополі внаслідок атаки російського безпілотника частково зруйновано багатоповерхівку\n\nОдна людина зазнала травм.\n\nЗа інформацією ДСНС, пошкоджено міжповерхові перекриття та виникла пожежа на даху житлового будинку.\n\nДо ліквідації наслідків залучили 32 рятувальників та 10 одиниць спецтехніки. Пожежу загасили.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/WPHFmqdosmX0a-0Z9ZEkFlqmB7HF8s6bRMzL_G3ekWiTHZ_l2lLhKbUVUJ55NAeySuQ8109R-vIJqDVGJDyZm6alJDf0Z3zWzU4QAF2vtsPqYeWEzYA_CJlnMhv35w8pajnpIufe6P48WZFXbxhPWpX0xHWfXlr6usdcGlfRue7xNIGW3L-ZmB-Vejwq2IwV2lT62dRR5eJe3PBl4agHQ6QvdkMS2AEC-2BH6hEmz0xH2aoRJ2_dqc89GXH8CDYRSmjqSG25UDd0FrfhFAY4Fh9G80sVObQCracXkHTTw380LCdFdFAb4vVSZrIszmPFTJA-6HN1KRYADQSUEWurPA.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"zoda_gov_ua/70378/zaporizhzhia",
