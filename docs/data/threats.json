@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:35:20Z",
+"updated":"2026-12-26T21:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,72 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T21:35:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244501",
-"text":"Ймовірно БпЛА типу «Герань-2» з півдня на Широке"
-},
-{
-"t":"2026-12-19T21:37:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/244503",
-"text":"Реактивний залітає на Мокрянку"
-},
-{
-"t":"2026-12-19T21:39:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/244510",
-"text":"Реактивний Осіпок/Сонячне"
-},
-{
-"t":"2026-12-19T21:39:57+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106497",
-"text":"🛵 Реактивні БпЛА на сході Чернігівщини (Срібне/Талалаївка), курс південний"
-},
-{
-"t":"2026-12-19T21:40:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211206",
-"text":"БпЛА на Долинське з півдня"
 },
 {
 "t":"2026-12-19T21:40:44+00:00",
@@ -62359,6 +62293,30 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81386",
 "text":"Реактивні БпЛА з акваторії Чорного моря курсом на Очаків — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-26T21:37:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/249358",
+"text":"Реактивний зі сходу на північний перетин/Софіївку"
+},
+{
+"t":"2026-12-26T21:36:09+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81434",
+"text":"ЗАГРОЗА ОДИН РЕАКТИВНИЙ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
