@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:15:24Z",
+"updated":"2026-12-26T09:20:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114055,7 +114055,7 @@
 {
 "id":"suspilne.media/1470213/sloviansk",
 "first_t":"2026-12-26T09:15:26Z",
-"last_t":"2026-12-26T09:15:26Z",
+"last_t":"2026-12-26T09:16:48+00:00",
 "place_key":"sloviansk",
 "city":"Sloviansk",
 "region":"Donetsk",
@@ -114076,11 +114076,23 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnedonbas",
+"id":48059,
+"t":"2026-12-26T09:16:48+00:00",
+"url":"https://t.me/suspilnedonbas/48059",
+"text":"Щонайменше одна людина загинула внаслідок російського авіаудару по Слов’янську вранці 26 грудня. Окупанти вдарили по багатоповерхівці в центрі міста та приватному сектору. Під завалами можуть залишатися люди, повідомив начальник МВА Вадим Лях.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
