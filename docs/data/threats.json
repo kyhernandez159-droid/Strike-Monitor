@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:05:24Z",
+"updated":"2026-12-26T21:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,34 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T21:07:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211170",
-"text":"По швидкості схожий на «Шахед»"
-},
-{
-"t":"2026-12-19T21:07:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211171",
-"text":"Ще БпЛА через Петро-Свистунове на Запорізьке"
 },
 {
 "t":"2026-12-19T21:10:50+00:00",
@@ -62379,6 +62351,30 @@
 ],
 "url":"https://t.me/suspilnelviv/30957",
 "text":"Реактивний БпЛА на Львівщині у напрямку Новояворівська з півночі, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T21:08:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217374",
+"text":"Реактивний виліз в районі Марганцю курсом на Томаківку"
+},
+{
+"t":"2026-12-26T21:09:41+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217376",
+"text":"Реактивний на Дніпропетровщині на Смоляне/Долинське"
 }
 ]
 }
