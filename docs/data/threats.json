@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:15:23Z",
+"updated":"2026-12-26T12:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5458,34 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T12:18:44+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163598",
-"text":"БпЛА на Малу Данилівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-19T12:18:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210412",
-"text":"БпЛА Малий\nБпЛА Розумівка\nБпЛА Смоляне\nБПЛА Лисогірка\nБпЛА Григорівське"
 },
 {
 "t":"2026-12-19T12:21:12+00:00",
@@ -60572,6 +60544,90 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80871",
 "text":"Всі реактивні,нові які, на Очаків тримають курс\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T12:18:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217027",
+"text":"І ще пуски КАБ в напрямку Комишувахи !"
+},
+{
+"t":"2026-12-26T12:19:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249049",
+"text":"І ще група КАБів за цим же вектором"
+},
+{
+"t":"2026-12-26T12:15:54+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107682",
+"text":"🏍 Миколаївщина: група реактивних БпЛА курсом на Очаків з акваторії Чорного моря"
+},
+{
+"t":"2026-12-26T12:15:07+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":"Ternopil",
+"lat":49.553,
+"lon":25.594,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/134948",
+"text":"В Тернополе российский дрон частично разрушил многоэтажный дом, один человек пострадал, — ГСЧС"
+},
+{
+"t":"2026-12-26T12:14:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/zoda_gov_ua/70384",
+"text":"Напередодні разом з урядовцями, народними депутатами, керівниками області та міста зустрілися із запорізькими підприємцями, ветеранами, громадськістю.\n\nГоворили"
+},
+{
+"t":"2026-12-26T12:16:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/ivan_fedorov_zp/49557",
+"text":"Напередодні разом з урядовцями, народними депутатами, керівниками області та міста зустрілися із запорізькими підприємцями, ветеранами, громадськістю.\n\nГоворили"
 }
 ]
 }
