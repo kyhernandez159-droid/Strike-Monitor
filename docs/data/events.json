@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T08:50:24Z",
+"updated":"2026-12-26T08:55:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113838,7 +113838,7 @@
 {
 "id":"suspilnezaporizhzhya/66770/zaporizhzhia",
 "first_t":"2026-12-26T08:46:57+00:00",
-"last_t":"2026-12-26T08:48:16+00:00",
+"last_t":"2026-12-26T08:50:41+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -113848,7 +113848,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnezaporizhzhya",
@@ -113869,6 +113871,26 @@
 "role":"official",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/QJZFbNE136G_VjNEoUk_54DOnfNQ2mjqSKZQHVwpaxGQemDAGJbE3ZRa7qxxl1swA9TzZ6IKtwvF0HWZCBvIf9z_b5h-hFBxoozT44Z5IYZYQkHSbZeDQzmc0zbfnDooc24L__z_1MD7Zyrwe8FCK4RRDh8zgCcC4L3c2DNU9K1qG-EVS867pONDB1CXqZWF2L51nMkcgeZeRhCQqKv5XgHVM-FAaI007uQqTwuxHEzpNcB1NquNCgnfLv61f3P-8M9NZJdosHWQC17DR5n9JZoPLyEySKmo6dhkQcteLSjfIP1J_9ttqY1-TpRD0GkTAD_Z1qk0Shfm73Eyu2tchQ"
+},
+{
+"ch":"operatyvnohlep",
+"id":248879,
+"t":"2026-12-26T08:50:41+00:00",
+"url":"https://t.me/operatyvnohlep/248879",
+"text":"Нажаль, одна людина загинула, та ще 5 отримали поранення внаслідок атаки 🏍 БпЛА у Запоріжжі – ЗОВА\n\n@prozaporizhzhia",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Nb4zRR72K6D-paa6SiIBIyVDM9z9o6XY66DwcH2dkcxEvPJhzJeZu4oplD56lSrYsdPlyG80r1TIjqBvXV2kSMBJfnOHLqYNbtFEqs4RD2yeAqBi_jLCrk-cgQ5c6BsoSRIslP0Lq3dChYufWAdKIJ4qmtHDpkdU23vYw9s4VruKYXDyO-_Fdo7m6YPWmOVn6r3gjht3AhPufuk5mulUeAga5eu_YkUtaE4xzWUk17tjmWsIWCozEe8L3JihVS6JdW9rzlBhjvMsd2bNYLtPKIpKeoWq3Zv6Ylg3nUptpLTGSX89FWzKMtugDsYfov61YpewTf_CR2bU3wmqckyu8Q.jpg"
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5701,
+"t":"2026-12-26T08:50:33+00:00",
+"url":"https://t.me/ProZaporizhzhia/5701",
+"text":"Нажаль, одна людина загинула, та ще 5 отримали поранення внаслідок атаки 🏍 БпЛА у Запоріжжі – ЗОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/vxnp0N68XeLMn4m7c0c5HUwsVpl9bbuBYd_JwFXrKeM7ZBTjI8d4ewLKEg0-z55Uy76p0k7dgB5nFbzflZEVJ8VZYkpNavv35L5vscUFlU6kmk6KGLv_YOfYlykFFH64IZiuv-N6pyn1AQNb3YS8PMeA-Pcdps4-joDPqlaDBfYCjxYSp-yZvbSdl7ZlVCvZavaz4ZPL9gM6xN9rJ_NNYc8RESaAcba2U1gCDrinJY0CMiX0OUou3P-As8v-IUMfddESW7GsTSktg7stE38mNyWo8rNgYvnWFbBvwTgB1aKcpxt6xH3wYoLJbtsNcu9aJ5bUQos8LJjhthDiNl8siw.jpg"
 }
 ],
 "district":"Khortytskyi",
@@ -113877,7 +113899,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":4
 }
 },
 {
