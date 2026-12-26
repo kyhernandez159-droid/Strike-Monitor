@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T08:20:24Z",
+"updated":"2026-12-26T08:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5360,48 +5360,6 @@
 ],
 "url":"https://t.me/kpszsu/106336",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-19T08:21:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210207",
-"text":"Балабине фпв\nОчисні\nВпав"
-},
-{
-"t":"2026-12-19T08:23:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243785",
-"text":"Друзі, не забувайте про збір хлопцям. Потрібно його до кінця цього року обов'язково закрити\n\nПрохають допомогти з зарядними станціями, генератором, ремонтом авт"
-},
-{
-"t":"2026-12-19T08:24:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210208",
-"text":"Космос уважно по фпв"
 },
 {
 "t":"2026-12-19T08:29:13+00:00",
@@ -60398,6 +60356,98 @@
 ],
 "url":"https://t.me/suspilnepoltava/57007",
 "text":"Реактивний БпЛА на Кременчук з півдня - Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-26T08:23:13+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107615",
+"text":"🏍 Реактивні БпЛА на Одесу з півночі"
+},
+{
+"t":"2026-12-26T08:24:06+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107616",
+"text":"🏍 Реактивний БпЛА в р-ні Борисполя у напрямку Києва."
+},
+{
+"t":"2026-12-26T08:24:27+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23638",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-26T08:22:22+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80694",
+"text":"На эту минуту угроза три реактивных\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T08:23:42+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80695",
+"text":"Припортовий висота 500 м падає реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T08:24:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80699",
+"text":"Вапнярка 2 реактивних\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T08:25:18+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166766",
+"text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
 }
 ]
 }
