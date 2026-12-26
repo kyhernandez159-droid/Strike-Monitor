@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T04:25:20Z",
+"updated":"2026-12-26T04:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60134,6 +60134,48 @@
 ],
 "url":"https://t.me/kpszsu/107550",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Вороновицю/Вінницю."
+},
+{
+"t":"2026-12-26T04:27:21+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107551",
+"text":"🏍 Вінниця та Тернопіль: реактивні БпЛА курсом на місто"
+},
+{
+"t":"2026-12-26T04:27:21+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":"Ternopil",
+"lat":49.553,
+"lon":25.594,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107551",
+"text":"🏍 Вінниця та Тернопіль: реактивні БпЛА курсом на місто"
+},
+{
+"t":"2026-12-26T04:28:03+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107552",
+"text":"🏍Вінниця: реактивний БпЛА над містом ( Масложир)!"
 }
 ]
 }
