@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:55:22Z",
+"updated":"2026-12-26T16:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -116212,6 +116212,36 @@
 "url":"https://suspilne.media/kherson/1470318-rosijskij-bezpilotnik-atakuvav-korabelnij-rajon-hersona-poranena-50-ricna-zinka/",
 "text":"Російський безпілотник атакував Корабельний район Херсона: поранена 50-річна жінка. 26 грудня близько 10:15 російський безпілотник атакував Корабельний район Херсона. Травмувалась 50-річна жінка. Вона звернулась по допомогу до медиків",
 "role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78371/cherkasy",
+"first_t":"2026-12-26T16:00:48+00:00",
+"last_t":"2026-12-26T16:00:48+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78371,
+"t":"2026-12-26T16:00:48+00:00",
+"url":"https://t.me/suspilnecherkasy/78371",
+"text":"У Черкасах зросла кількість травмованих, повідомив керівник ОВА Ігор Табурець:\n\n\"По медичну допомогу звернувся ще один потерпілий — 66-річний чоловік із травмою голови\".\n\nПосадовець додав, що наразі триває ліквідація наслідків обстрілу. Наразі рятувальники локалізували пожежу складської будівлі.",
+"role":"regional",
 "media":null,
 "thumb":null
 }
