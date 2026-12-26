@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T02:30:26Z",
+"updated":"2026-12-26T02:35:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111746,7 +111746,7 @@
 {
 "id":"VA_Kyiv/23623/kyiv",
 "first_t":"2026-12-26T02:29:08+00:00",
-"last_t":"2026-12-26T02:29:08+00:00",
+"last_t":"2026-12-26T02:33:25+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -111765,14 +111765,46 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":248758,
+"t":"2026-12-26T02:33:25+00:00",
+"url":"https://t.me/operatyvnohlep/248758",
+"text":"Відомо про щонайменше 11 постраждалих внаслідок російського обстрілу Києва – КМВА\n\n@operatyvnohlep",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81615,
+"t":"2026-12-26T02:30:12+00:00",
+"url":"https://t.me/suspilnenews/81615",
+"text":"Відомо про щонайменше 11 постраждалих внаслідок російського обстрілу Києва, повідомили у КМВА.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"vitaliy_klitschko",
+"id":8563,
+"t":"2026-12-26T02:32:59+00:00",
+"url":"https://t.me/vitaliy_klitschko/8563",
+"text":"Внаслідок удару по обʼєкту інфраструктури відсутнє водопостачання на лівому та частині правого берега. \nФахівці працюють, щоб відновити постачання води киянам.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
 "official":[
-"VA_Kyiv"
-]
+"VA_Kyiv",
+"vitaliy_klitschko"
+],
+"sources":4
 }
 }
 ]
