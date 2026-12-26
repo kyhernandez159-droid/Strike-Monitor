@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:35:19Z",
+"updated":"2026-12-26T12:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5458,46 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T12:37:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210423",
-"text":"Удар реактивного по житловому кварталу."
-},
-{
-"t":"2026-12-19T12:38:14+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106384",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Прилуки."
-},
-{
-"t":"2026-12-19T12:39:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243962",
-"text":"«Молнія» Дубовка"
 },
 {
 "t":"2026-12-19T12:42:07+00:00",
@@ -60618,6 +60578,32 @@
 ],
 "url":"https://t.me/gusev_36/8309",
 "text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
+},
+{
+"t":"2026-12-26T12:35:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217043",
+"text":"Ще одна СУ-34 пустила КАБи з-під Токмаку \nКурс Комишуваха"
+},
+{
+"t":"2026-12-26T12:38:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80917",
+"text":"НАГАДУВАННЯ ВІН ОДИН РЕАКТИВНИЙ.\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
