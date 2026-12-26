@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:55:18Z",
+"updated":"2026-12-26T08:00:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5360,62 +5360,6 @@
 ],
 "url":"https://t.me/kpszsu/106336",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-19T07:56:26+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106337",
-"text":"🏍 Черкащина: Реактивний БпЛА курсом на Звенигородку."
-},
-{
-"t":"2026-12-19T07:56:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210181",
-"text":"Акустика ФПВ Ліве/ Заводи"
-},
-{
-"t":"2026-12-19T07:59:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243769",
-"text":"2 🏍 БпЛА над руслом в бік Біленького"
-},
-{
-"t":"2026-12-19T08:00:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106338",
-"text":"🏍 Реактивні БпЛА на Запоріжжя."
 },
 {
 "t":"2026-12-19T08:00:45+00:00",
@@ -60366,6 +60310,20 @@
 ],
 "url":"https://t.me/suspilnepoltava/57005",
 "text":"Реактивний БпЛА в районі Решетилівки у напрямку Семенівки, повідомляють Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-26T07:58:16+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107609",
+"text":"🏍 Реактивний БпЛА у напрямку Тростянця (Вінниччина) зі сходу."
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:55:18Z",
+"updated":"2026-12-26T08:00:33Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113053,7 +113053,7 @@
 "text":"23-річний старший лейтенант Кирило Шарков з Чугуївської громади загинув 7 жовтня 2026 року під час виконання бойового завдання поблизу Миколаївки Краматорського району Донеччини — внаслідок російського артилерійського обстрілу дістав поранення, несумісні з життям.\n\nКирило народився в Чугуєві у 2003 році, навчався у Чугуївській загальноосвітній школі №7 та у Чугуївському ліцеї № 8.\n\n«Ще зі шкільних",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/kK9Eva_6sfey5rLKAc3PUUZBljO257uIrztFmVfc-TbYkCW8s9RWGjbBGd7sujlHUVTIv8xEpHnFE6gKs4noo8FXjSm3i6KGQId03szsv5fKNtF3CvvU7rluMghZytucNRr4tI3oQt3ELQRPHN-NwhnHkrTIH5W06nOql5Vi8XokKQvfTjk1UUiHAiNsnaOPd-XhIofguIC5Cln_E-rFFeD3DBb-LjnfFJ4u10AYGcuuL0fwPfxEKpPkwr27Q6jCYcIXz_Se4y5pFCyckV8rPWoJug9U_L4UsXtxt1bZIkJlK6FXeGqVAqvqIGdcIOqQlCuvL0GGVwMYRg2pvUYlzQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/JIvBrERbKnFT2MIJgXBjEhCZv3URr09aj-vWuZd-jO10JZRf_gQVT7_IdwpNbzADT5N4yq72jOXsnP5DvmLVsUKhBwKn0dDj-n9WLCJ6PhAEV3zumNaSMu0LMLvGHspgs9n-IPb0__RKIxdzs2Ag6oMvtxmNdXGZzN4hae9v0Z2Sx4bxv_miExdbzmN76ru2GkXZ7oU4lBq45nF-oOP_I8hFQjImJAaNvFGlxZa-Wbm9CmSOn-ZnWaXOtx00UuDn31FM6O6jVG_QmQ28pBiBfm7qKXIIQI9KScgWj-7htyNOBZT2JaPHGBZpBxoOpkxFt1FtrBhNML4ImXPYlSqAgQ.jpg"
 }
 ],
 "district":null,
@@ -113389,7 +113389,7 @@
 {
 "id":"suspilnezaporizhzhya/66768/zaporizhzhia",
 "first_t":"2026-12-26T07:51:29+00:00",
-"last_t":"2026-12-26T07:55:14+00:00",
+"last_t":"2026-12-26T07:56:29+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -113432,6 +113432,22 @@
 "lat":47.8143,
 "lon":35.0572
 }
+},
+{
+"ch":"suspilnenews",
+"id":81636,
+"t":"2026-12-26T07:56:29+00:00",
+"url":"https://t.me/suspilnenews/81636",
+"text":"Четверо людей дістали поранення внаслідок удару по багатоповерхівці у Хортицькому районі Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nФото: Telegram/ЗОВА",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/j_4HJLv05CG96OPskG-mj3MWoNPoqaIcQZTBZfSrtuePOaFFlGC2bC0C0B1ESFMmb_DxXPieB4Htg4nFdSR5NncFLuX-hxYN0-zwGONCwFURRTSh26Fu-ER28__SGWCQCpIO3UIGFK6-9uCDoE5WZLoWKPyJhNwPbofsF5v19RtgYXmgFeG4Q74HfGQ9RhjC6g6AVsKzW9TFpKkttss3xdd66QMx8sVhUC6_Bis4YGvDh8wVC8efhNgElEWpqGCKXFHCB7EMy1hwmZHzRmbpLCfu7BRpZy294t5IGFBpstTZH6dKynJZ7QZeDaqBQr26YEwJsNzrOu2Mh6MRKyzqHQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 }
 ],
 "district":"Khortytskyi",
@@ -113442,8 +113458,39 @@
 "lon":35.0572
 },
 "confirm":{
-"sources":2
+"sources":3
 }
+},
+{
+"id":"astrapress/134929/vinnytsia",
+"first_t":"2026-12-26T07:55:47+00:00",
+"last_t":"2026-12-26T07:55:47+00:00",
+"place_key":"vinnytsia",
+"city":"Vinnytsia",
+"region":"Vinnytsia",
+"country":"UA",
+"lat":49.233,
+"lon":28.468,
+"targets":[
+"residential",
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134929,
+"t":"2026-12-26T07:55:47+00:00",
+"url":"https://t.me/astrapress/134929",
+"text":"Российская армия атаковала Винницу. В результате атаки повреждены несколько гражданских предприятий. Пострадали два человека, — власти\n\nПострадавшие — пожилые люди, у которых возникла острая реакция на стресс.\n\nТакже повреждены жилые дома. В многоэтажных домах и частных домах выбиты окна, в некоторых повреждены крыши. Есть повреждения автомобилей, в частности, не менее 15 автомобилей на одной из п",
+"role":"russia",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
