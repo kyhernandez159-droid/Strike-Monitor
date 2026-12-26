@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T16:20:24Z",
+"updated":"2026-12-26T16:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5528,34 +5528,6 @@
 ],
 "url":"https://t.me/kpszsu/106429",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-19T16:21:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/210707",
-"text":"Загроза КАБ"
-},
-{
-"t":"2026-12-19T16:25:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179545",
-"text":"❗️Загроза КАБ"
 },
 {
 "t":"2026-12-19T16:26:56+00:00",
@@ -60544,6 +60516,104 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66793",
 "text":"КАБи на Запорізьку область — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-26T16:21:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217131",
+"text":"Третя група КАБів пролітає східніше ТОТ Василівки \nКурс Веселянка"
+},
+{
+"t":"2026-12-26T16:23:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217134",
+"text":"Пуски КАБів в напрямку Веселянка/Новоолександрівка"
+},
+{
+"t":"2026-12-26T16:23:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217135",
+"text":"КАБи вивернули на Малокатеринівку\n\nПідлітають"
+},
+{
+"t":"2026-12-26T16:24:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217138",
+"text":"Четверта група КАБів долітає до Малих Щербаків \nКурс Новоолександрівка"
+},
+{
+"t":"2026-12-26T16:22:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249145",
+"text":"1 група КАБів на Новоолександрівку/Степне \n\nТа ще борт на пускових"
+},
+{
+"t":"2026-12-26T16:23:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249146",
+"text":"1 група долітає чітко на Новоолександрівку/Степне\n\nТа ще скид КАБів за цим же вектором"
+},
+{
+"t":"2026-12-26T16:23:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180599",
+"text":"❗️Ще КАБи — уважно, передмістя!"
 }
 ]
 }
