@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:40:21Z",
+"updated":"2026-12-26T18:45:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117123,7 +117123,7 @@
 {
 "id":"operatyvnohlep/249227/zaporizhzhia",
 "first_t":"2026-12-26T18:39:11+00:00",
-"last_t":"2026-12-26T18:39:11+00:00",
+"last_t":"2026-12-26T18:39:44+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117143,11 +117143,24 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":217220,
+"t":"2026-12-26T18:39:44+00:00",
+"url":"https://t.me/eyes_everywhere_ua/217220",
+"text":"Вибух\n\nНе фіксується",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
