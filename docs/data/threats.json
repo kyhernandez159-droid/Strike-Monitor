@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:20:29Z",
+"updated":"2026-12-26T05:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,88 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T05:20:45+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106291",
-"text":"🏍 Реактивні БпЛА в районі н.п.Буялик на Одещині, курс на захід."
-},
-{
-"t":"2026-12-19T05:20:53+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77385",
-"text":"НАГАДУВАННЯ У НАС ДВА РЕАКТИВНИХ❗️❗️❗️\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-19T05:21:38+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106292",
-"text":"🏍 Реактивні БпЛА на півдні Чернігівщини, курс на Київщину."
-},
-{
-"t":"2026-12-19T05:21:38+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106292",
-"text":"🏍 Реактивні БпЛА на півдні Чернігівщини, курс на Київщину."
-},
-{
-"t":"2026-12-19T05:22:05+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106293",
-"text":"🏍 Реактивний БпЛА на Одесу з півночі"
-},
-{
-"t":"2026-12-19T05:23:56+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84863",
-"text":"❗️ Реактивний БпЛА на Одесу з півночі — Повітряні сили."
 },
 {
 "t":"2026-12-19T05:25:23+00:00",
@@ -60206,6 +60124,62 @@
 ],
 "url":"https://t.me/kpszsu/107566",
 "text":"🏍 Чернігівщина: Реактивні БпЛА повз Городню, курс південно-західний"
+},
+{
+"t":"2026-12-26T05:20:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216708",
+"text":"КАБи далі до Нововікторівки"
+},
+{
+"t":"2026-12-26T05:21:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216711",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-26T05:23:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216714",
+"text":"Ще пуск КАБів з під Полог курсом на Омельник"
+},
+{
+"t":"2026-12-26T05:21:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248810",
+"text":"КАБи летять на Веселий Гай"
 }
 ]
 }
