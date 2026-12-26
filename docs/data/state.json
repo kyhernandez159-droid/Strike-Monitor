@@ -15,7 +15,7 @@
 "VA_Kyiv":23644,
 "chernigivskaODA":33495,
 "khersonskaODA":74207,
-"dsns_telegram":84015,
+"dsns_telegram":84019,
 "Ukrenergo":5783,
 "truexanewsua":151137,
 "monitorwarr":44466,
@@ -23,10 +23,10 @@
 "opershtab23":17364,
 "gusev_36":8312,
 "exilenova_plus":36364,
-"bazabazon":52015,
+"bazabazon":52018,
 "shot_shot":103620,
 "suspilne_kharkiv":109344,
-"kharkivlife":164037,
+"kharkivlife":164038,
 "ihor_terekhov":5247,
 "suspilnednipro":76088,
 "dnepr_operativ":120519,
@@ -56,8 +56,8 @@
 "usf_army":2745,
 "ab3army":7777,
 "DeepStateUA":24328,
-"ssternenko":67718,
-"butusovplus":35824,
+"ssternenko":67719,
+"butusovplus":35825,
 "rybar":85621,
 "dva_majors":103979,
 "wargonzo":39287,
@@ -351,10 +351,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T13:30:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T13:35:19Z",
+"errors":[],
 "firms_last":"2026-12-26T12:55:20Z",
 "archive_queue":[],
 "archived":{
