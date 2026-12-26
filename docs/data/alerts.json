@@ -1017,6 +1017,39 @@
 "text":"Вибухи в Києві. Столиця під атакою балістики. Перебувайте в укриттях!"
 }
 ]
+},
+{
+"t":"2026-12-26T05:55:30Z",
+"type":"series",
+"region":"Zaporizhzhia",
+"regions":null,
+"count":2,
+"why":[
+"deaths reported"
+],
+"posts":[
+{
+"url":"https://t.me/operatyvnohlep/248775",
+"ch":"operatyvnohlep",
+"t":"2026-12-26T04:22:47+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух"
+},
+{
+"url":"https://t.me/eyes_everywhere_ua/216679",
+"ch":"eyes_everywhere_ua",
+"t":"2026-12-26T04:50:55+00:00",
+"place":"Zaporizhzhia",
+"text":"Є займання після вибуху реактивного \nНаслідки встановлюються"
+},
+{
+"url":"https://t.me/operatyvnohlep/248825",
+"ch":"operatyvnohlep",
+"t":"2026-12-26T05:36:18+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух"
+}
+]
 }
 ]
 }

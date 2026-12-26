@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:50:23Z",
+"updated":"2026-12-26T05:55:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,34 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T05:51:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210092",
-"text":"Невстановлений БпЛА на Долинське"
-},
-{
-"t":"2026-12-19T05:52:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243715",
-"text":"Долинське – уважно по БпЛА"
 },
 {
 "t":"2026-12-19T06:01:28+00:00",
@@ -60376,6 +60348,100 @@
 ],
 "url":"https://t.me/suspilneodesa/85074",
 "text":"❗️Реактивні БпЛА з Чорного моря — на південь Одещини, курсом на Татарбунари, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T05:53:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216745",
+"text":"Пуск КАБів зі східних околиць Токмаку курсом на Оріхів"
+},
+{
+"t":"2026-12-26T05:53:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248833",
+"text":"Знову пуски КАБ вектором на Оріхів"
+},
+{
+"t":"2026-12-26T05:49:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180532",
+"text":"❗ Загроза КАБ\nПередмістя та Запоріжжя, уважно"
+},
+{
+"t":"2026-12-26T05:53:18+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107575",
+"text":"💣 КАБи на Сумщину."
+},
+{
+"t":"2026-12-26T05:55:18+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80491",
+"text":"НАГАДУВАННЯ ДВА РЕАКТИВНИХ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T05:55:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80492",
+"text":"Шагани озеро 1й реактивний \nДругий слідом"
+},
+{
+"t":"2026-12-26T05:53:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42527",
+"text":"Following the end of the Christmas ceasefire, Russia resumed their strike campaign against bridges across the Dnieper River in Zaporizhzhia City. \n\nApproximatel"
 }
 ]
 }
