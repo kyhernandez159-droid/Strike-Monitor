@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:30:23Z",
+"updated":"2026-12-26T12:35:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113338,7 +113338,7 @@
 "text":"🤬 ПЗДЦ. рф вгатила по 9-поверхівці у Запоріжжі: пожежа охопила з 7 по 9 поверхи, у квартирах можуть бути заблоковані люди.\n\nПодробиці атаки – https://t.me/+9gaQtye-e9s5YmM6",
 "role":"national",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/F2FFiMh9IBJxQnWIpL7KUqsSmT6dlWym1O-DzYbu7DWKQo4E-yE5M8sNuuBAJLA7ZyAlT3xAXkwHeT98zIlbaar_s2_8dlRFwoqgVIBCbRS_ZuzHyqapIK5HwjNHNDF_6IVeghYbJhYoA_JJjKKXOGR3fhbd_k3Em0xMKrpbhn7WoDYeK-gfZx4tkN3MgDz-mIT12j8XWMZE4ByU8OcEJ6r0cID9oIUC8BzvwRYR6uorSOSRVI85K6YwviDayEpCbPzOBPOQeooOge8jSK6c1WERuCNkUuDdGDjx5WG6-G1n-AmkQtD0jyzGdL3KNE2Jkm0lCa7Ljsecf0UbWDQ30Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/filjWh7fq4w388nzG1NH-81bMOfOBWhL8iP8lk9XFph19G-tTolr_pULhYYVeu4w6BmzV8aGtu2BMj_JopU3rDwYs-yiLCNQ2IaOZxETU6Hhku2VUw53FFxTUxDvwKTNPORzsshSIoCi1CwguwbCk50fUhGVj2YYJniOaSCbM2M1xeI2EIfeN9d7b0ly9zWils_mL3tOv473Pxm6hhNVQSsIQl-UPQUydXW-lWYvUeqJ2bpYumpvc5iQmg_IJaT04cwLWUj9_4o6ccF1S5faZJmirJqBs084Hu49iMEbBqp51kWKY3dRT6jw0RPiAd4HW08vquMv2zosqVKB50NOOw.jpg"
 }
 ],
 "district":"Khortytskyi",
@@ -115173,6 +115173,34 @@
 "role":"regional",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/134953/zaporizhzhia",
+"first_t":"2026-12-26T12:34:01+00:00",
+"last_t":"2026-12-26T12:34:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":134953,
+"t":"2026-12-26T12:34:01+00:00",
+"url":"https://t.me/astrapress/134953",
+"text":"До 6 возросло число пострадавших в результате российской атаки в Запорожье, среди них — ребенок, еще один человек погиб, — ОВА\n\n«Количество раненых в результате российского удара по Хортицкому району Запорожья увеличилось до 6 человек – среди них 3 мужчины, 2 женщины и один ребенок. Медики оказывают всю необходимую помощь», — сообщил и.о. главы Запорожской области Михаил Семикин.\n\nВ Запорожской об",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/XBu-Xwn-DULN4nGZxhHIrJdhuPfU3h-xdgIaBaorKYE4vE_vd6SuJem7qk6lJbBE78bG1AcIvk448_qmEstEotisZqDEBABQqCceYRBT2L4USDTMu_IThetjRnEA4coBQWe0BKawoLAM1V1Vv_CLRfwbjRAEzFKLXE5ujtmz9ERnwFX7Qoy6hoijESco9VTwGxDOJT-xYlmZu5qUp9ApDU7IwFiGJMEHD2jYIeynHmKUV5awnfTMMCFLpX_PigETV5WPlTtPdpNBYWyFqMzNevClYWAJFd72tQHZ9F5jTG-cb_r9pd98iaZ9w5xqALfz3xYWP5hYoRIEUAgIaoaYTQ.jpg"
 }
 ],
 "district":null,
