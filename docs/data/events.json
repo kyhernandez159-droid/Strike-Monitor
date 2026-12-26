@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:15:22Z",
+"updated":"2026-12-26T07:20:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112657,7 +112657,7 @@
 {
 "id":"suspilnednipro/76075/dnipro",
 "first_t":"2026-12-26T06:45:31+00:00",
-"last_t":"2026-12-26T06:45:31+00:00",
+"last_t":"2026-12-26T07:17:17+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -112677,11 +112677,23 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"dnepr_operativ",
+"id":120502,
+"t":"2026-12-26T07:17:17+00:00",
+"url":"https://t.me/dnepr_operativ/120502",
+"text":"❗️Масштабна пожежа на лівому березі міста після ранкового вибуху\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"odeskaODA/23370/region:Odesa",

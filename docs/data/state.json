@@ -5,14 +5,14 @@
 "info_zp":180541,
 "suspilnezaporizhzhya":66766,
 "yuzhny_front_ZOV":29205,
-"kpszsu":107597,
+"kpszsu":107599,
 "suspilnenews":81630,
 "astrapress":134923,
 "zoda_gov_ua":70363,
 "synegubov":28942,
 "dnipropetrovskaODA":34283,
 "odeskaODA":23370,
-"VA_Kyiv":23636,
+"VA_Kyiv":23637,
 "chernigivskaODA":33489,
 "khersonskaODA":74201,
 "dsns_telegram":83961,
@@ -25,20 +25,20 @@
 "exilenova_plus":36355,
 "bazabazon":52005,
 "shot_shot":103609,
-"suspilne_kharkiv":109318,
+"suspilne_kharkiv":109320,
 "kharkivlife":164015,
 "ihor_terekhov":5247,
 "suspilnednipro":76076,
-"dnepr_operativ":120501,
+"dnepr_operativ":120502,
 "vilkul":19245,
 "suspilneodesa":85076,
-"odesa_infoo":80687,
+"odesa_infoo":80689,
 "vitaliy_klitschko":8563,
 "suspilnesumy":50051,
 "suspilnemykolaiv":81343,
 "suspilnepoltava":57003,
 "poltavskaODA":79852,
-"suspilnecherkasy":78341,
+"suspilnecherkasy":78346,
 "suspilnekherson":85899,
 "suspilnelviv":30937,
 "belgorod01":106932,
@@ -326,7 +326,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T07:15:22Z",
+"last_run":"2026-12-26T07:20:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1089,6 +1089,11 @@
 "ch":"VA_Kyiv",
 "t":"2026-12-26T07:03:09+00:00",
 "region":"Kyiv city"
+},
+"масштабнапожежаналівомуберезімістапісляранковоговибухупідписатисьinstagramнадіслатиновинуdnepr_operativbot":{
+"ch":"dnepr_operativ",
+"t":"2026-12-26T07:17:17+00:00",
+"region":"Dnipropetrovsk"
 }
 },
 "fine_loc_v1":true,
