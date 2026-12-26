@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T01:05:19Z",
+"updated":"2026-12-26T01:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5054,34 +5054,6 @@
 ],
 "url":"https://t.me/kpszsu/106194",
 "text":"💣 КАБи на північ Харківщини."
-},
-{
-"t":"2026-12-19T01:05:22+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163555",
-"text":"БПЛА на Шестаково\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-19T01:05:32+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106209",
-"text":"🏍 Реактивний БпЛА на Волинь, курс на Маневичі."
 },
 {
 "t":"2026-12-19T01:11:12+00:00",
@@ -60463,6 +60435,18 @@
 ],
 "url":"https://t.me/kpszsu/107510",
 "text":"🏍 Житомирщина: Реактивний БпЛА курсом на Бучмани."
+},
+{
+"t":"2026-12-26T01:08:37+00:00",
+"region":"Leningrad",
+"country":"RU",
+"city":"St Petersburg",
+"lat":59.939,
+"lon":30.316,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42498",
+"text":"My view on the alleged Russian X-101 cruise missile incident in Finland.\n\nAccording to the Finnish Air Force commander, Finland received a warning from the Russ"
 }
 ]
 }
