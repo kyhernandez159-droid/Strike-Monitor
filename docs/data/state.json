@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217067,
+"eyes_everywhere_ua":217068,
 "operatyvnohlep":249096,
-"info_zp":180575,
+"info_zp":180577,
 "suspilnezaporizhzhya":66788,
 "yuzhny_front_ZOV":29207,
-"kpszsu":107689,
+"kpszsu":107692,
 "suspilnenews":81662,
-"astrapress":134957,
+"astrapress":134958,
 "zoda_gov_ua":70384,
 "synegubov":28953,
 "dnipropetrovskaODA":34293,
@@ -21,7 +21,7 @@
 "monitorwarr":44466,
 "mod_russia":70300,
 "opershtab23":17364,
-"gusev_36":8311,
+"gusev_36":8312,
 "exilenova_plus":36364,
 "bazabazon":52015,
 "shot_shot":103620,
@@ -35,10 +35,10 @@
 "odesa_infoo":80958,
 "vitaliy_klitschko":8568,
 "suspilnesumy":50052,
-"suspilnemykolaiv":81355,
+"suspilnemykolaiv":81359,
 "suspilnepoltava":57011,
 "poltavskaODA":79875,
-"suspilnecherkasy":78358,
+"suspilnecherkasy":78359,
 "suspilnekherson":85923,
 "suspilnelviv":30941,
 "belgorod01":106959,
@@ -48,9 +48,9 @@
 "AMK_Mapping":42546,
 "GeneralStaffZSU":43285,
 "Sumy_news_ODA":46244,
-"VadymFilashkin":20353,
+"VadymFilashkin":20354,
 "suspilnedonbas":48069,
-"vchasnoua":166819,
+"vchasnoua":166820,
 "kirovohradskaODA":55014,
 "robert_magyar":3091,
 "usf_army":2745,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-26T04:22:47+00:00",
-"last_t":"2026-12-26T12:34:01Z",
+"last_t":"2026-12-26T13:17:02Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -83,6 +83,7 @@
 "eyes_everywhere_ua/216917/zaporizhzhia",
 "info_zp/180538/zaporizhzhia",
 "info_zp/180540/zaporizhzhia",
+"info_zp/180577/region:Zaporizhzhia",
 "operatyvnohlep/248775/zaporizhzhia",
 "operatyvnohlep/249018/zaporizhzhia",
 "suspilnezaporizhzhya/66768/zaporizhzhia",
@@ -350,10 +351,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T13:15:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T13:20:21Z",
+"errors":[],
 "firms_last":"2026-12-26T12:55:20Z",
 "archive_queue":[],
 "archived":{
@@ -1255,6 +1254,11 @@
 "ch":"dsns_telegram",
 "t":"2026-12-26T13:06:57+00:00",
 "region":null
+},
+"росіянизрсзввдарилиподорозізапорізькогорайонуузоніобстрілуопинилисяавтомобіліщовцейчасрухалисядорогоюпостраждалимнадавалидопомогуполіцейські":{
+"ch":"info_zp",
+"t":"2026-12-26T13:17:02+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
