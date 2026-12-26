@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216887,
-"operatyvnohlep":248927,
+"eyes_everywhere_ua":216899,
+"operatyvnohlep":248936,
 "info_zp":180563,
 "suspilnezaporizhzhya":66775,
 "yuzhny_front_ZOV":29206,
-"kpszsu":107647,
-"suspilnenews":81646,
+"kpszsu":107655,
+"suspilnenews":81656,
 "astrapress":134941,
-"zoda_gov_ua":70378,
+"zoda_gov_ua":70383,
 "synegubov":28943,
 "dnipropetrovskaODA":34285,
 "odeskaODA":23373,
@@ -18,7 +18,7 @@
 "dsns_telegram":84000,
 "Ukrenergo":5783,
 "truexanewsua":151130,
-"monitorwarr":44465,
+"monitorwarr":44466,
 "mod_russia":70298,
 "opershtab23":17364,
 "gusev_36":8308,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120511,
 "vilkul":19256,
 "suspilneodesa":85084,
-"odesa_infoo":80788,
+"odesa_infoo":80796,
 "vitaliy_klitschko":8565,
 "suspilnesumy":50052,
 "suspilnemykolaiv":81352,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20353,
 "suspilnedonbas":48063,
 "vchasnoua":166813,
-"kirovohradskaODA":54993,
+"kirovohradskaODA":54995,
 "robert_magyar":3091,
 "usf_army":2745,
 "ab3army":7776,
@@ -61,7 +61,7 @@
 "rybar":85613,
 "dva_majors":103977,
 "wargonzo":39281,
-"voenacher":99981,
+"voenacher":99983,
 "Brigada_VARYAG":606,
 "sashakots":66685
 },
@@ -344,10 +344,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T10:55:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T11:00:32Z",
+"errors":[],
 "firms_last":"2026-12-26T10:50:33Z",
 "archive_queue":[],
 "archived":{
@@ -920,7 +918,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470224
+"suspilne.media":1470232
 },
 "frontline_last":"2026-12-26T05:05:34Z",
 "geoconfirmed_last":"2026-12-26T10:15:23Z",
@@ -1214,6 +1212,11 @@
 "заданимипрокуратурибагатоповерхівкувхортицькомурайонізапоріжжяросійськівійськаатакувалиблизько910ударнимбезпілотникомвідомопроодногозагиблог":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-26T10:36:34+00:00",
+"region":"Zaporizhzhia"
+},
+"кількістьпораненихвідросійськоїатакинахортицькийрайонзапоріжжязбільшиласьдо6людейсередяких3чоловіка2жінкитаоднадитинамедикинадаютьусюнеобхід":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-26T10:57:21+00:00",
 "region":"Zaporizhzhia"
 }
 },

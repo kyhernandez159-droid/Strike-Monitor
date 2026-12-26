@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:55:18Z",
+"updated":"2026-12-26T11:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5390,20 +5390,6 @@
 "text":"💣 КАБи на півночі Сумщини"
 },
 {
-"t":"2026-12-19T10:57:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243855",
-"text":"FPV біля ГЕС"
-},
-{
 "t":"2026-12-19T10:59:35+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -5416,20 +5402,6 @@
 ],
 "url":"https://t.me/kpszsu/106370",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-19T11:00:15+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106371",
-"text":"🛵 Харківщина: БпЛА курсом на Циркуни."
 },
 {
 "t":"2026-12-19T11:00:33+00:00",
@@ -60294,6 +60266,46 @@
 ],
 "url":"https://t.me/vchasnoua/166813",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2026-12-26T10:59:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107654",
+"text":"🏍 Реактивні БпЛА над Запоріжжям"
+},
+{
+"t":"2026-12-26T11:00:22+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107655",
+"text":"🏍 Реактивні БпЛА на сході Кіровоградщини західним курсом"
+},
+{
+"t":"2026-12-26T10:58:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80792",
+"text":"Лиманка реактивный1, 20 км берег"
 }
 ]
 }
