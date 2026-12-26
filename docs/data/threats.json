@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T16:30:28Z",
+"updated":"2026-12-26T16:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5570,74 +5570,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66445",
 "text":"КАБ курсом на Запоріжжя, повідомили у Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-19T16:30:52+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56839",
-"text":"Реактивний БпЛА курсом на Полтаву з півдня. Про це повідомили Повітряні Сили ЗС України"
-},
-{
-"t":"2026-12-19T16:31:16+00:00",
-"region":"Lviv",
-"country":"UA",
-"city":null,
-"lat":49.7,
-"lon":24.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106435",
-"text":"🏍 Львівщина: Реактивний БпЛА курсом на Магерів."
-},
-{
-"t":"2026-12-19T16:31:58+00:00",
-"region":"Lviv",
-"country":"UA",
-"city":"Lviv",
-"lat":49.839,
-"lon":24.029,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnelviv/30838",
-"text":"Реактивний БпЛА курсом на Магерів, повідомляють у Повітряних силах."
-},
-{
-"t":"2026-12-19T16:32:10+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106436",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Овруч."
-},
-{
-"t":"2026-12-19T16:34:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210729",
-"text":"Реактивні:\n1 на Адріанівку зі сходу\n1 на Білогірʼя"
 },
 {
 "t":"2026-12-19T16:42:25+00:00",
@@ -60614,6 +60546,18 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81069",
 "text":"На цю хвилину два реактивних Подільський район та Березівський.\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T16:34:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81087",
+"text":"НАГАДУВАННЯ НА ЦЮ ХВИЛИНУ ОДИН РЕАКТИВНИЙ ПОДІЛЬСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
