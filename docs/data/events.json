@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:18:27Z",
+"updated":"2026-12-26T15:20:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115635,7 +115635,7 @@
 {
 "id":"suspilnenews/81668/kyiv",
 "first_t":"2026-12-26T14:38:27+00:00",
-"last_t":"2026-12-26T14:38:27+00:00",
+"last_t":"2026-12-26T15:20:01+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -115644,6 +115644,7 @@
 "lon":30.523,
 "targets":[
 "energy",
+"military",
 "residential",
 "transport"
 ],
@@ -115661,11 +115662,23 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":134973,
+"t":"2026-12-26T15:20:01+00:00",
+"url":"https://t.me/astrapress/134973",
+"text":"В Эр-Рияде два человека погибли, еще 24 пострадали из-за падения обломков перехваченной ракеты хуситов, — власти\n\nВ столице Саудовской Аравии Эр-Рияде два человека погибли и еще 24 получили ранения в результате падения обломков крылатой ракеты, запущенной йеменскими хуситами в сторону Эр-Рияда и перехваченной средствами ПВО, сообщило Главное управление гражданской обороны Саудовской Аравии.\n\nПо да",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Qd99LUBmWxC549ND0CE0fGpDOodHPUeHXWgIS8U61uylA0DPXakLaT7ZezKuMljkqcvKA8wSAkusbFOd4K-UcOEOfIHuphJKLXzN0m3zfltQleIS9Qjwuq0HB0tZ1QGIF5qWyC70TpmCtOv3-Q_nztszK7TfVanDeQew7LmW9vu8r8cM9X5H7jIVX5dsruc5_44vv8UIb1SS7LFU-gZ6yw6UjNSP67LDCx_SNsZMKSpAjZc8WGiQnzYZqPaPf6cP-IZqnCJ98LKaFI1uO_uutLzcURyWfACTM41ATVw1hBXWWX6y073-YqK4MQ4ASjfERGuJ-jTB_E29NiNtHdlb9Q"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnenews/81668/zaporizhzhia",
