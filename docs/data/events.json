@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:55:19Z",
+"updated":"2026-12-26T10:00:28Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114207,6 +114207,18 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/WozMkvGfc8b2tUQ9ricg_4IUgwjxsk8Y2WzSw6vCak11IaCTI14ZTo-kzmI1xBjyEd1U66aUjoU0DJNSDcK0h3l6vEl9d0QRu-g2Z7UeAlGi7tG35AhwB345zd5QZjTrnROMJT-_kprrSD1TlxOMW5XYOuetIzWs5qONbV0rB04f9HCZGLiKmitldXZsW3bKlF_JXb3dd1zLtWJVk6lbJGNzZzr7zmjF9_BiaqKgXcJFF0ecVEb5-HIzEXPx62zDag1OaqefN-JO6o5lx5nzAFugEJlthuTKfe8pwJQQYZxcGV1SKY0_0l_V-39cUeFtDkmYHHpg0DbCMQvTSLKTzA.jpg"
+},
+{
+"ch":"suspilnekherson",
+"id":85901,
+"t":"2026-12-26T09:58:54+00:00",
+"url":"https://t.me/suspilnekherson/85901",
+"text":"Росіяни оприлюднили кадри ударів по мосту Преображенського в Запоріжжі\n\nЗС РФ атакували переправу протягом трьох днів поспіль напередодні оголошеного «перемир’я».",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/nvEC0bUloOLuylEbYtScbyWaBv1xRXOroTfTc8FiIM8cdHYXVRjDZq32xIEf96E2IzJRu7RyQ2mAtWQrsxyrkqB8i10qteYgPugoP6f0gSQQk0EdaPpq0wrphkhGPx8zaVPjG6AF9Ewcr73HW0dolVF3h1zgqgaUS0jIOfdKUzSeY3oKIg2_e9BnYE_vlzTzXzF7ER1_fjTPQycjvAy-ynCluKr2nx45f4cVZjdIAc1ZUfl2vXLzDX5ckm3JrwrsaDWIisSngx5YzG9MOEOqm8MomCowBhGWOcQ27AYBt6pAWt2njQEtrkb_OlYkECYxOe5AC4GLe6Etelzv2vdjrQ",
+"followup":true,
+"late":true
 }
 ],
 "district":null,
@@ -114214,8 +114226,10 @@
 "confirm":{
 "official":[
 "zoda_gov_ua"
-]
-}
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"vchasnoua/166784/kyiv",
