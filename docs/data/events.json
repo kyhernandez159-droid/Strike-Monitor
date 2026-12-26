@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:05:18Z",
+"updated":"2026-12-26T20:10:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117470,7 +117470,7 @@
 {
 "id":"operatyvnohlep/249310/zaporizhzhia",
 "first_t":"2026-12-26T19:55:32+00:00",
-"last_t":"2026-12-26T19:57:52+00:00",
+"last_t":"2026-12-26T20:05:40+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117524,6 +117524,22 @@
 "lat":47.8143,
 "lon":35.0572
 }
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5715,
+"t":"2026-12-26T20:05:40+00:00",
+"url":"https://t.me/ProZaporizhzhia/5715",
+"text":"Ворог атакував багатоповерхівку у Хортицькому районі\n\nВнаслідок ворожого удару пошкоджено житловий будинок. На балконах 7-го, 8-го та 9-го поверхів виникла пожежа – голова ЗОВА Семікін \n\n@operatyvnohlep",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/q4uOcRpmbiqLTFFTsIAfFEUVIlmZew0521viFV-Q2wj41jVm3wrrJPk4RSG4JfR4YNAD4DG4YCiPRqFFJdHpYUZQqv3UeMmx3zPKlymFjt-XyBc5422UM907XcdM1jzTg_AeTb_cfFOX0eKf8WunWTYlRuyioIZ2yiAoM8ez3MFl3a2Ljm5fqWzP1bZyGRqb9QpBRVdVUeqj2t38fXCvi4uh3EyuPpmLSuA4prgs-VbyEsZ-PzpaCGPBK2iJKJH7f8CvYzZMxym_SZ9aRkquPigNrcCIOYfp8l1Zt0GShltidetetfMiqOx7dHRTR70-Bxm_TiJJD6IT035_h1W6Sg.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 }
 ],
 "district":"Khortytskyi",
@@ -117534,7 +117550,7 @@
 "lon":35.0572
 },
 "confirm":{
-"sources":3
+"sources":4
 }
 }
 ]
