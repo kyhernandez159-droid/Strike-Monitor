@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T00:10:21Z",
+"updated":"2026-12-26T00:15:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111623,6 +111623,48 @@
 "official":[
 "vitaliy_klitschko"
 ],
+"sources":2
+}
+},
+{
+"id":"operatyvnohlep/248751/kyiv",
+"first_t":"2026-12-26T00:14:39+00:00",
+"last_t":"2026-12-26T00:15:02+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":248751,
+"t":"2026-12-26T00:15:02+00:00",
+"url":"https://t.me/operatyvnohlep/248751",
+"text":"У Києві пролунали вибухи \n\nПо швидкісним цілям наразі чисто",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"suspilnenews",
+"id":81613,
+"t":"2026-12-26T00:14:39+00:00",
+"url":"https://t.me/suspilnenews/81613",
+"text":"У Києві пролунав новий вибух, інформують журналісти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null,
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
 "sources":2
 }
 }
