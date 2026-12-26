@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T19:35:21Z",
+"updated":"2026-12-26T19:40:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5682,32 +5682,6 @@
 ],
 "url":"https://t.me/kpszsu/106454",
 "text":"💣 КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-19T19:36:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211037",
-"text":"Реактивний біля Василівки так і не виліз, слідкуємо 🫡"
-},
-{
-"t":"2026-12-19T19:37:20+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106472",
-"text":"🏍 Волинь: реактивний БпЛА на півдні  в напрямку н.п. Берестечко"
 },
 {
 "t":"2026-12-19T19:41:38+00:00",
@@ -61484,6 +61458,56 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81382",
 "text":"Реактивні БпЛА на Миколаїв — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-26T19:38:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217279",
+"text":"Реактивний від Енергодару на Василівку"
+},
+{
+"t":"2026-12-26T19:40:11+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217282",
+"text":"Ще Реактивний З Дніпропетровщини на Новослобідка"
+},
+{
+"t":"2026-12-26T19:38:00+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107775",
+"text":"🏍 Групи реактивних БпЛА в р-ні Любеча та Славутича курсом на Київщину."
+},
+{
+"t":"2026-12-26T19:38:19+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81201",
+"text":"НАГАДУВАННЯ ЗАГРОЗА ОДИН РЕАКТИВНИЙ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
