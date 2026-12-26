@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T16:15:21Z",
+"updated":"2026-12-26T16:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5514,20 +5514,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210552",
 "text":"Пуск КАБ у бік Новопавлівки"
-},
-{
-"t":"2026-12-19T16:18:37+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106428",
-"text":"🏍 Реактивний БпЛА на півночі Київщини, курс західний."
 },
 {
 "t":"2026-12-19T16:19:21+00:00",
@@ -60432,6 +60418,132 @@
 ],
 "url":"https://t.me/kpszsu/107713",
 "text":"🚀КАБи на Запорізьку область."
+},
+{
+"t":"2026-12-26T16:15:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217117",
+"text":"КАБи пролетіли східніше ТОТ Камʼянське \nКурс Веселянка/Новоолександрівка"
+},
+{
+"t":"2026-12-26T16:16:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217118",
+"text":"Пуски КАБів в напрямку Веселянки"
+},
+{
+"t":"2026-12-26T16:16:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217119",
+"text":"КАБи пролітають західніше Лукянівське \nКурс без змін"
+},
+{
+"t":"2026-12-26T16:16:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217120",
+"text":"Ці КАБи пролітають східніше ТОТ Василівки \nКурс в напрямку Веселянка/Новоолександрівка"
+},
+{
+"t":"2026-12-26T16:18:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217124",
+"text":"Друга група КАБ повз Новояковлівку на Комишуваху"
+},
+{
+"t":"2026-12-26T16:16:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249140",
+"text":"Ще КАБи з району Молочанська за цим же вектором"
+},
+{
+"t":"2026-12-26T16:17:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249141",
+"text":"1 група КАБів чітко на Новоолександрівку/Степне, друга за нею, та ще борт на пускових"
+},
+{
+"t":"2026-12-26T16:17:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180597",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-26T16:14:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66793",
+"text":"КАБи на Запорізьку область — Повітряні Сили ЗСУ."
 }
 ]
 }
