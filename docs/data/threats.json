@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:45:21Z",
+"updated":"2026-12-26T20:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,74 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T20:46:54+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106485",
-"text":"🏍 Вінниччина: реактивний БпЛА курсом на Тростянець"
-},
-{
-"t":"2026-12-19T20:48:11+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211159",
-"text":"БпЛА з Дніпропетровщини на Новоіванківку"
-},
-{
-"t":"2026-12-19T20:49:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/244482",
-"text":"Виліз реактивний від перетину областей в бік Марганцю"
-},
-{
-"t":"2026-12-19T20:49:17+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106486",
-"text":"🏍 Житомирщина: реактивний БпЛА курсом на Звягель"
-},
-{
-"t":"2026-12-19T20:50:18+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106487",
-"text":"🏍 Вінниччина: реактивний БпЛА курсом на Ладижин"
 },
 {
 "t":"2026-12-19T20:51:11+00:00",
@@ -62189,6 +62121,86 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81344",
 "text":"Березівський район \nНовий реактивний \nГуляївка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T20:49:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217353",
+"text":"Реактивний через Дніпрорудне на Енергодар"
+},
+{
+"t":"2026-12-26T20:45:45+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107785",
+"text":"🏍 Реактивний БпЛА південніше Ковеля у напрямку Львівщини."
+},
+{
+"t":"2026-12-26T20:46:26+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107786",
+"text":"🏍 Реактивні БпЛА на Київ з півночі."
+},
+{
+"t":"2026-12-26T20:48:12+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23651",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-26T20:48:09+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81362",
+"text":"Новий реактивний на Миколаїв\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T20:47:24+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30956",
+"text":"Реактивний БпЛА південніше Ковеля у напрямку Львівщини, повідомили у Повітряних силах."
 }
 ]
 }
