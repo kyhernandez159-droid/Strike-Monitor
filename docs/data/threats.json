@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T23:40:20Z",
+"updated":"2026-12-26T23:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,34 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T23:40:55+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106520",
-"text":"🛵 Рівненщина:  БпЛА курсом на Сарни"
-},
-{
-"t":"2026-12-19T23:41:46+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106521",
-"text":"🛵 Київщина:  БпЛА курсом на Білу Миронівку"
 },
 {
 "t":"2026-12-19T23:46:55+00:00",
@@ -61774,6 +61746,72 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/217428",
 "text":"Загальна по Реактивам:\n3 Реактивних від Полог вздовж ЛБЗ на Василівку/Дніпрорудне"
+},
+{
+"t":"2026-12-26T23:41:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217429",
+"text":"3 Реактивних повз Токмак на Василівку"
+},
+{
+"t":"2026-12-26T23:43:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217430",
+"text":"3 Реактивні проходять південніше Василівки на Дніпрорудне"
+},
+{
+"t":"2026-12-26T23:43:29+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107799",
+"text":"🏍 Реактивні БпЛА з Черкащини на Вінниччину в р-н Дашева та Гайсину."
+},
+{
+"t":"2026-12-26T23:43:29+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107799",
+"text":"🏍 Реактивні БпЛА з Черкащини на Вінниччину в р-н Дашева та Гайсину."
+},
+{
+"t":"2026-12-26T23:43:38+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/exilenova_plus/36383",
+"text":"💥 Денис Штілерман опублікував відео бойового пуску української балістичної ракети FP-7 яка уразила Карачевський завод «Електродеталь» у Брянській області"
 }
 ]
 }
