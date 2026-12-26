@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T22:40:24Z",
+"updated":"2026-12-26T22:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,34 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T22:42:22+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106508",
-"text":"🛵  Черкащина:  БпЛА в напрямку м.Канів"
-},
-{
-"t":"2026-12-19T22:44:04+00:00",
-"region":"Ternopil",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":25.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106509",
-"text":"🛵 Тернопільщина: БпЛА повз  Чортків курс південний"
 },
 {
 "t":"2026-12-19T22:47:19+00:00",
@@ -61985,6 +61957,30 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/217408",
 "text":"Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-26T22:41:17+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217409",
+"text":"Ще Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-26T22:43:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217410",
+"text":"Реактивний від Новомиколаївки на Листівку"
 }
 ]
 }
