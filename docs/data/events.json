@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:20:26Z",
+"updated":"2026-12-26T10:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114196,7 +114196,7 @@
 {
 "id":"zoda_gov_ua/70378/zaporizhzhia",
 "first_t":"2026-12-26T09:43:30+00:00",
-"last_t":"2026-12-26T10:03:21+00:00",
+"last_t":"2026-12-26T10:20:03+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -114243,6 +114243,16 @@
 "role":"official",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/n2K0AsrUUVOebsp47rsMtCYdAhuTwq6rwjW5xMkmeg7F80uplC6QZeMgl2xvFFjKd0S5x0ofRGThsCZkkjmV8dpIFMR7CW9OhJ2SECnFBKw2idE-0v8oTg_5P7FYSF4Wsr8DP9mzrNZjHIg3LwSsamq2cmJj0g3vCMhdSkrmkvr9kg5RHnLJ7kjrqM38rbvAppG0boBnKALMbz_No6xS7FbPbJd2rNMWYcJe3CWONtRNI2YoXFVNrUpbcHQCcvrxhj-_meDjzGb1b4k-wf2BdrKI-QchS3jeocEENjseZSAwE7zkTPvbUFoyLVQbWxA9jci9IQ4pNyNlObRVDLyAEA"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":216839,
+"t":"2026-12-26T10:20:03+00:00",
+"url":"https://t.me/eyes_everywhere_ua/216839",
+"text":"Вибух в одному з районів міста \nЙмовірно ФПВ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -114252,7 +114262,7 @@
 "dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 },
 "followups":1
 },
