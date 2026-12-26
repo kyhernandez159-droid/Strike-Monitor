@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:10:21Z",
+"updated":"2026-12-26T12:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114943,7 +114943,7 @@
 {
 "id":"synegubov/28952/kharkiv",
 "first_t":"2026-12-26T12:09:45+00:00",
-"last_t":"2026-12-26T12:09:45+00:00",
+"last_t":"2026-12-26T12:12:05+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -114971,6 +114971,38 @@
 "lon":36.293
 },
 "archive":"https://web.archive.org/web/2/https://t.me/synegubov/28952"
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109340,
+"t":"2026-12-26T12:12:05+00:00",
+"url":"https://t.me/suspilne_kharkiv/109340",
+"text":"Одна людина загинула внаслідок атаки російського дрона на Київський район Харкова, повідомив попередню інформацію очільник ОВА Олег Синєгубов. За його словами, внаслідок влучання спалахнув легковий автомобіль",
+"role":"regional",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
+},
+{
+"ch":"kharkivlife",
+"id":164033,
+"t":"2026-12-26T12:10:00+00:00",
+"url":"https://t.me/kharkivlife/164033",
+"text":"▪️ В Київському районі зафіксовано ворожий удар дроном. \n\nСпалахнув легковий автомобіль.\n\n🔻 За попередньою інформацією, одна людина загинула. \n\nВсі екстрені служби працюють в посиленому режимі.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 }
 ],
 "district":null,
@@ -114983,7 +115015,8 @@
 "confirm":{
 "official":[
 "synegubov"
-]
+],
+"sources":3
 }
 }
 ]

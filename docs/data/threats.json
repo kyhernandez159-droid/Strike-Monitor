@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:10:21Z",
+"updated":"2026-12-26T12:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60476,6 +60476,102 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80859",
 "text":"З коси 3РШ,попередньо на Очаків реактивні"
+},
+{
+"t":"2026-12-26T12:10:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249039",
+"text":"КАБи запаяло і вивернули на Запасне/Магдалинівку"
+},
+{
+"t":"2026-12-26T12:12:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249044",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-26T12:14:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249048",
+"text":"Ще КАБи на Комишуваху/Щасливе"
+},
+{
+"t":"2026-12-26T12:14:09+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107681",
+"text":"🏍 Реактивний БпЛА з Житомирщини на Хмельниччину вектор руху Старокостянтинів"
+},
+{
+"t":"2026-12-26T12:14:09+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Starokostiantyniv",
+"lat":49.756,
+"lon":27.209,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107681",
+"text":"🏍 Реактивний БпЛА з Житомирщини на Хмельниччину вектор руху Старокостянтинів"
+},
+{
+"t":"2026-12-26T12:14:31+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/khersonskaODA/74205",
+"text":"Аграрії Херсонщини вже отримали державну субсидію - по 1000 гривень за кожен гектар землі, обробленої у 2025 році.\n\nКошти надійшли господарствам області за 388 "
+},
+{
+"t":"2026-12-26T12:14:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80871",
+"text":"Всі реактивні,нові які, на Очаків тримають курс\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
