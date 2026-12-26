@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T04:40:21Z",
+"updated":"2026-12-26T04:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5236,34 +5236,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210007",
 "text":"Пуск КАБ з під Токмаку на Одарівку"
-},
-{
-"t":"2026-12-19T04:41:52+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106280",
-"text":"🏍 Реактивний БпЛА на Заболоття зі сходу на Волині."
-},
-{
-"t":"2026-12-19T04:45:07+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106282",
-"text":"🏍 Реактивний БпЛА на Одесу з півночі."
 },
 {
 "t":"2026-12-19T04:46:57+00:00",
@@ -60162,6 +60134,46 @@
 ],
 "url":"https://t.me/kpszsu/107556",
 "text":"🏍Вінниця: реактивний БпЛА над містом (Масложир)!"
+},
+{
+"t":"2026-12-26T04:43:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216673",
+"text":"Акустика реактивного Хортицький"
+},
+{
+"t":"2026-12-26T04:45:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248787",
+"text":"🏍 БпЛА над Розумівкою виліз"
+},
+{
+"t":"2026-12-26T04:39:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107557",
+"text":"🏍Запоріжжя: реактивні БпЛА над містом!"
 }
 ]
 }
