@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:05:33Z",
+"updated":"2026-12-26T06:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,48 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T06:07:11+00:00",
-"region":"Krasnodar",
-"country":"RU",
-"city":null,
-"lat":45.3,
-"lon":39.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/astrapress/134342",
-"text":"На Кубани четыре пассажирских поезда задерживаются «из-за нарушений штатной работы железнодорожной инфраструктуры»\n\n«19 декабря в 02:35 в связи с нарушением шта"
-},
-{
-"t":"2026-12-19T06:07:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210094",
-"text":"Реактивний БпЛА з Донецька на Гуляйполе"
-},
-{
-"t":"2026-12-19T06:07:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210095",
-"text":"Новотаврійське уважно по ФПВ"
 },
 {
 "t":"2026-12-19T06:11:25+00:00",
@@ -60566,6 +60524,48 @@
 ],
 "url":"https://t.me/vchasnoua/166749",
 "text":"❗️7383 рази росія порушила домовленість про припинення вогню, - Генштаб\n\n25 грудня о 23:01 завершився 48-годинний режим припинення вогню, який мав діяти на всій"
+},
+{
+"t":"2026-12-26T06:08:44+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107579",
+"text":"🏍 Черкащина: реактивний БпЛА повз Жашків у напрямку Київщини."
+},
+{
+"t":"2026-12-26T06:08:44+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107579",
+"text":"🏍 Черкащина: реактивний БпЛА повз Жашків у напрямку Київщини."
+},
+{
+"t":"2026-12-26T06:09:35+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78336",
+"text":"❗️Реактивний БпЛА повз Жашків у напрямку Київщини, повідомили у Повітряних силах."
 }
 ]
 }
