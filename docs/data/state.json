@@ -6,8 +6,8 @@
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
 "kpszsu":107525,
-"suspilnenews":81615,
-"astrapress":134911,
+"suspilnenews":81616,
+"astrapress":134912,
 "zoda_gov_ua":70363,
 "synegubov":28934,
 "dnipropetrovskaODA":34273,
@@ -45,7 +45,7 @@
 "kurskadm":114673,
 "ivan_fedorov_zp":49555,
 "prozaporizhzhia":5695,
-"AMK_Mapping":42514,
+"AMK_Mapping":42516,
 "GeneralStaffZSU":43280,
 "Sumy_news_ODA":46241,
 "VadymFilashkin":20346,
@@ -346,10 +346,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T02:35:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T02:40:36Z",
+"errors":[],
 "firms_last":"2026-12-26T02:20:24Z",
 "archive_queue":[],
 "archived":{

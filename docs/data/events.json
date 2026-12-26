@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T02:35:20Z",
+"updated":"2026-12-26T02:40:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111806,6 +111806,34 @@
 ],
 "sources":4
 }
+},
+{
+"id":"suspilnenews/81616/kyiv",
+"first_t":"2026-12-26T02:36:07+00:00",
+"last_t":"2026-12-26T02:36:07+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81616,
+"t":"2026-12-26T02:36:07+00:00",
+"url":"https://t.me/suspilnenews/81616",
+"text":"Внаслідок удару по інфраструктурі відсутнє водопостачання на лівому та частині правого берега Києва, поінформував міський голова Кличко.",
+"role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
