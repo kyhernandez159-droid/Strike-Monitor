@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:55:20Z",
+"updated":"2026-12-26T22:00:31Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117879,7 +117879,9 @@
 "country":"UA",
 "lat":48.852,
 "lon":37.605,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -117892,6 +117894,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/CmctU1BMNr4LjAnj21M9YXNwu6AfZghTnIGZE2wB2x0iPVimPopcDxDsvqZaBeM6g_Scth722PpnoyQyaLqRD3BD8Ge23A27XJO2T1K6YT-WmR_LzbRVUBRsJ3bMXoY8HOA1tz6IpW7FUIqkPu5EXfp9w8epv2ydZXXOVA1vjUuSqn_aG7c8SiGsXbc8KIq_PcpyOh01owIB5cBOrEa6OKIOGRIno8z_ZquLZmxM_6cWEuCyDv3CEnIar-65siZceRsXKNPOHjFK-SH_IZHGMkCkLmRoQfuTYFYmzngg8MFs0TPyL_6G2OcNmSuQO5AnggKHuMnxu_nBXFwdpVGVSg.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84070"
+},
+{
+"ch":"suspilne.media",
+"id":1470378,
+"t":"2026-12-26T21:59:25Z",
+"url":"https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budinku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula/",
+"text":"Ввечері 26 грудня війська РФ завдали авіаудару по будинку у Слов'янську — одну людину дістали з-під руїн, одна загинула. 26 грудня росіяни вдарили по п'ятиповерховому будинку у Слов'янську. Загинула жінка, чоловіка дістали з-під завалів, ще трьом людям надали домедичну допомогу. Рятувальні роботи завершені",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -117899,8 +117912,10 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
-}
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnelviv/30958/lviv",
