@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:35:20Z",
+"updated":"2026-12-26T11:40:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114527,7 +114527,8 @@
 "text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного. У місті оголошена повітряну тривогу через дронову загрозу.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81656"
 },
 {
 "ch":"dsns_telegram",
@@ -114543,7 +114544,8 @@
 "name":"Дніпровський район",
 "lat":50.4688,
 "lon":30.6494
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84010"
 }
 ],
 "district":null,
@@ -114715,6 +114717,50 @@
 "district":"Khortytskyi",
 "loc":null,
 "confirm":{}
+},
+{
+"id":"VA_Kyiv/23643/kyiv",
+"first_t":"2026-12-26T11:39:37+00:00",
+"last_t":"2026-12-26T11:39:37+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"VA_Kyiv",
+"id":23643,
+"t":"2026-12-26T11:39:37+00:00",
+"url":"https://t.me/VA_Kyiv/23643",
+"text":"У Солом'янському районі уламки впали на відкритій території. Інформація щодо пошкоджень уточнюється.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+},
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23643"
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+]
+}
 }
 ]
 }

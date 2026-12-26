@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":216971,
-"operatyvnohlep":248991,
+"eyes_everywhere_ua":216983,
+"operatyvnohlep":249002,
 "info_zp":180570,
 "suspilnezaporizhzhya":66778,
 "yuzhny_front_ZOV":29206,
-"kpszsu":107667,
+"kpszsu":107670,
 "suspilnenews":81657,
 "astrapress":134944,
 "zoda_gov_ua":70383,
 "synegubov":28943,
 "dnipropetrovskaODA":34285,
 "odeskaODA":23373,
-"VA_Kyiv":23642,
+"VA_Kyiv":23643,
 "chernigivskaODA":33490,
 "khersonskaODA":74204,
 "dsns_telegram":84010,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120512,
 "vilkul":19256,
 "suspilneodesa":85084,
-"odesa_infoo":80814,
+"odesa_infoo":80826,
 "vitaliy_klitschko":8565,
 "suspilnesumy":50052,
 "suspilnemykolaiv":81353,
@@ -49,9 +49,9 @@
 "GeneralStaffZSU":43285,
 "Sumy_news_ODA":46243,
 "VadymFilashkin":20353,
-"suspilnedonbas":48063,
+"suspilnedonbas":48064,
 "vchasnoua":166815,
-"kirovohradskaODA":54999,
+"kirovohradskaODA":55000,
 "robert_magyar":3091,
 "usf_army":2745,
 "ab3army":7776,
@@ -226,16 +226,15 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-26T06:55:30+00:00",
-"last_t":"2026-12-26T06:55:30Z",
-"major":true,
-"why":[
-"deaths reported"
-],
+"first_t":"2026-12-26T10:59:17+00:00",
+"last_t":"2026-12-26T11:39:37Z",
+"major":false,
+"why":[],
 "event_ids":[
-"dsns_telegram/83961/kyiv"
+"suspilnenews/81656/kyiv",
+"VA_Kyiv/23643/kyiv"
 ],
-"alerted_at":"2026-12-26T07:00:31Z",
+"alerted_at":"2026-12-26T11:40:19Z",
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
@@ -347,10 +346,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T11:35:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T11:40:19Z",
+"errors":[],
 "firms_last":"2026-12-26T10:50:33Z",
 "archive_queue":[],
 "archived":{
@@ -919,7 +916,10 @@
 "https://t.me/dnipropetrovskaODA/34284":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34284",
 "https://t.me/dnepr_operativ/120504":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120504",
 "https://t.me/gusev_36/8306":"https://web.archive.org/web/2/https://t.me/gusev_36/8306",
-"https://t.me/shot_shot/103610":"https://web.archive.org/web/2/https://t.me/shot_shot/103610"
+"https://t.me/shot_shot/103610":"https://web.archive.org/web/2/https://t.me/shot_shot/103610",
+"https://t.me/suspilnenews/81656":"https://web.archive.org/web/2/https://t.me/suspilnenews/81656",
+"https://t.me/dsns_telegram/84010":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84010",
+"https://t.me/VA_Kyiv/23643":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23643"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1233,6 +1233,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-26T11:34:26+00:00",
 "region":"Zaporizhzhia"
+},
+"усоломянськомурайоніуламкивпалинавідкритійтериторіїінформаціящодопошкодженьуточнюється":{
+"ch":"VA_Kyiv",
+"t":"2026-12-26T11:39:37+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
