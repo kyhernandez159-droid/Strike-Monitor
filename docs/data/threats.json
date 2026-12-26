@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T04:20:22Z",
+"updated":"2026-12-26T04:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5196,48 +5196,6 @@
 "text":"🚀КАБи на Донеччину."
 },
 {
-"t":"2026-12-19T04:21:06+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106274",
-"text":"🏍 Реактивні БпЛА на півночі Київщини та Рівненщини, курс на захід."
-},
-{
-"t":"2026-12-19T04:21:06+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106274",
-"text":"🏍 Реактивні БпЛА на півночі Київщини та Рівненщини, курс на захід."
-},
-{
-"t":"2026-12-19T04:22:03+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106275",
-"text":"🏍 Реактивний БпЛА на південь Миколаївщини, курс на північ."
-},
-{
 "t":"2026-12-19T04:23:32+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -5250,20 +5208,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/209992",
 "text":"Пуск КАБ з під Токмаку на Комишуваху"
-},
-{
-"t":"2026-12-19T04:24:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106276",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 },
 {
 "t":"2026-12-19T04:25:44+00:00",
@@ -60124,6 +60068,72 @@
 ],
 "url":"https://t.me/kpszsu/107549",
 "text":"💣 КАБи на Харківщину."
+},
+{
+"t":"2026-12-26T04:20:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216649",
+"text":"Ще один реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-26T04:24:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216653",
+"text":"Тут вже 2 реактивних на Пологи"
+},
+{
+"t":"2026-12-26T04:19:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248773",
+"text":"По 🏍 БпЛА на заводи та Володимирівське/Великий Луг"
+},
+{
+"t":"2026-12-26T04:21:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248774",
+"text":"🏍 БпЛА від Великий Луг на Бородинський"
+},
+{
+"t":"2026-12-26T04:22:18+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107550",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Вороновицю/Вінницю."
 }
 ]
 }
