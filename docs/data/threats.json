@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:45:22Z",
+"updated":"2026-12-26T10:50:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5388,48 +5388,6 @@
 ],
 "url":"https://t.me/kpszsu/106362",
 "text":"💣 КАБи на півночі Сумщини"
-},
-{
-"t":"2026-12-19T10:45:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243852",
-"text":"«Молнія» над Космосом"
-},
-{
-"t":"2026-12-19T10:46:54+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106369",
-"text":"🛵 Суми: БпЛА з півночі"
-},
-{
-"t":"2026-12-19T10:49:18+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108901",
-"text":"По Київському району Харкова росіяни вдарили бойовим дроном, повідомив міський голова Ігор Терехов. Наслідки з'ясовують"
 },
 {
 "t":"2026-12-19T10:52:19+00:00",
@@ -60228,6 +60186,100 @@
 ],
 "url":"https://t.me/kpszsu/107644",
 "text":"🚀КАБи на Донеччину"
+},
+{
+"t":"2026-12-26T10:48:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/216886",
+"text":"Фпв Новомиколаївка"
+},
+{
+"t":"2026-12-26T10:47:00+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107645",
+"text":"🏍 Реактивні БпЛА з акваторії Чорного моря курсом на Одесу"
+},
+{
+"t":"2026-12-26T10:48:41+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107646",
+"text":"🏍 Реактивний БпЛА в районі Димера курсом на Київ"
+},
+{
+"t":"2026-12-26T10:49:52+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23642",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-26T10:46:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164028",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-26T10:50:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80782",
+"text":"Одесса порт 1\nОчаков 1\nЧорноморськ порт 2\nВсе реактивное\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T10:50:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80782",
+"text":"Одесса порт 1\nОчаков 1\nЧорноморськ порт 2\nВсе реактивное\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
