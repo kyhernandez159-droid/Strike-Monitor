@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T17:10:23Z",
+"updated":"2026-12-26T17:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112996,7 +112996,7 @@
 "text":"Одна людина загинула, ще тринадцять осіб постраждали внаслідок нічної російської атаки \n\nПроти ночі 26 грудня ворог знову атакував столицю. \n\nУ Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. На жаль, від отриманих травм одна людина загинула, ще тринадцять осіб постраждали. Їх передали медикам для госпіталізації.\n\nН",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/BoX-dft7ThQyGCWWR-CY9mBHK-9D4CzZcNTb3j9AKvrDdZdA4WoqSLZrbKcyMDQmNDIdTUZ3_I-EKjs08bFzvrLK10hQW5dpa8H3XVwQeYttHl48LT6iAWV84EkRj3aRlj3-wkvNgU5xYCnuwY23RWzpbvfRwj6YuOoZmJStfdrWMORkWfRBvy_gb0tKtvxjR99wpi4jHfsB8atxFhbyMOOY6BRckDDn7a3dP_-KiINAQwc3rmC20KuFE3spEqtdYJ79XimclL3oLd62wkZZMc-EjsqBaYrs7JuvlmRJdiOr7pW3ZkWDMHGfw9fcYG3EVil4MQfLu6F97ov8FLlVdg.jpg",
+"thumb":"https://cdn4.telesco.pe/file/J406OGVcGyhJ0yWtQtxcgVQa22tAnLJceRFtl3ueWBF4182VFA9Cl6OGKafLyeY8_wqLNTrCjTpPjKXRYxPfxZGBp5HsUVbbWT02EzcnyMqWoyGQxP4uwDl_DJnaGKsFzyjsvyE3FDPeX2ndX8z-ZDexw7ESkZlb3RfmKrilfk0b2iUmdmYnrfUEPn71MYvwy1ADv1SVA46IshWWh8tp9QtA1nOxaDBQMIU0X-BFdO79A2c6xQ5Ehz6InPyFa5lwcmk_TvevDqjJlfk_PfubZFx6SCcO_KbFRf1uVVfyt2qzxU63z5p3VftPpETlPvnsnXc336ulW7R34BrLXG4swA.jpg",
 "loc":{
 "precision":"district",
 "name":"Дніпровський район",
@@ -116697,6 +116697,68 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"suspilnemykolaiv/81378/mykolaiv",
+"first_t":"2026-12-26T17:10:38+00:00",
+"last_t":"2026-12-26T17:10:38+00:00",
+"place_key":"mykolaiv",
+"city":"Mykolaiv",
+"region":"Mykolaiv",
+"country":"UA",
+"lat":46.975,
+"lon":31.995,
+"targets":[
+"military"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnemykolaiv",
+"id":81378,
+"t":"2026-12-26T17:10:38+00:00",
+"url":"https://t.me/suspilnemykolaiv/81378",
+"text":"Сьогодні від 7:00 до 18:30 РФ атакувала Україну 187 ударними «шахедами», «Герберами» та дронами-імітаторами «Пародія». Серед них 147 були реактивними.\n\nППО збила або подавила 146 «шахедів», зокрема 108 реактивних. Влучання зафіксували на 22 локаціях. Атака триває, у повітрі залишилося до 20 російських БпЛА, повідомили в Повітряних силах.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/134987/kyiv",
+"first_t":"2026-12-26T17:13:01+00:00",
+"last_t":"2026-12-26T17:13:01+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134987,
+"t":"2026-12-26T17:13:01+00:00",
+"url":"https://t.me/astrapress/134987",
+"text":"Воздушные силы ВСУ: Россия в течение дня атаковала Украину 187 ударными БПЛА, в том числе 147 реактивными\n\nС 7:00 и до 18:30 по киевскому времени в небе над Украиной сбиты или подавлены 146 российских беспилотников, включая 108 реактивных, зафиксированы попадания на 22 локациях, говорится в сообщении Воздушных сил ВСУ. По состоянию на 18:34 по Киеву (19:34 мск) атака продолжалась, в воздухе остава",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Xluo53R0ZGvoadD-27pAAMu9OV4putHMY9EBxU4drCbT2CX3vnKELq7lhmtw3dK4w-30Kw_motI_FMQJjVuCM7Lic1Ex1BDGNJJgRUGuYu-mOiWEUV98Qc95NJ1c-U9FgC00NnO6CY5sNASw49eDMvq1Uo_5Xc7GrpLom8g0S7ISOROZCPT_fQw2AvHJjjGEH1ZsPw_ox28ZDSMpV5PiyiuUpOSurU088dFWD0wMWyOf73klRw937Ly3EJBfWKTSs2_G85C57bI0bGSYNC20EuKFWWX3jwK1Yk3r3pOkXC6LYQU5E170KDyyymDh-8dNfUu4MR0OoMqc4ul25Qtmlg.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
