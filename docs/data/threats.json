@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T00:35:21Z",
+"updated":"2026-12-26T00:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5054,34 +5054,6 @@
 ],
 "url":"https://t.me/kpszsu/106194",
 "text":"💣 КАБи на північ Харківщини."
-},
-{
-"t":"2026-12-19T00:36:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/209845",
-"text":"Біленьке уважно по Молнії"
-},
-{
-"t":"2026-12-19T00:40:15+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106196",
-"text":"🛵 БпЛА на Харків з півночі."
 },
 {
 "t":"2026-12-19T00:40:21+00:00",
@@ -60697,6 +60669,20 @@
 ],
 "url":"https://t.me/kpszsu/107505",
 "text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
+},
+{
+"t":"2026-12-26T00:38:52+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107506",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Клевань."
 }
 ]
 }
