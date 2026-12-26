@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":217146,
-"operatyvnohlep":249154,
+"operatyvnohlep":249156,
 "info_zp":180600,
 "suspilnezaporizhzhya":66794,
 "yuzhny_front_ZOV":29208,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120530,
 "vilkul":19286,
 "suspilneodesa":85088,
-"odesa_infoo":81113,
+"odesa_infoo":81115,
 "vitaliy_klitschko":8568,
 "suspilnesumy":50055,
 "suspilnemykolaiv":81367,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43292,
 "Sumy_news_ODA":46245,
 "VadymFilashkin":20355,
-"suspilnedonbas":48077,
+"suspilnedonbas":48078,
 "vchasnoua":166828,
 "kirovohradskaODA":55024,
 "robert_magyar":3091,
@@ -104,8 +104,8 @@
 "major":false,
 "why":[],
 "event_ids":[
-"suspilnednipro/76093/nikopol",
-"dnepr_operativ/120530/dnipro"
+"dnepr_operativ/120530/dnipro",
+"suspilnednipro/76093/nikopol"
 ],
 "alerted_at":"2026-12-26T16:45:38Z",
 "updates_sent":[]
@@ -351,8 +351,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T16:45:38Z",
-"errors":[],
+"last_run":"2026-12-26T16:50:28Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T16:05:19Z",
 "archive_queue":[],
 "archived":{
