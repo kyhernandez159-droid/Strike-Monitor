@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:00:28Z",
+"updated":"2026-12-26T09:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5360,20 +5360,6 @@
 ],
 "url":"https://t.me/kpszsu/106336",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-19T09:01:14+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81147",
-"text":"Реактивний БпЛА курсом на Очаків з акваторії Чорного моря — Повітряні сили ЗСУ"
 },
 {
 "t":"2026-12-19T09:08:04+00:00",
@@ -60184,6 +60170,74 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80766",
 "text":"НАРАЗІ ЗАГРОЗА ОДИН РЕАКТИВНИЙ ПОДІЛЬСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T09:00:04+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107623",
+"text":"🏍 Реактивний БпЛА в р-ні Теплика (Вінниччина) курс північний"
+},
+{
+"t":"2026-12-26T09:01:12+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107624",
+"text":"🏍 Реактивний БпЛА на Миколаїв з південного заходу."
+},
+{
+"t":"2026-12-26T09:00:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164019",
+"text":"🚨 м. Харків — повітряна тривога\n\n2 БПЛА на Слатине\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-26T09:05:03+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80776",
+"text":"Два реактивних в Миколаївській області, буде транзит через Одеську область(попередньо)\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T09:02:02+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81348",
+"text":"Реактивний БпЛА на Миколаїв з південного заходу — Повітряні сили ЗСУ"
 }
 ]
 }

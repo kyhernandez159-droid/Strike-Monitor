@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:00:28Z",
+"updated":"2026-12-26T09:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112513,13 +112513,28 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":83981,
+"t":"2026-12-26T09:00:24+00:00",
+"url":"https://t.me/dsns_telegram/83981",
+"text":"#Тернопіль: російський дрон частково зруйнував багатоповерхівку, травмовано 1 людину\n\nВибухом частково зруйновано перекриття між технічним, дев’ятим та восьмим поверхами. Також загорілася покрівля будинку.\n\nРятувальники оперативно загасили пожежу. На місці працювали 32 рятувальники та 10 одиниць техніки ДСНС.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/PJfc5XLUYbYWpUTvHGOzGFgeaIBUTNOpPEIgrQ7BJjcUadj_nhwudSWUMezZu2PeI64X_jBmwZxL8L3LZh_t1tUj8vMwBJHXbp89je2twNNh3IeCFJcEn1oWHS2CGgUni9QpnBGjWNLmDFXP5wo-ySEvVZ2-tIPZ_9MyxzrAXL-6PHZ79jgDAxBwe6mrzIiX0u2ERJDBH1ha0bNJBbYtdf4g5KjO3vpsLHx0E4fwwCku7c5CCJFYS-TflUr_wnhFQYd5vPaeEhmwg8t0TALjHsfrAuIbnzlznHIij0_HIJMt60qik-wJeGzsAjy5pBRpUm5bfqw4x_Fh13QWbWj5ig.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":4
-}
+"sources":5,
+"official":[
+"dsns_telegram"
+]
+},
+"followups":1
 },
 {
 "id":"suspilnedonbas/48055/kramatorsk",

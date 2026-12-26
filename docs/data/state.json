@@ -5,7 +5,7 @@
 "info_zp":180550,
 "suspilnezaporizhzhya":66771,
 "yuzhny_front_ZOV":29205,
-"kpszsu":107622,
+"kpszsu":107624,
 "suspilnenews":81641,
 "astrapress":134930,
 "zoda_gov_ua":70367,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23639,
 "chernigivskaODA":33490,
 "khersonskaODA":74203,
-"dsns_telegram":83975,
+"dsns_telegram":83981,
 "Ukrenergo":5783,
 "truexanewsua":151128,
 "monitorwarr":44464,
@@ -26,16 +26,16 @@
 "bazabazon":52009,
 "shot_shot":103610,
 "suspilne_kharkiv":109327,
-"kharkivlife":164018,
+"kharkivlife":164019,
 "ihor_terekhov":5247,
 "suspilnednipro":76081,
 "dnepr_operativ":120507,
 "vilkul":19256,
 "suspilneodesa":85082,
-"odesa_infoo":80767,
+"odesa_infoo":80776,
 "vitaliy_klitschko":8564,
 "suspilnesumy":50051,
-"suspilnemykolaiv":81347,
+"suspilnemykolaiv":81348,
 "suspilnepoltava":57008,
 "poltavskaODA":79857,
 "suspilnecherkasy":78348,
@@ -50,11 +50,11 @@
 "Sumy_news_ODA":46243,
 "VadymFilashkin":20353,
 "suspilnedonbas":48058,
-"vchasnoua":166767,
+"vchasnoua":166772,
 "kirovohradskaODA":54993,
 "robert_magyar":3091,
 "usf_army":2745,
-"ab3army":7775,
+"ab3army":7776,
 "DeepStateUA":24326,
 "ssternenko":67704,
 "butusovplus":35817,
@@ -340,8 +340,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T09:00:28Z",
-"errors":[],
+"last_run":"2026-12-26T09:05:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T08:40:23Z",
 "archive_queue":[],
 "archived":{
@@ -1184,6 +1186,11 @@
 "ch":"operatyvnohlep",
 "t":"2026-12-26T08:50:41+00:00",
 "region":"Zaporizhzhia"
+},
+"тернопільросійськийдрончастковозруйнувавбагатоповерхівкутравмовано1людинувибухомчастковозруйнованоперекриттяміжтехнічнимдевятимтавосьмимпове":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T09:00:24+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
