@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:00:30Z",
+"updated":"2026-12-26T06:05:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,60 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T06:01:28+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106309",
-"text":"🏍 Реактивний БпЛА на схід Одещини, курс на захід."
-},
-{
-"t":"2026-12-19T06:01:41+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77484",
-"text":"Основа Березівський район з Миколаєва реактивний залетів\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-19T06:02:15+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106310",
-"text":"🛵 БпЛА в напрямку Чернігова зі сходу."
-},
-{
-"t":"2026-12-19T06:03:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106311",
-"text":"🛵 БпЛА на сході від Запоріжжя, курс на південь."
 },
 {
 "t":"2026-12-19T06:07:11+00:00",
@@ -60524,6 +60470,102 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78335",
 "text":"❗️Реактивні БпЛА повз  Шполу у західному напрямку, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T06:01:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216750",
+"text":"Пуск КАБів в напрямку Оріхів"
+},
+{
+"t":"2026-12-26T06:03:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/216751",
+"text":"КАБи пролітають ТОТ Нестерянку курс беруть на Зарічне \nЩасливе /Кущове уважно"
+},
+{
+"t":"2026-12-26T06:01:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/248837",
+"text":"Знову КАБи вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-26T06:04:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107578",
+"text":"🏍 Одещина: реактивні БпЛА курсом на Білгород-Дністровський"
+},
+{
+"t":"2026-12-26T06:04:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/80524",
+"text":"Розкішне на вас два хочуть реактивних\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T06:03:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166749",
+"text":"❗️7383 рази росія порушила домовленість про припинення вогню, - Генштаб\n\n25 грудня о 23:01 завершився 48-годинний режим припинення вогню, який мав діяти на всій"
+},
+{
+"t":"2026-12-26T06:03:47+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166749",
+"text":"❗️7383 рази росія порушила домовленість про припинення вогню, - Генштаб\n\n25 грудня о 23:01 завершився 48-годинний режим припинення вогню, який мав діяти на всій"
 }
 ]
 }
