@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:10:25Z",
+"updated":"2026-12-26T18:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5682,20 +5682,6 @@
 ],
 "url":"https://t.me/kpszsu/106454",
 "text":"💣 КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-19T18:13:20+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106455",
-"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Млинів/Демидівку."
 },
 {
 "t":"2026-12-19T18:16:22+00:00",
@@ -60986,6 +60972,58 @@
 ],
 "url":"https://t.me/kpszsu/107751",
 "text":"🛵 БпЛА на Коростень зі сходу."
+},
+{
+"t":"2026-12-26T18:13:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217185",
+"text":"1 реактивний Хортицький"
+},
+{
+"t":"2026-12-26T18:13:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217187",
+"text":"КАБи впали. Нових бортів на пускові немає"
+},
+{
+"t":"2026-12-26T18:14:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217189",
+"text":"Реактивні:\n1 центр\n1 повз Веселянку у бік Балабиного"
+},
+{
+"t":"2026-12-26T18:13:52+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107752",
+"text":"🏍 Реактивний БпЛА на Переяслав зі сходу на Київщині."
 }
 ]
 }
