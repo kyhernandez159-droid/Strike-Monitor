@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":217073,
-"operatyvnohlep":249100,
+"operatyvnohlep":249101,
 "info_zp":180584,
 "suspilnezaporizhzhya":66788,
 "yuzhny_front_ZOV":29207,
@@ -29,15 +29,15 @@
 "kharkivlife":164038,
 "ihor_terekhov":5247,
 "suspilnednipro":76090,
-"dnepr_operativ":120519,
+"dnepr_operativ":120520,
 "vilkul":19256,
 "suspilneodesa":85086,
 "odesa_infoo":80990,
 "vitaliy_klitschko":8568,
 "suspilnesumy":50053,
-"suspilnemykolaiv":81360,
+"suspilnemykolaiv":81361,
 "suspilnepoltava":57013,
-"poltavskaODA":79880,
+"poltavskaODA":79881,
 "suspilnecherkasy":78362,
 "suspilnekherson":85923,
 "suspilnelviv":30942,
@@ -46,7 +46,7 @@
 "ivan_fedorov_zp":49557,
 "prozaporizhzhia":5709,
 "AMK_Mapping":42546,
-"GeneralStaffZSU":43285,
+"GeneralStaffZSU":43292,
 "Sumy_news_ODA":46244,
 "VadymFilashkin":20354,
 "suspilnedonbas":48073,
@@ -351,8 +351,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T14:15:37Z",
-"errors":[],
+"last_run":"2026-12-26T14:20:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T14:00:30Z",
 "archive_queue":[],
 "archived":{
@@ -1259,6 +1261,11 @@
 "ch":"dsns_telegram",
 "t":"2026-12-26T14:04:55+00:00",
 "region":null
+},
+"директорувінницькоїфабрикинадіслалипоштоюкоробкуцукерокізгранатоювсерединівибуховийпристрійвиявиласлужбабезпекипідприємстваусерединікоробкиг":{
+"ch":"dnepr_operativ",
+"t":"2026-12-26T14:20:10+00:00",
+"region":"Dnipropetrovsk"
 }
 },
 "fine_loc_v1":true,

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T14:15:37Z",
+"updated":"2026-12-26T14:20:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -110634,7 +110634,7 @@
 "text":"Вдвойне ответственно: как идёт разминирование в Запорожской области\n\n▫️ Инженеры группировки «Восток» обследуют ранее освобождённые населённые пункты и очищают местность от взрывоопасных предметов.\n\nТот же вайб, en français ➡️",
 "role":"russia_official",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/kxi1I1HxdCCZAvh0B3SLqMmLyeWjjOMs0W042_ig0OWomjlGTwp2CtMEnKcyTuhYlRYs_NdX90IqgRu9AQONJDpF5cRN4FU9mtr_JtrpzRNUQKKTZNaJaZ8A_oao4S_5XmkaGeikgCnqDQzAgiCmdM32nGeCy7uOafg2FrkUK3jD13GzuelIr4cP9ipw3-Cs9OXbIO5hrePTI2TtM0qR4onefj_dluIXKDpUC4sfgVUdirdmtlQ-GnnLhyjNvnAZ5cyL3SXMmWk7GUJIGL7c_jjzMZyRCbZYVggT-bPUoyu1rcBXcIe3Nmtex4BEybBMIMGBSKaBpO7-nUGMsmRoOw",
+"thumb":"https://cdn4.telesco.pe/file/W93fYKyv5MhEQov4rX7EMr3glKsDK1jtMdCXophnc5lXDy6XDEqhJCMm8D5pJtfLilBs9w-IqElAf21p2oX4YmbeIhIzFr5llgEMSJkvwsq7rj2_0k3Szn5XDg3qvSDC9mOIUNa1FnQ3fv7IL7N6Cuh2vJf91PbdD3P4p3JrVf65usCweU2LYJNNSP5pknWpV_vAFbcZ8E9F9HryUwpeJFfFZrio5AjxBfvYISsvq7nzw6ygykYlzvcIRT1i1MQAWCg0wuH1c84-lg8hyoqDY3f76O6pw4Q-VePm8LA_S4Y3GL9QolCmPIPUIn-mURMN8vDC4MCJVvpZT7BeNFu03Q",
 "archive":"https://web.archive.org/web/2/https://t.me/mod_russia/70283"
 }
 ],
@@ -115586,6 +115586,36 @@
 "dsns_telegram"
 ]
 }
+},
+{
+"id":"dnepr_operativ/120520/vinnytsia",
+"first_t":"2026-12-26T14:20:10+00:00",
+"last_t":"2026-12-26T14:20:10+00:00",
+"place_key":"vinnytsia",
+"city":"Vinnytsia",
+"region":"Vinnytsia",
+"country":"UA",
+"lat":49.233,
+"lon":28.468,
+"targets":[
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":120520,
+"t":"2026-12-26T14:20:10+00:00",
+"url":"https://t.me/dnepr_operativ/120520",
+"text":"🎁Директору вінницької фабрики надіслали поштою коробку цукерок із гранатою всередині.\n\nВибуховий пристрій виявила служба безпеки підприємства. Усередині коробки граната Ф-1 із запалом, кільце якого було з’єднане з кришкою.\n\nПоліція затримала підозрюваного. Ним виявився працівник фабрики. Чоловіку загрожує до 15 років ув’язнення.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/o4cMe60T5nUf8m6-Fp3MbLtQjRTEXd9taoso1O5uU_WVqBeHiUkJ6zNBdY5MmB0VvwNQ8-vT1njHvwbCMpXvE2AEAucsl5Cu-k4n7OaYJLWkwU__-lM4XFnBE1xtc5JDt6oy2iAKGVlWhgu8fF_98fz1WrHkBwo6UtRo4D8PoAXTWs7xgYf226oRETBhuBAmV-PHlk9qxw89ZSe-RCLo8qaKc7NMLM0Qwx4Nl-ktsoZuLmGivcxpxGz1OMBHwdCiX6MHNBuJmwGVfB3ItZuYnwBj2JbHh23z33IHwjHTkf9skrCg0evj8s6RCcadOsw-imfsjKVCJ9Uj-9ADziBEPQ.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
