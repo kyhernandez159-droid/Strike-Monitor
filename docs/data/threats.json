@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T16:05:19Z",
+"updated":"2026-12-26T16:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5514,116 +5514,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210552",
 "text":"Пуск КАБ у бік Новопавлівки"
-},
-{
-"t":"2026-12-19T16:05:42+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106422",
-"text":"🏍 Рівненщина: Реактивний БпЛА повз Оржів, курс західний."
-},
-{
-"t":"2026-12-19T16:05:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210677",
-"text":"Ймовірно молнія поблизу Пісків на руслі"
-},
-{
-"t":"2026-12-19T16:06:30+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106423",
-"text":"🏍 Чернігівщина: Реактивний БпЛА повз Олишівку, курс південно-західний."
-},
-{
-"t":"2026-12-19T16:06:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210678",
-"text":"+ Реактивний на Нововасилівку"
-},
-{
-"t":"2026-12-19T16:07:27+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106424",
-"text":"🏍 Реактивний БпЛА курсом на Полтаву з півночі."
-},
-{
-"t":"2026-12-19T16:07:53+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56836",
-"text":"Реактивний БпЛА курсом на Полтаву з півночі. Про це повідомили Повітряні Сили ЗС України"
-},
-{
-"t":"2026-12-19T16:08:10+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106425",
-"text":"🛵 Харківщина: БпЛА курсом на Берестин."
-},
-{
-"t":"2026-12-19T16:08:40+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108912",
-"text":"Реактивний БпЛА курсом на Берестин — Повітряні сили"
 },
 {
 "t":"2026-12-19T16:11:16+00:00",
@@ -60472,6 +60362,48 @@
 ],
 "url":"https://t.me/kpszsu/107709",
 "text":"🏍 Реактивний БпЛА на півночі Хмельниччини, в напрямку Шепетівки."
+},
+{
+"t":"2026-12-26T16:06:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA-occ",
+"city":"Melitopol",
+"lat":46.849,
+"lon":35.365,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217108",
+"text":"СУчки йдуть до Мелітополя, ймовірні пуски КАБ на Запоріжжя в найближчий час !"
+},
+{
+"t":"2026-12-26T16:06:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217108",
+"text":"СУчки йдуть до Мелітополя, ймовірні пуски КАБ на Запоріжжя в найближчий час !"
+},
+{
+"t":"2026-12-26T16:06:53+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107711",
+"text":"🏍 Реактивні БпЛА в напрямку Рівного з півночі та півдня."
 }
 ]
 }
