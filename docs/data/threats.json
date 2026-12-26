@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T05:10:22Z",
+"updated":"2026-12-26T05:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,20 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T05:11:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243704",
-"text":"Локаційно 🏍 БпЛА на ГЕС"
 },
 {
 "t":"2026-12-19T05:16:54+00:00",
@@ -60164,6 +60150,20 @@
 ],
 "url":"https://t.me/kpszsu/107563",
 "text":"🏍 Реактивний БпЛА повз Яворницьке у напрямку Дніпра"
+},
+{
+"t":"2026-12-26T05:15:02+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78333",
+"text":"У Польщі заявили про повну солідарність із Фінляндією, над якою 23 грудня збили ймовірно російську ракету. Як стверджує міністр оборони Польщі Косіняк-Камиш, за"
 }
 ]
 }
