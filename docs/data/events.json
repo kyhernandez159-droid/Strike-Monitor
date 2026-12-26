@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:50:22Z",
+"updated":"2026-12-26T07:55:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113384,6 +113384,65 @@
 "official":[
 "chernigivskaODA"
 ]
+}
+},
+{
+"id":"suspilnezaporizhzhya/66768/zaporizhzhia",
+"first_t":"2026-12-26T07:51:29+00:00",
+"last_t":"2026-12-26T07:55:14+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66768,
+"t":"2026-12-26T07:55:14+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66768",
+"text":"Четверо людей дістали поранення внаслідок удару по багатоповерхівці у Хортицькому районі Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nФото: Telegram/ЗОВА",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/C6Cew60LI-V9HBhgQiwSTZ19Ab1tiUs9lbWJHcV1FttrQai597UU66P9vmK2nqbbECYP8WIWla6E2n95qKaG8uBfPeffgrombBHw665NFwJlxOPioD8cbNI-HjkUTQL6ebhTFwzNxFbhElIW6uOo_8mTAdNUmh0RVfLyKuIgbOW20xYoF2CSQQQLGK6NgcK82mP_bgOXw4ILcLY7ElMLE4g1c5Swri1ELoX1ljQi-2V10h0LYLedc77AO34pbJB1PuEaBrWzW5ycTudDwGKe7g7ZR2DB1if2sXQp6Vs2gefUqv_pBW4Rr_pITsqZwfkAAmSwcfQd9wiLXfmaPYWt7Q.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+},
+{
+"ch":"astrapress",
+"id":134928,
+"t":"2026-12-26T07:51:29+00:00",
+"url":"https://t.me/astrapress/134928",
+"text":"ВС РФ нанесли удар по девятиэтажному дому в Хортицком районе Запорожья, — ОВА\n\nВ результате попадания возник пожар с 7 по 9 этажи. Предварительно, в квартирах могут находиться заблокированные люди.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/o1iRZomlWgskI7FZNRyf6LxyOlonKjFrOrtXyRVAV4MU72nHoh64cFVsB8vM94pM_bYrqGoi3tmj1aMnYRPCicvftVdTHTkZi5_YeWipk3eMpi6so-88zZZXF7XhVOO6gcBLowYTJzKaMefq__vkUUtfSeOEmp9y40IWaN04KYKsaivzvB111ovjdWGt9DJw1shtl9lpyYDCWsvFy0OZ0zdVr89uzbQG1aFyncGH1e6Sw2Tt86V8-FwfMfm6AR0HdGhB36V6ksQGfPv63ALGKgDdhzU2JFX73RJQaG5K7yWvnsf7_N_c8EYzuWl8XQ3TYnwg78jsTArrL9_cwRqhlw.jpg",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
+"confirm":{
+"sources":2
 }
 }
 ]
