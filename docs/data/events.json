@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:20:22Z",
+"updated":"2026-12-26T06:25:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112446,7 +112446,7 @@
 {
 "id":"suspilnenews/81627/ternopil",
 "first_t":"2026-12-26T06:05:42+00:00",
-"last_t":"2026-12-26T06:06:09Z",
+"last_t":"2026-12-26T06:21:42+00:00",
 "place_key":"ternopil",
 "city":"Ternopil",
 "region":"Ternopil",
@@ -112454,6 +112454,7 @@
 "lat":49.553,
 "lon":25.594,
 "targets":[
+"energy",
 "residential"
 ],
 "weapons":[],
@@ -112477,12 +112478,22 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnecherkasy",
+"id":78337,
+"t":"2026-12-26T06:21:42+00:00",
+"url":"https://t.me/suspilnecherkasy/78337",
+"text":"У Тернополі пошкоджено дах багатоповерхівки на масиві Східний внаслідок атаки РФ. Відомо про одну поранену жінку: її травмувало уламками вікна, повідомив міський голова Надал.\n\nНа Тернопільщині є влучання в об'єкт енергетичної інфраструктури. Тривають роботи з ліквідації наслідків атаки, уточнили в ОВА.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/k8c8DaOsFwypslbwFK7l4eSNmNkj8r5oDGvVjLX0ETtcRbZDVASAqM4RWWCE2evq7GlDKU1r6cPX4ywALaO6kSetUR0m8Pan2A3XuokyrWtXlTS7VLFJlH6RKFlMNrIF2BsRhaCK6uXTf_vNTwK5O1bVuxQeTgJLKqnVLPgh5LwWw9gk2G1w_q4jutrKWjrbmpxXDKM-MDYuIlxFeUjN3xn9cyE-hizXBgpWiIYfzc7TYCJNO4eBxo2ye99tKvHuDu7d8JZM2yYFdmRN0rAtWCgtC5S-Cme__6oLHZAoMMCBl9vddTuVgQAFb95egGf-YSV7rBOgfsBmiajvRVx6Hw.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
