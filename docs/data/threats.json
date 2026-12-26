@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:30:24Z",
+"updated":"2026-12-26T18:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61036,6 +61036,144 @@
 ],
 "url":"https://t.me/kpszsu/107757",
 "text":"🏍 Реактивні БпЛА на півночі Дніпропетровщини, курс на Полтавщину."
+},
+{
+"t":"2026-12-26T18:32:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217212",
+"text":"КАБи в напрямку Покровського"
+},
+{
+"t":"2026-12-26T18:33:34+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217213",
+"text":"Реактивні:\n2 з Дніпропетровщини на Марʼївку\n1 на Біленьке з русла"
+},
+{
+"t":"2026-12-26T18:32:27+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107758",
+"text":"🏍 Реактивний БпЛА на сході Хмельниччини, курс на Хмельницький.\n🏍 Реактивний БпЛА курсом на Ладижин зі сходу на Вінниччині."
+},
+{
+"t":"2026-12-26T18:32:27+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107758",
+"text":"🏍 Реактивний БпЛА на сході Хмельниччини, курс на Хмельницький.\n🏍 Реактивний БпЛА курсом на Ладижин зі сходу на Вінниччині."
+},
+{
+"t":"2026-12-26T18:33:07+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107759",
+"text":"🏍 Реактивний БпЛА в напрямку Миколаєва з півдня."
+},
+{
+"t":"2026-12-26T18:33:53+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107760",
+"text":"🏍 Реактивний БпЛА повз Локачі на Волині, курс на Львівщину."
+},
+{
+"t":"2026-12-26T18:33:53+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107760",
+"text":"🏍 Реактивний БпЛА повз Локачі на Волині, курс на Львівщину."
+},
+{
+"t":"2026-12-26T18:34:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107761",
+"text":"🚀КАБи на Запоріжжя(область), курс на Дніпропетровщину."
+},
+{
+"t":"2026-12-26T18:34:35+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107761",
+"text":"🚀КАБи на Запоріжжя(область), курс на Дніпропетровщину."
+},
+{
+"t":"2026-12-26T18:33:29+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81380",
+"text":"Реактивний БпЛА в напрямку Миколаєва з півдня — Повітряні сили ЗСУ"
 }
 ]
 }
