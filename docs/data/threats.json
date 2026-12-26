@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T06:45:36Z",
+"updated":"2026-12-26T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,30 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T06:46:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210131",
-"text":"1 реактивний курс Півколо"
-},
-{
-"t":"2026-12-19T06:48:43+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/77622",
-"text":"Березань він живий реактивний\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-19T06:51:50+00:00",
@@ -60594,6 +60570,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/80648",
 "text":"Той реактивний який зник повертається назад\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-26T06:47:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216773",
+"text":"Ще один реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-26T06:47:24+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107588",
+"text":"🏍 Реактивний БпЛА повз Почаїв (Тернопільщина) курсом на Броди (Львівщина)."
+},
+{
+"t":"2026-12-26T06:47:24+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107588",
+"text":"🏍 Реактивний БпЛА повз Почаїв (Тернопільщина) курсом на Броди (Львівщина)."
 }
 ]
 }
