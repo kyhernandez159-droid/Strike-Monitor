@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:20:23Z",
+"updated":"2026-12-26T09:25:18Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -113853,7 +113853,7 @@
 {
 "id":"suspilnezaporizhzhya/66770/zaporizhzhia",
 "first_t":"2026-12-26T08:46:57+00:00",
-"last_t":"2026-12-26T08:50:41+00:00",
+"last_t":"2026-12-26T09:21:43+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -113906,6 +113906,16 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/vxnp0N68XeLMn4m7c0c5HUwsVpl9bbuBYd_JwFXrKeM7ZBTjI8d4ewLKEg0-z55Uy76p0k7dgB5nFbzflZEVJ8VZYkpNavv35L5vscUFlU6kmk6KGLv_YOfYlykFFH64IZiuv-N6pyn1AQNb3YS8PMeA-Pcdps4-joDPqlaDBfYCjxYSp-yZvbSdl7ZlVCvZavaz4ZPL9gM6xN9rJ_NNYc8RESaAcba2U1gCDrinJY0CMiX0OUou3P-As8v-IUMfddESW7GsTSktg7stE38mNyWo8rNgYvnWFbBvwTgB1aKcpxt6xH3wYoLJbtsNcu9aJ5bUQos8LJjhthDiNl8siw.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81643,
+"t":"2026-12-26T09:21:43+00:00",
+"url":"https://t.me/suspilnenews/81643",
+"text":"«Переживаю дуже за двох котиків: Боні й Чарлі», — розповідає Ольга Ковальська, мешканка дев'ятиповерхівки в Хортицькому районі Запоріжжя, по якій вдарила РФ.\n\nПід час атаки жінка була на роботі. Про влучання дізналася від сусідки й одразу повернулася додому. Ольга мешкає на п'ятому поверсі. Каже, що вікна у квартирі вціліли, проте вона поки не знає, що всередині.\n\nУ Запоріжжі внаслідок обстрілу за",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/clU5qUtNOsOvvf2Wec8eBQF1lXckWPMVNWdCnnPjyC1h82qlzD6bKIpWM6-Nh8oz0RLmSBzHhot0ygwgRde9AosHfuM3HIjxzIk-oNjzFK5q8u3P0t8ofWa6ETEutxercsHgNZLSKfI9Er8jYNON5vHdWavK0kYQeKH3nquEjW6Eyd_rgPoKPqT_48NL5FsSTokJsfJWL02ymRUehZGYagoV6FIQzIQqOQZ7hgiVjIowf1qdek3wUuNQbU2sA5NGup3Isu72YpCkzKJE7-tFoyCzz36cMJpfoeF97g7GnftA58fCTZg87PuyvA2jHI94fVSfLBqlBS7GgcXNZCtyrg"
 }
 ],
 "district":"Khortytskyi",
@@ -113914,7 +113924,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 },
 {
