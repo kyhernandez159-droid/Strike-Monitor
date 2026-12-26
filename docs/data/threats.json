@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T16:25:21Z",
+"updated":"2026-12-26T16:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5530,20 +5530,6 @@
 "text":"💣 КАБи на Донеччину"
 },
 {
-"t":"2026-12-19T16:26:56+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106430",
-"text":"🛵 БпЛА курсом на Суми з півночі."
-},
-{
 "t":"2026-12-19T16:27:19+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -5556,20 +5542,6 @@
 ],
 "url":"https://t.me/kpszsu/106431",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-19T16:28:42+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106432",
-"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Нові Санжари."
 },
 {
 "t":"2026-12-19T16:29:50+00:00",
@@ -5586,32 +5558,6 @@
 "text":"💣 КАБ курсом на Запоріжжя."
 },
 {
-"t":"2026-12-19T16:30:09+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56838",
-"text":"Реактивний БпЛА курсом на Нові Санжари. Про це повідомили Повітряні Сили ЗС України"
-},
-{
-"t":"2026-12-19T16:30:19+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210721",
-"text":"Реактивні:\n1 на Самійлівку з Дніпропетровщини \n1 на Гуляйполе"
-},
-{
 "t":"2026-12-19T16:30:21+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -5624,20 +5570,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66445",
 "text":"КАБ курсом на Запоріжжя, повідомили у Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-19T16:30:23+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106434",
-"text":"🏍 Реактивний БпЛА курсом на Полтаву з півдня."
 },
 {
 "t":"2026-12-19T16:30:52+00:00",
@@ -60614,6 +60546,74 @@
 ],
 "url":"https://t.me/info_zp/180599",
 "text":"❗️Ще КАБи — уважно, передмістя!"
+},
+{
+"t":"2026-12-26T16:26:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217141",
+"text":"КАБи пролітають Магдалинівку \nКурс Новоолександрівка повз Веселянку"
+},
+{
+"t":"2026-12-26T16:26:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217143",
+"text":"Вивернули в напрямку Юльївка/Шевченківське/сусіди \n\nПідлітають КАБи"
+},
+{
+"t":"2026-12-26T16:28:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249151",
+"text":"Без КАБів в повітрі локаційно"
+},
+{
+"t":"2026-12-26T16:27:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66794",
+"text":"КАБи на Запоріжжя — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-26T16:26:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81069",
+"text":"На цю хвилину два реактивних Подільський район та Березівський.\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
