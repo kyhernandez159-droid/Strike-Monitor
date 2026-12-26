@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T22:50:22Z",
+"updated":"2026-12-26T22:55:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -118043,6 +118043,37 @@
 "url":"https://t.me/suspilneodesa/85093",
 "text":"Унаслідок атаки РФ на Одесу пошкоджена інфраструктура. Інформація про постраждалих не надходила, повідомив начальник МВА Лисак.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1470380/dnipro",
+"first_t":"2026-12-26T22:46:36Z",
+"last_t":"2026-12-26T22:46:36Z",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[
+"energy",
+"transport"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1470380,
+"t":"2026-12-26T22:46:36Z",
+"url":"https://suspilne.media/1470380-rf-gotuetsa-do-novogo-masovanogo-udaru-u-dnipri-cerez-ataku-zniklo-svitlo-1768-den-vijni/",
+"text":"РФ готується до нового масованого удару, у Дніпрі через атаку зникло світло. 1768 день війни. На Дніпропетровщині частина міст лишається знеструмленою через російські атаки по енергетичних обʼєктах. РФ готується до нового удару",
+"role":"web",
 "media":null,
 "thumb":null
 }
