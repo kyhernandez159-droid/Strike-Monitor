@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T00:30:27Z",
+"updated":"2026-12-26T00:35:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -111665,6 +111665,68 @@
 "district":null,
 "loc":null,
 "confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnenews/81614/kyiv",
+"first_t":"2026-12-26T00:30:42+00:00",
+"last_t":"2026-12-26T00:31:53+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81614,
+"t":"2026-12-26T00:31:53+00:00",
+"url":"https://t.me/suspilnenews/81614",
+"text":"За попередньою інформацією КМВА, внаслідок атаки пошкоджений 5-поверховий житловий будинок у Деснянському районі Києва.",
+"role":"national",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
+}
+},
+{
+"ch":"VA_Kyiv",
+"id":23621,
+"t":"2026-12-26T00:30:42+00:00",
+"url":"https://t.me/VA_Kyiv/23621",
+"text":"За попередньою інформацією, у Деснянському районі внаслідок ворожої атаки пошкоджено 5-поверховий житловий будинок.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+],
 "sources":2
 }
 }

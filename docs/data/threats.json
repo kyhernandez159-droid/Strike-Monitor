@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T00:30:27Z",
+"updated":"2026-12-26T00:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5054,46 +5054,6 @@
 ],
 "url":"https://t.me/kpszsu/106194",
 "text":"💣 КАБи на північ Харківщини."
-},
-{
-"t":"2026-12-19T00:31:57+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/209844",
-"text":"Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-19T00:33:06+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106195",
-"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Овруч."
-},
-{
-"t":"2026-12-19T00:33:06+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106195",
-"text":"🏍 Реактивний БпЛА з Київщини - на Житомирщину, курсом на Овруч."
 },
 {
 "t":"2026-12-19T00:36:34+00:00",
@@ -60667,6 +60627,76 @@
 ],
 "url":"https://t.me/monitorwarr/44461",
 "text":"❗ 6х балістичних ракет на Київ."
+},
+{
+"t":"2026-12-26T00:30:46+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107502",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Кам'янець-Подільський."
+},
+{
+"t":"2026-12-26T00:31:29+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107503",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Костопіль."
+},
+{
+"t":"2026-12-26T00:32:14+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107504",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Пулини."
+},
+{
+"t":"2026-12-26T00:33:05+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107505",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
+},
+{
+"t":"2026-12-26T00:33:05+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107505",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Вишгородський район)."
 }
 ]
 }

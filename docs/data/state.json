@@ -5,14 +5,14 @@
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107501,
-"suspilnenews":81613,
+"kpszsu":107505,
+"suspilnenews":81614,
 "astrapress":134910,
 "zoda_gov_ua":70363,
 "synegubov":28934,
 "dnipropetrovskaODA":34273,
 "odeskaODA":23360,
-"VA_Kyiv":23620,
+"VA_Kyiv":23621,
 "chernigivskaODA":33486,
 "khersonskaODA":74199,
 "dsns_telegram":83960,
@@ -61,7 +61,7 @@
 "rybar":85603,
 "dva_majors":103952,
 "wargonzo":39272,
-"voenacher":99973,
+"voenacher":99974,
 "Brigada_VARYAG":604,
 "sashakots":66681
 },
@@ -234,7 +234,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-25T22:09:57+00:00",
-"last_t":"2026-12-26T00:14:39Z",
+"last_t":"2026-12-26T00:30:42Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kyiv"
@@ -242,6 +242,7 @@
 "event_ids":[
 "operatyvnohlep/248751/kyiv",
 "suspilnenews/81611/kyiv",
+"suspilnenews/81614/kyiv",
 "vitaliy_klitschko/8562/kyiv"
 ],
 "alerted_at":"2026-12-25T22:15:33Z",
@@ -344,7 +345,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T00:30:27Z",
+"last_run":"2026-12-26T00:35:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1061,6 +1062,11 @@
 "ch":"kharkivlife",
 "t":"2026-12-25T22:22:03+00:00",
 "region":"Kharkiv"
+},
+"запопередньоюінформацієюудеснянськомурайонівнаслідокворожоїатакипошкоджено5поверховийжитловийбудинок":{
+"ch":"VA_Kyiv",
+"t":"2026-12-26T00:30:42+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
