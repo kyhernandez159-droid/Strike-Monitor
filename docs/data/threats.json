@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:00:33Z",
+"updated":"2026-12-26T15:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5514,30 +5514,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210552",
 "text":"Пуск КАБ у бік Новопавлівки"
-},
-{
-"t":"2026-12-19T15:04:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210574",
-"text":"Реактивні:\n1 на Славгород\n1 на Оріхів \n\n+1 на т.о. Донеччині у бік Гуляйполя"
-},
-{
-"t":"2026-12-19T15:04:56+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210574",
-"text":"Реактивні:\n1 на Славгород\n1 на Оріхів \n\n+1 на т.о. Донеччині у бік Гуляйполя"
 },
 {
 "t":"2026-12-19T15:12:24+00:00",
@@ -60519,6 +60495,48 @@
 ],
 "url":"https://t.me/kpszsu/107701",
 "text":"🏍 Реактивний БпЛА курсом на Київ зі сходу."
+},
+{
+"t":"2026-12-26T15:03:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249104",
+"text":"FPV руслом на Лисогірку"
+},
+{
+"t":"2026-12-26T15:00:05+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23647",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-26T15:01:42+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166824",
+"text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T15:00:33Z",
+"updated":"2026-12-26T15:05:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115931,6 +115931,39 @@
 "lat":48.6473,
 "lon":25.5062
 },
+"confirm":{}
+},
+{
+"id":"astrapress/134968/sloviansk",
+"first_t":"2026-12-26T15:00:52+00:00",
+"last_t":"2026-12-26T15:00:52+00:00",
+"place_key":"sloviansk",
+"city":"Sloviansk",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.852,
+"lon":37.605,
+"targets":[
+"residential",
+"transport"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":134968,
+"t":"2026-12-26T15:00:52+00:00",
+"url":"https://t.me/astrapress/134968",
+"text":"Два человека погибли в результате российского удара управляемыми авиабомбами в Славянске Донецкой области, — власти\n\n«Сегодня, 26 декабря, утром Славянск находится под сплошным российским обстрелом. Враг использует ФАБ-250 и ФАБ-500. Всего в четырех местах повреждены или разрушены не менее 11 многоквартирных и 10 частных домов, мост и автомобили. По состоянию на 15:00 известно о двух погибших. Ест",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/OigCcEPNSzIsjfOvT5wA_LPiKMoqWTO5qUHhc9Iz1hO6ZS99_az0FfYqsfGU3WesV90s6GycN1-wBDpRaRbt62jk-56WWUKVFpvSMotEEfW4-Zk_LoSxFU-bYmtBGn9I8hQLKgSSK4BugLEJeRKYxf36OV0FvIenlqiCQdBV1Z4cS50tw1CUGeluv13Jxn34EFWqW_WdAbkoDJSmVENb9ZSND5R4RobiVvpNiQLyi4FQWyNIzRvmllSH7tFKvpRLez-6kUNYmgHk6HSXu6ALCpe14hCA0Wd1GS2A0AhjLCyCBfluaNZbTnU2PLQuhMyleXlYkT7d0xIfciM1xnIlWA"
+}
+],
+"district":null,
+"loc":null,
 "confirm":{}
 }
 ]
