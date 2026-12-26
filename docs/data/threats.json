@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T04:35:17Z",
+"updated":"2026-12-26T04:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5236,74 +5236,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210007",
 "text":"Пуск КАБ з під Токмаку на Одарівку"
-},
-{
-"t":"2026-12-19T04:35:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243671",
-"text":"FPV над Дослідною"
-},
-{
-"t":"2026-12-19T04:36:52+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106278",
-"text":"🏍 Реактивний БпЛА на Нові Білокоровичі з півночі на Житомирщині.\n🏍 Реактивний БпЛА в напрямку н.п.Буялик з півночі на Одещині."
-},
-{
-"t":"2026-12-19T04:36:52+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106278",
-"text":"🏍 Реактивний БпЛА на Нові Білокоровичі з півночі на Житомирщині.\n🏍 Реактивний БпЛА в напрямку н.п.Буялик з півночі на Одещині."
-},
-{
-"t":"2026-12-19T04:37:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106279",
-"text":"🏍 Реактивні БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-19T04:39:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210025",
-"text":"2х нових реактивних з Донецька на Гуляйполе"
 },
 {
 "t":"2026-12-19T04:41:52+00:00",
@@ -60176,6 +60108,60 @@
 ],
 "url":"https://t.me/kpszsu/107554",
 "text":"🏍 Київщина: реактивний БпЛА повз Рокитне курсом на Білу Церкву."
+},
+{
+"t":"2026-12-26T04:38:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/216662",
+"text":"Виліз реактивний на Заводи"
+},
+{
+"t":"2026-12-26T04:39:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/248780",
+"text":"🏍 БпЛА Локаційно Заводи"
+},
+{
+"t":"2026-12-26T04:35:21+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107555",
+"text":"🏍 Вінниця: реактивний БпЛА курсом на місто зі сходу"
+},
+{
+"t":"2026-12-26T04:37:46+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107556",
+"text":"🏍Вінниця: реактивний БпЛА над містом (Масложир)!"
 }
 ]
 }
