@@ -15,7 +15,7 @@
 "VA_Kyiv":23646,
 "chernigivskaODA":33496,
 "khersonskaODA":74207,
-"dsns_telegram":84021,
+"dsns_telegram":84030,
 "Ukrenergo":5783,
 "truexanewsua":151139,
 "monitorwarr":44466,
@@ -39,7 +39,7 @@
 "suspilnepoltava":57013,
 "poltavskaODA":79893,
 "suspilnecherkasy":78368,
-"suspilnekherson":85923,
+"suspilnekherson":85928,
 "suspilnelviv":30944,
 "belgorod01":106959,
 "kurskadm":114689,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20354,
 "suspilnedonbas":48074,
 "vchasnoua":166823,
-"kirovohradskaODA":55018,
+"kirovohradskaODA":55019,
 "robert_magyar":3091,
 "usf_army":2745,
 "ab3army":7777,
@@ -351,7 +351,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T14:40:26Z",
+"last_run":"2026-12-26T14:45:25Z",
 "errors":[],
 "firms_last":"2026-12-26T14:00:30Z",
 "archive_queue":[],
@@ -929,7 +929,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470297
+"suspilne.media":1470299
 },
 "frontline_last":"2026-12-26T11:10:32Z",
 "geoconfirmed_last":"2026-12-26T14:15:37Z",
@@ -940,16 +940,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"вдвойнеответственнокакидётразминированиевзапорожскойобластиинженерыгруппировкивостокобследуютранееосвобождённыенаселённыепунктыиочищаютместн":{
-"ch":"mod_russia",
-"t":"2026-12-25T14:35:02+00:00",
-"region":null
-},
-"долікарнізвернуласьжінкаякаопівночіпостраждалачерезударросійськогодронапобагатоповерхівціуцентральномурайоніхерсонау51річноїхерсонкидіагност":{
-"ch":"khersonskaODA",
-"t":"2026-12-25T14:44:08+00:00",
-"region":"Kherson"
-},
 "допомога_що_рятуєфедеральнеагентствотехнічноїдопомогинімеччиниthwсистемнопідтримуєдснсукраїнивіднімецькихпартнерівукраїнськірятувальникивжео":{
 "ch":"dsns_telegram",
 "t":"2026-12-25T15:30:01+00:00",
