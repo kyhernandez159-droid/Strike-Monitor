@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T21:15:23Z",
+"updated":"2026-12-26T21:20:25Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117768,7 +117768,7 @@
 {
 "id":"operatyvnohlep/249346/zaporizhzhia",
 "first_t":"2026-12-26T21:02:25+00:00",
-"last_t":"2026-12-26T21:13:59+00:00",
+"last_t":"2026-12-26T21:17:04+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117798,15 +117798,46 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":180639,
+"t":"2026-12-26T21:16:58+00:00",
+"url":"https://t.me/info_zp/180639",
+"text":"❗Зафіксовано ще дві локації ворожих влучань.\n 48-річна жінка постраждала. Пошкоджено скління будівель, на місцях виникли пожежі, - ЗОВА.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66803,
+"t":"2026-12-26T21:17:04+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66803",
+"text":"48-річна жінка дістала поранення внаслідок російської атаки у Хортицькому районі Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nТакож зафіксовано влучання у ще двох локаціях району. Пошкоджені будівлі, виникли пожежі.",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
 }
 ],
-"district":null,
-"loc":null,
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
 "confirm":{
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":4
 }
 }
 ]

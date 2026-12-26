@@ -1,9 +1,9 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217383,
-"operatyvnohlep":249352,
-"info_zp":180638,
-"suspilnezaporizhzhya":66802,
+"eyes_everywhere_ua":217385,
+"operatyvnohlep":249354,
+"info_zp":180639,
+"suspilnezaporizhzhya":66803,
 "yuzhny_front_ZOV":29208,
 "kpszsu":107792,
 "suspilnenews":81685,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120552,
 "vilkul":19296,
 "suspilneodesa":85092,
-"odesa_infoo":81429,
+"odesa_infoo":81431,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50065,
 "suspilnemykolaiv":81385,
@@ -365,7 +365,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T21:15:23Z",
+"last_run":"2026-12-26T21:20:25Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1298,6 +1298,16 @@
 "48річнажінкапостраждалавнаслідокворожоїатакиназапоріжжяїйнадаютьнеобхіднумедичнудопомогутакожзафіксованощедвілокаціїворожихвлучаньпошкоджено":{
 "ch":"zoda_gov_ua",
 "t":"2026-12-26T21:13:59+00:00",
+"region":"Zaporizhzhia"
+},
+"зафіксованощедвілокаціїворожихвлучань48річнажінкапостраждалапошкодженоскліннябудівельнамісцяхвиниклипожежізовамивwhatsappinstagramtiktokthre":{
+"ch":"info_zp",
+"t":"2026-12-26T21:16:58+00:00",
+"region":"Zaporizhzhia"
+},
+"48річнажінкадісталапораненнявнаслідокросійськоїатакиухортицькомурайонізапоріжжяповідомивтвоочільникаовамихайлосемікінтакожзафіксовановлучанн":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-26T21:17:04+00:00",
 "region":"Zaporizhzhia"
 }
 },
