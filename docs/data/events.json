@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T10:25:18Z",
+"updated":"2026-12-26T10:30:30Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114047,11 +114047,25 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnekherson",
+"id":85910,
+"t":"2026-12-26T10:25:25+00:00",
+"url":"https://t.me/suspilnekherson/85910",
+"text":"Національна Поліція України показує наслідки атаки на Херсонщину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Q55UmHPfJOvcDB7uXzv2cZUBIVH_fKflheXh7a_F268VoHOrA-Q2z-1UnlCJz6aO-tH0NSvKYKV2Hjerl54RveYw7FEBSah9Sju1ZwU-kfZJDPbSJc7bNqALVvFh09j89hi1gdykUPr9jJd2VuLbfIZDw4NnuDHud9y-A5ASgxHRNpoeYbqnmyjAlFecHkWbP-d3H96uVokwaTHduAX8O5ePTZweJUTq5mvWAn3CbMPhh_2cStH-NJJoBHGow5eQUac_AODCtK5hMTMG9zwEP1lwrQmOQmfik3vE7L9EU0U6OG0GVSFMI_uW5cFMsiZgppNimtFN3eTfz7d1TJoWRA.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnenews/81642/dnipro",
