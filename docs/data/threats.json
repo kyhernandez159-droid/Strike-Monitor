@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T22:25:20Z",
+"updated":"2026-12-26T22:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,46 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-19T22:26:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244529",
-"text":"«Молнія» на Мар'ївку з півдня"
-},
-{
-"t":"2026-12-19T22:26:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211226",
-"text":"БпЛА над Марʼївкою"
-},
-{
-"t":"2026-12-19T22:26:48+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211227",
-"text":"Реактивний з Донеччини на Пологи"
 },
 {
 "t":"2026-12-19T22:35:25+00:00",
@@ -62045,6 +62005,30 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/217401",
 "text":"Реактивний далі Лукʼянівське"
+},
+{
+"t":"2026-12-26T22:26:19+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217403",
+"text":"Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-26T22:29:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217404",
+"text":"Реактивний далі на Новомиколаївку"
 }
 ]
 }
