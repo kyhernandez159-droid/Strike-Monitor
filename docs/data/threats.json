@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T17:55:18Z",
+"updated":"2026-12-26T18:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5640,20 +5640,6 @@
 ],
 "url":"https://t.me/info_zp/179579",
 "text":"😱 Ще моменти падіння КАБ на місто\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
-},
-{
-"t":"2026-12-19T17:55:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106452",
-"text":"🏍 Реактивні БпЛА на Запоріжжя."
 },
 {
 "t":"2026-12-19T18:03:43+00:00",
@@ -60744,6 +60730,114 @@
 ],
 "url":"https://t.me/kpszsu/107744",
 "text":"🏍 Реактивний БпЛА на заході Житомирщини, курс на Рівненщину(в напрямку Березне)."
+},
+{
+"t":"2026-12-26T17:56:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217175",
+"text":"+ Реактивний руслом на т.о. Енергодар зі сходу"
+},
+{
+"t":"2026-12-26T18:00:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217176",
+"text":"КАБи далі на Софіївку"
+},
+{
+"t":"2026-12-26T17:59:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249191",
+"text":"Зник \n\nІ нову групу КАБів кинули на Софіївку/сусідів"
+},
+{
+"t":"2026-12-26T17:55:27+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107745",
+"text":"🏍 Реактивний БпЛА на північ Київщини з Чернігівщини.\n🏍 Реактивний БпЛА на повз Прилуки на Полтавщину/Київщину.\n🏍 Реактивний БпЛА на Олександрію зі сходу."
+},
+{
+"t":"2026-12-26T17:55:27+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107745",
+"text":"🏍 Реактивний БпЛА на північ Київщини з Чернігівщини.\n🏍 Реактивний БпЛА на повз Прилуки на Полтавщину/Київщину.\n🏍 Реактивний БпЛА на Олександрію зі сходу."
+},
+{
+"t":"2026-12-26T17:55:27+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107745",
+"text":"🏍 Реактивний БпЛА на північ Київщини з Чернігівщини.\n🏍 Реактивний БпЛА на повз Прилуки на Полтавщину/Київщину.\n🏍 Реактивний БпЛА на Олександрію зі сходу."
+},
+{
+"t":"2026-12-26T17:59:26+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107746",
+"text":"🏍 Реактивний БпЛА на Кропивницький зі сходу."
+},
+{
+"t":"2026-12-26T17:57:22+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81189",
+"text":"З Очакова вилетів в море реактивний. Обережно\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
