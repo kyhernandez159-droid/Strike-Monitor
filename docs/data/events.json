@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T09:45:24Z",
+"updated":"2026-12-26T09:50:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -114216,6 +114216,34 @@
 "zoda_gov_ua"
 ]
 }
+},
+{
+"id":"vchasnoua/166784/kyiv",
+"first_t":"2026-12-26T09:51:03+00:00",
+"last_t":"2026-12-26T09:51:03+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"vchasnoua",
+"id":166784,
+"t":"2026-12-26T09:51:03+00:00",
+"url":"https://t.me/vchasnoua/166784",
+"text":"🕯У Києві 1 людина загинула, ще 13 поранені через нічну російську атаку, повідомили у ДСНС\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/oAwBUGV-tM8AODPmLR6AOj1UX90P1YgSqrPBfbQoT2DXCUA0YQictcfxpFkX_ffCj5vTnZHoDQMUlBOeva9m5LTDa7GR2YpRJoXR-Lga58VbX_LtilDjGDX6jn0fnOft56ExEiEMiSz_2Vkq9ZoOuOQKPrVCxbo2yDFrz3nLD2H74eL2XRM5fNUxHwIjDGP9ovqOphhmmOBNSpDBWeNj0Op5mgKKCQ0W6rJ2Nsjw5raz-S5OuNZuW_k9xjO8wGl4Vv-_L2v__nwfN0HffJ9YJHka7mSASnZ26iE8DkcqWOV7ChkpTcsZa9b6yvcmqMKssrtzwSOAa0cgxrVi-7KEwg.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
