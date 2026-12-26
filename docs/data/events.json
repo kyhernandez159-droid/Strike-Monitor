@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:10:25Z",
+"updated":"2026-12-26T07:15:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -65239,7 +65239,7 @@
 "text":"⚡Движение поездов по Крымскому мосту временно приостановлено\n\nВ результате ночной атаки украинских БПЛА временно приостановлено движение поездов по железнодорожной составляющей Крымского моста. Пострадавших в результате происшествия нет.\n\nСпециалисты проводят обследование конструкций моста. Восстановить движение планируется в ближайшие несколько часов.\n\n🦅Минтранс в MAКС",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/HPl2uuzUgSGZS_WWcHvWgBEphMrNy1r34pEiuQktBSFdftKujyijz7RarNKyPO732GRvC5OUCNWXwFPFnOIiiJIuc_aiOTC9DCWX9zrd3b92PfQHl5I1wZoo0VLzQk_Y7G1Sxea7Fh87ZiboxEnokSpsd6Zb4RYZ0RNkxack3rSXeFZQBtz4dpRracLQjN94aLMG3UpRZpWKvmBo9kaJaGNdBcNxGcJhby_h51g3bmYTkEfc0Vnsle8BE8j_ltpuz4uv4P--0DNz71yYaMNtCT6CTpjsZU5ngRSsnW7Yzowjd07ytlm9YJ1jyJ6hAK0kKH33GtReGpImHPpWeiH4Cw.jpg"
+"thumb":"https://cdn4.telesco.pe/file/k7CUOKtZHE7IX8per1kRYxeGeToYDgNFwH2M3hkny3GBeTkqoYgm8KuPVKAponmqSfFVGgDdqaAWwn1t3xfU5PnJ-Ip892UnjetYuIM9RsxHIjHwoDCgiyjsSmBhhWRpFn8DLXYc2lYMJ0fix1P7AlA4SA9srej6xy0lsrQyJNAis5p1MBy7p9G08avD6eC64_tNjUi1FwdXP-wWgg9FCC5LSB8Yz8XWrGGdEs3gHW5llo2TnYCdUCcr-oQe1Xs-pBLn5bRftJDmtaSIi69X82ZP6nr2eOlW1s7J6i5ta9uSpBZoGJWLSBXSplCivEpPA6Nk6ziOYA3OOmvlJzAihA.jpg"
 }
 ],
 "district":null,
@@ -109726,7 +109726,7 @@
 "text":"Квартира майже повністю вигоріла через нічну атаку на Херсон, – МВА.\n\nНа Різдво росіяни атакували дронами багатоповерхівку в Центральному районі. Спалахнула пожежа, рятувальники не дали вогню перекинутися на сусідні квартири.\n\nНа щастя, обійшлося без загиблих.",
 "role":"regional",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/W37RPPaLGjCafSI0dbdtkloNdcESMj3rLIMQQr04Wer-QABcFa_de74uvV-DzGLaLWyCQ239_n1n-xtoJloiqDVjX246nzy_StbCHhRvjwFFHzH2_O5mKKwYmt2E5it5mrTx97Qy09bMPzLeNNN5GAhDo6Zaee3Km-qyBp8ayHRCPErccomwci1uob_aPcZm0By0Xlrgj4yjZU7n3b2uZYqV88i5qoFdlAskSWU0X6A79yI8NH4noanns7u1CFGVijqxaqqiRTTZ-zFNP1BnJldHd_prerh_QgAXGh65LAQu8InnZl5qaTk97OQL8jOncZeji05eCom3lurMoz7whg",
+"thumb":"https://cdn4.telesco.pe/file/DQzuvG9IO5s2mebutvQfoWJLkeLvvoFUDXOdoK53zsTGrx42Kf-9Z40sBp0tY4zLGFWPCocQqooU5JHgSEvex5azHPNKprVVWM7ylAoqDw5eW1vvjZe2to7FEjPGYQ5QZM07edp4ClbM5YTxWGM07NrFtsy_WrqJLmTSJzAE14G7Z_yRf1a7cStolgHq7HRYrZ5tU5Q-crQD_6vd1m5BYt2L2o81__rgfxwbnba2S385adyxsgenoZm2wjp7tDMO2CmWPXuuA7aR6Cg0TF32ZRclZV5IcWFK5AlXni20cyo9IVtjIRaE6bbV-HhPl_airN807AtR5dZ6kWydv3eIpA",
 "loc":{
 "precision":"district",
 "name":"Центральний район",
@@ -112786,7 +112786,7 @@
 {
 "id":"suspilneodesa/85076/odesa",
 "first_t":"2026-12-26T06:50:19+00:00",
-"last_t":"2026-12-26T06:50:19+00:00",
+"last_t":"2026-12-26T07:15:04+00:00",
 "place_key":"odesa",
 "city":"Odesa",
 "region":"Odesa",
@@ -112794,6 +112794,7 @@
 "lat":46.482,
 "lon":30.723,
 "targets":[
+"energy",
 "residential"
 ],
 "weapons":[],
@@ -112818,19 +112819,29 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"vchasnoua",
+"id":166757,
+"t":"2026-12-26T07:15:04+00:00",
+"url":"https://t.me/vchasnoua/166757",
+"text":"🤬 Росіяни хизуються ударами по Україні та заявляють про ураження Дарницької ТЕЦ-4 у Києві й морського судна, яке прямувало до порту Одеси\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Gh8mcAirhT3Lx_21jB0vfMvvp1ENDFNWTWPwhm5eBsdt2ikzyGhi96Vr8Rh__A5lnDTpgapY6hsOxkfZ44guYH1DWCpFHs7C4kph5Wp8t4_3Kalyn08_Xolm2kL5qBEsl3_MrB2Bd5EfIn2AjIzq5KxtP3zuZTYZinPnReC2n_zre1OrYQPBzwmQWEja82Fbjx75QFj3Bw91zCVpSES_vbvBpo9Ma14RkBRASyiTBa6FzvGgUzsCuV-JNgYxuBqlfmQ4JJ1HhVzrF9ZMB1cU4KvHzIS7h7-t3d3T7NenlzCJUGGVtfNHvj0x7G1oQLnCiAOjm4i6Zo_jTW_Nat8X3w.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 },
 "followups":1
 },
 {
 "id":"dsns_telegram/83961/kyiv",
 "first_t":"2026-12-26T06:55:30+00:00",
-"last_t":"2026-12-26T07:08:31+00:00",
+"last_t":"2026-12-26T07:15:04+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -112923,6 +112934,16 @@
 "lat":50.4688,
 "lon":30.6494
 }
+},
+{
+"ch":"vchasnoua",
+"id":166757,
+"t":"2026-12-26T07:15:04+00:00",
+"url":"https://t.me/vchasnoua/166757",
+"text":"🤬 Росіяни хизуються ударами по Україні та заявляють про ураження Дарницької ТЕЦ-4 у Києві й морського судна, яке прямувало до порту Одеси\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Gh8mcAirhT3Lx_21jB0vfMvvp1ENDFNWTWPwhm5eBsdt2ikzyGhi96Vr8Rh__A5lnDTpgapY6hsOxkfZ44guYH1DWCpFHs7C4kph5Wp8t4_3Kalyn08_Xolm2kL5qBEsl3_MrB2Bd5EfIn2AjIzq5KxtP3zuZTYZinPnReC2n_zre1OrYQPBzwmQWEja82Fbjx75QFj3Bw91zCVpSES_vbvBpo9Ma14RkBRASyiTBa6FzvGgUzsCuV-JNgYxuBqlfmQ4JJ1HhVzrF9ZMB1cU4KvHzIS7h7-t3d3T7NenlzCJUGGVtfNHvj0x7G1oQLnCiAOjm4i6Zo_jTW_Nat8X3w.jpg"
 }
 ],
 "district":null,
@@ -112937,7 +112958,7 @@
 "VA_Kyiv",
 "dsns_telegram"
 ],
-"sources":5
+"sources":6
 }
 },
 {
