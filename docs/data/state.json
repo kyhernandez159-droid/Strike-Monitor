@@ -5,7 +5,7 @@
 "info_zp":180525,
 "suspilnezaporizhzhya":66764,
 "yuzhny_front_ZOV":29204,
-"kpszsu":107529,
+"kpszsu":107532,
 "suspilnenews":81616,
 "astrapress":134912,
 "zoda_gov_ua":70363,
@@ -21,7 +21,7 @@
 "monitorwarr":44464,
 "mod_russia":70289,
 "opershtab23":17364,
-"gusev_36":8303,
+"gusev_36":8304,
 "exilenova_plus":36355,
 "bazabazon":52004,
 "shot_shot":103605,
@@ -346,20 +346,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T03:05:20Z",
+"last_run":"2026-12-26T03:10:20Z",
 "errors":[
-"suspilnemykolaiv: HTTP Error 502: Bad Gateway",
-"suspilnepoltava: HTTP Error 502: Bad Gateway",
-"poltavskaODA: HTTP Error 502: Bad Gateway",
-"suspilnecherkasy: HTTP Error 502: Bad Gateway",
-"suspilnelviv: HTTP Error 502: Bad Gateway",
-"belgorod01: HTTP Error 502: Bad Gateway",
-"kurskadm: HTTP Error 502: Bad Gateway",
-"AMK_Mapping: HTTP Error 502: Bad Gateway",
-"Sumy_news_ODA: HTTP Error 502: Bad Gateway",
-"VadymFilashkin: HTTP Error 502: Bad Gateway",
-"suspilnedonbas: HTTP Error 502: Bad Gateway",
-"vchasnoua: HTTP Error 502: Bad Gateway"
+"eyes_everywhere_ua: HTTP Error 502: Bad Gateway",
+"operatyvnohlep: HTTP Error 502: Bad Gateway"
 ],
 "firms_last":"2026-12-26T02:20:24Z",
 "archive_queue":[],
