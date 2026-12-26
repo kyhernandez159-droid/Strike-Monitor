@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:00:31Z",
+"updated":"2026-12-26T07:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5248,34 +5248,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42175",
 "text":"Another night of very heavy Russian attacks on Zaporizhzhia City.\n\nAt least 23 Geran-2/4 drones impacted several different targets between 1pm and 4am local tim"
-},
-{
-"t":"2026-12-19T07:01:34+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106318",
-"text":"🏍 Реактивний БпЛА на Одесу/Чорноморське з моря"
-},
-{
-"t":"2026-12-19T07:01:34+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106318",
-"text":"🏍 Реактивний БпЛА на Одесу/Чорноморське з моря"
 },
 {
 "t":"2026-12-19T07:06:09+00:00",
@@ -60700,6 +60672,62 @@
 ],
 "url":"https://t.me/vchasnoua/166755",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2026-12-26T07:02:20+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107595",
+"text":"🏍 Реактивні БпЛА через південь Київщини (Тетіїв) у напрямку Вінниччини."
+},
+{
+"t":"2026-12-26T07:02:20+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107595",
+"text":"🏍 Реактивні БпЛА через південь Київщини (Тетіїв) у напрямку Вінниччини."
+},
+{
+"t":"2026-12-26T07:04:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107596",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-26T07:01:13+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8307",
+"text":"Внимание! Уважаемые жители Воронежской области, на территории региона вновь объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели"
 }
 ]
 }

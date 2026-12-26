@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T07:00:31Z",
+"updated":"2026-12-26T07:05:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112830,7 +112830,7 @@
 {
 "id":"dsns_telegram/83961/kyiv",
 "first_t":"2026-12-26T06:55:30+00:00",
-"last_t":"2026-12-26T06:55:30+00:00",
+"last_t":"2026-12-26T07:04:01+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -112858,6 +112858,54 @@
 "lon":30.6494
 },
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/83961"
+},
+{
+"ch":"suspilnenews",
+"id":81630,
+"t":"2026-12-26T07:03:41+00:00",
+"url":"https://t.me/suspilnenews/81630",
+"text":"У Києві одна людина загинула, ще 13 осіб постраждали внаслідок нічної російської атаки, повідомили в ДСНС.\n\nУ Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. Поруч із місцем удару рятувальники встановили пункти надання допомоги, де люди можуть зігрітися та зарядити свої гаджети.",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YIOvqRaGzIvRNRIKGigkDZ-laLr50pnWdWUmEOfzvHxqPsTfMSJlDqZ6a4eqZFOu0WgJDHS7AXnYLdb7JYELErpHW3iJbAnNpAFjGOP-5XkkKhWsPum4ug88AN495ZU4OnlwwqiboZJ8KxOMVN8CRG6KcKZnVfeDrvQ_nYwjoMDPiuFqKMwLrkDluRGUoOY_UvZM6n02P0WiMEAIBATby7zkZNELwitNVg8vntJBRfi_JyMzHvWvcBLmLsMfnOkIjkNA96r_jM4VAN2F9HapZ8gwpCASPySeShuZ2UUxwwSEEboHriJLrFnO2n7UasuT8lZQQkLdfPWY1jAfTptwZg.jpg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+},
+{
+"ch":"VA_Kyiv",
+"id":23626,
+"t":"2026-12-26T07:03:09+00:00",
+"url":"https://t.me/VA_Kyiv/23626",
+"text":"Одна людина загинула, ще тринадцять осіб постраждали внаслідок нічної російської атаки \n\nПроти ночі 26 грудня ворог знову атакував столицю. \n\nУ Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. На жаль, від отриманих травм одна людина загинула, ще тринадцять осіб постраждали. Їх передали медикам для госпіталізації.\n\nН",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/BoX-dft7ThQyGCWWR-CY9mBHK-9D4CzZcNTb3j9AKvrDdZdA4WoqSLZrbKcyMDQmNDIdTUZ3_I-EKjs08bFzvrLK10hQW5dpa8H3XVwQeYttHl48LT6iAWV84EkRj3aRlj3-wkvNgU5xYCnuwY23RWzpbvfRwj6YuOoZmJStfdrWMORkWfRBvy_gb0tKtvxjR99wpi4jHfsB8atxFhbyMOOY6BRckDDn7a3dP_-KiINAQwc3rmC20KuFE3spEqtdYJ79XimclL3oLd62wkZZMc-EjsqBaYrs7JuvlmRJdiOr7pW3ZkWDMHGfw9fcYG3EVil4MQfLu6F97ov8FLlVdg.jpg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+},
+{
+"ch":"suspilnecherkasy",
+"id":78341,
+"t":"2026-12-26T07:04:01+00:00",
+"url":"https://t.me/suspilnecherkasy/78341",
+"text":"У Києві одна людина загинула, ще 13 осіб постраждали внаслідок нічної російської атаки, повідомили в ДСНС.\n\nУ Дніпровському районі внаслідок влучання на проїжджу частину дороги пошкоджено поруч розташовані багатоповерхівки та заклад освіти. Поруч із місцем удару рятувальники встановили пункти надання допомоги, де люди можуть зігрітися та зарядити свої гаджети.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Zh03-XHlDVnY0jRZ1zMHLaRkvZeyx55cK_v_auj1Wz2WjmYSOdr2r-OboYhNxdQFPk29gwZhGlR70a41dVoh4uhnmvbs1SZoDa3ceaJjygwtkFFrDKhCanlptx6gEhwQRAzhz5QuxDAYLymXZPGawPN6UU41eX6yoaqVzdeV4ekaq8sDaiCuwp4m4_aO171-_o25vBLppOdyyQ4xxR4JtesKwHCwLX3o6eX6okjY5EMurqKT5Sgzp-o5zcpW95k4GhBXiB2Mo2s5pTDVa287ClkPubNZ1QzuSoMvPPNCOCUs9oY4DYoBX8VSSjO57sofDbwce6ogGQTuzT8EDRjDDg.jpg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
 }
 ],
 "district":null,
@@ -112869,8 +112917,10 @@
 },
 "confirm":{
 "official":[
+"VA_Kyiv",
 "dsns_telegram"
-]
+],
+"sources":4
 }
 },
 {
