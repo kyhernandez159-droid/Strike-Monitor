@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217242,
-"operatyvnohlep":249250,
+"eyes_everywhere_ua":217250,
+"operatyvnohlep":249258,
 "info_zp":180618,
 "suspilnezaporizhzhya":66799,
 "yuzhny_front_ZOV":29208,
@@ -15,11 +15,11 @@
 "VA_Kyiv":23650,
 "chernigivskaODA":33496,
 "khersonskaODA":74222,
-"dsns_telegram":84051,
+"dsns_telegram":84061,
 "Ukrenergo":5784,
 "truexanewsua":151160,
 "monitorwarr":44475,
-"mod_russia":70309,
+"mod_russia":70310,
 "opershtab23":17364,
 "gusev_36":8317,
 "exilenova_plus":36379,
@@ -41,8 +41,8 @@
 "suspilnecherkasy":78384,
 "suspilnekherson":85942,
 "suspilnelviv":30951,
-"belgorod01":106983,
-"kurskadm":114716,
+"belgorod01":106984,
+"kurskadm":114726,
 "ivan_fedorov_zp":49578,
 "prozaporizhzhia":5712,
 "AMK_Mapping":42546,
@@ -358,10 +358,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T19:10:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T19:15:24Z",
+"errors":[],
 "firms_last":"2026-12-26T19:10:21Z",
 "archive_queue":[],
 "archived":{
@@ -1277,6 +1275,11 @@
 "ch":"operatyvnohlep",
 "t":"2026-12-26T18:55:12+00:00",
 "region":"Zaporizhzhia"
+},
+"рівненщинавнаслідокросійськоїатакипостраждала1людиназагорівсявантажнийавтомобільрятувальникиоперативноліквідувализайманнятакожпошкодженодоро":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T19:10:47+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
