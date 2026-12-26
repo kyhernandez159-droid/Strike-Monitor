@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T18:50:24Z",
+"updated":"2026-12-26T18:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5682,62 +5682,6 @@
 ],
 "url":"https://t.me/kpszsu/106454",
 "text":"💣 КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-19T18:51:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106460",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-19T18:52:44+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106461",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Царичанку."
-},
-{
-"t":"2026-12-19T18:53:35+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106462",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Лосинівку."
-},
-{
-"t":"2026-12-19T18:54:18+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106463",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Шарівку."
 },
 {
 "t":"2026-12-19T18:55:45+00:00",
@@ -61396,6 +61340,32 @@
 "weapons":[],
 "url":"https://t.me/suspilnelviv/30951",
 "text":"Один реактивний безпілотник курсом на Львів, повідомив начальник Львівської ОВА Козицький."
+},
+{
+"t":"2026-12-26T18:50:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217231",
+"text":"Реактивні:\n1 повз Біленьке на русло\n1 на ТОТ"
+},
+{
+"t":"2026-12-26T18:54:40+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217234",
+"text":"Новий реактивний БпЛА на Самійлівку з Дніпропетровщини"
 }
 ]
 }
