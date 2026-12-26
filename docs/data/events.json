@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:50:24Z",
+"updated":"2026-12-26T12:55:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115261,7 +115261,7 @@
 {
 "id":"suspilnekherson/85923/kherson",
 "first_t":"2026-12-26T12:36:40+00:00",
-"last_t":"2026-12-26T12:36:40+00:00",
+"last_t":"2026-12-26T12:49:41Z",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -115284,11 +115284,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/nTqutZPxZSuBTpYKLnttLoo6rkPdjVw4d3sWjEo5AXQDaKWK0yy3EwNHI6-pYWzXv4i7O5BU62-X-JtYSOmLa5aycotdgG8cel0-puP22bkblPre7-X9t1q2spuyFcp-rfQrZTjGGSEcVmMUm38FZ1nz8UiKnIClIFIEgyo0BGMEqy6T6Z8Vkuy2uMbSK85LlRxiX5Rhq-qousxCwZrIi3ltIPG7V9qF6BdSvrE-bzzJpSMqs7NYgzv96fJAXDhqcaL5wYKzWfswiTmOzDAf0pZTE4f449r0br-YSBsh0twZ0Yt8YhdJZqVV4i6PssUBVHyfM_515K3EUwDAlCKuUg.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1470273,
+"t":"2026-12-26T12:49:41Z",
+"url":"https://suspilne.media/kherson/1470273-u-hersoni-cerez-ataku-drona-rf-gorila-bagatopoverhivka-iz-zadimlenih-kvartir-vratuvali-dvoh-ludej/",
+"text":"У Херсоні через атаку дрона РФ горіла багатоповерхівка: із задимлених квартир врятували двох людей. 26 грудня у Херсоні внаслідок влучання російського дрона виникла пожежа у багатоповерховому будинку. Із задимлених квартир врятували двох людей",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne_kharkiv/109342/region:Kharkiv",
