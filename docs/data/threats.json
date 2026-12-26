@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T13:20:21Z",
+"updated":"2026-12-26T13:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5472,62 +5472,6 @@
 ],
 "url":"https://t.me/kpszsu/106390",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-19T13:20:34+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106393",
-"text":"🏍 Черкащина: Реактивний БпЛА курсом на Межиріч."
-},
-{
-"t":"2026-12-19T13:24:38+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106394",
-"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Клевань."
-},
-{
-"t":"2026-12-19T13:24:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210452",
-"text":"бпЛА Південне Селище"
-},
-{
-"t":"2026-12-19T13:25:09+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Brovary",
-"lat":50.511,
-"lon":30.79,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106395",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на  Велику Димерку/Бровари."
 },
 {
 "t":"2026-12-19T13:27:51+00:00",
@@ -60728,6 +60672,34 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81359",
 "text":"Реактивні БпЛА на півночі Миколаївщини, курс на Кіровоградщину — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-26T13:22:38+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107693",
+"text":"🚀КАБи на Харківщину."
+},
+{
+"t":"2026-12-26T13:23:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109343",
+"text":"КАБи на Харківщину — повітряні сили"
 }
 ]
 }

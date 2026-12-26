@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T13:20:21Z",
+"updated":"2026-12-26T13:25:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115423,7 +115423,9 @@
 "residential",
 "transport"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"suspilnedonbas",
@@ -115444,13 +115446,25 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/XE1TDWdhhItdDEdXStt9GFXGO71hjT371bZ8KNfoj16m239dmc-9zA2laaB_wFkKlHUMiFUEw6m7LO5cbR-sV0Ymbwzf49DhybzeocYFO0OOvdTxqbOznOFHRoMSXw1aTxW8WXpj5HDnth3mnJKasEHzT2toJFxtFSk9-uZ6ZZ44KpXKwbcQednj-y3GoKeC_4y3tsaXP5xZwqAso9sGw6dzQfqxMKsNNnhJFqizAyvfrYEamDZvuQu8EXVUrcJiMZj17N_tI9V4F49srSt3tYWjmpv6xwn4OSEYhm2KkUOobeC4sj66CYBFqnhKyYIm4MFOS_Pm2OfUEfWWq_8hMg"
+},
+{
+"ch":"suspilne.media",
+"id":1470277,
+"t":"2026-12-26T13:25:56Z",
+"url":"https://suspilne.media/donbas/1470277-slovansk-pid-sucilnim-obstrilom-e-zagibli-i-poraneni-nacalnik-mva-rozpoviv-pro-naslidki-atak-26-grudna/",
+"text":"«Слов'янськ під суцільним обстрілом. Є загиблі і поранені» — начальник МВА розповів про наслідки атак 26 грудня. 26 грудня росіяни обстріляли Слов'янськ авіабомбами ФАБ-250 і ФАБ-500. Відомо про двох загиблих, є поранені. Під завалами можуть перебувати люди",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"kharkivlife/164036/kharkiv",
