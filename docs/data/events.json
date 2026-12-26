@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:20:22Z",
+"updated":"2026-12-26T12:25:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -115084,6 +115084,77 @@
 "url":"https://t.me/suspilnenews/81660",
 "text":"Зранку РФ атакувала енергетику на Волині, Київщині та Житомирщині, повідомив прем'єр Корецький. Зокрема, високовольтні підстанції. Енергетики працюють на місцях та ліквідовують наслідки атаки.",
 "role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"VA_Kyiv/23644/kyiv",
+"first_t":"2026-12-26T12:20:14+00:00",
+"last_t":"2026-12-26T12:20:14+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"VA_Kyiv",
+"id":23644,
+"t":"2026-12-26T12:20:14+00:00",
+"url":"https://t.me/VA_Kyiv/23644",
+"text":"Унаслідок ворожої атаки у Солом'янському районі постраждала жінка. Їй надається необхідна медична допомога.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+]
+}
+},
+{
+"id":"suspilnekherson/85922/kherson",
+"first_t":"2026-12-26T12:23:02+00:00",
+"last_t":"2026-12-26T12:23:02+00:00",
+"place_key":"kherson",
+"city":"Kherson",
+"region":"Kherson",
+"country":"UA",
+"lat":46.636,
+"lon":32.617,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnekherson",
+"id":85922,
+"t":"2026-12-26T12:23:02+00:00",
+"url":"https://t.me/suspilnekherson/85922",
+"text":"Повідомляють про загрозу авіаударів по Херсону та передмістю, – монітори.\n\nПідвищена небезпека для Дніпровського району міста, Янтарного та Кіндійки.",
+"role":"regional",
 "media":null,
 "thumb":null
 }

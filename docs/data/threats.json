@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T12:20:22Z",
+"updated":"2026-12-26T12:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5458,60 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T12:21:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243948",
-"text":"Локаційно «Молнія» Розумівка» та село Бабурка"
-},
-{
-"t":"2026-12-19T12:23:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243950",
-"text":"«Молнія» на Гребний канал \n\nПіски – уважно по FPV"
-},
-{
-"t":"2026-12-19T12:24:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210413",
-"text":"Загальна\n\nБпЛА НХ\nБпЛА Піски\nБпЛА Розумівка \nБпЛА Кушушум \nБпЛА з півдня на Степне"
-},
-{
-"t":"2026-12-19T12:25:00+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":"Belgorod",
-"lat":50.596,
-"lon":36.587,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/243951",
-"text":"Далі на Райське \n\nЦе реактивний дебіл з Бєлгорода"
 },
 {
 "t":"2026-12-19T12:25:20+00:00",
@@ -60628,6 +60574,34 @@
 ],
 "url":"https://t.me/ivan_fedorov_zp/49557",
 "text":"Напередодні разом з урядовцями, народними депутатами, керівниками області та міста зустрілися із запорізькими підприємцями, ветеранами, громадськістю.\n\nГоворили"
+},
+{
+"t":"2026-12-26T12:23:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249050",
+"text":"І ще група КАБів на Комишуваху/Щасливе\n\nТварюки"
+},
+{
+"t":"2026-12-26T12:20:55+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81354",
+"text":"Група реактивних БпЛА курсом на Очаків з акваторії Чорного моря — ПС"
 }
 ]
 }
