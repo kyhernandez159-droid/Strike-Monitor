@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T23:15:18Z",
+"updated":"2026-12-26T23:20:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -118054,7 +118054,7 @@
 {
 "id":"suspilne.media/1470380/dnipro",
 "first_t":"2026-12-26T22:46:36Z",
-"last_t":"2026-12-26T22:46:36Z",
+"last_t":"2026-12-26T23:17:36+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -118076,11 +118076,24 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnednipro",
+"id":76112,
+"t":"2026-12-26T23:17:36+00:00",
+"url":"https://t.me/suspilnednipro/76112",
+"text":"У Кривому Розі чутно вибухи",
+"role":"regional",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnenews/81689/lviv",
