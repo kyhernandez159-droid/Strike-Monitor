@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T17:15:22Z",
+"updated":"2026-12-26T17:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5598,74 +5598,6 @@
 ],
 "url":"https://t.me/kpszsu/106440",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-19T17:17:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210805",
-"text":"мокрянка фпв маневрує"
-},
-{
-"t":"2026-12-19T17:17:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/210806",
-"text":"на мирне знову йде фпв"
-},
-{
-"t":"2026-12-19T17:18:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244239",
-"text":"1 FPV Гортоп\n1 FPV Друготравневе"
-},
-{
-"t":"2026-12-19T17:19:04+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/210808",
-"text":"Реактивні:\n1 на т.о. Копані\n1 на Максимівку з Дніпропетровщини"
-},
-{
-"t":"2026-12-19T17:20:05+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244241",
-"text":"По FPV без фіксацій\n\nРеактиви:\n\n1 на Василівку\n1 з Дніпропетровщини на Максимівку"
 },
 {
 "t":"2026-12-19T17:21:59+00:00",
@@ -60642,6 +60574,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81379",
 "text":"Двоє чоловіків 22 та 63 років травмувались внаслідок вечірньої атаки  БпЛА по Миколаєву, повідомили в ОВА.\n\n\"Один лікуватиметься амбулаторно, іншого у стані сер"
+},
+{
+"t":"2026-12-26T17:19:10+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107733",
+"text":"🏍 Реактивний БпЛА на Київ із заходу."
+},
+{
+"t":"2026-12-26T17:18:11+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23649",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-26T17:18:53+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166831",
+"text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
 }
 ]
 }
