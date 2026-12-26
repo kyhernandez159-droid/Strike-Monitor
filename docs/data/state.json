@@ -18,7 +18,7 @@
 "dsns_telegram":83960,
 "Ukrenergo":5783,
 "truexanewsua":151123,
-"monitorwarr":44463,
+"monitorwarr":44464,
 "mod_russia":70288,
 "opershtab23":17364,
 "gusev_36":8303,
@@ -344,8 +344,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T00:15:24Z",
-"errors":[],
+"last_run":"2026-12-26T00:20:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-26T00:15:24Z",
 "archive_queue":[],
 "archived":{
