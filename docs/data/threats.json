@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T11:50:35Z",
+"updated":"2026-12-26T11:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5458,34 +5458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/210375",
 "text":"Пуски КАБ курсом на Таврійське"
-},
-{
-"t":"2026-12-19T11:51:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243911",
-"text":"Уламки від FPV на Шевчіку"
-},
-{
-"t":"2026-12-19T11:54:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/243914",
-"text":"Лисогірка/Канівське – FPV «КВС»"
 },
 {
 "t":"2026-12-19T11:57:27+00:00",
@@ -60508,6 +60480,20 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78356",
 "text":"❗️Реактивний БпЛА на Черкаси з півдня, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-26T11:51:42+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vitaliy_klitschko/8567",
+"text":"Падіння уламків на відкритій території в Соломʼянському районі. \n\nУ Дніпровському районі уламки впали на території біля приватного житлового будинку. \n\nТакож ул"
 }
 ]
 }

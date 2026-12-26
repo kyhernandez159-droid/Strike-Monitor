@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217002,
-"operatyvnohlep":249020,
+"eyes_everywhere_ua":217009,
+"operatyvnohlep":249029,
 "info_zp":180571,
 "suspilnezaporizhzhya":66783,
 "yuzhny_front_ZOV":29206,
-"kpszsu":107679,
-"suspilnenews":81657,
+"kpszsu":107680,
+"suspilnenews":81658,
 "astrapress":134945,
 "zoda_gov_ua":70383,
 "synegubov":28943,
@@ -19,7 +19,7 @@
 "Ukrenergo":5783,
 "truexanewsua":151132,
 "monitorwarr":44466,
-"mod_russia":70298,
+"mod_russia":70299,
 "opershtab23":17364,
 "gusev_36":8308,
 "exilenova_plus":36363,
@@ -29,16 +29,16 @@
 "kharkivlife":164031,
 "ihor_terekhov":5247,
 "suspilnednipro":76087,
-"dnepr_operativ":120512,
+"dnepr_operativ":120513,
 "vilkul":19256,
 "suspilneodesa":85085,
-"odesa_infoo":80829,
-"vitaliy_klitschko":8565,
+"odesa_infoo":80832,
+"vitaliy_klitschko":8568,
 "suspilnesumy":50052,
 "suspilnemykolaiv":81353,
 "suspilnepoltava":57010,
 "poltavskaODA":79873,
-"suspilnecherkasy":78356,
+"suspilnecherkasy":78357,
 "suspilnekherson":85910,
 "suspilnelviv":30940,
 "belgorod01":106947,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46243,
 "VadymFilashkin":20353,
 "suspilnedonbas":48064,
-"vchasnoua":166815,
+"vchasnoua":166816,
 "kirovohradskaODA":55000,
 "robert_magyar":3091,
 "usf_army":2745,
@@ -228,12 +228,13 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-26T10:59:17+00:00",
-"last_t":"2026-12-26T11:39:37Z",
+"last_t":"2026-12-26T11:51:54Z",
 "major":false,
 "why":[],
 "event_ids":[
 "VA_Kyiv/23643/kyiv",
-"suspilnenews/81656/kyiv"
+"suspilnenews/81656/kyiv",
+"vitaliy_klitschko/8568/kyiv"
 ],
 "alerted_at":"2026-12-26T11:40:19Z",
 "updates_sent":[]
@@ -347,7 +348,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T11:50:35Z",
+"last_run":"2026-12-26T11:55:20Z",
 "errors":[],
 "firms_last":"2026-12-26T11:50:35Z",
 "archive_queue":[],
@@ -924,7 +925,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470243
+"suspilne.media":1470252
 },
 "frontline_last":"2026-12-26T11:10:32Z",
 "geoconfirmed_last":"2026-12-26T10:15:23Z",
@@ -1238,6 +1239,16 @@
 "усоломянськомурайоніуламкивпалинавідкритійтериторіїінформаціящодопошкодженьуточнюється":{
 "ch":"VA_Kyiv",
 "t":"2026-12-26T11:39:37+00:00",
+"region":"Kyiv city"
+},
+"усоломʼянськомурайоніуламкибплавпалинавідкритійтериторіїбіля9поверховогожитловогобудинкупопередньопостраждалаоднажінка":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-26T11:51:33+00:00",
+"region":"Kyiv city"
+},
+"падінняуламківударницькомурайонінавідкритійтериторіїпоручізприватнимсекторомсталосязагорянняпопередньопостраждалихнемає":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-26T11:51:54+00:00",
 "region":"Kyiv city"
 }
 },
