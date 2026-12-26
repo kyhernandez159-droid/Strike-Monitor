@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:25:37Z",
+"updated":"2026-12-26T20:30:27Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117500,7 +117500,7 @@
 {
 "id":"operatyvnohlep/249310/zaporizhzhia",
 "first_t":"2026-12-26T19:55:32+00:00",
-"last_t":"2026-12-26T20:05:40+00:00",
+"last_t":"2026-12-26T20:25:50+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -117510,7 +117510,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -117570,6 +117572,39 @@
 "lat":47.8143,
 "lon":35.0572
 }
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":217341,
+"t":"2026-12-26T20:27:44+00:00",
+"url":"https://t.me/eyes_everywhere_ua/217341",
+"text":"Ще наслідки атаки шахедами в Запоріжжі",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/dzUcxVYHx1E6igAzbGWeCoBCMhWdboFZREwyqDh3oyPNnULwfKW4nifcCqtY6f_bZRutELK0gPpeo5whXQP7iR03qPqJpOieIMa4PY9Z2kChT7dLFwXHKY7aENtsDZbt6DoqMB3_ZK-lADdTdMcOHDrXgdgh-TwmdH_KfUEx_MsIirAZeMlXSCvxknynlY4gyfubOvxpyt3ZH0_Nwo4rlmUugnAihfkudbux50iLPxa6AwQzhHMkOsHzzcUIsqJ3b3hdawW473f3RMSyrZWGC8Ckb_zqVDEJEGNUJOq8prLRcPnPR7_YsjccbuOi0cQzAg_SdnSMkA8j9q2yx-1daQ.jpg",
+"followup":true
+},
+{
+"ch":"info_zp",
+"id":180629,
+"t":"2026-12-26T20:25:50+00:00",
+"url":"https://t.me/info_zp/180629",
+"text":"❗ Вибух знову",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"info_zp",
+"id":180630,
+"t":"2026-12-26T20:28:02+00:00",
+"url":"https://t.me/info_zp/180630",
+"text":"😱 Наслідки атаки в Хортицькому районі\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Ssz16m_EvHomFM2LNmViytqntfqTgGg8j4-DnzNVvqcBcWaercnfILb2-6kRPB1ZVZt3RKyePOK9mzvD9-159ZkhZRPAgDZ4tAH_DBZF5kpLUuMZXP87M7Zl3y-t7gpIOdiLGbXasDYl1rI-NLoVPwIzXF0NwBfRhvPU22OkvaL3eJn6Ipzpp3ectPADNfQl-YBTfpMTrc-XHSBlSb8AvdzZ2k2JN8CALEycXjFtwdWjQ5NxKTjgl6JJhgR91oH53IBDHqctchAkqTso4n7BvxC4ocHVG4h5KNE0gIspggs2yTsiqLJvjZdZbhF_00QjWX3P81ANa7a-WZQIguJ2kw.jpg",
+"followup":true
 }
 ],
 "district":"Khortytskyi",
@@ -117580,8 +117615,9 @@
 "lon":35.0572
 },
 "confirm":{
-"sources":4
-}
+"sources":6
+},
+"followups":2
 },
 {
 "id":"suspilne.media/1470367/khmelnytskyi",
