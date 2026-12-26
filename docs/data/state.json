@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217385,
-"operatyvnohlep":249354,
-"info_zp":180639,
+"eyes_everywhere_ua":217386,
+"operatyvnohlep":249356,
+"info_zp":180640,
 "suspilnezaporizhzhya":66803,
 "yuzhny_front_ZOV":29208,
-"kpszsu":107792,
+"kpszsu":107793,
 "suspilnenews":81685,
 "astrapress":135000,
 "zoda_gov_ua":70398,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23651,
 "chernigivskaODA":33496,
 "khersonskaODA":74223,
-"dsns_telegram":84067,
+"dsns_telegram":84070,
 "Ukrenergo":5784,
 "truexanewsua":151166,
 "monitorwarr":44477,
@@ -26,7 +26,7 @@
 "bazabazon":52020,
 "shot_shot":103625,
 "suspilne_kharkiv":109379,
-"kharkivlife":164044,
+"kharkivlife":164045,
 "ihor_terekhov":5247,
 "suspilnednipro":76111,
 "dnepr_operativ":120552,
@@ -35,7 +35,7 @@
 "odesa_infoo":81431,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50065,
-"suspilnemykolaiv":81385,
+"suspilnemykolaiv":81386,
 "suspilnepoltava":57017,
 "poltavskaODA":79905,
 "suspilnecherkasy":78388,
@@ -339,17 +339,16 @@
 "updates_sent":[]
 },
 "UA|Donetsk":{
-"first_t":"2026-12-24T12:43:08+00:00",
-"last_t":"2026-12-24T12:43:08Z",
+"first_t":"2026-12-26T21:21:18+00:00",
+"last_t":"2026-12-26T21:21:18Z",
 "major":true,
 "why":[
-"deaths reported",
-"missile / ballistic strike on Kramatorsk"
+"deaths reported"
 ],
 "event_ids":[
-"dnepr_operativ/120440/kramatorsk"
+"dsns_telegram/84070/sloviansk"
 ],
-"alerted_at":"2026-12-24T12:45:24Z",
+"alerted_at":"2026-12-26T21:25:21Z",
 "updates_sent":[]
 },
 "RU|Voronezh":{
@@ -365,10 +364,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-26T21:20:25Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-26T21:25:21Z",
+"errors":[],
 "firms_last":"2026-12-26T21:15:23Z",
 "archive_queue":[],
 "archived":{
@@ -945,7 +942,8 @@
 "https://t.me/suspilnednipro/76093":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76093",
 "https://t.me/dnepr_operativ/120530":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120530",
 "https://t.me/dsns_telegram/84041":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84041",
-"https://t.me/suspilnednipro/76095":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76095"
+"https://t.me/suspilnednipro/76095":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76095",
+"https://t.me/dsns_telegram/84070":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84070"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1309,6 +1307,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-26T21:17:04+00:00",
 "region":"Zaporizhzhia"
+},
+"донеччинаусловянськувнаслідокросійськогоавіаударузагинулажінказпідзавалівврятуваличоловікаударчастковозруйнувавпятиповерхівкузпершогопопятий":{
+"ch":"dsns_telegram",
+"t":"2026-12-26T21:21:18+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
