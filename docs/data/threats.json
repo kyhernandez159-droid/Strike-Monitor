@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:05:17Z",
+"updated":"2026-12-27T08:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -60918,6 +60918,76 @@
 ],
 "url":"https://t.me/kpszsu/107907",
 "text":"🏍 Одещина: реактивні БпЛА на н.п.Кодима ➡️ Вінниччина (Піщанка)"
+},
+{
+"t":"2026-12-27T08:05:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217546",
+"text":"КАБи далі на Щасливе"
+},
+{
+"t":"2026-12-27T08:06:06+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107908",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
+},
+{
+"t":"2026-12-27T08:06:06+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107908",
+"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Яготин."
+},
+{
+"t":"2026-12-27T08:06:57+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107909",
+"text":"🏍 Полтавщина: реактивний БпЛА курсом на Решетилівку."
+},
+{
+"t":"2026-12-27T08:08:26+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/57023",
+"text":"Реактивний БпЛА курсом на Решетилівку - Повітряні Сили ЗС України"
 }
 ]
 }

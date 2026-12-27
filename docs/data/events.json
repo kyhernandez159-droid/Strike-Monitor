@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:05:17Z",
+"updated":"2026-12-27T08:10:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -119704,7 +119704,7 @@
 {
 "id":"info_zp/180663/zaporizhzhia",
 "first_t":"2026-12-27T08:04:25+00:00",
-"last_t":"2026-12-27T08:04:25+00:00",
+"last_t":"2026-12-27T08:06:09+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -119731,6 +119731,28 @@
 "lat":47.8143,
 "lon":35.0572
 }
+},
+{
+"ch":"operatyvnohlep",
+"id":249493,
+"t":"2026-12-27T08:06:09+00:00",
+"url":"https://t.me/operatyvnohlep/249493",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"operatyvnohlep",
+"id":249495,
+"t":"2026-12-27T08:09:56+00:00",
+"url":"https://t.me/operatyvnohlep/249495",
+"text":"Друзі, іноді саме ваші фото чи відео допомагають першими зрозуміти, що сталося та повідомити людей про небезпеку\n\nЯкщо ви стали свідком важливої події – надсилайте матеріали до нашого чат-бота: @info_operatyvno_hlep_bot\n\n📸 Фото, відео, інформація про наслідки ударів, пожежі, вибухи, прольоти, підозрілу активність чи інші важливі події – усе це допомагає нам оперативно перевіряти інформацію.\n\nДякує",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":"Khortytskyi",
@@ -119740,7 +119762,10 @@
 "lat":47.8143,
 "lon":35.0572
 },
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
