@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:15:23Z",
+"updated":"2026-12-27T16:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,32 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:20:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179731",
-"text":"❗️Загроза КАБ"
-},
-{
-"t":"2026-12-20T16:20:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212272",
-"text":"Реактивний Соцмісто"
 },
 {
 "t":"2026-12-20T16:21:17+00:00",
@@ -62932,6 +62906,58 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82279",
 "text":"Приморське реактивний"
+},
+{
+"t":"2026-12-27T16:17:04+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108061",
+"text":"🏍 Львівщина: Реактивний БпЛА курсом на Кам'янку-Бузьку."
+},
+{
+"t":"2026-12-27T16:17:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108062",
+"text":"🏍 Реактивний БпЛА курсом на Дніпро зі сходу."
+},
+{
+"t":"2026-12-27T16:17:50+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82290",
+"text":"Реактивний 1 на Чорноморський порт, 35 км від берегу"
+},
+{
+"t":"2026-12-27T16:19:07+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82291",
+"text":"Сасик озеро реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
