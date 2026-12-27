@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:40:19Z",
+"updated":"2026-12-27T08:45:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6158,98 +6158,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211745",
 "text":"Пуски КАБ східніше Токмаку курсом на Таврійське"
-},
-{
-"t":"2026-12-20T08:41:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211753",
-"text":"БпЛА на Верхню Хортицю"
-},
-{
-"t":"2026-12-20T08:42:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244872",
-"text":"Ще виліз БпЛА в бік ВХ"
-},
-{
-"t":"2026-12-20T08:42:31+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Nikopol",
-"lat":47.567,
-"lon":34.395,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/suspilnenews/81319",
-"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів, зокрема балістичних. Про це повідомив президент"
-},
-{
-"t":"2026-12-20T08:42:31+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/suspilnenews/81319",
-"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів, зокрема балістичних. Про це повідомив президент"
-},
-{
-"t":"2026-12-20T08:42:49+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Nikopol",
-"lat":47.567,
-"lon":34.395,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/suspilnecherkasy/78110",
-"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів, зокрема балістичних. Про це повідомив президент"
-},
-{
-"t":"2026-12-20T08:42:49+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/suspilnecherkasy/78110",
-"text":"За тиждень Росія випустила по Україні близько 2200 ударних дронів, понад 1000 авіабомб та 25 ракет різних типів, зокрема балістичних. Про це повідомив президент"
 },
 {
 "t":"2026-12-20T08:52:59+00:00",
@@ -61210,6 +61118,48 @@
 ],
 "url":"https://t.me/kpszsu/107927",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Іллінці/Липовець"
+},
+{
+"t":"2026-12-27T08:43:08+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107928",
+"text":"🏍 Реактивний  БпЛА з Чорного моря курсом на Миколаївщину"
+},
+{
+"t":"2026-12-27T08:43:53+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107929",
+"text":"🏍 Хмельницький: реактивний БпЛА з півдня"
+},
+{
+"t":"2026-12-27T08:43:34+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81408",
+"text":"Реактивний БпЛА з Чорного моря курсом на Миколаївщину — ПС"
 }
 ]
 }
