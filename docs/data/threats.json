@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:05:20Z",
+"updated":"2026-12-27T07:10:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,48 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T07:05:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211646",
-"text":"Розумівка уважно по Фпв з боку Канівського"
-},
-{
-"t":"2026-12-20T07:07:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244826",
-"text":"🏍 БпЛА на Веселянку/Григорівку"
-},
-{
-"t":"2026-12-20T07:09:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211650",
-"text":"Уламки «шлюхедів» знаходять мешканці Запоріжжя\n\nОченята, нагадуємо не наближайтеся до уламків ворожих БпЛА, не торкайтеся їх та не намагайтеся забрати додому"
 },
 {
 "t":"2026-12-20T07:10:23+00:00",
@@ -60770,6 +60728,76 @@
 ],
 "url":"https://t.me/kpszsu/107880",
 "text":"🏍 Чернігівщина: реактивні БпЛА на Короп та Батурин"
+},
+{
+"t":"2026-12-27T07:05:16+00:00",
+"region":"Chernivtsi",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":25.9,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107881",
+"text":"🏍 Реактивний БпЛА повз Кельменці Чернівецької області, курс західний"
+},
+{
+"t":"2026-12-27T07:06:32+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107882",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Царичанку у західному напрямку"
+},
+{
+"t":"2026-12-27T07:08:21+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107883",
+"text":"🏍 Київщина: реактивний БпЛА в напрямку Вишгорода"
+},
+{
+"t":"2026-12-27T07:09:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107884",
+"text":"💣 КАБи на північ Харківщини"
+},
+{
+"t":"2026-12-27T07:09:46+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109388",
+"text":"КАБи на північ Харківщини — Повітряні сили"
 }
 ]
 }
