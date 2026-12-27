@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:50:20Z",
+"updated":"2026-12-27T16:55:16Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -123658,6 +123658,53 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"vitaliy_klitschko/8576/kyiv",
+"first_t":"2026-12-27T16:53:33+00:00",
+"last_t":"2026-12-27T16:53:33+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8576,
+"t":"2026-12-27T16:53:33+00:00",
+"url":"https://t.me/vitaliy_klitschko/8576",
+"text":"У Деснянському районі, в багатоповерхівці, куди влучив ворожий БпЛА, сталося руйнування фасаду на рівні 10-11 поверхів. \nЕкстрені служби працюють на місці.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Деснянський район",
+"lat":50.518,
+"lon":30.665
+},
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+]
+}
 }
 ]
 }
