@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:35:20Z",
+"updated":"2026-12-27T13:40:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -121926,6 +121926,68 @@
 "district":null,
 "loc":null,
 "confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilnenews/81722/kyiv",
+"first_t":"2026-12-27T13:38:20+00:00",
+"last_t":"2026-12-27T13:39:01+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81722,
+"t":"2026-12-27T13:39:01+00:00",
+"url":"https://t.me/suspilnenews/81722",
+"text":"У Дніпровському районі Києва внаслідок атаки пошкоджено житловий будинок. Відповідні служби слідують на місце події, повідомили в КМВА.",
+"role":"national",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+},
+{
+"ch":"VA_Kyiv",
+"id":23666,
+"t":"2026-12-27T13:38:20+00:00",
+"url":"https://t.me/VA_Kyiv/23666",
+"text":"За попередньою інформацією, у Дніпровському районі внаслідок ворожої атаки пошкоджено житловий будинок. Відповідні служби слідують на місце події.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+],
 "sources":2
 }
 }
