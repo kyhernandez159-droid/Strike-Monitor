@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T03:35:21Z",
+"updated":"2026-12-27T03:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6032,34 +6032,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211393",
 "text":"Пуск КАБ  з під Токмаку на Комишуваху"
-},
-{
-"t":"2026-12-20T03:38:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244659",
-"text":"Новий 🏍 БпЛА курсом на Вільнянськ"
-},
-{
-"t":"2026-12-20T03:39:01+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106570",
-"text":"🛵 Київщина: БпЛА курсом на Чабани/Вишневе."
 },
 {
 "t":"2026-12-20T03:40:31+00:00",
@@ -61349,6 +61321,34 @@
 ],
 "url":"https://t.me/kharkivlife/164052",
 "text":"БПЛА на Олексіївку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-27T03:35:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217500",
+"text":"БПЛА на Оленівку з Півдня від Адріанівки"
+},
+{
+"t":"2026-12-27T03:35:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107833",
+"text":"🏍 Реактивні БпЛА на Запоріжжя зі сходу та заходу."
 }
 ]
 }
