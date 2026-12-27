@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217851,
-"operatyvnohlep":249796,
-"info_zp":180701,
+"eyes_everywhere_ua":217852,
+"operatyvnohlep":249801,
+"info_zp":180702,
 "suspilnezaporizhzhya":66829,
 "yuzhny_front_ZOV":29223,
-"kpszsu":108049,
+"kpszsu":108051,
 "suspilnenews":81728,
 "astrapress":135051,
 "zoda_gov_ua":70401,
@@ -23,7 +23,7 @@
 "opershtab23":17370,
 "gusev_36":8323,
 "exilenova_plus":36427,
-"bazabazon":52036,
+"bazabazon":52039,
 "shot_shot":103650,
 "suspilne_kharkiv":109408,
 "kharkivlife":164076,
@@ -33,9 +33,9 @@
 "vilkul":19298,
 "suspilneodesa":85118,
 "odesa_infoo":82265,
-"vitaliy_klitschko":8573,
-"suspilnesumy":50070,
-"suspilnemykolaiv":81435,
+"vitaliy_klitschko":8574,
+"suspilnesumy":50071,
+"suspilnemykolaiv":81436,
 "suspilnepoltava":57048,
 "poltavskaODA":79976,
 "suspilnecherkasy":78427,
@@ -224,7 +224,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-27T10:31:48+00:00",
-"last_t":"2026-12-27T14:11:02Z",
+"last_t":"2026-12-27T15:54:19Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -234,7 +234,8 @@
 "suspilnenews/81722/kyiv",
 "suspilnenews/81723/kyiv",
 "suspilnenews/81725/kyiv",
-"vitaliy_klitschko/8570/kyiv"
+"vitaliy_klitschko/8570/kyiv",
+"vitaliy_klitschko/8574/kyiv"
 ],
 "alerted_at":"2026-12-27T11:35:36Z",
 "updates_sent":[
@@ -361,10 +362,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T15:50:53Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-27T15:55:24Z",
+"errors":[],
 "firms_last":"2026-12-27T15:05:21Z",
 "archive_queue":[],
 "archived":{
@@ -977,7 +976,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470561
+"suspilne.media":1470564
 },
 "frontline_last":"2026-12-27T11:30:26Z",
 "geoconfirmed_last":"2026-12-27T14:50:23Z",
@@ -1297,6 +1296,11 @@
 "ch":"mod_russia",
 "t":"2026-12-27T15:43:13+00:00",
 "region":null
+},
+"наразіодналюдиназагинулататроєпостраждаливнаслідокатаквороганастолицю27грудняодинпораненийперебуваєвлікарнівтяжкомустанідвомпостраждалиммеди":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-27T15:54:19+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
