@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:00:28Z",
+"updated":"2026-12-27T13:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6394,44 +6394,6 @@
 ],
 "url":"https://t.me/kpszsu/106649",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-20T13:01:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245102",
-"text":"Тривога на «Молнія» в районі Новоолександрівки курсом на карʼєри"
-},
-{
-"t":"2026-12-20T13:02:15+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78433",
-"text":"Реактивний на Південне 20 км берег\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-20T13:02:54+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78435",
-"text":"Реактивний на місто хоче Одесу\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-20T13:07:22+00:00",
@@ -62244,6 +62206,32 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82112",
 "text":"Ряснопіль реактивний 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T13:03:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/249626",
+"text":"Реактивний над Хортицьким курс Мости"
+},
+{
+"t":"2026-12-27T13:02:06+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/poltavskaoda/79968",
+"text":"Важлива наша далекобійна операція. Ціль військова. Об’єкт у Брянському регіоні, завод «Електродеталь», на якому виробляли критичні компоненти для «іскандерів» т"
 }
 ]
 }
