@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T18:45:21Z",
+"updated":"2026-12-27T18:50:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -124469,7 +124469,7 @@
 {
 "id":"dsns_telegram/84145/kyiv",
 "first_t":"2026-12-27T18:24:41+00:00",
-"last_t":"2026-12-27T18:24:41+00:00",
+"last_t":"2026-12-27T18:49:07+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -124501,6 +124501,16 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"astrapress",
+"id":135068,
+"t":"2026-12-27T18:49:07+00:00",
+"url":"https://t.me/astrapress/135068",
+"text":"До 8 увеличилось количество пострадавших в результате российской атаки в Киеве, — КГВА\n\nРанее сообщалось об одном погибшем и четырех пострадавших.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/K-dgaFGG_-iGHJ3sFhWvyT2fSpJaW6QCqUgKkak2L7YDweK6OiqGbFaiSLX1AMQiq6Wn8XCW24SUnz40Gb3WrZAuSmYGxr7Adhlo-L7BmueJUhQyfE0E390sq14wTyq3zMP_lmV1VR_g051lm5rzrh6dO07F-mB0kmnMsx0EAzAVir3fn41uu53jbjsxNutEqTSFZGTrzYmdT_cLsdSk3n3UegTLpG4nw8H3_EGjlokdWCyG2ht8DCNJSSQDxQDEp-BGdZha5qMlRqswsPLb_vts6uauvg_YBmNxQOEGufnIi6SFl2p8QmWry0rujKjlm6lczsYNH0yZ0QX_BbBxCQ.jpg"
 }
 ],
 "district":null,
@@ -124510,7 +124520,7 @@
 "VA_Kyiv",
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 },
 "followups":1
 }
