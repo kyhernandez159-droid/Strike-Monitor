@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T19:40:21Z",
+"updated":"2026-12-27T19:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6520,46 +6520,6 @@
 ],
 "url":"https://t.me/monitorwarr/44291",
 "text":"ℹ️ З приводу попередження про ракетний обстріл.\n\nВорог за поточну добу стягнув близько 5 бортів Ту-95мс з аеродрому Українка на аеродром Енгельс, Дягілево, Олен"
-},
-{
-"t":"2026-12-20T19:42:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245377",
-"text":"FPV над Дослідною\n\nПіски/Космос уважно"
-},
-{
-"t":"2026-12-20T19:43:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/245378",
-"text":"Реактивний від ЛБЗ на Одарівку"
-},
-{
-"t":"2026-12-20T19:44:28+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106685",
-"text":"🏍 Одещина: реактивний БпЛА з акваторії Чорного моря в напрямку Затоки/Сергіївки"
 },
 {
 "t":"2026-12-20T19:49:24+00:00",
@@ -63721,6 +63681,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/218076",
 "text":"Реактивний із заходу до с.Бабурка"
+},
+{
+"t":"2026-12-27T19:42:31+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108126",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Олевськ."
+},
+{
+"t":"2026-12-27T19:44:20+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108127",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Звягель"
 }
 ]
 }

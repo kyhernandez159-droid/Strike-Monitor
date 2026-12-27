@@ -1,20 +1,20 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218076,
-"operatyvnohlep":250063,
+"eyes_everywhere_ua":218084,
+"operatyvnohlep":250070,
 "info_zp":180721,
 "suspilnezaporizhzhya":66834,
 "yuzhny_front_ZOV":29226,
-"kpszsu":108125,
+"kpszsu":108127,
 "suspilnenews":81735,
-"astrapress":135072,
+"astrapress":135073,
 "zoda_gov_ua":70406,
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
 "odeskaODA":23404,
 "VA_Kyiv":23677,
 "chernigivskaODA":33499,
-"khersonskaODA":74253,
+"khersonskaODA":74254,
 "dsns_telegram":84150,
 "Ukrenergo":5785,
 "truexanewsua":151190,
@@ -392,7 +392,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T19:40:21Z",
+"last_run":"2026-12-27T19:45:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
