@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217993,
-"operatyvnohlep":249983,
+"eyes_everywhere_ua":217995,
+"operatyvnohlep":249988,
 "info_zp":180716,
 "suspilnezaporizhzhya":66833,
 "yuzhny_front_ZOV":29225,
-"kpszsu":108095,
+"kpszsu":108099,
 "suspilnenews":81733,
 "astrapress":135065,
 "zoda_gov_ua":70406,
@@ -15,9 +15,9 @@
 "VA_Kyiv":23674,
 "chernigivskaODA":33499,
 "khersonskaODA":74252,
-"dsns_telegram":84143,
+"dsns_telegram":84145,
 "Ukrenergo":5785,
-"truexanewsua":151188,
+"truexanewsua":151189,
 "monitorwarr":44481,
 "mod_russia":70337,
 "opershtab23":17371,
@@ -37,8 +37,8 @@
 "suspilnesumy":50072,
 "suspilnemykolaiv":81443,
 "suspilnepoltava":57055,
-"poltavskaODA":79985,
-"suspilnecherkasy":78433,
+"poltavskaODA":79986,
+"suspilnecherkasy":78435,
 "suspilnekherson":85956,
 "suspilnelviv":30966,
 "belgorod01":107022,
@@ -56,7 +56,7 @@
 "usf_army":2748,
 "ab3army":7781,
 "DeepStateUA":24332,
-"ssternenko":67775,
+"ssternenko":67776,
 "butusovplus":35853,
 "rybar":85657,
 "dva_majors":104038,
@@ -237,13 +237,14 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-27T10:31:48+00:00",
-"last_t":"2026-12-27T16:53:33Z",
+"last_t":"2026-12-27T18:24:41Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
 "VA_Kyiv/23661/kyiv",
+"dsns_telegram/84145/kyiv",
 "suspilnenews/81722/kyiv",
 "suspilnenews/81723/kyiv",
 "suspilnenews/81725/kyiv",
@@ -377,7 +378,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T18:25:19Z",
+"last_run":"2026-12-27T18:30:28Z",
 "errors":[],
 "firms_last":"2026-12-27T18:15:33Z",
 "archive_queue":[],
@@ -1007,21 +1008,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"черкасивнаслідокросійськоїатакипостраждали2людининаоднійізлокаційпошкодженодорожнєпокриттяталініюелектропередачінаіншійвиниклапожежаскладськ":{
-"ch":"dsns_telegram",
-"t":"2026-12-26T18:01:03+00:00",
-"region":null
-},
-"російськаракетабандерольвлучилавбудинокукоротичіпрокуратураунаслідокударупошкодженожитловібудинкитагосподарськіспорудижінкаотрималагоструреа":{
-"ch":"kharkivlife",
-"t":"2026-12-26T18:09:04+00:00",
-"region":"Kharkiv"
-},
-"натюкахізсіномдосітриваємасштабнапожежапісляатакивогоньприборкуютьпонад100рятувальниківпідписатисьinstagramнадіслатиновинуdnepr_operativbot":{
-"ch":"dnepr_operativ",
-"t":"2026-12-26T18:21:55+00:00",
-"region":"Dnipropetrovsk"
-},
 "польщаактивуваласистемупротиповітряноїобороничерезросійськуатакунаукраїнуоперативнекомандуваннязскраїниoperatyvnohlep":{
 "ch":"operatyvnohlep",
 "t":"2026-12-26T18:55:12+00:00",
@@ -1371,6 +1357,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-27T17:57:10+00:00",
 "region":"Zaporizhzhia"
+},
+"київунаслідоквечірньоїатакипостраждалитроєлюдейсереднихдитинаудеснянськомурайоністолиціворожийбезпілотниквлучивужитловубагатоповерхівкупошко":{
+"ch":"dsns_telegram",
+"t":"2026-12-27T18:24:41+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

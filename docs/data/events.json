@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T18:25:19Z",
+"updated":"2026-12-27T18:30:28Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -124465,6 +124465,40 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"dsns_telegram/84145/kyiv",
+"first_t":"2026-12-27T18:24:41+00:00",
+"last_t":"2026-12-27T18:24:41+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":84145,
+"t":"2026-12-27T18:24:41+00:00",
+"url":"https://t.me/dsns_telegram/84145",
+"text":"#Київ: унаслідок вечірньої атаки постраждали троє людей, серед них — дитина\n\nУ Деснянському районі столиці ворожий безпілотник влучив у житлову багатоповерхівку. Пошкоджено фасад, вибито вікна, виникли пожежі у квартирах на 8-му, 10-му, 11-му та 12-му поверхах.\n\nРятувальники ліквідували пожежу на загальній площі 80 кв. м. Наразі триває розбирання конструкцій.\n\nУнаслідок атаки постраждали троє люде",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/OWG8ULsHW3nCa4pFagWLq01yE28B9ttTsybJjIJD1_UI-jq_2C5-ZRH6rcLFhxtRtbfBRvi6PQCNfB1fh2ulM7jTPvFO_L16KRjxAqZ64ZInmj0HnFRG5iclNFB3WlRYGMoIpYW6goC4O8nZ140Zg7ftrKaMwPSSH0Ss-DdeLXvkxZjwHj2ZzEDitXQH371z4Nk1RHX88WgMsbLjEDPv1MBESEBMrssL6mfeb8cJaKVQrE1KVwATdPxYmqqeN6BDm9ypyEtv-_0zQ7Pk19QMZ0w5gTcFVSxS0WtOU1stCcEorT4a3guYysNHs7-ZBl3VDKNuwTwjjfk-SK0fmVOB8g.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
+}
 }
 ]
 }
