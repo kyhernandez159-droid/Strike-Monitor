@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217739,
-"operatyvnohlep":249650,
+"eyes_everywhere_ua":217741,
+"operatyvnohlep":249651,
 "info_zp":180693,
 "suspilnezaporizhzhya":66828,
 "yuzhny_front_ZOV":29223,
-"kpszsu":108013,
+"kpszsu":108017,
 "suspilnenews":81722,
 "astrapress":135041,
 "zoda_gov_ua":70401,
@@ -23,8 +23,8 @@
 "opershtab23":17370,
 "gusev_36":8323,
 "exilenova_plus":36413,
-"bazabazon":52035,
-"shot_shot":103646,
+"bazabazon":52036,
+"shot_shot":103647,
 "suspilne_kharkiv":109406,
 "kharkivlife":164076,
 "ihor_terekhov":5247,
@@ -32,8 +32,8 @@
 "dnepr_operativ":120582,
 "vilkul":19298,
 "suspilneodesa":85115,
-"odesa_infoo":82163,
-"vitaliy_klitschko":8570,
+"odesa_infoo":82164,
+"vitaliy_klitschko":8571,
 "suspilnesumy":50069,
 "suspilnemykolaiv":81422,
 "suspilnepoltava":57045,
@@ -220,15 +220,19 @@
 "UA|Kyiv city":{
 "first_t":"2026-12-27T10:31:48+00:00",
 "last_t":"2026-12-27T13:38:20Z",
-"major":false,
-"why":[],
+"major":true,
+"why":[
+"deaths reported"
+],
 "event_ids":[
 "VA_Kyiv/23661/kyiv",
 "suspilnenews/81722/kyiv",
 "vitaliy_klitschko/8570/kyiv"
 ],
 "alerted_at":"2026-12-27T11:35:36Z",
-"updates_sent":[]
+"updates_sent":[
+3
+]
 },
 "UA|Kirovohrad":{
 "first_t":"2026-12-16T11:02:26+00:00",
@@ -350,7 +354,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T13:50:22Z",
+"last_run":"2026-12-27T13:55:20Z",
 "errors":[],
 "firms_last":"2026-12-27T13:05:18Z",
 "archive_queue":[],
@@ -957,11 +961,14 @@
 "https://t.me/dsns_telegram/84102":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84102",
 "https://t.me/kharkivlife/164070":"https://web.archive.org/web/2/https://t.me/kharkivlife/164070",
 "https://t.me/VA_Kyiv/23661":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23661",
-"https://t.me/vitaliy_klitschko/8570":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8570"
+"https://t.me/vitaliy_klitschko/8570":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8570",
+"https://t.me/suspilnenews/81722":"https://web.archive.org/web/2/https://t.me/suspilnenews/81722",
+"https://t.me/VA_Kyiv/23666":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23666",
+"https://t.me/vitaliy_klitschko/8571":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8571"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470521
+"suspilne.media":1470523
 },
 "frontline_last":"2026-12-27T11:30:26Z",
 "geoconfirmed_last":"2026-12-27T12:45:23Z",
@@ -1270,6 +1277,11 @@
 "запопередньоюінформацієюудніпровськомурайонівнаслідокворожоїатакипошкодженожитловийбудиноквідповідніслужбислідуютьнамісцеподії":{
 "ch":"VA_Kyiv",
 "t":"2026-12-27T13:38:20+00:00",
+"region":"Kyiv city"
+},
+"удніпровськомурайонівлучаннябплав5поверховийжитловийбудиноквибитівікнапожежінемаєвиявилитіло1загиблоготаодногопостраждалогоекстреніслужбипра":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-27T13:54:45+00:00",
 "region":"Kyiv city"
 }
 },
