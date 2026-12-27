@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T23:20:23Z",
+"updated":"2026-12-27T23:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,20 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T23:25:18+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106696",
-"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин."
 },
 {
 "t":"2026-12-20T23:26:43+00:00",
@@ -64241,6 +64227,44 @@
 ],
 "url":"https://t.me/kpszsu/108157",
 "text":"🏍 Одещина: реактивний БпЛА курсом на Саврань"
+},
+{
+"t":"2026-12-27T23:20:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218217",
+"text":"1 Реактивний виліз над Малокатеринівкою на Канівське \n1 Реактивний на Малокатеринівку"
+},
+{
+"t":"2026-12-27T23:21:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108158",
+"text":"🏍 Запоріжжя: реактивні БпЛА на місто з півдня"
+},
+{
+"t":"2026-12-27T23:21:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82827",
+"text":"Реактивний 1 кружляє в морі навпроти Південного\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
