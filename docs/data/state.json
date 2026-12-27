@@ -32,7 +32,7 @@
 "dnepr_operativ":120596,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82701,
+"odesa_infoo":82711,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -401,11 +401,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T22:20:20Z",
+"last_run":"2026-12-27T22:25:18Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-27T21:25:17Z",
+"firms_last":"2026-12-27T22:25:18Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
