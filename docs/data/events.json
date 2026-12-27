@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T05:45:27Z",
+"updated":"2026-12-27T05:50:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -118367,7 +118367,7 @@
 {
 "id":"opershtab23/17369/region:Crimea",
 "first_t":"2026-12-27T04:52:45+00:00",
-"last_t":"2026-12-27T05:26:14+00:00",
+"last_t":"2026-12-27T05:48:01+00:00",
 "place_key":"region:Crimea",
 "city":null,
 "region":"Crimea",
@@ -118376,10 +118376,13 @@
 "lon":34.2,
 "targets":[
 "civilian",
+"industry",
+"military",
 "residential"
 ],
 "weapons":[
-"drone"
+"drone",
+"missile"
 ],
 "reports":[
 {
@@ -118413,6 +118416,16 @@
 "role":"russia",
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/gjEqEs-fYASh_U-uwCTa0_YiSzhmtZe_Dw40ykD5tJujG4zAax_38M8Te0hxDlPI0aNE6PAGCvRxGk45nwm6_K9FRYYXb3j2S7wgRVmb-HgUR79mQVT8YDG63aO88FVONlmsx9LP8rdCMvCEMZltpQyoxcvSlYx68wpHPPTzYaBy5y-9cSGMrinHB_f4F7E44Pw83dxehUHViz531vjWAEuNDxbob50Tj9GaYdIl2LnI7eOg6is2I82bJgrcmdOfiLm6snuvrxBQhd3Lp0cxHHIDYKKSlqXfEfmDyPJysxrzJg7wdQqILkz__ka9UMpbfxfNqWlesHWlvN4eF8-mig"
+},
+{
+"ch":"info_zp",
+"id":180647,
+"t":"2026-12-27T05:48:01+00:00",
+"url":"https://t.me/info_zp/180647",
+"text":"💥 Вночі добрі ракети та дрони завітали до брянського заводу ВПК \n\"Електродеталь\".\n\nА ще прилітало в районі аеродромів «Кримськ» та \"Ханська\" та по новорабсійську 🤩 \n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/taf2Xq_By35OJubGwn68E8d907VZZ4vcfH40Q9iQO-3kQf4Hyv1R5jcF_arhuP1-f9LPYVl8KAmoY939ywSezNRs9nwG_GzIiPLosG3y4pGUIPD-RbDPMxsViUNU3OddjpEndDUlLc1hX5TNfxg6uA-yr45dJatdv242oRDS6os-ni9pFVL3Gnt-ItCAocmz_GEi64UGgqSfq7d8R2rBwv4GBlA82a5I0Bs8XmHTDgW0t6x0gX9wXfbn6rMcJfnkNAigna9KEKiDS7a5f21giRuwDHlEZ9L1UwqtQJsG8vEYQ4KSjQs7Myo_so1hEMniBNZVIZwywrrlPwLJZyGCSQ.jpg"
 }
 ],
 "district":null,
@@ -118421,7 +118434,7 @@
 "official":[
 "opershtab23"
 ],
-"sources":3
+"sources":4
 }
 },
 {
