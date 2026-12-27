@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T02:45:27Z",
+"updated":"2026-12-27T02:50:22Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117892,9 +117892,12 @@
 "lat":48.852,
 "lon":37.605,
 "targets":[
-"residential"
+"residential",
+"transport"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"dsns_telegram",
@@ -117928,6 +117931,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/IwNtNtzZnhAjkFSxJPzyLoaVe2G8hik5op0Sx6HnKdTLhUPQdysByxgKSl7Ch1MfHnGxFYYux89oIl5AeLoSB_la7NdLSFy0r11XejJ1Gpbv116Aes5jk9HAi51GKWq6FbM-Jf6jr2d4EwrAReBs3SGj7I2N9hkgJpU34YiFzhbqHtF6ObrGC8QJqFQJjVO0QB5jMYssbjW6-4ceC_scLYa6mMIQX-ghBSPYSAENeN5k5lIF9fCbdk3oIzUYhDiEtoP-3X6I6849O6fvOPXoQymZf3jv1uAVnaryd1u1G9j8WEky5wFJIJO9TJEEQULmlIb1J8YlOv4QOZbjN8KyQw.jpg",
 "followup":true
+},
+{
+"ch":"astrapress",
+"id":135010,
+"t":"2026-12-27T02:50:08+00:00",
+"url":"https://t.me/astrapress/135010",
+"text":"ВС РФ атаковали пятиэтажку в Славянске. Погибла женщина, а мужчину достали из-под завалов, — ГСЧС Донецкой области\n\nАвиаудар был нанесен поздно вечером 26 декабря, в результате чего с первого по пятый этаж произошло частичное обрушение. Во время спасательных работ сотрудники ГСЧС оказали помощь трем пострадавшим.\n\n«На месте происшествия спасатели извлекли из-под завалов мужчину и передали его рабо",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/WP8-lvenIuRdPGGDMbvkd7IPemvAz26jvP9NGHQFDdiLcoa1EZZybUk7DsHWWPprKyUXv3l3mmi8d97MKD1ErM874IInHvALIZxLrHC1zUJy6Gz5I9xOGakvfdp8TBl_7kfKT7KtiiIdzPV6NS5rpcCFhDi2vm7jxMuuRHnlevuIhhVrmA1kKGd5KS-Edt_7IPhvX_cQqU4_Tud1gS72v5be4rMwlT2rLwZZEDoHdjpaD84c8xBtK7pUtZCsKBfpIbpBrF1L4wEZ13OxarP8cZzYsfO22aQh8G8IzCL6NYC2_Hv4uQrgZecYBnX3_UHncLLpPDty2gSsgpiIXPbPvg.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -117936,9 +117950,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":3
+"sources":4
 },
-"followups":2
+"followups":3
 },
 {
 "id":"suspilnelviv/30958/lviv",
