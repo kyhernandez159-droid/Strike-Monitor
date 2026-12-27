@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T05:00:29Z",
+"updated":"2026-12-27T05:05:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,86 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T05:02:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211479",
-"text":"Реактивний з півночі на Солоне"
-},
-{
-"t":"2026-12-20T05:03:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211480",
-"text":"Реактивний з Донецька курсом на Пологи"
-},
-{
-"t":"2026-12-20T05:03:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244725",
-"text":"Новий 🏍 БпЛА курсом на Солоне"
-},
-{
-"t":"2026-12-20T05:05:00+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106583",
-"text":"🛵 Сумщина: Групи ударних БпЛА повз Путивль, Буринь, курсом на Чернігівщину"
-},
-{
-"t":"2026-12-20T05:05:00+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106583",
-"text":"🛵 Сумщина: Групи ударних БпЛА повз Путивль, Буринь, курсом на Чернігівщину"
-},
-{
-"t":"2026-12-20T05:05:31+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106584",
-"text":"🛵 Черкащина: БпЛА курсом на Канів, Золотоношу."
 },
 {
 "t":"2026-12-20T05:06:26+00:00",
@@ -61355,6 +61275,30 @@
 ],
 "url":"https://t.me/kpszsu/107846",
 "text":"🛵 БпЛА в напрямку Запоріжжя."
+},
+{
+"t":"2026-12-27T05:01:12+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81602",
+"text":"Південне один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T05:02:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81604",
+"text":"Реактивний цей сектор уважно\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

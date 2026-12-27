@@ -32,10 +32,10 @@
 "dnepr_operativ":120557,
 "vilkul":19296,
 "suspilneodesa":85093,
-"odesa_infoo":81600,
+"odesa_infoo":81619,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50065,
-"suspilnemykolaiv":81387,
+"suspilnemykolaiv":81389,
 "suspilnepoltava":57017,
 "poltavskaODA":79925,
 "suspilnecherkasy":78388,
@@ -43,7 +43,7 @@
 "suspilnelviv":30958,
 "belgorod01":106984,
 "kurskadm":114737,
-"ivan_fedorov_zp":49578,
+"ivan_fedorov_zp":49585,
 "prozaporizhzhia":5718,
 "AMK_Mapping":42551,
 "GeneralStaffZSU":43294,
@@ -61,7 +61,7 @@
 "rybar":85634,
 "dva_majors":104001,
 "wargonzo":39291,
-"voenacher":99997,
+"voenacher":99999,
 "Brigada_VARYAG":607,
 "sashakots":66695
 },
@@ -377,7 +377,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T05:00:29Z",
+"last_run":"2026-12-27T05:05:34Z",
 "errors":[],
 "firms_last":"2026-12-27T04:35:31Z",
 "archive_queue":[],
@@ -1323,6 +1323,11 @@
 "ch":"opershtab23",
 "t":"2026-12-27T04:52:45+00:00",
 "region":"Krasnodar"
+},
+"одналюдиназагинулаще12зокремайдитиназазналипораненьвнаслідокворожихатакпозапоріжжютазапорізькомурайонувпродовждобиокупантизавдали542ударипо4":{
+"ch":"ivan_fedorov_zp",
+"t":"2026-12-27T05:00:08+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
