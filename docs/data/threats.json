@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:50:28Z",
+"updated":"2026-12-27T08:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6158,48 +6158,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211745",
 "text":"Пуски КАБ східніше Токмаку курсом на Таврійське"
-},
-{
-"t":"2026-12-20T08:52:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211769",
-"text":"БпЛА на Полуторку\nБпЛА на Ручаївку\n\nНВТ (невідомі)"
-},
-{
-"t":"2026-12-20T08:54:45+00:00",
-"region":"Crimea",
-"country":"UA-occ",
-"city":null,
-"lat":45.3,
-"lon":34.2,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/astrapress/134449",
-"text":"Появилось видео, как утверждается, удара ракетой FP-5 «Фламинго» производства украинской компании FirePoint по Крымскому мосту\n\nКадры опубликовал украинский кан"
-},
-{
-"t":"2026-12-20T08:54:45+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/astrapress/134449",
-"text":"Появилось видео, как утверждается, удара ракетой FP-5 «Фламинго» производства украинской компании FirePoint по Крымскому мосту\n\nКадры опубликовал украинский кан"
 },
 {
 "t":"2026-12-20T08:55:41+00:00",
@@ -61160,6 +61118,34 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81408",
 "text":"Реактивний БпЛА з Чорного моря курсом на Миколаївщину — ПС"
+},
+{
+"t":"2026-12-27T08:52:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180670",
+"text":"🤦Чи боти, чи відбиті поляки після заяви міністра звинувачують українців в \"атаці дрону\"\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
+},
+{
+"t":"2026-12-27T08:52:56+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107930",
+"text":"🏍 Хмельницький: ще реактивний БпЛА з півдня"
 }
 ]
 }

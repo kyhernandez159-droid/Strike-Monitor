@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:50:28Z",
+"updated":"2026-12-27T08:55:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -119961,7 +119961,7 @@
 {
 "id":"suspilnepoltava/57026/kremenchuk",
 "first_t":"2026-12-27T08:48:16+00:00",
-"last_t":"2026-12-27T08:49:53+00:00",
+"last_t":"2026-12-27T08:53:28+00:00",
 "place_key":"kremenchuk",
 "city":"Kremenchuk",
 "region":"Poltava",
@@ -119994,6 +119994,46 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/S6u4l0wmYu44EnOD1li-adHrKwxtR6JwgUdBM5dulylCnRMzbrH5nZOngeBwkOFtJ-qkjGUht10IdNjCfhw2ZFP3KYA4iXYylWRGufNnQ8oMLYrUmc-alY55lBVhDeYI0-eG-2XmsBUozD34w8cL4Mb2DpwZ3vA_uV1fjbdBPu8b3xRdWpGH_htkBTLo-Erh8p9sIGvKKPm1zy8UQfW2fb8-tYBp9FoHhR2G1RlytFT8_vUhbxdNET3Xf11uuGnTn825u_LJw6vAjngzbRm5oa6u65EO6oaZ6atyqxoJpxbTvskguHcb3vOdLpl3dtMMaYzi8qVHSHIP1Rtw5fBq_A.jpg"
+},
+{
+"ch":"operatyvnohlep",
+"id":249505,
+"t":"2026-12-27T08:51:30+00:00",
+"url":"https://t.me/operatyvnohlep/249505",
+"text":"У Кременчуці ворожий БпЛА влучив у пʼятиповерховий житловий будинок. Відбулося руйнування 4 та 5 поверхів. Виникла пожежа – ОВА\n\n@operatyvnohlep",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/cr6kp2KGJ1yXxReimTFR5bYeYppGldvcbevpykpwAYgZJBEkMgDYjwxGjPvvshoL8V0Nys8sL5jPUYFv0pSujZmv3jVschMN0jSG1pucFTvVwv_b7RLDcygI_k5rmsyHLIzXoUn7Wwbum0v2w2Wmvv41TvhvT-L7HFmxI-T3NHTS8NO158DAxzR-ZExzgFKBkShZkgGL8WuG0DgcEiZwjRTJWA2cK9yKAzaPgROukAm6-CMXeAYBL19HfUbOqIH-5F9uCpVsZlkDajo0ai3wwOj3i5i4U5WxnYWoKxpzFtZC86oKo2Kczwj057qJtixHkHYWcr48O5vhtuh0u98Yqw.jpg"
+},
+{
+"ch":"suspilnenews",
+"id":81704,
+"t":"2026-12-27T08:52:30+00:00",
+"url":"https://t.me/suspilnenews/81704",
+"text":"У Кременчуці на Полтавщині російський дрон влучив у пʼятиповерхівку. Виникла пожежа, зруйновані два поверхи, повідомив керівник ОВА Дяківнич. Попередньо, травмувалася одна людина. Інформацію уточнюють.",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"truexanewsua",
+"id":151171,
+"t":"2026-12-27T08:53:28+00:00",
+"url":"https://t.me/truexanewsua/151171",
+"text":"❗️Масована атака на Кременчук. Розбито 5-поверхівку. \n\n🌟 Репортаж з місця події: https://t.me/+6MIt0DoqJixiNzgy",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vHgSMSDp1rvZTdAnPv4ymispzBouHzHqFEWSLAhbEgAXiVdqNgixOkoxnb3zxrznRPMtKVHJDqR_wF0uXUVQ2ltopeV_0n3BgOwzQN4_bqY5iy_nc4x4S1vWzpMHK2GZwzkeTmohISMfkUNc8lIP7HUVc-MKem8N5VR9oGBjYZKksQoRQfs0QPV8EmG6CLHhrJLi09IGXKdOg6XgbWYCZnTl4dO4YGOpMTZ1gg--jb0ZfY1Iv3g4AjcBcgE8Sv-C4fwdiA2pbAVci0ksO-N1AhofbNntymVIjXKeh-MwnUvWbefh6bXofLnJfYuxLCW4Vzs1TkhE_lUEbBsbQuXHRQ.jpg"
+},
+{
+"ch":"suspilnecherkasy",
+"id":78398,
+"t":"2026-12-27T08:52:59+00:00",
+"url":"https://t.me/suspilnecherkasy/78398",
+"text":"У Кременчуці на Полтавщині російський дрон влучив у пʼятиповерхівку. Виникла пожежа, зруйновані два поверхи, повідомив керівник ОВА Дяківнич. Попередньо, травмувалася одна людина. Інформацію уточнюють.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -120002,7 +120042,7 @@
 "official":[
 "poltavskaoda"
 ],
-"sources":2
+"sources":6
 }
 }
 ]
