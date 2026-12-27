@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T14:55:21Z",
+"updated":"2026-12-27T15:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6438,20 +6438,6 @@
 "text":"На пуск КАБ під Токмак"
 },
 {
-"t":"2026-12-20T14:58:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212173",
-"text":"Невстановлений БпЛА на Дубовку"
-},
-{
 "t":"2026-12-20T14:58:28+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -6464,34 +6450,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212174",
 "text":"Пуски КАБ"
-},
-{
-"t":"2026-12-20T14:58:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245165",
-"text":"«Молнія» над Островом носом на Малий"
-},
-{
-"t":"2026-12-20T14:58:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212175",
-"text":"Молнія, поки кружляє над островом"
 },
 {
 "t":"2026-12-20T15:00:16+00:00",
@@ -62540,6 +62498,20 @@
 ],
 "url":"https://t.me/kpszsu/108034",
 "text":"🏍 Реактивний БпЛА курсом на Луцьк."
+},
+{
+"t":"2026-12-27T14:58:06+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108035",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Млинів/Дубно."
 }
 ]
 }
