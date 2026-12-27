@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T21:10:21Z",
+"updated":"2026-12-27T21:15:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -124909,6 +124909,7 @@
 "industry"
 ],
 "weapons":[
+"drone",
 "missile"
 ],
 "reports":[
@@ -124921,11 +124922,25 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/b5OJUfrSp9LWjjzaXKCGhOOYHdakgI2ongUMGZFE3NbVlsXloh01w5oQyEs3Ow9Oaq2ne2Id7vmnQ9KMjIwAcxSUsVmhMB1g4A45KwNfyYAytREGdJqt_KV5tIzwNyKenRKsFk5X8_cbpw0sfC7KTcUU7pQeqpQL984g0V2gsojIWEyxC0l9Q3ZoG3x5Y9dIvws9UhnKF5FhXT629Q1-ZZvpqcfarwiOau0CGWfON2LR8XrFf7WKPmJ1nxFJx5nx5CPz1j2my70vfXd2OkwO3kCBxctGP50Jt3uItHog_UjVUxScx5ceeJ6w5NYseKc1J_P75Z6KO8MszpDR7FHeww"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":218171,
+"t":"2026-12-27T21:13:18+00:00",
+"url":"https://t.me/eyes_everywhere_ua/218171",
+"text":"Ще наслідки атаки реактивного БпЛА \nПопередньо без постраждалих",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/NndG3sVqJwtKywMgZyqtIbFZrL9wYw1Ky-NYGLfo7JPfr4VFQOI7vaYN1TJXo-xHUcrL67jhkKp-3z63ovjKVzZtVUw3XRobyrG_qHDtahWsxFNZJPt9d_He-8ANNdWK-1fkbsRRd6cwi0V2zh5euHG31o2oF46HdIziirQN-iolDhALJbnOpv_ECZGQUF1bkQqy9eod--THOQ67UKh6PGAVG3RzC1dVuAiUt3TnoKoV-EbOadMxCErHCLmejgVg0NgEYcmmIIA17vGRPmIObxnI3FKOf6czeuD4N6-N8tKmpW4eKswMGmBJsqJhaGbmHnz1kgJfvKM5G3J35H1CNg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
