@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T12:20:22Z",
+"updated":"2026-12-27T12:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6380,62 +6380,6 @@
 ],
 "url":"https://t.me/kpszsu/106644",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-20T12:20:31+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106645",
-"text":"🏍 Черкащина: реактивний БпЛА у напрямку Драбова."
-},
-{
-"t":"2026-12-20T12:21:16+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78124",
-"text":"Реактивний БпЛА у напрямку Драбова, повідомили у Повітряних силах."
-},
-{
-"t":"2026-12-20T12:22:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212079",
-"text":"Космос уважно по фпв"
-},
-{
-"t":"2026-12-20T12:24:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245087",
-"text":"FPV дитяча обласна/Університетська"
 },
 {
 "t":"2026-12-20T12:27:09+00:00",
@@ -62229,6 +62173,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82092",
 "text":"Два з моря на Рибаківку реактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T12:21:01+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107986",
+"text":"🏍 Вінниччина: реактивний БпЛА в напрямку Хмільника"
+},
+{
+"t":"2026-12-27T12:23:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107987",
+"text":"🏍 Реактивний БпЛА на Ніжин з півночі"
+},
+{
+"t":"2026-12-27T12:25:05+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107988",
+"text":"🏍 Миколаїв: реактивні БпЛА в напрямку міста з півдня"
+},
+{
+"t":"2026-12-27T12:23:06+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82098",
+"text":"Ці реактивні 2шт які на Рибаківку висота 90 м будуть падати"
 }
 ]
 }
