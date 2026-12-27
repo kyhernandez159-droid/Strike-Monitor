@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:20:22Z",
+"updated":"2026-12-27T16:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,44 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:21:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106671",
-"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
-},
-{
-"t":"2026-12-20T16:21:30+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212277",
-"text":"Реактивні:\n1 від міста на Розумівку\n1 повз Самійлівку на Дніпропетровщину \n1 на Комишуваху"
-},
-{
-"t":"2026-12-20T16:23:30+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78495",
-"text":"Черноморский порт возвращается реактивный\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-20T16:25:59+00:00",
@@ -62958,6 +62920,86 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82291",
 "text":"Сасик озеро реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T16:19:37+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217892",
+"text":"Загалом по реактивним:\n1 на Софіївку з Дніпропетровщини \n1 повз Тернувате на Воздвижівську\n1 руслом на Червонодніпровку\n1 Михайлівка\n1 заводи\n1 на т.о. Пологи"
+},
+{
+"t":"2026-12-27T16:23:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217898",
+"text":"Реактивні:\n1 на Михайло-Лукашеве\n2 на Сонячне / Осіпок\n1 на Оріхів\n1 Вищетарасівка"
+},
+{
+"t":"2026-12-27T16:20:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108063",
+"text":"🏍 Реактивні БпЛА над Запоріжжям."
+},
+{
+"t":"2026-12-27T16:20:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82298",
+"text":"Реактивний з Чорноморська на Південне\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T16:21:56+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/82300",
+"text":"Пробачте якщо є помилки в назвах, очі в різні сторони дивляться ,один шахед там другий там .Я думаю ви розумієте.🙏\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T16:20:29+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"url":"https://t.me/suspilnemykolaiv/81437",
+"text":"Добірка новин України та Миколаївщини цього тижня (21.12 — 27.12):\n\nУкраїна та світ\n\n🔹 Зеленський: українська балістика вперше уразила ціль на території РФ\n\n🔹 З"
 }
 ]
 }
