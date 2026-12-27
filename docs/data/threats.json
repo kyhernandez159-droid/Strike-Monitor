@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T02:16:18Z",
+"updated":"2026-12-27T02:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5850,34 +5850,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244572",
 "text":"Пуск КАБ на Таврійське/сусідів"
-},
-{
-"t":"2026-12-20T02:16:27+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106551",
-"text":"🛵 Рівненщина: БпЛА курсом на Здолбунів."
-},
-{
-"t":"2026-12-20T02:18:06+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163646",
-"text":"1 на Салтівку\n2 на Кулиничі/Немишлю\n3 на Рогань/ХТЗ \n1 на РЖМ\n\nОнлайн мапа ворожих БпЛА у Харкові ➡️ radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСА"
 },
 {
 "t":"2026-12-20T02:22:13+00:00",
@@ -61728,6 +61700,34 @@
 ],
 "url":"https://t.me/kpszsu/107822",
 "text":"🏍 Реактивний БпЛА на Кривий Ріг."
+},
+{
+"t":"2026-12-27T02:17:27+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107823",
+"text":"🏍 Реактивний БпЛА повз Липовець у напрямку Вінниці."
+},
+{
+"t":"2026-12-27T02:19:14+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107824",
+"text":"🏍 Реактивний БпЛА повз Гадяч у напрямку Пирятина на Полтавщині."
 }
 ]
 }
