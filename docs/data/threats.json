@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:55:33Z",
+"updated":"2026-12-27T07:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,100 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T06:56:32+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106610",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-20T06:56:32+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106610",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-20T06:57:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106611",
-"text":"🏍 Реактивні БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-20T06:58:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211629",
-"text":"Реактивний до Софіївки зі сходу"
-},
-{
-"t":"2026-12-20T06:59:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211633",
-"text":"Реактивний з півночі на Лукашеве"
-},
-{
-"t":"2026-12-20T07:00:24+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106612",
-"text":"🏍 Реактивні  БпЛА з акваторії Чорного моря, курсом на південь Одещини (Татарбунари)"
-},
-{
-"t":"2026-12-20T07:00:27+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78108",
-"text":"На Черкащині знешкодили 18 російських БпЛА.Минулося без травмованих, повідомив начальник Черкаської ОВА Ігор Табурець.\n\nВодночас у Стеблівській громаді уламками"
 },
 {
 "t":"2026-12-20T07:01:33+00:00",
@@ -60902,6 +60808,34 @@
 ],
 "url":"https://t.me/kpszsu/107878",
 "text":"💣 КАБи  на Донеччину"
+},
+{
+"t":"2026-12-27T06:59:58+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107879",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА повз Магдалинівку у напрямку Полтавщини."
+},
+{
+"t":"2026-12-27T06:59:58+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107879",
+"text":"🏍 Дніпропетровщина: реактивні БпЛА повз Магдалинівку у напрямку Полтавщини."
 }
 ]
 }
