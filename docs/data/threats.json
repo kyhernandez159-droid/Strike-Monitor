@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:40:19Z",
+"updated":"2026-12-27T06:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,18 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T06:42:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211598",
-"text":"Реактивний з півночі до Августинівки"
 },
 {
 "t":"2026-12-20T06:46:38+00:00",
@@ -60892,6 +60880,20 @@
 ],
 "url":"https://t.me/kpszsu/107870",
 "text":"🏍 Реактивний БпЛА на Рівне."
+},
+{
+"t":"2026-12-27T06:42:15+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107872",
+"text":"🛵 БпЛА на Суми з півночі."
 }
 ]
 }
