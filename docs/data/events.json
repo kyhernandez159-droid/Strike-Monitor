@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:35:36Z",
+"updated":"2026-12-27T11:40:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -118943,6 +118943,17 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnepoltava",
+"id":57043,
+"t":"2026-12-27T11:39:54+00:00",
+"url":"https://t.me/suspilnepoltava/57043",
+"text":"Допомога при пошкодженні житла: як полтавцям отримати кошти з міського бюджету\n\nУ бюджеті Полтавської ТГ на 2027 рік передбачили 10 мільйонів гривень, аби реагувати на наслідки обстрілів. У разі пошкодження чи руйнації житла внаслідок атак, постраждалі родини можуть отримати з міського бюджету суму  10 до 300 тисяч гривень.\n\nДетальніше тут",
+"role":"regional",
+"media":null,
+"thumb":"https://cdn4.telesco.pe/file/SoG2JEQJJ6djXpyR0EZ-AI0yiYRnfYC9Mrp-ZXh3nAOL7zAD7UPA61AaV7eE4R95UPRXelUvKjOgvhcVW8jLwcRxVKef8pcU99ibgJcqNtYEM89MXHpIDuqZ9Z7TVipIgnz-1-0jsOlmP8nJxm_CBKnXCus3mu4k6uVeJ3SIbDIQQbRyZhdL-PGraMo8HLqRv3AFyb8HHb7Jbzz4QNbqmcP8LgI-AX90Wls-fnAiNhDoBv1tFA2EprYE-vdbf91B2ANQV_vsKAFVCMmrUSK5wA75x6P-WBZKS2_TD05027ODyUEu262PEYj0XXZkcn1hQzQCYWvdWau-efXtC7_QGQ.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -118952,7 +118963,8 @@
 "poltavskaoda"
 ],
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"suspilne.media/1470427/region:Chernihiv",
@@ -120540,7 +120552,8 @@
 "lat":47.91,
 "lon":33.391,
 "targets":[
-"energy"
+"energy",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -120553,11 +120566,28 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"vilkul",
+"id":19298,
+"t":"2026-12-27T11:36:56+00:00",
+"url":"https://t.me/vilkul/19298",
+"text":"Після нічної ворожої атаки по Кривому Рогу знищено - 17 автобусів.\nЩе 12 було пошкоджено.\n\nТакож були понівечені 11 приватних будинків, 3 адмінбудівлі, 3 вантажівки та 3 авто.\n\nВсі пожежі вже ліквідовані. Ліквідація інших наслідків ворожих атак триває.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/QJWE9IF8xzI17wdcWqekYVOWEv1LfK71G-J4SL8-FaOXXl34VAJRu_B5-4c8vtvnzVaAn8SFCFYhl3P2GKrlnXbCfORr5vvLPx_8gEwiDUpI9RJag5vz3GJOvS2cKQCs442U3_9-mYm3PD3f5fbl-6K-6keglfNYSsJOHVBQDGrXcHdZbgvjldJLn--qXWsejFKBFDvxsbKVaDwt6aP8MQV2XJIPDn-lr_HMKegEjKBKUsdlSOtGThFOyVlzjHtkRReSrXCvYK5CtKrRdtzVOLH0XqcT9T9121F-qFkPllKKkVM6n83YKFWJre_TNmOYcvndN8mfMG4HjtBgOLhJeQ.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"official":[
+"vilkul"
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"dsns_telegram/84096/region:Chernivtsi",
