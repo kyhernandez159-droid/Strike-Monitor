@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T23:10:20Z",
+"updated":"2026-12-27T23:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,18 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T23:11:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212501",
-"text":"Ще один реактивний з Донецька курсом на Токмак"
 },
 {
 "t":"2026-12-20T23:16:10+00:00",
@@ -64171,6 +64159,30 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82788",
 "text":"Подільський виліз реактивний \nБокове\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T23:11:39+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218211",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-27T23:13:42+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82803",
+"text":"То що про один реактивний на цю хвилину він є загроза \nШкарбинка\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
