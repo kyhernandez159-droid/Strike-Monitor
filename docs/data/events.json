@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T22:10:27Z",
+"updated":"2026-12-27T22:15:36Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125075,7 +125075,7 @@
 {
 "id":"eyes_everywhere_ua/218195/zaporizhzhia",
 "first_t":"2026-12-27T22:00:57+00:00",
-"last_t":"2026-12-27T22:03:54+00:00",
+"last_t":"2026-12-27T22:13:35+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -125148,6 +125148,22 @@
 "lat":47.8453,
 "lon":35.2653
 }
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66837,
+"t":"2026-12-27T22:13:35+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66837",
+"text":"70-річна жінка дістала легких поранень внаслідок атаки РФ по Шевченківському району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/CTwVFKagNdNrn9W6pD6wVaVXrIMuUfP8xfMX007Nm-nZls07-SPrKdpWDJwK9M9MQLf7vRv6YfK0M-duBvlLS8LWg9RFdpmBuucVzzo4Fmceu3f5qbH-sn5QEZf2tznOxzb8mnEEQvCBifF_piNRKufR5pSkNQiPkL3_AZMb-HAc0RTlPnx3PAZ6WN71YhWtV15OOWqalnW_xSy4yIr1Cyo3zX8SdQrr6Y1Xvq50pq-TEeP0mSXGU6L3yyVzxeqQurqpg_o1usarhW632wvcUK3pHg9JMsrCBut7MRnI1JRcQIjOuiYhUV1MAGTJM8WiQQh6V5uhq3G1UOyVO8VzqA.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
 }
 ],
 "district":"Shevchenkivskyi",
@@ -125161,7 +125177,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":4
+"sources":5
 }
 }
 ]
