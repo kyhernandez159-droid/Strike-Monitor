@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T15:15:23Z",
+"updated":"2026-12-27T15:20:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62582,6 +62582,46 @@
 ],
 "url":"https://t.me/kpszsu/108040",
 "text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-27T15:14:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217808",
+"text":"Реактивні:\n1 Космос\n1 на Камʼяне"
+},
+{
+"t":"2026-12-27T15:17:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108041",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-27T15:19:09+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108042",
+"text":"🏍 Волинь: Реактивний БпЛА курсом на Голоби."
 }
 ]
 }
