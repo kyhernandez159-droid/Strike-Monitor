@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T12:00:32Z",
+"updated":"2026-12-27T12:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6380,20 +6380,6 @@
 ],
 "url":"https://t.me/kpszsu/106644",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-20T12:05:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212057",
-"text":"Акустично БпЛА Димитрова"
 },
 {
 "t":"2026-12-20T12:07:17+00:00",
@@ -62177,6 +62163,62 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78413",
 "text":"Реактивний БпЛА курсом на Жашків, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-27T12:01:37+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107981",
+"text":"🛵  БпЛА з Кіровоградщини - на Черкащину, курсом на Умань."
+},
+{
+"t":"2026-12-27T12:01:37+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107981",
+"text":"🛵  БпЛА з Кіровоградщини - на Черкащину, курсом на Умань."
+},
+{
+"t":"2026-12-27T12:05:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107982",
+"text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-27T12:02:19+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78414",
+"text":"БпЛА через Кіровоградщину курсом на Умань, повідомили в Повітряних силах."
 }
 ]
 }
