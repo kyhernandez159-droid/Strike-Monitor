@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T02:40:35Z",
+"updated":"2026-12-27T02:45:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5892,76 +5892,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244586",
 "text":"Пуск КАБ вектором на Кушугум/Балабине"
-},
-{
-"t":"2026-12-20T02:43:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244592",
-"text":"БпЛА на Нове Запоріжжя з півдня"
-},
-{
-"t":"2026-12-20T02:44:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106556",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-20T02:44:35+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106557",
-"text":"🏍 Реактивний БпЛА курсом на Харків."
-},
-{
-"t":"2026-12-20T02:45:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211307",
-"text":"БПЛА від Нового Запоріжжя на Високогірне"
-},
-{
-"t":"2026-12-20T02:45:25+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108926",
-"text":"Реактивний БпЛА курсом на Харків — Повітряні сили"
 },
 {
 "t":"2026-12-20T02:46:36+00:00",
@@ -61587,6 +61517,20 @@
 ],
 "url":"https://t.me/kpszsu/107827",
 "text":"🏍 Реактивний БпЛА на Одесу із заходу."
+},
+{
+"t":"2026-12-27T02:42:16+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107829",
+"text":"🏍 Реактивний БпЛА на сході Харківщини, курс на південь."
 }
 ]
 }
