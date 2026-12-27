@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T10:15:23Z",
+"updated":"2026-12-27T10:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6200,20 +6200,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244886",
 "text":"По КАБ наразі відбій. Слідкуємо"
-},
-{
-"t":"2026-12-20T10:16:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244948",
-"text":"Ще 🏍 БпЛА в бік Мар'ївки"
 },
 {
 "t":"2026-12-20T10:22:43+00:00",
@@ -61671,6 +61657,20 @@
 ],
 "url":"https://t.me/kpszsu/107951",
 "text":"🏍 Київ: реактивний БпЛА на Шулявку/Лук'янівку"
+},
+{
+"t":"2026-12-27T10:15:23+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107952",
+"text":"🏍 Київ: реактивний БпЛА  на Солом'янку"
 }
 ]
 }
