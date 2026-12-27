@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:00:32Z",
+"updated":"2026-12-27T08:05:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -119699,6 +119699,47 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"info_zp/180663/zaporizhzhia",
+"first_t":"2026-12-27T08:04:25+00:00",
+"last_t":"2026-12-27T08:04:25+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":180663,
+"t":"2026-12-27T08:04:25+00:00",
+"url":"https://t.me/info_zp/180663",
+"text":"❗️Про нічну атаку на Хортицький район\n\nЗа попередньою інформацією, травмовано четверо людей. \nВнаслідок влучання в дев’ятиповерховий житловий будинок виникла пожежа на 7-му, 8-му та 9-му поверхах.\nЗа іншою адресою безпілотник влучив поблизу п’ятиповерхівки, внаслідок чого загорілася квартира на 4-му поверсі, — ДСНС.\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/O6yuIcEgVX2JcVytB8p_ZPajQASryKUubhR053hLIJt908Lm5tWIpvrApYv-71Ygah0udvYCMVXXP-2AmDh6uMflopGc0IMf21fyEadZM5ky746KLLA5YjCUQ_QoaBIWtQ2n3wjOP4qg7H3SG5kVrG3dkPCcdMNGl1gxG8bZgf4jD6ZgMeecY6V37yuo2YNftLLMz8T-LHvwUgXhVDckRl_HGMqmFnCKiuNTX4wKY2WUreKjAPrNzeynG1azGk5hQQbghSKLJIXGbAdcXDSm_IXSfD6doXha6aY36TxzAA1mCZsfpbH1XduNYqwq5NMzVUy6udqQLgLygQs_ap0zGw",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+}
+}
+],
+"district":"Khortytskyi",
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
 "confirm":{}
 }
 ]

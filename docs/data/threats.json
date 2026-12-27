@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:00:32Z",
+"updated":"2026-12-27T08:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6060,48 +6060,6 @@
 ],
 "url":"https://t.me/info_zp/179628",
 "text":"💩 російські покидьки-пілоти бомбардують Україну — і вихваляються цим\n\nЖурналісти «Телебачення Торонто» разом з OCCRP встановили, хто веде популярні блоги двох р"
-},
-{
-"t":"2026-12-20T08:01:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244852",
-"text":"Новий 🏍 БпЛА на Бекарівку/Купріянівку"
-},
-{
-"t":"2026-12-20T08:01:27+00:00",
-"region":"Crimea",
-"country":"UA-occ",
-"city":null,
-"lat":45.3,
-"lon":34.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/exilenova_plus/36209",
-"text":"Русня готує черговий комбінований терор по енергетиці, ЖД, бізнесу та мостах, який НЕ ПОВ’ЯЗАНИЙ з ударами по Кримському мосту, що б там не говорили про чергові"
-},
-{
-"t":"2026-12-20T08:03:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211710",
-"text":"Молнія на Піски"
 },
 {
 "t":"2026-12-20T08:19:55+00:00",
@@ -60834,6 +60792,132 @@
 ],
 "url":"https://t.me/kpszsu/107904",
 "text":"🏍 Одещина: Реактивні БпЛА курсом на Подільськ."
+},
+{
+"t":"2026-12-27T08:00:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217539",
+"text":"Пуск КАБів курсом на Оріхів"
+},
+{
+"t":"2026-12-27T08:02:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217541",
+"text":"КАБи пролітають ТОТ Нестерянку курс на Зарічне"
+},
+{
+"t":"2026-12-27T08:00:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249486",
+"text":"🏍 БпЛА знову в бік Марганця"
+},
+{
+"t":"2026-12-27T08:01:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249487",
+"text":"Пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-27T08:02:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249489",
+"text":"КАБи летять на Зарічне"
+},
+{
+"t":"2026-12-27T08:03:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66812",
+"text":"КаБи на Запорізьку область, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-27T08:02:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107906",
+"text":"💣 КаБи на Запорізьку область"
+},
+{
+"t":"2026-12-27T08:04:10+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107907",
+"text":"🏍 Одещина: реактивні БпЛА на н.п.Кодима ➡️ Вінниччина (Піщанка)"
+},
+{
+"t":"2026-12-27T08:04:10+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107907",
+"text":"🏍 Одещина: реактивні БпЛА на н.п.Кодима ➡️ Вінниччина (Піщанка)"
 }
 ]
 }
