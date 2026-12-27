@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T17:10:22Z",
+"updated":"2026-12-27T17:15:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -123699,7 +123699,7 @@
 {
 "id":"vitaliy_klitschko/8576/kyiv",
 "first_t":"2026-12-27T16:53:33+00:00",
-"last_t":"2026-12-27T17:02:40+00:00",
+"last_t":"2026-12-27T17:13:01+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -123744,6 +123744,16 @@
 "lat":50.518,
 "lon":30.665
 }
+},
+{
+"ch":"astrapress",
+"id":135062,
+"t":"2026-12-27T17:13:01+00:00",
+"url":"https://t.me/astrapress/135062",
+"text":"До 4 возросло число пострадавших в Киеве в результате российских атак, еще один дрон ударил в многоэтажку, — мэр\n\n«В столице уже четверо пострадавших. Среди них – ребенок 13 лет. Двум раненым оказана медицинская помощь, их госпитализировали», — сообщил мэр Киева Виталий Кличко.\n\nОн уточнил, что в Деснянском районе Киева дрон попал в 18-этажный дом, произошло разрушение фасада на уровне 10-11 этаже",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/bMpZSQZ1GNDoXn-uoj6nnw2fwuwalgi-ZPU8MYglZHGXDAppvtWxRDO_po_JmvN_ZJRwqqjSzNkrgtBxm38EnGh9C5-nPOt7hfVnE76J2Kx8JWNBNfoMknvVEVROJPmM8fTUTntGYpnp0dxR7kopUgPS6e59AvG_7m9j-pQVpsPmGSXJhzKlQGFwu-ODlZFtT63cyedhXcQCUaqxhwHNYRUlzTsqOhp8oo0Ivy7X6q69B-fq0YQvEcw1mNMTgZjoc5qD9k_CJyHWedOZy1CKl-9rKRlYOnuosob1mQOwTJh2Z6vvf3UJnsBLEMBTa9mZYj9_bglf7LAwtm8qiXF5Ow"
 }
 ],
 "district":null,
@@ -123757,13 +123767,13 @@
 "official":[
 "vitaliy_klitschko"
 ],
-"sources":2
+"sources":3
 }
 },
 {
 "id":"operatyvnohlep/249924/zaporizhzhia",
 "first_t":"2026-12-27T17:05:56+00:00",
-"last_t":"2026-12-27T17:09:31+00:00",
+"last_t":"2026-12-27T17:10:10+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -123826,6 +123836,22 @@
 "lat":47.8389,
 "lon":35.1235
 }
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66832,
+"t":"2026-12-27T17:10:10+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66832",
+"text":"До трьох зросла кількість поранених внаслідок російського обстрілу Вознесенівського району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 }
 ],
 "district":"Voznesenivskyi",
@@ -123836,7 +123862,7 @@
 "lon":35.1235
 },
 "confirm":{
-"sources":4
+"sources":5
 }
 }
 ]

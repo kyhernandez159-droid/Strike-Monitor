@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217952,
-"operatyvnohlep":249924,
-"info_zp":180709,
-"suspilnezaporizhzhya":66831,
+"eyes_everywhere_ua":217954,
+"operatyvnohlep":249930,
+"info_zp":180710,
+"suspilnezaporizhzhya":66832,
 "yuzhny_front_ZOV":29223,
-"kpszsu":108070,
+"kpszsu":108073,
 "suspilnenews":81731,
-"astrapress":135059,
+"astrapress":135062,
 "zoda_gov_ua":70406,
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
@@ -32,16 +32,16 @@
 "dnepr_operativ":120588,
 "vilkul":19300,
 "suspilneodesa":85120,
-"odesa_infoo":82456,
+"odesa_infoo":82459,
 "vitaliy_klitschko":8577,
 "suspilnesumy":50071,
 "suspilnemykolaiv":81440,
 "suspilnepoltava":57048,
-"poltavskaODA":79982,
+"poltavskaODA":79983,
 "suspilnecherkasy":78428,
 "suspilnekherson":85956,
 "suspilnelviv":30965,
-"belgorod01":107013,
+"belgorod01":107022,
 "kurskadm":114769,
 "ivan_fedorov_zp":49586,
 "prozaporizhzhia":5743,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20364,
 "suspilnedonbas":48119,
 "vchasnoua":166921,
-"kirovohradskaODA":55105,
+"kirovohradskaODA":55106,
 "robert_magyar":3093,
 "usf_army":2748,
 "ab3army":7781,
@@ -63,7 +63,7 @@
 "wargonzo":39320,
 "voenacher":100013,
 "Brigada_VARYAG":607,
-"sashakots":66701
+"sashakots":66705
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -369,9 +369,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T17:10:22Z",
-"errors":[],
-"firms_last":"2026-12-27T16:10:23Z",
+"last_run":"2026-12-27T17:15:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-27T17:15:23Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1339,6 +1341,11 @@
 "ch":"vitaliy_klitschko",
 "t":"2026-12-27T16:53:33+00:00",
 "region":"Kyiv city"
+},
+"дотрьохзрослакількістьпораненихвнаслідокросійськогообстрілувознесенівськогорайонузапоріжжяповідомивтвоочільникаовамихайлосемікін":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-27T17:10:10+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

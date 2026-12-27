@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T17:10:22Z",
+"updated":"2026-12-27T17:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,48 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T17:11:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212357",
-"text":"ФПВ крива бухта"
-},
-{
-"t":"2026-12-20T17:13:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212362",
-"text":"ФПВ по набережній"
-},
-{
-"t":"2026-12-20T17:15:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245306",
-"text":"FPV Острів"
 },
 {
 "t":"2026-12-20T17:16:09+00:00",
@@ -62891,6 +62849,46 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81440",
 "text":"Реактивні БпЛА курсом на Єланець, Олександрівку і Вознесенськ, повідомили в ПС ЗСУ."
+},
+{
+"t":"2026-12-27T17:09:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217953",
+"text":"Реактивні:\n2 на Петропіль\n1 на Новояковлівку"
+},
+{
+"t":"2026-12-27T17:14:00+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108072",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Сарни."
+},
+{
+"t":"2026-12-27T17:14:55+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108073",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
 }
 ]
 }
