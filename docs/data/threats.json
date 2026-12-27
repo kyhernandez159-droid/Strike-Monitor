@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T23:05:19Z",
+"updated":"2026-12-27T23:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,32 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T23:09:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212499",
-"text":"Реактивний з півночі до Новофедорівки"
-},
-{
-"t":"2026-12-20T23:09:13+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163690",
-"text":"2 реактивний БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-20T23:11:50+00:00",
@@ -64121,6 +64095,82 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/218208",
 "text":"Попередньо йдуть 2 Реактивних у парі"
+},
+{
+"t":"2026-12-27T23:05:45+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218209",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-27T23:09:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218210",
+"text":"2 Реактивних повз Пологи вздовж ЛБЗ на Василівку \n1 Реактивний повз Пологи на Токмак"
+},
+{
+"t":"2026-12-27T23:05:30+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108155",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Олишівку"
+},
+{
+"t":"2026-12-27T23:10:07+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108156",
+"text":"🏍 Реактивний  БпЛА з Чорного моря курсом на Миколаївщину (Очаків)"
+},
+{
+"t":"2026-12-27T23:05:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82787",
+"text":"На цю хвилину загроза один реактивний Заводівка Березівський район\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T23:05:56+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82788",
+"text":"Подільський виліз реактивний \nБокове\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
