@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T15:55:24Z",
+"updated":"2026-12-27T16:00:29Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -123109,7 +123109,7 @@
 {
 "id":"vitaliy_klitschko/8574/kyiv",
 "first_t":"2026-12-27T15:54:19+00:00",
-"last_t":"2026-12-27T15:54:19+00:00",
+"last_t":"2026-12-27T15:56:59+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -123117,9 +123117,12 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
-"civilian"
+"civilian",
+"residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"vitaliy_klitschko",
@@ -123130,14 +123133,37 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":84131,
+"t":"2026-12-27T15:56:59+00:00",
+"url":"https://t.me/dsns_telegram/84131",
+"text":"#Київ: унаслідок ворожої атаки загинула людина, ще двоє поранені\n\nУ Дніпровському районі ворожий БпЛА влучив у п’ятиповерховий житловий будинок. Одна людина загинула, ще двоє отримали поранення. Постраждалим надають необхідну допомогу.\n\nНе ігноруйте сигнали повітряної тривоги — негайно прямуйте до укриття та дбайте про безпеку себе і близьких.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/HYgYyoMdit4kAo0gtDoKaLFccIGSKV3YdIJNXzVSgLRhr4ehilcJIxz8o12u8Ihx3Zab_zWKsUHCzGnf93S2R2GSPHoU-KKaPcjnC_MvFAdzmRXPUtzTKIuiwNr1EXLm6y1lW694arV6hucvwu7XXU28OquDv8T2D_TBMm3L760DNXezRUQzIGKrFA9GoO75AOCx7NaUURd6lxj2Ui_jwKmderz2OrRUzGeah3b8hVQXKNqM37_PWafmYXgMzn7YEac_U0B3PRuMyW9RidFYsWYHJWP0psKEoeKVh09JZyiyAZTxmnFZLdmvlSO044nK--OgnyscsYgFN6-jdh3WXA.jpg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
 "confirm":{
 "official":[
+"dsns_telegram",
 "vitaliy_klitschko"
-]
+],
+"sources":2
 }
 }
 ]

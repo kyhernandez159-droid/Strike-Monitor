@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217852,
-"operatyvnohlep":249801,
+"eyes_everywhere_ua":217856,
+"operatyvnohlep":249805,
 "info_zp":180702,
-"suspilnezaporizhzhya":66829,
+"suspilnezaporizhzhya":66830,
 "yuzhny_front_ZOV":29223,
-"kpszsu":108051,
-"suspilnenews":81728,
+"kpszsu":108052,
+"suspilnenews":81729,
 "astrapress":135051,
 "zoda_gov_ua":70401,
 "synegubov":28961,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23670,
 "chernigivskaODA":33499,
 "khersonskaODA":74248,
-"dsns_telegram":84121,
+"dsns_telegram":84131,
 "Ukrenergo":5784,
 "truexanewsua":151185,
 "monitorwarr":44481,
@@ -38,9 +38,9 @@
 "suspilnemykolaiv":81436,
 "suspilnepoltava":57048,
 "poltavskaODA":79976,
-"suspilnecherkasy":78427,
+"suspilnecherkasy":78428,
 "suspilnekherson":85956,
-"suspilnelviv":30963,
+"suspilnelviv":30964,
 "belgorod01":107012,
 "kurskadm":114769,
 "ivan_fedorov_zp":49586,
@@ -362,7 +362,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T15:55:24Z",
+"last_run":"2026-12-27T16:00:29Z",
 "errors":[],
 "firms_last":"2026-12-27T15:05:21Z",
 "archive_queue":[],
@@ -1301,6 +1301,11 @@
 "ch":"vitaliy_klitschko",
 "t":"2026-12-27T15:54:19+00:00",
 "region":"Kyiv city"
+},
+"київунаслідокворожоїатакизагинулалюдинащедвоєпораненіудніпровськомурайоніворожийбплавлучивупятиповерховийжитловийбудинокодналюдиназагинулаще":{
+"ch":"dsns_telegram",
+"t":"2026-12-27T15:56:59+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

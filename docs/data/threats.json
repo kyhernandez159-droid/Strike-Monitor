@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T15:55:24Z",
+"updated":"2026-12-27T16:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,18 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:00:10+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212250",
-"text":"Реактивні:\n1 на Дніпропудне з півдня\n2 вилітають на Донеччину вздовж ЛБЗ\n1 Хортицький"
 },
 {
 "t":"2026-12-20T16:02:19+00:00",
@@ -62706,6 +62694,34 @@
 ],
 "url":"https://t.me/kpszsu/108051",
 "text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-27T15:58:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217856",
+"text":"Пуски КАБів в напрямку Покровське"
+},
+{
+"t":"2026-12-27T15:56:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66830",
+"text":"Реактивні БпЛА курсом на Запоріжжя зі сходу, повідомили у Повітряних Силах ЗСУ."
 }
 ]
 }
