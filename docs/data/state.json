@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217655,
-"operatyvnohlep":249567,
-"info_zp":180677,
+"eyes_everywhere_ua":217662,
+"operatyvnohlep":249574,
+"info_zp":180678,
 "suspilnezaporizhzhya":66821,
 "yuzhny_front_ZOV":29219,
-"kpszsu":107959,
+"kpszsu":107961,
 "suspilnenews":81707,
 "astrapress":135028,
 "zoda_gov_ua":70401,
@@ -22,7 +22,7 @@
 "mod_russia":70322,
 "opershtab23":17370,
 "gusev_36":8322,
-"exilenova_plus":36406,
+"exilenova_plus":36408,
 "bazabazon":52031,
 "shot_shot":103640,
 "suspilne_kharkiv":109394,
@@ -32,12 +32,12 @@
 "dnepr_operativ":120572,
 "vilkul":19297,
 "suspilneodesa":85106,
-"odesa_infoo":82041,
+"odesa_infoo":82042,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50068,
-"suspilnemykolaiv":81411,
+"suspilnemykolaiv":81412,
 "suspilnepoltava":57041,
-"poltavskaODA":79949,
+"poltavskaODA":79950,
 "suspilnecherkasy":78405,
 "suspilnekherson":85951,
 "suspilnelviv":30961,
@@ -56,7 +56,7 @@
 "usf_army":2748,
 "ab3army":7779,
 "DeepStateUA":24331,
-"ssternenko":67751,
+"ssternenko":67755,
 "butusovplus":35843,
 "rybar":85641,
 "dva_majors":104021,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T10:35:33Z",
+"last_t":"2026-12-27T10:45:08Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -76,6 +76,7 @@
 "event_ids":[
 "eyes_everywhere_ua/217570/zaporizhzhia",
 "eyes_everywhere_ua/217586/zaporizhzhia",
+"eyes_everywhere_ua/217657/zaporizhzhia",
 "info_zp/180656/zaporizhzhia",
 "info_zp/180663/zaporizhzhia",
 "operatyvnohlep/249469/zaporizhzhia",
@@ -347,14 +348,12 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T10:45:22Z",
+"last_run":"2026-12-27T10:50:24Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
 "firms_last":"2026-12-27T09:55:20Z",
-"archive_queue":[
-"https://t.me/dsns_telegram/84102"
-],
+"archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -954,7 +953,8 @@
 "https://suspilne.media/poltava/1470442-rosijskij-bpla-vluciv-u-patipoverhivku-v-kremencuci-so-vidomo/":"https://web.archive.org/web/2/https://suspilne.media/poltava/1470442-rosijskij-bpla-vluciv-u-patipoverhivku-v-kremencuci-so-vidomo/",
 "https://t.me/vchasnoua/166875":"https://web.archive.org/web/2/https://t.me/vchasnoua/166875",
 "https://t.me/suspilnepoltava/57040":"https://web.archive.org/web/2/https://t.me/suspilnepoltava/57040",
-"https://t.me/vchasnoua/166889":"https://web.archive.org/web/2/https://t.me/vchasnoua/166889"
+"https://t.me/vchasnoua/166889":"https://web.archive.org/web/2/https://t.me/vchasnoua/166889",
+"https://t.me/dsns_telegram/84102":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84102"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{

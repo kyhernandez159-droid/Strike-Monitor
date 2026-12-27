@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T10:45:22Z",
+"updated":"2026-12-27T10:50:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61775,6 +61775,76 @@
 ],
 "url":"https://t.me/kpszsu/107959",
 "text":"🛵 БпЛА з Херсонщини, курсом на Миколаївщину."
+},
+{
+"t":"2026-12-27T10:45:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249568",
+"text":"🏍 БпЛА Мокрянка"
+},
+{
+"t":"2026-12-27T10:45:28+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107960",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Березну/Куликівку."
+},
+{
+"t":"2026-12-27T10:46:22+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107961",
+"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Софіївку."
+},
+{
+"t":"2026-12-27T10:45:23+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81412",
+"text":"БпЛА з Херсонщини, курсом на Миколаївщину — ПС"
+},
+{
+"t":"2026-12-27T10:45:23+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81412",
+"text":"БпЛА з Херсонщини, курсом на Миколаївщину — ПС"
 }
 ]
 }
