@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:55:18Z",
+"updated":"2026-12-27T12:00:32Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -121632,6 +121632,35 @@
 "t":"2026-12-27T11:54:09+00:00",
 "url":"https://t.me/suspilnemykolaiv/81415",
 "text":"У Миколаєві пролунав вибух, повідомляють кореспонденти Суспільного.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnemykolaiv/81417/mykolaiv",
+"first_t":"2026-12-27T11:56:10+00:00",
+"last_t":"2026-12-27T11:56:10+00:00",
+"place_key":"mykolaiv",
+"city":"Mykolaiv",
+"region":"Mykolaiv",
+"country":"UA",
+"lat":46.975,
+"lon":31.995,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnemykolaiv",
+"id":81417,
+"t":"2026-12-27T11:56:10+00:00",
+"url":"https://t.me/suspilnemykolaiv/81417",
+"text":"Повторний вибух чутно у Миколаєві, повідомляють кореспонденти Суспільного.",
 "role":"regional",
 "media":null,
 "thumb":null,
