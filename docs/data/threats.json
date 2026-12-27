@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T12:25:21Z",
+"updated":"2026-12-27T12:30:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6380,20 +6380,6 @@
 ],
 "url":"https://t.me/kpszsu/106644",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-20T12:27:09+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78125",
-"text":"Реактивний БпЛА на Канів, повідомили у Повітряних силах."
 },
 {
 "t":"2026-12-20T12:33:28+00:00",
@@ -62227,6 +62213,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82098",
 "text":"Ці реактивні 2шт які на Рибаківку висота 90 м будуть падати"
+},
+{
+"t":"2026-12-27T12:27:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249616",
+"text":"«Молнія» на Ручаївку від західного перетину"
+},
+{
+"t":"2026-12-27T12:25:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82102",
+"text":"Подільський район❗️ обережно \nПропала фіксація двох реактивних. Можливо низько"
+},
+{
+"t":"2026-12-27T12:25:41+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81419",
+"text":"Реактивні БпЛА в напрямку міста з півдня — ПС"
 }
 ]
 }
