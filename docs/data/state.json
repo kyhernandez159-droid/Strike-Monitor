@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217958,
-"operatyvnohlep":249934,
+"eyes_everywhere_ua":217959,
+"operatyvnohlep":249937,
 "info_zp":180711,
 "suspilnezaporizhzhya":66832,
 "yuzhny_front_ZOV":29223,
 "kpszsu":108074,
 "suspilnenews":81731,
-"astrapress":135062,
+"astrapress":135064,
 "zoda_gov_ua":70406,
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23673,
 "chernigivskaODA":33499,
 "khersonskaODA":74250,
-"dsns_telegram":84137,
+"dsns_telegram":84142,
 "Ukrenergo":5784,
 "truexanewsua":151186,
 "monitorwarr":44481,
@@ -28,15 +28,15 @@
 "suspilne_kharkiv":109410,
 "kharkivlife":164080,
 "ihor_terekhov":5247,
-"suspilnednipro":76149,
+"suspilnednipro":76150,
 "dnepr_operativ":120588,
 "vilkul":19300,
 "suspilneodesa":85120,
-"odesa_infoo":82469,
+"odesa_infoo":82483,
 "vitaliy_klitschko":8577,
 "suspilnesumy":50071,
 "suspilnemykolaiv":81440,
-"suspilnepoltava":57048,
+"suspilnepoltava":57055,
 "poltavskaODA":79983,
 "suspilnecherkasy":78428,
 "suspilnekherson":85956,
@@ -51,13 +51,13 @@
 "VadymFilashkin":20364,
 "suspilnedonbas":48119,
 "vchasnoua":166921,
-"kirovohradskaODA":55106,
+"kirovohradskaODA":55107,
 "robert_magyar":3093,
 "usf_army":2748,
 "ab3army":7781,
 "DeepStateUA":24332,
 "ssternenko":67775,
-"butusovplus":35851,
+"butusovplus":35852,
 "rybar":85654,
 "dva_majors":104037,
 "wargonzo":39320,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T17:05:56Z",
+"last_t":"2026-12-27T17:21:11Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -83,6 +83,7 @@
 "eyes_everywhere_ua/217839/zaporizhzhia",
 "eyes_everywhere_ua/217858/zaporizhzhia",
 "eyes_everywhere_ua/217863/zaporizhzhia",
+"eyes_everywhere_ua/217959/orikhiv",
 "info_zp/180656/zaporizhzhia",
 "info_zp/180663/zaporizhzhia",
 "operatyvnohlep/249469/zaporizhzhia",
@@ -139,13 +140,14 @@
 },
 "UA|Mykolaiv":{
 "first_t":"2026-12-27T16:32:51+00:00",
-"last_t":"2026-12-27T16:32:51Z",
+"last_t":"2026-12-27T17:22:51Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"dsns_telegram/84137/region:Mykolaiv"
+"dsns_telegram/84137/region:Mykolaiv",
+"dsns_telegram/84142/region:Mykolaiv"
 ],
 "alerted_at":"2026-12-27T16:35:19Z",
 "updates_sent":[]
@@ -369,7 +371,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T17:20:26Z",
+"last_run":"2026-12-27T17:25:18Z",
 "errors":[],
 "firms_last":"2026-12-27T17:15:23Z",
 "archive_queue":[],
@@ -1344,6 +1346,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-27T17:10:10+00:00",
 "region":"Zaporizhzhia"
+},
+"герої_без_зброїанатолійчерничкорятувальникзмиколаївщинидодснсанатолійприйшову2021муізпростоюмрієюгаситипожежітавитягатилюдейізбідинаврядчито":{
+"ch":"dsns_telegram",
+"t":"2026-12-27T17:22:51+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
