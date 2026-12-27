@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T23:15:25Z",
+"updated":"2026-12-27T23:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,34 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T23:16:10+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106695",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-20T23:16:10+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106695",
-"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 },
 {
 "t":"2026-12-20T23:25:18+00:00",
@@ -64183,6 +64155,92 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82803",
 "text":"То що про один реактивний на цю хвилину він є загроза \nШкарбинка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T23:14:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218212",
+"text":"1 Реактив без фіксації на ТОТ \n2 Реактивних на Василівку"
+},
+{
+"t":"2026-12-27T23:16:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218213",
+"text":"1 Реактивний на Лук’янівське/Степногірськ \n1 Реактивний на Василівку"
+},
+{
+"t":"2026-12-27T23:16:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218214",
+"text":"2 Реактивний на Лук’янівське/Степногірськ"
+},
+{
+"t":"2026-12-27T23:17:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218215",
+"text":"2 Реактивних далі на Малокатеринівку"
+},
+{
+"t":"2026-12-27T23:19:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA-occ",
+"city":"Prymorsk",
+"lat":46.734,
+"lon":36.349,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218216",
+"text":"1 Реактивний без фіксації \n1 Реактивний кружляє в районі Приморську"
+},
+{
+"t":"2026-12-27T23:16:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250186",
+"text":"Локаційно по реактивних:\n\n2 на Веселянку з ТОТ \n1 повз Пологи на Василівку"
+},
+{
+"t":"2026-12-27T23:18:17+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108157",
+"text":"🏍 Одещина: реактивний БпЛА курсом на Саврань"
 }
 ]
 }
