@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T19:55:17Z",
+"updated":"2026-12-27T20:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6520,62 +6520,6 @@
 ],
 "url":"https://t.me/monitorwarr/44291",
 "text":"ℹ️ З приводу попередження про ракетний обстріл.\n\nВорог за поточну добу стягнув близько 5 бортів Ту-95мс з аеродрому Українка на аеродром Енгельс, Дягілево, Олен"
-},
-{
-"t":"2026-12-20T19:56:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212470",
-"text":"БпЛА від НХ на Піски"
-},
-{
-"t":"2026-12-20T19:57:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245383",
-"text":"«Молнія» на Піски від Острова"
-},
-{
-"t":"2026-12-20T19:58:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212471",
-"text":"БпЛА від Шевченківське на Степне"
-},
-{
-"t":"2026-12-20T19:59:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245384",
-"text":"Ще «Молнія» від с. Шевченківське на Лежине/Новостепнянське"
 },
 {
 "t":"2026-12-20T20:01:28+00:00",
@@ -63739,6 +63683,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/218096",
 "text":"БпЛА до Новослобідки із заходу"
+},
+{
+"t":"2026-12-27T19:55:37+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108128",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-27T19:56:42+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108129",
+"text":"🏍 Житомирщина: реактивні БпЛА на Чуднів"
+},
+{
+"t":"2026-12-27T19:57:35+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnedonbas/48120",
+"text":"Під час «різдвяного» перемир'я — 24 та 25 грудня — волонтерам чотирьох організацій вдалося вивезти 74 людини з Донеччини. Серед них була родина з Троїцького: че"
 }
 ]
 }
