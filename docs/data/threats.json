@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T21:30:24Z",
+"updated":"2026-12-27T21:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,48 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T21:34:11+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106692",
-"text":"🛵  Харківщина: група БпЛА курсом на Богодухів."
-},
-{
-"t":"2026-12-20T21:34:38+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/108974",
-"text":"Група БпЛА курсом на Богодухів — Повітряні сили"
-},
-{
-"t":"2026-12-20T21:34:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163688",
-"text":"БПЛА на Вільшани\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-20T21:37:05+00:00",
@@ -63831,6 +63789,91 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/250152",
 "text":"Ще реактивний з Дніпропетровщини на Долинське"
+},
+{
+"t":"2026-12-27T21:30:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218184",
+"text":"БпЛА до Канцерівки із заходу"
+},
+{
+"t":"2026-12-27T21:34:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218187",
+"text":"Ще пара БпЛА на Нове Запоріжжя із заходу"
+},
+{
+"t":"2026-12-27T21:32:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250157",
+"text":"Акустично пара БпЛА"
+},
+{
+"t":"2026-12-27T21:32:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108143",
+"text":"🛵 БпЛА з Чорного моря на південь Одещини"
+},
+{
+"t":"2026-12-27T21:33:09+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/82570",
+"text":"Фиксация шахедов в море (обычные) до 5 штук Тузлы Татарбунары\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T21:31:46+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78443",
+"text":"Президент США Трамп заявив про «шанс звільнити Кубу». За його словами, острів володіє арсеналом дронів і ракет, а також продовжує їх виробляти по всій країні. П"
 }
 ]
 }
