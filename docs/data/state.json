@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217495,
+"eyes_everywhere_ua":217496,
 "operatyvnohlep":249451,
 "info_zp":180640,
 "suspilnezaporizhzhya":66805,
@@ -26,7 +26,7 @@
 "bazabazon":52021,
 "shot_shot":103629,
 "suspilne_kharkiv":109379,
-"kharkivlife":164050,
+"kharkivlife":164051,
 "ihor_terekhov":5247,
 "suspilnednipro":76113,
 "dnepr_operativ":120556,
@@ -59,7 +59,7 @@
 "ssternenko":67733,
 "butusovplus":35834,
 "rybar":85634,
-"dva_majors":103998,
+"dva_majors":104000,
 "wargonzo":39291,
 "voenacher":99997,
 "Brigada_VARYAG":607,
@@ -365,10 +365,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T03:25:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-27T03:30:25Z",
+"errors":[],
 "firms_last":"2026-12-27T02:35:18Z",
 "archive_queue":[],
 "archived":{
