@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T21:25:17Z",
+"updated":"2026-12-27T21:30:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,32 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T21:25:46+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78530",
-"text":"Реактивний + розвідка📸"
-},
-{
-"t":"2026-12-20T21:28:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212487",
-"text":"Шахед біля Привільне"
 },
 {
 "t":"2026-12-20T21:34:11+00:00",
@@ -63833,6 +63807,30 @@
 ],
 "url":"https://t.me/kpszsu/108142",
 "text":"🏍 Вінниччина: реактивний БпЛА курсом на Хмільник"
+},
+{
+"t":"2026-12-27T21:25:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218180",
+"text":"Реактивний на Долинське із заходу"
+},
+{
+"t":"2026-12-27T21:25:20+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250152",
+"text":"Ще реактивний з Дніпропетровщини на Долинське"
 }
 ]
 }
