@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217711,
-"operatyvnohlep":249627,
+"eyes_everywhere_ua":217717,
+"operatyvnohlep":249632,
 "info_zp":180689,
 "suspilnezaporizhzhya":66828,
 "yuzhny_front_ZOV":29222,
-"kpszsu":107992,
+"kpszsu":107996,
 "suspilnenews":81720,
 "astrapress":135037,
 "zoda_gov_ua":70401,
 "synegubov":28960,
 "dnipropetrovskaODA":34298,
 "odeskaODA":23402,
-"VA_Kyiv":23662,
+"VA_Kyiv":23664,
 "chernigivskaODA":33499,
 "khersonskaODA":74246,
 "dsns_telegram":84110,
@@ -22,7 +22,7 @@
 "mod_russia":70332,
 "opershtab23":17370,
 "gusev_36":8323,
-"exilenova_plus":36411,
+"exilenova_plus":36412,
 "bazabazon":52035,
 "shot_shot":103646,
 "suspilne_kharkiv":109397,
@@ -32,10 +32,10 @@
 "dnepr_operativ":120579,
 "vilkul":19298,
 "suspilneodesa":85115,
-"odesa_infoo":82116,
+"odesa_infoo":82118,
 "vitaliy_klitschko":8570,
 "suspilnesumy":50068,
-"suspilnemykolaiv":81421,
+"suspilnemykolaiv":81422,
 "suspilnepoltava":57045,
 "poltavskaODA":79968,
 "suspilnecherkasy":78417,
@@ -61,7 +61,7 @@
 "rybar":85643,
 "dva_majors":104022,
 "wargonzo":39307,
-"voenacher":100008,
+"voenacher":100010,
 "Brigada_VARYAG":607,
 "sashakots":66699
 },
@@ -348,8 +348,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T13:05:18Z",
-"errors":[],
+"last_run":"2026-12-27T13:10:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-27T13:05:18Z",
 "archive_queue":[],
 "archived":{

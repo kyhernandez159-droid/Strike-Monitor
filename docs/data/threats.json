@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:05:18Z",
+"updated":"2026-12-27T13:10:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6394,74 +6394,6 @@
 ],
 "url":"https://t.me/kpszsu/106649",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-20T13:07:22+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":25.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106653",
-"text":"🏍 Реактивний БпЛА на Ківерці Волинської області зі сходу"
-},
-{
-"t":"2026-12-20T13:08:44+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106654",
-"text":"🏍 Херсон: реактивний БпЛА над містом!"
-},
-{
-"t":"2026-12-20T13:09:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212086",
-"text":"Реактивний на Дніпрорудне від ТОТ Веселе"
-},
-{
-"t":"2026-12-20T13:09:43+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106655",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-20T13:09:43+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106655",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
 },
 {
 "t":"2026-12-20T13:20:39+00:00",
@@ -62232,6 +62164,76 @@
 ],
 "url":"https://t.me/poltavskaoda/79968",
 "text":"Важлива наша далекобійна операція. Ціль військова. Об’єкт у Брянському регіоні, завод «Електродеталь», на якому виробляли критичні компоненти для «іскандерів» т"
+},
+{
+"t":"2026-12-27T13:06:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107993",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя."
+},
+{
+"t":"2026-12-27T13:07:37+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107994",
+"text":"💣 КАБи на Сумщину"
+},
+{
+"t":"2026-12-27T13:08:26+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107995",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Боярку."
+},
+{
+"t":"2026-12-27T13:09:52+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107996",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Умань."
+},
+{
+"t":"2026-12-27T13:07:48+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23664",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 }
 ]
 }
