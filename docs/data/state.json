@@ -5,11 +5,11 @@
 "info_zp":180656,
 "suspilnezaporizhzhya":66809,
 "yuzhny_front_ZOV":29214,
-"kpszsu":107879,
+"kpszsu":107880,
 "suspilnenews":81701,
 "astrapress":135019,
 "zoda_gov_ua":70400,
-"synegubov":28955,
+"synegubov":28960,
 "dnipropetrovskaODA":34297,
 "odeskaODA":23398,
 "VA_Kyiv":23654,
@@ -23,12 +23,12 @@
 "opershtab23":17370,
 "gusev_36":8322,
 "exilenova_plus":36392,
-"bazabazon":52021,
+"bazabazon":52027,
 "shot_shot":103633,
 "suspilne_kharkiv":109386,
 "kharkivlife":164055,
 "ihor_terekhov":5247,
-"suspilnednipro":76116,
+"suspilnednipro":76117,
 "dnepr_operativ":120561,
 "vilkul":19297,
 "suspilneodesa":85096,
@@ -37,7 +37,7 @@
 "suspilnesumy":50066,
 "suspilnemykolaiv":81394,
 "suspilnepoltava":57019,
-"poltavskaODA":79935,
+"poltavskaODA":79937,
 "suspilnecherkasy":78394,
 "suspilnekherson":85943,
 "suspilnelviv":30958,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46247,
 "VadymFilashkin":20357,
 "suspilnedonbas":48088,
-"vchasnoua":166856,
+"vchasnoua":166857,
 "kirovohradskaODA":55067,
 "robert_magyar":3093,
 "usf_army":2748,
@@ -61,7 +61,7 @@
 "rybar":85636,
 "dva_majors":104003,
 "wargonzo":39291,
-"voenacher":100001,
+"voenacher":100002,
 "Brigada_VARYAG":607,
 "sashakots":66696
 },
@@ -74,8 +74,8 @@
 "deaths reported"
 ],
 "event_ids":[
-"operatyvnohlep/249469/zaporizhzhia",
-"info_zp/180656/zaporizhzhia"
+"info_zp/180656/zaporizhzhia",
+"operatyvnohlep/249469/zaporizhzhia"
 ],
 "alerted_at":"2026-12-27T07:00:30Z",
 "updates_sent":[]
@@ -340,7 +340,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T07:00:30Z",
+"last_run":"2026-12-27T07:05:20Z",
 "errors":[],
 "firms_last":"2026-12-27T06:45:25Z",
 "archive_queue":[],

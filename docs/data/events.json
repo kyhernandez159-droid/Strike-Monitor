@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:00:30Z",
+"updated":"2026-12-27T07:05:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -119433,6 +119433,39 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/rgOiapkozIIOTGhyk8W3x0MOemn0fbRhOwljBO-ssvutbu8vZiMzSRy0nnGm4pVu5lC8_dJS2EQmm8Yrv_VrImkcCOwms9Ns6JoB4-0y4qB38RlMm8WddMtnDGltogf_Z1kibUYRSQkQbfIBmMctBcuKH5TCfsPEnt6jnDS-H9cSxylrR7xJFxJ8fIpu-7HIlYhqvKhD8vSaQgZC39oFgI1pYTmJdMQc6khxdKQ0t1oJQmyUDTKbG7zEiRLED2lVuu-RzWsCQNe94cTkXGxZuHLAPqce7_mhvnIJjmx02tqzzL6nlEELyLoCbEW5RVeizqYHwpSOuVuwfS-CGP-rUg.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/info_zp/180656"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"vchasnoua/166857/sloviansk",
+"first_t":"2026-12-27T07:05:03+00:00",
+"last_t":"2026-12-27T07:05:03+00:00",
+"place_key":"sloviansk",
+"city":"Sloviansk",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.852,
+"lon":37.605,
+"targets":[
+"residential",
+"transport"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"vchasnoua",
+"id":166857,
+"t":"2026-12-27T07:05:03+00:00",
+"url":"https://t.me/vchasnoua/166857",
+"text":"‼️ Слов’янськ знову під російськими авіаударами: є загиблий і поранені, під завалами можуть бути люди\n\nУвечері 26 грудня російська авіабомба влучила в багатоповерхівку в мікрорайоні Залізничний. \n\nЗруйновано два під’їзди, п’ятеро людей дістали поранення, одна людина загинула.\n\nЩе один удар, імовірно КАБами, зафіксували близько п’ятої ранку в центральній частині міста. Наслідки атаки уточнюють, під",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/IcCiLLZSZcKzIph6jCFEfNJ32V_91CvXP80bVpm56W5goJljElPa-ahdOffZhk8zuwxpHJta83It9AKOOYC-9_t0GHGaX81TI7Ld_TjxoOXYBpb0yeYG4e_H8XUALLW2e0TtE_4q1l7thg5AnT324w-ItBg3Q0oRZw5iibnOI1vR_9Prx7RycBXBX0lZtfUJUky0XhwLt1wuBU4Qypo9w7xn1TU7eRkcDJ-0OC0R5DZeoF73VKljOoDhMxXHSPwucAlHrtQyzKTKtf8eQGoi0MhNj3FUHKgKdm1hb-VRsZA_GRc3C9tqovJWA5jb_6_2P4-yVzWOv6x1P5t4r_wSGw"
 }
 ],
 "district":null,

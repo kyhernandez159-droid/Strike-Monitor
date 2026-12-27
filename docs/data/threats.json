@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:00:30Z",
+"updated":"2026-12-27T07:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,86 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T07:01:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211637",
-"text":"Виліз реактивний до с.Бабурка з півдня"
-},
-{
-"t":"2026-12-20T07:01:54+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":"Vinnytsia",
-"lat":49.233,
-"lon":28.468,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106613",
-"text":"🏍 Вінниччина: реактивний БпЛА повз Вапнярку у напрямку Вінниці"
-},
-{
-"t":"2026-12-20T07:03:33+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106614",
-"text":"🛵 Київщина: БпЛА повз Українку, курсом на Київ."
-},
-{
-"t":"2026-12-20T07:03:33+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106614",
-"text":"🛵 Київщина: БпЛА повз Українку, курсом на Київ."
-},
-{
-"t":"2026-12-20T07:04:33+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23515",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
-},
-{
-"t":"2026-12-20T07:04:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211644",
-"text":"Новий реактивний з Донецька на Токмак"
 },
 {
 "t":"2026-12-20T07:05:22+00:00",
@@ -60836,6 +60756,20 @@
 ],
 "url":"https://t.me/kpszsu/107879",
 "text":"🏍 Дніпропетровщина: реактивні БпЛА повз Магдалинівку у напрямку Полтавщини."
+},
+{
+"t":"2026-12-27T07:04:05+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107880",
+"text":"🏍 Чернігівщина: реактивні БпЛА на Короп та Батурин"
 }
 ]
 }
