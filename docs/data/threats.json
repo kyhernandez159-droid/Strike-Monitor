@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:45:34Z",
+"updated":"2026-12-27T16:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,60 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:47:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245275",
-"text":"Акустики FPV 12 квітня/Перемоги"
-},
-{
-"t":"2026-12-20T16:48:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245278",
-"text":"Акустика FPV Зайцева"
-},
-{
-"t":"2026-12-20T16:49:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212338",
-"text":"Реактивні:\n2 в районі Гуляйполя\n1 пролітає Велику Новосілку у бік Гуляйполя"
-},
-{
-"t":"2026-12-20T16:50:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212339",
-"text":"Невстановлений БпЛА на Марʼївку"
 },
 {
 "t":"2026-12-20T16:54:15+00:00",
@@ -62901,6 +62847,20 @@
 ],
 "url":"https://t.me/kpszsu/108066",
 "text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Одесу."
+},
+{
+"t":"2026-12-27T16:46:39+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85120",
+"text":"❗️Реактивний БпЛА з акваторії Чорного моря, курсом на Одесу, повідомили у Повітряних силах."
 }
 ]
 }
