@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T09:40:22Z",
+"updated":"2026-12-27T09:45:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -120478,6 +120478,36 @@
 "lat":48.7648,
 "lon":30.2232
 },
+"confirm":{}
+},
+{
+"id":"suspilne.media/1470458/kryvyi_rih",
+"first_t":"2026-12-27T09:38:40Z",
+"last_t":"2026-12-27T09:38:40Z",
+"place_key":"kryvyi_rih",
+"city":"Kryvyi Rih",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":47.91,
+"lon":33.391,
+"targets":[
+"energy"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1470458,
+"t":"2026-12-27T09:38:40Z",
+"url":"https://suspilne.media/dnipro/1470458-cerez-ataku-rf-znestrumleno-castinu-krivogo-rogu/",
+"text":"Через атаку РФ знеструмлено частину Кривого Рогу. Частину Кривого Рогу знеструмлено після удару РФ по об'єкту енергетичної інфраструктури у ніч проти 27 грудня. В одному з районів, як зазначили в ДТЕК, тривають аварійно-ремонтні роботи",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
 "confirm":{}
 }
 ]
