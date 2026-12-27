@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T09:20:21Z",
+"updated":"2026-12-27T09:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61185,6 +61185,76 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81953",
 "text":"НАГАДУВАННЯ ВСІ РЕАКТИВНІ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T09:21:21+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217582",
+"text":"Пуск КАБів з під ТОТ Чернігівка курсом на Омельник"
+},
+{
+"t":"2026-12-27T09:22:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217584",
+"text":"КАБи пролітають Малу Токмачку курс на Омельник"
+},
+{
+"t":"2026-12-27T09:21:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249519",
+"text":"КАБи вектором на Омельник/Жовту Кручу"
+},
+{
+"t":"2026-12-27T09:22:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66818",
+"text":"КаБи на Запорізьку область, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-27T09:22:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107936",
+"text":"💣 КаБи на Запорізьку область"
 }
 ]
 }

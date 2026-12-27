@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T09:20:21Z",
+"updated":"2026-12-27T09:25:19Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -120293,6 +120293,36 @@
 "url":"https://t.me/suspilnepoltava/57028",
 "text":"❗️У Кременчуці зафіксували ще одне влучання БпЛА, повідомив начальник ОВА Віталій Дяківнич.\n\nВідбулося руйнування приватного житлового будинку. Також пошкоджено прилеглі будинки. Інформацію уточнюють.",
 "role":"regional",
+"media":null,
+"thumb":"https://cdn4.telesco.pe/file/bvlhFDUiUuNXLgg5iFWBLafIsVdS9KK1mZLXJ7bTkpJCDX9rzQUZH9XFWwOyIftGsGvn6rtp_DnHDyy0ipUmM_0k2uYpUxlS8WHgxG7MjDlcN3CsSS0Pwm9qLehIxACx9R4-pkSysKf_Xk8pJIJHiM_BP6N1gt3wn3hl-Kp-OcaSa3m043XTZQQOX22AIVwlUxQiyVicav3vNQUgAm-TxbhZ4jEyIakB6Qi7pZXoGTqqherpUPKKH2BTIxsb32cgUDtkW0XCykGK3XNPvQw6xJpN44Dh6jpbdIlAudbr1CeHvs2BcCcgZwZ63beqzklCduuV_id-JmdpZFHVYTA4Mg.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/217586/zaporizhzhia",
+"first_t":"2026-12-27T09:23:47+00:00",
+"last_t":"2026-12-27T09:23:47+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":217586,
+"t":"2026-12-27T09:23:47+00:00",
+"url":"https://t.me/eyes_everywhere_ua/217586",
+"text":"Ще вибух в місті від фпв \n\nЧуєте/Бачите пишіть в бот \n\n@Eyes88UA_bot\n\n@Eyes88UA_bot\n\n@Eyes88UA_bot",
+"role":"local",
 "media":null,
 "thumb":null
 }
