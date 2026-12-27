@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T22:55:17Z",
+"updated":"2026-12-27T23:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6646,34 +6646,6 @@
 ],
 "url":"https://t.me/kpszsu/106689",
 "text":"💣 КАБи на Дніпропетровщину."
-},
-{
-"t":"2026-12-20T22:55:41+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106694",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА на Шахтарське"
-},
-{
-"t":"2026-12-20T22:59:00+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8260",
-"text":"Внимание! Богучарский, Кантемировский и Россошанский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в п"
 },
 {
 "t":"2026-12-20T23:03:33+00:00",
@@ -64097,6 +64069,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82763",
 "text":"НАГАДУВАННЯ ОДИН РЕАКТИВНИЙ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T22:55:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/218205",
+"text":"Загроза балістики з Ростова"
+},
+{
+"t":"2026-12-27T22:56:11+00:00",
+"region":"Rostov",
+"country":"RU",
+"city":null,
+"lat":47.8,
+"lon":40.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/250181",
+"text":"Загроза балістики з Ростовської області"
+},
+{
+"t":"2026-12-27T22:56:12+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82766",
+"text":"Новий реактивний на Очаків висота 300 м\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
