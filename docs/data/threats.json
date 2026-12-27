@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T05:15:21Z",
+"updated":"2026-12-27T05:20:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,30 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T05:15:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211489",
-"text":"Ще один реактивний з Донецька на Пологи"
-},
-{
-"t":"2026-12-20T05:18:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211490",
-"text":"+1 реактивний з Донецька на Гуляйполе"
 },
 {
 "t":"2026-12-20T05:29:22+00:00",
@@ -61257,6 +61233,20 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81637",
 "text":"НАГАДУВАННЯ ОДИН РЕАКТИВНИЙ БЕРЕЗІВСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T05:14:52+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107847",
+"text":"🏍 Реактивний БпЛА на Погребище зі сходу на Вінниччині."
 }
 ]
 }
