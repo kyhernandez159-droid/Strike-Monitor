@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:30:27Z",
+"updated":"2026-12-27T06:35:21Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -112907,7 +112907,7 @@
 "text":"У Білгороді-Дністровському внаслідок атаки РФ загорівся дах приватного житлового будинку. Рятувальники загасили пожежу. За попередніми даними, поранених немає.\n\nФото: Одеська ОВА\n\n👉 Сайт | YouTube | Insta | TikTok | Fb | WhatsApp | Viber",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/PM2OGE4ET04CBT4odhBK2qCtBXm5fMc9ikAAPiF1SE25wuDpgra61UL9pkCVJaYFO1bu7kLDQXdkgONTQ57xzKyffMUDhfkVdo57EjbKfxur31dwBcuw5z6FdeXAnRgFa38xgnb4o51uaDDB5ub_gCXJYpLiGV5sGX_ylTKrGAjzaVS_FurEjVNbd2etc4hlYdyZsK4KcpRlsZs2lwvkZ2Yd8CBmydXLSqbhAO2U3L1lCO4DQt1K6u_KPOFJsU7pYD7V_MOJxlckBGmKKSwgkoYaRXvbZtdAwM4HPUva0UKiZjwnCVMvWNq3F6KPIBVEPUOQlOhEHOrvfY51GRrxew.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Lv_3O5X-c6TZ0hfoBRIGv3kXaVs7-o2Y9gDCRXLWNW4Zs6WFHNWHO6T12uzwV2tmk1wuuPmvPm0oUaNuAfDROsTUmhcTXcpOYGjTTa2YfcB2fkuMa0suutS9XNz86cbQOAQdI7a1y9tvA4Uh_CYD0m-REKBX_tkzqKdo5Lf-RYcZgn1QGB0V4kxKvhTY3EGrK2BNKgP_kUYGd_Sjly1USu2fCabCiOfqGAnOko1rkT-hdalANtSwOw1v9eFSld-7SM4lTHgLzEv00SoqwuP97x5zIHH2esc4Vejbq724X9deFuSCRgBeEXEBkXzgGwEnzG5uT8bGQ39VF6RiMpjnVw.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -119156,7 +119156,7 @@
 {
 "id":"dsns_telegram/84076/region:Kharkiv",
 "first_t":"2026-12-27T06:19:41+00:00",
-"last_t":"2026-12-27T06:28:15Z",
+"last_t":"2026-12-27T06:31:49+00:00",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -119191,6 +119191,16 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109381,
+"t":"2026-12-27T06:31:49+00:00",
+"url":"https://t.me/suspilne_kharkiv/109381",
+"text":"Троє людей загинули, ще двом знадобилась меддопомога через удари росіян по Харківщині 26 грудня, повідомили в ДСНС регіону. \n\nУ селі Новопавлівці Ізюмського внаслідок російської атаки загинули двоє людей, ще троє постраждали, серед них — дитина. У Миколаївці Лозівського району загинула одна людина. В обох селах через удари РФ горіли житлові будинки\n\nФото: ДСНС Харківщини",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/k-sxhFJ6Kbq0Fhiu4aL1Bct10MQHuByxHvzgeye6ohGhSH72ZTRrN_aP29aea9Cf6R1vTu3nXGN9dbgFYv_WdoiVrQJ-4W2fWpA5Ozge-xLIBh4lrJGmUSd59RzNNnmuPT1TnfPkuen-F2xG3JRCvFW_46u67_S_89ndH-YGVgVcyv8krPCdbf9qm_Wlc-lBZ5_5uU293AMxnDEMY4oxTwaYBrcS03PyjjKFs0iE8xznUzSrjDjI2MaV9I3AxXT7DZIZSObJkT_iIxTdVKxjYOUN2eHtZzdZPJ3_bgHNZUwD-ZLhBeDBRQBVAjjqPZgiUtFUxSfAWnBa0gY3AetXXg.jpg"
 }
 ],
 "district":null,
@@ -119199,7 +119209,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 }
 },
 {
@@ -119240,7 +119250,7 @@
 {
 "id":"suspilnemykolaiv/81392/mykolaiv",
 "first_t":"2026-12-27T06:27:59+00:00",
-"last_t":"2026-12-27T06:28:15Z",
+"last_t":"2026-12-27T06:31:49+00:00",
 "place_key":"mykolaiv",
 "city":"Mykolaiv",
 "region":"Mykolaiv",
@@ -119274,12 +119284,22 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109381,
+"t":"2026-12-27T06:31:49+00:00",
+"url":"https://t.me/suspilne_kharkiv/109381",
+"text":"Троє людей загинули, ще двом знадобилась меддопомога через удари росіян по Харківщині 26 грудня, повідомили в ДСНС регіону. \n\nУ селі Новопавлівці Ізюмського внаслідок російської атаки загинули двоє людей, ще троє постраждали, серед них — дитина. У Миколаївці Лозівського району загинула одна людина. В обох селах через удари РФ горіли житлові будинки\n\nФото: ДСНС Харківщини",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/k-sxhFJ6Kbq0Fhiu4aL1Bct10MQHuByxHvzgeye6ohGhSH72ZTRrN_aP29aea9Cf6R1vTu3nXGN9dbgFYv_WdoiVrQJ-4W2fWpA5Ozge-xLIBh4lrJGmUSd59RzNNnmuPT1TnfPkuen-F2xG3JRCvFW_46u67_S_89ndH-YGVgVcyv8krPCdbf9qm_Wlc-lBZ5_5uU293AMxnDEMY4oxTwaYBrcS03PyjjKFs0iE8xznUzSrjDjI2MaV9I3AxXT7DZIZSObJkT_iIxTdVKxjYOUN2eHtZzdZPJ3_bgHNZUwD-ZLhBeDBRQBVAjjqPZgiUtFUxSfAWnBa0gY3AetXXg.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]

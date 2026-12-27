@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:30:27Z",
+"updated":"2026-12-27T06:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,30 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T06:31:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211576",
-"text":"Реактивний із заходу на Зеленопілля"
-},
-{
-"t":"2026-12-20T06:32:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211581",
-"text":"Реактивний з русла на Біленьке"
 },
 {
 "t":"2026-12-20T06:37:19+00:00",
@@ -60904,6 +60880,48 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81735",
 "text":"НАГАДУВАННЯ ЗАЛИШИВСЯ ОДИН РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T06:32:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217519",
+"text":"Пуск КАБів зі східних околиць Токмаку курсом на Оріхів"
+},
+{
+"t":"2026-12-27T06:33:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217520",
+"text":"КАБи пролітають ЛБЗ курсом до Юрківки"
+},
+{
+"t":"2026-12-27T06:32:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249471",
+"text":"Пуски КАБ вектором на Оріхів/Таврійське"
 }
 ]
 }
