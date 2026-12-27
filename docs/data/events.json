@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T15:10:21Z",
+"updated":"2026-12-27T15:15:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -122697,6 +122697,35 @@
 "url":"https://t.me/suspilneodesa/85118",
 "text":"❗️Знову вибух в Ізмаїлі",
 "role":"regional",
+"media":null,
+"thumb":null,
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/249731/zaporizhzhia",
+"first_t":"2026-12-27T15:12:25+00:00",
+"last_t":"2026-12-27T15:12:25+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":249731,
+"t":"2026-12-27T15:12:25+00:00",
+"url":"https://t.me/operatyvnohlep/249731",
+"text":"Вибух був",
+"role":"local",
 "media":null,
 "thumb":null,
 "heard":true
