@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:20:23Z",
+"updated":"2026-12-27T13:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6396,60 +6396,6 @@
 "text":"💣 КАБи на Харківщину."
 },
 {
-"t":"2026-12-20T13:20:39+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212092",
-"text":"Ще один реактивний з Херсонщини на Дніпрорудне"
-},
-{
-"t":"2026-12-20T13:22:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245110",
-"text":"«Молнія» руслом на Гребний"
-},
-{
-"t":"2026-12-20T13:23:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212094",
-"text":"Невстановлений БпЛА західніше Кушугума"
-},
-{
-"t":"2026-12-20T13:23:14+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106656",
-"text":"🛵Миколаївщина - БпЛА на/повз Кульбакине курсом на Миколаїв"
-},
-{
 "t":"2026-12-20T13:23:46+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -6462,48 +6408,6 @@
 ],
 "url":"https://t.me/kpszsu/106657",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-20T13:24:31+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106658",
-"text":"🏍 Чернігів: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-20T13:24:45+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81177",
-"text":"БпЛА на/повз Кульбакине курсом на Миколаїв — ПС"
-},
-{
-"t":"2026-12-20T13:25:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245112",
-"text":"Піски/Космос – уважно по FPV"
 },
 {
 "t":"2026-12-20T13:26:39+00:00",
@@ -62374,6 +62278,18 @@
 ],
 "url":"https://t.me/kpszsu/108005",
 "text":"🏍 Київ: Реактивний БпЛА курсом на Дарницю."
+},
+{
+"t":"2026-12-27T13:22:07+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82136",
+"text":"Покровка. Троїцьке другий залітає реактивний з Березівського району\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
