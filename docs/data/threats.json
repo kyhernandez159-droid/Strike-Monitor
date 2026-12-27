@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T12:05:21Z",
+"updated":"2026-12-27T12:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6380,48 +6380,6 @@
 ],
 "url":"https://t.me/kpszsu/106644",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-20T12:07:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212060",
-"text":"БпЛА Піски"
-},
-{
-"t":"2026-12-20T12:07:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245066",
-"text":"«Молнія» між Островом та Дубовкою"
-},
-{
-"t":"2026-12-20T12:09:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245071",
-"text":"«Молнія» Ліве"
 },
 {
 "t":"2026-12-20T12:10:41+00:00",
@@ -62219,6 +62177,18 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78414",
 "text":"БпЛА через Кіровоградщину курсом на Умань, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-27T12:07:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82075",
+"text":"2й, реактивний залітає Ряснопіль, курс попереднього\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
