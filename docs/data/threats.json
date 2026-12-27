@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:40:20Z",
+"updated":"2026-12-27T11:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6366,20 +6366,6 @@
 ],
 "url":"https://t.me/info_zp/179672",
 "text":"❗️Ще пуски КАБ, уважно, Запоріжжя!"
-},
-{
-"t":"2026-12-20T11:41:43+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106641",
-"text":"🏍 Реактивний БпЛА курсом на Кривий Ріг."
 },
 {
 "t":"2026-12-20T11:49:22+00:00",
@@ -62047,6 +62033,116 @@
 ],
 "url":"https://t.me/kpszsu/107973",
 "text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-27T11:40:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217681",
+"text":"КАБи пролітають Зарічне\nКурс Щасливе"
+},
+{
+"t":"2026-12-27T11:40:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217683",
+"text":"КАБи падають"
+},
+{
+"t":"2026-12-27T11:40:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249590",
+"text":"Наближення КАБів до Зарічне/Жовтеньке"
+},
+{
+"t":"2026-12-27T11:40:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180684",
+"text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто — ПС"
+},
+{
+"t":"2026-12-27T11:43:29+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107974",
+"text":"🏍 Вінниччина: реактивні БпЛА курсом на Козятин"
+},
+{
+"t":"2026-12-27T11:44:36+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107975",
+"text":"🏍 Реактивні  БпЛА з Чорного моря курсом на Миколаївщину (Очаків)"
+},
+{
+"t":"2026-12-27T11:43:40+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/exilenova_plus/36409",
+"text":"На окупованій російськими військами Брянщині вночі відбувалась двіжуха, літали ракети.\n\nМісцеві чомусь не задоволені зустрічати балістику звідти, звідки її запу"
+},
+{
+"t":"2026-12-27T11:42:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82058",
+"text":"На Очаків 2рш \nТри реактивних в морі кружать✈️"
 }
 ]
 }
