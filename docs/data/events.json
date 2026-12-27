@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:55:19Z",
+"updated":"2026-12-27T08:56:17Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -120034,6 +120034,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1470442,
+"t":"2026-12-27T08:52:24Z",
+"url":"https://suspilne.media/poltava/1470442-rosijskij-bpla-vluciv-u-patipoverhivku-v-kremencuci-so-vidomo/",
+"text":"Російський БпЛА влучив у п'ятиповерхівку в Кременчуці: що відомо. У Кременчуці російський безпілотник влучив у житловий будинок. Унаслідок удару зруйновані четвертий і п'ятий поверхи, виникла пожежа. Нині відомо про одного травмованого. Про це у своєму Telegram-каналі повідомив начальник Полтавс",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -120042,7 +120052,7 @@
 "official":[
 "poltavskaoda"
 ],
-"sources":6
+"sources":7
 }
 }
 ]
