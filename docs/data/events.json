@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:20:23Z",
+"updated":"2026-12-27T06:25:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -117974,6 +117974,18 @@
 "thumb":null,
 "followup":true,
 "late":true
+},
+{
+"ch":"suspilnedonbas",
+"id":48087,
+"t":"2026-12-27T06:20:56+00:00",
+"url":"https://t.me/suspilnedonbas/48087",
+"text":"Уранці 27 грудня російські війська атакували центральну частину Слов’янська, ймовірно, керованими авіабомбами. Напередодні ввечері окупанти влучили у багатоповерхівку в мікрорайоні Залізничний, зруйнувавши два під’їзди. Відомо про одного загиблого та п’ятьох поранених, під завалами можуть залишатися люди, повідомив начальник МВА Лях.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true,
+"late":true
 }
 ],
 "district":null,
@@ -117982,9 +117994,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":4
+"sources":5
 },
-"followups":4
+"followups":5
 },
 {
 "id":"suspilnelviv/30958/lviv",
@@ -119063,16 +119075,35 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":180653,
+"t":"2026-12-27T06:21:53+00:00",
+"url":"https://t.me/info_zp/180653",
+"text":"❤️‍🩹 Наслідки ворожих ударів по Хортицькому району Запоріжжя\n\nВідео: 5 Редакція\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/WlC1GgSwiP3SgRlFJb17cAmV9pZ1cOue6IV5VLIwBD0sWnSjxx9zOmqalE97nMRKgRxM1s7CqXpE0cjn3YDkD4Ge_ixiAQ_7fjEnuyMnXs8EG4FQ5g4GdfZW4aRugjADmhgmP9pWMu1su8VgnSv0iG8HH7DZ7Um8IxeRyJzCWlH7oEZuW9WUGW9uhFkwqgwhtu7em6GdFPORcizwhMzSfr0GxrtxdKTGQeRL5kRZt95LJsN-a0ZoxzToBHgLSLyddUct1anpn_tcIsB5s6QDAuIXPt4bXC3i3DvwLRMrvEQWk0krLN1I9cGmpfoKuba_HSISQ0BJO2EqKBZGwVkqHA",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
-"confirm":{}
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnenews/81701/region:Ivano-Frankivsk",
 "first_t":"2026-12-27T06:17:39+00:00",
-"last_t":"2026-12-27T06:17:39+00:00",
+"last_t":"2026-12-27T06:21:17+00:00",
 "place_key":"region:Ivano-Frankivsk",
 "city":null,
 "region":"Ivano-Frankivsk",
@@ -119098,6 +119129,17 @@
 "lon":25.045
 },
 "heard":true
+},
+{
+"ch":"vchasnoua",
+"id":166854,
+"t":"2026-12-27T06:21:17+00:00",
+"url":"https://t.me/vchasnoua/166854",
+"text":"❗️На Івано-Франківщині вибухи",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/WjRKMNxo1KYWtXNAt2QQBjpmBxvyFi01uOLEYPWYUyg9EZvQYfLUT9zUWFfr5sRce_QLSlHNplr1LEdG3bbaJiO_Ka90EQoQGVcXVs0YEL-yMvlk4oMAeyQVtcblPw80ImBARZyhJ0iG3uEv0tXrAgR6WLzu6AmIFu6ueCd7TJIlo7KJ6VbZU8GdYh6QZZZdJvUdSLgdbxr-E7ZGzSAcYdPTT0PYUs6VsU-JQj2F0CtWcA6sU6U5dsE2V1oO8gZ3-73O49DqrIktX4eRXYS0ZYKBsl-xdOHenkhFbPjukWBFfNp2ufprzwiY6szX5oxIbRvWPUcjjJ1FXv_sJ-0xjw.jpg",
+"heard":true
 }
 ],
 "district":null,
@@ -119107,7 +119149,9 @@
 "lat":48.54,
 "lon":25.045
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"dsns_telegram/84076/region:Kharkiv",

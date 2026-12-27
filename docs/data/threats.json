@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:20:23Z",
+"updated":"2026-12-27T06:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,74 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T06:22:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106596",
-"text":"🏍 Реактивні БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-20T06:22:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106597",
-"text":"🏍 Одещина: Реактивний БпЛА курсом на Татарбунари."
-},
-{
-"t":"2026-12-20T06:23:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211561",
-"text":"Ще один реактивний з півночі на Скелювате"
-},
-{
-"t":"2026-12-20T06:23:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66474",
-"text":"Реактивні БпЛА над Запоріжжям – Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-20T06:24:05+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Fastiv",
-"lat":50.076,
-"lon":29.918,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106598",
-"text":"🛵 Київщина: БпЛА курсом на Фастів, Кагарлик."
 },
 {
 "t":"2026-12-20T06:25:35+00:00",
@@ -61070,6 +61002,18 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81718",
 "text":"НАГАДУВАННЯ ДВА РЕАКТИВНИХ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T06:22:02+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81735",
+"text":"НАГАДУВАННЯ ЗАЛИШИВСЯ ОДИН РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
