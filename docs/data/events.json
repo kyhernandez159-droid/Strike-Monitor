@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:10:23Z",
+"updated":"2026-12-27T06:15:20Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -118962,6 +118962,38 @@
 "url":"https://t.me/suspilnecherkasy/78393",
 "text":"ППО знешкодила 192 з 229 ударних дронів, які Росія запустила по Україні вночі. Про це повідомили у Повітряних силах.\n\nВлучання безпілотників зафіксували на 24 локаціях, у девʼяти місцях впали уламки або збиті БпЛА.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/249469/zaporizhzhia",
+"first_t":"2026-12-27T06:13:17+00:00",
+"last_t":"2026-12-27T06:13:17+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"industry"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":249469,
+"t":"2026-12-27T06:13:17+00:00",
+"url":"https://t.me/operatyvnohlep/249469",
+"text":"У Сербії збили безпілотник у «червоній зоні» навколо оборонного заводу Prva iskra.\n\nУ виданні Blic нагадали, що після вибуху в Баричі Міністерство внутрішніх справ Сербії закликало знімальні групи та всіх інших операторів безпілотників утриматися від запусків дронів у цьому районі\n\n@operatyvnohlep",
+"role":"local",
 "media":null,
 "thumb":null
 }

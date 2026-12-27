@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:10:23Z",
+"updated":"2026-12-27T06:15:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,18 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T06:13:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211544",
-"text":"Реактивний із заходу до Томаківки"
 },
 {
 "t":"2026-12-20T06:15:45+00:00",
@@ -61010,6 +60998,90 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81695",
 "text":"Південне реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T06:10:37+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107863",
+"text":"🏍 Реактивний БпЛА повз Маневичі на Волині, курс на Ковель."
+},
+{
+"t":"2026-12-27T06:11:27+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107864",
+"text":"🏍 Реактивні БпЛА на Одещину/Миколаївщину з моря."
+},
+{
+"t":"2026-12-27T06:11:27+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107864",
+"text":"🏍 Реактивні БпЛА на Одещину/Миколаївщину з моря."
+},
+{
+"t":"2026-12-27T06:13:05+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81391",
+"text":"Реактивні БпЛА на Одещину/Миколаївщину з моря — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-27T06:13:05+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81391",
+"text":"Реактивні БпЛА на Одещину/Миколаївщину з моря — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-27T06:13:28+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/166852",
+"text":"💥Українські ракети вдарили по заводу «Електродеталь» у Брянській області рф\n\nПідприємство в Карачеві атакували ракетами «Фламінго», «Нептун» та балістикою FP-7."
 }
 ]
 }
