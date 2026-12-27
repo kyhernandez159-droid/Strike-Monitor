@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T17:15:23Z",
+"updated":"2026-12-27T17:20:26Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -123773,7 +123773,7 @@
 {
 "id":"operatyvnohlep/249924/zaporizhzhia",
 "first_t":"2026-12-27T17:05:56+00:00",
-"last_t":"2026-12-27T17:10:10+00:00",
+"last_t":"2026-12-27T17:18:12+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -123852,6 +123852,22 @@
 "lat":47.8389,
 "lon":35.1235
 }
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":217957,
+"t":"2026-12-27T17:18:12+00:00",
+"url":"https://t.me/eyes_everywhere_ua/217957",
+"text":"До трьох зросла кількість поранених через ворожу атаку на Вознесенівський район Запоріжжя",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 }
 ],
 "district":"Voznesenivskyi",
@@ -123862,7 +123878,7 @@
 "lon":35.1235
 },
 "confirm":{
-"sources":5
+"sources":6
 }
 }
 ]

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T17:15:23Z",
+"updated":"2026-12-27T17:20:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,20 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T17:16:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245308",
-"text":"FPV пішов на Набережну"
 },
 {
 "t":"2026-12-20T17:20:00+00:00",
@@ -62889,6 +62875,68 @@
 ],
 "url":"https://t.me/kpszsu/108073",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
+},
+{
+"t":"2026-12-27T17:17:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217956",
+"text":"Реактивні:\n1 на Михайлівку\n1 на Омельник"
+},
+{
+"t":"2026-12-27T17:16:11+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108074",
+"text":"🏍 Миколаївщина: Реактивні БпЛА курсом на Миколаївку, Токарівку."
+},
+{
+"t":"2026-12-27T17:17:08+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82460",
+"text":"З Миколаєва реактивний на Василівку\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T17:19:03+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82464",
+"text":"З первомайського району на Криве озеро один реактивний ще плюс\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T17:20:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82469",
+"text":"НАГАДУВАННЯ ПОДІЛЬСЬКИЙ РАЙОН ДВА РЕАКТИВНИХ\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
