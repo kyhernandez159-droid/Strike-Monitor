@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T23:45:23Z",
+"updated":"2026-12-27T23:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6688,18 +6688,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212519",
 "text":"Поки без нових пусків КАБ"
-},
-{
-"t":"2026-12-20T23:49:49+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78574",
-"text":"На цю хвилину два реактивних в морі\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-20T23:54:01+00:00",
@@ -64343,6 +64331,54 @@
 ],
 "url":"https://t.me/kpszsu/108163",
 "text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-27T23:45:05+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218255",
+"text":"Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-27T23:47:30+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218259",
+"text":"Ще Реактивний з Дніпропетровщини на Софіївку"
+},
+{
+"t":"2026-12-27T23:49:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218261",
+"text":"Реактивний повертається на Августинівку"
+},
+{
+"t":"2026-12-27T23:47:37+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82841",
+"text":"Новий реактивний на Вилкове\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
