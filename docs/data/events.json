@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T20:40:23Z",
+"updated":"2026-12-27T20:45:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -124853,6 +124853,47 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"eyes_everywhere_ua/218168/zaporizhzhia",
+"first_t":"2026-12-27T20:42:55+00:00",
+"last_t":"2026-12-27T20:42:55+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":218168,
+"t":"2026-12-27T20:42:55+00:00",
+"url":"https://t.me/eyes_everywhere_ua/218168",
+"text":"Кацапський реактив ударив по цивільним будинками в Шевченківському районі Запоріжжя",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/HD4aNeb_cidnKLMvDsylpVU3H2Qg6yaEJOXXbNoSzlVaiIUS3wNj-I8r0XNsWxwc_x_nx4QU56l_dzC2URuWD5QjJOsE1vHhhKM3VjK-eJASBl7Tu2adejjtELeSQJmj9ikdcs5sfr720924Sq8tVOmjY5xRiVOtCFPI3PKOt26L3GumuCVDSqcibNZAobSIka7tNAI9IpWRCIe27jKaZdG3IiSy0PI2h7C9UPVFA8j-bpAy8xExCwihjBRRY0OUHu3J2xdhUgcbOJSqeYTL8hpomA1_RA8vmZIn9RHEA5ChF820lM4mZn_Ie9S3ytgB1GJD3nnyEDtVt9eVRMir2A",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+}
+],
+"district":"Shevchenkivskyi",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+},
+"confirm":{}
 }
 ]
 }
