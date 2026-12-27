@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:15:22Z",
+"updated":"2026-12-27T13:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62318,6 +62318,62 @@
 ],
 "url":"https://t.me/kpszsu/108001",
 "text":"🏍 Київ: Реактивний БпЛА курсом на Оболонь."
+},
+{
+"t":"2026-12-27T13:15:54+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108002",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Троєщину"
+},
+{
+"t":"2026-12-27T13:16:43+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108003",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Боярку/Вишневе."
+},
+{
+"t":"2026-12-27T13:18:21+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108004",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Лісовий масив."
+},
+{
+"t":"2026-12-27T13:19:35+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108005",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Дарницю."
 }
 ]
 }
