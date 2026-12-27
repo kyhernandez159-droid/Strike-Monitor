@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:10:23Z",
+"updated":"2026-12-27T16:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,32 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:11:57+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78492",
-"text":"⚠️Гвардейск⚠️ \n18:50 если к нам \n(Реактивные 6шт)\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-20T16:13:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245221",
-"text":"Ще 1 FPV локаційно на Дослідну/Космос"
 },
 {
 "t":"2026-12-20T16:20:03+00:00",
@@ -62864,6 +62838,100 @@
 ],
 "url":"https://t.me/kpszsu/108057",
 "text":"🏍 Київ: Реактивний БпЛА курсом на Печерськ."
+},
+{
+"t":"2026-12-27T16:11:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217881",
+"text":"Реактивні:\n1 Новотавричеське\n1 Степне\n1 Канівське"
+},
+{
+"t":"2026-12-27T16:10:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249828",
+"text":"КАБи повз Одарівку на Кущове/Щасливк"
+},
+{
+"t":"2026-12-27T16:11:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249830",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-27T16:11:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108058",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Оболонь."
+},
+{
+"t":"2026-12-27T16:13:18+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108059",
+"text":"🏍 Одещина: Реактивний БпЛА з акваторії Чорного моря, курсом на Лиманку."
+},
+{
+"t":"2026-12-27T16:14:23+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108060",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Троєщину."
+},
+{
+"t":"2026-12-27T16:14:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82279",
+"text":"Приморське реактивний"
 }
 ]
 }
