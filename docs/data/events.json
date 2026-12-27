@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T14:15:23Z",
+"updated":"2026-12-27T14:20:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -121690,7 +121690,9 @@
 "country":"UA",
 "lat":46.975,
 "lon":31.995,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -121713,13 +121715,36 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnemykolaiv",
+"id":81423,
+"t":"2026-12-27T14:17:21+00:00",
+"url":"https://t.me/suspilnemykolaiv/81423",
+"text":"❗️Армія РФ атакувала два райони Миколаєва вдень 27 грудня, повідомив міський голова Олександр Сєнкевич. \n\nВ одному районі виникла пожежа у квартирі. В іншому було пошкоджено трамвай, де перебували пасажири, а також житловий будинок.\n\n\"Серед наслідків цієї атаки — загибель вагітної жінки\". \n\nЄ травмовані. Інформація щодо їхнього стану уточнюється.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
+},
+{
+"ch":"suspilnemykolaiv",
+"id":81424,
+"t":"2026-12-27T14:20:18+00:00",
+"url":"https://t.me/suspilnemykolaiv/81424",
+"text":"Фото наслідків влучання в одному з районів Миколаєва.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/GLK_v22UEn8jm1Q8br_N3aelSy22V04jeJq-x7sLrUDUKV31LHnTuLAcsh_z9chItu1JbrhYEvv9f54oepDC13oPwKYPVy9scPpvYpJk3XGZQHklfS65ZM_LHdgXUkTePQ6Sy6WfwF5rLQv79O9jc6abZSmDar7r2fhpLik9GCSL1SlTZRWjCLXFbMCXFx4x94NygTTutFC1dSJjiTenz0vMSKwl1j404oi4Ui4-cWUrLGywmn4I8aRCXrqfC4aHhi7FW-iJPqCbe3vVFCpGkidcg4zhXsYzMq6UEN5nuUc-hg2SRPb7fXzNqiZBtpGx3DaRTN7XPL_FFQcCBJBYfw.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
 "sources":2
-}
+},
+"followups":2
 },
 {
 "id":"astrapress/135034/belgorod",
