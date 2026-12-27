@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T02:15:14Z",
+"updated":"2026-12-27T02:16:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5850,20 +5850,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244572",
 "text":"Пуск КАБ на Таврійське/сусідів"
-},
-{
-"t":"2026-12-20T02:15:52+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106550",
-"text":"🛵 БпЛА курсом на Черкаси."
 },
 {
 "t":"2026-12-20T02:16:27+00:00",
@@ -61728,6 +61714,20 @@
 ],
 "url":"https://t.me/kpszsu/107821",
 "text":"🚀КАБи на Донеччину."
+},
+{
+"t":"2026-12-27T02:15:49+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107822",
+"text":"🏍 Реактивний БпЛА на Кривий Ріг."
 }
 ]
 }
