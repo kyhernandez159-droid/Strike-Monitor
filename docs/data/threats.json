@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:40:35Z",
+"updated":"2026-12-27T07:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6060,70 +6060,6 @@
 ],
 "url":"https://t.me/info_zp/179628",
 "text":"💩 російські покидьки-пілоти бомбардують Україну — і вихваляються цим\n\nЖурналісти «Телебачення Торонто» разом з OCCRP встановили, хто веде популярні блоги двох р"
-},
-{
-"t":"2026-12-20T07:41:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211690",
-"text":"Невстановлений БпЛА західніше Кушугума"
-},
-{
-"t":"2026-12-20T07:42:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211692",
-"text":"Виліз реактивний над руслом курс на Біленьке"
-},
-{
-"t":"2026-12-20T07:43:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244845",
-"text":"Локаційно 🏍 БпЛА на Лисогірку"
-},
-{
-"t":"2026-12-20T07:43:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211693",
-"text":"Виліз реактивний від Лисогірки курс Розумівка"
-},
-{
-"t":"2026-12-20T07:45:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211696",
-"text":"Новий реактивний з Донецька на Пологи"
 },
 {
 "t":"2026-12-20T07:48:39+00:00",
@@ -60728,6 +60664,46 @@
 ],
 "url":"https://t.me/kpszsu/107896",
 "text":"🏍 Реактивний  БпЛА з Чорного моря курсом на Одещину (Південне)"
+},
+{
+"t":"2026-12-27T07:44:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217529",
+"text":"Реактивний підлітає до Василівки курс наразі Дніпрорудне"
+},
+{
+"t":"2026-12-27T07:44:25+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107897",
+"text":"🏍 Черкащина: реактивний БпЛА у напрямку Лисянки."
+},
+{
+"t":"2026-12-27T07:42:36+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/astrapress/135023",
+"text":"Власти Брянской области подтвердили ракетный удар по Карачеву: ранены три человека. О заводе «Электродеталь» губернатор не упомянул\n\nГубернатор Брянской области"
 }
 ]
 }
