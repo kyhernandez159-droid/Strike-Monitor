@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:05:38Z",
+"updated":"2026-12-27T06:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6046,44 +6046,6 @@
 ],
 "url":"https://t.me/kpszsu/106572",
 "text":"💣 КАБи на Сумщину"
-},
-{
-"t":"2026-12-20T06:07:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211539",
-"text":"2х реактивних з Донецька курсом на Пологи"
-},
-{
-"t":"2026-12-20T06:07:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211540",
-"text":"Реактивний від Гуляйполе курсом на Токмак"
-},
-{
-"t":"2026-12-20T06:09:56+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56849",
-"text":"БпЛА курсом на Решетилівку. Про це повідомили Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-20T06:13:45+00:00",
@@ -60994,6 +60956,60 @@
 ],
 "url":"https://t.me/vchasnoua/166850",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2026-12-27T06:05:43+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107855",
+"text":"🏍 Реактивний БпЛА на Кропивницький."
+},
+{
+"t":"2026-12-27T06:06:34+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107856",
+"text":"🏍 Реактивні БпЛА на Лубни з півночі на Полтавщині."
+},
+{
+"t":"2026-12-27T06:07:21+00:00",
+"region":"Ivano-Frankivsk",
+"country":"UA",
+"city":null,
+"lat":48.7,
+"lon":24.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107857",
+"text":"🏍 Реактивний БпЛА на Коломию зі сходу на Івано-Франківщині."
+},
+{
+"t":"2026-12-27T06:08:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81695",
+"text":"Південне реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
