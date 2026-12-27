@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:45:22Z",
+"updated":"2026-12-27T13:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6408,32 +6408,6 @@
 ],
 "url":"https://t.me/kpszsu/106657",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-20T13:46:56+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/chernigivskaODA/33435",
-"text":"Дуже заслуговують на відзначення наші українські Сили оборони та безпеки і за стабільну ситуацію на фронті – стабільне ураження окупанта, – і за далекобійні сан"
-},
-{
-"t":"2026-12-20T13:49:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212119",
-"text":"Реактивний від Миролюбівки на Вільнянськ"
 },
 {
 "t":"2026-12-20T13:50:27+00:00",
@@ -62332,6 +62306,76 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109406",
 "text":"КАБи на Харківщину — Повітряні сли"
+},
+{
+"t":"2026-12-27T13:47:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249649",
+"text":"Група КАБів на Терсянку/Новомиколаївку"
+},
+{
+"t":"2026-12-27T13:45:18+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108011",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Тетіїв."
+},
+{
+"t":"2026-12-27T13:46:07+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108012",
+"text":"🏍 Львівщина: Реактивний БпЛА курсом на Добротвір."
+},
+{
+"t":"2026-12-27T13:47:58+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108013",
+"text":"🏍 Реактивний БпЛА курсом на Київ з півдня."
+},
+{
+"t":"2026-12-27T13:48:31+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23667",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 }
 ]
 }
