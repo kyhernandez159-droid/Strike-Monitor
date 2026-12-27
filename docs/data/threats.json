@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:05:18Z",
+"updated":"2026-12-27T16:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,30 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:07:22+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212261",
-"text":"Реактивні:\n2 з півдня до Дніпрорудного\n1 від т.о. Донеччини у бік Гуляйполя"
-},
-{
-"t":"2026-12-20T16:08:25+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78491",
-"text":"Напоминаю он один реактивный летает очень быстро ,аккуратно❗️"
 },
 {
 "t":"2026-12-20T16:11:57+00:00",
@@ -62764,6 +62740,130 @@
 ],
 "url":"https://t.me/suspilnelviv/30965",
 "text":"Реактивні БпЛА курсом на Кам’янку-Бузьку, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-27T16:06:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217871",
+"text":"Пуск КАБів в напрямку Комишувахи"
+},
+{
+"t":"2026-12-27T16:07:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217873",
+"text":"Реактивні:\n1 Мостозагін\n1 на Богатирівку\n1 Біленьке"
+},
+{
+"t":"2026-12-27T16:07:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217874",
+"text":"КАБи пролітають поблизу Оріхова курсом на Таврійське"
+},
+{
+"t":"2026-12-27T16:09:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217877",
+"text":"КАБи далі на Жовту Кручу"
+},
+{
+"t":"2026-12-27T16:05:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249820",
+"text":"Пуски КАБів на Комишуваху/Щасливе"
+},
+{
+"t":"2026-12-27T16:05:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180706",
+"text":"❗️загроза КАБ"
+},
+{
+"t":"2026-12-27T16:06:02+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108055",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Пущу-Водицю."
+},
+{
+"t":"2026-12-27T16:08:37+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108056",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Жуляни."
+},
+{
+"t":"2026-12-27T16:10:13+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108057",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Печерськ."
 }
 ]
 }
