@@ -5,7 +5,7 @@
 "info_zp":180640,
 "suspilnezaporizhzhya":66805,
 "yuzhny_front_ZOV":29208,
-"kpszsu":107838,
+"kpszsu":107840,
 "suspilnenews":81695,
 "astrapress":135014,
 "zoda_gov_ua":70400,
@@ -365,8 +365,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T04:25:22Z",
-"errors":[],
+"last_run":"2026-12-27T04:30:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-27T03:35:21Z",
 "archive_queue":[],
 "archived":{
