@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T09:30:26Z",
+"updated":"2026-12-27T09:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61381,6 +61381,62 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81410",
 "text":"Реактивні БпЛА курсом на Токарівку — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-27T09:33:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217600",
+"text":"Пуск КАБів з під східних околиць Токмаку в напрямку Юрківка"
+},
+{
+"t":"2026-12-27T09:30:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249527",
+"text":"Піски/Космос – уважно по FPV"
+},
+{
+"t":"2026-12-27T09:33:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249530",
+"text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-27T09:33:22+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107940",
+"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 }
 ]
 }
