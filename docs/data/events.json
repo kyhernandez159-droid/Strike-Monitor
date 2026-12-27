@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T10:10:24Z",
+"updated":"2026-12-27T10:15:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -120659,7 +120659,7 @@
 {
 "id":"suspilnepoltava/57040/kremenchuk",
 "first_t":"2026-12-27T10:07:17+00:00",
-"last_t":"2026-12-27T10:07:17+00:00",
+"last_t":"2026-12-27T10:15:03+00:00",
 "place_key":"kremenchuk",
 "city":"Kremenchuk",
 "region":"Poltava",
@@ -120678,11 +120678,23 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"vchasnoua",
+"id":166889,
+"t":"2026-12-27T10:15:03+00:00",
+"url":"https://t.me/vchasnoua/166889",
+"text":"🕯Через удар по Кременчуку загинула людина\n\nЩе четверо людей отримали поранення. Їм надається вся необхідна медична допомога.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/RnKjMxcLEgW63nu4OBzypgVe11KBdcVC-MNMYkNo51Lceh4ezqpoPkmtogYsWie2eSNSM-OZ-o8i51zWz3xvbpS3smyWnNDcrldWkF9rX-2Wv0_P41vnaRsNBLqWG1r0FR-1k6Ni7csIzzRNUksq4UPVGtjFSo0fhQ2g2a4vXCSBvIpYEtkknN6nz-cl04LL_6vwdihfd6tkhNIBS4a0kCYFz_Jx5buYC_MSL_4UZwACoEGZHCFSiVJlQPzsj6e0ITngIFdkqf641yf06l0V_tFMHFGFboPtY5r9cfkmcEAaZBnPRZjXmN7kgHhOETN3v5t2erov2nm_oAxleJ82ZA"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
