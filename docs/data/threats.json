@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T00:00:32Z",
+"updated":"2026-12-27T00:05:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5766,18 +5766,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244458",
 "text":"1 на Оріхів \n1 на Кушугум \n\nГрупа КАБ на Новомиколаївку/Софіївку"
-},
-{
-"t":"2026-12-20T00:02:23+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211250",
-"text":"Реактивний з Донеччини на Пологи"
 },
 {
 "t":"2026-12-20T00:11:20+00:00",
@@ -61766,6 +61754,30 @@
 ],
 "url":"https://t.me/operatyvnohlep/249397",
 "text":"Відео пуску балістичної ракети FP-7, яка, ймовірно, уразила у Карачевський завод «Електродеталь» у Брянській області\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-27T00:01:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217439",
+"text":"Реактивний виліз на Піски!"
+},
+{
+"t":"2026-12-27T00:02:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/249404",
+"text":"ВХ \n\nЩе реактивний над Пісками"
 }
 ]
 }
