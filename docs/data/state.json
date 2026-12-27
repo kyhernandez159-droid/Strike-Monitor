@@ -1,18 +1,18 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217985,
-"operatyvnohlep":249972,
-"info_zp":180712,
-"suspilnezaporizhzhya":66832,
+"eyes_everywhere_ua":217989,
+"operatyvnohlep":249978,
+"info_zp":180713,
+"suspilnezaporizhzhya":66833,
 "yuzhny_front_ZOV":29225,
-"kpszsu":108085,
+"kpszsu":108087,
 "suspilnenews":81733,
 "astrapress":135065,
 "zoda_gov_ua":70406,
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
 "odeskaODA":23404,
-"VA_Kyiv":23673,
+"VA_Kyiv":23674,
 "chernigivskaODA":33499,
 "khersonskaODA":74252,
 "dsns_telegram":84143,
@@ -24,7 +24,7 @@
 "gusev_36":8323,
 "exilenova_plus":36433,
 "bazabazon":52042,
-"shot_shot":103653,
+"shot_shot":103656,
 "suspilne_kharkiv":109411,
 "kharkivlife":164080,
 "ihor_terekhov":5247,
@@ -44,14 +44,14 @@
 "belgorod01":107022,
 "kurskadm":114770,
 "ivan_fedorov_zp":49586,
-"prozaporizhzhia":5743,
+"prozaporizhzhia":5744,
 "AMK_Mapping":42582,
 "GeneralStaffZSU":43300,
 "Sumy_news_ODA":46248,
 "VadymFilashkin":20364,
 "suspilnedonbas":48119,
 "vchasnoua":166922,
-"kirovohradskaODA":55111,
+"kirovohradskaODA":55113,
 "robert_magyar":3093,
 "usf_army":2748,
 "ab3army":7781,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T17:53:51Z",
+"last_t":"2026-12-27T17:58:15Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -99,7 +99,10 @@
 "operatyvnohlep/249924/zaporizhzhia",
 "operatyvnohlep/249947/zaporizhzhia",
 "operatyvnohlep/249951/zaporizhzhia",
-"operatyvnohlep/249971/zaporizhzhia"
+"operatyvnohlep/249971/zaporizhzhia",
+"operatyvnohlep/249976/zaporizhzhia",
+"operatyvnohlep/249977/zaporizhzhia",
+"suspilnezaporizhzhya/66833/region:Zaporizhzhia"
 ],
 "alerted_at":"2026-12-27T07:00:30Z",
 "updates_sent":[]
@@ -374,8 +377,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T17:55:28Z",
-"errors":[],
+"last_run":"2026-12-27T18:00:27Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-27T17:15:23Z",
 "archive_queue":[],
 "archived":{
@@ -1363,6 +1368,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-27T17:54:59+00:00",
 "region":"Dnipropetrovsk"
+},
+"їмдужепотрібнабулацятрубамизробиливсещобвонитудинепролізлибійці253ошпарейпровелиопераціютрубаорбанзаблокуваливиходимагістральногогазогонупоб":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-27T17:57:10+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
