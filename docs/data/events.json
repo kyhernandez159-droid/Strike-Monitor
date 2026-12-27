@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T22:00:30Z",
+"updated":"2026-12-27T22:05:18Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125071,6 +125071,98 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/218195/zaporizhzhia",
+"first_t":"2026-12-27T22:00:57+00:00",
+"last_t":"2026-12-27T22:03:54+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":218195,
+"t":"2026-12-27T22:03:54+00:00",
+"url":"https://t.me/eyes_everywhere_ua/218195",
+"text":"70-річна жінка поранена внаслідок ворожого удару по Шевченківському району Запоріжжя\n\nЗа оцінками медиків, поранення легкі. Жінці надали всю необхідну допомогу.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/MG_cXsw1N3qxn9VaWBDb0qoWh4sKKw5imf8Q2tt57ZmcmjRAtmIto1T5hNTr-yd1b0CL5sxiJ0492Fuvwo7RqKFM8tlsI7QC9laZrpJKZSAz4TExTrWn6_9FnfshiBcYKA1MsbbbeRPme9N16Mkz6KFzodW4rjt4G1hn_EIw_a3Kk4ztP6_gl5m2UACBUQ6PlM8rd3PrYrt2akdIJHKfIUi-5XlrtwDm_Uc0humEh7iTypKIFcjHuh_UV_7W20xoP63yS-fyffTDqLIQO4u34k1Gpaz0KhmvnfRu4w7aRlWz9aYpqy2OZ0K7syxx9YpBLOpDLwakB7S6XB7xhzWI3w.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+},
+{
+"ch":"info_zp",
+"id":180727,
+"t":"2026-12-27T22:02:58+00:00",
+"url":"https://t.me/info_zp/180727",
+"text":"❗ 70-річна жінка поранена внаслідок ворожого удару по Шевченківському району Запоріжжя, - ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/gW_bMVE8UrsuaPu5xm4ybhLs7v9qtKaEBZGVFIlLUgMcAmOpp7A6WqcvHDT85rILJRNNUBNSql77HtHf62-Tif1JDgpyV9KIkO0imkOszOaSM2F1H2rh-0nj9DpJcZUdbIFCe2ZmcunTsnIWSQlM8bUNMrS2U5VxxI4BFDilo0bMMib8sjw4NbUn-oZfVHM_oFebgYPh9x7pv4KUJbnQCpXC4cIWXCu2VuY669gY-SXoNFDgC6qSjwQpzgLO3fxjpGeaUIm9T1BqWPCDFhYyfQiNSflacRshw30pOSJD9oXrebAKpjKgUtietKPSqreGknJrBEss6gzTJ0SXUP961A.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+},
+{
+"ch":"zoda_gov_ua",
+"id":70407,
+"t":"2026-12-27T22:00:57+00:00",
+"url":"https://t.me/zoda_gov_ua/70407",
+"text":"70-річна жінка поранена внаслідок ворожого удару по Шевченківському району Запоріжжя\n\nЗа оцінками медиків, поранення легкі. Жінці надали всю необхідну допомогу.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/hROsqjSeWPYDfv5hDKXvfJCtSloNTXlHw3D99CH2gu_4OAenM2bJOjNDfFWOBEnWX2IKs-dbQqUG-Pks3UmcrIvA7ql5dMREYTY9mK95rQr-NZLsNxU_IXdMk7vEkqcZsIk0dSshmFRiH7aht4a5pmSo6v0Z5slvssvMZpDMBeOAJnDDIio11k3HAlWr95xCuBENk0swgHlV5Bd2IznGeCmLK9x86Jj1V3ffjfBnxqIGi7BnTI5ejD8UO3uR3zp8Pb0X6hL5qRRUIqV9LReiJjJ6rIJ0XVEyfQdVlVl9QuSjnXwzMbkUuFhsug2LmgUGzh8Elf-UjpKTLnAfP0ixSw.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5746,
+"t":"2026-12-27T22:02:17+00:00",
+"url":"https://t.me/ProZaporizhzhia/5746",
+"text":"70-річна жінка поранена внаслідок ворожого удару по Шевченківському району Запоріжжя – ОВА\n\nЗа оцінками медиків, поранення легкі. Жінці надали всю необхідну допомогу.\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/d-QzyU3Jpx65rDA_pE7pO32HYAd4iFpK1nMqwVnIdd4jylcINGSAzkarvwGxaFwlUQYJehzD7Ke099sKaFqyN9X0-BakT-b9o1RbXfkizsKor3vZmGG9VS-0atjjh8Cg-H2HcGtU9ogQ9RjeTNTLQLEbRY4hlAM2jbhWONvvg-FZ8su4gWQeQIWBqBTQTxVjAP-8YSIO7l1QT-X6O1Y5b5MDllGfYMEvy6NUApnlMo8DESg8K5QUzzR6XBjfTaX2APbYY04jQ-AGwzEAWZatW7R9i4AKUBmELyPs8Ctc7f7k6mx5XCrwbVlnOOhRAvzTBm9uQywHJ11brfEHegAE3A.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+}
+],
+"district":"Shevchenkivskyi",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+},
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":4
+}
 }
 ]
 }
