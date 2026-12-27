@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:55:16Z",
+"updated":"2026-12-27T17:00:31Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -123601,7 +123601,7 @@
 {
 "id":"operatyvnohlep/249881/zaporizhzhia",
 "first_t":"2026-12-27T16:37:10+00:00",
-"last_t":"2026-12-27T16:37:10+00:00",
+"last_t":"2026-12-27T16:59:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -123621,11 +123621,37 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"zoda_gov_ua",
+"id":70406,
+"t":"2026-12-27T16:59:23+00:00",
+"url":"https://t.me/zoda_gov_ua/70406",
+"text":"До трьох зросла кількість поранених через ворожу атаку на Вознесенівський район Запоріжжя",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 }
 ],
-"district":null,
-"loc":null,
-"confirm":{}
+"district":"Voznesenivskyi",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":2
+}
 },
 {
 "id":"suspilne.media/1470576/dnipro",
