@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:30:26Z",
+"updated":"2026-12-27T13:35:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -121892,7 +121892,7 @@
 {
 "id":"suspilnenews/81721/kremenchuk",
 "first_t":"2026-12-27T13:29:01+00:00",
-"last_t":"2026-12-27T13:29:01+00:00",
+"last_t":"2026-12-27T13:34:07+00:00",
 "place_key":"kremenchuk",
 "city":"Kremenchuk",
 "region":"Poltava",
@@ -121911,11 +121911,23 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":135040,
+"t":"2026-12-27T13:34:07+00:00",
+"url":"https://t.me/astrapress/135040",
+"text":"До 26 возросло число пострадавших в результате российской атаки в Кременчуге Полтавской области, один человек погиб, — ОВА\n\nРанее сообщалось об одном погибшем и 11 раненых.",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/KsYWfBkSrRQ6jq9DZ8XBQuMMTkg0s7KAmsbO64ponBdZkMLC5anaH-x29pIPPSQ4duX_8Js7XU68Rv8aPOBZapDEk1XIRC3Aw9Q66JkQjIM8OwP_r5_EpSE8lrD8sEFowucVBUrp1S9vvnfsrUX9idbknHnVd0NVNUCTS85D0wP__RGV_7Xi7qPabpnOWhfBX1gWfgkWqTy6PT2voBpxMTYSBuMIqYwxRQ2C77aJ1UpSeYgS9CJtJD3glpCvga_jVvz82-wIciWa6TEu2fPlZ9W-az8W31PucEj3ahBqOFyEWHVuGfmETQNgAbEdANKhe2kN3ioQ0kvJRWut9WaC6w"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
