@@ -5,7 +5,7 @@
 "info_zp":180726,
 "suspilnezaporizhzhya":66836,
 "yuzhny_front_ZOV":29226,
-"kpszsu":108145,
+"kpszsu":108146,
 "suspilnenews":81740,
 "astrapress":135079,
 "zoda_gov_ua":70406,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120596,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82583,
+"odesa_infoo":82592,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -400,7 +400,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T21:45:22Z",
+"last_run":"2026-12-27T21:50:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
