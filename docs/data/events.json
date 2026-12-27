@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T23:25:21Z",
+"updated":"2026-12-27T23:30:26Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125183,7 +125183,7 @@
 {
 "id":"operatyvnohlep/250190/zaporizhzhia",
 "first_t":"2026-12-27T23:24:28+00:00",
-"last_t":"2026-12-27T23:24:28+00:00",
+"last_t":"2026-12-27T23:25:52+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -125203,11 +125203,24 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":218222,
+"t":"2026-12-27T23:25:52+00:00",
+"url":"https://t.me/eyes_everywhere_ua/218222",
+"text":"Вибух у Запоріжжі, наразі без фіксації акустики/фіксаціі Реактивів",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
