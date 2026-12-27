@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T17:50:23Z",
+"updated":"2026-12-27T17:55:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63089,6 +63089,62 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82553",
 "text":"З Миколаївської області реактивний 1на Токарівку Березівку \n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T17:54:15+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108085",
+"text":"🏍 Реактивний БпЛА курсом на Черкаси"
+},
+{
+"t":"2026-12-27T17:55:20+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81442",
+"text":"Реактивний БпЛА курсом на Вознесенськ з півдня, повідомили в ПС ЗСУ."
+},
+{
+"t":"2026-12-27T17:52:21+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78432",
+"text":"Реактивний БпЛА курсом на Жашків, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-27T17:54:40+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78433",
+"text":"Реактивний БпЛА курсом на Черкаси, повідомили у Повітряних силах."
 }
 ]
 }
