@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":217514,
 "operatyvnohlep":249464,
-"info_zp":180641,
+"info_zp":180642,
 "suspilnezaporizhzhya":66806,
 "yuzhny_front_ZOV":29208,
 "kpszsu":107846,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120557,
 "vilkul":19296,
 "suspilneodesa":85093,
-"odesa_infoo":81636,
+"odesa_infoo":81647,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50065,
 "suspilnemykolaiv":81389,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78389,
 "suspilnekherson":85942,
 "suspilnelviv":30958,
-"belgorod01":106984,
+"belgorod01":106993,
 "kurskadm":114737,
 "ivan_fedorov_zp":49585,
 "prozaporizhzhia":5718,
@@ -56,7 +56,7 @@
 "usf_army":2747,
 "ab3army":7778,
 "DeepStateUA":24330,
-"ssternenko":67733,
+"ssternenko":67734,
 "butusovplus":35834,
 "rybar":85634,
 "dva_majors":104001,
@@ -377,10 +377,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T05:10:22Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-27T05:15:21Z",
+"errors":[],
 "firms_last":"2026-12-27T04:35:31Z",
 "archive_queue":[],
 "archived":{
@@ -965,7 +963,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470386
+"suspilne.media":1470390
 },
 "frontline_last":"2026-12-26T23:20:23Z",
 "geoconfirmed_last":"2026-12-27T04:35:31Z",
@@ -1329,6 +1327,11 @@
 "одналюдиназагинулаще12зокремайдитиназазналипораненьвнаслідокворожихатакпозапоріжжютазапорізькомурайонувпродовждобиокупантизавдали542ударипо4":{
 "ch":"ivan_fedorov_zp",
 "t":"2026-12-27T05:00:08+00:00",
+"region":"Zaporizhzhia"
+},
+"542ударипо44населенихпунктахзапорізькоїобласті1людиназагинулаще12зазналипоранень16авіаційнихатакнакушугумкомишувахузарічнекущовеодарівкущасл":{
+"ch":"info_zp",
+"t":"2026-12-27T05:13:01+00:00",
 "region":"Zaporizhzhia"
 }
 },
