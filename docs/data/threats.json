@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:40:19Z",
+"updated":"2026-12-27T16:45:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,76 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:40:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212319",
-"text":"2 невстановлених БпЛА на Марʼївку, курс північний"
-},
-{
-"t":"2026-12-20T16:41:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245263",
-"text":"FPV мости"
-},
-{
-"t":"2026-12-20T16:42:20+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/106673",
-"text":"🚀 Дніпропетровщина: крилаті ракети«Філін»  повз Широке ➡️ у північно-західному напрямку"
-},
-{
-"t":"2026-12-20T16:42:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106674",
-"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
-},
-{
-"t":"2026-12-20T16:43:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245267",
-"text":"«Молнія» західніше Марʼївки"
 },
 {
 "t":"2026-12-20T16:47:17+00:00",
@@ -62943,6 +62873,34 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/217923",
 "text":"Реактивні:\n1 Відрадне\n1 Кічкас\n1 с.Широке\n1 на Андріївку"
+},
+{
+"t":"2026-12-27T16:43:57+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108065",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Іванків."
+},
+{
+"t":"2026-12-27T16:44:37+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108066",
+"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Одесу."
 }
 ]
 }
