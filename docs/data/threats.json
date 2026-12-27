@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:25:22Z",
+"updated":"2026-12-27T08:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6130,34 +6130,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211730",
 "text":"Не фіксуємо КАБи по місту.\n\nНаразі група КАБ рухається на Покровське (Дніпропетровщина).\n\nВектор загрозливий для Софіївки."
-},
-{
-"t":"2026-12-20T08:27:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211733",
-"text":"Молнія повз Канівське на Розумівку"
-},
-{
-"t":"2026-12-20T08:27:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244861",
-"text":"Розумівка – уважно по БпЛА «Молнія»"
 },
 {
 "t":"2026-12-20T08:28:40+00:00",
@@ -61140,6 +61112,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81406",
 "text":"БпЛА курсом на Баштанку — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-27T08:26:33+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107918",
+"text":"💣 КАБи на Дніпропетровщину та Донеччину"
+},
+{
+"t":"2026-12-27T08:26:33+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107918",
+"text":"💣 КАБи на Дніпропетровщину та Донеччину"
+},
+{
+"t":"2026-12-27T08:27:38+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107919",
+"text":"🏍 Вінниччина: Реактивні БпЛА курсом на  Томашпіль та Копайгород"
+},
+{
+"t":"2026-12-27T08:28:33+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107920",
+"text":"🏍 Реактивний БпЛА на Великі Сорочинці на Полтавщині"
+},
+{
+"t":"2026-12-27T08:30:26+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/57025",
+"text":"Реактивний БпЛА на Великі Сорочинці - Повітряні Сили ЗС України"
 }
 ]
 }
