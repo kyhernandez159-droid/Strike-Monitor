@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T18:30:28Z",
+"updated":"2026-12-27T18:35:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63269,6 +63269,46 @@
 ],
 "url":"https://t.me/kpszsu/108099",
 "text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Березну/Седнів."
+},
+{
+"t":"2026-12-27T18:33:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217998",
+"text":"Новий реактивний поблизу т.о. Полог"
+},
+{
+"t":"2026-12-27T18:31:33+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108100",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Українку"
+},
+{
+"t":"2026-12-27T18:33:58+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108101",
+"text":"🏍 Вінниччина: реактивний БпЛА повз Оратів, курс північно - західний"
 }
 ]
 }
