@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:10:27Z",
+"updated":"2026-12-27T07:15:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6060,58 +6060,6 @@
 ],
 "url":"https://t.me/info_zp/179628",
 "text":"💩 російські покидьки-пілоти бомбардують Україну — і вихваляються цим\n\nЖурналісти «Телебачення Торонто» разом з OCCRP встановили, хто веде популярні блоги двох р"
-},
-{
-"t":"2026-12-20T07:10:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211652",
-"text":"Реактивний від ТОТ Верхні Криниці курс на Біленьке"
-},
-{
-"t":"2026-12-20T07:11:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211655",
-"text":"Ще один реактивний з Донецька курсом Гуляйполе"
-},
-{
-"t":"2026-12-20T07:13:48+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106617",
-"text":"🏍 Житомирщина: реактивний БпЛА на Черняхів"
-},
-{
-"t":"2026-12-20T07:14:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244831",
-"text":"Ще 1 🏍 БпЛА на Розумівку/НХ"
 },
 {
 "t":"2026-12-20T07:20:05+00:00",
@@ -60798,6 +60746,34 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109388",
 "text":"КАБи на північ Харківщини — Повітряні сили"
+},
+{
+"t":"2026-12-27T07:10:44+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107885",
+"text":"🛵 Суми: БпЛА з півночі"
+},
+{
+"t":"2026-12-27T07:11:51+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107886",
+"text":"🏍 Київ: реактивний БпЛА з півночі"
 }
 ]
 }
