@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T08:20:21Z",
+"updated":"2026-12-27T08:25:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6076,48 +6076,6 @@
 "text":"💣 КАБи на Харківщину."
 },
 {
-"t":"2026-12-20T08:20:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211722",
-"text":"БпЛА Малий"
-},
-{
-"t":"2026-12-20T08:20:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211723",
-"text":"Лахті, Молнія"
-},
-{
-"t":"2026-12-20T08:21:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244860",
-"text":"Автовокзал та Малий – уважно по FPV"
-},
-{
 "t":"2026-12-20T08:22:07+00:00",
 "region":"Dnipropetrovsk",
 "country":"UA",
@@ -6158,20 +6116,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66479",
 "text":"КАБи на Запоріжжя, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-20T08:22:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211729",
-"text":"Піски акустично фпв, але над містом фіксуються і перехоплювачі."
 },
 {
 "t":"2026-12-20T08:24:11+00:00",
@@ -61100,6 +61044,102 @@
 ],
 "url":"https://t.me/suspilnepoltava/57024",
 "text":"Реактивний БпЛА в напрямку Кременчука - Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-27T08:20:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217554",
+"text":"КАБи пролітають ТОТ Корах курсом до Юрківки"
+},
+{
+"t":"2026-12-27T08:22:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/217557",
+"text":"КАБи пролітають східніше Новопавлівки курс до Жовтої Кручи"
+},
+{
+"t":"2026-12-27T08:21:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107915",
+"text":"💣 КаБи на Запорізьку область"
+},
+{
+"t":"2026-12-27T08:22:48+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107916",
+"text":"🏍 Вінниччина: реактивний БпЛА на Шаргород"
+},
+{
+"t":"2026-12-27T08:23:36+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107917",
+"text":"🛵 Миколаївщина: БпЛА курсом на Баштанку"
+},
+{
+"t":"2026-12-27T08:20:31+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/81891",
+"text":"НАГАДУВАННЯ НА ЦЮ ХВИЛИНУ ОДИН РЕАКТИВНИЙ ПОДІЛЬСЬКИЙ РАЙОН\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-27T08:24:25+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81406",
+"text":"БпЛА курсом на Баштанку — Повітряні сили ЗСУ"
 }
 ]
 }
