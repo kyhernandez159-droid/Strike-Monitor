@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T14:30:24Z",
+"updated":"2026-12-27T14:35:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -122330,7 +122330,7 @@
 {
 "id":"suspilnenews/81725/kyiv",
 "first_t":"2026-12-27T14:11:02+00:00",
-"last_t":"2026-12-27T14:14:04+00:00",
+"last_t":"2026-12-27T14:30:46+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -122391,6 +122391,16 @@
 "lat":50.4142,
 "lon":30.4631
 }
+},
+{
+"ch":"truexanewsua",
+"id":151185,
+"t":"2026-12-27T14:30:46+00:00",
+"url":"https://t.me/truexanewsua/151185",
+"text":"🤬росіяни вбили вагітну жінку під час атаки на Миколаїв, – міський голова.\n\nКрім того, БпЛА влучив у 5-поверховий житловий будинок у Києві. На місці виявили тіло одного загиблого та двох поранених. Також влучання дрону в будівлю автосервісу, – Кличко.\n\nКадри з Миколаєва👆\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/g1dmBtot0vJOvq_LwP6Es4MSHSIxCDgblVEaOaE72z3RjmnjAPh-npcqF-BwqWkceWUTUKrkpdsa6RBfchhxswwTa1o-XAiFJ8dCD-0gvS11X3vCtM4heKKkj7FIW_1uMSvqDqcphP5nPxtR0vZO1JR9aBSAlq3GqajkrP9_N5GpM_IpJ9Hrw76PIy9Yn5MYIB_Qa1tIOitBmvRlnDUSzGbVpcpwLs8u-_EQELa9orpga3S4OQOPC9JU67D6o3mSB-do40cewk7iYv0EHU6JIn0r05VaNjFQrSHKYfnzcZup1J4it02Fge5SFjrrNs8SowycvVHJJd6GoyaQIp9Brw.jpg"
 }
 ],
 "district":null,
@@ -122405,7 +122415,7 @@
 "VA_Kyiv",
 "vitaliy_klitschko"
 ],
-"sources":3
+"sources":4
 }
 },
 {
@@ -122441,7 +122451,7 @@
 {
 "id":"suspilnenews/81726/mykolaiv",
 "first_t":"2026-12-27T14:20:26+00:00",
-"last_t":"2026-12-27T14:24:32Z",
+"last_t":"2026-12-27T14:31:37+00:00",
 "place_key":"mykolaiv",
 "city":"Mykolaiv",
 "region":"Mykolaiv",
@@ -122452,7 +122462,9 @@
 "energy",
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnenews",
@@ -122473,12 +122485,32 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"truexanewsua",
+"id":151185,
+"t":"2026-12-27T14:30:46+00:00",
+"url":"https://t.me/truexanewsua/151185",
+"text":"🤬росіяни вбили вагітну жінку під час атаки на Миколаїв, – міський голова.\n\nКрім того, БпЛА влучив у 5-поверховий житловий будинок у Києві. На місці виявили тіло одного загиблого та двох поранених. Також влучання дрону в будівлю автосервісу, – Кличко.\n\nКадри з Миколаєва👆\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/g1dmBtot0vJOvq_LwP6Es4MSHSIxCDgblVEaOaE72z3RjmnjAPh-npcqF-BwqWkceWUTUKrkpdsa6RBfchhxswwTa1o-XAiFJ8dCD-0gvS11X3vCtM4heKKkj7FIW_1uMSvqDqcphP5nPxtR0vZO1JR9aBSAlq3GqajkrP9_N5GpM_IpJ9Hrw76PIy9Yn5MYIB_Qa1tIOitBmvRlnDUSzGbVpcpwLs8u-_EQELa9orpga3S4OQOPC9JU67D6o3mSB-do40cewk7iYv0EHU6JIn0r05VaNjFQrSHKYfnzcZup1J4it02Fge5SFjrrNs8SowycvVHJJd6GoyaQIp9Brw.jpg"
+},
+{
+"ch":"suspilnecherkasy",
+"id":78422,
+"t":"2026-12-27T14:31:37+00:00",
+"url":"https://t.me/suspilnecherkasy/78422",
+"text":"РФ атакувала два райони Миколаєва, повідомив міський голова Сєнкевич. В одному районі виникла пожежа у квартирі. В іншому — пошкоджено житловий будинок і трамвай, де перебували пасажири. Серед загиблих — вагітна жінка, є травмовані.\n\nКрім цього, у Миколаєві тимчасово припинили подачу теплоносія споживачам. Це повʼязано зі знеструмленням Миколаївської ТЕЦ.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/rahOKhvVOrTC5DLF77kA21a3reHV2SBo0kEOQ4vWhWdD2VF76zSCFBjh9z1f9B4fUFqLAZS_8RtAp8KuKsoDEw6jtgU_tp8pnl4XBmPAO0K1Di9kANcdkHZ2sLTkPr3MDsIAzzfx7aAC8kkPCqPL0axAWAXvj84MVlHrdVooHI_7GADt4nGhrqS4qNi_4M4K3d3xlrAaM5Kx2wC8fyUZmpa7d-gD7Fc5NLV_AkE3UqWxYTSgetULqnAPES3itC3Xf6YPhgjBESCcxDiV-mAcnR9klChQ4j4DIeApU2ERHraRLsZEp-H4tX8tmJPQPycqsaiWwi8j9SQwf-_oZ0Dfkg.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":4
 }
 },
 {
@@ -122507,6 +122539,35 @@
 "role":"web",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilneodesa/85117/izmail",
+"first_t":"2026-12-27T14:34:29+00:00",
+"last_t":"2026-12-27T14:34:29+00:00",
+"place_key":"izmail",
+"city":"Izmail",
+"region":"Odesa",
+"country":"UA",
+"lat":45.351,
+"lon":28.837,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilneodesa",
+"id":85117,
+"t":"2026-12-27T14:34:29+00:00",
+"url":"https://t.me/suspilneodesa/85117",
+"text":"❗️В Ізмаїлі пролунав вибух",
+"role":"regional",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,

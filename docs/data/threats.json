@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T14:30:24Z",
+"updated":"2026-12-27T14:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62406,6 +62406,48 @@
 ],
 "url":"https://t.me/kpszsu/108027",
 "text":"🏍 Реактивні БпЛА на півночі Київщини та Житомирщини, курс західний."
+},
+{
+"t":"2026-12-27T14:33:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217751",
+"text":"Балабине фпв"
+},
+{
+"t":"2026-12-27T14:29:46+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108028",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-27T14:32:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108029",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
 }
 ]
 }
