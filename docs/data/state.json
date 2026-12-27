@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218235,
-"operatyvnohlep":250203,
+"eyes_everywhere_ua":218242,
+"operatyvnohlep":250208,
 "info_zp":180727,
 "suspilnezaporizhzhya":66837,
 "yuzhny_front_ZOV":29226,
-"kpszsu":108161,
+"kpszsu":108162,
 "suspilnenews":81740,
 "astrapress":135083,
 "zoda_gov_ua":70407,
@@ -14,7 +14,7 @@
 "odeskaODA":23404,
 "VA_Kyiv":23677,
 "chernigivskaODA":33499,
-"khersonskaODA":74261,
+"khersonskaODA":74266,
 "dsns_telegram":84150,
 "Ukrenergo":5785,
 "truexanewsua":151194,
@@ -26,20 +26,20 @@
 "bazabazon":52044,
 "shot_shot":103665,
 "suspilne_kharkiv":109422,
-"kharkivlife":164085,
+"kharkivlife":164086,
 "ihor_terekhov":5247,
 "suspilnednipro":76154,
-"dnepr_operativ":120597,
+"dnepr_operativ":120598,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82831,
+"odesa_infoo":82834,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
 "suspilnepoltava":57058,
 "poltavskaODA":79996,
 "suspilnecherkasy":78443,
-"suspilnekherson":85958,
+"suspilnekherson":85959,
 "suspilnelviv":30966,
 "belgorod01":107027,
 "kurskadm":114779,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20364,
 "suspilnedonbas":48124,
 "vchasnoua":166940,
-"kirovohradskaODA":55130,
+"kirovohradskaODA":55131,
 "robert_magyar":3093,
 "usf_army":2749,
 "ab3army":7781,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T23:24:28Z",
+"last_t":"2026-12-27T23:36:37Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -112,6 +112,7 @@
 "operatyvnohlep/250142/zaporizhzhia",
 "operatyvnohlep/250160/zaporizhzhia",
 "operatyvnohlep/250190/zaporizhzhia",
+"operatyvnohlep/250206/zaporizhzhia",
 "suspilnezaporizhzhya/66833/region:Zaporizhzhia"
 ],
 "alerted_at":"2026-12-27T07:00:30Z",
@@ -402,10 +403,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T23:35:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-27T23:40:21Z",
+"errors":[],
 "firms_last":"2026-12-27T23:25:21Z",
 "archive_queue":[],
 "archived":{
