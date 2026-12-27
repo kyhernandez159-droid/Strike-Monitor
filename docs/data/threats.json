@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:00:28Z",
+"updated":"2026-12-27T11:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6366,48 +6366,6 @@
 ],
 "url":"https://t.me/info_zp/179672",
 "text":"❗️Ще пуски КАБ, уважно, Запоріжжя!"
-},
-{
-"t":"2026-12-20T11:00:52+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106635",
-"text":"🏍 Реактивний БпЛА курсом на Дніпро."
-},
-{
-"t":"2026-12-20T11:05:13+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106636",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-20T11:05:13+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106636",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
 },
 {
 "t":"2026-12-20T11:10:51+00:00",
@@ -61835,6 +61793,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/249580",
 "text":"+ невстановлений БпЛА на НХ"
+},
+{
+"t":"2026-12-27T11:00:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217665",
+"text":"Невстановлений БпЛА кружляє на західних околицях Розумівки"
+},
+{
+"t":"2026-12-27T11:00:37+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107962",
+"text":"🏍 Кривий Ріг: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-27T11:01:23+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107963",
+"text":"🏍 Черкащина: БпЛА в напрямку Умані"
+},
+{
+"t":"2026-12-27T11:03:00+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107964",
+"text":"🏍 Реактивні БпЛА на Кіровоградщині курсом на н.п.Долинська, Бобринець."
+},
+{
+"t":"2026-12-27T11:01:59+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78408",
+"text":"❗️БпЛА в напрямку Умані, повідомили в Повітряних силах."
 }
 ]
 }
