@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217614,
-"operatyvnohlep":249543,
+"eyes_everywhere_ua":217619,
+"operatyvnohlep":249547,
 "info_zp":180674,
-"suspilnezaporizhzhya":66820,
+"suspilnezaporizhzhya":66821,
 "yuzhny_front_ZOV":29217,
-"kpszsu":107946,
+"kpszsu":107948,
 "suspilnenews":81706,
 "astrapress":135026,
 "zoda_gov_ua":70401,
@@ -36,7 +36,7 @@
 "vitaliy_klitschko":8569,
 "suspilnesumy":50068,
 "suspilnemykolaiv":81411,
-"suspilnepoltava":57030,
+"suspilnepoltava":57040,
 "poltavskaODA":79949,
 "suspilnecherkasy":78405,
 "suspilnekherson":85949,
@@ -61,7 +61,7 @@
 "rybar":85641,
 "dva_majors":104010,
 "wargonzo":39299,
-"voenacher":100007,
+"voenacher":100008,
 "Brigada_VARYAG":607,
 "sashakots":66699
 },
@@ -343,8 +343,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T10:05:39Z",
-"errors":[],
+"last_run":"2026-12-27T10:10:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-27T09:55:20Z",
 "archive_queue":[],
 "archived":{
@@ -952,11 +954,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"запоріжжявнаслідокросійськогоударупобагатоповерхівцізагинула1людинаще4травмованіпідрозділидснсврятували2людинижінкуякурятувальникивинеслизне":{
-"ch":"dsns_telegram",
-"t":"2026-12-26T10:03:21+00:00",
-"region":null
-},
 "вінницявнаслідокатакиросійськихдронівпошкодженопонад70квартирпостраждали2людинипідударомопинилисяжитловийсекторцивільнаінфраструктуракількап":{
 "ch":"dsns_telegram",
 "t":"2026-12-26T10:33:39+00:00",
@@ -1266,6 +1263,11 @@
 "ch":"dsns_telegram",
 "t":"2026-12-27T09:49:06+00:00",
 "region":null
+},
+"цежахемоційнонеможузаспокоїтисязаразнапігулкахнічвзагалінеспаларозповіламісцеважительканаталяпронаслідкиросійськогообстрілубезпілотникамипох":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-27T10:05:47+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

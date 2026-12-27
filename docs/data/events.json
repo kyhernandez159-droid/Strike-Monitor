@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T10:05:39Z",
+"updated":"2026-12-27T10:10:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -120136,7 +120136,7 @@
 "text":"❗️У Кременчуці російський дрон влучив у 5-поверхівку. Відбулося руйнування 4 та 5 поверхів, — очільник Полтавської ОВА Віталій Дяківнич \n\nНа місці вирує пожежа. Наразі відомо про одну постраждалу людину.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/tqSSA1rWiBm_6YYk7dO_5kTi5U1ID_SYK8Jmtc-MxkOdsCpiP0MgTT6ade4ezndYCh_uNrv65V-5piLoPPZ_QRv2Q_tO2wUIvxwM5FR1ylC_hxkaAtmCeTn7G9XyPI7MYE-xXn1uEOPH_QjHSjH_L6sAi2ewjbETUT6M0MzRfHwBRO-ch3r1P0TWOBFUWnP0hj1fNy2A76oCx--wdr-nUPyJydJjvfpunWEjJoe5EU-9Xq1mQYOed2rop4UAwpP6MStGI07gy-cEHYEaV2yQlLbPaojg9lu3vrSpDh1Hk3LIpPuvuTsVKk518WPcwhnLgBleG550oIcRlU8dcEYBfA.jpg"
+"thumb":"https://cdn4.telesco.pe/file/f2E66vqA7V2tUzY25Ltb9VNH7mGY8V0xk3HCIWtwsPNDkT5inQNM2Fodg1LozY_YFmRimCJWM4Wx9siplYg6KcZ-zGQCHyEQzhOxKioX5R141EfI-YhRGkqUy_uZI9VPyC0trW9tzi2djq0W2bNKPyj5jfuCs52Yu9CORJdSPt9abkPTNV7EXzx7gpxmZgUqcibjdecR29PzTNXsenKhb9DJxxayRMJEKB25c6ULP8w30Ks7MHaN0zDXyycRKbQCnR7X5ojqIVvr_X-XLS7OYV4xgCm8MBO4UGyFBbwYnt6vT4JJjzh0tbXWLZwtKO5yaT2NgAdc2AFdJgstlOzPCA.jpg"
 }
 ],
 "district":null,
@@ -120380,13 +120380,30 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/bMDZYVZt7qL__5pHSxPRllAfHf4a7zAXCfkJ1LTbSoZ6oeD2PChjWjcWWDZAhgi4cQ3w-0nDYBjJ7N85nxgVMPWYPR4ZwYev-qZfZFReIdcKbJN28ug4BtE5VkCvdr0qRWbn5qGwzYNaOrXFbdRLaGfn55DjKOWwnY5lbyigh1bdFzJGf4TcaxCMFjPsoHGZpXQnSLCgZQOcthhlRmDH0qICUsUAEL5fqM1P7hmRT1mEm0Q0xYlIyoD3p6u02BnSubFyupzcYQcW0bc2ELaakcfjcoZE6J7YazONGSqrlUmcEGG25W3i2kbovuhFGt-IDl6vA6Y5eJqj-xnGp35LeA"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66821,
+"t":"2026-12-27T10:05:47+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66821",
+"text":"«Це жах. Емоційно не можу заспокоїтися. Зараз на пігулках. Ніч взагалі не спала...», — розповіла місцева жителька Наталя про наслідки російського обстрілу безпілотниками по Хортицькому району Запоріжжя ввечері 26 грудня.\n\nВнаслідок атаки щонайменше четверо людей дістали поранення. У п'ятиповерхівці загорілася квартира на четвертому поверсі. Також значних пошкоджень зазнав гуртожиток.\n\nЩо розповіли",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/IoNHRdykMjuqWHJP4o50u346JOjOsS57DaQ1NDY4yEHWd6gI0lMaXIZ-yuE0MkZo5ievQ7u1apEwy2oJ6wZG1nPhuKim74-DROm0aTUZuZOkU4JLHfXMiwXQsgE0CS19B9GflwbhpBklf3n_cHJCDZAoRiqrJfD7mZy_eAqDQC4DWdWr8LdvsmbjcuzgMqwSfAWOB0dC3WwQQJDWtE8bs1NlSMizSm5VGMX3ab3V6bwqFe9GbDKB1_jWs27Q2cuZoSylHPm1yFvmcwh4DfDoZlegwMlleKGWC13BT9C-cLMCiLMURpmolv3K1f_PlNkM4ny35H2RbGuq7VN1eCs9Zw.jpg",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Хортицький район",
+"lat":47.8143,
+"lon":35.0572
+},
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"vchasnoua/166876/region:Mykolaiv",
@@ -120633,6 +120650,34 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/h7QsCtXJDNZgmKGk6lbiePamDAD4StdCIpAz7pT-cL1a3KbEyD7PNqHMeZURRavyM7bZ5rSkd_CCREL3KDUiWVpgpDZ3d8F-V8u7SbFzbmkk8S6jc6NoXf0toM6E7XMYn2tyQGVxx4OcOcWu3yzf-5_nGbTAtsiS3_0s7AYaVEc2mrLlza9Ne3IyDcv4QhQKXTkigTqFkRGRRdjO0VzTvhMM69JNXgeK_BwI8lxycfMNYIHY3ExE8hAROoksToZBisQN84bYWqRkM3qafwuUc4RdmPhY9BV7rZC2S3hd6xmpyhLw-mPWKvYnAKaDLwurZHJ7lprfni5NIJmpwPeb6A.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnepoltava/57040/kremenchuk",
+"first_t":"2026-12-27T10:07:17+00:00",
+"last_t":"2026-12-27T10:07:17+00:00",
+"place_key":"kremenchuk",
+"city":"Kremenchuk",
+"region":"Poltava",
+"country":"UA",
+"lat":49.068,
+"lon":33.42,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnepoltava",
+"id":57040,
+"t":"2026-12-27T10:07:17+00:00",
+"url":"https://t.me/suspilnepoltava/57040",
+"text":"❗️Внаслідок удару загинула одна людина, повідомив голова Кременчуцької громади Віталій Малецький. Ще четверо отримали поранення. Їм надають медичну допомогу.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,

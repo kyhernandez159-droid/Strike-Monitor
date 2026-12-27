@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T10:05:39Z",
+"updated":"2026-12-27T10:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61589,6 +61589,60 @@
 ],
 "url":"https://t.me/vchasnoua/166888",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2026-12-27T10:05:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217617",
+"text":"Реактивний локаційно на Широке"
+},
+{
+"t":"2026-12-27T10:06:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249546",
+"text":"Виліз 🏍 БпЛА на Широке/Ручаївку"
+},
+{
+"t":"2026-12-27T10:06:31+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107947",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Вишневе."
+},
+{
+"t":"2026-12-27T10:07:19+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107948",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Клевань."
 }
 ]
 }
