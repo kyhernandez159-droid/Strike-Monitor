@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217785,
-"operatyvnohlep":249706,
-"info_zp":180697,
+"eyes_everywhere_ua":217790,
+"operatyvnohlep":249716,
+"info_zp":180698,
 "suspilnezaporizhzhya":66828,
 "yuzhny_front_ZOV":29223,
-"kpszsu":108035,
-"suspilnenews":81726,
+"kpszsu":108039,
+"suspilnenews":81727,
 "astrapress":135046,
 "zoda_gov_ua":70401,
 "synegubov":28961,
@@ -28,17 +28,17 @@
 "suspilne_kharkiv":109408,
 "kharkivlife":164076,
 "ihor_terekhov":5247,
-"suspilnednipro":76145,
+"suspilnednipro":76147,
 "dnepr_operativ":120583,
 "vilkul":19298,
 "suspilneodesa":85117,
-"odesa_infoo":82227,
+"odesa_infoo":82238,
 "vitaliy_klitschko":8573,
 "suspilnesumy":50069,
 "suspilnemykolaiv":81430,
 "suspilnepoltava":57047,
 "poltavskaODA":79975,
-"suspilnecherkasy":78422,
+"suspilnecherkasy":78423,
 "suspilnekherson":85956,
 "suspilnelviv":30963,
 "belgorod01":107011,
@@ -46,12 +46,12 @@
 "ivan_fedorov_zp":49586,
 "prozaporizhzhia":5725,
 "AMK_Mapping":42582,
-"GeneralStaffZSU":43299,
+"GeneralStaffZSU":43300,
 "Sumy_news_ODA":46248,
 "VadymFilashkin":20364,
 "suspilnedonbas":48112,
 "vchasnoua":166906,
-"kirovohradskaODA":55098,
+"kirovohradskaODA":55099,
 "robert_magyar":3093,
 "usf_army":2748,
 "ab3army":7781,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T13:15:02Z",
+"last_t":"2026-12-27T15:00:48Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -84,7 +84,8 @@
 "operatyvnohlep/249500/zaporizhzhia",
 "operatyvnohlep/249552/zaporizhzhia",
 "operatyvnohlep/249557/zaporizhzhia",
-"operatyvnohlep/249637/zaporizhzhia"
+"operatyvnohlep/249637/zaporizhzhia",
+"operatyvnohlep/249708/zaporizhzhia"
 ],
 "alerted_at":"2026-12-27T07:00:30Z",
 "updates_sent":[]
@@ -356,11 +357,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T15:00:28Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-27T14:05:19Z",
+"last_run":"2026-12-27T15:05:21Z",
+"errors":[],
+"firms_last":"2026-12-27T15:05:21Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -972,7 +971,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470550
+"suspilne.media":1470555
 },
 "frontline_last":"2026-12-27T11:30:26Z",
 "geoconfirmed_last":"2026-12-27T14:50:23Z",

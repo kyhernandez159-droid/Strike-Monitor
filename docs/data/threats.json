@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T15:00:28Z",
+"updated":"2026-12-27T15:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -62512,6 +62512,76 @@
 ],
 "url":"https://t.me/kpszsu/108035",
 "text":"🏍 Рівненщина: Реактивний БпЛА курсом на Млинів/Дубно."
+},
+{
+"t":"2026-12-27T15:02:21+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108036",
+"text":"🏍 Львівщина: Реактивний БпЛА курсом на Лопатин/Броди."
+},
+{
+"t":"2026-12-27T15:03:06+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108037",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Гайдамацьке."
+},
+{
+"t":"2026-12-27T15:03:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Chornomorsk",
+"lat":46.301,
+"lon":30.655,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108038",
+"text":"🏍 Одещина: Реактивний БпЛА повз Чорноморське, курсом на Одесу."
+},
+{
+"t":"2026-12-27T15:03:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108038",
+"text":"🏍 Одещина: Реактивний БпЛА повз Чорноморське, курсом на Одесу."
+},
+{
+"t":"2026-12-27T15:04:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108039",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
 }
 ]
 }
