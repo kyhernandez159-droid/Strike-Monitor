@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T12:30:29Z",
+"updated":"2026-12-27T12:35:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6380,20 +6380,6 @@
 ],
 "url":"https://t.me/kpszsu/106644",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-20T12:33:28+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106647",
-"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 },
 {
 "t":"2026-12-20T12:39:49+00:00",
@@ -62253,6 +62239,34 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81419",
 "text":"Реактивні БпЛА в напрямку міста з півдня — ПС"
+},
+{
+"t":"2026-12-27T12:30:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/217701",
+"text":"Невстановлений БпЛА над Широке"
+},
+{
+"t":"2026-12-27T12:30:37+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107989",
+"text":"🛵 Вінниччина: БпЛА в напрямку Турбова"
 }
 ]
 }
