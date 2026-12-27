@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T09:10:20Z",
+"updated":"2026-12-27T09:15:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -61110,6 +61110,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/81928",
 "text":"Струтинка він один реактивний"
+},
+{
+"t":"2026-12-27T09:12:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217566",
+"text":"Ще один реактивний з півночі на Гнаровське"
+},
+{
+"t":"2026-12-27T09:10:48+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249506",
+"text":"🏍 БпЛА на Гнаровське з Дніпропетровщини"
+},
+{
+"t":"2026-12-27T09:10:47+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107933",
+"text":"🏍 Реактивні БпЛа на південь Одещини з Чорного моря"
+},
+{
+"t":"2026-12-27T09:12:05+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107934",
+"text":"🏍 Реактивні БпЛА на Кіровоградщині, курсом на Гайворон, Голованівськ"
 }
 ]
 }
