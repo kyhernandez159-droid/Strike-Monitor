@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:45:20Z",
+"updated":"2026-12-27T11:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6366,46 +6366,6 @@
 ],
 "url":"https://t.me/info_zp/179672",
 "text":"❗️Ще пуски КАБ, уважно, Запоріжжя!"
-},
-{
-"t":"2026-12-20T11:49:22+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106643",
-"text":"🏍 Одещина: реактивний БпЛА з акваторії Чорного моря в напрямку Затоки/Сергіївки"
-},
-{
-"t":"2026-12-20T11:50:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212048",
-"text":"Реактивний повз Микільське на Оріхів"
-},
-{
-"t":"2026-12-20T11:50:06+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84914",
-"text":"❗️Реактивний БпЛА з акваторії Чорного моря в напрямку Затоки/Сергіївки, попередили Повітряні сили"
 },
 {
 "t":"2026-12-20T11:56:45+00:00",
@@ -62143,6 +62103,48 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82058",
 "text":"На Очаків 2рш \nТри реактивних в морі кружать✈️"
+},
+{
+"t":"2026-12-27T11:45:32+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107976",
+"text":"🏍 Рівне: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-27T11:46:07+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107977",
+"text":"💣 КАБи на Дніпропетровщину"
+},
+{
+"t":"2026-12-27T11:46:55+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81414",
+"text":"Реактивні БпЛА з Чорного моря курсом на Очаків — ПС"
 }
 ]
 }

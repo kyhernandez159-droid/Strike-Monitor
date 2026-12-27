@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:45:20Z",
+"updated":"2026-12-27T11:50:23Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -121490,7 +121490,7 @@
 "text":"17 автобусів знищено у Кривому Розі після нічної  атаки РФ. Ще 12 було пошкоджено, повідомив керівник Ради оборони міста Вілкул. \n\nТакож були понівечені 11 приватних будинків, три адмінбудівлі, три вантажівки та три авто. Крім того, спалахнуло кілька пожежа, які вже загасили.",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/awCIXh7j4uKqnAtv3tzuGQCgBTNKetttTYZN3DO_9-YabdaEfV37L5MRrgzl71eBgyURmyTSc5VPIw5S6otKIcnqdHs8kkUsTUNfs5d0fXVowFa6FDqwxk1Xi6UBgLq5bfB_ACslwM4sd_am-g2R-saiXQPO9xzytYeyr5q-0dWxzWfwpUMQCG5DbyJ8WA-8Ex3A2bflbd8rCR3ew9KaG9S-FNQ_ryQke3wPzKYf-Bh2-4VIR-aDBpIYxeYuLtnW8LdoYR1wV4vZCS8gZkyPfhdvsFHmhTgz8o38GkEJPksgfTd3wSSNI4BwcMOIweqWuov-WSikRrv9U1UDB-T3iQ.jpg"
 }
 ],
 "district":null,
@@ -121536,7 +121536,7 @@
 },
 {
 "id":"suspilne_kharkiv/109396/kharkiv",
-"first_t":"2026-12-27T11:44:41+00:00",
+"first_t":"2026-12-27T11:42:00Z",
 "last_t":"2026-12-27T11:44:41+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
@@ -121545,8 +121545,8 @@
 "lat":49.993,
 "lon":36.23,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[
 "drone"
@@ -121560,12 +121560,58 @@
 "text":"«Тіла батьків уже знайшли, перевезли в морг. Така трагедія. Обстріл був дуже сильний, били десятками дронів і влучили прямо в будинок. Діти були в другій половині, спали в будинку, а \"прилетіло\" прямо батькам у спальню».\n\nДвоє сестер, які вижили під час російської атаки на Новопавлівку Ізюмського району вночі 27 грудня, перебувають у лікарні. Дівчатам надають медичну та психологічну допомогу, пові",
 "role":"regional",
 "media":null,
+"thumb":"https://cdn4.telesco.pe/file/Xy7KgDkP3CZZ8r47y5cOGq_T793fPBS7bSzM_txteHmZKqo4-FlV8KTSRHTSQ7oVdroT3JJ1LL6KyzN9oR0n3VScgxluzW-NDvXXNWFug4JP1p-d-9C19uZbgzL0gteHGp_5s61Ix7xVWcIvmDyUCvMuUAl8i8jCWptVY9oNLGksqpWg4s8L7LKj7l8k1KwJm6ahpAU2zQANGjXPf0y6V9Wlz-N-EpxlNxW9b7HeN3vn8oQVtf-dsQ3FM2IrCq9y1Yqm2-g5OVgxPkH4NCXbOGaIS3RZO3O1kQ_zrDv-IXjnl9GfJkuOjIrzAXHsRKJzZDp_JXZzrQLpRtpnUtzokw.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1470489,
+"t":"2026-12-27T11:42:00Z",
+"url":"https://suspilne.media/kharkiv/1470489-diti-buli-v-drugij-polovini-spali-v-budinku-oleksandr-balo-pro-udar-rf-po-novopavlivci/",
+"text":"«Діти були в другій половині, спали в будинку»: Олександр Бало — про удар РФ по Новопавлівці. Після російської атаки на Новопавлівку 27 грудня загинули батьки двох сестер. Дівчата перебувають у лікарні, громада організовує їм допомогу та вирішує питання подальшого проживання",
+"role":"web",
+"media":null,
 "thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"dsns_telegram/84105/region:Odesa",
+"first_t":"2026-12-27T11:45:29+00:00",
+"last_t":"2026-12-27T11:45:29+00:00",
+"place_key":"region:Odesa",
+"city":null,
+"region":"Odesa",
+"country":"UA",
+"lat":46.8,
+"lon":30.0,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":84105,
+"t":"2026-12-27T11:45:29+00:00",
+"url":"https://t.me/dsns_telegram/84105",
+"text":"#Одещина: внаслідок російської атаки пошкоджено приватні будинки\n\nВ Одеському районі внаслідок ворожого удару пошкоджено приватні житлові будинки. В одному з них виникла пожежа.\n\nГасіння ускладнювалося повторними сигналами повітряної тривоги.\n\nЗа попередньою інформацією, загиблих і постраждалих немає.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/piZ_8kPSH-T5nNRL9E19T9vW4C8Q6QuUP7r06BEa1f5opucyO5ukyRRrTbVw-KhZs6H1My74weGjl4aNWZWGKHYU8BAW0sBlImZN2UZuKNg1jII_1V-LJyHIFTscyzTziiuZrOwAsYRpDnbf-VF1hu6QO3BG8pzOZpJH_zpbeOYLkq0B0FeHjD4gbeKZjeaeZrSBs0n7svH5cwcIb7Fyq9a9M2lCgzYdNdZgw_CTDP5eYQyb1tVQIWVlvdVaqgyXTctM5dlj8zvMWBYWjwrhebep3NjJP5s0SmdsSO7kEDQVc4vM1nVtoIwB0xGs0UOfC9qg6GEw3cDicsGDqox85Q.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"dsns_telegram"
+]
+}
 }
 ]
 }
