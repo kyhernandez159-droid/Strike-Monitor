@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217899,
-"operatyvnohlep":249858,
+"eyes_everywhere_ua":217910,
+"operatyvnohlep":249867,
 "info_zp":180707,
 "suspilnezaporizhzhya":66831,
 "yuzhny_front_ZOV":29223,
@@ -10,14 +10,14 @@
 "astrapress":135056,
 "zoda_gov_ua":70405,
 "synegubov":28971,
-"dnipropetrovskaODA":34299,
+"dnipropetrovskaODA":34301,
 "odeskaODA":23404,
-"VA_Kyiv":23671,
+"VA_Kyiv":23672,
 "chernigivskaODA":33499,
 "khersonskaODA":74248,
 "dsns_telegram":84131,
 "Ukrenergo":5784,
-"truexanewsua":151185,
+"truexanewsua":151186,
 "monitorwarr":44481,
 "mod_russia":70335,
 "opershtab23":17370,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120587,
 "vilkul":19298,
 "suspilneodesa":85119,
-"odesa_infoo":82311,
+"odesa_infoo":82330,
 "vitaliy_klitschko":8574,
 "suspilnesumy":50071,
 "suspilnemykolaiv":81438,
@@ -57,7 +57,7 @@
 "ab3army":7781,
 "DeepStateUA":24332,
 "ssternenko":67774,
-"butusovplus":35850,
+"butusovplus":35851,
 "rybar":85646,
 "dva_majors":104036,
 "wargonzo":39319,
@@ -364,7 +364,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T16:25:20Z",
+"last_run":"2026-12-27T16:30:30Z",
 "errors":[],
 "firms_last":"2026-12-27T16:10:23Z",
 "archive_queue":[],
@@ -1323,6 +1323,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-27T16:02:10+00:00",
 "region":"Zaporizhzhia"
+},
+"дніпропетровщина27грудня1830одналюдинаотрималапораненняпротивникспрямувавнанікопольськийрайонартилеріюта10fpvдронівумарганецькійгромадівнасл":{
+"ch":"dnipropetrovskaODA",
+"t":"2026-12-27T16:30:31+00:00",
+"region":"Dnipropetrovsk"
 }
 },
 "fine_loc_v1":true,
