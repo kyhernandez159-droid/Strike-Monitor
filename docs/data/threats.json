@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T03:30:25Z",
+"updated":"2026-12-27T03:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6006,20 +6006,6 @@
 "text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
 },
 {
-"t":"2026-12-20T03:32:02+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244650",
-"text":"Новий 🏍 БпЛА з Дніпропетровщини в бік Хортицького"
-},
-{
 "t":"2026-12-20T03:33:16+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -6032,20 +6018,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/211387",
 "text":"Пуск КАБ  з під Токмаку на Комишуваху"
-},
-{
-"t":"2026-12-20T03:33:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106569",
-"text":"🏍 Реактивні БпЛА над Запоріжжям."
 },
 {
 "t":"2026-12-20T03:36:56+00:00",
@@ -61335,6 +61307,48 @@
 ],
 "url":"https://t.me/kharkivlife/164051",
 "text":"Ще БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-27T03:32:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249452",
+"text":"🏍 БпЛА по західному перетину 2 областей від Вищетарасівки курсом на Північ"
+},
+{
+"t":"2026-12-27T03:33:11+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107832",
+"text":"🏍 Реактивні БпЛА над Харковом!"
+},
+{
+"t":"2026-12-27T03:32:19+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164052",
+"text":"БПЛА на Олексіївку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
