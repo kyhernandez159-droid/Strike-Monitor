@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217452,
-"operatyvnohlep":249416,
+"eyes_everywhere_ua":217453,
+"operatyvnohlep":249417,
 "info_zp":180640,
 "suspilnezaporizhzhya":66805,
 "yuzhny_front_ZOV":29208,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120553,
 "vilkul":19296,
 "suspilneodesa":85093,
-"odesa_infoo":81518,
+"odesa_infoo":81523,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50065,
 "suspilnemykolaiv":81387,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20355,
 "suspilnedonbas":48082,
 "vchasnoua":166849,
-"kirovohradskaODA":55053,
+"kirovohradskaODA":55054,
 "robert_magyar":3091,
 "usf_army":2747,
 "ab3army":7778,
@@ -365,9 +365,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T00:20:21Z",
-"errors":[],
-"firms_last":"2026-12-26T23:20:23Z",
+"last_run":"2026-12-27T00:25:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2026-12-27T00:25:19Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
