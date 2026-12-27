@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:30:26Z",
+"updated":"2026-12-27T07:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6060,44 +6060,6 @@
 ],
 "url":"https://t.me/info_zp/179628",
 "text":"💩 російські покидьки-пілоти бомбардують Україну — і вихваляються цим\n\nЖурналісти «Телебачення Торонто» разом з OCCRP встановили, хто веде популярні блоги двох р"
-},
-{
-"t":"2026-12-20T07:32:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211683",
-"text":"Ще один реактивний з русла до Лисогірки"
-},
-{
-"t":"2026-12-20T07:32:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/211684",
-"text":"Реактивний з півночі на Солоне"
-},
-{
-"t":"2026-12-20T07:34:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244841",
-"text":"Новий 🏍 БпЛА на Розумівку/НХ"
 },
 {
 "t":"2026-12-20T07:35:28+00:00",
@@ -60752,6 +60714,20 @@
 ],
 "url":"https://t.me/kpszsu/107893",
 "text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Капітанівку."
+},
+{
+"t":"2026-12-27T07:34:01+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107894",
+"text":"🏍 Житомирщина: реактивний БпЛА повз Хорошів курсом на Звягель"
 }
 ]
 }
