@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T13:40:20Z",
+"updated":"2026-12-27T13:45:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -121778,7 +121778,7 @@
 {
 "id":"dsns_telegram/84110/lutsk",
 "first_t":"2026-12-27T12:59:42+00:00",
-"last_t":"2026-12-27T12:59:42+00:00",
+"last_t":"2026-12-27T13:43:01+00:00",
 "place_key":"lutsk",
 "city":"Lutsk",
 "region":"Volyn",
@@ -121797,6 +121797,16 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/aIg6FGNnde9G0xsYaD9ei2lc5rk99aBzD0WWvB-3zr9ELn9yLlqBtr1Ep9jmSIe6KE3wKTw0WmLHYvlIglYNGB7pDqzdzubSJ6Ni5Vc28K_N3FxA-U0yqYVEge_vPM7vPGD4Rsv09z7Do1bZ8FjOKwIxO5q61M9EQ-_HOvgtCL70QuwJwJ8CJQOG--p4crlOZqjpGqayLKdBeMG8eIUGXuay4oezh-dbnP-UQ6haf4v3zx7hrUO_56UbMh29CRRw54lwhUc6ZjfYIw0C3mTEMfxDQa8m4iGqr6i5evjff4Fp8hYWq5cru02b1w3zseQsLwjYRUVuVL7sIHR1ZYOinw.jpg"
+},
+{
+"ch":"astrapress",
+"id":135041,
+"t":"2026-12-27T13:43:01+00:00",
+"url":"https://t.me/astrapress/135041",
+"text":"ВС РФ ударили по стоянке грузовиков в Луцке Волынской области, два человека пострадали, — ГСЧС\n\n«27 декабря в Луцке в результате вражеской атаки на стоянке грузовых автомобилей произошел пожар – загорелся грузовик. Спасатели оперативно ликвидировали возгорание. Два человека получили осколочные ранения. Оба были госпитализированы. Предварительно, в результате атаки повреждено более двух десятков тр",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/hyGplEs4N-rSAyAj23g1MM_xQTCFDpDzlNJDqKHoVdhsAe_FjUnTtgRG4MdGXS7jZZkNfvDOvmGOjeo_AWBe0JCqXdFa1btIHjQ92UlOagmw-m3-pZOUjcVuvr_1ykZdu2-lP-o-D0lVzMATkjtPnfrpGQQiJ2gK8SpUr-OksMbnB1zrFH4sHzQTV72VDBmdW4ewykDj9hRbwkYLY4WHAzBWmk7K8fULljYQWHQaoNwccXbZlfREHEu-rabuuxrMHaoLioUU-JwO3y4Qxdk1z07zF-tPUh52MugXRx7AST4QzRV5Wy1Vl01gJDkOpYJlvHR8XF26qg3A_F3m0HSqew.jpg"
 }
 ],
 "district":null,
@@ -121804,7 +121814,8 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {
