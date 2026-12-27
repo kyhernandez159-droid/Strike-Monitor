@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T14:35:20Z",
+"updated":"2026-12-27T14:40:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6422,20 +6422,6 @@
 ],
 "url":"https://t.me/kpszsu/106662",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-20T14:39:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245156",
-"text":"Робота ЗРК ППО Запоріжжя та екіпажів МВГ/перехоплювачів по реактивним БпЛА \n\nТитани 🫡\n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-20T14:44:10+00:00",
@@ -62448,6 +62434,60 @@
 ],
 "url":"https://t.me/kpszsu/108029",
 "text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
+},
+{
+"t":"2026-12-27T14:36:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/249671",
+"text":"Пара FPV Балабине"
+},
+{
+"t":"2026-12-27T14:37:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108030",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-27T14:38:05+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108031",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Дубровицю/Сарни."
+},
+{
+"t":"2026-12-27T14:39:18+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82217",
+"text":"Орлівка. Можливо низько реактивний"
 }
 ]
 }

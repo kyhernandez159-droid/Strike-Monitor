@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T14:35:20Z",
+"updated":"2026-12-27T14:40:39Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -122200,7 +122200,7 @@
 "text":"❗️У Києві є загиблий внаслідок влучання БпЛА у житловий будинок та поранений, — мер Кличко\n\nУ Дніпровському районі столиці пошкоджена п’ятиповерхівка. У будинку вибиті вікна.\n\nАтака на місто триває.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
 "role":"regional",
 "media":null,
-"thumb":null,
+"thumb":"https://cdn4.telesco.pe/file/WX-xLl8deGWMU4LtiZtBiOmQo6fJ6-SQVyT0ELxzMHpNIf9TinzQGvQWWZh0y4_OpErS9WExkrtiLs6Rp9Z69sQrgvRLQs6SCw1J8UEondzLRGxUuWHjE31COEEE-6BaCI4VID3asGvEtcSDAqHbri7WheQdRxbjUaN90kfk9eseOZUvj0EFlk0VUpaqdKaXZQw1N4JkZVC3mIVq2RIgxzwIE3YsT34gJREbrGIXPb9lPR7vlHQKNCJWWvjCnEpWj-R_rtYNZgZipVbfKCQeZVoq0m9Rx1qqL9HR8t4IUzgEcbKHsQaLWPlKLFBsPronfvq_nSzxV0NoD7lTvo__xA",
 "loc":{
 "precision":"district",
 "name":"Дніпровський район",
@@ -122451,7 +122451,7 @@
 {
 "id":"suspilnenews/81726/mykolaiv",
 "first_t":"2026-12-27T14:20:26+00:00",
-"last_t":"2026-12-27T14:31:37+00:00",
+"last_t":"2026-12-27T14:38:32+00:00",
 "place_key":"mykolaiv",
 "city":"Mykolaiv",
 "region":"Mykolaiv",
@@ -122505,12 +122505,22 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/rahOKhvVOrTC5DLF77kA21a3reHV2SBo0kEOQ4vWhWdD2VF76zSCFBjh9z1f9B4fUFqLAZS_8RtAp8KuKsoDEw6jtgU_tp8pnl4XBmPAO0K1Di9kANcdkHZ2sLTkPr3MDsIAzzfx7aAC8kkPCqPL0axAWAXvj84MVlHrdVooHI_7GADt4nGhrqS4qNi_4M4K3d3xlrAaM5Kx2wC8fyUZmpa7d-gD7Fc5NLV_AkE3UqWxYTSgetULqnAPES3itC3Xf6YPhgjBESCcxDiV-mAcnR9klChQ4j4DIeApU2ERHraRLsZEp-H4tX8tmJPQPycqsaiWwi8j9SQwf-_oZ0Dfkg.jpg"
+},
+{
+"ch":"vchasnoua",
+"id":166906,
+"t":"2026-12-27T14:38:32+00:00",
+"url":"https://t.me/vchasnoua/166906",
+"text":"🤬рашисти вбили вагітну жінку під час атаки на Миколаїв, — мер Сєнкевич\n\nПід ударом опинилися два райони міста. Пошкоджено житлові будинки та трамвай із пасажирами. Є постраждалі.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/R36Cd-q8A1gJ80q7TgiydShfSUKtxZApGUp_RIOmCTdDVD3FfStR9bQS4NIyzPD__nAhInOawna4xjXtmLB-jh68KBthi_4sqayaerK27_mfkl52476r2JHaG6l5H6ohzfzjlRulsqIa6xS-dhVk2IVQH2jWfVH6SzH78MdEp2jrPiNedAQnmcvo_z3vtXBa9Ivrmh4EFKmt7rXeqZnCBIua1QW_mBhlviN3IPDuz1TLNwwnHBkj9Vs6kgTuu0600z13u9Abx031BtPV9gzKiWsfcn59si4a0vmiWAaMA6kh-Cujqu4uk6QrDmefKGpvivIWRsnhl8jBFQYORndGtQ.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":4
+"sources":5
 }
 },
 {
@@ -122548,7 +122558,7 @@
 {
 "id":"suspilneodesa/85117/izmail",
 "first_t":"2026-12-27T14:34:29+00:00",
-"last_t":"2026-12-27T14:34:29+00:00",
+"last_t":"2026-12-27T14:35:50Z",
 "place_key":"izmail",
 "city":"Izmail",
 "region":"Odesa",
@@ -122568,11 +122578,23 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"suspilne.media",
+"id":1470550,
+"t":"2026-12-27T14:35:50Z",
+"url":"https://suspilne.media/odesa/1470550-na-odesini-prolunav-vibuh-so-vidomo-9/",
+"text":"На Одещині пролунав вибух: що відомо. В Ізмаїлі на Одещині пролунав вибух. Про це повідомляють кореспонденти Суспільного. Новина доповнюється…",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
