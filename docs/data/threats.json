@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:30:26Z",
+"updated":"2026-12-27T11:35:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6366,20 +6366,6 @@
 ],
 "url":"https://t.me/info_zp/179672",
 "text":"❗️Ще пуски КАБ, уважно, Запоріжжя!"
-},
-{
-"t":"2026-12-20T11:31:28+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106639",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Згурівку."
 },
 {
 "t":"2026-12-20T11:36:42+00:00",
@@ -61865,6 +61851,104 @@
 ],
 "url":"https://t.me/kpszsu/107968",
 "text":"🏍 Черкащина: Реактивний БпЛА курсом на Маньківку."
+},
+{
+"t":"2026-12-27T11:32:29+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249584",
+"text":"Загроза КАБів \n\nНаразі пуски по Донеччині йдуть"
+},
+{
+"t":"2026-12-27T11:35:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249585",
+"text":"Пуски КАБів з району східніше Токмака на Омельник/Жовту Кручу"
+},
+{
+"t":"2026-12-27T11:31:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180683",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-27T11:31:17+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107969",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-27T11:33:06+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107970",
+"text":"🏍 Реактивний БпЛА через південь Київщини (Тетіїв) у напрямку Вінниччини."
+},
+{
+"t":"2026-12-27T11:33:06+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107970",
+"text":"🏍 Реактивний БпЛА через південь Київщини (Тетіїв) у напрямку Вінниччини."
+},
+{
+"t":"2026-12-27T11:34:55+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107971",
+"text":"🏍 Реактивний БпЛА повз Володарку на Київщині, курс Сквира/Біла Церква"
 }
 ]
 }

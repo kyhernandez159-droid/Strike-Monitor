@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:30:26Z",
+"updated":"2026-12-27T11:35:36Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -120882,7 +120882,8 @@
 "name":"Солом’янський район",
 "lat":50.4142,
 "lon":30.4631
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23661"
 }
 ],
 "district":null,
@@ -121384,6 +121385,54 @@
 "lon":33.4313
 },
 "confirm":{}
+},
+{
+"id":"vitaliy_klitschko/8570/kyiv",
+"first_t":"2026-12-27T11:30:00+00:00",
+"last_t":"2026-12-27T11:30:00+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"vitaliy_klitschko",
+"id":8570,
+"t":"2026-12-27T11:30:00+00:00",
+"url":"https://t.me/vitaliy_klitschko/8570",
+"text":"У Соломʼянському районі, внаслідок падіння уламків БпЛА, пошкоджений приватний житловий будинок. Пожежі немає.\nЕкстрені служби на місці.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+},
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8570"
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Солом’янський район",
+"lat":50.4142,
+"lon":30.4631
+},
+"confirm":{
+"official":[
+"vitaliy_klitschko"
+]
+}
 }
 ]
 }
