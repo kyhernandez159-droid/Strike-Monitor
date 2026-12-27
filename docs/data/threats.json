@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T10:35:33Z",
+"updated":"2026-12-27T10:40:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6270,20 +6270,6 @@
 "text":"❗ Реактивний над містом\nКАБи на місто"
 },
 {
-"t":"2026-12-20T10:37:09+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106630",
-"text":"🏍 Київ: реактивний БпЛА над містом (Печерськ)"
-},
-{
 "t":"2026-12-20T10:39:13+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -6324,20 +6310,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66491",
 "text":"КАБи на Запорізьку область, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-20T10:40:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179666",
-"text":"❗ Острів, мости, уважно через КАБ"
 },
 {
 "t":"2026-12-20T10:40:37+00:00",
@@ -61731,6 +61703,60 @@
 ],
 "url":"https://t.me/kpszsu/107957",
 "text":"🛵 Кіровоградщина: БпЛА курсом на Добровеличківку."
+},
+{
+"t":"2026-12-27T10:37:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217645",
+"text":"Ще один реактивний до Софіївки зі сходу"
+},
+{
+"t":"2026-12-27T10:37:30+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107958",
+"text":"🛵 БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-27T10:37:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109394",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-27T10:37:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164067",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Пʼятихатки \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
