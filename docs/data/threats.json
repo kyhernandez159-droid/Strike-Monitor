@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T07:55:19Z",
+"updated":"2026-12-27T08:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6060,18 +6060,6 @@
 ],
 "url":"https://t.me/info_zp/179628",
 "text":"💩 російські покидьки-пілоти бомбардують Україну — і вихваляються цим\n\nЖурналісти «Телебачення Торонто» разом з OCCRP встановили, хто веде популярні блоги двох р"
-},
-{
-"t":"2026-12-20T07:59:34+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78333",
-"text":"На цю хвилину два в морі реактивних кружать Затока\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-20T08:01:14+00:00",
@@ -60764,6 +60752,88 @@
 ],
 "url":"https://t.me/suspilnepoltava/57022",
 "text":"Реактивні БпЛА в напрямку Кременчука - Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-27T07:56:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217534",
+"text":"Новий реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-27T07:58:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249484",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-27T07:59:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/249485",
+"text":"Загроза КАБ для Оріхівщини"
+},
+{
+"t":"2026-12-27T07:55:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180662",
+"text":"🤬Загроза КАБ"
+},
+{
+"t":"2026-12-27T07:56:23+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107903",
+"text":"🏍 Реактивний  БпЛА з Чорного моря курсом на Миколаївщину"
+},
+{
+"t":"2026-12-27T07:57:07+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/107904",
+"text":"🏍 Одещина: Реактивні БпЛА курсом на Подільськ."
 }
 ]
 }
