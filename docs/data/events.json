@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T11:25:20Z",
+"updated":"2026-12-27T11:30:26Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -121202,7 +121202,7 @@
 {
 "id":"suspilnenews/81710/lutsk",
 "first_t":"2026-12-27T11:12:03+00:00",
-"last_t":"2026-12-27T11:12:03+00:00",
+"last_t":"2026-12-27T11:25:40Z",
 "place_key":"lutsk",
 "city":"Lutsk",
 "region":"Volyn",
@@ -121225,11 +121225,23 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1470486,
+"t":"2026-12-27T11:25:40Z",
+"url":"https://suspilne.media/lutsk/1470486-reaktivnij-bezpilotnik-rf-atakuvav-pidpriemstvo-u-lucku-e-travmovani/",
+"text":"Реактивний безпілотник РФ атакував підприємство у Луцьку: є травмовані. У Луцьку 27 грудня російський реактивний безпілотник упав на територію одного з підприємств. Двоє людей травмувалися, загиблих немає",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnecherkasy/78410/cherkasy",
