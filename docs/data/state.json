@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218169,
-"operatyvnohlep":250141,
+"eyes_everywhere_ua":218170,
+"operatyvnohlep":250142,
 "info_zp":180726,
 "suspilnezaporizhzhya":66835,
 "yuzhny_front_ZOV":29226,
 "kpszsu":108138,
-"suspilnenews":81738,
+"suspilnenews":81739,
 "astrapress":135079,
 "zoda_gov_ua":70406,
 "synegubov":28971,
@@ -22,10 +22,10 @@
 "mod_russia":70342,
 "opershtab23":17371,
 "gusev_36":8324,
-"exilenova_plus":36444,
+"exilenova_plus":36445,
 "bazabazon":52043,
 "shot_shot":103662,
-"suspilne_kharkiv":109421,
+"suspilne_kharkiv":109422,
 "kharkivlife":164082,
 "ihor_terekhov":5247,
 "suspilnednipro":76154,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81445,
 "suspilnepoltava":57058,
 "poltavskaODA":79988,
-"suspilnecherkasy":78440,
+"suspilnecherkasy":78442,
 "suspilnekherson":85956,
 "suspilnelviv":30966,
 "belgorod01":107027,
@@ -51,12 +51,12 @@
 "VadymFilashkin":20364,
 "suspilnedonbas":48124,
 "vchasnoua":166940,
-"kirovohradskaODA":55124,
+"kirovohradskaODA":55126,
 "robert_magyar":3093,
 "usf_army":2749,
 "ab3army":7781,
 "DeepStateUA":24332,
-"ssternenko":67784,
+"ssternenko":67785,
 "butusovplus":35855,
 "rybar":85659,
 "dva_majors":104045,
@@ -68,10 +68,11 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T20:42:55Z",
+"last_t":"2026-12-27T21:09:18Z",
 "major":true,
 "why":[
-"deaths reported"
+"deaths reported",
+"missile / ballistic strike on Zaporizhzhia"
 ],
 "event_ids":[
 "eyes_everywhere_ua/217570/zaporizhzhia",
@@ -105,6 +106,7 @@
 "operatyvnohlep/249971/zaporizhzhia",
 "operatyvnohlep/249976/zaporizhzhia",
 "operatyvnohlep/249977/zaporizhzhia",
+"operatyvnohlep/250142/zaporizhzhia",
 "suspilnezaporizhzhya/66833/region:Zaporizhzhia"
 ],
 "alerted_at":"2026-12-27T07:00:30Z",
@@ -395,7 +397,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T21:05:23Z",
+"last_run":"2026-12-27T21:10:21Z",
 "errors":[],
 "firms_last":"2026-12-27T20:20:23Z",
 "archive_queue":[],
