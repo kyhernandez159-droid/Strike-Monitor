@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:45:25Z",
+"updated":"2026-12-27T06:50:24Z",
 "events":[
 {
 "id":"opershtab23/17327/novorossiysk",
@@ -119156,7 +119156,7 @@
 {
 "id":"dsns_telegram/84076/region:Kharkiv",
 "first_t":"2026-12-27T06:19:41+00:00",
-"last_t":"2026-12-27T06:31:49+00:00",
+"last_t":"2026-12-27T06:47:50+00:00",
 "place_key":"region:Kharkiv",
 "city":null,
 "region":"Kharkiv",
@@ -119201,6 +119201,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/k-sxhFJ6Kbq0Fhiu4aL1Bct10MQHuByxHvzgeye6ohGhSH72ZTRrN_aP29aea9Cf6R1vTu3nXGN9dbgFYv_WdoiVrQJ-4W2fWpA5Ozge-xLIBh4lrJGmUSd59RzNNnmuPT1TnfPkuen-F2xG3JRCvFW_46u67_S_89ndH-YGVgVcyv8krPCdbf9qm_Wlc-lBZ5_5uU293AMxnDEMY4oxTwaYBrcS03PyjjKFs0iE8xznUzSrjDjI2MaV9I3AxXT7DZIZSObJkT_iIxTdVKxjYOUN2eHtZzdZPJ3_bgHNZUwD-ZLhBeDBRQBVAjjqPZgiUtFUxSfAWnBa0gY3AetXXg.jpg"
+},
+{
+"ch":"astrapress",
+"id":135018,
+"t":"2026-12-27T06:47:50+00:00",
+"url":"https://t.me/astrapress/135018",
+"text":"Три человека погибли, включая ребенка, в Харьковской области после российского удара, — ГСЧС\n\nВ Новопавловке дрон разрушил жилой дом, погибли два человека, включая ребенка, еще двое получили ранения. Еще один человек погиб в результате удара по жилому сектору в Николаевке Второй, сообщают в оперативных службах.\n\nВ Балаклее в результате попадания беспилотников загорелось складское здание.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Rximy5MdPhLDbmEsmJGBBRQ2vSaRsoTi1B4qc-KME5GzX9G4aQy4W0RaloatwFG0qFGa3bCoWOwQzIgdjctHOnOu9cvbHmhMeNb4FXuDa6hE7Ct0uIkySm-Kuv2kYZD20ZXsqRdwBvguRIW4E2h50L5ooYRNA9FFqHPGLuNoDENOOp0sey6ybf3PkF--NNmSq5VqwBLNBCPI8D6oz1fiEG4AbghInOVCuAo82X6Y_1rcUTsWU9OaX1unGOEZqcZiih_yQ3F10nFU870Qr8uIhZo8YqWXV8f03Qr5NrZ2wY7rtfAZ9XAnzMs-watnqKV0OHNEmQuaL4enDi8MDX4CCg.jpg"
 }
 ],
 "district":null,
@@ -119209,7 +119219,7 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":3
+"sources":4
 }
 },
 {
@@ -119250,7 +119260,7 @@
 {
 "id":"suspilnemykolaiv/81392/mykolaiv",
 "first_t":"2026-12-27T06:27:59+00:00",
-"last_t":"2026-12-27T06:31:49+00:00",
+"last_t":"2026-12-27T06:47:50+00:00",
 "place_key":"mykolaiv",
 "city":"Mykolaiv",
 "region":"Mykolaiv",
@@ -119258,6 +119268,7 @@
 "lat":46.975,
 "lon":31.995,
 "targets":[
+"industry",
 "military",
 "residential"
 ],
@@ -119294,12 +119305,22 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/k-sxhFJ6Kbq0Fhiu4aL1Bct10MQHuByxHvzgeye6ohGhSH72ZTRrN_aP29aea9Cf6R1vTu3nXGN9dbgFYv_WdoiVrQJ-4W2fWpA5Ozge-xLIBh4lrJGmUSd59RzNNnmuPT1TnfPkuen-F2xG3JRCvFW_46u67_S_89ndH-YGVgVcyv8krPCdbf9qm_Wlc-lBZ5_5uU293AMxnDEMY4oxTwaYBrcS03PyjjKFs0iE8xznUzSrjDjI2MaV9I3AxXT7DZIZSObJkT_iIxTdVKxjYOUN2eHtZzdZPJ3_bgHNZUwD-ZLhBeDBRQBVAjjqPZgiUtFUxSfAWnBa0gY3AetXXg.jpg"
+},
+{
+"ch":"astrapress",
+"id":135018,
+"t":"2026-12-27T06:47:50+00:00",
+"url":"https://t.me/astrapress/135018",
+"text":"Три человека погибли, включая ребенка, в Харьковской области после российского удара, — ГСЧС\n\nВ Новопавловке дрон разрушил жилой дом, погибли два человека, включая ребенка, еще двое получили ранения. Еще один человек погиб в результате удара по жилому сектору в Николаевке Второй, сообщают в оперативных службах.\n\nВ Балаклее в результате попадания беспилотников загорелось складское здание.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Rximy5MdPhLDbmEsmJGBBRQ2vSaRsoTi1B4qc-KME5GzX9G4aQy4W0RaloatwFG0qFGa3bCoWOwQzIgdjctHOnOu9cvbHmhMeNb4FXuDa6hE7Ct0uIkySm-Kuv2kYZD20ZXsqRdwBvguRIW4E2h50L5ooYRNA9FFqHPGLuNoDENOOp0sey6ybf3PkF--NNmSq5VqwBLNBCPI8D6oz1fiEG4AbghInOVCuAo82X6Y_1rcUTsWU9OaX1unGOEZqcZiih_yQ3F10nFU870Qr8uIhZo8YqWXV8f03Qr5NrZ2wY7rtfAZ9XAnzMs-watnqKV0OHNEmQuaL4enDi8MDX4CCg.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 }
 ]
