@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T21:40:19Z",
+"updated":"2026-12-27T21:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -63889,6 +63889,48 @@
 ],
 "url":"https://t.me/kpszsu/108144",
 "text":"🏍 Вінниччина: реактивний БпЛА повз Оратів курсом на Липовець"
+},
+{
+"t":"2026-12-27T21:40:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218191",
+"text":"Невстановлений БпЛА до Нового Запоріжжя з півдня"
+},
+{
+"t":"2026-12-27T21:41:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250166",
+"text":"Ще БпЛА з півдня на Високогірне"
+},
+{
+"t":"2026-12-27T21:43:52+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108145",
+"text":"🏍 Вінниччина: реактивний БпЛА курсом на Калинівку"
 }
 ]
 }
