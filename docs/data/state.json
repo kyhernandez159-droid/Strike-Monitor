@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217549,
-"operatyvnohlep":249495,
+"eyes_everywhere_ua":217550,
+"operatyvnohlep":249496,
 "info_zp":180668,
 "suspilnezaporizhzhya":66812,
 "yuzhny_front_ZOV":29216,
-"kpszsu":107909,
-"suspilnenews":81702,
+"kpszsu":107912,
+"suspilnenews":81703,
 "astrapress":135024,
 "zoda_gov_ua":70400,
 "synegubov":28960,
@@ -19,7 +19,7 @@
 "Ukrenergo":5784,
 "truexanewsua":151168,
 "monitorwarr":44477,
-"mod_russia":70317,
+"mod_russia":70318,
 "opershtab23":17370,
 "gusev_36":8322,
 "exilenova_plus":36399,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120562,
 "vilkul":19297,
 "suspilneodesa":85100,
-"odesa_infoo":81859,
+"odesa_infoo":81874,
 "vitaliy_klitschko":8569,
 "suspilnesumy":50066,
 "suspilnemykolaiv":81405,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78397,
 "suspilnekherson":85946,
 "suspilnelviv":30959,
-"belgorod01":106997,
+"belgorod01":107000,
 "kurskadm":114748,
 "ivan_fedorov_zp":49586,
 "prozaporizhzhia":5719,
@@ -63,7 +63,7 @@
 "wargonzo":39292,
 "voenacher":100003,
 "Brigada_VARYAG":607,
-"sashakots":66697
+"sashakots":66698
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -341,7 +341,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T08:10:24Z",
+"last_run":"2026-12-27T08:15:20Z",
 "errors":[],
 "firms_last":"2026-12-27T07:50:31Z",
 "archive_queue":[],
@@ -1264,6 +1264,11 @@
 "друзіінодісамевашіфоточивідеодопомагаютьпершимизрозумітищосталосятаповідомитилюдейпронебезпекуякщовисталисвідкомважливоїподіїнадсилайтематер":{
 "ch":"operatyvnohlep",
 "t":"2026-12-27T08:09:56+00:00",
+"region":"Zaporizhzhia"
+},
+"тимчасомспівзасновникfirepointштілерманнатякнувнаураженняворожогофрегатууноворосійськуoperatyvnohlep":{
+"ch":"operatyvnohlep",
+"t":"2026-12-27T08:11:43+00:00",
 "region":"Zaporizhzhia"
 }
 },
