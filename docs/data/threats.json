@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T18:50:22Z",
+"updated":"2026-12-27T18:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6520,34 +6520,6 @@
 ],
 "url":"https://t.me/monitorwarr/44291",
 "text":"ℹ️ З приводу попередження про ракетний обстріл.\n\nВорог за поточну добу стягнув близько 5 бортів Ту-95мс з аеродрому Українка на аеродром Енгельс, Дягілево, Олен"
-},
-{
-"t":"2026-12-20T18:51:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106683",
-"text":"🛵 БпЛА  на Запоріжжі, повз н.п.Новомиколаївка курсом на захід (Славгород)"
-},
-{
-"t":"2026-12-20T18:52:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245372",
-"text":"Розмір реактивного БпЛА «Гєрань-5 К5-К»\n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-20T19:11:02+00:00",
@@ -63449,6 +63421,130 @@
 ],
 "url":"https://t.me/kpszsu/108109",
 "text":"🏍 Київ: реактивний БпЛА на Видубичі"
+},
+{
+"t":"2026-12-27T18:52:50+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218005",
+"text":"2 реактивних на Долинське з Дніпропетровщини"
+},
+{
+"t":"2026-12-27T18:50:32+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108110",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Бровари"
+},
+{
+"t":"2026-12-27T18:51:16+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108111",
+"text":"🏍 Хмельниччина: реактивний БпЛА на Красилів."
+},
+{
+"t":"2026-12-27T18:51:56+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108112",
+"text":"🏍 Київщина: група реактивних БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-27T18:52:44+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Starokostiantyniv",
+"lat":49.756,
+"lon":27.209,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108113",
+"text":"🏍 Хмельниччина: реактивний БпЛА на Старокостянтинів."
+},
+{
+"t":"2026-12-27T18:53:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108114",
+"text":"🏍 Запоріжжя: реактивні БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-27T18:54:38+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108115",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-27T18:54:38+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108115",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-27T18:52:08+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnesumy/50075",
+"text":"🔹РФ використовує важкі безпілотники для дистанційного мінування Сумщини, — ISW.\n\n🔹Війська РФ атакувала КАБами Великочернеччинський старостат Сумської громади.\n\n"
 }
 ]
 }
