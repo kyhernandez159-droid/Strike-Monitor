@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T02:10:23Z",
+"updated":"2026-12-27T02:15:14Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -5850,76 +5850,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/244572",
 "text":"Пуск КАБ на Таврійське/сусідів"
-},
-{
-"t":"2026-12-20T02:13:10+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106547",
-"text":"🛵 Харківщина: Декілька БпЛА курсом на Харків, Рогань, Безлюдівку."
-},
-{
-"t":"2026-12-20T02:14:04+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106548",
-"text":"🛵 Київщина: БпЛА курсом на Білу Церкву."
-},
-{
-"t":"2026-12-20T02:14:41+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106549",
-"text":"🛵 БпЛА курсом на Чернігів."
-},
-{
-"t":"2026-12-20T02:14:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/244575",
-"text":"Степне уважно по «Молнії»"
-},
-{
-"t":"2026-12-20T02:15:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/211286",
-"text":"БПЛА з русла на Біленьке"
 },
 {
 "t":"2026-12-20T02:15:52+00:00",
@@ -61784,6 +61714,20 @@
 ],
 "url":"https://t.me/kpszsu/107820",
 "text":"🏍 Реактивний БпЛА на півночі від Умані, курс на Вінниччину."
+},
+{
+"t":"2026-12-27T02:09:59+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/107821",
+"text":"🚀КАБи на Донеччину."
 }
 ]
 }
