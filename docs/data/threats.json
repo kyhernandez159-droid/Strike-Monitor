@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T16:35:19Z",
+"updated":"2026-12-27T16:40:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6506,60 +6506,6 @@
 ],
 "url":"https://t.me/kpszsu/106668",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
-},
-{
-"t":"2026-12-20T16:35:34+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Nikopol",
-"lat":47.567,
-"lon":34.395,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/dnepr_operativ/120222",
-"text":"❗️Упродовж дня ворог майже 20 разів атакував Нікопольщину. Застосував FPV-дрони та артилерію, – ДніпроОВА \n\n▪️У Нікополі зруйновано житловий будинок, господарсь"
-},
-{
-"t":"2026-12-20T16:36:48+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78499",
-"text":"Черноморский порт реактивный подлетает\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-20T16:38:06+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/106672",
-"text":"🚀Крилаті ракети«Філін» курсом на Високопілля, Херсонщина"
-},
-{
-"t":"2026-12-20T16:39:55+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/245261",
-"text":"На Дніпропетровщині фіксація крилатої ракети «Філін» на Кривий Ріг"
 },
 {
 "t":"2026-12-20T16:40:47+00:00",
@@ -62985,6 +62931,18 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82332",
 "text":"ПОСКОТ ПОВЕРТАЄТЬСЯ РЕАКТИВНИЙ❗️❗️❗️"
+},
+{
+"t":"2026-12-27T16:38:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/217923",
+"text":"Реактивні:\n1 Відрадне\n1 Кічкас\n1 с.Широке\n1 на Андріївку"
 }
 ]
 }

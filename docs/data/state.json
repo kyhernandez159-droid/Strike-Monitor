@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":217918,
-"operatyvnohlep":249878,
+"eyes_everywhere_ua":217926,
+"operatyvnohlep":249886,
 "info_zp":180708,
 "suspilnezaporizhzhya":66831,
 "yuzhny_front_ZOV":29223,
@@ -12,9 +12,9 @@
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
 "odeskaODA":23404,
-"VA_Kyiv":23672,
+"VA_Kyiv":23673,
 "chernigivskaODA":33499,
-"khersonskaODA":74248,
+"khersonskaODA":74249,
 "dsns_telegram":84137,
 "Ukrenergo":5784,
 "truexanewsua":151186,
@@ -32,12 +32,12 @@
 "dnepr_operativ":120588,
 "vilkul":19298,
 "suspilneodesa":85119,
-"odesa_infoo":82351,
-"vitaliy_klitschko":8574,
+"odesa_infoo":82362,
+"vitaliy_klitschko":8575,
 "suspilnesumy":50071,
-"suspilnemykolaiv":81438,
+"suspilnemykolaiv":81439,
 "suspilnepoltava":57048,
-"poltavskaODA":79979,
+"poltavskaODA":79981,
 "suspilnecherkasy":78428,
 "suspilnekherson":85956,
 "suspilnelviv":30965,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-27T06:13:17+00:00",
-"last_t":"2026-12-27T16:32:16Z",
+"last_t":"2026-12-27T16:37:10Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -93,7 +93,8 @@
 "operatyvnohlep/249708/zaporizhzhia",
 "operatyvnohlep/249731/zaporizhzhia",
 "operatyvnohlep/249870/zaporizhzhia",
-"operatyvnohlep/249874/zaporizhzhia"
+"operatyvnohlep/249874/zaporizhzhia",
+"operatyvnohlep/249881/zaporizhzhia"
 ],
 "alerted_at":"2026-12-27T07:00:30Z",
 "updates_sent":[]
@@ -227,7 +228,7 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-27T10:31:48+00:00",
-"last_t":"2026-12-27T15:54:19Z",
+"last_t":"2026-12-27T16:37:02Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -238,7 +239,8 @@
 "suspilnenews/81723/kyiv",
 "suspilnenews/81725/kyiv",
 "vitaliy_klitschko/8570/kyiv",
-"vitaliy_klitschko/8574/kyiv"
+"vitaliy_klitschko/8574/kyiv",
+"vitaliy_klitschko/8575/kyiv"
 ],
 "alerted_at":"2026-12-27T11:35:36Z",
 "updates_sent":[
@@ -365,7 +367,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-27T16:35:19Z",
+"last_run":"2026-12-27T16:40:19Z",
 "errors":[],
 "firms_last":"2026-12-27T16:10:23Z",
 "archive_queue":[],
@@ -1330,6 +1332,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-27T16:33:45+00:00",
 "region":"Dnipropetrovsk"
+},
+"удеснянськомурайонівнаслідоквлучаннябплав18поверховийжитловийбудинокзагоряннянарівні1011поверхівекстреніслужбипрямуютьнамісце":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-27T16:37:02+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
