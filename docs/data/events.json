@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T02:25:20Z",
+"updated":"2026-12-28T02:30:41Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125440,7 +125440,9 @@
 "country":"RU",
 "lat":43.585,
 "lon":39.723,
-"targets":[],
+"targets":[
+"military"
+],
 "weapons":[],
 "reports":[
 {
@@ -125453,11 +125455,23 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/HsYbePMDDrZFJi1lheWZ26fnvY0uJwgBonrRmxB1Q7l3RWyhsUmWPyJoU8wQOI0gD7d8QCyzTzm8vGSbfNxGFlBNb_NJ2lKtxw7gvkElBnoNdmbhVGYN8H5F1ztyvgdfhFe_datM1TOmzGmsq3wxqW5ZJQk88xxy73AR_8yx82OvdsnIsxEucyPmR1b3LhFcbANFWHyDsfZo0Q5w0K6AJLkhdIZOrhy8f8taQ29cFTL5sixHSwMYhOEolwLc2PDGsFVvQb99X4ctbkHJj28-5iRlsAlzIsMvwcjvavvN6Nr7PU2re6Jt5kX4vIm7e5zmDV4Gfu30EIzlaeCu6HGcGw",
 "heard":true
+},
+{
+"ch":"exilenova_plus",
+"id":36463,
+"t":"2026-12-28T02:29:07+00:00",
+"url":"https://t.me/exilenova_plus/36463",
+"text":"Наслідки ураження позиції окупантів у Сочі. \n\nЧутно вторинну детонацію. Ймовірно, було уражено позицію ЗРК С-300/С-400",
+"role":"russia",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/bdDxRY6sx6-1l7M1q-ihe_ehC9sw9KZU1xo3dK2wPoxKU_HsSZoC-8n2EOZLV2kg__IDRIvJpk_lFF3P0s5hq7mRNrR_PkHWiNjc3lC9g61ud5uiHkGln1VSs1mlkrfnxUQDsgbVHHgjSPekgwWvz1cip2Q5FRnDHK8yntwizbT9PoexTE-L4r4eNGOTkpV8hPH727ptfzygR0jeRV0tENjciIIFBHHE3yJfwbQRqhoY7p5yaKTeXDOk8MjmqccXoMAR3PDCdbJqJo_hn-V9JV1Z2qTFoeBuUxZdufhQd1VQqAtq0s7O3C-oIGBHycpvhe5Svm1R4Pp97UEol18Tgw",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"astrapress/135090/rostov",
