@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:15:21Z",
+"updated":"2026-12-28T11:20:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,18 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T11:17:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212899",
-"text":"Реактивний від Омельник на Новомиколаївку"
 },
 {
 "t":"2026-12-21T11:20:47+00:00",
@@ -65355,6 +65343,118 @@
 ],
 "url":"https://t.me/monitorwarr/44488",
 "text":"❗️ Ще пуск авіабомб повз Запоріжжя на Дніпропетровщину."
+},
+{
+"t":"2026-12-28T11:15:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218648",
+"text":"КАБи пролітають західніше Комишувахи \nКурс Аеропорт"
+},
+{
+"t":"2026-12-28T11:16:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218649",
+"text":"Реактивний БпЛА пройшов південніше Новогупалівки курсом на Гнаровське."
+},
+{
+"t":"2026-12-28T11:17:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218650",
+"text":"КАБи пролітають Новотаврійське\nКурс Українка"
+},
+{
+"t":"2026-12-28T11:19:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218653",
+"text":"КАБи пролітають Любимівку \nКурс Скелювате/Вербове"
+},
+{
+"t":"2026-12-28T11:15:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250499",
+"text":"Єдиний реактивний БпЛА в області на Новогупалівку"
+},
+{
+"t":"2026-12-28T11:16:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250500",
+"text":"Ці реактивні КАБи пролетіли Григорівське на Камʼяне/Любимівку"
+},
+{
+"t":"2026-12-28T11:18:11+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250501",
+"text":"Реактивні КАБи далі на Грізне/Дніпропетровщину"
+},
+{
+"t":"2026-12-28T11:18:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250502",
+"text":"Реактивний БпЛА на Богатирівку"
 }
 ]
 }
