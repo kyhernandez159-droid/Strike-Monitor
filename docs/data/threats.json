@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T17:35:21Z",
+"updated":"2026-12-28T17:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,48 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T17:36:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213266",
-"text":"Невстановлений БпЛА над Балабине \nКурс Дослідна"
-},
-{
-"t":"2026-12-21T17:36:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246028",
-"text":"«Молнія» на Дослідну/Космос"
-},
-{
-"t":"2026-12-21T17:38:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106860",
-"text":"🏍 Запоріжжя: Реактивні БпЛА над містом."
 },
 {
 "t":"2026-12-21T17:43:05+00:00",
@@ -66995,6 +66953,20 @@
 ],
 "url":"https://t.me/kpszsu/108397",
 "text":"🏍 Реактивні БпЛА на півдні Кіровоградщини північно західним курсом у напрямку Черкащини/Вінниччини"
+},
+{
+"t":"2026-12-28T17:39:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218865",
+"text":"Пуски КАБ на Покровське !"
 }
 ]
 }
