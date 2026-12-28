@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T17:40:22Z",
+"updated":"2026-12-28T17:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,20 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T17:43:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106861",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
 },
 {
 "t":"2026-12-21T17:46:28+00:00",
@@ -66967,6 +66953,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/218865",
 "text":"Пуски КАБ на Покровське !"
+},
+{
+"t":"2026-12-28T17:41:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/250681",
+"text":"Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-28T17:44:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250683",
+"text":"Ще КАБи на Тернувате/Новомиколаївку"
+},
+{
+"t":"2026-12-28T17:41:20+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44492",
+"text":"Загроза балістики з Брянської області."
 }
 ]
 }
