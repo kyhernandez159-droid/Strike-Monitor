@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T03:15:22Z",
+"updated":"2026-12-28T03:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,20 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T03:16:37+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163696",
-"text":"БПЛА на Барвінкове\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-21T03:30:23+00:00",
@@ -64827,6 +64813,20 @@
 ],
 "url":"https://t.me/kpszsu/108200",
 "text":"🏍 Черкащина: Реактивний БпЛА курсом на Багачеве."
+},
+{
+"t":"2026-12-28T03:19:16+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8328",
+"text":"Отбой опасности атаки БПЛА в регионе!"
 }
 ]
 }
