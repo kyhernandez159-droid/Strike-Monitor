@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T02:15:22Z",
+"updated":"2026-12-28T02:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,34 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T02:15:52+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106723",
-"text":"🏍 Реактивний БпЛА з Кіровоградщини - на Черкащину, курсом на Умань."
-},
-{
-"t":"2026-12-21T02:15:52+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106723",
-"text":"🏍 Реактивний БпЛА з Кіровоградщини - на Черкащину, курсом на Умань."
 },
 {
 "t":"2026-12-21T02:27:02+00:00",
@@ -64813,6 +64785,34 @@
 ],
 "url":"https://t.me/kpszsu/108188",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Вишгород."
+},
+{
+"t":"2026-12-28T02:17:19+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108189",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Ірпінь."
+},
+{
+"t":"2026-12-28T02:19:53+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108190",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Боярку."
 }
 ]
 }
