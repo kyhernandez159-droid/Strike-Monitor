@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:10:23Z",
+"updated":"2026-12-28T11:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -65257,6 +65257,104 @@
 ],
 "url":"https://t.me/suspilnedonbas/48134",
 "text":"«У той день була температура -15. Чоловік провів під завалами близько 10 годин до того, коли ми змогли його вилучити з-під завалів. У чоловіка були перебиті рук"
+},
+{
+"t":"2026-12-28T11:12:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218643",
+"text":"Пуски КАБів з-під Молочанську \nКурс Комишуваха"
+},
+{
+"t":"2026-12-28T11:12:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250494",
+"text":"Ще пуски КАБів з району Молочанська\n\nТакож реактивні"
+},
+{
+"t":"2026-12-28T11:12:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66859",
+"text":"КАБи на Запоріжжя — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-28T11:11:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108305",
+"text":"🚀КАБи на Запоріжжя"
+},
+{
+"t":"2026-12-28T11:12:11+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/monitorwarr/44486",
+"text":"❗️ Ще авіабомби у бік Дніпра."
+},
+{
+"t":"2026-12-28T11:13:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/monitorwarr/44488",
+"text":"❗️ Ще пуск авіабомб повз Запоріжжя на Дніпропетровщину."
+},
+{
+"t":"2026-12-28T11:13:25+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/monitorwarr/44488",
+"text":"❗️ Ще пуск авіабомб повз Запоріжжя на Дніпропетровщину."
 }
 ]
 }
