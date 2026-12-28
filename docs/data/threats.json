@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T04:15:21Z",
+"updated":"2026-12-28T04:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,18 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T04:15:39+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78824",
-"text":"На цю хвилину один реактивний . Червоне\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-21T04:26:19+00:00",
@@ -64747,6 +64735,32 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82963",
 "text":"2шт, реактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T04:17:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108216",
+"text":"🏍 Реактивний БпЛА курсом на Дніпро."
+},
+{
+"t":"2026-12-28T04:20:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82964",
+"text":"+1реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
