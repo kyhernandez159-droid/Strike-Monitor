@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T09:25:20Z",
+"updated":"2026-12-28T09:30:44Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -64678,6 +64678,62 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/218568",
 "text":"Молнія Розумівка"
+},
+{
+"t":"2026-12-28T09:25:45+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108273",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Овруч."
+},
+{
+"t":"2026-12-28T09:26:34+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108274",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-28T09:27:35+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108275",
+"text":"Реактивний БпЛА повз н.п. Романів (Житомирщина)   курсом на Вінниччину"
+},
+{
+"t":"2026-12-28T09:27:35+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108275",
+"text":"Реактивний БпЛА повз н.п. Романів (Житомирщина)   курсом на Вінниччину"
 }
 ]
 }
