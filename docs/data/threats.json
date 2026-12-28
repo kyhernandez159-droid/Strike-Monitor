@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T23:15:25Z",
+"updated":"2026-12-28T23:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68212,6 +68212,120 @@
 ],
 "url":"https://t.me/kpszsu/108479",
 "text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
+},
+{
+"t":"2026-12-28T23:15:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219066",
+"text":"Реактивний на Кічкас"
+},
+{
+"t":"2026-12-28T23:16:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219068",
+"text":"Реактивний на Криничне/Матвіївку"
+},
+{
+"t":"2026-12-28T23:16:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219069",
+"text":"Реактивний на Бородок"
+},
+{
+"t":"2026-12-28T23:17:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219072",
+"text":"Реактивний завертає через Люцерну на Кічкас"
+},
+{
+"t":"2026-12-28T23:18:11+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219073",
+"text":"2 Реактивних з Донеччини на Пологи"
+},
+{
+"t":"2026-12-28T23:18:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219075",
+"text":"Реактивний через Кічкас на Бородок"
+},
+{
+"t":"2026-12-28T23:15:04+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108480",
+"text":"🏍 Реактивний БпЛА на Турбів/Вінницю."
+},
+{
+"t":"2026-12-28T23:18:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108481",
+"text":"🏍 Одещина: реактивний БпЛА з акваторії Чорного моря, курсом на  Затоку/Сергіївку"
+},
+{
+"t":"2026-12-28T23:20:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108482",
+"text":"💣 КАБи на Дніпропетровщину"
 }
 ]
 }
