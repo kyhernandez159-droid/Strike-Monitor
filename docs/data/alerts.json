@@ -1546,6 +1546,79 @@
 "text":"#Волинь: унаслідок російської атаки в Ковелі загинула людина, ще одна травмована\n\nУвечері російські війська атакували Ко"
 }
 ]
+},
+{
+"t":"2026-12-28T06:05:18Z",
+"type":"series",
+"region":"Zaporizhzhia",
+"regions":null,
+"count":3,
+"why":[
+"3 impacts from 2 independent channels"
+],
+"posts":[
+{
+"url":"https://t.me/operatyvnohlep/250358",
+"ch":"operatyvnohlep",
+"t":"2026-12-28T04:05:47+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух"
+},
+{
+"url":"https://t.me/operatyvnohlep/250360",
+"ch":"operatyvnohlep",
+"t":"2026-12-28T04:09:21+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух"
+},
+{
+"url":"https://t.me/info_zp/180739",
+"ch":"info_zp",
+"t":"2026-12-28T05:43:02+00:00",
+"place":"Zaporizhzhia",
+"text":"💥 Невідомі добрі цілі завітали на авіаційний завод у смоленську, рашисти ниють про велику кількість ліквідованих робітни"
+},
+{
+"url":"https://t.me/operatyvnohlep/250373",
+"ch":"operatyvnohlep",
+"t":"2026-12-28T06:02:27+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух"
+}
+]
+},
+{
+"t":"2026-12-28T06:05:18Z",
+"type":"series",
+"region":"Kyiv city",
+"regions":null,
+"count":2,
+"why":[
+"2 impacts from 3 independent channels"
+],
+"posts":[
+{
+"url":"https://t.me/dsns_telegram/84155",
+"ch":"dsns_telegram",
+"t":"2026-12-28T05:10:55+00:00",
+"place":"Kyiv",
+"text":"#Київ: рятувальники ліквідували всі пожежі, спричинені нічною російською атакою\n\nУ Дніпровському районі внаслідок влучан"
+},
+{
+"url":"https://t.me/VA_Kyiv/23689",
+"ch":"VA_Kyiv",
+"t":"2026-12-28T06:01:37+00:00",
+"place":"Kyiv",
+"text":"В Оболонському районі внаслідок ворожої атаки фіксуються пошкодження на території гаражного кооперативу."
+},
+{
+"url":"https://t.me/vitaliy_klitschko/8579",
+"ch":"vitaliy_klitschko",
+"t":"2026-12-28T06:01:24+00:00",
+"place":"Kyiv",
+"text":"В Оболонському районі влучання на територію гаражного кооперативу.\nЕкстрені служби прямують на місце."
+}
+]
 }
 ]
 }
