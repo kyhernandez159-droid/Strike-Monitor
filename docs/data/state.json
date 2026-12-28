@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219104,
-"operatyvnohlep":250855,
-"info_zp":180856,
+"eyes_everywhere_ua":219108,
+"operatyvnohlep":250860,
+"info_zp":180858,
 "suspilnezaporizhzhya":66884,
 "yuzhny_front_ZOV":29233,
 "kpszsu":108482,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-28T23:35:20Z",
+"last_t":"2026-12-28T23:46:13Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -96,6 +96,7 @@
 "operatyvnohlep/250835/zaporizhzhia",
 "operatyvnohlep/250839/zaporizhzhia",
 "operatyvnohlep/250845/zaporizhzhia",
+"operatyvnohlep/250858/zaporizhzhia",
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia"
 ],
@@ -379,8 +380,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T23:45:22Z",
-"errors":[],
+"last_run":"2026-12-28T23:54:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T23:15:25Z",
 "archive_queue":[],
 "archived":{
@@ -1031,7 +1034,7 @@
 "last_feed_ids":{
 "suspilne.media":1471043
 },
-"frontline_last":"2026-12-28T17:45:24Z",
+"frontline_last":"2026-12-28T23:54:15Z",
 "geoconfirmed_last":"2026-12-28T23:25:27Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-28T14:00:00-05:00",
