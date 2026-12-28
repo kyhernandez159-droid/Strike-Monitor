@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:35:22Z",
+"updated":"2026-12-28T19:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,20 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T19:35:26+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106866",
-"text":"🏍 Реактивний БпЛА на півночі Київщини, курс західний."
 },
 {
 "t":"2026-12-21T19:41:25+00:00",
@@ -67192,6 +67178,56 @@
 ],
 "url":"https://t.me/kpszsu/108421",
 "text":"🏍 Волинь: Реактивний БпЛА курсом на Ковель."
+},
+{
+"t":"2026-12-28T19:36:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218938",
+"text":"Реактивний знову підвертає на Барвінівку"
+},
+{
+"t":"2026-12-28T19:37:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218939",
+"text":"Реактивний далі на Ясну Поляну"
+},
+{
+"t":"2026-12-28T19:38:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218940",
+"text":"Реактивний далі на Калинівку"
+},
+{
+"t":"2026-12-28T19:38:31+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108422",
+"text":"💣 КАБи на Дніпропетровщину"
 }
 ]
 }
