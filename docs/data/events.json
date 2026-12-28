@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T07:10:39Z",
+"updated":"2026-12-28T07:15:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126147,6 +126147,34 @@
 "url":"https://suspilne.media/chernihiv/1470633-poskodzeni-budinki-ta-gospodarci-sporudi-rf-atakuvala-olsivsku-gromadu/",
 "text":"Пошкоджені будинки та господарчі споруди: РФ атакувала Олшівську громаду. У селі Олишівської громади Чернігівського району внаслідок російської атаки 27 грудня пошкоджені шість приватних будинків та п'ять господарчих споруд",
 "role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66845/zaporizhzhia",
+"first_t":"2026-12-28T07:14:13+00:00",
+"last_t":"2026-12-28T07:14:13+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66845,
+"t":"2026-12-28T07:14:13+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66845",
+"text":"❗️США завдали удару по Кубі, заявив Трамп.",
+"role":"local",
 "media":null,
 "thumb":null
 }

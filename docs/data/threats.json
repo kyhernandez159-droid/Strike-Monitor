@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T07:10:39Z",
+"updated":"2026-12-28T07:15:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6866,76 +6866,6 @@
 ],
 "url":"https://t.me/info_zp/179780",
 "text":"😱 Відео ударів КАБ по Запоріжжю \n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
-},
-{
-"t":"2026-12-21T07:11:25+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163707",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза реактивних БпЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-21T07:13:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245569",
-"text":"🏍 БпЛА на Малокатеринівку/Приморське"
-},
-{
-"t":"2026-12-21T07:14:42+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106766",
-"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Тростянець."
-},
-{
-"t":"2026-12-21T07:15:02+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106767",
-"text":"🏍 Реактивний БпЛА курсом на Харків з півдня."
-},
-{
-"t":"2026-12-21T07:15:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106768",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-21T07:16:46+00:00",
@@ -64515,6 +64445,35 @@
 ],
 "url":"https://t.me/kpszsu/108241",
 "text":"🏍 Житомирщина: реактивний БпЛА повз Овруч курсом на захід."
+},
+{
+"t":"2026-12-28T07:12:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/250398",
+"text":"США вдарили по Кубі з метою знищення її програми зі створення ударних БпЛА і ракет – Трамп\n\nОт же руде хуйло\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-28T07:12:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180754",
+"text":"💥 Дрон 1 Окремого центру безпілотних систем допоміг зірвати ворожий штурм на Запоріжжі\n\nПід час бойової роботи через неспрацювання бойової частини БпЛА приземли"
 }
 ]
 }
