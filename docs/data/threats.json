@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T23:40:22Z",
+"updated":"2026-12-28T23:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,60 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T23:41:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246291",
-"text":"Старе Місто - акустика FPV"
-},
-{
-"t":"2026-12-21T23:42:38+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106903",
-"text":"🏍 Реактивний БпЛА повз Батурин на Чернігівщині, курсом на Сумщину (Конотоп)."
-},
-{
-"t":"2026-12-21T23:42:38+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Konotop",
-"lat":51.24,
-"lon":33.202,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106903",
-"text":"🏍 Реактивний БпЛА повз Батурин на Чернігівщині, курсом на Сумщину (Конотоп)."
-},
-{
-"t":"2026-12-21T23:43:48+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/246292",
-"text":"Реактивний на Донеччині в бік Гуляйполя"
 },
 {
 "t":"2026-12-21T23:50:21+00:00",
@@ -68366,6 +68312,18 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/250849",
 "text":"Йде без фіксації наразі \n\nВ області новий реактивний з Дніпропетровщини на Новогупалівку, ще 1 за ним повз Максимівку"
+},
+{
+"t":"2026-12-28T23:44:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219104",
+"text":"Реактивний через Люцерну на Кічкас"
 }
 ]
 }
