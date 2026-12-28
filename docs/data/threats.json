@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T12:55:19Z",
+"updated":"2026-12-28T13:00:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,48 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T12:56:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245743",
-"text":"«Молнія» над Островом"
-},
-{
-"t":"2026-12-21T12:57:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245747",
-"text":"«Молнія» на Дубовку/Набережну"
-},
-{
-"t":"2026-12-21T12:59:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245749",
-"text":"Без фіксації реактива та «Молнії», чисто"
 },
 {
 "t":"2026-12-21T13:12:21+00:00",
@@ -66035,6 +65993,20 @@
 ],
 "url":"https://t.me/kpszsu/108326",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА курсом на н.п. Кринички"
+},
+{
+"t":"2026-12-28T12:58:10+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108327",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА на Широке"
 }
 ]
 }
