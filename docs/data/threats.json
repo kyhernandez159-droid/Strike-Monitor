@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T01:05:17Z",
+"updated":"2026-12-28T01:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6702,48 +6702,6 @@
 ],
 "url":"https://t.me/kpszsu/106707",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-21T01:05:58+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106710",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Магдалинівку у напрямку Полтавщини."
-},
-{
-"t":"2026-12-21T01:05:58+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106710",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Магдалинівку у напрямку Полтавщини."
-},
-{
-"t":"2026-12-21T01:06:42+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":"Vinnytsia",
-"lat":49.233,
-"lon":28.468,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106711",
-"text":"🏍 Вінниччина: реактивний БпЛА повз Липовець курсом на Вінницю"
 },
 {
 "t":"2026-12-21T01:16:07+00:00",
@@ -64687,6 +64645,44 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/218293",
 "text":"Реактивний далі на Петро-Свистунове/Дніпрові Хвилі"
+},
+{
+"t":"2026-12-28T01:10:08+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218297",
+"text":"Реактивний з Донеччини на Тернувате"
+},
+{
+"t":"2026-12-28T01:08:59+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250246",
+"text":"Реактивний зі сходу на Гуляйполе \n\nІ ще трійка реактивів на Донеччині курсом західним, слідкуємо"
+},
+{
+"t":"2026-12-28T01:07:32+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108176",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на Люботин."
 }
 ]
 }
