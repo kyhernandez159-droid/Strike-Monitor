@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T15:00:37Z",
+"updated":"2026-12-28T15:05:36Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127291,7 +127291,9 @@
 "country":"UA",
 "lat":46.975,
 "lon":31.995,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -127303,11 +127305,23 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnemykolaiv",
+"id":81471,
+"t":"2026-12-28T15:04:14+00:00",
+"url":"https://t.me/suspilnemykolaiv/81471",
+"text":"Наслідки російської атаки на два райони ліквідовують у Миколаєві.\n\nДві квартири зруйновано вщент, в одній сталася пожежа, понад 300 вікон і майже сотню балконів пошкоджено у двох районах міста. На локаціях працюють комунальні та екстрені служби. \n\nВІДЕО І ТЕКСТ",
+"role":"regional",
+"media":null,
+"thumb":"https://cdn4.telesco.pe/file/WEz4IbsQ3RW2siEMH_9U3Jl7eVWUsgGavZRW2PCZF8KyJ3tZQq2F615CP9A5SuH3TYN3XMdsl0pdNn7LaZIelf6nddF9XBw9-5k29KhIjygapKkKJnZa_ZrmNcVLzgB32dMD-HnCw-oBrawjMbDHB2WrJaghNwriPepbTdAdSuE5hWJyhUOMqk8KDNkSddYkP6mh0QxeFpnel7DacI3u6yJ1p2Uden_HRFt_yqDk8pXFCPW0QzlL1KuXIRkfLvB6JFQ_1KG962YRDUFnCAlVqZ-cOQZ0xYCfJImgwpQlEqcEemW7-MRdSbnZgu2wfMHFupjsiUpSACtt8Rx4B4GuAw.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"suspilne.media/1470748/region:Chernihiv",

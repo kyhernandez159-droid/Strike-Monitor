@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T15:00:37Z",
+"updated":"2026-12-28T15:05:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7311,49 +7311,6 @@
 ],
 "url":"https://t.me/info_zp/179879",
 "text":"❗ Ще пуски КАБ"
-},
-{
-"t":"2026-12-21T15:00:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"glide bomb"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66556",
-"text":"Запоріжжя між двома берегами під прицілом: як містяни долають мости та що обіцяє влада\n\nРосійські війська цілодобово атакують «шахедами» й КАБами мости та гребл"
-},
-{
-"t":"2026-12-21T15:03:58+00:00",
-"region":"Ternopil",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":25.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106848",
-"text":"🏍 Тернопільщина: реактивний БпЛА на Бучач, курс Івано-Франківщину"
-},
-{
-"t":"2026-12-21T15:03:58+00:00",
-"region":"Ivano-Frankivsk",
-"country":"UA",
-"city":null,
-"lat":48.7,
-"lon":24.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106848",
-"text":"🏍 Тернопільщина: реактивний БпЛА на Бучач, курс Івано-Франківщину"
 },
 {
 "t":"2026-12-21T15:05:58+00:00",
@@ -66099,6 +66056,58 @@
 ],
 "url":"https://t.me/VA_Kyiv/23697",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-28T15:03:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218767",
+"text":"Реактивні:\n\n2 на Оріхів з ТОТ\n1 повз Марʼївку вилітає на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T15:03:07+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218767",
+"text":"Реактивні:\n\n2 на Оріхів з ТОТ\n1 повз Марʼївку вилітає на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T15:02:35+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108361",
+"text":"🏍 Миколаївщина: реактивні БпЛА західніше Миколаєва курсом на північ"
+},
+{
+"t":"2026-12-28T15:03:13+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81470",
+"text":"Реактивні БпЛА західніше Миколаєва курсом на північ — ПС ЗСУ"
 }
 ]
 }
