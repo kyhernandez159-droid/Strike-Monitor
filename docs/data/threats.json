@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T20:00:32Z",
+"updated":"2026-12-28T20:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7479,104 +7479,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246182",
 "text":"КАБи на Новомиколаївку/сусідів пустили"
-},
-{
-"t":"2026-12-21T20:01:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213457",
-"text":"Невстановлений БпЛА підлітає до Смоляного \nКурс Новослобідка"
-},
-{
-"t":"2026-12-21T20:02:06+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106872",
-"text":"🏍 Полтавщина: Реактивний БпЛА північніше Кременчука, курс північний."
-},
-{
-"t":"2026-12-21T20:02:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213458",
-"text":"Невстановлений ударний БпЛА підлітає до Новослобідки\n\nХортицький особлива увага"
-},
-{
-"t":"2026-12-21T20:02:48+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56891",
-"text":"Реактивний БпЛА північніше Кременчука, повідомили Повітряні Сили ЗС України"
-},
-{
-"t":"2026-12-21T20:04:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/246185",
-"text":"Група КАБ підлітає до Новомиколаївки \n\nІ ще пуски тим самим вектором"
-},
-{
-"t":"2026-12-21T20:05:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213459",
-"text":"По БпЛА:\nНевстановлений Новослобідка\nКурс Верхня Хортиця\nМолнія південніше Степного (кружляє)"
-},
-{
-"t":"2026-12-21T20:05:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246186",
-"text":"БпЛА на околицях Космосу"
 },
 {
 "t":"2026-12-21T20:05:55+00:00",
@@ -67285,6 +67187,62 @@
 ],
 "url":"https://t.me/kpszsu/108428",
 "text":"🏍 Вінниця: реактивний БпЛА на місто з півдня"
+},
+{
+"t":"2026-12-28T20:02:01+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108429",
+"text":"🏍 Волинь: Реактивний БпЛА курсом на Ковель."
+},
+{
+"t":"2026-12-28T20:04:01+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108430",
+"text":"🏍 Реактивний  БпЛА з Донеччини - на Дніпропетровщину, курсом на Павлоград."
+},
+{
+"t":"2026-12-28T20:04:01+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108430",
+"text":"🏍 Реактивний  БпЛА з Донеччини - на Дніпропетровщину, курсом на Павлоград."
+},
+{
+"t":"2026-12-28T20:04:39+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108431",
+"text":"🏍 Житомирщина: Реактивний БпЛА на Коростень."
 }
 ]
 }
