@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218282,
-"operatyvnohlep":250235,
+"eyes_everywhere_ua":218283,
+"operatyvnohlep":250237,
 "info_zp":180727,
 "suspilnezaporizhzhya":66837,
 "yuzhny_front_ZOV":29226,
 "kpszsu":108172,
 "suspilnenews":81742,
 "astrapress":135088,
-"zoda_gov_ua":70407,
+"zoda_gov_ua":70414,
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
 "odeskaODA":23404,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120599,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82886,
+"odesa_infoo":82887,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -44,7 +44,7 @@
 "belgorod01":107027,
 "kurskadm":114779,
 "ivan_fedorov_zp":49586,
-"prozaporizhzhia":5746,
+"prozaporizhzhia":5752,
 "AMK_Mapping":42582,
 "GeneralStaffZSU":43301,
 "Sumy_news_ODA":46248,
@@ -403,10 +403,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T00:30:27Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-28T00:35:18Z",
+"errors":[],
 "firms_last":"2026-12-28T00:30:27Z",
 "archive_queue":[],
 "archived":{
@@ -1362,6 +1360,11 @@
 "ch":"VA_Kyiv",
 "t":"2026-12-28T00:17:10+00:00",
 "region":"Kyiv city"
+},
+"жінказагинулавнаслідокросійськогоударуподніпровськомурайонузапоріжжязруйнованоприватнийбудинокпошкодженосусідніоселіпожежуліквідованопідзава":{
+"ch":"eyes_everywhere_ua",
+"t":"2026-12-28T00:33:23+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
