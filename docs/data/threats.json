@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:10:23Z",
+"updated":"2026-12-28T21:15:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7593,20 +7593,6 @@
 "text":"Пуски КАБів з-під Пришибу \nКурс Запоріжжя"
 },
 {
-"t":"2026-12-21T21:11:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179968",
-"text":"❗ Загроза КАБ"
-},
-{
 "t":"2026-12-21T21:11:55+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -7619,20 +7605,6 @@
 ],
 "url":"https://t.me/kpszsu/106883",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-21T21:14:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179969",
-"text":"❗ Запоріжжя та передмістя, уважно через КАБ"
 },
 {
 "t":"2026-12-21T21:14:43+00:00",
@@ -67943,6 +67915,92 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83265",
 "text":"Курісове носом на вас реактивний один"
+},
+{
+"t":"2026-12-28T21:10:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219004",
+"text":"Реактивний далі на Веселянку"
+},
+{
+"t":"2026-12-28T21:12:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219006",
+"text":"Шахед на Новософіївку/Вільнянськ"
+},
+{
+"t":"2026-12-28T21:12:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219007",
+"text":"Реактивний далі на Балабине/Піски"
+},
+{
+"t":"2026-12-28T21:12:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219008",
+"text":"Реактивний далі на Новогупалівку/Максимівку"
+},
+{
+"t":"2026-12-28T21:13:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219009",
+"text":"Реактивний на Піски"
+},
+{
+"t":"2026-12-28T21:14:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219011",
+"text":"Реактивний довертає на Долинське"
+},
+{
+"t":"2026-12-28T21:14:55+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219012",
+"text":"Реактивний повз Привільне на Дніпропетровщину"
 }
 ]
 }
