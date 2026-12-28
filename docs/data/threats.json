@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T06:15:41Z",
+"updated":"2026-12-28T06:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6852,20 +6852,6 @@
 ],
 "url":"https://t.me/kpszsu/106747",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-21T06:16:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245526",
-"text":"🏍 БпЛА на Трудооленівку/Листівку"
 },
 {
 "t":"2026-12-21T06:21:01+00:00",
@@ -64627,6 +64613,18 @@
 ],
 "url":"https://t.me/suspilnepoltava/57059",
 "text":"Реактивний БпЛА курсом на Полтаву з півночі. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-28T06:18:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250388",
+"text":"Реактивне падло на Комишуваху летить"
 }
 ]
 }
