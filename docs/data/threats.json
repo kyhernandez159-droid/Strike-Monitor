@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T22:56:43Z",
+"updated":"2026-12-28T23:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,20 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T22:58:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213648",
-"text":"ФПВ ще в повітрі на околицях Смоляного !"
 },
 {
 "t":"2026-12-21T23:02:35+00:00",
@@ -68056,6 +68042,30 @@
 ],
 "url":"https://t.me/VA_Kyiv/23706",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-28T22:58:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219039",
+"text":"1 Реактивний підвертає на Степногріськ"
+},
+{
+"t":"2026-12-28T23:00:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219040",
+"text":"1 Реактивний теж  підвертає на Степногріськ"
 }
 ]
 }
