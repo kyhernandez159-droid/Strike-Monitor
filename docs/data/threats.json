@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:35:22Z",
+"updated":"2026-12-28T16:40:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,32 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T16:36:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213199",
-"text":"Виліз реактивний від Аеропорту до Українки"
-},
-{
-"t":"2026-12-21T16:37:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213200",
-"text":"Полями повз Канівське фпв"
 },
 {
 "t":"2026-12-21T16:43:16+00:00",
@@ -66492,6 +66466,20 @@
 ],
 "url":"https://t.me/gusev_36/8335",
 "text":"Отбой опасности атаки БПЛА в регионе!"
+},
+{
+"t":"2026-12-28T16:38:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250642",
+"text":"Репортер: Які країни передали цю зброю (дрони) Кубі? Іран, росія?\n\nТрамп: Я б не хотів казати. Ми не хочемо казати. У нас є розвіддані про це, але це не була зб"
 }
 ]
 }
