@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:35:19Z",
+"updated":"2026-12-28T21:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,34 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T21:37:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246269",
-"text":"Акустично БпЛА над Кічкасом"
-},
-{
-"t":"2026-12-21T21:40:15+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106888",
-"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин."
 },
 {
 "t":"2026-12-21T21:42:15+00:00",
@@ -68016,6 +67988,44 @@
 ],
 "url":"https://t.me/kpszsu/108455",
 "text":"🛵 Ударний БпЛА з Чорного моря - на південь Одещини, курсом на Вилкове."
+},
+{
+"t":"2026-12-28T21:35:01+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108456",
+"text":"🏍 Донеччина: реактивний БпЛА на Краматорськ"
+},
+{
+"t":"2026-12-28T21:36:35+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83337",
+"text":"Златоустова реактивний 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T21:38:04+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83340",
+"text":"Каїри 1 реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
