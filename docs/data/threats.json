@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:30:43Z",
+"updated":"2026-12-28T08:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6933,20 +6933,6 @@
 ],
 "url":"https://t.me/kpszsu/106776",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-21T08:35:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245613",
-"text":"Ще 🏍 БпЛА на Кушугум"
 },
 {
 "t":"2026-12-21T08:36:26+00:00",
@@ -64588,6 +64574,48 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109432",
 "text":"Реактивний БпЛА поблизу Малинівки, курсом на захід — Повітряні сили"
+},
+{
+"t":"2026-12-28T08:32:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66852",
+"text":"Реактивний БпЛА над Запоріжжям— Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-28T08:32:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108257",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-28T08:32:43+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108258",
+"text":"🏍 Житомирщина: Реактивний БпЛА на Коростень."
 }
 ]
 }

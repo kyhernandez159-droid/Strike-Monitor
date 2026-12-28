@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:30:43Z",
+"updated":"2026-12-28T08:35:19Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126525,7 +126525,8 @@
 "role":"local",
 "media":null,
 "thumb":null,
-"heard":true
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/250416"
 }
 ],
 "district":null,
@@ -126761,7 +126762,7 @@
 {
 "id":"info_zp/180760/zaporizhzhia",
 "first_t":"2026-12-28T08:29:02+00:00",
-"last_t":"2026-12-28T08:29:02+00:00",
+"last_t":"2026-12-28T08:33:06+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -126787,7 +126788,19 @@
 "name":"Біленьке",
 "lat":47.625,
 "lon":35.0354
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/180760"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":218545,
+"t":"2026-12-28T08:33:06+00:00",
+"url":"https://t.me/eyes_everywhere_ua/218545",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
@@ -126797,7 +126810,9 @@
 "lat":47.625,
 "lon":35.0354
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
