@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:45:22Z",
+"updated":"2026-12-28T19:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,62 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T19:46:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106869",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-21T19:46:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213428",
-"text":"Невстановлений БпЛА західніше Розумівки\nКурс Бабурка (село)"
-},
-{
-"t":"2026-12-21T19:47:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246164",
-"text":"На Космос/Мокрянку\n\nЙмовірно «Молнія» з півдня на с. Бабурка"
-},
-{
-"t":"2026-12-21T19:50:15+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106870",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Узин/Білу Церкву."
 },
 {
 "t":"2026-12-21T19:53:34+00:00",
@@ -67277,6 +67221,20 @@
 ],
 "url":"https://t.me/dnepr_operativ/120662",
 "text":"🤬 Російський FPV-дрон влаштував полювання на жінку в Покровському на Дніпропетровщині\n\nЖінка вийшла з дому к справах, а коли поверталась, її помітив пілот кацап"
+},
+{
+"t":"2026-12-28T19:44:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66882",
+"text":"Запоріжжя: реактивні БпЛА над містом — Повітряні Сили ЗСУ."
 }
 ]
 }
