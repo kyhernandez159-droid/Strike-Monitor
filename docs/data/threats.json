@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:55:19Z",
+"updated":"2026-12-28T09:00:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6947,74 +6947,6 @@
 ],
 "url":"https://t.me/kpszsu/106782",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T08:55:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212782",
-"text":"Ударний БпЛА на Хортицький з півдня."
-},
-{
-"t":"2026-12-21T08:56:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245624",
-"text":"Додатково БпЛА в бік Хортицького"
-},
-{
-"t":"2026-12-21T08:58:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212784",
-"text":"Реактивний над Хортицьким курс Новослобідка"
-},
-{
-"t":"2026-12-21T08:58:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245626",
-"text":"🏍 БпЛА на Новослобідку"
-},
-{
-"t":"2026-12-21T08:59:01+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212785",
-"text":"Загальна:\n\nБпЛА над Хортицьким.\n\nРеактив повз Верхню Криницю на русло\n\nРеактивний повз Юрківку на Щасливе\n\nРеактивний південніше ТОТ Михайлівки на захід.\n\nНовий"
 },
 {
 "t":"2026-12-21T09:01:18+00:00",
@@ -64684,6 +64616,72 @@
 ],
 "url":"https://t.me/suspilnepoltava/57071",
 "text":"Реактивний БпЛА в районі Решетилівки у напрямку Семенівки/Глобине. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-28T08:58:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218557",
+"text":"Ще один реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-28T08:57:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250435",
+"text":"Ще реактивне лайно на Малокатеринівку"
+},
+{
+"t":"2026-12-28T08:57:17+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108265",
+"text":"🏍 Реактивний БпЛА на Вінниччині в р-ні Літина курсом на Вінницю"
+},
+{
+"t":"2026-12-28T08:59:00+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108266",
+"text":"🏍 Чернігівщина: реактивні БпЛА повз Гончарівське курсом на Київщину"
+},
+{
+"t":"2026-12-28T08:59:00+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108266",
+"text":"🏍 Чернігівщина: реактивні БпЛА повз Гончарівське курсом на Київщину"
 }
 ]
 }
