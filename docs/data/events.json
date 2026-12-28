@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T17:25:18Z",
+"updated":"2026-12-28T17:30:28Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128648,7 +128648,7 @@
 {
 "id":"dnipropetrovskaODA/34318/nikopol",
 "first_t":"2026-12-28T16:15:58+00:00",
-"last_t":"2026-12-28T17:00:01+00:00",
+"last_t":"2026-12-28T17:29:01+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -128710,6 +128710,16 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/HWwPrT0C8ZP0m4wth6x_Z9pSAu4Adf2PMhs1Vq51E1DuvqHmgc0caNQwrYFa0mLst_Fa-mTDMJadDn0NuoI_ZgzVPuVLubyGZY9ByMK-rs9PyEyASYnOmVsepK2ubYD0qmnzih5Xpo_op9ENUh0HbMyyR_Bksn2SLLfMe4DZ-UD2qj03gSTmGUHhsI_DL3fbTSKwtA2OiMjYSKbrzuDn3lpFwVE4jZiTtky1R7FLCoI-bOtm7eax5wgy5Qwg6hWbSnyqT1dO0gKZ6xhfXcn-fQJhmiMn63jsEjDiLYpa9mlxMbgHxDfrR66Zs7NQWbrzVsWBr1CwiZUX4XZSm7uxjg.jpg"
+},
+{
+"ch":"astrapress",
+"id":135175,
+"t":"2026-12-28T17:29:01+00:00",
+"url":"https://t.me/astrapress/135175",
+"text":"Два человека погибли, еще пять — пострадали в результате российских ударов по Днепропетровской области, — ОВА\n\n«Враг атаковал область артиллерией, беспилотниками, авиабомбами и FPV-дронами.\n\nСинельниковский район. В Славянской общине противник атаковал FPV-дроном мотоцикл, на котором ехали два человека. К сожалению, оба мужчины погибли. Им было 37 и 39 лет. В Синельниково поврежден лицей и частные",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/i0LxeF59vGtLqYFmknFvnQldRwIozTmMdvMye0RdJOgT044gGsdS6_OBMXb99ZcshcY4HkT3tFMknkEQ54YUEx-dck07FDuGmfcfJtoZ1ttvbCVLwjUSycggrOsBWqJuuUluQnwZnjv4e_B3gIuv-w3xpFHLQAr7UD7M7SWfvDIfDI5Ywa6O0aqMY3Qd9jrllg5FCqXpHq7Cy2MNnRQecBOhIdEWvfOEqkdgEunchvA2znGfsECncDlIJFzheWj8FEpWnsr7xeaR1YqZkQpavFFKAJncUmRp2sGxlCmKN6FusC94l0ni9hEqbubUmVaYoXX2wlroW54nrwlsC9tYgw.jpg"
 }
 ],
 "district":null,
@@ -128723,7 +128733,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":4
+"sources":5
 }
 },
 {

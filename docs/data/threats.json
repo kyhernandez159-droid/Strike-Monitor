@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T17:25:18Z",
+"updated":"2026-12-28T17:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,34 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T17:27:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246023",
-"text":"Новий реактив з Міллєрово на Оріхів\n\nFPV «КВС» на Долинське"
-},
-{
-"t":"2026-12-21T17:28:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213261",
-"text":"Невстановлений БпЛА, ймовірно ФПВ від Долинського \nКурс Нове Запоріжжя/Канцерівка"
 },
 {
 "t":"2026-12-21T17:36:07+00:00",
@@ -66871,6 +66843,60 @@
 ],
 "url":"https://t.me/kpszsu/108395",
 "text":"🏍 Рівненщина: Реактивний БпЛА курсом на Дубровицю/Сарни."
+},
+{
+"t":"2026-12-28T17:27:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218843",
+"text":"Пуски КАБів в напрямку Микільського\n\nЩе борт на пуск"
+},
+{
+"t":"2026-12-28T17:27:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218844",
+"text":"Реактивні:\n1 Балабине\n1 Оріхів"
+},
+{
+"t":"2026-12-28T17:29:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218850",
+"text":"КАБи на Різдвянку"
+},
+{
+"t":"2026-12-28T17:27:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250672",
+"text":"КАБи зі сходу на Барвінівку/Терсянку"
 }
 ]
 }
