@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:45:24Z",
+"updated":"2026-12-28T16:50:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,20 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T16:48:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213218",
-"text":"БпЛА Молнія на Степне з півдня"
 },
 {
 "t":"2026-12-21T16:51:06+00:00",
@@ -66494,6 +66480,90 @@
 ],
 "url":"https://t.me/exilenova_plus/36504",
 "text":"Сочі. Додаткові кадри нічного рейду ударних БПЛА Сил Оборони."
+},
+{
+"t":"2026-12-28T16:45:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218815",
+"text":"Пуск КАБів в напрямку Оріхова !"
+},
+{
+"t":"2026-12-28T16:45:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250645",
+"text":"Пуски КАБів на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-28T16:50:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250647",
+"text":"КАБи далі на Зарічне/Комишуваху"
+},
+{
+"t":"2026-12-28T16:44:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180825",
+"text":"❗ Загроза КАБ"
+},
+{
+"t":"2026-12-28T16:48:32+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108383",
+"text":"🏍 Реактивний БпЛА з Тернопільщини (р-н Бережанів) у напрямку Львівщини."
+},
+{
+"t":"2026-12-28T16:48:32+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108383",
+"text":"🏍 Реактивний БпЛА з Тернопільщини (р-н Бережанів) у напрямку Львівщини."
 }
 ]
 }
