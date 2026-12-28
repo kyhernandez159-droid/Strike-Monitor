@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T14:30:30Z",
+"updated":"2026-12-28T14:35:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127900,14 +127900,16 @@
 {
 "id":"Sumy_news_ODA/46259/region:Sumy",
 "first_t":"2026-12-28T14:00:03+00:00",
-"last_t":"2026-12-28T14:00:03+00:00",
+"last_t":"2026-12-28T14:31:36+00:00",
 "place_key":"region:Sumy",
 "city":null,
 "region":"Sumy",
 "country":"UA",
 "lat":50.9,
 "lon":34.0,
-"targets":[],
+"targets":[
+"industry"
+],
 "weapons":[],
 "reports":[
 {
@@ -127920,6 +127922,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/OFFPrnjqTJg2484m-Y7Nm8KPYSh10BwJYxYcfH8YJbMVqd6CyuuOLxoLkb0-hswc93cNM968T4JJn0XVT4Z-PzUYbbzM3J-u-pwcw_jux5OQpGpGuM4nJkVxn2jYEz13Ax3NvhCrsSEtA5x8aXNioyfR59cA6rnYHajs0pIjFmO6PZX1GhiPJE45s4MFWpk88MeekSPkx8zQPo3uLw174AjiO683bBJwKDkwkesmWsflj1ezJZXMbfyYWe7AyanaRR7XH5H-TqlYDY1kuIb0OAMm1NOv-vcqRjdKYtdyrAj8XLekrlCu6Rsl03a8ShxA6eo3MwdbH_VJui3lma4cgg.jpg",
 "summary":true
+},
+{
+"ch":"suspilnesumy",
+"id":50082,
+"t":"2026-12-28T14:31:36+00:00",
+"url":"https://t.me/suspilnesumy/50082",
+"text":"Президент України Володимир Зеленський присвоїв звання Героя України начальнику відділення піротехнічних робіт ГУ ДСНС у Сумській області Віталію Царіцину. Сапера нагородили орденом «Золота Зірка». Про це повідомили у ДСНС.\n\n29 вересня 2026 року під час розмінування території у Сумському районі Віталій Царіцин зазнав тяжких поранень унаслідок вибуху боєприпасу. Попри травми, сапер продовжив керува",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/rnzfN40U_m1k-t4TfSP1ze_GAcEX6xeCDmCdRm1saQy_DOhQcyliV9SFGEo5EblxmXfezKLkCljH8h1VKUjEqc55j3i9ddYY0UnAHrFFlOpWNyQtZcxijomcVnsepkUCucFYDfl48UEJehaG5EcCYcTRQfM5ORYFq1OpFM3GcEbZkwnQobYVwBQprNjrEVLrpoQ0aUJyvUYH9wqqbsoiOI1VHbfqzREcCO_cGOcwuJxKdDjG0rgfI2lF9xLcxM-0mbTw9kFSPNvGFH02VUQPbfECGpteug4bIQcMh0-Iwffp4nY8PMMsvezbD_2r_1JFbMSLrrU0yQ6p-A499d_WvQ.jpg"
 }
 ],
 "district":null,
@@ -127927,7 +127939,8 @@
 "confirm":{
 "official":[
 "Sumy_news_ODA"
-]
+],
+"sources":2
 }
 }
 ]
