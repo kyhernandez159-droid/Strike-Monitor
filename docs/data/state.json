@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218725,
+"eyes_everywhere_ua":218727,
 "operatyvnohlep":250558,
-"info_zp":180795,
+"info_zp":180796,
 "suspilnezaporizhzhya":66862,
 "yuzhny_front_ZOV":29230,
 "kpszsu":108326,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23696,
 "chernigivskaODA":33502,
 "khersonskaODA":74291,
-"dsns_telegram":84191,
+"dsns_telegram":84199,
 "Ukrenergo":5787,
 "truexanewsua":151210,
 "monitorwarr":44491,
@@ -25,10 +25,10 @@
 "exilenova_plus":36497,
 "bazabazon":52063,
 "shot_shot":103685,
-"suspilne_kharkiv":109437,
+"suspilne_kharkiv":109438,
 "kharkivlife":164108,
 "ihor_terekhov":5248,
-"suspilnednipro":76166,
+"suspilnednipro":76167,
 "dnepr_operativ":120638,
 "vilkul":19302,
 "suspilneodesa":85147,
@@ -37,7 +37,7 @@
 "suspilnesumy":50081,
 "suspilnemykolaiv":81465,
 "suspilnepoltava":57086,
-"poltavskaODA":80037,
+"poltavskaODA":80038,
 "suspilnecherkasy":78461,
 "suspilnekherson":85965,
 "suspilnelviv":30977,
@@ -366,11 +366,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T12:50:25Z",
+"last_run":"2026-12-28T12:55:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-28T11:55:16Z",
+"firms_last":"2026-12-28T12:55:19Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
