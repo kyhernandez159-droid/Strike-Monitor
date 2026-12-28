@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T14:40:22Z",
+"updated":"2026-12-28T14:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7229,20 +7229,6 @@
 "text":"💣 КАБи на Донеччину"
 },
 {
-"t":"2026-12-21T14:41:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213024",
-"text":"Фпв на 5й південний\nРомакс"
-},
-{
 "t":"2026-12-21T14:41:35+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -7269,20 +7255,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/245813",
 "text":"Ще група КАБів на Запоріжжя з району Бурчака"
-},
-{
-"t":"2026-12-21T14:44:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213029",
-"text":"Ще фпв гребний канал"
 },
 {
 "t":"2026-12-21T14:47:08+00:00",
@@ -66071,6 +66043,20 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78467",
 "text":"Реактивний БпЛА східніше Драбова курсом на Яготин Київської області, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-28T14:41:45+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108353",
+"text":"🏍 Миколаївщина: Реактивний БпЛА зі сходу курсом на Вознесенськ"
 }
 ]
 }
