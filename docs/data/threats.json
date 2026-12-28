@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T06:35:21Z",
+"updated":"2026-12-28T06:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6866,48 +6866,6 @@
 ],
 "url":"https://t.me/info_zp/179780",
 "text":"😱 Відео ударів КАБ по Запоріжжю \n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
-},
-{
-"t":"2026-12-21T06:38:31+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106761",
-"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Ізяслав."
-},
-{
-"t":"2026-12-21T06:39:19+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106762",
-"text":"🏍 Харківщина: Реактивні БпЛА курсом на Старий Мерчик, Бірки."
-},
-{
-"t":"2026-12-21T06:39:52+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106763",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Софіївку."
 },
 {
 "t":"2026-12-21T06:41:53+00:00",
@@ -64561,6 +64519,90 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/250388",
 "text":"Реактивне падло на Комишуваху летить"
+},
+{
+"t":"2026-12-28T06:36:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218496",
+"text":"БПЛА Космос Кільце"
+},
+{
+"t":"2026-12-28T06:36:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218497",
+"text":"Імовірно ФПВ"
+},
+{
+"t":"2026-12-28T06:38:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66844",
+"text":"БпЛА курсом на Запоріжжя з півдня — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-28T06:34:53+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108236",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА повз Губиниху, курс південний."
+},
+{
+"t":"2026-12-28T06:35:32+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108237",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Малин, Коростень, Овруч."
+},
+{
+"t":"2026-12-28T06:38:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108238",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
