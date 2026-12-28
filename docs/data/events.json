@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T06:40:22Z",
+"updated":"2026-12-28T06:45:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126027,11 +126027,29 @@
 "role":"national",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":84162,
+"t":"2026-12-28T06:43:14+00:00",
+"url":"https://t.me/dsns_telegram/84162",
+"text":"#Житомирщина: внаслідок російської атаки загинула людина, ще одна постраждала\n\nУночі російські війська атакували об’єкт транспортної інфраструктури. Внаслідок влучання виникла пожежа.\n\nНа жаль, загинув 55-річний чоловік. Ще один чоловік постраждав — його госпіталізували.\n\nЧерез повітряну небезпеку рятувальники тимчасово відходили на безпечну відстань. Наразі пожежу ліквідовано.\n\nДо робіт залучали ",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/GB5ppjnbPW61uNgp4SIW-B4fQzGN-PoJE8chcypit_yuzSEtGwTLai-lZZ36Etg5ykQSykXQnla0txG3__ilEZSERIy5gil_ubYZsKUXOXgW4p4KzkxfiLidBylTtkym7hKQjZJtBEVEP2a2zXhdshp6l2EQCM1n20wfJSMzr1iL6rGkR6bx8sSKplzXkXP2mq1VxrSZNSbNv0il8slTHSGWwvBJymDNLFTA9M5i9kXXy099uGVwnI5uh3SsRN1rRycohyCtUQVacKUPm2HO-LcZo549vc9kSC7vJbKVvYCVTZwMS4JFHYV2pny1iGHY41EmCdh2b8rPXxXrckbkcw.jpg",
+"followup":true,
+"late":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"exilenova_plus/36468/sochi",
