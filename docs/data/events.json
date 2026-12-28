@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T18:10:35Z",
+"updated":"2026-12-28T18:15:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128108,7 +128108,8 @@
 "text":"Ворожа атака на Кропивницький. Станом на зараз відомо про одну  травмовану людину.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/kirovohradskaODA/55163"
 }
 ],
 "district":null,
@@ -129052,14 +129053,16 @@
 {
 "id":"kirovohradskaODA/55174/kropyvnytskyi",
 "first_t":"2026-12-28T18:04:19+00:00",
-"last_t":"2026-12-28T18:04:19+00:00",
+"last_t":"2026-12-28T18:12:03+00:00",
 "place_key":"kropyvnytskyi",
 "city":"Kropyvnytskyi",
 "region":"Kirovohrad",
 "country":"UA",
 "lat":48.508,
 "lon":32.262,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -129070,15 +129073,29 @@
 "text":"Рятувальники вже локалізували пожежу після ворожого обстрілу у Кропивницькому. \n\nПостраждалій жінці надано медичну допомогу. Вона під контролем лікарів.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Fl-i03Tl-4d62iC_U8qQBiGwZH2ne8l2JtQTbUf0MtcnQxCy7PaePyDx0nqLJUlCIPm9iTZpfE6OR0zwvmuG_Kh6ZifOkrZBIO0JKPM-UOb-pTU-ubIOs-gxmVakBbsoQusHgLgWWAMuaDJZhcTe_fkULhxdhrQnmrLygLhnXquf_1KLcA7phB8X3UCvnZ5QujLGe7lXsk0IGIwGvhKxF6slRWxB6BXlZ_vp60tKTqykp8lFjYyTDlFRd2OdOxxkn1V56yHXrMKQk7O_FGKx87UnUZ3Nd4E5dKw8Rd2gUkEaQbmvyQqhY0tvD2zxAyY-xjRF28NUPXUDUCdCvRs4-Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Fl-i03Tl-4d62iC_U8qQBiGwZH2ne8l2JtQTbUf0MtcnQxCy7PaePyDx0nqLJUlCIPm9iTZpfE6OR0zwvmuG_Kh6ZifOkrZBIO0JKPM-UOb-pTU-ubIOs-gxmVakBbsoQusHgLgWWAMuaDJZhcTe_fkULhxdhrQnmrLygLhnXquf_1KLcA7phB8X3UCvnZ5QujLGe7lXsk0IGIwGvhKxF6slRWxB6BXlZ_vp60tKTqykp8lFjYyTDlFRd2OdOxxkn1V56yHXrMKQk7O_FGKx87UnUZ3Nd4E5dKw8Rd2gUkEaQbmvyQqhY0tvD2zxAyY-xjRF28NUPXUDUCdCvRs4-Q.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/kirovohradskaODA/55174"
+},
+{
+"ch":"dsns_telegram",
+"id":84215,
+"t":"2026-12-28T18:12:03+00:00",
+"url":"https://t.me/dsns_telegram/84215",
+"text":"‼️#Кропивницький: унаслідок атаки рф постраждала людина  \n\nВорог поцілив по цивільній інфраструктурі обласного центру. Під обстріл потрапив житловий сектор.\n\nВиникла пожежа господарської споруди на площі орієнтовно 200 кв. м. Також пошкоджень зазнав розташований поруч житловий будинок.\n\nНаразі пожежу локалізували, тривають роботи з її ліквідації.\n\n🆘  Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/ZhUS8Vcf11H-BhN1FMsb2p_bKwQbi8J8KTiV-x3qeT20efAwQkddTR-g2dnTBZIlvaib4Sli5pBUapz_p2_5iWdnH4Axaq0lmNzXB70Bpppg-oHZdywYKhvUi9CfOEH0XcwkKK3SloBqOlV-MxNyl4EY20B6WjvyNvvQkv4kun0aixID3-1NEpvVAA9IYLrX4a3mZu4tffffr4NHlk2MGONnQ63c_UvNXb7CutRnDNYtfkWV3dEeJngwaeBAMnZnKiNENv3mbTdjxVzQueVwPdAB3S-r9JDyk_9gT2A1-N4IEN2YUyTuCt915ULsdaBA-VLeXBxi_Yj2FxxNpCdNNw",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84215"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
 "official":[
+"dsns_telegram",
 "kirovohradskaODA"
-]
+],
+"sources":2
 }
 }
 ]

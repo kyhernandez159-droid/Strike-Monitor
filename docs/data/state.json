@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218876,
-"operatyvnohlep":250691,
+"eyes_everywhere_ua":218885,
+"operatyvnohlep":250695,
 "info_zp":180833,
 "suspilnezaporizhzhya":66877,
 "yuzhny_front_ZOV":29233,
@@ -15,9 +15,9 @@
 "VA_Kyiv":23701,
 "chernigivskaODA":33504,
 "khersonskaODA":74321,
-"dsns_telegram":84211,
-"Ukrenergo":5788,
-"truexanewsua":151222,
+"dsns_telegram":84215,
+"Ukrenergo":5789,
+"truexanewsua":151223,
 "monitorwarr":44492,
 "mod_russia":70362,
 "opershtab23":17373,
@@ -59,11 +59,11 @@
 "ssternenko":67835,
 "butusovplus":35874,
 "rybar":85694,
-"dva_majors":104080,
+"dva_majors":104081,
 "wargonzo":39342,
 "voenacher":100047,
 "Brigada_VARYAG":612,
-"sashakots":66726
+"sashakots":66727
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -243,16 +243,15 @@
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
-"first_t":"2026-12-16T11:02:26+00:00",
-"last_t":"2026-12-16T11:02:26Z",
-"major":true,
-"why":[
-"deaths reported"
-],
+"first_t":"2026-12-28T15:24:40+00:00",
+"last_t":"2026-12-28T18:04:19Z",
+"major":false,
+"why":[],
 "event_ids":[
-"dsns_telegram/83313/kropyvnytskyi"
+"kirovohradskaODA/55163/kropyvnytskyi",
+"kirovohradskaODA/55174/kropyvnytskyi"
 ],
-"alerted_at":"2026-12-16T11:05:16Z",
+"alerted_at":"2026-12-28T18:15:21Z",
 "updates_sent":[]
 },
 "UA|Kherson":{
@@ -375,7 +374,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T18:10:35Z",
+"last_run":"2026-12-28T18:15:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1018,7 +1017,10 @@
 "https://t.me/suspilnednipro/76171":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76171",
 "https://t.me/dnipropetrovskaODA/34314":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34314",
 "https://t.me/dnipropetrovskaODA/34317":"https://web.archive.org/web/2/https://t.me/dnipropetrovskaODA/34317",
-"https://t.me/Sumy_news_ODA/46260":"https://web.archive.org/web/2/https://t.me/Sumy_news_ODA/46260"
+"https://t.me/Sumy_news_ODA/46260":"https://web.archive.org/web/2/https://t.me/Sumy_news_ODA/46260",
+"https://t.me/kirovohradskaODA/55163":"https://web.archive.org/web/2/https://t.me/kirovohradskaODA/55163",
+"https://t.me/kirovohradskaODA/55174":"https://web.archive.org/web/2/https://t.me/kirovohradskaODA/55174",
+"https://t.me/dsns_telegram/84215":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84215"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1256,6 +1258,11 @@
 "рятувальникивжелокалізувалипожежупісляворожогообстрілуукропивницькомупостраждалійжінцінаданомедичнудопомогувонапідконтролемлікарів":{
 "ch":"kirovohradskaODA",
 "t":"2026-12-28T18:04:19+00:00",
+"region":null
+},
+"кропивницькийунаслідокатакирфпостраждалалюдинаворогпоціливпоцивільнійінфраструктуріобласногоцентрупідобстрілпотрапивжитловийсекторвиниклапож":{
+"ch":"dsns_telegram",
+"t":"2026-12-28T18:12:03+00:00",
 "region":null
 }
 },
