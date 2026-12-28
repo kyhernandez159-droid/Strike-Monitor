@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218654,
-"operatyvnohlep":250502,
+"eyes_everywhere_ua":218663,
+"operatyvnohlep":250511,
 "info_zp":180786,
 "suspilnezaporizhzhya":66859,
 "yuzhny_front_ZOV":29230,
-"kpszsu":108308,
+"kpszsu":108309,
 "suspilnenews":81764,
 "astrapress":135142,
 "zoda_gov_ua":70422,
@@ -14,10 +14,10 @@
 "odeskaODA":23413,
 "VA_Kyiv":23693,
 "chernigivskaODA":33501,
-"khersonskaODA":74279,
+"khersonskaODA":74286,
 "dsns_telegram":84191,
 "Ukrenergo":5787,
-"truexanewsua":151206,
+"truexanewsua":151207,
 "monitorwarr":44488,
 "mod_russia":70351,
 "opershtab23":17372,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120628,
 "vilkul":19302,
 "suspilneodesa":85142,
-"odesa_infoo":83031,
+"odesa_infoo":83033,
 "vitaliy_klitschko":8579,
 "suspilnesumy":50081,
 "suspilnemykolaiv":81458,
@@ -58,7 +58,7 @@
 "DeepStateUA":24335,
 "ssternenko":67817,
 "butusovplus":35862,
-"rybar":85682,
+"rybar":85683,
 "dva_majors":104071,
 "wargonzo":39334,
 "voenacher":100026,
@@ -364,8 +364,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T11:20:41Z",
-"errors":[],
+"last_run":"2026-12-28T11:25:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T10:50:26Z",
 "archive_queue":[],
 "archived":{
@@ -1015,16 +1017,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"сьогоднівдалосяевакуюватидвохпредставниківновокаховськоїмваякідісталипораненнявнаслідокросійськоїатакиубериславізаразвонивжевбезпецітаперебу":{
-"ch":"khersonskaODA",
-"t":"2026-12-27T11:03:20+00:00",
-"region":"Kherson"
-},
-"російськаатаказабралажиттяподружжязалізничниківнахарківщинідвідонькизалишилисясиротамизагинулиіннатамиколакапуснікиїхнідоньки19річнадарината":{
-"ch":"kharkivlife",
-"t":"2026-12-27T11:21:26+00:00",
-"region":"Kharkiv"
-},
 "усоломʼянськомурайонівнаслідокпадінняуламківбплапошкодженийприватнийжитловийбудинокпожежінемаєекстреніслужбинамісці":{
 "ch":"vitaliy_klitschko",
 "t":"2026-12-27T11:30:00+00:00",
@@ -1289,6 +1281,11 @@
 "ch":"info_zp",
 "t":"2026-12-28T10:59:58+00:00",
 "region":"Zaporizhzhia"
+},
+"орієнтовнооб1100російськіокупантиатакувалидрономавтомобільудніпровськомурайоніхерсонапостраждав49річнийчоловіквіндіставвибуховутравмуконтузі":{
+"ch":"khersonskaODA",
+"t":"2026-12-28T11:23:01+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,

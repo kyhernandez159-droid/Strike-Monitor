@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:20:41Z",
+"updated":"2026-12-28T11:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,48 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T11:20:47+00:00",
-"region":"Ivano-Frankivsk",
-"country":"UA",
-"city":"Ivano-Frankivsk",
-"lat":48.922,
-"lon":24.711,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150865",
-"text":"❗️Балістика зможе бити по Прикарпаттю вже в лютому 2027 року, – мер Франківська Марцинків.\n\nТРУХА⚡️Україна | Надіслати новину"
-},
-{
-"t":"2026-12-21T11:21:31+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106813",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Бучмани."
-},
-{
-"t":"2026-12-21T11:21:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163715",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-21T11:30:00+00:00",
@@ -65455,6 +65413,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/250502",
 "text":"Реактивний БпЛА на Богатирівку"
+},
+{
+"t":"2026-12-28T11:20:01+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218655",
+"text":"КАБи пролітають Вербове далі курс Дніпропетровщина"
+},
+{
+"t":"2026-12-28T11:19:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250503",
+"text":"КАБи повз Вербове на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T11:21:38+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250507",
+"text":"КАБи вилетіли на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T11:24:03+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108309",
+"text":"💣 КАБи на Дніпропетровщину"
 }
 ]
 }
