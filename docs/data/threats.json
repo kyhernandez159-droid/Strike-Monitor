@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:00:30Z",
+"updated":"2026-12-28T11:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,18 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T11:00:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212892",
-"text":"Реактивний повз ТОТ Новопрокопівку на Оріхів."
 },
 {
 "t":"2026-12-21T11:08:40+00:00",
@@ -65030,6 +65018,174 @@
 ],
 "url":"https://t.me/kpszsu/108300",
 "text":"🏍 Реактивний БпЛА повз Чабани, курсом на Київ."
+},
+{
+"t":"2026-12-28T11:02:15+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218628",
+"text":"Попередньо це реактивні КАБи, Дніпро - всі мости в укриттях!"
+},
+{
+"t":"2026-12-28T11:03:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218630",
+"text":"Ще пуски КАБів з під Токмака попереднім вектором."
+},
+{
+"t":"2026-12-28T11:02:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250482",
+"text":"Один з КАБів впав в районі"
+},
+{
+"t":"2026-12-28T11:03:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250484",
+"text":"Ще пуски КАБів з району Токмака за цим же вектором"
+},
+{
+"t":"2026-12-28T11:04:06+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250485",
+"text":"2 КАБа повз Дніпровку на Дніпропетровщину вилетіли"
+},
+{
+"t":"2026-12-28T11:02:25+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108301",
+"text":"💣 КАБи на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T11:03:11+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108302",
+"text":"🏍 Реактивний БпЛА з акваторії Чорного моря курсом на Миколаївщину"
+},
+{
+"t":"2026-12-28T11:05:10+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108303",
+"text":"🏍 Реактивні БпЛА на межі Одеської та Миколаївської областей курс північно-західний"
+},
+{
+"t":"2026-12-28T11:02:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/monitorwarr/44485",
+"text":"❗️ Авіабомби на Дніпро."
+},
+{
+"t":"2026-12-28T11:04:39+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70351",
+"text":"Точность – правило королей неба из «Рубикона»\n\n🔍 Разведка обнаружила здание ремонтной базы по восстановлению БПЛА противника среди домов жилого сектора.\n\n🎯 Расч"
+},
+{
+"t":"2026-12-28T11:04:10+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/dnepr_operativ/120628",
+"text":"🔴КАБи в напрямку Дніпра"
+},
+{
+"t":"2026-12-28T11:04:51+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81457",
+"text":"Реактивний БпЛА з акваторії Чорного моря курсом на Миколаївщину — Повітряні сили ЗСУ"
 }
 ]
 }
