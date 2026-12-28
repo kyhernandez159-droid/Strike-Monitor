@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T20:45:27Z",
+"updated":"2026-12-28T20:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7535,20 +7535,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213470",
 "text":"Новомиколаївка/сусіди уважно ще до КАБів \nСУ-34 може кинути з Донеччини через Дніпропетровщину у вашому напрямку"
-},
-{
-"t":"2026-12-21T20:48:33+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106881",
-"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Корюківку/Мену."
 },
 {
 "t":"2026-12-21T20:52:49+00:00",
@@ -67449,6 +67435,76 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109458",
 "text":"КАБи на Харківщину — Повітряні сили"
+},
+{
+"t":"2026-12-28T20:46:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218967",
+"text":"БпЛА від Шевченківське на Лежине"
+},
+{
+"t":"2026-12-28T20:49:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218969",
+"text":"Попередньо Молнія на Камʼяне/Новософіївку"
+},
+{
+"t":"2026-12-28T20:46:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250762",
+"text":"«Молнія» над с. Шевченківське курсом на Лежине"
+},
+{
+"t":"2026-12-28T20:46:16+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108444",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Овруч та Коростень"
+},
+{
+"t":"2026-12-28T20:48:53+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108445",
+"text":"🏍 Дніпропетровщина:  реактивні БпЛА курсом на Павлоград, Шахтарське"
 }
 ]
 }
