@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T10:30:25Z",
+"updated":"2026-12-28T10:35:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127211,6 +127211,36 @@
 "url":"https://t.me/suspilnemykolaiv/81455",
 "text":"💥 Можуть лунати вибухи: з 12:20 до 12:50 неподалік Снігурівки планово знищуватимуть боєприпаси.\n\nЗа інформацією представників ДСНС.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilne.media/1470748/region:Chernihiv",
+"first_t":"2026-12-28T10:19:21Z",
+"last_t":"2026-12-28T10:19:21Z",
+"place_key":"region:Chernihiv",
+"city":null,
+"region":"Chernihiv",
+"country":"UA",
+"lat":51.3,
+"lon":32.0,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1470748,
+"t":"2026-12-28T10:19:21Z",
+"url":"https://suspilne.media/chernihiv/1470748-bojovu-castinu-rosijskoi-krilatoi-raketi-zneskodili-vibuhotehniki-na-cernigivsini/",
+"text":"Бойову частину російської крилатої ракети знешкодили вибухотехніки на Чернігівщині. У Чернігівському районі вибухотехніки поліції знешкодили бойову частину російської крилатої ракети, яка містила майже пів тонни вибухівки",
+"role":"web",
 "media":null,
 "thumb":null
 }
