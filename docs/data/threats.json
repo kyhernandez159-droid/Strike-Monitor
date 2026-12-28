@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T09:05:20Z",
+"updated":"2026-12-28T09:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6961,32 +6961,6 @@
 ],
 "url":"https://t.me/kpszsu/106783",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-21T09:06:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212792",
-"text":"Реактивний повз ТОТ Копані на ТОТ Василівка."
-},
-{
-"t":"2026-12-21T09:09:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212794",
-"text":"Невстановлений БпЛА від Новосергіївки до Новослобідки"
 },
 {
 "t":"2026-12-21T09:10:24+00:00",
@@ -64630,6 +64604,62 @@
 ],
 "url":"https://t.me/kpszsu/108267",
 "text":"🏍Вінниця: реактивний БпЛА над містом (Вишенька)"
+},
+{
+"t":"2026-12-28T09:06:42+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108268",
+"text":"🏍 Реактивний БпЛА в р-ні н.п. Ємільчине (Житомирщина) західним курсом на Рівненщину."
+},
+{
+"t":"2026-12-28T09:06:42+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108268",
+"text":"🏍 Реактивний БпЛА в р-ні н.п. Ємільчине (Житомирщина) західним курсом на Рівненщину."
+},
+{
+"t":"2026-12-28T09:07:56+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108269",
+"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Кривий Ріг/Софіївку."
+},
+{
+"t":"2026-12-28T09:06:49+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/dnepr_operativ/120621",
+"text":"😳 США влупили по обʼєкту, де виробляли ударні БпЛА на Кубі, – Трамп\n\nЗа словами президента Америки, Куба може отримати нову низку атак, в разі агресивних дій в "
 }
 ]
 }
