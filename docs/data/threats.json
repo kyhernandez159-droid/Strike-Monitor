@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T17:10:24Z",
+"updated":"2026-12-28T17:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66721,6 +66721,76 @@
 ],
 "url":"https://t.me/kpszsu/108390",
 "text":"🏍 Реактивний БпЛА у Запорізькій обл. ➡️ курсом на Запоріжжя, н.п. Балабине."
+},
+{
+"t":"2026-12-28T17:10:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66877",
+"text":"Реактивний БпЛА у Запорізькій обл. курсом на Запоріжжя, н.п. Балабине — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-28T17:12:14+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108391",
+"text":"🏍 Реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки."
+},
+{
+"t":"2026-12-28T17:12:14+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108391",
+"text":"🏍 Реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки."
+},
+{
+"t":"2026-12-28T17:13:10+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108392",
+"text":"🏍Кривий Ріг: реактивний БпЛА над містом"
+},
+{
+"t":"2026-12-28T17:14:25+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108393",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Городню, курс південно-західний"
 }
 ]
 }
