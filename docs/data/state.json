@@ -21,7 +21,7 @@
 "monitorwarr":44482,
 "mod_russia":70347,
 "opershtab23":17372,
-"gusev_36":8330,
+"gusev_36":8331,
 "exilenova_plus":36468,
 "bazabazon":52046,
 "shot_shot":103668,
@@ -42,10 +42,10 @@
 "suspilnekherson":85960,
 "suspilnelviv":30966,
 "belgorod01":107030,
-"kurskadm":114796,
+"kurskadm":114797,
 "ivan_fedorov_zp":49590,
 "prozaporizhzhia":5754,
-"AMK_Mapping":42619,
+"AMK_Mapping":42620,
 "GeneralStaffZSU":43303,
 "Sumy_news_ODA":46254,
 "VadymFilashkin":20365,
@@ -57,7 +57,7 @@
 "ab3army":7781,
 "DeepStateUA":24334,
 "ssternenko":67799,
-"butusovplus":35855,
+"butusovplus":35856,
 "rybar":85662,
 "dva_majors":104052,
 "wargonzo":39326,
@@ -352,10 +352,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T06:45:23Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-28T06:50:40Z",
+"errors":[],
 "firms_last":"2026-12-28T06:45:23Z",
 "archive_queue":[],
 "archived":{
