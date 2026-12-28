@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T04:25:17Z",
+"updated":"2026-12-28T04:30:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,46 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T04:26:19+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78846",
-"text":"Чорноморський порт реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-21T04:28:02+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106742",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморськ"
-},
-{
-"t":"2026-12-21T04:28:47+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106743",
-"text":"🏍 Миколаївщина: реактивний БпЛА повз Врадіївку курсом на північ"
 },
 {
 "t":"2026-12-21T04:29:22+00:00",
@@ -64761,6 +64721,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82964",
 "text":"+1реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T04:25:57+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108217",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Хмільник."
+},
+{
+"t":"2026-12-28T04:26:49+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108218",
+"text":"🏍 Одещина: Реактивні БпЛА курсом на Раухівку/Ширяєве."
+},
+{
+"t":"2026-12-28T04:25:48+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82975",
+"text":"НАГАДУВАННЯ ЗАГРОЗА ТРИ РЕАКТИВНИХ НА ЦЮ ХВИЛИНУ\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
