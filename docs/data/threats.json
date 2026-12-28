@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T20:35:20Z",
+"updated":"2026-12-28T20:40:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7535,34 +7535,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213470",
 "text":"Новомиколаївка/сусіди уважно ще до КАБів \nСУ-34 може кинути з Донеччини через Дніпропетровщину у вашому напрямку"
-},
-{
-"t":"2026-12-21T20:35:49+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Konotop",
-"lat":51.24,
-"lon":33.202,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106879",
-"text":"🏍 Сумщина: Реактивний БпЛА курсом на Конотоп."
-},
-{
-"t":"2026-12-21T20:39:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106880",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-21T20:48:33+00:00",
@@ -67359,6 +67331,56 @@
 ],
 "url":"https://t.me/kpszsu/108439",
 "text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-28T20:35:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218961",
+"text":"Реактивний довертає на Новослобідку"
+},
+{
+"t":"2026-12-28T20:34:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/180851",
+"text":"❗ Реактивний над містом"
+},
+{
+"t":"2026-12-28T20:36:13+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108440",
+"text":"🏍 Реактивний БпЛА з акваторії Чорного моря курсом на Миколаївщину"
+},
+{
+"t":"2026-12-28T20:40:52+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83210",
+"text":"Цей сектор обережно реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
