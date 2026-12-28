@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T01:00:29Z",
+"updated":"2026-12-28T01:05:17Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125372,7 +125372,7 @@
 {
 "id":"suspilnenews/81741/kyiv",
 "first_t":"2026-12-28T00:18:06+00:00",
-"last_t":"2026-12-28T00:18:06+00:00",
+"last_t":"2026-12-28T01:04:48Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -125401,6 +125401,22 @@
 "lat":50.4688,
 "lon":30.6494
 }
+},
+{
+"ch":"suspilne.media",
+"id":1470616,
+"t":"2026-12-28T01:04:48Z",
+"url":"https://suspilne.media/kyiv/1470616-u-kievi-prolunav-vibuh-kmva-povidomila-pro-poskodzenu-nezitlovu-budivlu/",
+"text":"У Києві пролунав вибух: КМВА повідомила про пошкоджену нежитлову будівлю. Про вибух у столиці повідомили о 02:19 під час тривоги через дрони. За попередніми даними КМВА, атака пошкодила нежитлову будівлю в Дніпровському районі",
+"role":"web",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
 }
 ],
 "district":null,
@@ -125410,7 +125426,9 @@
 "lat":50.4688,
 "lon":30.6494
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"exilenova_plus/36456/sochi",

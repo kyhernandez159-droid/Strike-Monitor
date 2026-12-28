@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T01:00:29Z",
+"updated":"2026-12-28T01:05:17Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6702,20 +6702,6 @@
 ],
 "url":"https://t.me/kpszsu/106707",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-21T01:02:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245450",
-"text":"БпЛА на Хортицький з півдня"
 },
 {
 "t":"2026-12-21T01:05:58+00:00",
@@ -64689,6 +64675,18 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/250243",
 "text":"Ще реактивний від Тернівки вектором на Августинівку"
+},
+{
+"t":"2026-12-28T01:01:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218293",
+"text":"Реактивний далі на Петро-Свистунове/Дніпрові Хвилі"
 }
 ]
 }
