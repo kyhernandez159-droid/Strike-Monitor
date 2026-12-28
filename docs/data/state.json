@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218739,
-"operatyvnohlep":250578,
+"eyes_everywhere_ua":218742,
+"operatyvnohlep":250580,
 "info_zp":180802,
-"suspilnezaporizhzhya":66866,
+"suspilnezaporizhzhya":66867,
 "yuzhny_front_ZOV":29230,
-"kpszsu":108344,
+"kpszsu":108345,
 "suspilnenews":81780,
 "astrapress":135154,
 "zoda_gov_ua":70423,
@@ -17,7 +17,7 @@
 "khersonskaODA":74297,
 "dsns_telegram":84200,
 "Ukrenergo":5787,
-"truexanewsua":151212,
+"truexanewsua":151213,
 "monitorwarr":44491,
 "mod_russia":70354,
 "opershtab23":17372,
@@ -29,10 +29,10 @@
 "kharkivlife":164109,
 "ihor_terekhov":5248,
 "suspilnednipro":76169,
-"dnepr_operativ":120639,
-"vilkul":19302,
+"dnepr_operativ":120640,
+"vilkul":19303,
 "suspilneodesa":85151,
-"odesa_infoo":83075,
+"odesa_infoo":83077,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50081,
 "suspilnemykolaiv":81467,
@@ -40,7 +40,7 @@
 "poltavskaODA":80038,
 "suspilnecherkasy":78464,
 "suspilnekherson":85966,
-"suspilnelviv":30977,
+"suspilnelviv":30978,
 "belgorod01":107050,
 "kurskadm":114819,
 "ivan_fedorov_zp":49590,
@@ -369,8 +369,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T14:05:20Z",
-"errors":[],
+"last_run":"2026-12-28T14:10:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T13:55:19Z",
 "archive_queue":[],
 "archived":{
