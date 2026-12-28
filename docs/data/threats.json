@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:40:20Z",
+"updated":"2026-12-28T08:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6933,20 +6933,6 @@
 ],
 "url":"https://t.me/kpszsu/106776",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-21T08:43:58+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnekherson/85842",
-"text":"«10 хвилин – і я в Херсоні»: чоловік, якого дроном евакуювали з Олешок, розповів про свій політ.\n\nДенис каже, що шанси оцінював як «50 на 50», але коли йому зат"
 },
 {
 "t":"2026-12-21T08:45:53+00:00",
@@ -64604,6 +64590,114 @@
 ],
 "url":"https://t.me/kpszsu/108259",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Апостолове курсом на Кривий Ріг"
+},
+{
+"t":"2026-12-28T08:40:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218546",
+"text":"Реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-28T08:44:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218547",
+"text":"Ще один реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-28T08:40:53+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108260",
+"text":"🏍 Реактивний БпЛА на сході Полтавщини, повз Чутове на Полтаву"
+},
+{
+"t":"2026-12-28T08:42:34+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108261",
+"text":"🏍 Житомирщина: реактивний БпЛА в р-ні Звягеля курсом на Хмельниччину"
+},
+{
+"t":"2026-12-28T08:42:34+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108261",
+"text":"🏍 Житомирщина: реактивний БпЛА в р-ні Звягеля курсом на Хмельниччину"
+},
+{
+"t":"2026-12-28T08:44:45+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108262",
+"text":"💣 КАБи на Донеччину та Сумщину"
+},
+{
+"t":"2026-12-28T08:44:45+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108262",
+"text":"💣 КАБи на Донеччину та Сумщину"
+},
+{
+"t":"2026-12-28T08:41:50+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/57067",
+"text":"Реактивний БпЛА повз Чутове курсом на Полтаву. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }

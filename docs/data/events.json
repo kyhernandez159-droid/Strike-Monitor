@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:40:20Z",
+"updated":"2026-12-28T08:45:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126850,6 +126850,36 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/oSnZS7WbZtW_vpUB1nCRmBxF3z6koh9Au0N1JQf29Le3QbBQ7dxpQhtMrwre90qKHo5MAlUKXDDhyJ6iDMP6Mafj5XUYOtTsE7ZQzV6SehDx2qZjwa7HjOTcn7ev263-CJp28VAfbhUuYNwJsYRP3FP8-i7EAl325V4Y1IHj2KNTah5FSp7dCLTas52OTDeXFltOkx3eMGy-4IMpjJuD0rN6Xmnfjuu2fObkPO7kwkhIW6gxnzkdpinXIMwLHtw-ZyC3_vM_J71r5IUjHC_U6KNGktRIdw_LgEKXsuGIkUL0ywJPCFXE1mquvYpNbFXANAwxaqLMu7vG7NoudijEkg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnesumy/50078/sumy",
+"first_t":"2026-12-28T08:40:53+00:00",
+"last_t":"2026-12-28T08:40:53+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":50078,
+"t":"2026-12-28T08:40:53+00:00",
+"url":"https://t.me/suspilnesumy/50078",
+"text":"Велика Чернеччина через атаку РФ 27 грудня.\n\nУдари були КАБами, зокрема по навчальному закладу. Ще пошкоджені амбулаторія, пекарня. Також пошкоджень зазнали близько 30 домогосподарств. Про це Суспільному розповіла староста Олена Сітало.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/mrMvvV2lswky1oqUHGiXAQtXhzmQNx-iiHJDSc8ty8v1vkPc1vPw6yAofrQ1g2Zm4Xh2v1dNX7mBN-ZtNK_69Ei3KXY5SPjbhbwi4vG2vaiOc1te1dMBaRDoTl7G70KO4PS3IDCiRJTk4ezxGYzmiBs6VdDPCvbLX5c6q3OAz0EqkSJou_2YDDaqT96eCcEBShsM-OC2isgEpMptcWTTIEoABIUaDHZX0w3Oo3Cbgt59-hSenIrjDEkmKWn_WGMKMI1T2o-ySvyeLQ3RPSlAcRbrVxVKE2Ic0ut6DkCy1kIHGAT21BSCvAZQJhKt6RT-4O47SwBWht2ZPdALB218_w.jpg"
 }
 ],
 "district":null,
