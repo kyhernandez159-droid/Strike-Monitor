@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T09:15:21Z",
+"updated":"2026-12-28T09:20:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6961,32 +6961,6 @@
 ],
 "url":"https://t.me/kpszsu/106783",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-21T09:15:55+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78975",
-"text":"Оба реактивных морей один напротив Лиманки один напротив Затоки"
-},
-{
-"t":"2026-12-21T09:19:15+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106786",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Радушне/Широке."
 },
 {
 "t":"2026-12-21T09:20:32+00:00",
@@ -64634,6 +64608,90 @@
 ],
 "url":"https://t.me/belgorod01/107038",
 "text":"❗️ Приложение для оповещения о БПЛА «Что по небу?» теперь доступно и для пользователей iPhone.\n\nРанее его могли скачать только владельцы Android. \n\nНапомним, ин"
+},
+{
+"t":"2026-12-28T09:15:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218563",
+"text":"Невстановлений БпЛА Острів"
+},
+{
+"t":"2026-12-28T09:19:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218567",
+"text":"Невстановлений БпЛА на Степне від Новооленівки"
+},
+{
+"t":"2026-12-28T09:15:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250439",
+"text":"БпЛА над Островом"
+},
+{
+"t":"2026-12-28T09:19:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250441",
+"text":"Степне/Ростуще – уважно по БпЛА"
+},
+{
+"t":"2026-12-28T09:15:25+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108271",
+"text":"🏍 Реактивний БпЛА повз н.п. Гощу ➡️ на Рівне"
+},
+{
+"t":"2026-12-28T09:16:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108272",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
 }
 ]
 }
