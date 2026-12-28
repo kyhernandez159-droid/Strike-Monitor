@@ -32,7 +32,7 @@
 "dnepr_operativ":120603,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82964,
+"odesa_infoo":82973,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -46,7 +46,7 @@
 "ivan_fedorov_zp":49586,
 "prozaporizhzhia":5753,
 "AMK_Mapping":42604,
-"GeneralStaffZSU":43301,
+"GeneralStaffZSU":43302,
 "Sumy_news_ODA":46248,
 "VadymFilashkin":20364,
 "suspilnedonbas":48124,
@@ -403,8 +403,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T04:20:21Z",
-"errors":[],
+"last_run":"2026-12-28T04:25:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T03:35:19Z",
 "archive_queue":[],
 "archived":{
