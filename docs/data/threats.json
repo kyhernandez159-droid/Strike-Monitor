@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T02:30:41Z",
+"updated":"2026-12-28T02:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -64787,6 +64787,46 @@
 ],
 "url":"https://t.me/kpszsu/108191",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Бровари."
+},
+{
+"t":"2026-12-28T02:33:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250322",
+"text":"Цей на Новогупалівку/Солоне \n\nЩе реактивний зі сходу на Семенкове"
+},
+{
+"t":"2026-12-28T02:33:07+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108192",
+"text":"🏍 Реактивний  БпЛА з Чорного моря курсом на Одещину (Сергіївка)."
+},
+{
+"t":"2026-12-28T02:34:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164090",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
