@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T07:55:21Z",
+"updated":"2026-12-28T08:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -64468,6 +64468,46 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/250411",
 "text":"Нове реактивне падло в бік Веселянки з ТОТ"
+},
+{
+"t":"2026-12-28T07:55:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/180758",
+"text":"❗️гучно — працюють по реактивному"
+},
+{
+"t":"2026-12-28T07:57:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108249",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА на Петропавлівку"
+},
+{
+"t":"2026-12-28T07:58:32+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108250",
+"text":"🏍 Херсонщина: реактивний БпЛА повз Велику Олександрівку у північно-західному напрямку"
 }
 ]
 }
