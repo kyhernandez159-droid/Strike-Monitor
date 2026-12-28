@@ -12,7 +12,7 @@
 "synegubov":28971,
 "dnipropetrovskaODA":34301,
 "odeskaODA":23404,
-"VA_Kyiv":23680,
+"VA_Kyiv":23681,
 "chernigivskaODA":33499,
 "khersonskaODA":74266,
 "dsns_telegram":84150,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120599,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82888,
+"odesa_infoo":82890,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -403,8 +403,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T00:40:21Z",
-"errors":[],
+"last_run":"2026-12-28T00:45:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T00:30:27Z",
 "archive_queue":[],
 "archived":{
