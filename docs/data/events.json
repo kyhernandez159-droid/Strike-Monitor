@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T09:50:24Z",
+"updated":"2026-12-28T09:55:18Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127119,6 +127119,17 @@
 "lat":49.5511,
 "lon":27.9532
 }
+},
+{
+"ch":"truexanewsua",
+"id":151203,
+"t":"2026-12-28T09:52:10+00:00",
+"url":"https://t.me/truexanewsua/151203",
+"text":"🤬Чорний стовп диму над Вінницею внаслідок атаки. Сьогодні рф вже втретє атакує регіон. \n\n🔺 Перші наслідки – фото/відео з місця: https://t.me/+ZhUCe1_xGTZmNDIy",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/pNo9uCCvA60I0eGdrF3viXRMGq7Q9AiIaYfOdQRr-RcrQf8J7EKTt25Uo7V5BsSqOyFbBeeP5d4jCLUk_cj8qW-BbXp4ks_46oFGJbSDOu9tYSdiqnmygyjarC5KEsqmqUISQHZtUgzGx6zZY_9G-nFaMRNNI_D90ShjnW4rRr_n17evulymXWvrPPNsF_FH8Y4AsbBF_Lc5y5807tAfCbLnMdPjkpTWGGGBqvYXuTNDvXOmlt8Bhd2gEl_1WxP5uoRi16veANEOcQFQ0EtmehvBajPm5tJXwgtDQ11uogg40JPt3lplhmKk6_46z_zQQsk3T6wlbgXdy9zXLaW_2A",
+"followup":true
 }
 ],
 "district":null,
@@ -127128,7 +127139,10 @@
 "lat":49.5511,
 "lon":27.9532
 },
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
