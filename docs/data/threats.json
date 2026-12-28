@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T23:05:23Z",
+"updated":"2026-12-28T23:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,20 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T23:07:17+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106899",
-"text":"🏍 Реактивні БпЛА курсом на Дніпро з півночі."
 },
 {
 "t":"2026-12-21T23:13:28+00:00",
@@ -68140,6 +68126,54 @@
 ],
 "url":"https://t.me/kpszsu/108477",
 "text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2026-12-28T23:04:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219046",
+"text":"Цей Реактивний на Кушугум/Балабине/Піски"
+},
+{
+"t":"2026-12-28T23:06:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219048",
+"text":"Реактивний далі на Арковий!"
+},
+{
+"t":"2026-12-28T23:07:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219051",
+"text":"Реактивний на Бородок/Володимирівське"
+},
+{
+"t":"2026-12-28T23:09:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219054",
+"text":"Реактивний на Арковий/Півколо/ГЕС"
 }
 ]
 }
