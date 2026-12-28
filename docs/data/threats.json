@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T02:35:19Z",
+"updated":"2026-12-28T02:40:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,20 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T02:36:08+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":null,
-"lat":51.0,
-"lon":40.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8261",
-"text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
 },
 {
 "t":"2026-12-21T02:51:20+00:00",
@@ -64827,6 +64813,46 @@
 ],
 "url":"https://t.me/kharkivlife/164090",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-28T02:35:14+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108193",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на П'ятихатки."
+},
+{
+"t":"2026-12-28T02:37:13+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/82947",
+"text":"Затока реактивний напротив кружит\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T02:37:07+00:00",
+"region":"Smolensk",
+"country":"RU",
+"city":"Smolensk",
+"lat":54.782,
+"lon":32.045,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42597",
+"text":"Ukrainian missiles struck the Smolensk Aviation Plant tonight, causing a large fire to break out.\n\nAmong the products it manufactures are Kh-101 and Kh-59 cruis"
 }
 ]
 }
