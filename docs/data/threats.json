@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:15:23Z",
+"updated":"2026-12-28T16:20:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,18 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T16:18:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213166",
-"text":"Реактивний Ліве"
 },
 {
 "t":"2026-12-21T16:20:31+00:00",
@@ -66484,6 +66472,48 @@
 ],
 "url":"https://t.me/kpszsu/108380",
 "text":"🏍 Реактивний БпЛА в р-ні Вороновиці у напрямку Вінниці."
+},
+{
+"t":"2026-12-28T16:15:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250639",
+"text":"Ось так виглядають «потужні» БпЛА, якими за словами Трампа, Куба хотіла обстріляти США 😬"
+},
+{
+"t":"2026-12-28T16:16:38+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250640",
+"text":"Усі БпЛА взяли курс на Авіаторське/Дніпро/Самар"
+},
+{
+"t":"2026-12-28T16:16:00+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108381",
+"text":"🏍 Реактивні БпЛА у напрямку Дніпра зі сходу."
 }
 ]
 }
