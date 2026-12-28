@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T23:35:21Z",
+"updated":"2026-12-28T23:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,20 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T23:39:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213656",
-"text":"Космос уважно до ФПВ над Вами"
 },
 {
 "t":"2026-12-21T23:41:55+00:00",
@@ -68320,6 +68306,66 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219084",
 "text":"2 Реактивних на Дніпропетровщині вздовж перетину на Славгород"
+},
+{
+"t":"2026-12-28T23:36:19+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219089",
+"text":"1 Реактивний з Дніпропетровщини на Солоне"
+},
+{
+"t":"2026-12-28T23:36:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219090",
+"text":"Реактивний на Мости!"
+},
+{
+"t":"2026-12-28T23:38:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219096",
+"text":"Реактивний завертає на Гнаровське"
+},
+{
+"t":"2026-12-28T23:39:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219097",
+"text":"Другий Реактивний на Семененкове"
+},
+{
+"t":"2026-12-28T23:38:36+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250849",
+"text":"Йде без фіксації наразі \n\nВ області новий реактивний з Дніпропетровщини на Новогупалівку, ще 1 за ним повз Максимівку"
 }
 ]
 }
