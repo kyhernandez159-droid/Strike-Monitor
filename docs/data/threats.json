@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T15:30:28Z",
+"updated":"2026-12-28T15:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,62 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T15:31:38+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106853",
-"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
-},
-{
-"t":"2026-12-21T15:32:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213104",
-"text":"На місці прильоту кабів кружляє фпв. Уважно\nМінус."
-},
-{
-"t":"2026-12-21T15:33:10+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109006",
-"text":"На Борівському напрямку росіяни почали запускати «Молнії» з цифровим відео, невидимі для детектора дронів «Чуйка», розповів в етері Суспільне Студія головний се"
-},
-{
-"t":"2026-12-21T15:33:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106854",
-"text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто"
 },
 {
 "t":"2026-12-21T15:45:32+00:00",
@@ -66374,6 +66318,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81473",
 "text":"Реактивні БпЛА західніше Первомайська курсом на Вінниччину — ПС ЗСУ"
+},
+{
+"t":"2026-12-28T15:31:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250622",
+"text":"Локаційно без КАБів в повітрі та нових бортів \n\nПовідомляють, що частина з КАБів також впала в районі Канівського"
+},
+{
+"t":"2026-12-28T15:31:21+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108368",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф на Чернігівщину"
+},
+{
+"t":"2026-12-28T15:31:21+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108368",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф на Чернігівщину"
+},
+{
+"t":"2026-12-28T15:34:57+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108369",
+"text":"🏍 Кіровоградщина: реактивні БпЛА східніше Перегонівки північним курсом"
+},
+{
+"t":"2026-12-28T15:31:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42734",
+"text":"Bridges across the Dnieper River in Zaporizhzhia City are currently under attack from Russian KAB glide-bombs.\n\nStrong explosions are heard."
 }
 ]
 }
