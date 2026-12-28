@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:50:22Z",
+"updated":"2026-12-28T08:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6935,62 +6935,6 @@
 "text":"💣 КАБи на Сумщину."
 },
 {
-"t":"2026-12-21T08:50:35+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163711",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-21T08:51:11+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106780",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Люботин."
-},
-{
-"t":"2026-12-21T08:52:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245622",
-"text":"🏍 БпЛА над руслом в бік Розумівки/НХ"
-},
-{
-"t":"2026-12-21T08:52:16+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106781",
-"text":"🏍 Одещина: Реактивний БпЛА з акваторії Чорного моря, курсом на Лиманку/Чорноморськ."
-},
-{
 "t":"2026-12-21T08:52:58+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -7003,18 +6947,6 @@
 ],
 "url":"https://t.me/kpszsu/106782",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T08:53:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212781",
-"text":"Загальна:\nРеактивний повз Розумівку курсом на Вантовий\n\nРеактивний повз Токмак на захід.\n\nРеактивний повз ТОТ Копані курсом на Верхню Криницю.\n\nРеактивний повз "
 },
 {
 "t":"2026-12-21T08:55:49+00:00",
@@ -64670,6 +64602,88 @@
 ],
 "url":"https://t.me/info_zp/180767",
 "text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-28T08:52:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218551",
+"text":"Виліз реактивний БпЛА до Новослобідки \nДуже низько"
+},
+{
+"t":"2026-12-28T08:53:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250433",
+"text":"Реактивний на Новослобідку"
+},
+{
+"t":"2026-12-28T08:49:57+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108263",
+"text":"🏍 Реактивний БпЛА повз Любар на півдні Житомирщини, курс на Вінниччину (Хмільник)"
+},
+{
+"t":"2026-12-28T08:49:57+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108263",
+"text":"🏍 Реактивний БпЛА повз Любар на півдні Житомирщини, курс на Вінниччину (Хмільник)"
+},
+{
+"t":"2026-12-28T08:51:21+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108264",
+"text":"🏍 Полтавщина: реактивний БпЛА в р-ні Решетилівки у напрямку Семенівки/Глобине"
+},
+{
+"t":"2026-12-28T08:52:16+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/57071",
+"text":"Реактивний БпЛА в районі Решетилівки у напрямку Семенівки/Глобине. Про це повідомили Повітряні Сили ЗС України"
 }
 ]
 }
