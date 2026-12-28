@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T03:10:25Z",
+"updated":"2026-12-28T03:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,20 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T03:10:49+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106731",
-"text":"🏍 Реактивний БпЛА позв Зарічне на Дніпропетровщині, курс західний."
 },
 {
 "t":"2026-12-21T03:16:37+00:00",
@@ -64827,6 +64813,20 @@
 ],
 "url":"https://t.me/kpszsu/108199",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Обухів."
+},
+{
+"t":"2026-12-28T03:10:18+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108200",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Багачеве."
 }
 ]
 }
