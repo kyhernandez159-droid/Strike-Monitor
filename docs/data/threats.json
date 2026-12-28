@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T13:40:23Z",
+"updated":"2026-12-28T13:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,62 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T13:40:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212962",
-"text":"Попередньо удар фпв прийшовся біля полог. будинку.\n\nОченята, якщо маєте уточнення — пишіть в бот @Eyes88UA_bot"
-},
-{
-"t":"2026-12-21T13:43:29+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106826",
-"text":"🏍 Одещина: Реактивний БпЛА курсом на Балту."
-},
-{
-"t":"2026-12-21T13:44:37+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106827",
-"text":"🏍 Реактивний БпЛА на сході Житомирщини, курс на Малин."
-},
-{
-"t":"2026-12-21T13:45:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245758",
-"text":"FPV карʼєри/Наталівка"
 },
 {
 "t":"2026-12-21T13:52:55+00:00",
@@ -66079,6 +66023,34 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78463",
 "text":"Росія готує масований ракетний удар по Україні в найближчі 48 годин, повідомили у Генштабі з посиланням на дані розвідки. Війська РФ планують запустити близько "
+},
+{
+"t":"2026-12-28T13:42:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108340",
+"text":"🏍 Реактивний БпЛА з Чорного моря курсом на Одесу"
+},
+{
+"t":"2026-12-28T13:43:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85150",
+"text":"❗Реактивний БпЛА з Чорного моря курсом на Одесу, попередили в Повітряних силах."
 }
 ]
 }
