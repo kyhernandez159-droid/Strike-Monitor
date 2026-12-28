@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T17:30:28Z",
+"updated":"2026-12-28T17:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66897,6 +66897,104 @@
 ],
 "url":"https://t.me/operatyvnohlep/250672",
 "text":"КАБи зі сходу на Барвінівку/Терсянку"
+},
+{
+"t":"2026-12-28T17:31:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218855",
+"text":"КАБи далі на Самійлівку\n\nДруга група КАБ в напрямку Покровського"
+},
+{
+"t":"2026-12-28T17:33:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250677",
+"text":"Ці КАБи на Веселий Гай\n\nТа ще КАБи на Трудове/сусідів"
+},
+{
+"t":"2026-12-28T17:33:00+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108396",
+"text":"🏍 Реактивний БпЛА на півночі Рівненщини західним курсом на Волинь"
+},
+{
+"t":"2026-12-28T17:33:00+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108396",
+"text":"🏍 Реактивний БпЛА на півночі Рівненщини західним курсом на Волинь"
+},
+{
+"t":"2026-12-28T17:34:27+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108397",
+"text":"🏍 Реактивні БпЛА на півдні Кіровоградщини північно західним курсом у напрямку Черкащини/Вінниччини"
+},
+{
+"t":"2026-12-28T17:34:27+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108397",
+"text":"🏍 Реактивні БпЛА на півдні Кіровоградщини північно західним курсом у напрямку Черкащини/Вінниччини"
+},
+{
+"t":"2026-12-28T17:34:27+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108397",
+"text":"🏍 Реактивні БпЛА на півдні Кіровоградщини північно західним курсом у напрямку Черкащини/Вінниччини"
 }
 ]
 }
