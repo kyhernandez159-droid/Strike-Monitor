@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T03:30:27Z",
+"updated":"2026-12-28T03:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,32 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T03:31:35+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106733",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА курсом на Самар/Дніпро"
-},
-{
-"t":"2026-12-21T03:33:16+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78697",
-"text":"Подільський район \nПокровка реактивний\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-21T03:38:05+00:00",
@@ -64841,6 +64815,34 @@
 ],
 "url":"https://t.me/kharkivlife/164092",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-28T03:33:58+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108203",
+"text":"🏍 Реактивний БпЛА курсом на Київ з півдня."
+},
+{
+"t":"2026-12-28T03:33:14+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23685",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 }
 ]
 }
