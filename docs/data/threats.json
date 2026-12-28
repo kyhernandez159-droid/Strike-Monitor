@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T12:20:21Z",
+"updated":"2026-12-28T12:25:34Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,34 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T12:20:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106818",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-21T12:20:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245715",
-"text":"«Молнія» над Гребним та на Новослобідку"
 },
 {
 "t":"2026-12-21T12:33:17+00:00",
@@ -65993,6 +65965,34 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66862",
 "text":"«Стайню росіяни знищили, але “Росінант” живий, бо живі його коні»\n\n18 коней евакуювали з кінно-спортивного клубу «Росінант» на Хортиці у Запоріжжі за дві години"
+},
+{
+"t":"2026-12-28T12:23:43+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218704",
+"text":"Реактивний БпЛА з Донеччини курсом на Пологи"
+},
+{
+"t":"2026-12-28T12:24:37+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108323",
+"text":"🏍  Дніпропетровщина:  реактивний БпЛА курсом на Синельникове."
 }
 ]
 }
