@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T00:55:19Z",
+"updated":"2026-12-28T01:00:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6702,34 +6702,6 @@
 ],
 "url":"https://t.me/kpszsu/106707",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-21T00:58:21+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106709",
-"text":"🏍  Реактивні БпЛА через Черкащину (Жашків) у напрямку Вінниччини (Оратів)."
-},
-{
-"t":"2026-12-21T00:58:21+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106709",
-"text":"🏍  Реактивні БпЛА через Черкащину (Жашків) у напрямку Вінниччини (Оратів)."
 },
 {
 "t":"2026-12-21T01:02:09+00:00",
@@ -64655,6 +64627,68 @@
 ],
 "url":"https://t.me/kpszsu/108174",
 "text":"🏍 Київ: реактивний БпЛА на Дарницю"
+},
+{
+"t":"2026-12-28T00:55:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218288",
+"text":"Реактивний далі на Федорівку/Дніпрові Хвилі"
+},
+{
+"t":"2026-12-28T00:56:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218289",
+"text":"Реактивний довертає на Августинівку"
+},
+{
+"t":"2026-12-28T00:59:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/218290",
+"text":"Відбій балістики"
+},
+{
+"t":"2026-12-28T00:55:51+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250239",
+"text":"Реактивний з Дніпропетровщини на Дніпровку"
+},
+{
+"t":"2026-12-28T00:59:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250243",
+"text":"Ще реактивний від Тернівки вектором на Августинівку"
 }
 ]
 }
