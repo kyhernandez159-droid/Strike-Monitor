@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218520,
-"operatyvnohlep":250417,
+"eyes_everywhere_ua":218527,
+"operatyvnohlep":250420,
 "info_zp":180758,
-"suspilnezaporizhzhya":66847,
+"suspilnezaporizhzhya":66848,
 "yuzhny_front_ZOV":29228,
-"kpszsu":108251,
+"kpszsu":108252,
 "suspilnenews":81750,
-"astrapress":135115,
+"astrapress":135118,
 "zoda_gov_ua":70416,
 "synegubov":28982,
 "dnipropetrovskaODA":34302,
@@ -45,12 +45,12 @@
 "kurskadm":114797,
 "ivan_fedorov_zp":49590,
 "prozaporizhzhia":5754,
-"AMK_Mapping":42643,
+"AMK_Mapping":42644,
 "GeneralStaffZSU":43304,
 "Sumy_news_ODA":46255,
 "VadymFilashkin":20366,
 "suspilnedonbas":48127,
-"vchasnoua":166959,
+"vchasnoua":166967,
 "kirovohradskaODA":55145,
 "robert_magyar":3095,
 "usf_army":2750,
@@ -58,7 +58,7 @@
 "DeepStateUA":24334,
 "ssternenko":67809,
 "butusovplus":35857,
-"rybar":85674,
+"rybar":85676,
 "dva_majors":104055,
 "wargonzo":39333,
 "voenacher":100020,
@@ -355,10 +355,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T08:05:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-28T08:10:20Z",
+"errors":[],
 "firms_last":"2026-12-28T07:45:27Z",
 "archive_queue":[],
 "archived":{
@@ -989,7 +987,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470666
+"suspilne.media":1470668
 },
 "frontline_last":"2026-12-28T05:40:28Z",
 "geoconfirmed_last":"2026-12-28T07:10:39Z",
