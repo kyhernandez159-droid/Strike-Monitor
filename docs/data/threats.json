@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T03:35:19Z",
+"updated":"2026-12-28T03:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,72 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T03:38:05+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106734",
-"text":"🏍  Одещина: реактивний БпЛА на Красносілку/Одесу"
-},
-{
-"t":"2026-12-21T03:38:21+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78703",
-"text":"Міщанка реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-21T03:38:42+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78705",
-"text":"НАГАДУВАННЯ ВІН ОДИН РЕАКТИВНИЙ НА ЦЮ ХВИЛИНУ\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-21T03:39:44+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106735",
-"text":"🏍 Житомирщина: реактивний БпЛА повз Хорошів курсом на Звягель"
-},
-{
-"t":"2026-12-21T03:40:19+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106736",
-"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Баштанку"
 },
 {
 "t":"2026-12-21T03:41:10+00:00",
@@ -64843,6 +64777,76 @@
 ],
 "url":"https://t.me/VA_Kyiv/23685",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-28T03:36:33+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108204",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Бортничі."
+},
+{
+"t":"2026-12-28T03:37:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108205",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-28T03:37:58+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108206",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Дарницю."
+},
+{
+"t":"2026-12-28T03:38:59+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108207",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Почайну."
+},
+{
+"t":"2026-12-28T03:39:57+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108208",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Оболонь."
 }
 ]
 }
