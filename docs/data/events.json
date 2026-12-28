@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T07:20:23Z",
+"updated":"2026-12-28T07:25:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126165,7 +126165,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"military"
+],
 "weapons":[],
 "reports":[
 {
@@ -126177,11 +126179,25 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":250399,
+"t":"2026-12-28T07:23:41+00:00",
+"url":"https://t.me/operatyvnohlep/250399",
+"text":"Трамп показав наслідки удару США по Кубі: під прицілом були військовий об’єкт та суднобудівна верф у порту Гавани – соцмережі\n\n@operatyvnohlep",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/SQr4bJvxjFM7XIKzyFTB99T3zQjBzdqY7IhmYJK6zyNWtGEteYQnD3WkiQJmXIadiiKzUXQvQAPgFAsIudcBTyQbNLE8oEPTmpVNEADtEbZinoxN8SDoj70p5VRAOsHXo61J_VkBQFhsCPF3bzLwzph05Nk2M-x0sPu4IgGxaCEK3bY0pRklOZae_UQyXqrlFFmU0R_F4gZPNijkgm6dk7UQSpi_KFTz-wLBmnyygi3h2deNwScjgb7Xy_qTX-K9QPhMMbvYyVo3q4ny9FoB_EFGKuz-3l-aU0KK3O_r14icCkr_S7bPdSkYXJggsTYpLHX2P4hzC9HPAEv3MYUf1A.jpg",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
