@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:40:21Z",
+"updated":"2026-12-28T11:45:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127339,7 +127339,10 @@
 "country":"UA",
 "lat":49.993,
 "lon":36.23,
-"targets":[],
+"targets":[
+"energy",
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -127352,11 +127355,30 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"ihor_terekhov",
+"id":5248,
+"t":"2026-12-28T11:42:48+00:00",
+"url":"https://t.me/ihor_terekhov/5248",
+"text":"За сім днів ми зафіксували сім ворожих ударів. \n\nНа жаль, загинув чоловік. Ще четверо людей постраждали.\n\nНаслідки ворожих ударів зафіксовані в Індустріальному, Основʼянському та Київському районах. Пошкоджень зазнали багатоповерхові житлові будинки, цивільний автомобіль та техніка рятувальників. \n\nОсобливо важкими були удари по енергетичній інфраструктурі, від роботи якої залежить і життєдіяльніс",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nPZyD-VCFzOMklaHWEJOYepLRg-9Lmk6ckuRD3txYahDa-RJWr83YRcLbbJUto32Kc7WUU-NIzlLpTUyEtcIc7GDyh59oc3hOeqb4JPzCWGsh7VR3zm7ff_9HLZMKPPgrDrYMoIZKj0g27XzstK4x7Srnsl_2VvQLJxEcEdO1ax2Y1hWmbI6PEJJcTj2YEyU8urmIZrQgwPkugHDFj9MZe3u346ijj5q8s1CpYWkzE8ati37WfCTBF7-zZJcbaT0QfSPQX_CdS0kT9XoH9TEln3E8pY8IiKFnN5HPl08nkpsGmck4Tsjb12KpWo-_UYoeTx-3x00U9fD6Z2zvQz8qg.jpg",
+"followup":true,
+"late":true,
+"summary":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"official":[
+"ihor_terekhov"
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"info_zp/180786/zaporizhzhia",
@@ -127457,7 +127479,7 @@
 },
 {
 "id":"khersonskaODA/74288/kherson",
-"first_t":"2026-12-28T11:39:44+00:00",
+"first_t":"2026-12-28T11:37:44Z",
 "last_t":"2026-12-28T11:39:44+00:00",
 "place_key":"kherson",
 "city":"Kherson",
@@ -127481,6 +127503,16 @@
 "role":"official",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1470809,
+"t":"2026-12-28T11:37:44Z",
+"url":"https://suspilne.media/kherson/1470809-dron-rf-atakuvav-avtivku-u-dniprovskomu-rajoni-hersona-poranenij-colovik/",
+"text":"Дрон РФ атакував автівку у Дніпровському районі Херсона: поранений чоловік. Російський дрон 28 грудня близько 11:00 поцілив у автомобіль у Дніпровському районі Херсона. Пораненого чоловіка доправили до лікарні",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -127488,7 +127520,8 @@
 "confirm":{
 "official":[
 "khersonskaODA"
-]
+],
+"sources":2
 }
 }
 ]

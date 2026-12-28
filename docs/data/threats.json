@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:40:21Z",
+"updated":"2026-12-28T11:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -65775,6 +65775,160 @@
 ],
 "url":"https://t.me/info_zp/180787",
 "text":"❗️Загроза КАБ для Запоріжжя та передмістя"
+},
+{
+"t":"2026-12-28T11:39:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218691",
+"text":"КАБи пролітають Люцерну \nМихайлівка курс"
+},
+{
+"t":"2026-12-28T11:39:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218692",
+"text":"КАБи пролетіли Михайлівку \nКурс Соколівка"
+},
+{
+"t":"2026-12-28T11:40:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218693",
+"text":"КАБи далі курсом на Петро Михайлівку \nКурс Ясинувате"
+},
+{
+"t":"2026-12-28T11:41:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218694",
+"text":"КАБи пролітають західніше Петро Михайлівки\nКурс Ясинувате"
+},
+{
+"t":"2026-12-28T11:42:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218695",
+"text":"КАБи розділились"
+},
+{
+"t":"2026-12-28T11:42:57+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218696",
+"text":"КАБи вже на Дніпропетровщині \nКурс Яворницьке/сусіди"
+},
+{
+"t":"2026-12-28T11:39:51+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108317",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Гайсин/Ситківці."
+},
+{
+"t":"2026-12-28T11:43:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108318",
+"text":"💣 КАБи на Дніпропетровщину ( Авіаторське, Яворницьке, Синельникове)"
+},
+{
+"t":"2026-12-28T11:44:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/monitorwarr/44489",
+"text":"❗️ Нові авіабомби перелітають із Запоріжжя у бік Дніпра."
+},
+{
+"t":"2026-12-28T11:44:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/monitorwarr/44489",
+"text":"❗️ Нові авіабомби перелітають із Запоріжжя у бік Дніпра."
+},
+{
+"t":"2026-12-28T11:45:42+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42690",
+"text":"Two jet-powered glide-bombs are flying towards Dnipro. \n\nYesterday, there was information that Russia planned to attack bridges across the Dnieper River in Dnip"
 }
 ]
 }
