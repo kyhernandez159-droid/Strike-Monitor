@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218318,
-"operatyvnohlep":250258,
+"eyes_everywhere_ua":218324,
+"operatyvnohlep":250266,
 "info_zp":180727,
 "suspilnezaporizhzhya":66837,
 "yuzhny_front_ZOV":29226,
@@ -45,7 +45,7 @@
 "kurskadm":114779,
 "ivan_fedorov_zp":49586,
 "prozaporizhzhia":5752,
-"AMK_Mapping":42584,
+"AMK_Mapping":42585,
 "GeneralStaffZSU":43301,
 "Sumy_news_ODA":46248,
 "VadymFilashkin":20364,
@@ -403,10 +403,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T01:40:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-28T01:45:23Z",
+"errors":[],
 "firms_last":"2026-12-28T01:30:28Z",
 "archive_queue":[],
 "archived":{
