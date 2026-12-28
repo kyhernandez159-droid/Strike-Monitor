@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T07:40:21Z",
+"updated":"2026-12-28T07:45:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6919,46 +6919,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42271",
 "text":"❗️According to my information, the large-scale, combined Russian missile and drone attack will take place tonight. \n\nA reminder of what *could* be used:\n\n- Up t"
-},
-{
-"t":"2026-12-21T07:40:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245588",
-"text":"🏍 БпЛА на Балабине повз Річне"
-},
-{
-"t":"2026-12-21T07:43:12+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78924",
-"text":"Затока 1й\nЧабанське 2й, реактивні"
-},
-{
-"t":"2026-12-21T07:43:37+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106775",
-"text":"🏍 Одещина: Реактивні БпЛА з акваторії Чорного моря, курсом на Сергіївку."
 },
 {
 "t":"2026-12-21T07:47:39+00:00",
@@ -64454,6 +64414,48 @@
 ],
 "url":"https://t.me/khersonskaODA/74269",
 "text":"Маєте вдома зарядну станцію? Пам’ятайте, цей потужний пристрій вимагає правильного та безпечного використання ☝️\n\nНавіть дрібні помилки можуть легко вивести з л"
+},
+{
+"t":"2026-12-28T07:42:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66847",
+"text":"Реактивні БпЛА над Запоріжжям— Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-28T07:41:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108248",
+"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-28T07:44:09+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnekherson/85962",
+"text":"США не планують подальших ударів по Кубі, - CBS з посиланням на джерело\n\nЗа даними медіа, операція зі знищення кубинських ракет і безпілотників розпочалася о 2:"
 }
 ]
 }
