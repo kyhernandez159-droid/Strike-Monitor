@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:00:33Z",
+"updated":"2026-12-28T19:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,76 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T19:00:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246113",
-"text":"Ще «Молнія» з півдня на Біленьке, та «Ланцет» руслом на Кушугум"
-},
-{
-"t":"2026-12-21T19:00:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213366",
-"text":"Ланцет руслом між Малокатеринівкою та Лисогірки\nКурс Кушугум/Балабине"
-},
-{
-"t":"2026-12-21T19:01:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213367",
-"text":"Невстановлений БпЛА повз Біленьке\nКурс північний"
-},
-{
-"t":"2026-12-21T19:02:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213371",
-"text":"Фпв на дамбі розумівки"
-},
-{
-"t":"2026-12-21T19:04:23+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/khersonskaODA/74000",
-"text":"Брифінг речника морської піхоти ВМС ЗСУ Павла Дрогаля щодо відсічі широкомасштабної збройної агресії російської федерації у смузі оборони підрозділів морської п"
 },
 {
 "t":"2026-12-21T19:07:12+00:00",
@@ -67088,6 +67018,60 @@
 ],
 "url":"https://t.me/suspilnesumy/50085",
 "text":"Новини дня, 28 грудня, від Суспільне Суми👇🏻 \n\n🔹Жителі Великої Чернеччини розповіли про удар чотирма КАБами.\n\n🔹Саперу ДСНС із Сумщини Віталію Царіцину присвоїли "
+},
+{
+"t":"2026-12-28T19:03:39+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250719",
+"text":"Новий реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-28T19:01:29+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108410",
+"text":"🏍 Черкащина: Реактивний БпЛА курсом на Умань."
+},
+{
+"t":"2026-12-28T19:04:43+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108411",
+"text":"🏍Миколаїв: реактивний БпЛА над містом"
+},
+{
+"t":"2026-12-28T19:02:10+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78487",
+"text":"Реактивний БпЛА курсом на Умань, повідомили у Повітряних силах."
 }
 ]
 }
