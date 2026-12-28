@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:30:28Z",
+"updated":"2026-12-28T21:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,20 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T21:34:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213613",
-"text":"Кружляє невстановлений БпЛА біля Веселки \nКурс Острів"
 },
 {
 "t":"2026-12-21T21:37:33+00:00",
@@ -67988,6 +67974,48 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78494",
 "text":"Реактивний БпЛА повз Умань курсом на Вінниччину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-28T21:31:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219028",
+"text":"БпЛА довертає на Балабине"
+},
+{
+"t":"2026-12-28T21:30:50+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108454",
+"text":"🏍 Реактивні БпЛА на межі Одеської та Миколаївської областей курс північно-західний"
+},
+{
+"t":"2026-12-28T21:33:17+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108455",
+"text":"🛵 Ударний БпЛА з Чорного моря - на південь Одещини, курсом на Вилкове."
 }
 ]
 }
