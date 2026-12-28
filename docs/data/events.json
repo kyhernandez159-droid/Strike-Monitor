@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T06:05:18Z",
+"updated":"2026-12-28T06:10:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125734,7 +125734,8 @@
 "text":"#Київ: рятувальники ліквідували всі пожежі, спричинені нічною російською атакою\n\nУ Дніпровському районі внаслідок влучання ворожого БпЛА частково зруйновано нежитлову будівлю, де виникла пожежа. За іншою адресою загоряння сталося на верхніх поверхах незаселеної багатоповерхівки.\n\nУ Дарницькому районі пожежа виникла на проїжджій частині.\n\nУсі займання, спричинені ворожою атакою, рятувальники ліквід",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Lh9LqjhMZZK18EDiR8jgMuiVxUO1tKxOfS1Oe_z38y2I38ohER-_J5KFDuO-7kASufuaXb7pF6wkxNBwoHc8mlqaxBHVFie0yCsFB5P-ItV-cV3Nl4822rvAczAyS9T_FgUxr2RlWqTkPqK9K9UHbBWRWiQu7J6hAHQUE7UgKCXYaeyp9nMCtvNNJ_q4N3hltoG76myOHCjOT3TFxk12d2ObVuAuGHqDfBVeJ0eSY6RvpUduNT7ZEVEBbLpOpHorv2RqWtkMqwlthHgOcjNFwesyhO5zfovCDISJ1jhWDgMXtZEecdRfea5QvR4bs9LkyhpUccQd78816kFxEewCyQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Lh9LqjhMZZK18EDiR8jgMuiVxUO1tKxOfS1Oe_z38y2I38ohER-_J5KFDuO-7kASufuaXb7pF6wkxNBwoHc8mlqaxBHVFie0yCsFB5P-ItV-cV3Nl4822rvAczAyS9T_FgUxr2RlWqTkPqK9K9UHbBWRWiQu7J6hAHQUE7UgKCXYaeyp9nMCtvNNJ_q4N3hltoG76myOHCjOT3TFxk12d2ObVuAuGHqDfBVeJ0eSY6RvpUduNT7ZEVEBbLpOpHorv2RqWtkMqwlthHgOcjNFwesyhO5zfovCDISJ1jhWDgMXtZEecdRfea5QvR4bs9LkyhpUccQd78816kFxEewCyQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84155"
 }
 ],
 "district":null,
@@ -125810,7 +125811,8 @@
 "name":"Оболонський район",
 "lat":50.5306,
 "lon":30.4301
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23689"
 },
 {
 "ch":"vitaliy_klitschko",
@@ -125826,7 +125828,8 @@
 "name":"Оболонський район",
 "lat":50.5306,
 "lon":30.4301
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8579"
 }
 ],
 "district":null,
@@ -125866,7 +125869,8 @@
 "role":"local",
 "media":null,
 "thumb":null,
-"heard":true
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/250373"
 }
 ],
 "district":null,
@@ -125898,6 +125902,70 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/BsrkqXfshkpco1qks9yfQYUsKzS1JVryhAt-7Txb69D5ML7z8FPKZ6DWconGQIKATQ7QEpZsYaGl_6vQ6i6ZryOY_qmSR3My6djsHK6oL8bqN6KBFCT4ldoDJ9iJ9lkqA_fMsB44SthC69RFMni6pWAGU-uvIf-1Lhg63qPa8tyVYX_uRQ4xLdvN7rwvx_dttYwmHZUdrexhDpxupvTcsv37JuxBYTI9zJ-7TJqPnHhfFxUpiqUAvHU07Ut3lDTfVbWOuHH5IAR-Zce9PiVVZ5Z3cR6SAo_GNqyjeavqhMimNC-QaGMplMBAO0B4UCHomEGl_y48YTBZOSucm2Y5pg.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78446/cherkasy",
+"first_t":"2026-12-28T06:06:13+00:00",
+"last_t":"2026-12-28T06:06:13+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[
+"military"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78446,
+"t":"2026-12-28T06:06:13+00:00",
+"url":"https://t.me/suspilnecherkasy/78446",
+"text":"Уночі війська РФ атакували Україну 197 дронами, зокрема 155 реактивними «шахедами». \n\nППО знешкодила 165 безпілотників, із них 129 — реактивні, повідомили у Повітряних силах.\n\nВлучання зафіксовані на 15 локаціях, падіння уламків — на 14. Атака триває.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnednipro/76159/dnipro",
+"first_t":"2026-12-28T06:06:22+00:00",
+"last_t":"2026-12-28T06:06:22+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[
+"military"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnednipro",
+"id":76159,
+"t":"2026-12-28T06:06:22+00:00",
+"url":"https://t.me/suspilnednipro/76159",
+"text":"Уночі війська РФ атакували Україну 197 дронами, зокрема 155 реактивними «шахедами». \n\nППО знешкодила 165 безпілотників, із них 129 — реактивні, повідомили у Повітряних силах.\n\nВлучання зафіксовані на 15 локаціях, падіння уламків — на 14. Атака триває.",
+"role":"regional",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
