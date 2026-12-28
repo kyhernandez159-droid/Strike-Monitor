@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T18:45:26Z",
+"updated":"2026-12-28T18:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,20 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T18:46:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106863",
-"text":"🏍 Запоріжжя: реактивний БпЛА курсом на місто"
 },
 {
 "t":"2026-12-21T18:56:19+00:00",
@@ -67088,6 +67074,34 @@
 ],
 "url":"https://t.me/kpszsu/108407",
 "text":"🏍 Реактивні БпЛА з Чернігівщини на північ Київщини західним курсом"
+},
+{
+"t":"2026-12-28T18:45:47+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108408",
+"text":"🏍 Реактивні БпЛА у напрямку Кривого Рогу зі сходу."
+},
+{
+"t":"2026-12-28T18:49:16+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81478",
+"text":"Реактивні БпЛА в Чорному морі у напрямку Очакова — Повітряні сили ЗСУ"
 }
 ]
 }
