@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T22:30:28Z",
+"updated":"2026-12-28T22:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,62 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T22:32:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213634",
-"text":"Ще молнія залітає на Піски\nКосмос уважно"
-},
-{
-"t":"2026-12-21T22:33:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213636",
-"text":"Молнія на удар !"
-},
-{
-"t":"2026-12-21T22:33:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246282",
-"text":"Ще акустика FPV над Космосом"
-},
-{
-"t":"2026-12-21T22:34:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213638",
-"text":"Оченята , ФПВ вдарила , ви почули \nТакож вдарила молнія , також почули !\n\nБачимо в повітрі наші перехоплювачі \nКосмос/Піски уважно все одно !"
 },
 {
 "t":"2026-12-21T22:35:51+00:00",
@@ -68080,6 +68024,30 @@
 ],
 "url":"https://t.me/kpszsu/108468",
 "text":"🏍 Одещина: реактивні БпЛА з акваторії Чорного моря, курсом на  Затоку/Сергіївку"
+},
+{
+"t":"2026-12-28T22:34:08+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83429",
+"text":"В морі один реактивний \nГрибівка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T22:34:44+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83430",
+"text":"Одеса все добре ✅\nГрибівка в морі літає навпроти реактивний"
 }
 ]
 }
