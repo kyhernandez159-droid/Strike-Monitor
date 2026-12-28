@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:30:29Z",
+"updated":"2026-12-28T16:35:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128801,6 +128801,38 @@
 "role":"web",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnedonbas/48140/kramatorsk",
+"first_t":"2026-12-28T16:34:24+00:00",
+"last_t":"2026-12-28T16:34:24+00:00",
+"place_key":"kramatorsk",
+"city":"Kramatorsk",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.738,
+"lon":37.584,
+"targets":[
+"residential"
+],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilnedonbas",
+"id":48140,
+"t":"2026-12-28T16:34:24+00:00",
+"url":"https://t.me/suspilnedonbas/48140",
+"text":"«Коли відкопали Бублика, знайшли поруч корм. Скоріше за все, що вижили вони за рахунок корму. За воду не можу нічого сказати, тут вже важко щось — навіть на думку нічого не приходить, як вони без води вижили, але вижили. Це головне»\n\nЗ-під завалів багатоквартирного будинку в Краматорську, у який 6 грудня влучила російська авіабомба, врятували двох собак — Ладу та Бублика. Лада провела під руїнами ",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/HLeIenUUKHnj9U8wuh6XYe-K5P4TzSfKd-CXJIfIA1Cxyytk7RIHVUZvJLHD1VlDNuGkB3BBjPKQEYIC84uHfSIEpNpErPqVJ_kyj8v17mHAcGgi5AiKP-2U-UXi3jcjgO6Q9-jv3LU3H9wXLswegKi1_vwA0TN8Oa-NNIvUy8VJkFKqMuISgCxIRL0WDoiIvkTY-KKsVdOATd0Kqqiy2seknfChW5Copcyyqyo8GYC5DcE5wY3W5_fMYoRCegCrZ4QBUOmgpto65_l--sIIYBp_YHA2AEh97s_iesNzANdy-uh45Tz8m2nVTuSujAIadSOHvoCBE1E0i8tHY_3Jfg.jpg"
 }
 ],
 "district":null,
