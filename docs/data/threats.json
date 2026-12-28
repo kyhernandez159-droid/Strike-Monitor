@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T04:40:21Z",
+"updated":"2026-12-28T04:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6838,74 +6838,6 @@
 ],
 "url":"https://t.me/kpszsu/106744",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T04:40:27+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106745",
-"text":"🏍 Кіровоградщина: Реактивний БпЛА повз Голованівськ курс Черкащина"
-},
-{
-"t":"2026-12-21T04:40:27+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106745",
-"text":"🏍 Кіровоградщина: Реактивний БпЛА повз Голованівськ курс Черкащина"
-},
-{
-"t":"2026-12-21T04:40:58+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106746",
-"text":"🏍 Запоріжжя: реактивний БпЛА над містом!"
-},
-{
-"t":"2026-12-21T04:41:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66522",
-"text":"Запоріжжя: реактивний БпЛА над містом, повідомили у Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-21T04:45:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212604",
-"text":"Виліз реактивний Люцерна курс Вільнянськ"
 },
 {
 "t":"2026-12-21T04:58:49+00:00",
@@ -64801,6 +64733,18 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/82991",
 "text":"НАГАДУВАННЯ ВСІ ТРИ РЕАКТИВНІ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T04:42:58+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83003",
+"text":"4 реактивних на цю хвилину\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
