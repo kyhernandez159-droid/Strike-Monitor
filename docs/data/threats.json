@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T00:15:23Z",
+"updated":"2026-12-28T00:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6688,20 +6688,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212519",
 "text":"Поки без нових пусків КАБ"
-},
-{
-"t":"2026-12-21T00:16:18+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106701",
-"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Глобине."
 },
 {
 "t":"2026-12-21T00:30:00+00:00",
@@ -64541,6 +64527,60 @@
 ],
 "url":"https://t.me/kpszsu/108167",
 "text":"🏍 Дніпро: Реактивний БпЛА курсом на місто з півночі"
+},
+{
+"t":"2026-12-28T00:14:58+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218277",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-28T00:15:12+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108168",
+"text":"🏍 Київщина: реактивний БпЛА на Вишгород"
+},
+{
+"t":"2026-12-28T00:16:04+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108169",
+"text":"🏍 Київ: реактивний БпЛА на Виноградар"
+},
+{
+"t":"2026-12-28T00:19:10+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108170",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Гайсин"
 }
 ]
 }

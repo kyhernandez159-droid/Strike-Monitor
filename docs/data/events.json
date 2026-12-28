@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T00:15:23Z",
+"updated":"2026-12-28T00:20:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125249,6 +125249,106 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnenews/81742/kyiv",
+"first_t":"2026-12-28T00:17:10+00:00",
+"last_t":"2026-12-28T00:19:33+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81742,
+"t":"2026-12-28T00:19:33+00:00",
+"url":"https://t.me/suspilnenews/81742",
+"text":"У Києві пролунав вибух, повідомили кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"VA_Kyiv",
+"id":23679,
+"t":"2026-12-28T00:17:10+00:00",
+"url":"https://t.me/VA_Kyiv/23679",
+"text":"За попередньою інформацією, у Дніпровському районі внаслідок ворожої атаки пошкоджено нежитлову будівлю.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+],
+"sources":2
+}
+},
+{
+"id":"suspilnenews/81741/kyiv",
+"first_t":"2026-12-28T00:18:06+00:00",
+"last_t":"2026-12-28T00:18:06+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81741,
+"t":"2026-12-28T00:18:06+00:00",
+"url":"https://t.me/suspilnenews/81741",
+"text":"За попередньою інформацією КМВА, внаслідок російської атаки пошкоджено нежитлову будівлю у Дніпровському районі столиці.\n\nО 02:03 у Києві оголошена дронова небезпека.",
+"role":"national",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
 "confirm":{}
 }
 ]
