@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T15:50:28Z",
+"updated":"2026-12-28T15:55:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66458,6 +66458,46 @@
 ],
 "url":"https://t.me/suspilnepoltava/57090",
 "text":"БпЛА поблизу Кремечука - ПС ЗСУ"
+},
+{
+"t":"2026-12-28T15:54:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218801",
+"text":"Реактивні:\n1 підлітає до Веселянки\n1 повз Камʼяне на Вільнянськ"
+},
+{
+"t":"2026-12-28T15:50:49+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108375",
+"text":"🏍 Житомирщина: реактивний БпЛА курсом на Коростень із північного сходу"
+},
+{
+"t":"2026-12-28T15:53:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108376",
+"text":"🏍 Запорізька обл.: реактивний БпЛА східніше м. Запоріжжя курсом на Славгород"
 }
 ]
 }
