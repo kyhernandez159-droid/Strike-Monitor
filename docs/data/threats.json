@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:40:23Z",
+"updated":"2026-12-28T21:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,62 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T21:42:15+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163738",
-"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА невизначеного типу на Чайківку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-21T21:42:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106889",
-"text":"🛵 БпЛА курсом на Харків з півночі."
-},
-{
-"t":"2026-12-21T21:43:50+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109018",
-"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-21T21:44:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246271",
-"text":"«Молнія» з русла на Лисогірку/Канівське"
 },
 {
 "t":"2026-12-21T21:45:27+00:00",
@@ -68026,6 +67970,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83340",
 "text":"Каїри 1 реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T21:40:29+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108457",
+"text":"🏍 Черкащина: реактивні БпЛА повз Лисянку курсом на північний захід (Київщина)."
+},
+{
+"t":"2026-12-28T21:40:29+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108457",
+"text":"🏍 Черкащина: реактивні БпЛА повз Лисянку курсом на північний захід (Київщина)."
+},
+{
+"t":"2026-12-28T21:41:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83348",
+"text":"Ковалівка реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
