@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:05:22Z",
+"updated":"2026-12-28T19:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,76 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T19:07:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/chernigivskaODA/33448",
-"text":"Говорив сьогодні і з Головнокомандувачем Збройних Сил України Михайлом Драпатим. \n\nМи додаємо захисту Запоріжжю та регіону, і це стосується передусім захисту пр"
-},
-{
-"t":"2026-12-21T19:07:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23531",
-"text":"Говорив сьогодні і з Головнокомандувачем Збройних Сил України Михайлом Драпатим. \n\nМи додаємо захисту Запоріжжю та регіону, і це стосується передусім захисту пр"
-},
-{
-"t":"2026-12-21T19:07:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246127",
-"text":"«Ланцет» на Балковий"
-},
-{
-"t":"2026-12-21T19:07:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/poltavskaoda/79510",
-"text":"Говорив сьогодні і з Головнокомандувачем Збройних Сил України Михайлом Драпатим. \n\nМи додаємо захисту Запоріжжю та регіону, і це стосується передусім захисту пр"
-},
-{
-"t":"2026-12-21T19:09:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/ProZaporizhzhia/5589",
-"text":"Говорив з головком ЗСУ, додаємо захисту Запоріжжю та регіону, і це стосується передусім захисту проти «шахедів» і проти штурмів на ділянках фронту в області. Та"
 },
 {
 "t":"2026-12-21T19:10:40+00:00",
@@ -67072,6 +67002,60 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78487",
 "text":"Реактивний БпЛА курсом на Умань, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-28T19:05:23+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218917",
+"text":"Реактивний на Гуляйполе з ТОТ Донеччини"
+},
+{
+"t":"2026-12-28T19:05:20+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108412",
+"text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-28T19:09:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108413",
+"text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
+},
+{
+"t":"2026-12-28T19:07:32+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81480",
+"text":"Реактивний БпЛА над містом — Повітряні Сили."
 }
 ]
 }
