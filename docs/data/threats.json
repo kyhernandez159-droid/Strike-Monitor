@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:40:23Z",
+"updated":"2026-12-28T19:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,49 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T19:41:25+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106867",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
-},
-{
-"t":"2026-12-21T19:44:08+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106868",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Чоповичі."
-},
-{
-"t":"2026-12-21T19:45:05+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/mod_russia/70178",
-"text":"📆 Главное за день\n\n💬 Укрепляем военное сотрудничество: Министр обороны Российской Федерации Андрей Белоусов провел переговоры с министром обороны Федеративной Р"
 },
 {
 "t":"2026-12-21T19:46:00+00:00",
@@ -67228,6 +67185,98 @@
 ],
 "url":"https://t.me/kpszsu/108422",
 "text":"💣 КАБи на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T19:40:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218941",
+"text":"Реактивний далі на Бекарівку"
+},
+{
+"t":"2026-12-28T19:42:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218942",
+"text":"Реактивний завертає на Вільнянськ"
+},
+{
+"t":"2026-12-28T19:42:47+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218943",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-28T19:43:21+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":null,
+"lat":49.0,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108423",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Тростянець."
+},
+{
+"t":"2026-12-28T19:44:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108424",
+"text":"🏍 Запоріжжя: реактивні БпЛА над містом"
+},
+{
+"t":"2026-12-28T19:45:19+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108425",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-28T19:41:12+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/dnepr_operativ/120662",
+"text":"🤬 Російський FPV-дрон влаштував полювання на жінку в Покровському на Дніпропетровщині\n\nЖінка вийшла з дому к справах, а коли поверталась, її помітив пілот кацап"
 }
 ]
 }
