@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T15:35:21Z",
+"updated":"2026-12-28T15:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66388,6 +66388,34 @@
 ],
 "url":"https://t.me/AMK_Mapping/42734",
 "text":"Bridges across the Dnieper River in Zaporizhzhia City are currently under attack from Russian KAB glide-bombs.\n\nStrong explosions are heard."
+},
+{
+"t":"2026-12-28T15:37:31+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108370",
+"text":"🏍 Кіровоградщина: реактивний БпЛА курсом на Кропивницький із півдня"
+},
+{
+"t":"2026-12-28T15:40:16+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108371",
+"text":"🏍 Черкащина: реактивні БпЛА курсом на Умань із південного сходу"
 }
 ]
 }
