@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:20:25Z",
+"updated":"2026-12-28T19:25:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128900,7 +128900,9 @@
 "country":"UA",
 "lat":51.866,
 "lon":33.48,
-"targets":[],
+"targets":[
+"industry"
+],
 "weapons":[
 "drone"
 ],
@@ -128942,6 +128944,18 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/UFuFfySMjjDIF6L997o7Jwrm5JPv1KZr0wNJZRLrmjh6Qic92V-y-0bIyC8hk7UV58q_CDLX-t5aDWA3GyBd687-N4iW9aOX8V9m8vKfJVV8zcJJAkgBR-shDnjylbieZUUWAnMTxQMvXoh7UHdjz8bl_ZYm98D8fz82T8RRwy-UphjDjR2WU_1iI2B3T_6nmCE7C9mF96Kw4Qqm883DVHGjdNuP2Cri56JxSM1Lj9OJ0eQTTsMrnPRbOrxwBQDEz9xuab-ex1SsG-oLYlpoTy6F75p-oONl2BbyVJMnUg3SG_zpJvuwQObphaZ6gh-kUZC1J9Qa_DbvkM2J0LVu5w.jpg",
 "followup":true
+},
+{
+"ch":"Sumy_news_ODA",
+"id":46261,
+"t":"2026-12-28T19:25:39+00:00",
+"url":"https://t.me/Sumy_news_ODA/46261",
+"text":"❗️На превеликий жаль, під час розбору завалів у Шостці виявили ще одного загиблого\n\n• Це чоловік, який загинув унаслідок сьогоднішнього влучання ворожого БпЛА по цивільному підприємству. Лише ввечері рятувальникам вдалося деблокувати його тіло.\n\nСьогодні внаслідок російських атак на двох локаціях загинули троє жителів Шостки – 52-річна жінка та чоловіки віком 34 і 48 років.\nЛюди вранці прийшли на ",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true,
+"late":true
 }
 ],
 "district":null,
@@ -128957,7 +128971,7 @@
 ],
 "sources":3
 },
-"followups":1
+"followups":2
 },
 {
 "id":"suspilnesumy/50083/sumy",
