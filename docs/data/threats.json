@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T22:00:32Z",
+"updated":"2026-12-28T22:05:41Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,20 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T22:04:04+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106891",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Переяслав."
 },
 {
 "t":"2026-12-21T22:15:49+00:00",
@@ -68066,6 +68052,76 @@
 ],
 "url":"https://t.me/kharkivlife/164122",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-28T22:04:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219033",
+"text":"БпЛА від Ручаївки на Широке"
+},
+{
+"t":"2026-12-28T22:04:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250803",
+"text":"БпЛА на Широке з півдня \n\nЙмовірно реактивний"
+},
+{
+"t":"2026-12-28T22:00:11+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108464",
+"text":"🛵 Ударні БпЛА в напрямку н.п. Катлабург/Ізмаіл (Одещина)"
+},
+{
+"t":"2026-12-28T22:01:56+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108465",
+"text":"🏍  Черкащина: реактивні БпЛА повз Буки курсом на Київщину"
+},
+{
+"t":"2026-12-28T22:01:56+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108465",
+"text":"🏍  Черкащина: реактивні БпЛА повз Буки курсом на Київщину"
 }
 ]
 }
