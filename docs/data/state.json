@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218445,
-"operatyvnohlep":250357,
+"eyes_everywhere_ua":218451,
+"operatyvnohlep":250360,
 "info_zp":180727,
-"suspilnezaporizhzhya":66840,
+"suspilnezaporizhzhya":66841,
 "yuzhny_front_ZOV":29226,
 "kpszsu":108214,
-"suspilnenews":81743,
+"suspilnenews":81744,
 "astrapress":135093,
 "zoda_gov_ua":70415,
 "synegubov":28971,
@@ -29,7 +29,7 @@
 "kharkivlife":164092,
 "ihor_terekhov":5247,
 "suspilnednipro":76154,
-"dnepr_operativ":120602,
+"dnepr_operativ":120603,
 "vilkul":19300,
 "suspilneodesa":85129,
 "odesa_infoo":82961,
@@ -59,7 +59,7 @@
 "ssternenko":67787,
 "butusovplus":35855,
 "rybar":85660,
-"dva_majors":104048,
+"dva_majors":104049,
 "wargonzo":39325,
 "voenacher":100014,
 "Brigada_VARYAG":607,
@@ -403,7 +403,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T04:05:20Z",
+"last_run":"2026-12-28T04:10:23Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1038,11 +1038,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"сднёмспасателязавремяиспытанийвыпавшихнадолюкурскойземлимынеразубеждалисьвмужествеисамоотверженностинашихспасателейвихпрофессионализмевыдерж":{
-"ch":"kurskadm",
-"t":"2026-12-27T04:01:00+00:00",
-"region":"Kursk"
-},
 "этойночьюкраснодарскийкрайподвергсяатакебплапострадалидвачеловекавчетырехмуниципалитетахрегионазафиксированыповрежденияжилыхдомовванапепостр":{
 "ch":"opershtab23",
 "t":"2026-12-27T04:52:45+00:00",
@@ -1371,6 +1366,11 @@
 "жінказагинулавнаслідокросійськогоударуподніпровськомурайонузапоріжжязруйнованоприватнийбудинокпошкодженосусідніоселіпожежуліквідованоголовао":{
 "ch":"operatyvnohlep",
 "t":"2026-12-28T00:34:51+00:00",
+"region":"Zaporizhzhia"
+},
+"дотрьохзрослакількістьзагиблихвнаслідокросійськогоударуподніпровськомурайонузапоріжжяповідомивтвоочільникаовасемікінпідчасаварійнопошуковихр":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-28T04:06:18+00:00",
 "region":"Zaporizhzhia"
 }
 },
