@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218712,
-"operatyvnohlep":250547,
+"eyes_everywhere_ua":218718,
+"operatyvnohlep":250555,
 "info_zp":180795,
 "suspilnezaporizhzhya":66862,
 "yuzhny_front_ZOV":29230,
@@ -14,7 +14,7 @@
 "odeskaODA":23418,
 "VA_Kyiv":23696,
 "chernigivskaODA":33502,
-"khersonskaODA":74290,
+"khersonskaODA":74291,
 "dsns_telegram":84191,
 "Ukrenergo":5787,
 "truexanewsua":151210,
@@ -24,7 +24,7 @@
 "gusev_36":8333,
 "exilenova_plus":36497,
 "bazabazon":52062,
-"shot_shot":103684,
+"shot_shot":103685,
 "suspilne_kharkiv":109437,
 "kharkivlife":164108,
 "ihor_terekhov":5248,
@@ -38,26 +38,26 @@
 "suspilnemykolaiv":81465,
 "suspilnepoltava":57086,
 "poltavskaODA":80037,
-"suspilnecherkasy":78459,
+"suspilnecherkasy":78460,
 "suspilnekherson":85965,
 "suspilnelviv":30977,
 "belgorod01":107047,
 "kurskadm":114818,
 "ivan_fedorov_zp":49590,
 "prozaporizhzhia":5756,
-"AMK_Mapping":42699,
+"AMK_Mapping":42700,
 "GeneralStaffZSU":43305,
 "Sumy_news_ODA":46257,
 "VadymFilashkin":20368,
 "suspilnedonbas":48136,
-"vchasnoua":167001,
+"vchasnoua":167002,
 "kirovohradskaODA":55152,
 "robert_magyar":3095,
 "usf_army":2750,
 "ab3army":7783,
 "DeepStateUA":24336,
-"ssternenko":67820,
-"butusovplus":35864,
+"ssternenko":67821,
+"butusovplus":35865,
 "rybar":85684,
 "dva_majors":104073,
 "wargonzo":39334,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-28T11:46:23Z",
+"last_t":"2026-12-28T12:41:30Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -84,6 +84,7 @@
 "operatyvnohlep/250360/zaporizhzhia",
 "operatyvnohlep/250373/zaporizhzhia",
 "operatyvnohlep/250409/zaporizhzhia",
+"operatyvnohlep/250549/zaporizhzhia",
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia"
 ],
@@ -365,8 +366,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T12:40:31Z",
-"errors":[],
+"last_run":"2026-12-28T12:45:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T11:55:16Z",
 "archive_queue":[],
 "archived":{
