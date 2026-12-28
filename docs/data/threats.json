@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T23:10:23Z",
+"updated":"2026-12-28T23:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,20 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T23:13:28+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106900",
-"text":"🏍 Київщина: Реактивний БпЛА повз Кагарлик, курсом на Білу Церкву."
 },
 {
 "t":"2026-12-21T23:25:27+00:00",
@@ -68174,6 +68160,58 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219054",
 "text":"Реактивний на Арковий/Півколо/ГЕС"
+},
+{
+"t":"2026-12-28T23:09:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219055",
+"text":"Реактивний на Грушівку/Петро-Михайлівка"
+},
+{
+"t":"2026-12-28T23:14:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219063",
+"text":"Реактивний над містом завертає на Скворцова/Заводи"
+},
+{
+"t":"2026-12-28T23:12:25+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108478",
+"text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-28T23:13:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108479",
+"text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
 }
 ]
 }
