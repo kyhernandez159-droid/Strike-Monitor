@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T06:55:21Z",
+"updated":"2026-12-28T07:00:28Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125871,11 +125871,25 @@
 "thumb":null,
 "heard":true,
 "archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/250373"
+},
+{
+"ch":"info_zp",
+"id":180752,
+"t":"2026-12-28T06:56:41+00:00",
+"url":"https://t.me/info_zp/180752",
+"text":"❤️‍🩹 Наслідки одного з ворожих ударів по Запоріжжю \n\nВідео: 5 редакція\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/NP1HfHWjuPRgcaa7h3_O1hsOzDAotnz1Nsdfmas3qEhZ80k30RRs9Y0uRPJZ2AOksP21NrtYCljtUq4NmK_WsiAUEjzh1KGvsB2zz7M_NUVkABuG6mCIrQb8Sj7cptLZDwC-ICklLISJoAGUsWuch21lNI9iH9MeNiJ50EKLu0rt6hqcwEsOHZ0HtRZ2aoON6jBRuyQjhqgNQLU79QyDtnq4BKl4-71ZSngnu3YsQcGcvcRpQVNkrgiMt2BSXrDWlmhiSifdNccVGj7nXZ5DPiabEt1lapOarxKdYAE8xJTmIX12GegUIEqAKwtJw6am6kO16TvBITX7F8U8_Kp9JQ",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnemykolaiv/81446/mykolaiv",
