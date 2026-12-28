@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:25:21Z",
+"updated":"2026-12-28T16:30:29Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128775,6 +128775,37 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"suspilne.media/1470979/region:Dnipropetrovsk",
+"first_t":"2026-12-28T16:22:11Z",
+"last_t":"2026-12-28T16:22:11Z",
+"place_key":"region:Dnipropetrovsk",
+"city":null,
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.3,
+"lon":35.0,
+"targets":[],
+"weapons":[
+"drone",
+"glide bomb"
+],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1470979,
+"t":"2026-12-28T16:22:11Z",
+"url":"https://suspilne.media/dnipro/1470979-armia-rf-atakuvala-tri-rajoni-dnipropetrovsini-e-zagibli-ta-poraneni/",
+"text":"Армія РФ атакувала три райони Дніпропетровщини: є загиблі та поранені. Протягом дня 28 грудня російська армія била по Дніпропетровщині артилерією, безпілотниками, авіабомбами та FPV-дронами. Під прицілом були Синельниківщина, Нікопольщина та Дніпровщина. Внаслідок атак є загиблі та поранені",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
