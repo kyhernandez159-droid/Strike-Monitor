@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:05:19Z",
+"updated":"2026-12-28T21:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7563,20 +7563,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213562",
 "text":"Пуски КАБів в  напрямку Оріхова"
-},
-{
-"t":"2026-12-21T21:09:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246246",
-"text":"Ймовірно «Молнія» на Смоляне з півдня"
 },
 {
 "t":"2026-12-21T21:10:53+00:00",
@@ -67829,6 +67815,134 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83256",
 "text":"Реактивный с Николаева на Новокальчеве Березовский район\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T21:05:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218991",
+"text":"Реактивний з Дніпропетровщини на Долинське"
+},
+{
+"t":"2026-12-28T21:05:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218992",
+"text":"Вільнянськ по Шахеду:\n\n@Eyes88UA_bot"
+},
+{
+"t":"2026-12-28T21:07:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218996",
+"text":"Реактивний на Оріхів"
+},
+{
+"t":"2026-12-28T21:08:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218999",
+"text":"Шахед далі на Вільне/Бекарівку"
+},
+{
+"t":"2026-12-28T21:09:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219001",
+"text":"Реактивний на Скворцова/Матвіївка"
+},
+{
+"t":"2026-12-28T21:09:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219003",
+"text":"Реактивний на Острів"
+},
+{
+"t":"2026-12-28T21:06:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250776",
+"text":"1 реактивний на Бородок \n1 реактивний з Дніпропетровщини на Хортицький"
+},
+{
+"t":"2026-12-28T21:09:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66884",
+"text":"Запоріжжя: реактивні БпЛА над містом, повідомили в Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-28T21:06:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108449",
+"text":"🏍 Запоріжжя: реактивні БпЛА над містом"
+},
+{
+"t":"2026-12-28T21:06:07+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83265",
+"text":"Курісове носом на вас реактивний один"
 }
 ]
 }
