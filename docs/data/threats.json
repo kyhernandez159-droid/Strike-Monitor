@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T19:50:23Z",
+"updated":"2026-12-28T19:55:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7451,20 +7451,6 @@
 ],
 "url":"https://t.me/kpszsu/106858",
 "text":"💣 КАБи на Суми та Сумщину"
-},
-{
-"t":"2026-12-21T19:53:34+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106871",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Пулини/Довбиш."
 },
 {
 "t":"2026-12-21T19:57:35+00:00",
@@ -67235,6 +67221,32 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66882",
 "text":"Запоріжжя: реактивні БпЛА над містом — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-28T19:49:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218948",
+"text":"Реактивний пройшов Пологи вздовж ЛБЗ на Василівку"
+},
+{
+"t":"2026-12-28T19:54:03+00:00",
+"region":"Vinnytsia",
+"country":"UA",
+"city":"Vinnytsia",
+"lat":49.233,
+"lon":28.468,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108426",
+"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Тиврів/Вінницю."
 }
 ]
 }
