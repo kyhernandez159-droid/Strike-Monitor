@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T22:45:22Z",
+"updated":"2026-12-28T22:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7621,34 +7621,6 @@
 "text":"💣КАБ на Запоріжжя."
 },
 {
-"t":"2026-12-21T22:47:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246285",
-"text":"«Молнія» руслом на Біленьке"
-},
-{
-"t":"2026-12-21T22:49:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213644",
-"text":"Оченята , це «Молнія» матка яка несе на собі ФПВ!"
-},
-{
 "t":"2026-12-21T22:49:58+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -7661,20 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T22:50:16+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106896",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Ічню/Прилуки."
 },
 {
 "t":"2026-12-21T22:50:53+00:00",
@@ -67992,6 +67950,30 @@
 ],
 "url":"https://t.me/kpszsu/108469",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Українку"
+},
+{
+"t":"2026-12-28T22:47:16+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219036",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-28T22:49:52+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219037",
+"text":"Ще Реактивний з Донеччини на Пологи"
 }
 ]
 }
