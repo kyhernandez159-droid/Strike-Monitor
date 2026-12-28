@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218455,
+"eyes_everywhere_ua":218457,
 "operatyvnohlep":250360,
 "info_zp":180727,
 "suspilnezaporizhzhya":66841,
 "yuzhny_front_ZOV":29226,
-"kpszsu":108218,
+"kpszsu":108219,
 "suspilnenews":81744,
 "astrapress":135094,
 "zoda_gov_ua":70415,
@@ -25,14 +25,14 @@
 "exilenova_plus":36463,
 "bazabazon":52044,
 "shot_shot":103666,
-"suspilne_kharkiv":109422,
-"kharkivlife":164092,
+"suspilne_kharkiv":109423,
+"kharkivlife":164093,
 "ihor_terekhov":5247,
 "suspilnednipro":76154,
 "dnepr_operativ":120603,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82986,
+"odesa_infoo":82988,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -403,9 +403,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T04:30:30Z",
+"last_run":"2026-12-28T04:35:33Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
+"suspilne.media: HTTP Error 403: Forbidden",
+"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
 ],
 "firms_last":"2026-12-28T03:35:19Z",
 "archive_queue":[],
