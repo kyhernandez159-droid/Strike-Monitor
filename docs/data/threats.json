@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:50:38Z",
+"updated":"2026-12-28T16:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,46 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T16:51:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245982",
-"text":"«Молнія» на карʼєри"
-},
-{
-"t":"2026-12-21T16:51:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213222",
-"text":"Молнія від Степного курс Селище Будівельників"
-},
-{
-"t":"2026-12-21T16:54:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213225",
-"text":"Реактивний з півночі на Аеропорт"
 },
 {
 "t":"2026-12-21T17:00:21+00:00",
@@ -66564,6 +66524,75 @@
 ],
 "url":"https://t.me/kpszsu/108383",
 "text":"🏍 Реактивний БпЛА з Тернопільщини (р-н Бережанів) у напрямку Львівщини."
+},
+{
+"t":"2026-12-28T16:51:47+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218818",
+"text":"Реактивні:\n1 на Веселянку зі сходу \n1 на Гуляйполе з Донеччини"
+},
+{
+"t":"2026-12-28T16:52:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250648",
+"text":"КАБи впали раніше \n\nРеактив курсом на Веселянку/Балабине"
+},
+{
+"t":"2026-12-28T16:53:46+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/shot_shot/103691",
+"text":"Путин опроверг заявления Польши о нарушении её воздушного пространства российским беспилотником «Герань-5»: дрон поразил цель в Ровенской области на Украине\n\nОб"
+},
+{
+"t":"2026-12-28T16:51:20+00:00",
+"region":"Ternopil",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":25.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30982",
+"text":"Реактивний БпЛА з Тернопільщини (р-н Бережан) у напрямку Львівщини, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-28T16:51:20+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30982",
+"text":"Реактивний БпЛА з Тернопільщини (р-н Бережан) у напрямку Львівщини, повідомили у Повітряних силах."
 }
 ]
 }
