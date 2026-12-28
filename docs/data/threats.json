@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:10:20Z",
+"updated":"2026-12-28T08:15:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6933,46 +6933,6 @@
 ],
 "url":"https://t.me/kpszsu/106776",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-21T08:11:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/212742",
-"text":"Реактивний з Донецька курсом на Гуляйполе"
-},
-{
-"t":"2026-12-21T08:12:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212743",
-"text":"Невстановлений БпЛА Новосергіївка"
-},
-{
-"t":"2026-12-21T08:13:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245603",
-"text":"БпЛА від Новосергіївки в бік Хортицького"
 },
 {
 "t":"2026-12-21T08:16:06+00:00",
@@ -64562,6 +64522,48 @@
 ],
 "url":"https://t.me/kpszsu/108252",
 "text":"🏍Запоріжжя: реактивний БпЛА над містом!"
+},
+{
+"t":"2026-12-28T08:14:30+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108253",
+"text":"🏍 Чернігівщина: Реактивні БпЛА повз Ріпки, курсом на Славутич."
+},
+{
+"t":"2026-12-28T08:10:09+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/exilenova_plus/36485",
+"text":"Дрони камікадзе підрозділу ССО «Баліста» працюють по логістичній інфраструктурі уражаючи понтонні мости, переправи і ґрунтові переїзди на окупованій території Д"
+},
+{
+"t":"2026-12-28T08:14:37+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnekherson/85963",
+"text":"Близько 10: 00 FPV-дрон РФ атакував нежитлову будівлю в самому центрі Херсона\n\nОчевидці повідомили про удар в районі вулиці Маяковського. \n\nТакож після 08: 00 б"
 }
 ]
 }

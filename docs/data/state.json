@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218527,
-"operatyvnohlep":250420,
-"info_zp":180758,
+"eyes_everywhere_ua":218532,
+"operatyvnohlep":250422,
+"info_zp":180759,
 "suspilnezaporizhzhya":66848,
 "yuzhny_front_ZOV":29228,
-"kpszsu":108252,
-"suspilnenews":81750,
+"kpszsu":108253,
+"suspilnenews":81751,
 "astrapress":135118,
 "zoda_gov_ua":70416,
 "synegubov":28982,
@@ -14,7 +14,7 @@
 "odeskaODA":23413,
 "VA_Kyiv":23691,
 "chernigivskaODA":33501,
-"khersonskaODA":74270,
+"khersonskaODA":74271,
 "dsns_telegram":84172,
 "Ukrenergo":5786,
 "truexanewsua":151200,
@@ -22,7 +22,7 @@
 "mod_russia":70348,
 "opershtab23":17372,
 "gusev_36":8333,
-"exilenova_plus":36484,
+"exilenova_plus":36487,
 "bazabazon":52055,
 "shot_shot":103676,
 "suspilne_kharkiv":109430,
@@ -39,7 +39,7 @@
 "suspilnepoltava":57065,
 "poltavskaODA":80006,
 "suspilnecherkasy":78449,
-"suspilnekherson":85962,
+"suspilnekherson":85963,
 "suspilnelviv":30967,
 "belgorod01":107036,
 "kurskadm":114797,
@@ -58,7 +58,7 @@
 "DeepStateUA":24334,
 "ssternenko":67809,
 "butusovplus":35857,
-"rybar":85676,
+"rybar":85677,
 "dva_majors":104055,
 "wargonzo":39333,
 "voenacher":100020,
@@ -355,8 +355,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T08:10:20Z",
-"errors":[],
+"last_run":"2026-12-28T08:15:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-28T07:45:27Z",
 "archive_queue":[],
 "archived":{
