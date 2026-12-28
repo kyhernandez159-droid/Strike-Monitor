@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":218283,
-"operatyvnohlep":250237,
+"operatyvnohlep":250238,
 "info_zp":180727,
 "suspilnezaporizhzhya":66837,
 "yuzhny_front_ZOV":29226,
@@ -22,7 +22,7 @@
 "mod_russia":70342,
 "opershtab23":17371,
 "gusev_36":8325,
-"exilenova_plus":36455,
+"exilenova_plus":36456,
 "bazabazon":52044,
 "shot_shot":103665,
 "suspilne_kharkiv":109422,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120599,
 "vilkul":19300,
 "suspilneodesa":85129,
-"odesa_infoo":82887,
+"odesa_infoo":82888,
 "vitaliy_klitschko":8578,
 "suspilnesumy":50075,
 "suspilnemykolaiv":81445,
@@ -403,7 +403,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T00:35:18Z",
+"last_run":"2026-12-28T00:40:21Z",
 "errors":[],
 "firms_last":"2026-12-28T00:30:27Z",
 "archive_queue":[],
@@ -1364,6 +1364,11 @@
 "жінказагинулавнаслідокросійськогоударуподніпровськомурайонузапоріжжязруйнованоприватнийбудинокпошкодженосусідніоселіпожежуліквідованопідзава":{
 "ch":"eyes_everywhere_ua",
 "t":"2026-12-28T00:33:23+00:00",
+"region":"Zaporizhzhia"
+},
+"жінказагинулавнаслідокросійськогоударуподніпровськомурайонузапоріжжязруйнованоприватнийбудинокпошкодженосусідніоселіпожежуліквідованоголовао":{
+"ch":"operatyvnohlep",
+"t":"2026-12-28T00:34:51+00:00",
 "region":"Zaporizhzhia"
 }
 },
