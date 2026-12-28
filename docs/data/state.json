@@ -1,11 +1,11 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":218562,
-"operatyvnohlep":250437,
-"info_zp":180768,
-"suspilnezaporizhzhya":66853,
+"operatyvnohlep":250438,
+"info_zp":180769,
+"suspilnezaporizhzhya":66854,
 "yuzhny_front_ZOV":29228,
-"kpszsu":108269,
+"kpszsu":108270,
 "suspilnenews":81757,
 "astrapress":135127,
 "zoda_gov_ua":70416,
@@ -41,13 +41,13 @@
 "suspilnecherkasy":78451,
 "suspilnekherson":85963,
 "suspilnelviv":30969,
-"belgorod01":107037,
+"belgorod01":107038,
 "kurskadm":114797,
 "ivan_fedorov_zp":49590,
 "prozaporizhzhia":5754,
-"AMK_Mapping":42668,
+"AMK_Mapping":42669,
 "GeneralStaffZSU":43304,
-"Sumy_news_ODA":46255,
+"Sumy_news_ODA":46256,
 "VadymFilashkin":20368,
 "suspilnedonbas":48130,
 "vchasnoua":166977,
@@ -56,7 +56,7 @@
 "usf_army":2750,
 "ab3army":7781,
 "DeepStateUA":24334,
-"ssternenko":67812,
+"ssternenko":67814,
 "butusovplus":35859,
 "rybar":85679,
 "dva_majors":104067,
@@ -361,7 +361,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T09:10:23Z",
+"last_run":"2026-12-28T09:15:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1006,7 +1006,7 @@
 "suspilne.media":1470707
 },
 "frontline_last":"2026-12-28T05:40:28Z",
-"geoconfirmed_last":"2026-12-28T07:10:39Z",
+"geoconfirmed_last":"2026-12-28T09:15:21Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2026-12-27T20:00:00-05:00",
 "digest_last_sent":"2026-12-28T01:00:29Z",
@@ -1302,6 +1302,11 @@
 "заступникміністразакордоннихсправкубикарлосфернандесдекоссіовідреагувавнаударисшавіннаписавусоцмережіxбатьківщинаабосмертьмипереможемотрампу":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-28T09:02:39+00:00",
+"region":"Zaporizhzhia"
+},
+"місцевіжителіпринесликвітидозруйнованоговнаслідокросійськогообстрілубудинкувдніпровськомурайонізапоріжжядезагинулитроєлюдейзпідзаваліврятува":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-28T09:09:56+00:00",
 "region":"Zaporizhzhia"
 }
 },

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T09:10:23Z",
+"updated":"2026-12-28T09:15:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126907,7 +126907,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -126919,11 +126921,28 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66854,
+"t":"2026-12-28T09:09:56+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66854",
+"text":"Місцеві жителі принесли квіти до зруйнованого внаслідок російського обстрілу будинку в Дніпровському районі Запоріжжя, де загинули троє людей.\n\nЗ-під завалів рятувальники деблокували тіла двох жінок та чоловіка. Ще четверо людей дістали поранення.\n\nНаслідки російської атаки — у нашому фоторепортажі.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/kgp73YZtUcEzXVrm0Gba6y4qLklsgS5tRX2Bk7X1QGPviYDhat8q27WRCHyyY3x3ylLAhTBu6EMqYfyJfoM7SQ7-0swLQB7ppytA-xLJqDHi8WWZ1IZpWZHFKcijtxR0JCwixStIxf3bO3sh8LVDFzx-VglKCzLSD7Jy4AbG7bnJ_HecBPuXsnZpC0Nu9NbPVaepQjBZsbB-bim-sVDOzQtIN2rlHjvyn9Mu6Zs0VXsyPN50ewl2IacmNPmXF9bDUCQnF1lmYXsSo2YNxDW7_wqFM-sv30CagTdGUfKpjqb6JK7cf6UKc0fim4d0H-r5AOXDYQDUF6dicOf3OzVNZQ.jpg",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
-"confirm":{}
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+},
+"confirm":{},
+"followups":1
 }
 ]
 }
