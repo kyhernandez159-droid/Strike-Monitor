@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T20:55:34Z",
+"updated":"2026-12-28T21:00:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7535,20 +7535,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213470",
 "text":"Новомиколаївка/сусіди уважно ще до КАБів \nСУ-34 може кинути з Донеччини через Дніпропетровщину у вашому напрямку"
-},
-{
-"t":"2026-12-21T20:56:28+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106882",
-"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин."
 },
 {
 "t":"2026-12-21T21:02:20+00:00",
@@ -67585,6 +67571,138 @@
 ],
 "url":"https://t.me/kpszsu/108446",
 "text":"🏍 Кіровоградщина: Реактивний БпЛА повз Голованівськ курс Вінниччина (Теплик)"
+},
+{
+"t":"2026-12-28T20:56:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218976",
+"text":"Шахед далі на Григорівське"
+},
+{
+"t":"2026-12-28T20:56:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218977",
+"text":"Реактивний підвертає на Степногріськ"
+},
+{
+"t":"2026-12-28T20:58:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218979",
+"text":"Шахед на Вільне/Новотаврійське"
+},
+{
+"t":"2026-12-28T20:58:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218980",
+"text":"Реактивний через Приморське на Біленьке"
+},
+{
+"t":"2026-12-28T20:59:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218981",
+"text":"Реактивний на Тернівка/Зелений Гай"
+},
+{
+"t":"2026-12-28T20:59:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218982",
+"text":"Шахед на Черепівське/Бекарівка"
+},
+{
+"t":"2026-12-28T20:56:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250769",
+"text":"1 «Герань-4/5» завертає на Веселянку від ЛБЗ \n1 «Герань-2» від Юльївки на Новотаврійське"
+},
+{
+"t":"2026-12-28T20:58:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250770",
+"text":"Цей реактив на Лисогірку/Біленьке \n\nЩе реактивний зі сходу на Терсянку"
+},
+{
+"t":"2026-12-28T20:56:14+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108447",
+"text":"🏍 Реактивні БпЛА на межі Одеської та Миколаївської областей курс північно-західний"
+},
+{
+"t":"2026-12-28T21:00:15+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnednipro/76185",
+"text":"Україна має факти щодо гальмування постачань перехоплювачів для ППО — йдеться про обіцяний і погоджений пакет ракет для NASAMS, який досі не надійшов, заявив пр"
 }
 ]
 }
