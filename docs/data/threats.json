@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T14:35:21Z",
+"updated":"2026-12-28T14:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7199,32 +7199,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/245802",
 "text":"Група КАБів на Запоріжжя"
-},
-{
-"t":"2026-12-21T14:35:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213009",
-"text":"Реактивний на Адріанівку з півночі"
-},
-{
-"t":"2026-12-21T14:40:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213018",
-"text":"Фпв повз кушугум руслом на піски\nГребний канал"
 },
 {
 "t":"2026-12-21T14:40:09+00:00",
@@ -66069,6 +66043,34 @@
 ],
 "url":"https://t.me/kpszsu/108351",
 "text":"🏍 Реактивний БпЛА на Дніпро"
+},
+{
+"t":"2026-12-28T14:38:36+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108352",
+"text":"🏍 Реактивний БпЛА східніше Драбова (Черкаська обл.) курсом на Яготин (Київська обл.)"
+},
+{
+"t":"2026-12-28T14:39:14+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78467",
+"text":"Реактивний БпЛА східніше Драбова курсом на Яготин Київської області, повідомили у Повітряних силах."
 }
 ]
 }
