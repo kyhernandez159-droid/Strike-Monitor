@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":218735,
-"operatyvnohlep":250571,
+"eyes_everywhere_ua":218736,
+"operatyvnohlep":250573,
 "info_zp":180799,
 "suspilnezaporizhzhya":66865,
 "yuzhny_front_ZOV":29230,
 "kpszsu":108339,
-"suspilnenews":81776,
-"astrapress":135152,
+"suspilnenews":81777,
+"astrapress":135153,
 "zoda_gov_ua":70423,
 "synegubov":28985,
 "dnipropetrovskaODA":34313,
@@ -29,7 +29,7 @@
 "kharkivlife":164109,
 "ihor_terekhov":5248,
 "suspilnednipro":76167,
-"dnepr_operativ":120638,
+"dnepr_operativ":120639,
 "vilkul":19302,
 "suspilneodesa":85149,
 "odesa_infoo":83072,
@@ -38,11 +38,11 @@
 "suspilnemykolaiv":81466,
 "suspilnepoltava":57086,
 "poltavskaODA":80038,
-"suspilnecherkasy":78462,
+"suspilnecherkasy":78463,
 "suspilnekherson":85965,
 "suspilnelviv":30977,
 "belgorod01":107050,
-"kurskadm":114818,
+"kurskadm":114819,
 "ivan_fedorov_zp":49590,
 "prozaporizhzhia":5756,
 "AMK_Mapping":42706,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-28T13:32:22Z",
+"last_t":"2026-12-28T13:39:24Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -87,6 +87,7 @@
 "operatyvnohlep/250373/zaporizhzhia",
 "operatyvnohlep/250409/zaporizhzhia",
 "operatyvnohlep/250549/zaporizhzhia",
+"operatyvnohlep/250573/zaporizhzhia",
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia"
 ],
@@ -368,10 +369,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-28T13:35:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-28T13:40:23Z",
+"errors":[],
 "firms_last":"2026-12-28T12:55:19Z",
 "archive_queue":[],
 "archived":{
@@ -1010,7 +1009,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1470860
+"suspilne.media":1470879
 },
 "frontline_last":"2026-12-28T11:45:24Z",
 "geoconfirmed_last":"2026-12-28T13:15:25Z",
@@ -1021,16 +1020,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"волиньвнаслідокросійськоїатакипостраждалидвоєлюдей27грудняулуцькувнаслідокворожоїатакинастоянцівантажнихавтомобіліввиниклапожежазагоріласява":{
-"ch":"dsns_telegram",
-"t":"2026-12-27T12:59:42+00:00",
-"region":null
-},
-"запопередньоюінформацієюудніпровськомурайонівнаслідокворожоїатакипошкодженожитловийбудиноквідповідніслужбислідуютьнамісцеподії":{
-"ch":"VA_Kyiv",
-"t":"2026-12-27T13:38:20+00:00",
-"region":"Kyiv city"
-},
 "удніпровськомурайонівлучаннябплав5поверховийжитловийбудиноквибитівікнапожежінемаєвиявилитіло1загиблоготаодногопостраждалогоекстреніслужбипра":{
 "ch":"vitaliy_klitschko",
 "t":"2026-12-27T13:54:45+00:00",
@@ -1289,6 +1278,11 @@
 "врятуваликонейзістайніросінантзадвігодинипіслятогоякмививеликонейпохортиціприлетівкаббільшестайнінемаєвоназруйнованаалеконейтамуженебулопові":{
 "ch":"info_zp",
 "t":"2026-12-28T11:46:23+00:00",
+"region":"Zaporizhzhia"
+},
+"пошкодженібудівлівійськовогосуднобудівногозаводувкубинськійгаваніпіслянічнихударівсшаoperatyvnohlep":{
+"ch":"operatyvnohlep",
+"t":"2026-12-28T13:39:24+00:00",
 "region":"Zaporizhzhia"
 }
 },
