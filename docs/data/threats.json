@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:00:30Z",
+"updated":"2026-12-28T21:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7535,20 +7535,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213470",
 "text":"Новомиколаївка/сусіди уважно ще до КАБів \nСУ-34 може кинути з Донеччини через Дніпропетровщину у вашому напрямку"
-},
-{
-"t":"2026-12-21T21:02:20+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":null,
-"lat":51.0,
-"lon":40.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8267",
-"text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
 },
 {
 "t":"2026-12-21T21:02:42+00:00",
@@ -67703,6 +67689,146 @@
 ],
 "url":"https://t.me/suspilnednipro/76185",
 "text":"Україна має факти щодо гальмування постачань перехоплювачів для ППО — йдеться про обіцяний і погоджений пакет ракет для NASAMS, який досі не надійшов, заявив пр"
+},
+{
+"t":"2026-12-28T21:01:20+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218983",
+"text":"Реактивний через Марʼївку на Дніпропетровщину"
+},
+{
+"t":"2026-12-28T21:01:48+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218984",
+"text":"Реактивний повз Енергодар на Марганець (Дніпропетровщина)"
+},
+{
+"t":"2026-12-28T21:02:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218985",
+"text":"Шахед на Українка/Вільнянськ"
+},
+{
+"t":"2026-12-28T21:02:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218986",
+"text":"Реактивний на Микільське/Українка"
+},
+{
+"t":"2026-12-28T21:03:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218988",
+"text":"Шахед від ТОТ Степове на Юліївка"
+},
+{
+"t":"2026-12-28T21:04:07+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218989",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-28T21:04:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218990",
+"text":"Реактивний на Матвіївка/Ліве/Заводи"
+},
+{
+"t":"2026-12-28T21:04:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250774",
+"text":"1 мопед повз Вільнянськ на Любимівку \n1 мопед з півдня на Юльївку/Новотаврійське \n1 реактивний повз Вільнянськ не Матвіївка"
+},
+{
+"t":"2026-12-28T21:00:27+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108448",
+"text":"🏍 Кіровоградщина: реактивний БпЛА повз Знам'янку, курсом на Черкащину"
+},
+{
+"t":"2026-12-28T21:00:27+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108448",
+"text":"🏍 Кіровоградщина: реактивний БпЛА повз Знам'янку, курсом на Черкащину"
+},
+{
+"t":"2026-12-28T21:02:18+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83256",
+"text":"Реактивный с Николаева на Новокальчеве Березовский район\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
