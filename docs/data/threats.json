@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:00:29Z",
+"updated":"2026-12-28T08:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -64508,6 +64508,46 @@
 ],
 "url":"https://t.me/kpszsu/108250",
 "text":"🏍 Херсонщина: реактивний БпЛА повз Велику Олександрівку у північно-західному напрямку"
+},
+{
+"t":"2026-12-28T08:01:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250417",
+"text":"Ще реактивне лайно на Веселянку летить"
+},
+{
+"t":"2026-12-28T08:04:19+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108251",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-28T08:02:13+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8333",
+"text":"Отбой опасности атаки БПЛА в регионе!"
 }
 ]
 }
