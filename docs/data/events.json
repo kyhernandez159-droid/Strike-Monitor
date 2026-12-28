@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T09:20:28Z",
+"updated":"2026-12-28T09:25:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126967,6 +126967,36 @@
 "media":null,
 "thumb":null,
 "heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"vchasnoua/166986/kyiv",
+"first_t":"2026-12-28T09:23:04+00:00",
+"last_t":"2026-12-28T09:23:04+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"military"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"vchasnoua",
+"id":166986,
+"t":"2026-12-28T09:23:04+00:00",
+"url":"https://t.me/vchasnoua/166986",
+"text":"❗️У Києві помер чоловік, якого директор приватного ліцею побив до коми на пішоходному переході: чоловік пережив вісім зупинок серця, — адвокат родини\n\n▪️ Конфлікт стався 24 грудня на Виноградарі. 55-річний водій не пропустив на пішохідному переході 44-річного чоловіка. Під час суперечки він кілька разів ударив пішохода по голові. Той упав і знепритомнів.\n\n▪️ У постраждалого вісім разів зупинялося ",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/WqqX_IQrJE3_zwubfur6hiFtlmE5HTUfHR_HDMvz6QjmSJ1NUOdlgBsHPpTSwZgHx-nxkjKq9lP8TjDsZvG0M8wa8h9eD5z0J5Zc8YijPae18vBHUGFOritSoAoxKQ_g5iFZ8glkpM6dXl4PvSddXnLAO5QBv_aWxbSrqGwwedEoSY-iWg5wUcdKglKqPgCnP7GPpaDqb-_ySEM970M7keRe-MW2bcsGv3Qv-w3DyyQqgLx9XaWXoh2nIHPxG4UT5S7PQyNLoMIGLSpsOwi2evOt6uzGEEs1vPvzSTFHI3ZWlPxdKieEtjJjjvGYDcUglPhDj4ln7p1chRwfy-cMBg"
 }
 ],
 "district":null,
