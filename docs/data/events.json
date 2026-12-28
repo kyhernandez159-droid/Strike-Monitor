@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T12:15:22Z",
+"updated":"2026-12-28T12:20:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126061,7 +126061,9 @@
 "country":"UA",
 "lat":50.5,
 "lon":28.5,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -126085,6 +126087,17 @@
 "thumb":"https://cdn4.telesco.pe/file/GB5ppjnbPW61uNgp4SIW-B4fQzGN-PoJE8chcypit_yuzSEtGwTLai-lZZ36Etg5ykQSykXQnla0txG3__ilEZSERIy5gil_ubYZsKUXOXgW4p4KzkxfiLidBylTtkym7hKQjZJtBEVEP2a2zXhdshp6l2EQCM1n20wfJSMzr1iL6rGkR6bx8sSKplzXkXP2mq1VxrSZNSbNv0il8slTHSGWwvBJymDNLFTA9M5i9kXXy099uGVwnI5uh3SsRN1rRycohyCtUQVacKUPm2HO-LcZo549vc9kSC7vJbKVvYCVTZwMS4JFHYV2pny1iGHY41EmCdh2b8rPXxXrckbkcw.jpg",
 "followup":true,
 "late":true
+},
+{
+"ch":"astrapress",
+"id":135145,
+"t":"2026-12-28T12:17:35+00:00",
+"url":"https://t.me/astrapress/135145",
+"text":"Один человек погиб, еще четверо пострадали в результате утренних российских атак в Винницкой и Житомирской областях, — ГСЧС\n\n55-летний мужчина погиб, еще один человек пострадал в результате российского удара по объекту транспортной инфраструктуры в Житомирской области, возникший пожар потушен, раненого госпитализировали, сообщили в ГСЧС Украины.\n\nЕще три человека, включая ребенка, пострадали из-за",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/pnfqhtQp2Wijurw1QubSy06GS-7rT_kxeJZWoDfHwHPpBMP78ytlS5Q40OazDNwdv3bxlyzFJ_gQiCEJc_EayqaRwvE0mMNShzDFhdnF0ItvBaplpFEytwKEVFsQ8vebvVKHP654wHHBCNKwlFwBHpwy71HfHfJ64fYDsXt0qlvnpUkdLq4vy6lOqqIJvM7LCvlw0-R4KuS7PDJ6J8LFB5mmHV9jj0gA0ckQ7iU1GH2m6tPvkh7MISqNTFPYaHTgQP3TEcUJJH_OXCcGhlOihbl_tWovlkYFpAK8zD2mqyGIKIwNNavkPmzfASdxjKIgIafgK4mukksIiJXx4DCZUg.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -126093,9 +126106,9 @@
 "official":[
 "dsns_telegram"
 ],
-"sources":2
+"sources":3
 },
-"followups":1
+"followups":2
 },
 {
 "id":"exilenova_plus/36468/sochi",
@@ -127142,7 +127155,9 @@
 "country":"UA",
 "lat":49.233,
 "lon":28.468,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
 "drone"
 ],
@@ -127173,6 +127188,17 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/pNo9uCCvA60I0eGdrF3viXRMGq7Q9AiIaYfOdQRr-RcrQf8J7EKTt25Uo7V5BsSqOyFbBeeP5d4jCLUk_cj8qW-BbXp4ks_46oFGJbSDOu9tYSdiqnmygyjarC5KEsqmqUISQHZtUgzGx6zZY_9G-nFaMRNNI_D90ShjnW4rRr_n17evulymXWvrPPNsF_FH8Y4AsbBF_Lc5y5807tAfCbLnMdPjkpTWGGGBqvYXuTNDvXOmlt8Bhd2gEl_1WxP5uoRi16veANEOcQFQ0EtmehvBajPm5tJXwgtDQ11uogg40JPt3lplhmKk6_46z_zQQsk3T6wlbgXdy9zXLaW_2A",
 "followup":true
+},
+{
+"ch":"astrapress",
+"id":135145,
+"t":"2026-12-28T12:17:35+00:00",
+"url":"https://t.me/astrapress/135145",
+"text":"Один человек погиб, еще четверо пострадали в результате утренних российских атак в Винницкой и Житомирской областях, — ГСЧС\n\n55-летний мужчина погиб, еще один человек пострадал в результате российского удара по объекту транспортной инфраструктуры в Житомирской области, возникший пожар потушен, раненого госпитализировали, сообщили в ГСЧС Украины.\n\nЕще три человека, включая ребенка, пострадали из-за",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/pnfqhtQp2Wijurw1QubSy06GS-7rT_kxeJZWoDfHwHPpBMP78ytlS5Q40OazDNwdv3bxlyzFJ_gQiCEJc_EayqaRwvE0mMNShzDFhdnF0ItvBaplpFEytwKEVFsQ8vebvVKHP654wHHBCNKwlFwBHpwy71HfHfJ64fYDsXt0qlvnpUkdLq4vy6lOqqIJvM7LCvlw0-R4KuS7PDJ6J8LFB5mmHV9jj0gA0ckQ7iU1GH2m6tPvkh7MISqNTFPYaHTgQP3TEcUJJH_OXCcGhlOihbl_tWovlkYFpAK8zD2mqyGIKIwNNavkPmzfASdxjKIgIafgK4mukksIiJXx4DCZUg.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -127183,9 +127209,9 @@
 "lon":27.9532
 },
 "confirm":{
-"sources":2
+"sources":3
 },
-"followups":1
+"followups":2
 },
 {
 "id":"suspilnepoltava/57074/kremenchuk",
