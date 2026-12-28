@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:45:23Z",
+"updated":"2026-12-28T21:50:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125159,7 +125159,7 @@
 "text":"70-річна жінка поранена внаслідок ворожого удару по Шевченківському району Запоріжжя – ОВА\n\nЗа оцінками медиків, поранення легкі. Жінці надали всю необхідну допомогу.\n\n@prozaporizhzhia",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/d-QzyU3Jpx65rDA_pE7pO32HYAd4iFpK1nMqwVnIdd4jylcINGSAzkarvwGxaFwlUQYJehzD7Ke099sKaFqyN9X0-BakT-b9o1RbXfkizsKor3vZmGG9VS-0atjjh8Cg-H2HcGtU9ogQ9RjeTNTLQLEbRY4hlAM2jbhWONvvg-FZ8su4gWQeQIWBqBTQTxVjAP-8YSIO7l1QT-X6O1Y5b5MDllGfYMEvy6NUApnlMo8DESg8K5QUzzR6XBjfTaX2APbYY04jQ-AGwzEAWZatW7R9i4AKUBmELyPs8Ctc7f7k6mx5XCrwbVlnOOhRAvzTBm9uQywHJ11brfEHegAE3A.jpg",
+"thumb":"https://cdn4.telesco.pe/file/EwV-6KGNQUugw6xmJ38zOzxVgGmKtEG0SJHN19wM-KaddjWnMH-eW6nBFn1H--77qeJ8vVzT50b9pslQK3jSoDqbxsl_BrWbeJc9rg3OYvNLeHRRhaHX9FRJCuVIkJDMpK9JrEAQ6qYdRyp0TezfMYAO7cjzKywcAlvljdiQurQ1vC1Tlk2OsSLbdH6MIjo_Wb_yxe9t_GniJncaiLtOTdXKWDLm6LN2_zm2rpOEo_V4GMukjy1PG9kdy3w9BpaEEyzAgiRUZtPxpUHDkNsbA5GTbLA9936texSxiZYUEkk0R_cBVPCaHM27YoySgVimw1yLnmtHsTcL5X-7GMvIGA.jpg",
 "loc":{
 "precision":"district",
 "name":"Шевченківський район",
@@ -129537,6 +129537,40 @@
 "role":"national",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/135195/region:Kharkiv",
+"first_t":"2026-12-28T21:48:47+00:00",
+"last_t":"2026-12-28T21:48:47+00:00",
+"place_key":"region:Kharkiv",
+"city":null,
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.6,
+"lon":36.5,
+"targets":[
+"energy",
+"residential",
+"commercial"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":135195,
+"t":"2026-12-28T21:48:47+00:00",
+"url":"https://t.me/astrapress/135195",
+"text":"В результате российского удара по Изюму в Харьковской области погибла женщина, еще две женщины получили травмы, — прокуратура\n\n«По данным следствия, 28 декабря 2026 около 19:10 российские военные атаковали город Изюм. Предварительно удар нанесен беспилотником типа «Герань». Погибла 46-летняя женщина. Еще две женщины 40 и 74 лет пострадали. Поврежден магазин и домовладения. При процессуальном руков",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/fUABrCSJG9cAfCMgcifvK4PJ0fJLpTSr18RUPCPmDymJYpHwKAJwIFqUACxkBq6voAvhk-c3iOsmkZ8PVItb_UijI1GFVrPspqQA_rvbkbF-zKcEizrbCKmBHZ5kEmoeGIrgYeYo7nxNr7EO7J_ypUK3hgoMfeHPhP2WiiRAXuwIDHTTRQlYEofPEAXbcR7dd8RtHY4QVVcUyGAonB2VUAoDRvU5dmXFPef2O2-FNCH7s3DsZOuL7fO22YMwJKhfRWPDZRr5FG78zwJRt9J69kQADsM7E5ZVT4FNm7XBTFpV47TmpP8xi6TNVsEWN36lOPQVOI8PANn6XNXfJX5WEw.jpg"
 }
 ],
 "district":null,

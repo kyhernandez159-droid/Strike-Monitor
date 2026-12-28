@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:45:23Z",
+"updated":"2026-12-28T21:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,20 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T21:45:27+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163739",
-"text":"Молнія на Перемоги/Олексіївку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-21T21:50:58+00:00",
@@ -68010,6 +67996,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83348",
 "text":"Ковалівка реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-28T21:46:13+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108458",
+"text":"🏍 Реактивні БпЛА на Кіровоградщині в р-ні Хмельового курс північно-західний."
+},
+{
+"t":"2026-12-28T21:49:03+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Bila Tserkva",
+"lat":49.796,
+"lon":30.131,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108459",
+"text":"🏍 Біла Церква: реактивний БпЛА на місто з півдня"
 }
 ]
 }
