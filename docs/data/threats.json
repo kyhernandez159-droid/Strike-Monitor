@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T21:50:23Z",
+"updated":"2026-12-28T21:55:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,48 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T21:50:58+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106890",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Ічню/Прилуки."
-},
-{
-"t":"2026-12-21T21:51:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246272",
-"text":"Лежине – уважно по FPV"
-},
-{
-"t":"2026-12-21T21:55:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246273",
-"text":"Ударний БпЛА Смоляне з півдня \n\nЙмовірно «Молнія»"
 },
 {
 "t":"2026-12-21T21:56:35+00:00",
@@ -68024,6 +67982,34 @@
 ],
 "url":"https://t.me/kpszsu/108459",
 "text":"🏍 Біла Церква: реактивний БпЛА на місто з півдня"
+},
+{
+"t":"2026-12-28T21:49:47+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108460",
+"text":"🛵 Одещина: ударні БпЛА на н.п.Кілія"
+},
+{
+"t":"2026-12-28T21:50:31+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108461",
+"text":"🏍 Житомирщина: Реактивний БпЛА на Коростень."
 }
 ]
 }
