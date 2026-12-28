@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T12:35:17Z",
+"updated":"2026-12-28T12:40:31Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127248,11 +127248,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/Kbq2M26BaKUTqFkO8ltn1236yb8_KtEaa8giQqg6quZ8I6_8UlG--pm6EcPRMIMpcca8SWhBejJraGGWCIRInyJTgjBag4op6A3A8l5p3jXRbYM4K7LwDmlBUkay_gU1ebzrT0IWcyaXJiXEUw7oZkdbfLRkZG6tBGjmsP76g3aCH5m42yLcOl_nHhNrGSQY4YUYSfv9yT5d1BWeBbsuPiZ_DGim8xvDe_eorSTFG9iIrDFdsY_dXd-kpSsl-rsXSdnZSb9Rs5YXKRe1ljToVFs4H09ePIm5sO0yn05DpPWb3TWuED3andBkiNGUu6hzfIwALSkB1ZyG3KfXAgB1gA.jpg"
+},
+{
+"ch":"suspilnepoltava",
+"id":57086,
+"t":"2026-12-28T12:37:23+00:00",
+"url":"https://t.me/suspilnepoltava/57086",
+"text":"Кількість загиблих унаслідок  атаки на Кременчук зросла до трьох людей. Тіло ще однієї особи рятувальники виявили під завалами. \nРоботи з демонтажу та розбору аварійних залізобетонних конструкцій на місці атаки тривають, повідомив начальник Полтавської ОВА Віталій Дяківнич.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 },
 {
 "id":"suspilnemykolaiv/81455/mykolaiv",
