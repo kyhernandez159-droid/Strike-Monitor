@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T03:25:23Z",
+"updated":"2026-12-28T03:30:27Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -125319,6 +125319,17 @@
 "thumb":null,
 "followup":true,
 "late":true
+},
+{
+"ch":"astrapress",
+"id":135093,
+"t":"2026-12-28T03:26:24+00:00",
+"url":"https://t.me/astrapress/135093",
+"text":"Женщина погибла в результате российского удара по Днепровскому району Запорожья, — ОВА\n\n«Разрушен частный дом, повреждены соседние дома. Пожар ликвидирован. Под завалами могут находиться еще два человека. Продолжаются поисково-спасательные работы», — сообщил и.о. главы Запорожской ОВА Михаил Семикин.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Qs7i94mAd125mvmVR-D8lij4LLIenAaTsz_WV0JPlExelfBdIGnDfBrYTOrbWGVQPed8c_TqZim_S2C0NtLtj0SA9TPOVgOLtZ_TkmsaYpJ7E066zVrardI9vHnVhtfF-ZKMY-JvIkYSWTm_hAI4umEDBzdx-QTwrSzbaNHNbatIRr3ZaWmhOxFLmVYbMp9rvPqBu836qRhFw3eV-N3ByEtd-orqkxhELtuq6zeKqNFoqDpLOEN-Gy1AxQL4knwPn6MCStjWVYPPzotmv2iR485YE7OQx5N1hgJ6yI2ZH6ZUulvkyOgeNDKL6UMZZpBL6DoBMUaifddCTz3SN2hx4g.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -125332,9 +125343,9 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":6
+"sources":7
 },
-"followups":6
+"followups":7
 },
 {
 "id":"suspilnenews/81742/kyiv",
