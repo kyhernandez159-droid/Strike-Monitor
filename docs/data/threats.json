@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T11:05:22Z",
+"updated":"2026-12-28T11:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,20 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T11:08:40+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106811",
-"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 },
 {
 "t":"2026-12-21T11:17:32+00:00",
@@ -65186,6 +65172,91 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81457",
 "text":"Реактивний БпЛА з акваторії Чорного моря курсом на Миколаївщину — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-28T11:07:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218636",
+"text":"КАБи на Новотаврійське \n\nРеактивний БпЛА на Максимівку"
+},
+{
+"t":"2026-12-28T11:05:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250486",
+"text":"2 КАБа проходять ЛБЗ на Новоолександрівку \n\nТакож реактивні"
+},
+{
+"t":"2026-12-28T11:05:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250487",
+"text":"По КАБам працюють"
+},
+{
+"t":"2026-12-28T11:08:04+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108304",
+"text":"🏍Київ: реактивний БпЛА над містом (Троєщина)"
+},
+{
+"t":"2026-12-28T11:06:14+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81458",
+"text":"Реактивні БпЛА на межі Одеської та Миколаївської областей, курс північно-західний — ПС ЗСУ"
+},
+{
+"t":"2026-12-28T11:07:23+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48134",
+"text":"«У той день була температура -15. Чоловік провів під завалами близько 10 годин до того, коли ми змогли його вилучити з-під завалів. У чоловіка були перебиті рук"
 }
 ]
 }
