@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:40:26Z",
+"updated":"2026-12-28T16:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,34 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T16:43:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213209",
-"text":"Невстановлений БпЛА від Новосергіївки до с.Бабурка"
-},
-{
-"t":"2026-12-21T16:44:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245972",
-"text":"«Молнія» на село Бабурка"
 },
 {
 "t":"2026-12-21T16:48:43+00:00",
@@ -66480,6 +66452,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/250642",
 "text":"Репортер: Які країни передали цю зброю (дрони) Кубі? Іран, росія?\n\nТрамп: Я б не хотів казати. Ми не хочемо казати. У нас є розвіддані про це, але це не була зб"
+},
+{
+"t":"2026-12-28T16:43:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250643",
+"text":"Загроза КАБів для області знову"
+},
+{
+"t":"2026-12-28T16:40:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180824",
+"text":"💩  «російський дрон, який нібито порушив повітряний простір Польщі, насправді атакував ціль на Рівненщині й не міг залетіти до Польщі», – виригав невіглас путле"
+},
+{
+"t":"2026-12-28T16:41:23+00:00",
+"region":"Krasnodar",
+"country":"RU",
+"city":"Sochi",
+"lat":43.585,
+"lon":39.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/exilenova_plus/36504",
+"text":"Сочі. Додаткові кадри нічного рейду ударних БПЛА Сил Оборони."
 }
 ]
 }
