@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:20:29Z",
+"updated":"2026-12-28T16:25:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128719,7 +128719,7 @@
 {
 "id":"suspilne.media/1470968/region:Lviv",
 "first_t":"2026-12-28T16:19:22Z",
-"last_t":"2026-12-28T16:19:22Z",
+"last_t":"2026-12-28T16:22:06+00:00",
 "place_key":"region:Lviv",
 "city":null,
 "region":"Lviv",
@@ -128747,6 +128747,22 @@
 "lat":49.5873,
 "lon":23.2955
 }
+},
+{
+"ch":"suspilnelviv",
+"id":30981,
+"t":"2026-12-28T16:22:06+00:00",
+"url":"https://t.me/suspilnelviv/30981",
+"text":"У селі Березина Стрийського району на Львівщині після вибуху та пожежі в житловому будинку фахівці виявили ознаки несанкціонованого втручання в газову мережу, повідомили у Газмережах.\n\nЗокрема, там облаштували відвід для відбору газу в обхід лічильника.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/fqofSCIfG5Llxi8PdtL-el3tuYz7XuKoRWmM8w2XuDg7Chp0cQuECU3TvdwLSS43u43Wh5sXLdvXinyBiYetYpO90Mxkrj91aXHVsJOcu4a4xzrMNQcPJXSy1tDVUj052MV6tVqi02FhHBcdq68iCF6cnCyzqmDoJEEk4bxI3CFOHoDBqy1dNZ3FTj9KL0IiA0R7Rs0T_i1J3zNQHsGMFr0NJm6LkugldKiB4FU11-oo_8C81rOQ5L7SiHRxwmRQENSLKCYDsVqFmLLCPIjFkDkfPA8LpIFE6ciQEecF2mo1dCWa5DWIcjsdPJXYw6S0BK02RHUYjTYRQvi8-BN5JQ.jpg",
+"loc":{
+"precision":"village",
+"name":"Береги",
+"lat":49.5873,
+"lon":23.2955
+}
 }
 ],
 "district":null,
@@ -128756,7 +128772,9 @@
 "lat":49.5873,
 "lon":23.2955
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }

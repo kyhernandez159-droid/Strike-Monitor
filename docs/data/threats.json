@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T16:20:29Z",
+"updated":"2026-12-28T16:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7437,30 +7437,6 @@
 ],
 "url":"https://t.me/kpszsu/106852",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-21T16:20:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213169",
-"text":"Ще реактивний на Космос"
-},
-{
-"t":"2026-12-21T16:23:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213176",
-"text":"Реактивний з русла на Балабине"
 },
 {
 "t":"2026-12-21T16:29:49+00:00",
@@ -66514,6 +66490,34 @@
 ],
 "url":"https://t.me/kpszsu/108381",
 "text":"🏍 Реактивні БпЛА у напрямку Дніпра зі сходу."
+},
+{
+"t":"2026-12-28T16:24:43+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/khersonskaODA/74317",
+"text":"Минулого тижня наші військові знищили 90% російських дронів, якими ворог намагався атакувати Херсонщину.\n\nЗавдяки професіоналізму наших бійців майже 1600 ворожи"
+},
+{
+"t":"2026-12-28T16:23:29+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8335",
+"text":"Отбой опасности атаки БПЛА в регионе!"
 }
 ]
 }
