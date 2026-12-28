@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T10:45:22Z",
+"updated":"2026-12-28T10:50:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7087,48 +7087,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212874",
 "text":"Ще пуски КАБ в напрямку Оріхів"
-},
-{
-"t":"2026-12-21T10:45:28+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/212890",
-"text":"Загальна:\n\nРеактив повз Токмак на ТОТ Михайлівку.\nГрупа КАБ повз Терсянку на Підгірне.\nРеактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-21T10:47:24+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106807",
-"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Баштанку"
-},
-{
-"t":"2026-12-21T10:49:31+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81200",
-"text":"Реактивний БпЛА курсом на Баштанку — Повітряні сили ЗСУ"
 },
 {
 "t":"2026-12-21T10:50:27+00:00",
@@ -64962,6 +64920,76 @@
 ],
 "url":"https://t.me/vchasnoua/166993",
 "text":"🟡Загроза БпЛА: Київ та низка областей — повітряна тривога"
+},
+{
+"t":"2026-12-28T10:46:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218602",
+"text":"Пуски КАБів з під Токмака вектором на Приморське/Степногірськ."
+},
+{
+"t":"2026-12-28T10:47:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250467",
+"text":"Пуски КАБ вектором на Малокатеринівку/Приморське"
+},
+{
+"t":"2026-12-28T10:49:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180784",
+"text":"‼️ Також загроза КАБ\nПередмістя/місто уважно"
+},
+{
+"t":"2026-12-28T10:45:56+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108298",
+"text":"🏍Київ: реактивний БпЛА над містом (Троєщина)"
+},
+{
+"t":"2026-12-28T10:47:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108299",
+"text":"🚀КАБи на Запоріжжя"
 }
 ]
 }

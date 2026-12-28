@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T10:45:22Z",
+"updated":"2026-12-28T10:50:26Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127288,7 +127288,7 @@
 {
 "id":"suspilnepoltava/57075/region:Poltava",
 "first_t":"2026-12-28T10:28:13+00:00",
-"last_t":"2026-12-28T10:28:13+00:00",
+"last_t":"2026-12-28T10:40:56Z",
 "place_key":"region:Poltava",
 "city":null,
 "region":"Poltava",
@@ -127310,12 +127310,24 @@
 "text":"❗️У Решетилівській громаді зафіксовано падіння російського БпЛА на відкритій місцевості. Вибуховою хвилею пошкоджено скління вікон прилеглих приватних будинків та лінії електропередач. Станом на зараз, звернень до екстрених служб щодо травмованих не надходило. Інформація уточнюється. Про це повідомив начальник Полтавської ОВА Віталій Дяківнич",
 "role":"regional",
 "media":null,
-"thumb":"https://cdn4.telesco.pe/file/ewdnxE-i2l7xwCS7MLPYUSLCWRnrNER3gptA8BMFzzpzd8siDCaR_hN0tVU-2FIpnJ56JF5nWpLZvJXE7Gneu8BWaTVPUSbYIUG-GX02lDz-QPqIEpI1MuE0m7jAgWUnSD0B2dgoJ6ZuwSXfKnMSqREXZlpbKF7b07ALlN2TTpZcisKQ8By_yRqjJKM8Lyh3qI0V6xTchFwyemLZRJRaVfH9J1fTQPTHBdRmBOLjMbBlXzk-5a1BRfS0pzIt1inRUcZFMnDph1_dw226x5nHSlGsJ6BCFtPg6Dphx4gOgvgha1TIYWVQmBzF2J8cQm9tfj92-XbE3x3i3-gQ_EKMTg.jpg"
+"thumb":"https://cdn4.telesco.pe/file/Lj8NtCAEF82Nxa5Y26rUZig2d7_XwObEdvv07BqKYtB1ZuigOwrhLJSIlersOKIK-Bwvlba3qcBuBgEW16pzBSUAadENegV9_qypOyMMYBOVURpmLScL5WUpw-zPH4YuMfBeJQtqpoFXT9KLYDkjbiDfNCY1pnutJ42_ShBXYvNgRfkDnL3fIUxqIIcapHWbNos_MsWrDrqlUusXslFUl2SIw8LYq_u9MY2PPVPgWloGLumzpHyHkvJY3hFK1HOTCuEy2LP37n6c3itSBEdDFmpfIS7xjhrkn-HCZTDoshbppA8vKCdVj7PGSEoHXsXxdc8EuxipE8_s5kJFSNduHQ.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1470772,
+"t":"2026-12-28T10:40:56Z",
+"url":"https://suspilne.media/poltava/1470772-na-poltavsini-vnaslidok-padinna-bpla-poskodzeni-privatni-budinki-ta-linii-elektroperedac/",
+"text":"На Полтавщині внаслідок падіння БпЛА пошкоджені приватні будинки та лінії електропередач. Російські безпілотники атакували Полтавщину 28 грудня. У Решетилівській громаді на відкритій місцевості впав російський БпЛА. Вибуховою хвилею було пошкоджено скління вікон прилеглих приватних будинків та лінії електропередач. Про",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne_kharkiv/109435/kharkiv",
