@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T18:50:23Z",
+"updated":"2026-12-28T18:55:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128931,6 +128931,17 @@
 "lat":51.8692,
 "lon":33.4847
 }
+},
+{
+"ch":"astrapress",
+"id":135186,
+"t":"2026-12-28T18:50:14+00:00",
+"url":"https://t.me/astrapress/135186",
+"text":"Два человека погибли в результате атаки российских БПЛА в Шостке Сумской области, есть пострадавшие, — ОВА\n\n«Один из вражеских беспилотников попал непосредственно перед входом в укрытие на территории объекта гражданской инфраструктуры. К сожалению, на данный момент известно о гибели двух гражданских лиц – женщины и мужчины. Их тела были извлечены из-под завалов. Искренние соболезнования родным и б",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/UFuFfySMjjDIF6L997o7Jwrm5JPv1KZr0wNJZRLrmjh6Qic92V-y-0bIyC8hk7UV58q_CDLX-t5aDWA3GyBd687-N4iW9aOX8V9m8vKfJVV8zcJJAkgBR-shDnjylbieZUUWAnMTxQMvXoh7UHdjz8bl_ZYm98D8fz82T8RRwy-UphjDjR2WU_1iI2B3T_6nmCE7C9mF96Kw4Qqm883DVHGjdNuP2Cri56JxSM1Lj9OJ0eQTTsMrnPRbOrxwBQDEz9xuab-ex1SsG-oLYlpoTy6F75p-oONl2BbyVJMnUg3SG_zpJvuwQObphaZ6gh-kUZC1J9Qa_DbvkM2J0LVu5w.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -128944,8 +128955,9 @@
 "official":[
 "Sumy_news_ODA"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"suspilnesumy/50083/sumy",
