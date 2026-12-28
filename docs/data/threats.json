@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T12:45:23Z",
+"updated":"2026-12-28T12:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -66021,6 +66021,34 @@
 ],
 "url":"https://t.me/kpszsu/108325",
 "text":"🏍 Запоріжжя: реактивні БпЛА на місто з півночі"
+},
+{
+"t":"2026-12-28T12:48:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218725",
+"text":"Вилетів на Дніпропетровщину.\n\nПо БпЛА в області чисто!"
+},
+{
+"t":"2026-12-28T12:48:34+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108326",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА курсом на н.п. Кринички"
 }
 ]
 }
