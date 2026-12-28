@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T10:40:37Z",
+"updated":"2026-12-28T10:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -64854,6 +64854,114 @@
 ],
 "url":"https://t.me/kpszsu/108296",
 "text":"🏍 Реактивний БпЛА повз Томаківку курсом на Запоріжжя."
+},
+{
+"t":"2026-12-28T10:44:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/218597",
+"text":"БпЛА «Молнія» над островом курсом на набережну/парк перемоги"
+},
+{
+"t":"2026-12-28T10:41:33+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250458",
+"text":"З Дніпропетровщини ще 1 реактивне падло на Долинське"
+},
+{
+"t":"2026-12-28T10:44:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250463",
+"text":"БпЛА «Молнія» на набережну"
+},
+{
+"t":"2026-12-28T10:41:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/180783",
+"text":"‼️ Реактивний над містом"
+},
+{
+"t":"2026-12-28T10:42:33+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108297",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Бровари/Київ."
+},
+{
+"t":"2026-12-28T10:42:33+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108297",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Бровари/Київ."
+},
+{
+"t":"2026-12-28T10:40:59+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23693",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-28T10:42:50+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/166993",
+"text":"🟡Загроза БпЛА: Київ та низка областей — повітряна тривога"
 }
 ]
 }
