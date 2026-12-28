@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T22:15:24Z",
+"updated":"2026-12-28T22:20:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7619,62 +7619,6 @@
 ],
 "url":"https://t.me/kpszsu/106884",
 "text":"💣КАБ на Запоріжжя."
-},
-{
-"t":"2026-12-21T22:15:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246275",
-"text":"Невстановлений БпЛА на Новосергіївику з півдня"
-},
-{
-"t":"2026-12-21T22:16:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213624",
-"text":"Невстановлений БпЛА повз Новосергіївку\nКурс Новослобідка"
-},
-{
-"t":"2026-12-21T22:16:10+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106892",
-"text":"🏍 Київщина: Реактивний БпЛА курсом на Білу Церкву."
-},
-{
-"t":"2026-12-21T22:16:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106893",
-"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
 },
 {
 "t":"2026-12-21T22:28:22+00:00",
@@ -68136,6 +68080,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/250806",
 "text":"Кадри підготовки до запуску крилатої ракети FP-5 «Фламінго»\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-28T22:19:14+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108467",
+"text":"🏍 Житомирщина: реактивний БпЛА повз Попільню в напрямку Коростишева."
 }
 ]
 }
