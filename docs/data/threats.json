@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T14:25:21Z",
+"updated":"2026-12-28T14:30:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7115,20 +7115,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/212990",
 "text":"Пуски КАБ курсом на Запоріжжя"
-},
-{
-"t":"2026-12-21T14:25:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/179863",
-"text":"❗️Запоріжжя увага через КАБ"
 },
 {
 "t":"2026-12-21T14:29:52+00:00",
@@ -66055,6 +66041,62 @@
 ],
 "url":"https://t.me/kpszsu/108348",
 "text":"🏍 Полтавська обл.: реактивний БпЛА в районі Попове курсом на Глобине"
+},
+{
+"t":"2026-12-28T14:28:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/218757",
+"text":"Михайло-Лукашеве уважно до КАБів"
+},
+{
+"t":"2026-12-28T14:26:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250588",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-28T14:27:41+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108350",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА з півночі курсом на Кам'янське"
+},
+{
+"t":"2026-12-28T14:29:50+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108351",
+"text":"🏍 Реактивний БпЛА на Дніпро"
 }
 ]
 }
