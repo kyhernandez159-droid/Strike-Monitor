@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:25:19Z",
+"updated":"2026-12-28T08:30:43Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6933,20 +6933,6 @@
 ],
 "url":"https://t.me/kpszsu/106776",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-21T08:27:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245608",
-"text":"🏍 БпЛА курсом на Малокатеринівку з ТОТ"
 },
 {
 "t":"2026-12-21T08:35:00+00:00",
@@ -64508,6 +64494,100 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/218535",
 "text":"Невстановлений БпЛА Розумівка"
+},
+{
+"t":"2026-12-28T08:28:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/218538",
+"text":"Реактивний на Петропіль із заходу"
+},
+{
+"t":"2026-12-28T08:29:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/250426",
+"text":"Нове реактивне падло на Дніпрельстан летить"
+},
+{
+"t":"2026-12-28T08:25:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108254",
+"text":"💣 КАБи на Харківщину"
+},
+{
+"t":"2026-12-28T08:25:46+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108255",
+"text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-28T08:28:36+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108256",
+"text":"🏍 Реактивний  БпЛА на Харківщині, поблизу н.п. Малинівка, курсом на захід"
+},
+{
+"t":"2026-12-28T08:25:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109431",
+"text":"КАБи на Харківщину — Повітряні сили"
+},
+{
+"t":"2026-12-28T08:30:04+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109432",
+"text":"Реактивний БпЛА поблизу Малинівки, курсом на захід — Повітряні сили"
 }
 ]
 }
