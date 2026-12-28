@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T08:45:21Z",
+"updated":"2026-12-28T08:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6933,48 +6933,6 @@
 ],
 "url":"https://t.me/kpszsu/106776",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-21T08:45:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212776",
-"text":"Молнія з півдня на Розумівку"
-},
-{
-"t":"2026-12-21T08:46:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/245621",
-"text":"Розумівка – уважно по БпЛА «Молнія»"
-},
-{
-"t":"2026-12-21T08:47:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/212777",
-"text":"Загальна:\n\nМолнія з півдня на Розумівку.\n\nРеактивний зі сходу на Василівку.\n\nРеактивний повз Гуляйполе на ТОТ Вербове.\n\nРеактивний повз Пологи на ТОТ Вербове.\n\n"
 },
 {
 "t":"2026-12-21T08:50:35+00:00",
@@ -64698,6 +64656,20 @@
 ],
 "url":"https://t.me/suspilnepoltava/57067",
 "text":"Реактивний БпЛА повз Чутове курсом на Полтаву. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-28T08:47:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180767",
+"text":"❗️Загроза КАБ"
 }
 ]
 }
