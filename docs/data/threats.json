@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-28T03:55:19Z",
+"updated":"2026-12-28T04:00:47Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -6824,30 +6824,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42242",
 "text":"U.S. intelligence extended the threat of a large-scale combined Russian missile attack again, for another 48 hours. \n\nThey also added Kalibr cruise missiles and"
-},
-{
-"t":"2026-12-21T03:57:52+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78778",
-"text":"Новий реактивний Березівський район. Ряснопіль\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-21T03:58:35+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/78781",
-"text":"НА ЦЮ ХВИЛИНУ У НАС ТРИ РЕАКТИВНИХ\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-21T04:04:26+00:00",
@@ -64795,6 +64771,48 @@
 ],
 "url":"https://t.me/kpszsu/108211",
 "text":"🏍 Київ: Реактивний БпЛА курсом на Борщагівку."
+},
+{
+"t":"2026-12-28T03:58:40+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108212",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Красятичі."
+},
+{
+"t":"2026-12-28T03:59:14+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108213",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Миколаївку."
+},
+{
+"t":"2026-12-28T03:59:14+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108213",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Миколаївку."
 }
 ]
 }
