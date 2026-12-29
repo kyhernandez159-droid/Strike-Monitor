@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:30:31Z",
+"updated":"2026-12-29T11:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,20 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:34:09+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106980",
-"text":"🏍 Миколаївщина:   реактивні БпЛА на південь області з акваторії Чорного моря"
 },
 {
 "t":"2026-12-22T11:35:31+00:00",
@@ -70663,6 +70649,48 @@
 ],
 "url":"https://t.me/kpszsu/108607",
 "text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
+},
+{
+"t":"2026-12-29T11:34:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219530",
+"text":"Ланцет над Розумівкої"
+},
+{
+"t":"2026-12-29T11:32:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251146",
+"text":"Ще «Ланцет» з русла на Розумівку"
+},
+{
+"t":"2026-12-29T11:30:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108608",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Арциз."
 }
 ]
 }
