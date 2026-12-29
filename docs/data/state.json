@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219450,
-"operatyvnohlep":251102,
-"info_zp":180911,
-"suspilnezaporizhzhya":66904,
+"eyes_everywhere_ua":219458,
+"operatyvnohlep":251106,
+"info_zp":180912,
+"suspilnezaporizhzhya":66905,
 "yuzhny_front_ZOV":29235,
-"kpszsu":108584,
+"kpszsu":108585,
 "suspilnenews":81822,
 "astrapress":135221,
 "zoda_gov_ua":70456,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23715,
 "chernigivskaODA":33506,
 "khersonskaODA":74355,
-"dsns_telegram":84251,
+"dsns_telegram":84253,
 "Ukrenergo":5791,
 "truexanewsua":151240,
 "monitorwarr":44495,
@@ -25,14 +25,14 @@
 "exilenova_plus":36515,
 "bazabazon":52085,
 "shot_shot":103703,
-"suspilne_kharkiv":109468,
+"suspilne_kharkiv":109470,
 "kharkivlife":164136,
 "ihor_terekhov":5248,
 "suspilnednipro":76194,
 "dnepr_operativ":120687,
 "vilkul":19311,
 "suspilneodesa":85168,
-"odesa_infoo":83958,
+"odesa_infoo":83960,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50092,
 "suspilnemykolaiv":81504,
@@ -42,7 +42,7 @@
 "suspilnekherson":85978,
 "suspilnelviv":30987,
 "belgorod01":107083,
-"kurskadm":114831,
+"kurskadm":114832,
 "ivan_fedorov_zp":49592,
 "prozaporizhzhia":5777,
 "AMK_Mapping":42760,
@@ -56,7 +56,7 @@
 "usf_army":2752,
 "ab3army":7784,
 "DeepStateUA":24337,
-"ssternenko":67849,
+"ssternenko":67852,
 "butusovplus":35884,
 "rybar":85705,
 "dva_majors":104091,
@@ -397,7 +397,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T09:50:22Z",
+"last_run":"2026-12-29T09:55:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1346,6 +1346,16 @@
 "ch":"kurskadm",
 "t":"2026-12-29T09:40:20+00:00",
 "region":"Kursk"
+},
+"наслідкиатакипогуртожиткунамісціпрацюютьрятувальникиполіцейськімедикитакомунальніслужбимивwhatsappinstagramtiktokthreads":{
+"ch":"info_zp",
+"t":"2026-12-29T09:52:18+00:00",
+"region":"Zaporizhzhia"
+},
+"уміськійрадіпоказалинаслідкиатакипогуртожиткуувознесенівськомурайонізапоріжжявідеоміськарада":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-29T09:50:59+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

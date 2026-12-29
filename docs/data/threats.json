@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:50:22Z",
+"updated":"2026-12-29T09:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -69963,6 +69963,90 @@
 ],
 "url":"https://t.me/dnepr_operativ/120687",
 "text":"🔴КАБи у напрямку Дніпра\n\nupd: Без загроз"
+},
+{
+"t":"2026-12-29T09:50:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219451",
+"text":"Пуски КАБів з-під Молочанську\nКурс Новоолександрівка"
+},
+{
+"t":"2026-12-29T09:52:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219455",
+"text":"Піски фпв"
+},
+{
+"t":"2026-12-29T09:54:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219457",
+"text":"КАБ пройшли ЛЮЗ вектором на Новоолександрівку"
+},
+{
+"t":"2026-12-29T09:50:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251103",
+"text":"Знову КАБи вектором на Новоолександрівку/Степне"
+},
+{
+"t":"2026-12-29T09:53:14+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108585",
+"text":"🛵 БпЛА курсом на Суми з півночі"
+},
+{
+"t":"2026-12-29T09:55:27+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109470",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
 }
 ]
 }
