@@ -5,14 +5,14 @@
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108769,
+"kpszsu":108770,
 "suspilnenews":81862,
 "astrapress":135291,
 "zoda_gov_ua":70483,
 "synegubov":29008,
 "dnipropetrovskaODA":34341,
 "odeskaODA":23436,
-"VA_Kyiv":23733,
+"VA_Kyiv":23735,
 "chernigivskaODA":33508,
 "khersonskaODA":74420,
 "dsns_telegram":84297,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20408,
 "suspilnedonbas":48170,
 "vchasnoua":167116,
-"kirovohradskaODA":55251,
+"kirovohradskaODA":55252,
 "robert_magyar":3098,
 "usf_army":2753,
 "ab3army":7786,
@@ -290,13 +290,14 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-29T22:35:35+00:00",
-"last_t":"2026-12-29T22:56:23Z",
+"last_t":"2026-12-29T23:34:02Z",
 "major":true,
 "why":[
 "missile / ballistic strike on Kyiv"
 ],
 "event_ids":[
 "VA_Kyiv/23731/kyiv",
+"VA_Kyiv/23735/kyiv",
 "suspilnenews/81862/kyiv"
 ],
 "alerted_at":"2026-12-29T23:00:35Z",
@@ -436,8 +437,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T23:30:29Z",
-"errors":[],
+"last_run":"2026-12-29T23:35:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T23:15:38Z",
 "archive_queue":[],
 "archived":{
@@ -1602,6 +1605,11 @@
 "ch":"kharkivlife",
 "t":"2026-12-29T23:17:18+00:00",
 "region":"Kharkiv"
+},
+"наразівідомопро3постраждалихвнаслідокворожоїатакиїмнадаєтьсянеобхіднамедичнадопомога":{
+"ch":"VA_Kyiv",
+"t":"2026-12-29T23:34:02+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
