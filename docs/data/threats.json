@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:05:21Z",
+"updated":"2026-12-29T09:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -69467,6 +69467,116 @@
 ],
 "url":"https://t.me/VA_Kyiv/23714",
 "text":"🏍 Київ: Реактивний БпЛА курсом на Троєщину."
+},
+{
+"t":"2026-12-29T09:09:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219378",
+"text":"КАБи пролітають Григорівку курс на Степне"
+},
+{
+"t":"2026-12-29T09:05:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251054",
+"text":"Пуски КАБ вектором на Юльївку"
+},
+{
+"t":"2026-12-29T09:07:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251055",
+"text":"🏍 БпЛА на Малокатеринівку/Приморське"
+},
+{
+"t":"2026-12-29T09:08:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180903",
+"text":"❗️Загроза КАБ, передмістя, уважно"
+},
+{
+"t":"2026-12-29T09:05:44+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108573",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Вишгород."
+},
+{
+"t":"2026-12-29T09:06:59+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108574",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Оболонь."
+},
+{
+"t":"2026-12-29T09:08:16+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108575",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Голосіїв/Деміївку."
+},
+{
+"t":"2026-12-29T09:07:03+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83896",
+"text":"Приморський район реактивний з моря повертається\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
