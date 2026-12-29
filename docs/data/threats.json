@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T06:25:25Z",
+"updated":"2026-12-29T06:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7953,62 +7953,6 @@
 ],
 "url":"https://t.me/kpszsu/106933",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T06:25:47+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106934",
-"text":"🏍 Харків: реактивний БпЛА в напрямку міста з півдня"
-},
-{
-"t":"2026-12-22T06:27:50+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106935",
-"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-22T06:27:50+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106935",
-"text":"🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину."
-},
-{
-"t":"2026-12-22T06:28:41+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109020",
-"text":"Реактивний БпЛА у напрямку Харкова — Повітряні сили"
 },
 {
 "t":"2026-12-22T06:43:02+00:00",
@@ -68582,6 +68526,48 @@
 ],
 "url":"https://t.me/kpszsu/108530",
 "text":"🏍 Реактивний БпЛА над мю Запоріжжя у західному напрямку."
+},
+{
+"t":"2026-12-29T06:25:22+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108531",
+"text":"🏍 Реактивні БпЛА в р-ні Ізюму (Харківщина) курс західний"
+},
+{
+"t":"2026-12-29T06:26:30+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109462",
+"text":"Реактивні БпЛА в районі Ізюму, курс західний — Повітряні сили"
+},
+{
+"t":"2026-12-29T06:29:07+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/vchasnoua/167057",
+"text":"❗️Дніпропетровщина.Під ворожими ударами опинилися два райони області. Росіяни спрямували на область безпілотники та авіабомби\n\n▪️Синельниківський район. Ворог а"
 }
 ]
 }
