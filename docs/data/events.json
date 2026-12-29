@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:30:45Z",
+"updated":"2026-12-29T16:35:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133948,7 +133948,7 @@
 {
 "id":"suspilne.media/1471411/dnipro",
 "first_t":"2026-12-29T16:09:37Z",
-"last_t":"2026-12-29T16:09:37Z",
+"last_t":"2026-12-29T16:32:02+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -133956,9 +133956,12 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[
+"industry",
 "residential"
 ],
 "weapons":[
+"drone",
+"glide bomb",
 "missile"
 ],
 "reports":[
@@ -133977,6 +133980,26 @@
 "lat":48.4085,
 "lon":35.1308
 }
+},
+{
+"ch":"suspilnednipro",
+"id":76208,
+"t":"2026-12-29T16:31:47+00:00",
+"url":"https://t.me/suspilnednipro/76208",
+"text":"Четверо людей дістали поранення внаслідок удару РФ по п'ятиповерхівці в Шахтарській громаді, повідомив очільник ОВА Олександр Ганжа.",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120708,
+"t":"2026-12-29T16:32:02+00:00",
+"url":"https://t.me/dnepr_operativ/120708",
+"text":"❗️11 людей дістали поранень внаслідок ворожих атак на область — ДніпроОВА \n\n▪️Дніпровський район. \nВорог атакував безпілотником інфраструктурний об’єкт у Новоолександрівській громаді. Поранень дістали троє чоловіків віком 56, 60 та 64 роки. Пошкоджено адмінбудівлю та гараж.\n\n▪️Нікопольський район. \nПостраждав 46-річний чоловік. Пошкоджено підприємство, банк та автомобіль.\n\n▪️Синельниківський район",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ZqLMMthGLCfN3QL7Z3d41OJopytqsp0_X7l-oZrcFCUf545p_-XLCszf9Spz1VzraxSkjLXpSQTKBkaohg4e52W9OU_z2mDnqaG2JMNYyRAUQ1wp2AEhl0ed3Q4eppUHi2KUSvwd1cbw4ivD-14f1DISIJRMII3u5-WsJksDTSbkI_AEN7jMVvwAaCFpvoHTFICpTAGXUbnwOYgKky07y2VbPLJ5yaRySx5I4dEViTNLKCP8Q1G_qYZhEAqC5Uj0Io5PcdTUQGiaPe2UZzFvW48BRzbp52-TV8rD6FRDyk0ONDW3vUQvoIH47jaL_8vyBL83LsTNXyV-tm1oEWzC-g.jpg"
 }
 ],
 "district":null,
@@ -133986,7 +134009,9 @@
 "lat":48.4085,
 "lon":35.1308
 },
-"confirm":{}
+"confirm":{
+"sources":3
+}
 },
 {
 "id":"dnipropetrovskaODA/34335/nikopol",
