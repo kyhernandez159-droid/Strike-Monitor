@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:25:21Z",
+"updated":"2026-12-29T14:30:56Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8429,48 +8429,6 @@
 "text":"Ще група КАБів на Запоріжжя"
 },
 {
-"t":"2026-12-22T14:27:22+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107019",
-"text":"🏍 Реактивні БпЛА на заході Донеччини та сході Дніпропетровщини, курс на захід."
-},
-{
-"t":"2026-12-22T14:27:22+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107019",
-"text":"🏍 Реактивні БпЛА на заході Донеччини та сході Дніпропетровщини, курс на захід."
-},
-{
-"t":"2026-12-22T14:27:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214169",
-"text":"Невстановлений БпЛА на ВХ"
-},
-{
 "t":"2026-12-22T14:27:32+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -8497,48 +8455,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/214170",
 "text":"Новий пуск КАБів в напрямку Запоріжжя!"
-},
-{
-"t":"2026-12-22T14:28:02+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107020",
-"text":"🏍 🛵 БпЛА на Суми з півночі та півдня."
-},
-{
-"t":"2026-12-22T14:28:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246732",
-"text":"«Молнія» Ліве\n«Молнія» Хортицький"
-},
-{
-"t":"2026-12-22T14:30:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214176",
-"text":"По реактивним / звичайним БпЛА в області без фіксацій."
 },
 {
 "t":"2026-12-22T14:31:00+00:00",
@@ -70209,6 +70125,116 @@
 ],
 "url":"https://t.me/VA_Kyiv/23722",
 "text":"🇷🇴 Сьогодні є рішення Румунії про внесок на 56 мільйонів євро у програму PURL. \n\nЩойно говорив із Нікушором Даном і подякував пану Президенту, уряду та всій Рум"
+},
+{
+"t":"2026-12-29T14:28:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219624",
+"text":"2 реактивних від т.о. Великої Новосілки на Гуляйполе"
+},
+{
+"t":"2026-12-29T14:24:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251231",
+"text":"КАБи з району Токмака на Комишуваху/Щасливе"
+},
+{
+"t":"2026-12-29T14:25:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251233",
+"text":"«Молнія» повз Космос на Молочну пішла"
+},
+{
+"t":"2026-12-29T14:27:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251234",
+"text":"Зникла, по FPV 10-15 хв уважно"
+},
+{
+"t":"2026-12-29T14:28:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251235",
+"text":"КАБи пройшли ЛБЗ, вектор вивернули на Таврійське/Жовту Кручу"
+},
+{
+"t":"2026-12-29T14:30:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251236",
+"text":"КАБи на Одарівку/Кущове"
+},
+{
+"t":"2026-12-29T14:25:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108642",
+"text":"💣 КАБи на Запоріжжя та Сумщину."
+},
+{
+"t":"2026-12-29T14:25:56+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108642",
+"text":"💣 КАБи на Запоріжжя та Сумщину."
 }
 ]
 }
