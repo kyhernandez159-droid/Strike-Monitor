@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T00:05:21Z",
+"updated":"2026-12-29T00:10:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,48 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T00:07:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246315",
-"text":"Піски - уважно по FPV"
-},
-{
-"t":"2026-12-22T00:09:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246318",
-"text":"Чисто по БпЛА локаційно"
-},
-{
-"t":"2026-12-22T00:09:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246319",
-"text":"«Молнія» з півдня на Біленьке"
 },
 {
 "t":"2026-12-22T00:11:36+00:00",
@@ -68268,6 +68226,46 @@
 ],
 "url":"https://t.me/kpszsu/108485",
 "text":"🏍 Харківщина: Реактивні БпЛА курсом на Барвінкове"
+},
+{
+"t":"2026-12-29T00:08:30+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219109",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-29T00:06:08+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108486",
+"text":"🏍 Реактивний БпЛА з Херсонщини в напрямку Миколаївщини (Очаків)"
+},
+{
+"t":"2026-12-29T00:06:08+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108486",
+"text":"🏍 Реактивний БпЛА з Херсонщини в напрямку Миколаївщини (Очаків)"
 }
 ]
 }
