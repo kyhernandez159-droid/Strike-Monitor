@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T12:30:28Z",
+"updated":"2026-12-29T12:35:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132989,14 +132989,16 @@
 {
 "id":"operatyvnohlep/251162/zaporizhzhia",
 "first_t":"2026-12-29T11:53:54+00:00",
-"last_t":"2026-12-29T11:55:29+00:00",
+"last_t":"2026-12-29T12:30:43+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -133030,6 +133032,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/DATE1RVARe-T6DndjRA4obZ55Xe5Qfkz07NaAWtriAGhZ1z2aQpLc_2w4vdCSc-o0ITXnNwHfz3eLxh5iGfim1rTuvZCAFgCZMJwmGVe8ZJF4GtoQ7tJJ3-7qCmVpUkpZQnxwyEZ3gzV02HxrNthaDNP2zOi5Yr0v6y-aA3hpDVtVf76UER0cGNDVkMvUdHFU8xuGpQ-wpdr4aqorKIl2boZL5BK6ef-gz6dFDRnl6SrZdjjVbtljSDvjJgkvJH0TCeZydo-zT75ciPtRK8UGUuNt_1XqWDcRuqRXmmRCBWdUstXN6FyCjoonkNh-mCoTT1BTf0HkfshargZU9TEnQ.jpg",
 "followup":true
+},
+{
+"ch":"info_zp",
+"id":180946,
+"t":"2026-12-29T12:30:43+00:00",
+"url":"https://t.me/info_zp/180946",
+"text":"❗️Внаслідок ворожого обстрілу Запоріжжя загинули троє людей, ще шестеро травмовані, серед них – дитина\n\nЗа однією з адрес пошкоджено приватний житловий будинок\nЗа іншою адресою зруйновано господарчу будівлю та знищено шість легкових автомобілів. Надзвичайники ліквідували пожежу. Вибуховою хвилею та уламками також пошкоджено сусідні будинки, — ДСНС.\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/D_xrWvG3e1Go62m3bSvNu2T5IS7PnSakNfhbdOzYozL6R_axju-GRrFPpwr0OkmuaR2M3SmPnVl0t_5wj5wa4jdG1R_b2RzrLEj1Xx491U579t0Xxhk9ZwPVcYcV1YofGXuDGopD0DC_BZEwk6uGW_koPsIvhAiUxVVrM6PXTUcft6LdyLgEb1-IjuXF0o8PR4g2YmCtdzvbS0siMjGgRC6aCTD7sOaRKx1NBquqjgmqTAplnsAouskoT1XiURRuQC6mNq7pw5XWBPlfmIrr2fhyB0Em-T8dyTKKzJqZGZjY5obZMKs2gsx8dZwFbon5s3IFctUs2CbDyAmYTRczmw.jpg"
 }
 ],
 "district":null,
@@ -133040,7 +133052,7 @@
 "lon":35.1235
 },
 "confirm":{
-"sources":3
+"sources":4
 },
 "followups":1
 }
