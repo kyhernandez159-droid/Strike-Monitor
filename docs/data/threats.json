@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:45:26Z",
+"updated":"2026-12-29T14:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8511,60 +8511,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246743",
 "text":"Ще група КАБів на Запоріжжя"
-},
-{
-"t":"2026-12-22T14:45:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246764",
-"text":"Акустика FPV Малий"
-},
-{
-"t":"2026-12-22T14:46:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214199",
-"text":"Реактивні:\n1 від міста на Широке\n1 на Гнаровське зі сходу"
-},
-{
-"t":"2026-12-22T14:47:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246768",
-"text":"Ще акустика FPV Піски"
-},
-{
-"t":"2026-12-22T14:50:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214205",
-"text":"Ланцет без подальшої фіксації."
 },
 {
 "t":"2026-12-22T14:50:30+00:00",
@@ -70363,6 +70309,132 @@
 ],
 "url":"https://t.me/kpszsu/108648",
 "text":"🏍 Реактивний БпЛА на Житомир зі сходу."
+},
+{
+"t":"2026-12-29T14:45:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219642",
+"text":"КАБи підлітають Запасне курс Комишуваха"
+},
+{
+"t":"2026-12-29T14:45:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251251",
+"text":"Ці КАБи західніше Таврійського курсують на Юліївку/Григорівське"
+},
+{
+"t":"2026-12-29T14:46:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251253",
+"text":"КАБи вивернули на Комишуваху/Щасливе!"
+},
+{
+"t":"2026-12-29T14:47:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251255",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-29T14:47:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251256",
+"text":"«Молнія» на обласну/Космос"
+},
+{
+"t":"2026-12-29T14:48:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251258",
+"text":"Зникла на підльоті, по FPV уважно"
+},
+{
+"t":"2026-12-29T14:46:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108649",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-29T14:47:09+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108650",
+"text":"💣 КАБ курсом на Суми з півночі."
+},
+{
+"t":"2026-12-29T14:49:07+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/dnipropetrovskaODA/34334",
+"text":"У Шахтарській громаді Синельниківського району росіяни вдарили авіабомбою по п’ятиповерховому будинку. Частина будівлі зруйнована, пошкоджено три поверхи.\n\nВдал"
 }
 ]
 }
