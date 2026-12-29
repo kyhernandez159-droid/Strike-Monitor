@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:45:21Z",
+"updated":"2026-12-29T09:50:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -131932,6 +131932,17 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/Gt91pRhvyjFp9Rg9h20ameb106L_cf6AHhQiFDOiw8liag7ObxY8vr4NROnM8pTdZ7aDJXHDcnd2dvR8COaQxZJhmPKJcm6GYkqOPJ4fHCgHVOSPiridgNtDdiRoPQEunlcQNZQPk2TGYPtMk-BAgWneaeSAEzMs4sQOCmJBpeXfKH0oJfT-duGHnrodsFu2q9BvbBWVqwLK8MSn7hY4v8yPFC00jqkL-vcpeqfcon4TiIWKZMs2N8d5kRfy8tFXD7n16yJneiUIUdIw2tr3BhiKjoFBEZLl4nqvvt3WsuywgtL3Us7Uya76oYoXNENwNgxcOpuJ7Zj-D6iGsdyf0w",
 "followup":true
+},
+{
+"ch":"suspilnenews",
+"id":81822,
+"t":"2026-12-29T09:44:53+00:00",
+"url":"https://t.me/suspilnenews/81822",
+"text":"РФ вдарила по гуртожитку у Вознесенівському районі Запоріжжя. Зруйновані два поверхи, виникла пожежа, повідомив т.в.о. очільника ОВА Семікін. Інформацію щодо постраждалих уточнюють. \n \nТим часом кількість поранених внаслідок обстрілу Дніпровського району міста зросла до семи.",
+"role":"national",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
@@ -131941,9 +131952,9 @@
 "lat":47.8389,
 "lon":35.1235
 },
-"followups":2,
+"followups":3,
 "confirm":{
-"sources":4
+"sources":5
 }
 },
 {

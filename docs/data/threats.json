@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:45:21Z",
+"updated":"2026-12-29T09:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8273,34 +8273,6 @@
 ],
 "url":"https://t.me/info_zp/180012",
 "text":"🤬 З Запоріжжя було видно, як русняві покидьки над т.о.т. пускають КАБи на Запорізьку область (це так званні конденсаційні сліди літаків)\n\nМи в 📲 WhatsApp  📲 Ins"
-},
-{
-"t":"2026-12-22T09:46:35+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/astrapress/134594",
-"text":"Киев впервые запустил украинскую баллистическую ракету FP-7 по военной цели. Удар пришелся на базу отдыха в Херсонской области, показал OSINT-анализ ASTRA \n\n«Ук"
-},
-{
-"t":"2026-12-22T09:46:35+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/astrapress/134594",
-"text":"Киев впервые запустил украинскую баллистическую ракету FP-7 по военной цели. Удар пришелся на базу отдыха в Херсонской области, показал OSINT-анализ ASTRA \n\n«Ук"
 },
 {
 "t":"2026-12-22T10:02:42+00:00",
@@ -69937,6 +69909,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83955",
 "text":"Затока 2 реактивних\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T09:45:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219439",
+"text":"Молнія на Кушугум з півдня"
+},
+{
+"t":"2026-12-29T09:48:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219445",
+"text":"Реактивний від Славгорода курс до Максимівки"
+},
+{
+"t":"2026-12-29T09:49:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251102",
+"text":"БпЛА «Молнія» повз Дослідну на Піски"
+},
+{
+"t":"2026-12-29T09:44:47+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/dnepr_operativ/120687",
+"text":"🔴КАБи у напрямку Дніпра\n\nupd: Без загроз"
 }
 ]
 }
