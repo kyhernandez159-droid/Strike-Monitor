@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:25:39Z",
+"updated":"2026-12-29T08:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8023,76 +8023,6 @@
 ],
 "url":"https://t.me/kpszsu/106947",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-22T08:25:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246485",
-"text":"Задимлення після атаки 🏍 БпЛА на Запоріжжя"
-},
-{
-"t":"2026-12-22T08:28:43+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/odesa_infoo/79310",
-"text":"Чорноморський порт два звичайних шахеда кружляють\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-22T08:29:22+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106948",
-"text":"🏍 Реактивний БпЛА повз Шахтарське на Дніпропетровщині, курс на захід"
-},
-{
-"t":"2026-12-22T08:29:51+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23535",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
-},
-{
-"t":"2026-12-22T08:30:06+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106949",
-"text":"🏍 Реактивний БпЛА повз Димер у напрямку Києва."
 },
 {
 "t":"2026-12-22T08:31:52+00:00",
@@ -69094,6 +69024,61 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83768",
 "text":"На місто Одеса реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:28:41+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108556",
+"text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Вознесенськ."
+},
+{
+"t":"2026-12-29T08:25:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/truexanewsua/151238",
+"text":"У Харкові люди катаються на ковзанах просто під антидроновою сіткою.\n\n«Сидіти вдома і думати, що зараз мене вбʼє ракета, – це не життя. Треба проживати життя, я"
+},
+{
+"t":"2026-12-29T08:27:51+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83787",
+"text":"Новомихайлівка з моря реактивний новий\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:29:13+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81503",
+"text":"Реактивний БпЛА курсом на Вознесенськ — Повітряні сили ЗСУ"
 }
 ]
 }

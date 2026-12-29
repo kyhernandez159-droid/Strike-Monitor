@@ -1,11 +1,11 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":219355,
-"operatyvnohlep":251045,
-"info_zp":180894,
-"suspilnezaporizhzhya":66895,
+"operatyvnohlep":251046,
+"info_zp":180895,
+"suspilnezaporizhzhya":66896,
 "yuzhny_front_ZOV":29234,
-"kpszsu":108555,
+"kpszsu":108556,
 "suspilnenews":81818,
 "astrapress":135215,
 "zoda_gov_ua":70452,
@@ -17,7 +17,7 @@
 "khersonskaODA":74353,
 "dsns_telegram":84246,
 "Ukrenergo":5790,
-"truexanewsua":151237,
+"truexanewsua":151238,
 "monitorwarr":44495,
 "mod_russia":70371,
 "opershtab23":17373,
@@ -28,14 +28,14 @@
 "suspilne_kharkiv":109466,
 "kharkivlife":164134,
 "ihor_terekhov":5248,
-"suspilnednipro":76192,
+"suspilnednipro":76193,
 "dnepr_operativ":120683,
 "vilkul":19311,
 "suspilneodesa":85166,
-"odesa_infoo":83778,
+"odesa_infoo":83798,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50092,
-"suspilnemykolaiv":81499,
+"suspilnemykolaiv":81503,
 "suspilnepoltava":57098,
 "poltavskaODA":80120,
 "suspilnecherkasy":78504,
@@ -56,7 +56,7 @@
 "usf_army":2751,
 "ab3army":7784,
 "DeepStateUA":24337,
-"ssternenko":67848,
+"ssternenko":67849,
 "butusovplus":35882,
 "rybar":85703,
 "dva_majors":104090,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T08:10:20Z",
+"last_t":"2026-12-29T08:27:40Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -110,7 +110,8 @@
 "operatyvnohlep/251026/zaporizhzhia",
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia",
-"suspilnezaporizhzhya/66895/zaporizhzhia"
+"suspilnezaporizhzhya/66895/zaporizhzhia",
+"suspilnezaporizhzhya/66896/zaporizhzhia"
 ],
 "alerted_at":"2026-12-28T06:05:18Z",
 "updates_sent":[
@@ -392,7 +393,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T08:25:39Z",
+"last_run":"2026-12-29T08:30:26Z",
 "errors":[],
 "firms_last":"2026-12-29T07:30:39Z",
 "archive_queue":[],
@@ -1044,7 +1045,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471111
+"suspilne.media":1471116
 },
 "frontline_last":"2026-12-29T05:55:17Z",
 "geoconfirmed_last":"2026-12-29T07:40:21Z",
@@ -1055,11 +1056,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"узапоріжжівнаслідоквлучанняворожогобезпілотникапоприватномудомоволодіннюзагинулотроєлюдейдвоєжінок43та46роківатакож51річнийчоловікщечетвером":{
-"ch":"info_zp",
-"t":"2026-12-28T08:29:02+00:00",
-"region":"Zaporizhzhia"
-},
 "заступникміністразакордоннихсправкубикарлосфернандесдекоссіовідреагувавнаударисшавіннаписавусоцмережіxбатьківщинаабосмертьмипереможемотрампу":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-28T09:02:39+00:00",
@@ -1273,6 +1269,16 @@
 "такожурезультатіцієїатакипоранено53річногочоловікайомунадаютьусюнеобхіднудопомогу":{
 "ch":"zoda_gov_ua",
 "t":"2026-12-29T08:25:23+00:00",
+"region":"Zaporizhzhia"
+},
+"такожурезультатіцієїатакипоранено53річногочоловікайомунадаютьусюнеобхіднудопомогузова":{
+"ch":"info_zp",
+"t":"2026-12-29T08:25:44+00:00",
+"region":"Zaporizhzhia"
+},
+"53річнийчоловіктакождіставпораненнявнаслідокатакинашевченківськийрайонзапоріжжяповідомивтвоочільникаовасемікін":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-29T08:27:40+00:00",
 "region":"Zaporizhzhia"
 }
 },
