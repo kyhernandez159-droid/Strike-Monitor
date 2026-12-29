@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T22:45:21Z",
+"updated":"2026-12-29T22:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -71168,6 +71168,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84910",
 "text":"З Миколаєва на одещину один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T22:45:08+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108760",
+"text":"🏍 Реактивний БпЛА курсом на Бровари/Київ."
+},
+{
+"t":"2026-12-29T22:45:08+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108760",
+"text":"🏍 Реактивний БпЛА курсом на Бровари/Київ."
+},
+{
+"t":"2026-12-29T22:46:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84922",
+"text":"Реактивний на Долинське курсом на Ананьїв"
 }
 ]
 }
