@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T23:45:20Z",
+"updated":"2026-12-29T23:50:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9151,20 +9151,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42332",
 "text":"Russia has launched their massive combined missile and drone attack on Ukraine, primarily targeting Kyiv.\n\nAt least 25 ballistic missiles, Zircons, and Kh-22/32"
-},
-{
-"t":"2026-12-22T23:47:18+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107177",
-"text":"🏍 Реактивний БпЛА на Донеччині, повз Новодонецьке➡️ курсом на північ"
 },
 {
 "t":"2026-12-22T23:59:27+00:00",
@@ -71174,6 +71160,60 @@
 ],
 "url":"https://t.me/kpszsu/108771",
 "text":"🏍 Кіровоградщина: Реактивні БпЛА курсом на Компаніївку."
+},
+{
+"t":"2026-12-29T23:46:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219791",
+"text":"Реактивний завертає на Пологи"
+},
+{
+"t":"2026-12-29T23:48:45+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108772",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Малу Виску."
+},
+{
+"t":"2026-12-29T23:49:37+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108773",
+"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Деражне/Клевань."
+},
+{
+"t":"2026-12-29T23:50:25+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108774",
+"text":"🏍 Реактивні БпЛА курсом на Кременчуцьке водосховище."
 }
 ]
 }
