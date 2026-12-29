@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:55:20Z",
+"updated":"2026-12-29T17:00:33Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -134161,6 +134161,66 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"info_zp/180982/zaporizhzhia",
+"first_t":"2026-12-29T16:55:01+00:00",
+"last_t":"2026-12-29T16:55:18+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":180982,
+"t":"2026-12-29T16:55:18+00:00",
+"url":"https://t.me/info_zp/180982",
+"text":"❗️30-річну жінку поранено через ворожу атаку на Олександрівський район Запоріжжя, — ЗОВА",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
+},
+{
+"ch":"zoda_gov_ua",
+"id":70482,
+"t":"2026-12-29T16:55:01+00:00",
+"url":"https://t.me/zoda_gov_ua/70482",
+"text":"30-річну жінку поранено через ворожу атаку на Олександрівський район Запоріжжя. \n\nМедики надають усю необхідну допомогу.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+}
+}
+],
+"district":"Oleksandrivskyi",
+"loc":{
+"precision":"district",
+"name":"Олександрівський район",
+"lat":47.8221,
+"lon":35.1667
+},
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":2
+}
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:55:20Z",
+"updated":"2026-12-29T17:00:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,32 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T16:59:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214394",
-"text":"Невстановлений БпЛА на Бабурку"
-},
-{
-"t":"2026-12-22T16:59:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214395",
-"text":"Реактивні:\n1 Володимирівське\n1 Лисогірка"
 },
 {
 "t":"2026-12-22T17:01:45+00:00",
@@ -70629,6 +70603,46 @@
 ],
 "url":"https://t.me/kpszsu/108682",
 "text":"🏍 Реактивні БпЛА на півночі Київщини, курс на Житомирщину."
+},
+{
+"t":"2026-12-29T17:00:03+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219688",
+"text":"Реактивний на Новогупалівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-29T16:55:46+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108683",
+"text":"🏍 Реактивний БпЛА на Харків із заходу."
+},
+{
+"t":"2026-12-29T16:55:27+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/astrapress/135248",
+"text":"Украинский военный исполнил «Щедрик» на крыше многоэтажки в Краматорске\n\nБоец 100-й отдельной механизированной бригады ВСУ Максим с позывным Немо сыграл на синт"
 }
 ]
 }

@@ -1,20 +1,20 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219687,
+"eyes_everywhere_ua":219688,
 "operatyvnohlep":251304,
-"info_zp":180981,
+"info_zp":180983,
 "suspilnezaporizhzhya":66927,
 "yuzhny_front_ZOV":29241,
-"kpszsu":108682,
+"kpszsu":108683,
 "suspilnenews":81843,
-"astrapress":135247,
-"zoda_gov_ua":70481,
+"astrapress":135248,
+"zoda_gov_ua":70483,
 "synegubov":28992,
 "dnipropetrovskaODA":34335,
 "odeskaODA":23426,
 "VA_Kyiv":23723,
 "chernigivskaODA":33506,
-"khersonskaODA":74403,
+"khersonskaODA":74404,
 "dsns_telegram":84288,
 "Ukrenergo":5793,
 "truexanewsua":151254,
@@ -63,12 +63,12 @@
 "wargonzo":39363,
 "voenacher":100073,
 "Brigada_VARYAG":615,
-"sashakots":66736
+"sashakots":66737
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T15:57:12Z",
+"last_t":"2026-12-29T16:55:01Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -97,6 +97,7 @@
 "info_zp/180918/zaporizhzhia",
 "info_zp/180954/zaporizhzhia",
 "info_zp/180976/zaporizhzhia",
+"info_zp/180982/zaporizhzhia",
 "mod_russia/70369/region:Zaporizhzhia",
 "operatyvnohlep/250358/zaporizhzhia",
 "operatyvnohlep/250360/zaporizhzhia",
@@ -413,10 +414,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T16:55:20Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-29T17:00:33Z",
+"errors":[],
 "firms_last":"2026-12-29T16:00:52Z",
 "archive_queue":[],
 "archived":{
@@ -1071,7 +1070,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471421
+"suspilne.media":1471426
 },
 "frontline_last":"2026-12-29T11:55:23Z",
 "geoconfirmed_last":"2026-12-29T15:45:25Z",
@@ -1466,6 +1465,11 @@
 "ch":"dsns_telegram",
 "t":"2026-12-29T16:38:30+00:00",
 "region":null
+},
+"30річнужінкупораненочерезворожуатакунаолександрівськийрайонзапоріжжямедикинадаютьусюнеобхіднудопомогу":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-29T16:55:01+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
