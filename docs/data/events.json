@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:40:21Z",
+"updated":"2026-12-29T10:45:42Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132406,7 +132406,7 @@
 {
 "id":"dnipropetrovskaODA/34325/dnipro",
 "first_t":"2026-12-29T10:26:59+00:00",
-"last_t":"2026-12-29T10:29:49+00:00",
+"last_t":"2026-12-29T10:33:28Z",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -132435,6 +132435,16 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1471210,
+"t":"2026-12-29T10:33:28Z",
+"url":"https://suspilne.media/dnipro/1471210-vijska-rf-udarili-po-infrastrukturnomu-obektu-v-dniprovskomu-rajoni-troe-poranenih/",
+"text":"Війська РФ ударили по інфраструктурному об'єкту в Дніпровському районі: троє поранених. Удень 29 грудня російська армія атакувала безпілотником інфраструктурний об'єкт у Новоолександрівській громаді, що у Дніпровському районі. Травмовано трьох чоловіків",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -132443,7 +132453,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":2
+"sources":3
 }
 },
 {
