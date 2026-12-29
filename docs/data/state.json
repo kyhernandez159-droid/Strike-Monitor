@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219550,
+"eyes_everywhere_ua":219551,
 "operatyvnohlep":251167,
 "info_zp":180946,
 "suspilnezaporizhzhya":66917,
@@ -405,8 +405,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T12:35:25Z",
-"errors":[],
+"last_run":"2026-12-29T12:40:25Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T11:50:22Z",
 "archive_queue":[],
 "archived":{
