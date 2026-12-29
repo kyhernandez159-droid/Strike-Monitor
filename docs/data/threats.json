@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T06:05:20Z",
+"updated":"2026-12-29T06:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7939,44 +7939,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213825",
 "text":"Над містом локаційно чисто \n\nНевстановлений БпЛА на східних околицях Купріянівки \n\nАктивність авіації присутня в акваторії"
-},
-{
-"t":"2026-12-22T06:06:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213839",
-"text":"1 реактивний на Вільнянськ \n1 до Любимівки \n1 на Берестове"
-},
-{
-"t":"2026-12-22T06:06:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246426",
-"text":"🏍 БпЛА в бік Вільнянська"
-},
-{
-"t":"2026-12-22T06:09:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213841",
-"text":"1 реактивний курс Скворцова від Криничне \n1 від Вільнянська до Люцерни"
 },
 {
 "t":"2026-12-22T06:15:03+00:00",
@@ -68580,6 +68542,20 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83559",
 "text":"Вілкове напроти кружляє реактивний 1"
+},
+{
+"t":"2026-12-29T06:07:53+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78500",
+"text":"Японія зафіксувала поблизу своїх островів китайські та російські військові кораблі, а також ймовірний китайський безпілотник. Через це в повітря піднімали винищ"
 }
 ]
 }
