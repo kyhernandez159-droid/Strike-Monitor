@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T15:35:28Z",
+"updated":"2026-12-29T15:40:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133758,7 +133758,7 @@
 {
 "id":"suspilnezaporizhzhya/66927/zaporizhzhia",
 "first_t":"2026-12-29T15:25:19+00:00",
-"last_t":"2026-12-29T15:29:55+00:00",
+"last_t":"2026-12-29T15:39:15+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -133803,6 +133803,17 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":251276,
+"t":"2026-12-29T15:39:15+00:00",
+"url":"https://t.me/operatyvnohlep/251276",
+"text":"Повідомляють про вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":"Voznesenivskyi",
@@ -133816,7 +133827,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]
