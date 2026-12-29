@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:30:56Z",
+"updated":"2026-12-29T14:35:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8497,18 +8497,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66611",
 "text":"Знову пуск КАБ на Запоріжжя — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-22T14:34:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214181",
-"text":"Реактивний повз Марʼївку на Долинське"
 },
 {
 "t":"2026-12-22T14:35:42+00:00",
@@ -70235,6 +70223,62 @@
 ],
 "url":"https://t.me/kpszsu/108642",
 "text":"💣 КАБи на Запоріжжя та Сумщину."
+},
+{
+"t":"2026-12-29T14:32:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219630",
+"text":"Пуски КАБ з-під Молочанська в напрямку Комишувахи"
+},
+{
+"t":"2026-12-29T14:32:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251240",
+"text":"Ще КАБи з району Молочанська на Комишуваху/Зарічне"
+},
+{
+"t":"2026-12-29T14:30:50+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108644",
+"text":"🏍 Реактивний БпЛА курсом на Житомир з північно-східного напрямку."
+},
+{
+"t":"2026-12-29T14:34:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108645",
+"text":"🛵 Запоріжжя: БпЛА з півдня"
 }
 ]
 }
