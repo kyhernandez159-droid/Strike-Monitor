@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:20:22Z",
+"updated":"2026-12-29T14:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8427,74 +8427,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246721",
 "text":"Ще група КАБів на Запоріжжя"
-},
-{
-"t":"2026-12-22T14:22:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246723",
-"text":"Акустика БпЛА Гортоп"
-},
-{
-"t":"2026-12-22T14:23:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/info_zp/180065",
-"text":"❗️летять КАБ"
-},
-{
-"t":"2026-12-22T14:23:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214161",
-"text":"Невстановлений БпЛА на Зелений Яр"
-},
-{
-"t":"2026-12-22T14:24:41+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214164",
-"text":"Зʼявився реактивний повз Марʼївку на Дніпропетровщину"
-},
-{
-"t":"2026-12-22T14:24:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/246726",
-"text":"1 КАБ полетів на Виводове"
 },
 {
 "t":"2026-12-22T14:27:22+00:00",
@@ -70165,6 +70097,118 @@
 ],
 "url":"https://t.me/kpszsu/108637",
 "text":"🏍 Київщина: реактивний БпЛА в напрямку н.п.Васильків"
+},
+{
+"t":"2026-12-29T14:22:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219617",
+"text":"Невстановлений БпЛА на Кушугум"
+},
+{
+"t":"2026-12-29T14:24:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219620",
+"text":"Пуски КАБів з-під Токмаку \nКурс Комишуваха"
+},
+{
+"t":"2026-12-29T14:22:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251230",
+"text":"«Молнія» над руслом між Гребним каналом та Розумівкою"
+},
+{
+"t":"2026-12-29T14:19:50+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108638",
+"text":"🏍 Київщина: реактивний БпЛА в напрямку н.п.Чабани"
+},
+{
+"t":"2026-12-29T14:21:43+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108639",
+"text":"🏍 Київ: реактивний БпЛА на Нижні Сади"
+},
+{
+"t":"2026-12-29T14:22:28+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108640",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-29T14:23:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108641",
+"text":"🛵 Запоріжжя: БпЛА з півдня"
+},
+{
+"t":"2026-12-29T14:20:45+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/VA_Kyiv/23722",
+"text":"🇷🇴 Сьогодні є рішення Румунії про внесок на 56 мільйонів євро у програму PURL. \n\nЩойно говорив із Нікушором Даном і подякував пану Президенту, уряду та всій Рум"
 }
 ]
 }
