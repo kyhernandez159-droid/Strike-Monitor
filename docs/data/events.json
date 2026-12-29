@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:00:32Z",
+"updated":"2026-12-29T10:05:19Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132047,7 +132047,7 @@
 {
 "id":"suspilnezaporizhzhya/66906/zaporizhzhia",
 "first_t":"2026-12-29T09:56:03+00:00",
-"last_t":"2026-12-29T10:00:22+00:00",
+"last_t":"2026-12-29T10:00:34+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -132092,6 +132092,22 @@
 "lat":47.8389,
 "lon":35.1235
 }
+},
+{
+"ch":"operatyvnohlep",
+"id":251112,
+"t":"2026-12-29T10:00:34+00:00",
+"url":"https://t.me/operatyvnohlep/251112",
+"text":"Наразі відомо про 2 поранених у Вознесенівському районі\n\nЧоловіка госпіталізовано у тяжкому стані. 47-річна жінка отримала уламкові поранення та контузію.\n\nПід завалами може бути одна людина – ЗОВА\n\n@prozaporizhzhia",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vAFi0m7gOy6uQUUWu6HRwuuS92IWXbq865JXHXRJ8yCEW7XYupLTW4AQ7ly-sCFISRuyAgrMPMxDH-CyZ9bBkmgtmOJhdO2vIWs_9CF3bBtKP6QTwbodZnCBcQxAFvQNhFHN-0_mkWq95Zk2ptfN1ZaGL5SjB9AQRmVj4ZlQSAbmqplilC-Ox8RMEGqwpAMFKYQRClPtI_8u99DSZkZi106e67YGiSb9ynjzlc1xA23yypYmL70NJH9zLS7aHxa7oCSVrXrFsFTjupF-rrJJF3RIUg8bzGnHtmnK1K0xMrHJgCAa26s8UBbNtDeOe0MOZV3q7VqLePnVM2icIY9_aA.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 }
 ],
 "district":"Voznesenivskyi",
@@ -132105,7 +132121,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 }
 ]

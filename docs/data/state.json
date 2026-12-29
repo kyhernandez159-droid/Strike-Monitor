@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219469,
-"operatyvnohlep":251111,
+"eyes_everywhere_ua":219475,
+"operatyvnohlep":251119,
 "info_zp":180917,
 "suspilnezaporizhzhya":66906,
 "yuzhny_front_ZOV":29235,
@@ -19,7 +19,7 @@
 "Ukrenergo":5791,
 "truexanewsua":151240,
 "monitorwarr":44495,
-"mod_russia":70373,
+"mod_russia":70374,
 "opershtab23":17373,
 "gusev_36":8337,
 "exilenova_plus":36515,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120687,
 "vilkul":19311,
 "suspilneodesa":85168,
-"odesa_infoo":83963,
+"odesa_infoo":83978,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50092,
 "suspilnemykolaiv":81504,
@@ -50,8 +50,8 @@
 "Sumy_news_ODA":46266,
 "VadymFilashkin":20397,
 "suspilnedonbas":48152,
-"vchasnoua":167072,
-"kirovohradskaODA":55199,
+"vchasnoua":167075,
+"kirovohradskaODA":55204,
 "robert_magyar":3097,
 "usf_army":2752,
 "ab3army":7785,
@@ -398,7 +398,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T10:00:32Z",
+"last_run":"2026-12-29T10:05:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1366,6 +1366,11 @@
 "наразівідомопро2пораненихчоловікагоспіталізованоутяжкомустані47річнажінкаотрималауламковіпораненнятаконтузіюпідзаваламиможебутиодналюдинатри":{
 "ch":"zoda_gov_ua",
 "t":"2026-12-29T09:56:03+00:00",
+"region":"Zaporizhzhia"
+},
+"наразівідомопро2пораненихувознесенівськомурайонічоловікагоспіталізованоутяжкомустані47річнажінкаотрималауламковіпораненнятаконтузіюпідзавала":{
+"ch":"operatyvnohlep",
+"t":"2026-12-29T10:00:34+00:00",
 "region":"Zaporizhzhia"
 }
 },
