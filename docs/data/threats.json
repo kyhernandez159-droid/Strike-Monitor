@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:45:24Z",
+"updated":"2026-12-29T11:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,32 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:46:39+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79386",
-"text":"Ситуація така\nОдин реактивний \nОдин звичайний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-22T11:47:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214050",
-"text":"Канівське фпв. Високо."
 },
 {
 "t":"2026-12-22T11:50:35+00:00",
@@ -70665,6 +70639,62 @@
 ],
 "url":"https://t.me/kpszsu/108609",
 "text":"🛵 БпЛА курсом на Суми з півночі"
+},
+{
+"t":"2026-12-29T11:46:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219541",
+"text":"БпЛА над Пісками"
+},
+{
+"t":"2026-12-29T11:45:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251156",
+"text":"На Смоляне \n\nНад Хортицьким все ще є акустика FPV, ймовірно «Молнія» скинула"
+},
+{
+"t":"2026-12-29T11:45:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251157",
+"text":"Ще «Молнія» над руслом між гребним Гребним та Розумівкою"
+},
+{
+"t":"2026-12-29T11:48:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251160",
+"text":"Акустика FPV Вирва"
 }
 ]
 }
