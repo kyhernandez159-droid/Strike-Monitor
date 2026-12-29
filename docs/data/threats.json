@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T13:35:34Z",
+"updated":"2026-12-29T13:40:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8329,90 +8329,6 @@
 ],
 "url":"https://t.me/kpszsu/107002",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T13:38:25+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163815",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-22T13:38:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214120",
-"text":"Молнія над Біленьким."
-},
-{
-"t":"2026-12-22T13:39:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/eyes_everywhere_ua/214121",
-"text":"Загроза балістики."
-},
-{
-"t":"2026-12-22T13:39:32+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107007",
-"text":"🏍 Реактивний БпЛА на півдні Київщини, курс на Вінниччину.\n🏍 Реактивний БпЛА на південь Миколаївщини, курс на північ."
-},
-{
-"t":"2026-12-22T13:39:32+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107007",
-"text":"🏍 Реактивний БпЛА на півдні Київщини, курс на Вінниччину.\n🏍 Реактивний БпЛА на південь Миколаївщини, курс на північ."
-},
-{
-"t":"2026-12-22T13:40:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107008",
-"text":"🛵 БпЛА в напрямку Запоріжжя з півдня."
 },
 {
 "t":"2026-12-22T13:40:48+00:00",
@@ -70201,6 +70117,62 @@
 ],
 "url":"https://t.me/kpszsu/108627",
 "text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-29T13:37:52+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251213",
+"text":"Авіація кидає КАБи на перетин Донеччини та Дніпропетровщини, на це червоний рівень дали"
+},
+{
+"t":"2026-12-29T13:37:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251213",
+"text":"Авіація кидає КАБи на перетин Донеччини та Дніпропетровщини, на це червоний рівень дали"
+},
+{
+"t":"2026-12-29T13:37:08+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108628",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Коростень."
+},
+{
+"t":"2026-12-29T13:37:38+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108629",
+"text":"💣 КАБи на Дніпропетровщину"
 }
 ]
 }
