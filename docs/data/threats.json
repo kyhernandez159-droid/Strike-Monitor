@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:05:21Z",
+"updated":"2026-12-29T07:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7953,48 +7953,6 @@
 ],
 "url":"https://t.me/kpszsu/106933",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T07:05:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246448",
-"text":"Невстановлений БпЛА курсом на Розумівку"
-},
-{
-"t":"2026-12-22T07:05:46+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66589",
-"text":"Запоріжжя: ударний БпЛА над містом, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-22T07:08:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246449",
-"text":"Автовокзал – уважно по FPV"
 },
 {
 "t":"2026-12-22T07:13:08+00:00",
@@ -68776,6 +68734,60 @@
 ],
 "url":"https://t.me/kpszsu/108534",
 "text":"🛵 БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-29T07:05:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219318",
+"text":"КАБи далі на Щасливе/ Кущове"
+},
+{
+"t":"2026-12-29T07:05:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219319",
+"text":"Кушугум фпв"
+},
+{
+"t":"2026-12-29T07:06:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219320",
+"text":"Реактивний від ТОТ Мирне курс Верхні Криниці"
+},
+{
+"t":"2026-12-29T07:08:50+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108535",
+"text":"💣 КАБи на Донеччину"
 }
 ]
 }
