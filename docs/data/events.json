@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:50:21Z",
+"updated":"2026-12-29T19:55:19Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135183,11 +135183,25 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":135281,
+"t":"2026-12-29T19:50:35+00:00",
+"url":"https://t.me/astrapress/135281",
+"text":"Еще двое пострадавших в Запорожье в результате российской атаки, — ОВА\n\nТакже увеличилось число погибших — до двух. Спасатели извлекли из-под завалов 66-летнюю женщину.",
+"role":"russia",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"dsns_telegram/84297/kharkiv",
