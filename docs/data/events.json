@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:10:26Z",
+"updated":"2026-12-29T11:15:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132692,7 +132692,7 @@
 {
 "id":"operatyvnohlep/251142/zaporizhzhia",
 "first_t":"2026-12-29T11:07:00+00:00",
-"last_t":"2026-12-29T11:09:28+00:00",
+"last_t":"2026-12-29T11:11:21+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -132760,6 +132760,22 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/UY1KTkTc0MFYJlOK3Pg0insHMINodScsi519_woWTr0EBPRORcW4qZyDeetm9o2rBblmSGh0IOSjxa7MGVVVPPH0jMXJ-McRMLnEmWSKxhOKGGlWLc7bvs_3I-pI-4NwNpLLB1FLr-fz6iwdfKKv9qeLCqfuepnS9Nfw9JB_ICHAF7gpWEiL42fJEoHuwOwXh8_ALUsGu1gmPokzQL8mrdTjPhAe-3ZS-oRR4Zmp2YOhPcZlIs9RyPJgGrHMjRpFBl9Wgw5As52Y3yqaQYCVWfE7auKI5KIYA1xjOW8Yoi6f3r_Z_6-ZYAk3c-98OY7NkWDPc8bY8VhDcs2fUZehgw.jpg",
 "followup":true
+},
+{
+"ch":"info_zp",
+"id":180929,
+"t":"2026-12-29T11:11:21+00:00",
+"url":"https://t.me/info_zp/180929",
+"text":"❗ росіяни атакували АЗС у Вознесенівському районі Запоріжжя. \n\nПосеред дня. По центру міста. Тому вкотре закликаю – звертайте увагу на повітряну тривогу та дбайте про свою безпеку. \n\nГорять легкові автівки та бензовоз. Наразі інформація про поранених не надходила, - ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/CQkNE0pF40Wrhy6ZGX0AOtXWPryBznQZhdo2pJpx1xjWJ1giMeS__9_-YWR9vhHXNTL5_y7iUxcFgL-cnDqsbmdt4nQSFM9nApIRZCsYfxh7WxkmbCGZutO3GFywvlEsAfKIyvspEtajT4I7KxNag2cKfDo4LOyzAnCh-OUWIe1fmQhJ_1lJYa_fbvRFvKbY2Uutlk59TN6NU7znbMgZhRQ-Wb2f6erbhnkW6ReqLBMtsHzUal8C4eZtUGV4A-IBjU6mBDvhGlyRSNekhBuqrzmiRLATYAzkSnUckr6tqMcv981lPcOR33jCjchBWygCOd40lipwWMgrcWjZXkqJnw.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 }
 ],
 "district":"Voznesenivskyi",
@@ -132774,7 +132790,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 }
 },
 {
