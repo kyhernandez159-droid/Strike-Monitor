@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T01:30:32Z",
+"updated":"2026-12-29T01:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68362,6 +68362,34 @@
 ],
 "url":"https://t.me/kpszsu/108501",
 "text":"🏍 Реактивний БпЛА у напрямку м. Запоріжжя з північного сходу."
+},
+{
+"t":"2026-12-29T01:34:46+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8337",
+"text":"Отбой ракетной опасности в регионе!"
+},
+{
+"t":"2026-12-29T01:32:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164124",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
