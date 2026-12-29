@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:35:21Z",
+"updated":"2026-12-29T11:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,48 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:35:31+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81226",
-"text":"Реактивні БпЛА на південь області з акваторії Чорного моря — Повітряні сили ЗСУ"
-},
-{
-"t":"2026-12-22T11:36:13+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106982",
-"text":"🛵 Харківщина: ударні БпЛА на Лиманівку зі сходу"
-},
-{
-"t":"2026-12-22T11:40:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214049",
-"text":"Повз Балабине фпв на піски\nСонячна підстанція\n... \nПопередньо мінус. Уважно"
 },
 {
 "t":"2026-12-22T11:40:30+00:00",
@@ -70691,6 +70649,34 @@
 ],
 "url":"https://t.me/kpszsu/108608",
 "text":"🏍 Одещина: Реактивний БпЛА курсом на Арциз."
+},
+{
+"t":"2026-12-29T11:37:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251147",
+"text":"Пішов на НХ\n\n+ ще «Молнія» руслом на Гребний, Піски/Космос – уважно по FPV"
+},
+{
+"t":"2026-12-29T11:38:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180940",
+"text":"❗ БпЛА над містом"
 }
 ]
 }
