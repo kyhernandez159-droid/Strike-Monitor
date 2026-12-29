@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T20:50:21Z",
+"updated":"2026-12-29T20:55:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8707,146 +8707,6 @@
 ],
 "url":"https://t.me/kpszsu/107131",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T20:52:05+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kharkivlife/163834",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-22T20:52:17+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247270",
-"text":"Балістика на Київ"
-},
-{
-"t":"2026-12-22T20:52:28+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107138",
-"text":"Ракети на Сумщину"
-},
-{
-"t":"2026-12-22T20:52:34+00:00",
-"region":"Kursk",
-"country":"RU",
-"city":null,
-"lat":51.5,
-"lon":36.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44312",
-"text":"Загроза балістики з Курська."
-},
-{
-"t":"2026-12-22T20:52:59+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150941",
-"text":"Ракети на Київ/область! Це балістика."
-},
-{
-"t":"2026-12-22T20:53:22+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107139",
-"text":"🚀Балістична ракета на Київ"
-},
-{
-"t":"2026-12-22T20:54:04+00:00",
-"region":"Kursk",
-"country":"RU",
-"city":null,
-"lat":51.5,
-"lon":36.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44314",
-"text":"Ще вихід балістики з Курська."
-},
-{
-"t":"2026-12-22T20:54:41+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107140",
-"text":"🚀Ще балістичні ракета на Київ через Чернігівщину"
-},
-{
-"t":"2026-12-22T20:54:41+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107140",
-"text":"🚀Ще балістичні ракета на Київ через Чернігівщину"
-},
-{
-"t":"2026-12-22T20:55:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/214787",
-"text":"Загроза КАБ"
 },
 {
 "t":"2026-12-22T20:55:27+00:00",
@@ -71476,6 +71336,86 @@
 ],
 "url":"https://t.me/kpszsu/108729",
 "text":"🏍 Вінниччина: Реактивний БпЛА курсом на Глухівці."
+},
+{
+"t":"2026-12-29T20:52:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219757",
+"text":"Ще два Реактивных з Донечини на Гуляйполе"
+},
+{
+"t":"2026-12-29T20:50:34+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108730",
+"text":"🏍 Одещина: Реактивні БпЛА курсом на Арциз, Біляївку."
+},
+{
+"t":"2026-12-29T20:51:12+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108731",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Широке."
+},
+{
+"t":"2026-12-29T20:51:43+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108732",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Куликівку."
+},
+{
+"t":"2026-12-29T20:53:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84787",
+"text":"НАГАДУВАННЯ ЇХ ДВА АРЦИЗ 1 \nЩЕРБАНКА 1, РЕАКТИВНІ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T20:55:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/167114",
+"text":"💥Українські захисники знищили ворожий ударний дрон, який прямував у бік Запоріжжя\n\nВідео бойової роботи оприлюднили воїни 61-ї ОМБр. Безпілотник вдалося уразити"
 }
 ]
 }
