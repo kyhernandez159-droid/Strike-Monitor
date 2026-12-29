@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:15:23Z",
+"updated":"2026-12-29T07:20:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126375,7 +126375,7 @@
 "text":"Ворог завдав масованих ударів по цивільній інфраструктурі Одещини.\n\nВнаслідок ворожої атаки сталося влучання в 4-поверховий житловий будинок. Зруйновано дах і верхній поверх будівлі. Мешканців евакуйовано, постраждалих немає. \n\nТакож пошкоджено ще три приватних будинки. Зруйновано дахи, фасади та скління. Постраждалих немає. На місці працюють всі служби, жильців евакуйовано. \n\nПравоохоронці фіксую",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/SNIgnXrpLeUBiyyzdl5aGuFFsFLzduDSIfwax-N7th5OPufRKRxMe4pA2waUSsJZtF2MaxPqfD7qfE0bLOzNz9Ep2fodz6D_WQjqzk21QQP-heaBIu4tHYvO5-k1bu92sl3yZ0r0OBl2Yvj5Xcg8RaqMz_MicasyIRGP0HxM6OKHXQC4-g3nhLMYETBQdxSKyMMQJpwbJ-nbsW2oNyR7xCDVA75jmktytpuR_TFDp2_x7A8trQCYjxc8_M9HMp2PQu63kKYYKMVRkSAqPfeU5QzhTYY5uvaz9kijTLu5JQp37TyNZnf23kLma1D299idjI8GEkd_8gk650Caoc8o_g.jpg"
+"thumb":"https://cdn4.telesco.pe/file/fDS2niQq9AlvtvWLGQc-obF92d3sCo3Gv4aLzzWHpvbjaJK3DP4V2ebAae1EOMPpyDOBA8U4w0ngG_rAjrO2ApqcWDZPLPE5243gx4rQBnDrg9b31Lme1QnsVngxLqbBtuRUsImfBotN8K4v7v9FrfHtkQLIyAPvWXK7bO46f_dPvoDCDtysg6zhAr52BbQ3_uK3EnJNTnRF9HgmSw4Wy0XuDTQx6UxDuT8hgJbFauPp7-GGSeL1CUkUod8zwvzBnebNQVsps-BPYOeytBMuoOKlEaDvfm3NBTKkHDIBUSqFjb_mtUxp97bjG_u9fm6hkn9eEmf7wce5M-YSX4kYwQ.jpg"
 },
 {
 "ch":"suspilneodesa",
@@ -130839,6 +130839,59 @@
 "official":[
 "dsns_telegram"
 ]
+}
+},
+{
+"id":"operatyvnohlep/251026/zaporizhzhia",
+"first_t":"2026-12-29T07:16:05+00:00",
+"last_t":"2026-12-29T07:17:21+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":251026,
+"t":"2026-12-29T07:16:05+00:00",
+"url":"https://t.me/operatyvnohlep/251026",
+"text":"Задимлення внаслідок атаки в одному з районів Запоріжжя \n\n@operatyvnohlep",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/WZNRMqAxjDJkxtvfDJaj0v0kGStNDWygIh7nWERxqrCq30mIoqOM_EeTn1dmXzZ_z5DpbjtroundFNtGfhzJEegAwB-NLm33_x-e5MMwPottYndgsRIQjP9Ok0dM2o7XQVVaTlb-NOaQ47eahHpzCHdwIY_Lu-XKNsDEjeZzXHf9oInkgWt9qua1iJ2HLbk9_2GIrA7ooR2Pdu2uc9Tm8zhpv3PrjB-5sL0uu2Vxn1NH_Z4zl2PiTKMavo7pCJ4Hd9rZIb3HSDra5RlpkM3vJUkqs8oNxzXgWSuy5lkvhoKy08pEhgh-cOyEkro-VuuhMmh0Jx9PqsuSkjzTy6jtPw.jpg"
+},
+{
+"ch":"info_zp",
+"id":180883,
+"t":"2026-12-29T07:17:21+00:00",
+"url":"https://t.me/info_zp/180883",
+"text":"Ворог атакував Шевченківський район Запоріжжя.\n\nУнаслідок обстрілу пошкоджено приватні житлові будинки. На місці виникла пожежа, — ЗОВА\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/V6TiKOVqdyU-TsHyox-lkTl6EWNZdAZCSb3l3XpEAvS-FSU5ESFnPmFep7RiwvDk0dX4NqfSC7pAT8H9wb_l-cSc9VYva6sTsFKvKNUEFYQvnrSY-mLb7L7CsZKvrhSBRrGpsE71bofddUou2o-mwEhge1hkK-R9j0o5uL2b8CESdUVXcUHjPlezxgCtcUPuahA1j_X9zfEp2lqtl5m4MhP9fFg-Eho30kZ3ONT4l0xBsSQjgcxNe69BFfAtQWEOq7YlSE68W6-MO55YZcsY1lJdzLAG6wwMtv3i8qQdewKrxPLRxKfUGTSNGYMyDCuQhPDHpzvx9ehgoJvOBcU2Qg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+}
+],
+"district":"Shevchenkivskyi",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+},
+"confirm":{
+"sources":2
 }
 }
 ]
