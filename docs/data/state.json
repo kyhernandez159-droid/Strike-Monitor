@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219458,
-"operatyvnohlep":251106,
-"info_zp":180912,
-"suspilnezaporizhzhya":66905,
+"eyes_everywhere_ua":219469,
+"operatyvnohlep":251111,
+"info_zp":180917,
+"suspilnezaporizhzhya":66906,
 "yuzhny_front_ZOV":29235,
-"kpszsu":108585,
+"kpszsu":108587,
 "suspilnenews":81822,
 "astrapress":135221,
-"zoda_gov_ua":70456,
+"zoda_gov_ua":70457,
 "synegubov":28992,
 "dnipropetrovskaODA":34322,
 "odeskaODA":23424,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120687,
 "vilkul":19311,
 "suspilneodesa":85168,
-"odesa_infoo":83960,
+"odesa_infoo":83963,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50092,
 "suspilnemykolaiv":81504,
@@ -40,11 +40,11 @@
 "poltavskaODA":80122,
 "suspilnecherkasy":78505,
 "suspilnekherson":85978,
-"suspilnelviv":30987,
+"suspilnelviv":30988,
 "belgorod01":107083,
 "kurskadm":114832,
 "ivan_fedorov_zp":49592,
-"prozaporizhzhia":5777,
+"prozaporizhzhia":5778,
 "AMK_Mapping":42760,
 "GeneralStaffZSU":43313,
 "Sumy_news_ODA":46266,
@@ -54,7 +54,7 @@
 "kirovohradskaODA":55199,
 "robert_magyar":3097,
 "usf_army":2752,
-"ab3army":7784,
+"ab3army":7785,
 "DeepStateUA":24337,
 "ssternenko":67852,
 "butusovplus":35884,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T09:36:43Z",
+"last_t":"2026-12-29T09:56:03Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -115,7 +115,8 @@
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia",
 "suspilnezaporizhzhya/66895/zaporizhzhia",
-"suspilnezaporizhzhya/66896/zaporizhzhia"
+"suspilnezaporizhzhya/66896/zaporizhzhia",
+"suspilnezaporizhzhya/66906/zaporizhzhia"
 ],
 "alerted_at":"2026-12-28T06:05:18Z",
 "updates_sent":[
@@ -397,7 +398,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T09:55:21Z",
+"last_run":"2026-12-29T10:00:32Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1355,6 +1356,16 @@
 "уміськійрадіпоказалинаслідкиатакипогуртожиткуувознесенівськомурайонізапоріжжявідеоміськарада":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-29T09:50:59+00:00",
+"region":"Zaporizhzhia"
+},
+"двоєлюдейпораненівнаслідокатакипогуртожиткуповідомивтвоочільникаовамихайлосемікінчоловікагоспіталізованоутяжкомустані47річнажінкаотрималаула":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-29T09:59:26+00:00",
+"region":"Zaporizhzhia"
+},
+"наразівідомопро2пораненихчоловікагоспіталізованоутяжкомустані47річнажінкаотрималауламковіпораненнятаконтузіюпідзаваламиможебутиодналюдинатри":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-29T09:56:03+00:00",
 "region":"Zaporizhzhia"
 }
 },

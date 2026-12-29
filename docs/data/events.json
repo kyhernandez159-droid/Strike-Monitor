@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:55:21Z",
+"updated":"2026-12-29T10:00:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132043,6 +132043,70 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66906/zaporizhzhia",
+"first_t":"2026-12-29T09:56:03+00:00",
+"last_t":"2026-12-29T10:00:22+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66906,
+"t":"2026-12-29T09:59:26+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66906",
+"text":"Двоє людей поранені внаслідок атаки по гуртожитку, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nЧоловіка госпіталізовано у тяжкому стані. 47-річна жінка отримала уламкові поранення та контузію.\n\nПід завалами може бути одна людина. \n\nТривають пошуково-рятувальні роботи.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/mqlylryyGCM7FJ_45BRNKF_1lalYK_w7PRIlzTjFdWe6cX46_7ljFXTXT-8XTjLRoq7r6seP0ZOaoEiiJ42mgi6hwmowbiWhHHfBhWPVpegVq2VVj6dY9VstDhg9MKjC_yKTe0xwycozhhz5EX_Urg8zF_vJpDDnTnkbUlxS-6Ico3V9RBQbn56hADXG0sYqYTH9GURICi7ctYnSniGK8in5SCos-l547KQlbzYRJUn1wEfHkXCe7MvR6epx9W1-8ncdMJomoERw5O6dsR0elMahLamQtqs9meLteb3UsPzQ8VXc8J8xTHW89yEQk4cHQfZAMu8c8qLEdgOk4hATHw.jpg"
+},
+{
+"ch":"zoda_gov_ua",
+"id":70457,
+"t":"2026-12-29T09:56:03+00:00",
+"url":"https://t.me/zoda_gov_ua/70457",
+"text":"Наразі відомо про 2 поранених. \n\nЧоловіка госпіталізовано у тяжкому стані. 47-річна жінка отримала уламкові поранення та контузію.\n\nПід завалами може бути одна людина. \n\nТривають пошуково-рятувальні роботи.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/eoEMj_DLuN-hj2GFwV4Pu7AMY9L_majBtZEYG5_i3yjLq6b1WYTZ9BTXIQfH2n104uR-6s_lLcwB3MWdNiDbSL4s-Hbb0ImNKFWs2Xq6AUJEDGvqr_BSwSWtnBMZOKk5dfFekxcoYHEL0euf8BjawMyAyz-o4SVlhcL2u5zt7fFefWLXxoFyxMf4nub75JIVZDyBjHbZZq738ihSuo2a-nQKX3xXVXpufRpRTpLFffD2y9iOmcV8ENrMYcWOXh05ZCokb6A3DHyzJ537po55lNfCRyOVnbagVSXo7SIHVEd-bPdvhi3bgf5nQIhFWIa2c6dGardw3EIW57hmDfh4BQ.jpg"
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5778,
+"t":"2026-12-29T10:00:22+00:00",
+"url":"https://t.me/ProZaporizhzhia/5778",
+"text":"Наразі відомо про 2 поранених у Вознесенівському районі\n\nЧоловіка госпіталізовано у тяжкому стані. 47-річна жінка отримала уламкові поранення та контузію.\n\nПід завалами може бути одна людина – ЗОВА\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/koCiHg62U3ybrpptoak3xOyvKSFKCDmPpiVnn-Hflsg-fCkE0KiuiO9mOCvz1_NwL0FKI4_noTYRZuRspWVWI4XOFXEL35x5fT3jzyJT-9pP68tbELApbtUQoFcKoDaCR4hpSxVXIJPd7S1jIQwNKoMGNJABcRKzAQyb4jNC5dKWr88aqBd9LOGg7TB70t8M-QpcxQR44tvXcpOToSxZxBjdD6kCQ5cbtP0Yi5ggCAX0FPAGCofSGte23b_voCmjdQrqf4mJb8NBay7utJp-0qPpir_SA39EpB1LILZCNiUM3LA6P_NiOEMIwsVv0SFRj6CodFchVJko3xlwlgFN3g.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
+}
+],
+"district":"Voznesenivskyi",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":3
+}
 }
 ]
 }

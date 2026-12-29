@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:55:21Z",
+"updated":"2026-12-29T10:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70047,6 +70047,62 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109470",
 "text":"БпЛА курсом на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-29T09:58:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219465",
+"text":"1 КАБ на Криничне \n1 КАБ на Любимівку"
+},
+{
+"t":"2026-12-29T09:58:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251109",
+"text":"КАБи летять на Любимівку"
+},
+{
+"t":"2026-12-29T09:55:03+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108586",
+"text":"🛵 БпЛА курсом на Харків з півночі"
+},
+{
+"t":"2026-12-29T09:59:50+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108587",
+"text":"💣 КАБи курсом на Дніпропетровщину."
 }
 ]
 }
