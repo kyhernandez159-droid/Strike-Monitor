@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:05:20Z",
+"updated":"2026-12-29T14:10:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8329,46 +8329,6 @@
 ],
 "url":"https://t.me/kpszsu/107002",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T14:09:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214137",
-"text":"Невстановлений БпЛА в районі Степного"
-},
-{
-"t":"2026-12-22T14:09:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246705",
-"text":"«Молнія» на карʼєри"
-},
-{
-"t":"2026-12-22T14:09:54+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214141",
-"text":"Новий реактивний на Новомиколаївку від Чаплиного, Дніпропетровщина"
 },
 {
 "t":"2026-12-22T14:11:28+00:00",
@@ -70189,6 +70149,34 @@
 ],
 "url":"https://t.me/vchasnoua/167091",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2026-12-29T14:07:09+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108634",
+"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Баштанку"
+},
+{
+"t":"2026-12-29T14:08:06+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81508",
+"text":"Реактивний БпЛА курсом на Баштанку — Повітряни сили ЗСУ"
 }
 ]
 }
