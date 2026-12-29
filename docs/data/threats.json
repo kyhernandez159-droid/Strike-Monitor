@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:35:22Z",
+"updated":"2026-12-29T14:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70279,6 +70279,48 @@
 ],
 "url":"https://t.me/kpszsu/108645",
 "text":"🛵 Запоріжжя: БпЛА з півдня"
+},
+{
+"t":"2026-12-29T14:36:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219631",
+"text":"КАБи пролітають ТОТ Степове курс Веселянка"
+},
+{
+"t":"2026-12-29T14:35:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251242",
+"text":"Ці КАБи пройшли ЛБЗ курсом на Веселянку/Новоолександрівку"
+},
+{
+"t":"2026-12-29T14:37:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251243",
+"text":"КАБи повз Юліївку на Шевченківське"
 }
 ]
 }
