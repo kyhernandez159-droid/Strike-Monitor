@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T15:55:24Z",
+"updated":"2026-12-29T16:00:52Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8553,34 +8553,6 @@
 ],
 "url":"https://t.me/kpszsu/107034",
 "text":"💣 КАБи на схід Харківщини та Донеччину."
-},
-{
-"t":"2026-12-22T15:59:39+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107035",
-"text":"🏍 Реактивний БпЛА  на Боярку/Київ."
-},
-{
-"t":"2026-12-22T16:00:19+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23545",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 },
 {
 "t":"2026-12-22T16:06:42+00:00",
@@ -70491,6 +70463,48 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84307",
 "text":"Приморская реактивный 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T15:58:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219672",
+"text":"Невстановлений БпЛА Лежине"
+},
+{
+"t":"2026-12-29T15:59:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251286",
+"text":"Ще «Молнія» на Степне/Лежине"
+},
+{
+"t":"2026-12-29T15:59:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108670",
+"text":"🏍 Реактивний БпЛА на південь Одещини з моря."
 }
 ]
 }
