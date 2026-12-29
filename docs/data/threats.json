@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T18:55:31Z",
+"updated":"2026-12-29T19:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,48 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T18:56:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107114",
-"text":"🏍 Реактивні БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-22T18:57:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66635",
-"text":"Реактивні БпЛА над Запоріжжям — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-22T18:59:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247140",
-"text":"«Молнія» на Космос, «Ланцет» на Новотаврійське"
 },
 {
 "t":"2026-12-22T19:04:41+00:00",
@@ -70771,6 +70729,76 @@
 ],
 "url":"https://t.me/kpszsu/108706",
 "text":"🏍 Миколаївщина: реактивні БпЛА з південного заходу курсом на Єланець, реактивні БпЛА зі сходу курсом на Ольшанське"
+},
+{
+"t":"2026-12-29T18:55:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219715",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-29T18:55:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251342",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-29T18:55:49+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108708",
+"text":"🏍 Житомирщина: реактивний БпЛА з північного сходу курсом на Коростень"
+},
+{
+"t":"2026-12-29T18:58:36+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108709",
+"text":"🏍 Миколаївщина: реактивні БпЛА південніше Ольшанського західним курсом на Одещину"
+},
+{
+"t":"2026-12-29T18:58:36+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108709",
+"text":"🏍 Миколаївщина: реактивні БпЛА південніше Ольшанського західним курсом на Одещину"
 }
 ]
 }
