@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T18:35:18Z",
+"updated":"2026-12-29T18:40:42Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -134898,7 +134898,7 @@
 {
 "id":"suspilnesumy/50098/region:Sumy",
 "first_t":"2026-12-29T18:29:48+00:00",
-"last_t":"2026-12-29T18:29:48+00:00",
+"last_t":"2026-12-29T18:37:16Z",
 "place_key":"region:Sumy",
 "city":null,
 "region":"Sumy",
@@ -134917,11 +134917,23 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilne.media",
+"id":1471459,
+"t":"2026-12-29T18:37:16Z",
+"url":"https://suspilne.media/sumy/1471459-rosia-udarila-po-zupinci-u-velikocerneccinskomu-starostati-dvoe-ludej-poraneni/",
+"text":"Росія ударила по зупинці у Великочернеччинському старостаті — двоє людей поранені. Увечері 29 грудня Росія ударила по зупинці у Великочернеччинському старостату в Сумській громаді — двоє чоловіків поранені. Один із них у реанімації",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"mod_russia/70386/dnipro",
