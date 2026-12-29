@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:30:30Z",
+"updated":"2026-12-29T10:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70279,6 +70279,62 @@
 ],
 "url":"https://t.me/vchasnoua/167076",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2026-12-29T10:30:05+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108590",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Русанівку."
+},
+{
+"t":"2026-12-29T10:30:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108591",
+"text":"🏍 Запоріжжя: Реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-29T10:32:03+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108592",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Чабани"
+},
+{
+"t":"2026-12-29T10:34:19+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108593",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Русанівку."
 }
 ]
 }
