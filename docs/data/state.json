@@ -18,7 +18,7 @@
 "dsns_telegram":84297,
 "Ukrenergo":5794,
 "truexanewsua":151270,
-"monitorwarr":44517,
+"monitorwarr":44518,
 "mod_russia":70387,
 "opershtab23":17373,
 "gusev_36":8341,
@@ -26,13 +26,13 @@
 "bazabazon":52104,
 "shot_shot":103733,
 "suspilne_kharkiv":109504,
-"kharkivlife":164173,
+"kharkivlife":164174,
 "ihor_terekhov":5251,
 "suspilnednipro":76224,
 "dnepr_operativ":120733,
 "vilkul":19313,
 "suspilneodesa":85204,
-"odesa_infoo":84970,
+"odesa_infoo":84971,
 "vitaliy_klitschko":8592,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
@@ -61,7 +61,7 @@
 "rybar":85723,
 "dva_majors":104105,
 "wargonzo":39369,
-"voenacher":100078,
+"voenacher":100079,
 "Brigada_VARYAG":615,
 "sashakots":66743
 },
@@ -293,8 +293,8 @@
 "major":false,
 "why":[],
 "event_ids":[
-"suspilnenews/81862/kyiv",
-"VA_Kyiv/23731/kyiv"
+"VA_Kyiv/23731/kyiv",
+"suspilnenews/81862/kyiv"
 ],
 "alerted_at":"2026-12-29T23:00:35Z",
 "updates_sent":[]
@@ -431,10 +431,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T23:00:35Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-29T23:05:20Z",
+"errors":[],
 "firms_last":"2026-12-29T22:15:24Z",
 "archive_queue":[],
 "archived":{
@@ -1098,7 +1096,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471484
+"suspilne.media":1471491
 },
 "frontline_last":"2026-12-29T18:00:32Z",
 "geoconfirmed_last":"2026-12-29T21:55:35Z",
