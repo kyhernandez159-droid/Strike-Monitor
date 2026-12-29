@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T15:05:22Z",
+"updated":"2026-12-29T15:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8525,48 +8525,6 @@
 ],
 "url":"https://t.me/kpszsu/107023",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-22T15:06:12+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/synegubov/28876",
-"text":"✔️Оперативно реагуємо на запити наших військових і робимо все можливе, щоб посилити обороноздатність області.\n\nЧергову партію техніки передали українським захис"
-},
-{
-"t":"2026-12-22T15:07:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214231",
-"text":"Невстановлений БпЛА на Лежине"
-},
-{
-"t":"2026-12-22T15:09:04+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81239",
-"text":"Реактивний БпЛА на півдні Миколаївщини, курс на північ — Повітряні сили ЗСУ."
 },
 {
 "t":"2026-12-22T15:10:57+00:00",
@@ -70469,6 +70427,90 @@
 ],
 "url":"https://t.me/dnepr_operativ/120705",
 "text":"⚠️ Росіяни вдарили авіабомбою по п’ятиповерхівці у Шахтарській громаді на Синельниківщині — ДніпроОВА \n\nЧастина будинку зруйнована, пошкоджено три поверхи.\n\nЗ-п"
+},
+{
+"t":"2026-12-29T15:07:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219655",
+"text":"Невстановлений БпЛА в бік Острову з русла"
+},
+{
+"t":"2026-12-29T15:09:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219657",
+"text":"Молнія Лисогірка"
+},
+{
+"t":"2026-12-29T15:06:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251267",
+"text":"«Молнія» біля берега Розумівки"
+},
+{
+"t":"2026-12-29T15:06:21+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108653",
+"text":"🏍 Реактивні БпЛА на Кропивницький зі сходу."
+},
+{
+"t":"2026-12-29T15:07:02+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108654",
+"text":"🏍 Реактивні БпЛА на Коростень."
+},
+{
+"t":"2026-12-29T15:06:18+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnednipro/76202",
+"text":"Фото з місця атаки авіабомбою по п'ятиповерхівці у Шахтарській громаді на Дніпропетровщині."
 }
 ]
 }
