@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:05:22Z",
+"updated":"2026-12-29T11:10:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8301,20 +8301,6 @@
 ],
 "url":"https://t.me/kpszsu/106971",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:05:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66598",
-"text":"Запоріжжя: реактивний БпЛА в напрямку міста — Повітряні Сили ЗСУ."
 },
 {
 "t":"2026-12-22T11:10:59+00:00",
@@ -70561,6 +70547,32 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84125",
 "text":"Новий реактивний в сторону Тузли\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T11:10:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251143",
+"text":"По 1 FPV біля Канівського та Розумівки"
+},
+{
+"t":"2026-12-29T11:09:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84134",
+"text":"Санжейка 1рш\n+1 звичайний \nВ море чотири реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
