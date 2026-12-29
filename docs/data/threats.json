@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:20:21Z",
+"updated":"2026-12-29T09:25:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8217,20 +8217,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246522",
 "text":"Момент пуску КАБ з літака Су-34 \n\n@operatyvnohlep"
-},
-{
-"t":"2026-12-22T09:23:36+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106959",
-"text":"🏍 Реактивний  БпЛА на Харківщині, поблизу н.п. Малинівка, курсом на Харків."
 },
 {
 "t":"2026-12-22T09:23:53+00:00",
@@ -69665,6 +69651,102 @@
 ],
 "url":"https://t.me/kpszsu/108579",
 "text":"💣 КАБи на Запорізьку область (Вільнянськ)."
+},
+{
+"t":"2026-12-29T09:21:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219398",
+"text":"Реактивний від ТОТ Верхні Криниці на русло"
+},
+{
+"t":"2026-12-29T09:23:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219404",
+"text":"Невстановлений БпЛА ЗАЗ"
+},
+{
+"t":"2026-12-29T09:21:38+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251071",
+"text":"КАБи полетіли на Дніпропетровщину повз Петро-Свистунове"
+},
+{
+"t":"2026-12-29T09:23:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251074",
+"text":"🏍 БпЛА над руслом. Летить на Біленьке/Лисогірку"
+},
+{
+"t":"2026-12-29T09:23:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251075",
+"text":"ЖД-1/ЗАЗ – уважно по БпЛА"
+},
+{
+"t":"2026-12-29T09:22:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66902",
+"text":"БпЛА курсом на Запоріжжя з півдня, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-29T09:20:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108580",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
