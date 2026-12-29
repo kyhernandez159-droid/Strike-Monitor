@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:30:26Z",
+"updated":"2026-12-29T08:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8023,22 +8023,6 @@
 ],
 "url":"https://t.me/kpszsu/106947",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-22T08:31:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/dnepr_operativ/120299",
-"text":"⚠️ Запоріжжя готують до роботи у режимі двох окремих міст — лівого та правого берегів.\n\nЗа останній тиждень росіяни завдали по місту 5243 удари. Атаки КАБами зр"
 },
 {
 "t":"2026-12-22T08:39:09+00:00",
@@ -69079,6 +69063,84 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81503",
 "text":"Реактивний БпЛА курсом на Вознесенськ — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-29T08:32:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251047",
+"text":"Момент удару 🏍 БпЛА сьогодні зранку по Шевченківському району\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-29T08:33:39+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108557",
+"text":"💣 КАБи на схід Харківщини."
+},
+{
+"t":"2026-12-29T08:30:59+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83799",
+"text":"Загалом три реактивних Одеса та область\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:31:59+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83800",
+"text":"Чорноморський порт з моря реактивний 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:35:36+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83812",
+"text":"З Вознесенська на Березівський район ще один реактивний Виноградне\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:32:22+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnekherson/85978",
+"text":"Японія помітила поблизу своїх островів військові кораблі Китаю та Росії. Країна підняла винищувачі, – повідомили в Міноборони.\n\nЩе вчора нібито китайський дрон "
 }
 ]
 }
