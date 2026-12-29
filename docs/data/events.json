@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:50:27Z",
+"updated":"2026-12-29T10:55:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132487,7 +132487,7 @@
 {
 "id":"eyes_everywhere_ua/219515/zaporizhzhia",
 "first_t":"2026-12-29T10:34:48+00:00",
-"last_t":"2026-12-29T10:38:01+00:00",
+"last_t":"2026-12-29T10:50:46+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -132553,12 +132553,33 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/dKM41ED04oswVSIVOiO4qkv8dpJ-JxJzmLR-5puP6mqihB0GsKxnzInHDqGULIRbfVzcasmP2mWsaKwxnyFRXfOe_f6xPvdBqdz8cl4zDxEwNgmSAP506gzXX4cjV7O-Fyz8ZZQuHfj1Sl9i3Y7cjtdzwnnB9-zHuX9lJQnKQ2ULhXUSoRFAsIv1XWTg_5eIs-VFaj0ABk8SgNmw1ajrZpvN26plfByebtn8wdQbJIGX8gaEbPOp339-4rZom81Z2bE7MhLUNjhjdvajQPuKZS5aQkvMTr95R_FkBoBFRc1OqUHmLfRizyG0aFu9a7aM7ZT7X7pnPcqrR3FYadFtGQ",
 "followup":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66909,
+"t":"2026-12-29T10:50:46+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66909",
+"text":"Армія РФ завдала удар по АЗС у Вознесенівському районі Запоріжжя, повідомляють наші кореспонденти\n\nФото: Суспільне/Маріанн Гура",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/FkBCJqTXSbnPhuzPa2igNB0FM91xP_FAAnROehLmBb8k40guduS2Lq5MaZ5xZ8sD3r31ZLZnewH9gFEYW21lX4W_5W0eSJr8tS3_M5ZoDxJ7k9E5OzASQwKnqDI6bcRg7EMsQxJKROisIYbgJSmfw5KURpvt4PyXrCnr_NWU69YeuWo-6qGiAZ2VqXiORSo0L3CuQJRizAJj9f5yWO55Pjm3VGP4QHHrdgVHv8T_OC0pCp7VAS0GzP5FxE2wgCqCwUjWznMftZSwhnVkEcQFfxoJoyQIOjt7EG6wT0AUcDvRT6eFiYbsFHIu_TCkXr9fezf31Jeq_LBr96PmHp58Nw.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
 }
 ],
 "district":"Voznesenivskyi",
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
 "confirm":{
-"sources":4
+"sources":5
 },
 "followups":1
 }

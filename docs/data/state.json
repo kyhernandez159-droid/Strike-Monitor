@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219519,
-"operatyvnohlep":251137,
+"eyes_everywhere_ua":219521,
+"operatyvnohlep":251138,
 "info_zp":180927,
-"suspilnezaporizhzhya":66908,
+"suspilnezaporizhzhya":66909,
 "yuzhny_front_ZOV":29236,
-"kpszsu":108598,
+"kpszsu":108600,
 "suspilnenews":81824,
 "astrapress":135223,
 "zoda_gov_ua":70465,
@@ -24,7 +24,7 @@
 "gusev_36":8338,
 "exilenova_plus":36516,
 "bazabazon":52086,
-"shot_shot":103704,
+"shot_shot":103705,
 "suspilne_kharkiv":109471,
 "kharkivlife":164137,
 "ihor_terekhov":5248,
@@ -32,9 +32,9 @@
 "dnepr_operativ":120689,
 "vilkul":19311,
 "suspilneodesa":85169,
-"odesa_infoo":84075,
+"odesa_infoo":84097,
 "vitaliy_klitschko":8580,
-"suspilnesumy":50093,
+"suspilnesumy":50094,
 "suspilnemykolaiv":81504,
 "suspilnepoltava":57106,
 "poltavskaODA":80128,
@@ -402,10 +402,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T10:50:27Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-29T10:55:20Z",
+"errors":[],
 "firms_last":"2026-12-29T10:45:42Z",
 "archive_queue":[],
 "archived":{
@@ -1056,7 +1054,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471210
+"suspilne.media":1471219
 },
 "frontline_last":"2026-12-29T05:55:17Z",
 "geoconfirmed_last":"2026-12-29T09:40:23Z",
@@ -1401,6 +1399,11 @@
 "ch":"dnipropetrovskaODA",
 "t":"2026-12-29T10:26:59+00:00",
 "region":"Dnipropetrovsk"
+},
+"арміярфзавдалаударпоазсувознесенівськомурайонізапоріжжяповідомляютьнашікореспондентифотосуспільнемаріаннгура":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-29T10:50:46+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
