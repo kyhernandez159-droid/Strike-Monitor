@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:40:25Z",
+"updated":"2026-12-29T19:45:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135041,6 +135041,17 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"dnepr_operativ",
+"id":120725,
+"t":"2026-12-29T19:42:45+00:00",
+"url":"https://t.me/dnepr_operativ/120725",
+"text":"😔На жаль, загинула 72-річна жінка внаслідок обстрілу багатоповерхівки у Шахтарському Синельниківського району. \n\nЇї тіло виявили під завалами будинку.\n\nКількість постраждалих зросла до п’яти людей. Трьох із них госпіталізували до лікарні.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -135052,7 +135063,7 @@
 ],
 "sources":5
 },
-"followups":3
+"followups":4
 },
 {
 "id":"mod_russia/70386/region:Volgograd",
