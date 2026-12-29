@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T21:05:21Z",
+"updated":"2026-12-29T21:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8821,44 +8821,6 @@
 "text":"Пуск КАБ в бік Запоріжжя"
 },
 {
-"t":"2026-12-22T21:05:45+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214820",
-"text":"Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-22T21:07:47+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107146",
-"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Куликівку/Чернігів"
-},
-{
-"t":"2026-12-22T21:08:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214826",
-"text":"Реактивний без подальшої акустики, слідкуємо"
-},
-{
 "t":"2026-12-22T21:09:55+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -8885,20 +8847,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/214832",
 "text":"1 КАБ на західніше Розумівки \n1 східніше"
-},
-{
-"t":"2026-12-22T21:10:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/214833",
-"text":"1 КАБ піски"
 },
 {
 "t":"2026-12-22T21:10:38+00:00",
@@ -71230,6 +71178,58 @@
 ],
 "url":"https://t.me/kpszsu/108734",
 "text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-29T21:05:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219763",
+"text":"1 Реактивний далі на Троянди"
+},
+{
+"t":"2026-12-29T21:08:53+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219764",
+"text":"4 Реактивний повз Михайлівку на Херсонщину"
+},
+{
+"t":"2026-12-29T21:07:09+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108735",
+"text":"🏍 Реактивний БпЛА курсом на Хмельницький зі сходу."
+},
+{
+"t":"2026-12-29T21:08:49+00:00",
+"region":"Ivano-Frankivsk",
+"country":"UA",
+"city":"Burshtyn",
+"lat":49.26,
+"lon":24.63,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108736",
+"text":"🏍 Івано-Франківщина: Реактивний БпЛА курсом на Бурштин."
 }
 ]
 }
