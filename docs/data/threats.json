@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T12:00:35Z",
+"updated":"2026-12-29T12:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,60 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T12:00:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214057",
-"text":"Невідомий БпЛА до Села Бабурка"
-},
-{
-"t":"2026-12-22T12:01:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106983",
-"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-22T12:03:20+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23538",
-"text":"🇪🇺 Дуже дякуємо Європейській комісії, Президентці Урсулі фон дер Ляєн, Президенту Європейської ради Антоніу Кошті та всім державам – членам ЄС за цю важливу фін"
-},
-{
-"t":"2026-12-22T12:04:29+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79434",
-"text":"НОВИЙ РЕАКТИВНИЙ В МОРІ\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-22T12:07:05+00:00",
@@ -70741,6 +70687,48 @@
 ],
 "url":"https://t.me/suspilnepoltava/57110",
 "text":"Як у Кременчуці ліквідовують наслідки атаки БпЛА по житловому будинку 27 грудня\n\nУ Кременчуці продовжують ліквідовувати наслідки атаки БпЛА 27 грудня. У пошкодж"
+},
+{
+"t":"2026-12-29T12:02:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108611",
+"text":"🛵 БпЛА курсом на Запоріжжя зі сходу."
+},
+{
+"t":"2026-12-29T12:03:10+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108612",
+"text":"🏍 Одещина: Реактивні БпЛА з акваторії Чорного моря, курсом на Вилкове"
+},
+{
+"t":"2026-12-29T12:04:16+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108613",
+"text":"💣 КАБи на Донеччину"
 }
 ]
 }
