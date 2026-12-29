@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T13:25:33Z",
+"updated":"2026-12-29T13:30:28Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133226,14 +133226,16 @@
 {
 "id":"operatyvnohlep/251182/zaporizhzhia",
 "first_t":"2026-12-29T13:00:42+00:00",
-"last_t":"2026-12-29T13:05:06+00:00",
+"last_t":"2026-12-29T13:27:22+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
 "drone"
 ],
@@ -133302,6 +133304,16 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"dsns_telegram",
+"id":84269,
+"t":"2026-12-29T13:27:22+00:00",
+"url":"https://t.me/dsns_telegram/84269",
+"text":"‼ #Запоріжжя: внаслідок атаки рф постраждали 4 людини\n\nНа місці удару сталося часткове руйнування двох поверхів 5-поверхової будівлі гуртожитку.\n\nВибуховою хвилею та уламками також пошкоджені 4 сусідні будинки та припарковані поруч автомобілі.\n\nПсихологи ДСНС надали допомогу 25 людям, з них 2 дітям.\n\nАварійно-рятувальні роботи тривають. На місцях події працюють усі екстрені служби міста.\n\n🆘  Сайт ",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/V-20EbIruLVSElRA4ACWTHFoK1dYL4PeyuJB1xIu1GUCTUl0ThwDG4Xuq-NPB7n1qIf-COFWOr2aE84GjcOYT44j7ET6-E9ULOxqT9ce3rJd8ncmrK2JBU_laSJSOloxKuRQFNwIg5EPkFfl-MWoZMDe-AHq561mb3w8cArpeFKhlx5rjALMRDD46NIhEroroqRWpOPU5XkA7CS_liGZL2IUyavZTKQbR-SBUTWhX7HH8YEl6hqWrGOZ2B0KF-CiF-3vRunb8pi22WSDLWZA14pOdrsxUBgZUFLei-c3jSq-6-B3KuvmNLWm2oHyuvplk33KSR--LueZI9rakTVFog.jpg"
 }
 ],
 "district":"Voznesenivskyi",
@@ -133312,7 +133324,10 @@
 "lon":35.1235
 },
 "confirm":{
-"sources":4
+"sources":5,
+"official":[
+"dsns_telegram"
+]
 },
 "followups":2
 },

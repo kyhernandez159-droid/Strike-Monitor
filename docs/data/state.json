@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219588,
-"operatyvnohlep":251198,
+"eyes_everywhere_ua":219592,
+"operatyvnohlep":251203,
 "info_zp":180959,
 "suspilnezaporizhzhya":66920,
 "yuzhny_front_ZOV":29239,
-"kpszsu":108626,
+"kpszsu":108627,
 "suspilnenews":81829,
 "astrapress":135236,
 "zoda_gov_ua":70479,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23718,
 "chernigivskaODA":33506,
 "khersonskaODA":74382,
-"dsns_telegram":84264,
+"dsns_telegram":84269,
 "Ukrenergo":5792,
 "truexanewsua":151245,
 "monitorwarr":44495,
@@ -23,7 +23,7 @@
 "opershtab23":17373,
 "gusev_36":8338,
 "exilenova_plus":36516,
-"bazabazon":52092,
+"bazabazon":52093,
 "shot_shot":103709,
 "suspilne_kharkiv":109476,
 "kharkivlife":164144,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120696,
 "vilkul":19312,
 "suspilneodesa":85181,
-"odesa_infoo":84234,
+"odesa_infoo":84236,
 "vitaliy_klitschko":8581,
 "suspilnesumy":50095,
 "suspilnemykolaiv":81507,
@@ -410,8 +410,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T13:25:33Z",
-"errors":[],
+"last_run":"2026-12-29T13:30:28Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T12:50:33Z",
 "archive_queue":[],
 "archived":{
@@ -1452,6 +1454,11 @@
 "ch":"eyes_everywhere_ua",
 "t":"2026-12-29T13:21:25+00:00",
 "region":"Zaporizhzhia"
+},
+"запоріжжявнаслідокатакирфпостраждали4людининамісціударусталосячастковеруйнуваннядвохповерхів5поверховоїбудівлігуртожиткувибуховоюхвилеютаула":{
+"ch":"dsns_telegram",
+"t":"2026-12-29T13:27:22+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
