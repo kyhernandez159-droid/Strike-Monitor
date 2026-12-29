@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T23:20:37Z",
+"updated":"2026-12-29T23:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -71150,6 +71150,60 @@
 ],
 "url":"https://t.me/kpszsu/108766",
 "text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Козелець/Бобровицю."
+},
+{
+"t":"2026-12-29T23:21:00+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108767",
+"text":"🏍 Київщина: Реактивні БпЛА курсом на Велику Димерку/Бровари/Київ."
+},
+{
+"t":"2026-12-29T23:21:00+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108767",
+"text":"🏍 Київщина: Реактивні БпЛА курсом на Велику Димерку/Бровари/Київ."
+},
+{
+"t":"2026-12-29T23:21:45+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23733",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-29T23:21:20+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":"Bryansk",
+"lat":53.243,
+"lon":34.364,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42769",
+"text":"Update on Strategic aviation: \n\nThree Tu-160M strategic bombers departed from Ukrainka Airbase in the Far East around 45 minutes ago. They will reach their laun"
 }
 ]
 }
