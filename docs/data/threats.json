@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:10:22Z",
+"updated":"2026-12-29T09:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8189,20 +8189,6 @@
 ],
 "url":"https://t.me/kpszsu/106956",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T09:11:17+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/246520",
-"text":"Удар балістичної ракети FP-7 прийшовся по розташування окупаційних військ на території бази відпочинку «Посейдон» та «Таврія» між селами Лазурне та Приморське н"
 },
 {
 "t":"2026-12-22T09:13:08+00:00",
@@ -69577,6 +69563,146 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83896",
 "text":"Приморський район реактивний з моря повертається\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T09:11:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219383",
+"text":"КАБи далі до Люцерни"
+},
+{
+"t":"2026-12-29T09:12:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219385",
+"text":"КАБи впали"
+},
+{
+"t":"2026-12-29T09:13:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219386",
+"text":"Ще пуск КАБів з під Молочанську Веселянка"
+},
+{
+"t":"2026-12-29T09:14:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219387",
+"text":"КАБи пролітають ТОТ Степове курс Веселянка"
+},
+{
+"t":"2026-12-29T09:11:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251062",
+"text":"Далі КАБи на Михайлівку"
+},
+{
+"t":"2026-12-29T09:13:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251064",
+"text":"Впали КАБи"
+},
+{
+"t":"2026-12-29T09:13:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251065",
+"text":"Знову пуски КАБ вектором попередніх"
+},
+{
+"t":"2026-12-29T09:10:29+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108576",
+"text":"🏍 Київ: Реактивний БпЛА курсом на Рембазу."
+},
+{
+"t":"2026-12-29T09:12:03+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108577",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Бровари."
+},
+{
+"t":"2026-12-29T09:13:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108578",
+"text":"🏍 Одещина: Реактивні БпЛА з акваторії Чорного моря, курсом на Вилкове"
 }
 ]
 }
