@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:35:20Z",
+"updated":"2026-12-29T16:40:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133979,7 +133979,8 @@
 "name":"Придніпровський",
 "lat":48.4085,
 "lon":35.1308
-}
+},
+"archive":"https://web.archive.org/web/2/https://suspilne.media/dnipro/1471411-400-m-pokrivli-ta-150-vikon-u-dnipri-vidremontuvali-budinki-na-zm-pridniprovskij-poskodzeni-cerez-udar-rf/"
 },
 {
 "ch":"suspilnednipro",
@@ -133989,7 +133990,8 @@
 "text":"Четверо людей дістали поранення внаслідок удару РФ по п'ятиповерхівці в Шахтарській громаді, повідомив очільник ОВА Олександр Ганжа.",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76208"
 },
 {
 "ch":"dnepr_operativ",
@@ -133999,7 +134001,8 @@
 "text":"❗️11 людей дістали поранень внаслідок ворожих атак на область — ДніпроОВА \n\n▪️Дніпровський район. \nВорог атакував безпілотником інфраструктурний об’єкт у Новоолександрівській громаді. Поранень дістали троє чоловіків віком 56, 60 та 64 роки. Пошкоджено адмінбудівлю та гараж.\n\n▪️Нікопольський район. \nПостраждав 46-річний чоловік. Пошкоджено підприємство, банк та автомобіль.\n\n▪️Синельниківський район",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/ZqLMMthGLCfN3QL7Z3d41OJopytqsp0_X7l-oZrcFCUf545p_-XLCszf9Spz1VzraxSkjLXpSQTKBkaohg4e52W9OU_z2mDnqaG2JMNYyRAUQ1wp2AEhl0ed3Q4eppUHi2KUSvwd1cbw4ivD-14f1DISIJRMII3u5-WsJksDTSbkI_AEN7jMVvwAaCFpvoHTFICpTAGXUbnwOYgKky07y2VbPLJ5yaRySx5I4dEViTNLKCP8Q1G_qYZhEAqC5Uj0Io5PcdTUQGiaPe2UZzFvW48BRzbp52-TV8rD6FRDyk0ONDW3vUQvoIH47jaL_8vyBL83LsTNXyV-tm1oEWzC-g.jpg"
+"thumb":"https://cdn4.telesco.pe/file/ZqLMMthGLCfN3QL7Z3d41OJopytqsp0_X7l-oZrcFCUf545p_-XLCszf9Spz1VzraxSkjLXpSQTKBkaohg4e52W9OU_z2mDnqaG2JMNYyRAUQ1wp2AEhl0ed3Q4eppUHi2KUSvwd1cbw4ivD-14f1DISIJRMII3u5-WsJksDTSbkI_AEN7jMVvwAaCFpvoHTFICpTAGXUbnwOYgKky07y2VbPLJ5yaRySx5I4dEViTNLKCP8Q1G_qYZhEAqC5Uj0Io5PcdTUQGiaPe2UZzFvW48BRzbp52-TV8rD6FRDyk0ONDW3vUQvoIH47jaL_8vyBL83LsTNXyV-tm1oEWzC-g.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120708"
 }
 ],
 "district":null,
@@ -134016,7 +134019,7 @@
 {
 "id":"dnipropetrovskaODA/34335/nikopol",
 "first_t":"2026-12-29T16:29:58+00:00",
-"last_t":"2026-12-29T16:29:58+00:00",
+"last_t":"2026-12-29T16:35:52+00:00",
 "place_key":"nikopol",
 "city":"Nikopol",
 "region":"Dnipropetrovsk",
@@ -134024,8 +134027,8 @@
 "lat":47.567,
 "lon":34.395,
 "targets":[
-"residential",
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[
 "drone",
@@ -134042,6 +134045,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/HWrlvDpK2qGxl6ANqpHbkRuX_dHlPE5XHcvtoECp5IFaIN2d06hlZEaQVAZ-4prxRc7Hdjhjnp5HRaulYxwrTQuaJn0Aszrv3uesDut09kvSiOTMlpN6R5pAIqBJ7I8yB-3_ahKE1jLRAsednfRzsJM2JL9ZU2UvXT6SKx28bs3Cd_nmRLQOx5TYKo86BNeZErsQDExnBDS6VNYLZpsG8WxYlF2vSjYi50aOHqxDyzyAjL-DajHL442bei9lHNaC9_I_7ptVNtHBesCs0nvXSXLeDKFEs4kgiDNhhkSw5yzV8n5g8FtRwHfL5F4_KWieheONF7egyGxXB2KgcMcL6w.jpg",
 "summary":true
+},
+{
+"ch":"suspilnednipro",
+"id":76209,
+"t":"2026-12-29T16:35:52+00:00",
+"url":"https://t.me/suspilnednipro/76209",
+"text":"Під обстрілами РФ протягом 29 грудня перебували Нікополь, Червоногригорівська, Покровська, Мирівська та Марганецька громади. Поранений 46-річний чоловік. Пошкоджено підприємство, банк та автомобіль.\n\nТакож російські військові атакували FPV-дроном автомобіль, що рухався автодорогою у Слов’янській громаді на Синельниківщині. Поранень дістали троє людей — двоє чоловіків та 64-річна жінка.\n\nЗагалом уп",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/BzlCq2nTB1Bq2YAp3p-LeZ6fs4Tsd9eqFNwjmDpfdeVk3eUAixA3V96RN8zLf4YGH1AIbU5gc_SfctmEup1zgHG_amZ9khHxHxZ6hyEiO1AL5-Jq9QWs81HOcygdwd9fPoMGdqpX-BB1wcFr2Eb67Rph3YiWUz56_eZrsYAfC2kGoTRCQ-Sjf0wKO7etkJ-C5uWEOvE6MbaDzSdmcCxpDzcERxYAnobAorUmXTSeZ0JWwnc-q45FbkWCOyrWWa83s2wPPaBwGkkbdf4xHrLKP0T9Ev0pNnXeRohpA8rfpV3Oh2z_ItneVZ8suSUbN77fO4AkeWKxOiRrX4JJz29ySw.jpg"
 }
 ],
 "district":null,
@@ -134049,6 +134062,42 @@
 "confirm":{
 "official":[
 "dnipropetrovskaODA"
+],
+"sources":2
+}
+},
+{
+"id":"dsns_telegram/84288/region:Dnipropetrovsk",
+"first_t":"2026-12-29T16:38:30+00:00",
+"last_t":"2026-12-29T16:38:30+00:00",
+"place_key":"region:Dnipropetrovsk",
+"city":null,
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.3,
+"lon":35.0,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":84288,
+"t":"2026-12-29T16:38:30+00:00",
+"url":"https://t.me/dsns_telegram/84288",
+"text":"#Дніпропетровщина: попередньо 4 людини поранені внаслідок російського удару по житловому будинку!\n\nУ Шахтарській громаді Синельниківського району внаслідок ворожої атаки частково зруйновано три поверхи житлової п’ятиповерховки.\n\nНадзвичайники врятували 10 людей, серед них дитину. \n\nТакож внаслідок обстрілу пошкоджена будівля місцевого будинку культури.\n\n🆘 Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/hGykIQbQehlzSKHD5XEaWGRwF6h0LNo9pisu49FtEFncEJZILdUj5Khir2qtX1hcE7rh2FrxDE9o2uFY-O-hMvNZ0g3lJVYx423_bQzqSu_t6HYz7dDK-zc952qtmPU--OEqYFBN7eKZ38meI5CgdN97sndwloNHg6b0ZySH92kci0iBxuW-AzQn11h-zV4tZxZYZBSh-6hq9VoGO7JHGDlyXyxVGIGuOHCPVsuumaUVkoBxheJwANLwMI4TZfBQtWPWMTcOiY6CDC_2O73C-d5BY1TMgmne6llSYOcjs6JCZbmkJqGn_BKjGreyaDDD9U5NZCbm9W1lLNkMz770lQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84288"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"dsns_telegram"
 ]
 }
 }
