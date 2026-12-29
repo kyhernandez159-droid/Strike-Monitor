@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T12:05:22Z",
+"updated":"2026-12-29T12:10:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133007,13 +133007,30 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66912,
+"t":"2026-12-29T12:06:20+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66912",
+"text":"«Сильний вибух і вибухова хвиля велика, і все полетіло. Вийшли, горів вугол гуртожитку...», — розповіла місцева жителька Ірина про наслідки російського обстрілу безпілотниками по Вознесенівському району Запоріжжя.\n\nВнаслідок атаки щонайменше четверо людей дістали поранення. Зруйновано четвертий та п'ятий поверхи гуртожитку, \n\nЩо розповіли очевидці — читайте у нашому матеріалі.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/DATE1RVARe-T6DndjRA4obZ55Xe5Qfkz07NaAWtriAGhZ1z2aQpLc_2w4vdCSc-o0ITXnNwHfz3eLxh5iGfim1rTuvZCAFgCZMJwmGVe8ZJF4GtoQ7tJJ3-7qCmVpUkpZQnxwyEZ3gzV02HxrNthaDNP2zOi5Yr0v6y-aA3hpDVtVf76UER0cGNDVkMvUdHFU8xuGpQ-wpdr4aqorKIl2boZL5BK6ef-gz6dFDRnl6SrZdjjVbtljSDvjJgkvJH0TCeZydo-zT75ciPtRK8UGUuNt_1XqWDcRuqRXmmRCBWdUstXN6FyCjoonkNh-mCoTT1BTf0HkfshargZU9TEnQ.jpg",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 }
 ]
 }
