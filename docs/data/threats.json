@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T13:15:24Z",
+"updated":"2026-12-29T13:20:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8329,62 +8329,6 @@
 ],
 "url":"https://t.me/kpszsu/107002",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T13:15:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/eyes_everywhere_ua/214108",
-"text":"Загроза балістики"
-},
-{
-"t":"2026-12-22T13:16:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/info_zp/180048",
-"text":"❗️Загроза балістики"
-},
-{
-"t":"2026-12-22T13:16:41+00:00",
-"region":"Kursk",
-"country":"RU",
-"city":null,
-"lat":51.5,
-"lon":36.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44292",
-"text":"Загроза балістики з Курська."
-},
-{
-"t":"2026-12-22T13:18:12+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163813",
-"text":"БПЛА на Жуки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-22T13:23:00+00:00",
@@ -70215,6 +70159,34 @@
 ],
 "url":"https://t.me/mod_russia/70381",
 "text":"Точное накрытие в зоне покрытия 💥\n\n🎮 Дроноводы группировки «Восток» настигли пункты управления беспилотниками ВСУ и антенны, использовавшиеся боевиками для связ"
+},
+{
+"t":"2026-12-29T13:17:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251195",
+"text":"Зникла, по FPV ще уважно"
+},
+{
+"t":"2026-12-29T13:19:45+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108623",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Бровари"
 }
 ]
 }
