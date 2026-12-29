@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:15:23Z",
+"updated":"2026-12-29T08:20:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -69028,6 +69028,46 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/219353",
 "text":"Піски уважно по ФПВ"
+},
+{
+"t":"2026-12-29T08:14:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251043",
+"text":"Космос/Піски – уважно по FPV"
+},
+{
+"t":"2026-12-29T08:18:23+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108553",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Авіаторське/Дніпро."
+},
+{
+"t":"2026-12-29T08:17:12+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83745",
+"text":"Виліз другий реактивний \nДем'янівка\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
