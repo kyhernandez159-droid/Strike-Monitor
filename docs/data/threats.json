@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T18:50:24Z",
+"updated":"2026-12-29T18:55:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,46 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T18:52:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214548",
-"text":"+ Реактивний на Бабурку"
-},
-{
-"t":"2026-12-22T18:53:37+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107113",
-"text":"🏍 Реактивний БпЛА на схід Полтавщини з Дніпропетровщини.\n🏍 Реактивний БпЛА на півдні Черкащини, курс на захід."
-},
-{
-"t":"2026-12-22T18:53:37+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107113",
-"text":"🏍 Реактивний БпЛА на схід Полтавщини з Дніпропетровщини.\n🏍 Реактивний БпЛА на півдні Черкащини, курс на захід."
 },
 {
 "t":"2026-12-22T18:56:56+00:00",
@@ -70743,6 +70703,74 @@
 ],
 "url":"https://t.me/vchasnoua/167106",
 "text":"🐵путін зателефонував президенту Фінляндії та, ймовірно, передав Заходу сигнал про готовність до переговорів, — Yle\n\nДзвінок Стуббу став незвичним кроком, адже р"
+},
+{
+"t":"2026-12-29T18:50:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219711",
+"text":"КАБи у бік Новомиколаївки !"
+},
+{
+"t":"2026-12-29T18:54:19+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219714",
+"text":"+2 реактивних на Токмак, далі на Херсонщину"
+},
+{
+"t":"2026-12-29T18:50:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251338",
+"text":"1 КАБ на Барвінівку\n2 КАБа на Терсянку/Новомиколаївку"
+},
+{
+"t":"2026-12-29T18:52:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251339",
+"text":"1 КАБ далі на Жовту Кручу/Блакитне\n2 КАБа на Новомиколаївку"
+},
+{
+"t":"2026-12-29T18:51:24+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108706",
+"text":"🏍 Миколаївщина: реактивні БпЛА з південного заходу курсом на Єланець, реактивні БпЛА зі сходу курсом на Ольшанське"
 }
 ]
 }
