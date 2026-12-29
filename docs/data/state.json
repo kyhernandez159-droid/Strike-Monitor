@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219127,
+"eyes_everywhere_ua":219128,
 "operatyvnohlep":250884,
 "info_zp":180859,
 "suspilnezaporizhzhya":66884,
@@ -55,7 +55,7 @@
 "robert_magyar":3095,
 "usf_army":2750,
 "ab3army":7784,
-"DeepStateUA":24336,
+"DeepStateUA":24337,
 "ssternenko":67838,
 "butusovplus":35877,
 "rybar":85698,
@@ -383,10 +383,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T01:05:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-29T01:10:21Z",
+"errors":[],
 "firms_last":"2026-12-29T00:15:25Z",
 "archive_queue":[],
 "archived":{
