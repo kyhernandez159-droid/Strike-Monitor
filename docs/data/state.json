@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219788,
+"eyes_everywhere_ua":219789,
 "operatyvnohlep":251405,
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
@@ -12,7 +12,7 @@
 "synegubov":29008,
 "dnipropetrovskaODA":34341,
 "odeskaODA":23436,
-"VA_Kyiv":23729,
+"VA_Kyiv":23730,
 "chernigivskaODA":33508,
 "khersonskaODA":74420,
 "dsns_telegram":84297,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120732,
 "vilkul":19313,
 "suspilneodesa":85204,
-"odesa_infoo":84905,
+"odesa_infoo":84917,
 "vitaliy_klitschko":8592,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
@@ -61,7 +61,7 @@
 "rybar":85723,
 "dva_majors":104105,
 "wargonzo":39369,
-"voenacher":100077,
+"voenacher":100078,
 "Brigada_VARYAG":615,
 "sashakots":66743
 },
@@ -431,7 +431,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T22:40:23Z",
+"last_run":"2026-12-29T22:45:21Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1572,6 +1572,11 @@
 "удніпровськомурайонівлучаннявбудівлюзакладусоцсфериударницькомупадінняуламківнатериторіюгаражногокооперативуекстреніслужбипрямуютьнамісця":{
 "ch":"vitaliy_klitschko",
 "t":"2026-12-29T22:35:35+00:00",
+"region":"Kyiv city"
+},
+"запопередньоюінформацієюудніпровськомурайонівнаслідокворожоїатакипошкодженонежитловубудівлюударницькомурайоніфіксуютьсяпошкодженнянатериторі":{
+"ch":"VA_Kyiv",
+"t":"2026-12-29T22:44:04+00:00",
 "region":"Kyiv city"
 }
 },

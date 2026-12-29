@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T22:40:23Z",
+"updated":"2026-12-29T22:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9113,34 +9113,6 @@
 ],
 "url":"https://t.me/kpszsu/107167",
 "text":"💣 КАБи на Запорізьку область."
-},
-{
-"t":"2026-12-22T22:41:10+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107168",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Перещепине."
-},
-{
-"t":"2026-12-22T22:42:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/247360",
-"text":"Веселий Гай/Геленджик уважно по КАБ"
 },
 {
 "t":"2026-12-22T22:50:29+00:00",
@@ -71172,6 +71144,30 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84903",
 "text":"Чорноморський порт новий реактивний з моря\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T22:43:24+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84910",
+"text":"З Миколаєва на одещину один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T22:43:24+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84910",
+"text":"З Миколаєва на одещину один реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
