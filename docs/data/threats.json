@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T00:56:30Z",
+"updated":"2026-12-29T01:00:46Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,62 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T00:56:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246336",
-"text":"Ймовірно «Молнія» над Балабиним"
-},
-{
-"t":"2026-12-22T00:57:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213731",
-"text":"ФПВ між Балабине та Кушугумом\nКурс Балабине !\n\nЙде по ній робота"
-},
-{
-"t":"2026-12-22T00:58:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213732",
-"text":"Молнія на Дослідній"
-},
-{
-"t":"2026-12-22T01:00:11+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106908",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Савинці."
 },
 {
 "t":"2026-12-22T01:02:40+00:00",
@@ -68306,6 +68250,90 @@
 ],
 "url":"https://t.me/kpszsu/108495",
 "text":"🏍 Житомирщина: Реактивний БпЛА курсом на Звягель/Кам'яний Брід."
+},
+{
+"t":"2026-12-29T00:56:44+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108496",
+"text":"🏍 Харківщина: реактивні БпЛА курсом на Орільку, Краснопавлівку, Близнюки"
+},
+{
+"t":"2026-12-29T00:57:44+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108497",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Малу Дівицю курсом на Київщину"
+},
+{
+"t":"2026-12-29T00:57:44+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108497",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Малу Дівицю курсом на Київщину"
+},
+{
+"t":"2026-12-29T00:58:27+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108498",
+"text":"🏍 Реактивний БпЛА на Київщині, курс Буча/Київ"
+},
+{
+"t":"2026-12-29T00:58:27+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108498",
+"text":"🏍 Реактивний БпЛА на Київщині, курс Буча/Київ"
+},
+{
+"t":"2026-12-29T01:00:53+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8336",
+"text":"Уважаемые воронежцы! Внимание, в регионе объявляется ракетная опасность! Работают системы оповещения.\n\nЕсли вы находитесь дома, необходимо укрыться в помещениях"
 }
 ]
 }
