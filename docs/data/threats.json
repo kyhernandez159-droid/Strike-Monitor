@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:30:31Z",
+"updated":"2026-12-29T17:35:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,48 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T17:32:37+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107087",
-"text":"🏍 Київщина: реактивний БпЛА повз Ставище, курс Вінниччина"
-},
-{
-"t":"2026-12-22T17:32:37+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107087",
-"text":"🏍 Київщина: реактивний БпЛА повз Ставище, курс Вінниччина"
-},
-{
-"t":"2026-12-22T17:34:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107088",
-"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
 },
 {
 "t":"2026-12-22T17:37:45+00:00",
@@ -70525,6 +70483,48 @@
 ],
 "url":"https://t.me/kpszsu/108687",
 "text":"🏍 Реактивний БпЛА на південь Одещини з Чорного моря (Вилкове)"
+},
+{
+"t":"2026-12-29T17:33:50+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108688",
+"text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Південноукраїнськ."
+},
+{
+"t":"2026-12-29T17:34:15+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108689",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Арциз."
+},
+{
+"t":"2026-12-29T17:35:15+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81511",
+"text":"Реактивний БпЛА курсом на Південноукраїнськ — Повітряні сили ЗСУ"
 }
 ]
 }
