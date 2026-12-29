@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:25:22Z",
+"updated":"2026-12-29T07:30:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68872,6 +68872,76 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81498",
 "text":"Реактивний БпЛА курсом на Миколаїв — ПС."
+},
+{
+"t":"2026-12-29T07:27:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219342",
+"text":"Невстановлений БпЛА від Канівського до Розумівки"
+},
+{
+"t":"2026-12-29T07:28:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251030",
+"text":"БпЛА на Розумівку з Півдня"
+},
+{
+"t":"2026-12-29T07:27:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66892",
+"text":"БпЛА курсом на Запоріжжя з півдня, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-29T07:26:48+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108537",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Божедарівку."
+},
+{
+"t":"2026-12-29T07:27:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108538",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
 }
 ]
 }
