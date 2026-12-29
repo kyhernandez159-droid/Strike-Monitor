@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219786,
-"operatyvnohlep":251403,
+"eyes_everywhere_ua":219788,
+"operatyvnohlep":251405,
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108756,
-"suspilnenews":81861,
-"astrapress":135290,
+"kpszsu":108759,
+"suspilnenews":81862,
+"astrapress":135291,
 "zoda_gov_ua":70483,
 "synegubov":29008,
 "dnipropetrovskaODA":34341,
@@ -18,7 +18,7 @@
 "dsns_telegram":84297,
 "Ukrenergo":5794,
 "truexanewsua":151269,
-"monitorwarr":44516,
+"monitorwarr":44517,
 "mod_russia":70387,
 "opershtab23":17373,
 "gusev_36":8341,
@@ -32,8 +32,8 @@
 "dnepr_operativ":120732,
 "vilkul":19313,
 "suspilneodesa":85204,
-"odesa_infoo":84892,
-"vitaliy_klitschko":8591,
+"odesa_infoo":84905,
+"vitaliy_klitschko":8592,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
 "suspilnepoltava":57119,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T20:41:16Z",
+"last_t":"2026-12-29T22:35:34Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -91,6 +91,7 @@
 "eyes_everywhere_ua/219507/zaporizhzhia",
 "eyes_everywhere_ua/219515/zaporizhzhia",
 "eyes_everywhere_ua/219751/zaporizhzhia",
+"eyes_everywhere_ua/219788/zaporizhzhia",
 "info_zp/180760/zaporizhzhia",
 "info_zp/180786/zaporizhzhia",
 "info_zp/180789/zaporizhzhia",
@@ -430,8 +431,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T22:35:21Z",
-"errors":[],
+"last_run":"2026-12-29T22:40:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T22:15:24Z",
 "archive_queue":[],
 "archived":{
@@ -1565,6 +1568,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-29T22:32:31+00:00",
 "region":"Dnipropetrovsk"
+},
+"удніпровськомурайонівлучаннявбудівлюзакладусоцсфериударницькомупадінняуламківнатериторіюгаражногокооперативуекстреніслужбипрямуютьнамісця":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-29T22:35:35+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
