@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:10:23Z",
+"updated":"2026-12-29T10:15:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132225,8 +132225,8 @@
 "lon":35.139,
 "targets":[
 "energy",
-"residential",
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -132245,6 +132245,17 @@
 "lat":47.8389,
 "lon":35.1235
 }
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":219486,
+"t":"2026-12-29T10:10:51+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219486",
+"text":"Ще наслідки атаки по гуртожитку в Запоріжжі",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Nim62sERDGK7mZDsFwfxPu0aq4JiaMc8BuCw4nTvBKxOStZyQSmSpzveJQKQqHS09t4onf3F4KeH_svnLsXmX8x0W7Z8tfcC0jDIf2r0_7WOaPzUWUBLfpk79WWCnsrsO9VIhNgGAfMvtEnicK9zrldeovyswkyMmgc7oa1Z1mRuXLfPtAujCBUmfIyBpYpRPV2zk3BXY-cGWIG-Wf4ZAvs2UnVlscv9AkZ1Rm_LuAa3JT1WhuutyoyD5dDaKgi_YeKO0e15rCmp7RcyHvbEnWw6Ggs9da73MOgPhuA_rZhwYuMNAOIKIMMciZu8Vsws48ACYYypkSzS5GsfTq7f6w",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
@@ -132254,7 +132265,10 @@
 "lat":47.8389,
 "lon":35.1235
 },
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
