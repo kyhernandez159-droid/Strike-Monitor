@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219565,
-"operatyvnohlep":251177,
+"eyes_everywhere_ua":219568,
+"operatyvnohlep":251179,
 "info_zp":180955,
 "suspilnezaporizhzhya":66919,
 "yuzhny_front_ZOV":29239,
@@ -24,7 +24,7 @@
 "gusev_36":8338,
 "exilenova_plus":36516,
 "bazabazon":52091,
-"shot_shot":103708,
+"shot_shot":103709,
 "suspilne_kharkiv":109476,
 "kharkivlife":164143,
 "ihor_terekhov":5248,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78509,
 "suspilnekherson":85979,
 "suspilnelviv":30992,
-"belgorod01":107094,
+"belgorod01":107099,
 "kurskadm":114850,
 "ivan_fedorov_zp":49592,
 "prozaporizhzhia":5802,
@@ -409,7 +409,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T12:58:51Z",
+"last_run":"2026-12-29T13:00:30Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1068,8 +1068,8 @@
 "frontline_last":"2026-12-29T11:55:23Z",
 "geoconfirmed_last":"2026-12-29T11:40:23Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-28T20:00:00-05:00",
-"digest_last_sent":"2026-12-29T01:00:46Z",
+"digest_slot":"2026-12-29T08:00:00-05:00",
+"digest_last_sent":"2026-12-29T13:00:30Z",
 "history_from":"2026-12-09T14:17:26Z",
 "followups_regrouped":true,
 "review2_reflagged":true,
