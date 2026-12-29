@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219789,
-"operatyvnohlep":251407,
+"eyes_everywhere_ua":219790,
+"operatyvnohlep":251408,
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108770,
+"kpszsu":108771,
 "suspilnenews":81862,
 "astrapress":135292,
 "zoda_gov_ua":70483,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20408,
 "suspilnedonbas":48170,
 "vchasnoua":167116,
-"kirovohradskaODA":55252,
+"kirovohradskaODA":55253,
 "robert_magyar":3098,
 "usf_army":2753,
 "ab3army":7786,
@@ -61,7 +61,7 @@
 "rybar":85723,
 "dva_majors":104105,
 "wargonzo":39369,
-"voenacher":100080,
+"voenacher":100083,
 "Brigada_VARYAG":615,
 "sashakots":66743
 },
@@ -437,10 +437,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T23:40:25Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-29T23:45:20Z",
+"errors":[],
 "firms_last":"2026-12-29T23:15:38Z",
 "archive_queue":[],
 "archived":{
