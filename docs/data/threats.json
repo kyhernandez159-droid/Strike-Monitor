@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:50:22Z",
+"updated":"2026-12-29T11:55:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,72 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:50:35+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79404",
-"text":"НАГАДУВАННЯ \nРШ, реактивний шах\nОБ, звичайний шах"
-},
-{
-"t":"2026-12-22T11:51:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246586",
-"text":"FPV «КВС» руслом на Лисогірку/Канівське"
-},
-{
-"t":"2026-12-22T11:52:15+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":"Belgorod",
-"lat":50.596,
-"lon":36.587,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/belgorod01/106793",
-"text":"Женщина получила травму глаза при ударе БПЛА по парковке коммерческого объекта в Дубовом. \n\nТакже посечён кузов автомобиля.\n\nКроме того, в Белгороде в результат"
-},
-{
-"t":"2026-12-22T11:53:12+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79410",
-"text":"Залишився один реактивний на цю хвилину \nПетрівка\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-22T11:55:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246589",
-"text":"«Молнія» біля Марʼївки на Розумівку"
 },
 {
 "t":"2026-12-22T12:00:48+00:00",
@@ -70695,6 +70629,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/251160",
 "text":"Акустика FPV Вирва"
+},
+{
+"t":"2026-12-29T11:52:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251161",
+"text":"Зникла, 10-15 хв ще уважно по FPV"
+},
+{
+"t":"2026-12-29T11:55:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251163",
+"text":"Над місто чисто локаційно \n\nПіски/Космос – ще якийсь час уважно по FPV"
+},
+{
+"t":"2026-12-29T11:50:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180943",
+"text":"🤬 Невідомі викрали два детектори дронів із машин швидкої допомоги благодійного фонду «АРТАК».\nЛітні люди, яких евакуює фонд, не зможуть самостійно залишити авто"
 }
 ]
 }
