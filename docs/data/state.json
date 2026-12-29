@@ -5,9 +5,9 @@
 "info_zp":181003,
 "suspilnezaporizhzhya":66931,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108725,
-"suspilnenews":81855,
-"astrapress":135283,
+"kpszsu":108729,
+"suspilnenews":81856,
+"astrapress":135289,
 "zoda_gov_ua":70483,
 "synegubov":29008,
 "dnipropetrovskaODA":34341,
@@ -18,7 +18,7 @@
 "dsns_telegram":84297,
 "Ukrenergo":5794,
 "truexanewsua":151266,
-"monitorwarr":44503,
+"monitorwarr":44504,
 "mod_russia":70387,
 "opershtab23":17373,
 "gusev_36":8341,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120728,
 "vilkul":19313,
 "suspilneodesa":85204,
-"odesa_infoo":84751,
+"odesa_infoo":84780,
 "vitaliy_klitschko":8591,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
@@ -56,7 +56,7 @@
 "usf_army":2753,
 "ab3army":7786,
 "DeepStateUA":24342,
-"ssternenko":67876,
+"ssternenko":67877,
 "butusovplus":35907,
 "rybar":85723,
 "dva_majors":104105,
@@ -430,8 +430,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T20:45:26Z",
-"errors":[],
+"last_run":"2026-12-29T20:50:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T20:15:23Z",
 "archive_queue":[],
 "archived":{
