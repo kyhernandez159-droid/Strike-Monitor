@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219345,
-"operatyvnohlep":251035,
-"info_zp":180891,
-"suspilnezaporizhzhya":66893,
+"eyes_everywhere_ua":219346,
+"operatyvnohlep":251036,
+"info_zp":180892,
+"suspilnezaporizhzhya":66894,
 "yuzhny_front_ZOV":29234,
-"kpszsu":108546,
+"kpszsu":108547,
 "suspilnenews":81816,
-"astrapress":135211,
-"zoda_gov_ua":70449,
+"astrapress":135212,
+"zoda_gov_ua":70450,
 "synegubov":28992,
 "dnipropetrovskaODA":34322,
 "odeskaODA":23424,
@@ -31,8 +31,8 @@
 "suspilnednipro":76191,
 "dnepr_operativ":120682,
 "vilkul":19311,
-"suspilneodesa":85163,
-"odesa_infoo":83657,
+"suspilneodesa":85164,
+"odesa_infoo":83675,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50091,
 "suspilnemykolaiv":81498,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78503,
 "suspilnekherson":85977,
 "suspilnelviv":30985,
-"belgorod01":107076,
+"belgorod01":107077,
 "kurskadm":114830,
 "ivan_fedorov_zp":49592,
 "prozaporizhzhia":5773,
@@ -391,7 +391,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T07:50:21Z",
+"last_run":"2026-12-29T07:55:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1265,6 +1265,11 @@
 "ch":"mod_russia",
 "t":"2026-12-29T07:46:32+00:00",
 "region":null
+},
+"кількістьпораненихзбільшиласьдо4людейвнаслідокросійськогоударуподніпровськомурайонузапоріжжяповідомивтвоочільникаовасемікінпостраждалитакожч":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-29T07:53:37+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
