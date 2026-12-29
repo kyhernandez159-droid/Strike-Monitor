@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T21:45:22Z",
+"updated":"2026-12-29T21:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9017,20 +9017,6 @@
 "text":"2 КАБи на Урожайне \n1 КАБ на Мостозагін"
 },
 {
-"t":"2026-12-22T21:46:39+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44342",
-"text":"Наближення ракет до Києва."
-},
-{
 "t":"2026-12-22T21:50:06+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -9043,20 +9029,6 @@
 ],
 "url":"https://t.me/kpszsu/107156",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T21:50:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247338",
-"text":"Ймовірно «Молнія» на Хортицький з півдня"
 },
 {
 "t":"2026-12-22T21:50:25+00:00",
@@ -71014,6 +70986,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/251391",
 "text":"Без фіксації \n\nПіски/Космос – ще уважно по FPV"
+},
+{
+"t":"2026-12-29T21:49:12+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Starokostiantyniv",
+"lat":49.756,
+"lon":27.209,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108745",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Старокостянтинів."
 }
 ]
 }
