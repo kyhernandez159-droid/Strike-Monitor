@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:05:23Z",
+"updated":"2026-12-29T08:10:38Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -131165,6 +131165,45 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/66895/zaporizhzhia",
+"first_t":"2026-12-29T08:10:20+00:00",
+"last_t":"2026-12-29T08:10:20+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":66895,
+"t":"2026-12-29T08:10:20+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66895",
+"text":"Одна жінка загинула внаслідок атаки на Шевченківський район Запоріжжя, повідомив т.в.о. очільника ОВА Семікін.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/MtNV7s8kFpk-QIgkkAJQ3umtJlhD8yVdcFKlTrMM4LEo2na2JFk-H6unCTzv7OvqTmvBtBjczW1dycxB0Q2hDcL0y8wB6eWXoA3dA8PJJLPDIgI1NTabdGpN0hYAB42873HQSqVfvirOObCVldqFMx8IzEtvMhlpouxJ3NLB93FJvIV_KwroXH2_IaS2wwRoh8hTh0sExQ_2t34Uhb5GsrUmsHA7MsOEtYbhC0wyfTBCCyaSpu8zUnYOQVnVTfu3EFipbHNutMmfKf2SGi7v_FSvu0NmHFb0-X8gW-_jhyStUSXuEvmq055kr_KIPYwSE6uump4XUohszdligflgGg.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+}
+}
+],
+"district":"Shevchenkivskyi",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":47.8453,
+"lon":35.2653
+},
 "confirm":{}
 }
 ]
