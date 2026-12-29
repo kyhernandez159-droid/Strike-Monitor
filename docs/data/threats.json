@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:00:35Z",
+"updated":"2026-12-29T08:05:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7995,32 +7995,6 @@
 ],
 "url":"https://t.me/kpszsu/106939",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-22T08:04:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213903",
-"text":"Новий реактивний на Максимівку з півночі"
-},
-{
-"t":"2026-12-22T08:04:55+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106942",
-"text":"🛵 Харківщина: ударний БпЛА на Шевченкове"
 },
 {
 "t":"2026-12-22T08:05:30+00:00",
@@ -69056,6 +69030,90 @@
 ],
 "url":"https://t.me/operatyvnohlep/251037",
 "text":"БпЛА над Великим Лугом"
+},
+{
+"t":"2026-12-29T08:00:03+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108549",
+"text":"🏍 Київщина: реактивний БпЛА на півночі області західним курсом"
+},
+{
+"t":"2026-12-29T08:01:09+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108550",
+"text":"🏍 Одещина: реактивний БпЛА з Чорного моря курсом на Вилкове"
+},
+{
+"t":"2026-12-29T08:02:14+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108551",
+"text":"🏍 Кіровоградщина: реактивний БпЛА у р-ні Кропивницького південним курсом"
+},
+{
+"t":"2026-12-29T08:04:53+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108552",
+"text":"🏍 Одещина: Реактивні БпЛА курсом на Татарбунари, Вилкове, Буялик."
+},
+{
+"t":"2026-12-29T08:03:00+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109466",
+"text":"«Ми заїхали в ті райони нашої громади, де проведена обов'язкова евакуація, подивилися на тій території, куди ми не мали доступу вже декілька місяців. І зараз ка"
+},
+{
+"t":"2026-12-29T08:03:22+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85165",
+"text":"❗️Реактивний БпЛА з Чорного моря курсом на Вилкове, повідомили у Повітряних силах."
 }
 ]
 }
