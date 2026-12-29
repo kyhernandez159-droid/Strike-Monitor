@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:35:20Z",
+"updated":"2026-12-29T09:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8273,20 +8273,6 @@
 ],
 "url":"https://t.me/info_zp/180012",
 "text":"🤬 З Запоріжжя було видно, як русняві покидьки над т.о.т. пускають КАБи на Запорізьку область (це так званні конденсаційні сліди літаків)\n\nМи в 📲 WhatsApp  📲 Ins"
-},
-{
-"t":"2026-12-22T09:37:54+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106961",
-"text":"🛵 Сумщина: БпЛА повз Хотінь в напрямку Степанівки."
 },
 {
 "t":"2026-12-22T09:41:51+00:00",
@@ -69801,6 +69787,118 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109468",
 "text":"БпЛА курсом на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-29T09:35:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219422",
+"text":"КАБи пролітають Веселянку курс на Степне"
+},
+{
+"t":"2026-12-29T09:37:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219425",
+"text":"КАБи на Фінськи"
+},
+{
+"t":"2026-12-29T09:39:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251089",
+"text":"КАБи летять на Михайлівку"
+},
+{
+"t":"2026-12-29T09:37:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66904",
+"text":"КАБ курсом на Запоріжжя , повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-29T09:34:39+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108582",
+"text":"🛵 БпЛА курсом на Харків з півночі."
+},
+{
+"t":"2026-12-29T09:35:52+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108583",
+"text":"🏍 Реактивні БпЛА з акваторії Чорного моря, курсом на Одещину (Ізмаїльський район)."
+},
+{
+"t":"2026-12-29T09:37:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108584",
+"text":"💣 КАБ курсом на Запоріжжя."
+},
+{
+"t":"2026-12-29T09:36:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164136",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
