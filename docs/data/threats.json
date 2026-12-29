@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T05:35:21Z",
+"updated":"2026-12-29T05:40:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68298,6 +68298,114 @@
 ],
 "url":"https://t.me/dnipropetrovskaODA/34322",
 "text":"Дніпропетровщина\n29 грудня\n7:30\n\nПід ворожими ударами опинилися два райони області. Росіяни спрямували на область безпілотники та авіабомби.\n\n▪️Синельниківський"
+},
+{
+"t":"2026-12-29T05:37:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219227",
+"text":"Пуск КАБів зі східних околиць Токмаку курсом на Оріхів"
+},
+{
+"t":"2026-12-29T05:38:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219228",
+"text":"Новий реактивний з Донецька на Пологи"
+},
+{
+"t":"2026-12-29T05:38:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250973",
+"text":"КАБи вектором на Зарічне"
+},
+{
+"t":"2026-12-29T05:38:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180863",
+"text":"❗ Загроза КАБ"
+},
+{
+"t":"2026-12-29T05:37:45+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Pavlohrad",
+"lat":48.534,
+"lon":35.871,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108524",
+"text":"🏍 Реактивний БпЛА у напрямку Павлограду з південного сходу"
+},
+{
+"t":"2026-12-29T05:39:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108526",
+"text":"🏍 Реактивний БпЛА у напрямку м. Запоріжжя з південного сходу"
+},
+{
+"t":"2026-12-29T05:36:15+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnednipro/76188",
+"text":"У ніч проти 29 грудня РФ спрямувала на Дніпропетровщину безпілотники та авіабомби, повідомив очільник ОВА Ганжа.\n\n🔹Синельниківський район. Російські війська ата"
+},
+{
+"t":"2026-12-29T05:38:23+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83536",
+"text":"На цю хвилину три реактивні в морі\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
