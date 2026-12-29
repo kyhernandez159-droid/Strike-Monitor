@@ -37,7 +37,7 @@
 "suspilnesumy":50090,
 "suspilnemykolaiv":81485,
 "suspilnepoltava":57095,
-"poltavskaODA":80108,
+"poltavskaODA":80109,
 "suspilnecherkasy":78497,
 "suspilnekherson":85974,
 "suspilnelviv":30984,
@@ -385,10 +385,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T04:45:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-29T04:46:45Z",
+"errors":[],
 "firms_last":"2026-12-29T04:25:19Z",
 "archive_queue":[],
 "archived":{
