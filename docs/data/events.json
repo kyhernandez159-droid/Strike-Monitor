@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:20:25Z",
+"updated":"2026-12-29T17:25:19Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -134321,7 +134321,7 @@
 {
 "id":"kharkivlife/164153/kharkiv",
 "first_t":"2026-12-29T17:15:11+00:00",
-"last_t":"2026-12-29T17:15:17+00:00",
+"last_t":"2026-12-29T17:23:39+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -134366,6 +134366,38 @@
 "lon":36.293
 },
 "archive":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5249"
+},
+{
+"ch":"synegubov",
+"id":28996,
+"t":"2026-12-29T17:22:56+00:00",
+"url":"https://t.me/synegubov/28996",
+"text":"🔻Ворог вдарив БпЛА по Київському району Харкова. \n\nНа цю хвилину інформація про постраждалих не надходила. \n\nЗʼясовуємо наслідки.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109480,
+"t":"2026-12-29T17:23:39+00:00",
+"url":"https://t.me/suspilne_kharkiv/109480",
+"text":"Інформація про постраждалих внаслідок удару по Київському району Харкова поки що не надходила, повідомив очільник ОВА Олег Синєгубов",
+"role":"regional",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Київський район",
+"lat":50.0416,
+"lon":36.293
+}
 }
 ],
 "district":null,
@@ -134377,9 +134409,10 @@
 },
 "confirm":{
 "official":[
-"ihor_terekhov"
+"ihor_terekhov",
+"synegubov"
 ],
-"sources":2
+"sources":4
 }
 }
 ]

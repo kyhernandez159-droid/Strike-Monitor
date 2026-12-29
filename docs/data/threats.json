@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:20:25Z",
+"updated":"2026-12-29T17:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,20 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T17:25:04+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107085",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Царичанку."
 },
 {
 "t":"2026-12-22T17:27:06+00:00",
@@ -70551,6 +70537,20 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84408",
 "text":"Два реактивних на ВІЛКОВЕ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T17:22:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219697",
+"text":"Вільнянськ уважно по ФПВ"
 }
 ]
 }
