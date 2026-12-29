@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:20:24Z",
+"updated":"2026-12-29T10:25:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8287,62 +8287,6 @@
 ],
 "url":"https://t.me/kpszsu/106966",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T10:21:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246536",
-"text":"Космос/Піски – уважно по FPV"
-},
-{
-"t":"2026-12-22T10:22:01+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106969",
-"text":"🛵 БпЛА на Харків з півночі."
-},
-{
-"t":"2026-12-22T10:22:30+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109057",
-"text":"БпЛА на Харків з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-22T10:23:48+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106970",
-"text":"🛵 БпЛА на Суми з півночі."
 },
 {
 "t":"2026-12-22T10:31:04+00:00",
@@ -70211,6 +70155,74 @@
 ],
 "url":"https://t.me/info_zp/180919",
 "text":"❗️Хортицький повідомляє про фпв"
+},
+{
+"t":"2026-12-29T10:20:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219499",
+"text":"Реактивний до Нововолодимирівки з півночі"
+},
+{
+"t":"2026-12-29T10:20:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251128",
+"text":"Задимлення після атаки БпЛА в одному з районів Запоріжжя \n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-29T10:23:10+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108588",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Велику Димерку/Київ)."
+},
+{
+"t":"2026-12-29T10:23:10+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108588",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Велику Димерку/Київ)."
+},
+{
+"t":"2026-12-29T10:23:10+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108588",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Велику Димерку/Київ)."
 }
 ]
 }

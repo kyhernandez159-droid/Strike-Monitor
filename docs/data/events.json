@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:20:24Z",
+"updated":"2026-12-29T10:25:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132338,7 +132338,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -132365,6 +132367,28 @@
 "lat":47.8221,
 "lon":35.1667
 }
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":219498,
+"t":"2026-12-29T10:20:38+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219498",
+"text":"Ще наслідки атаки русні.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/PBB3J04f1k3PdaoHKC7t6p1FCPJhWvbR8s_ZmGeDsHitqocmuUSbSchHPyPFnKWM6AjCa93naSVpUvvyFOZQtyI4iaXGolIJGMMGO77A7PDfMAe3Gs8oVYxDgnEKD7xpELtvRvq5zp931TQKoE56fl_M9ZpzHMD1tP88O2dfYhdTaBMnW3ZfLfcOBRErhr-4-pdepg3NVkhpv7KaoJGdoyK_gUm3jsdRNSVjYRTbooONr1H6Yfc9Ik3uOzizJTkuCh7KcI0FR-6Yo0ZQ1cc_wx7gYafRnFWbmvZyrc_5FQ3mGOSwzvDTfUShOR6YeZwlEbPqmqButYaEPJllW9zp7g.jpg",
+"followup":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":219502,
+"t":"2026-12-29T10:23:41+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219502",
+"text":"Ще наслідки атаки по Запоріжжю!\n\nПопередньо БпЛА «Молнія» яка не фіксувалась",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/YgXzQha4X5hqGt85xUDXT-QIKiCjJ1i7tcc4KoJmigNLk57uuPpaMfCm-ZW3czflDw31Ox6NuKe-nwsX0Sj-lwPjjKVEYy6egLjRiidOgbk9D7ZX4LTBb_QBUlSW_iRFFOXCDsONCQLoAQM3fDnM4XQPkw8yGXL9WVMDlcvMfnnecHH2k7hFqtPcHxrg8LLVu9pC5zMXm9yUUSlODTSCYNrMYZCEJMS1aPCs8yPUht0d7uwDaMVpsTskWBS6r-lIzFls0FirMUKamPVwN_J6LUOPVnrBMhKfufVb0xPWECJW-eB6P0HEibogdwS-jtx6O0TGmSNRqiS7snghMW4aCQ",
+"followup":true
 }
 ],
 "district":"Oleksandrivskyi",
@@ -132376,7 +132400,8 @@
 },
 "confirm":{
 "sources":2
-}
+},
+"followups":2
 }
 ]
 }
