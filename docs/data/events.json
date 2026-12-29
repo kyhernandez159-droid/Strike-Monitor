@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:45:42Z",
+"updated":"2026-12-29T10:50:27Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132497,7 +132497,9 @@
 "targets":[
 "industry"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -132540,13 +132542,25 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/EV3aUSPyTO_g8hcNDuSvokeJIQh4bRnAmSwRIIOngnTXidOZ8UJVwLPkJYVpwPiA58pRH7dCJMdK9zZGts2qeDqjt0Ub3AvmCOaYjExx68pBDK_meVt7UfZBjj0vImkPhk5CRGRnqGglRd0zFOxyLA3Um5KshXAJXL26LPAXVNm5RtDxEAuQj1-Pg_CxAHcu053gy_VkgXpUs0B0kUg3qpoRUgSrsvmaRbynIeQouPaAiVcJHXVXAH3vgVn1PFjdcZds8x_bv21YDS-YE65eN8eGSSEloi3qlglKnjW6OIDr3kyJuDrvzMIFa7-GGcuHdwNddFZhDVLXnq8cJHBCEA.jpg"
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":219519,
+"t":"2026-12-29T10:48:13+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219519",
+"text":"Наслідки атаки по АЗС в Запоріжжі!\n\nТриває ліквідація наслідків удару БпЛА «Молнії»",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/dKM41ED04oswVSIVOiO4qkv8dpJ-JxJzmLR-5puP6mqihB0GsKxnzInHDqGULIRbfVzcasmP2mWsaKwxnyFRXfOe_f6xPvdBqdz8cl4zDxEwNgmSAP506gzXX4cjV7O-Fyz8ZZQuHfj1Sl9i3Y7cjtdzwnnB9-zHuX9lJQnKQ2ULhXUSoRFAsIv1XWTg_5eIs-VFaj0ABk8SgNmw1ajrZpvN26plfByebtn8wdQbJIGX8gaEbPOp339-4rZom81Z2bE7MhLUNjhjdvajQPuKZS5aQkvMTr95R_FkBoBFRc1OqUHmLfRizyG0aFu9a7aM7ZT7X7pnPcqrR3FYadFtGQ",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
 "loc":null,
 "confirm":{
 "sources":4
-}
+},
+"followups":1
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:45:42Z",
+"updated":"2026-12-29T10:50:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8301,18 +8301,6 @@
 ],
 "url":"https://t.me/kpszsu/106971",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T10:50:12+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79351",
-"text":"НАГАДУВАННЯ ПИШУ ПРО ОДИН РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-22T10:52:06+00:00",
@@ -70349,6 +70337,114 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84032",
 "text":"Реактивні залізають на Вілкове 2\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T10:47:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219518",
+"text":"Невстановлений БпЛА до Розумівки з русла"
+},
+{
+"t":"2026-12-29T10:47:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251137",
+"text":"БпЛА на Розумівку/НХ"
+},
+{
+"t":"2026-12-29T10:46:01+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108597",
+"text":"🏍 Одеса: реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-29T10:47:41+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108598",
+"text":"🏍 Київ: Реактивний БпЛА з півночі"
+},
+{
+"t":"2026-12-29T10:47:14+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85169",
+"text":"❗Реактивний БпЛА курсом на Одесу - Повітряні сили."
+},
+{
+"t":"2026-12-29T10:48:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84065",
+"text":"Вілкове два реактивні \nЛіски пролітають\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T10:49:33+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84071",
+"text":"Київська вулиця два реактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T10:50:13+00:00",
+"region":"Kursk",
+"country":"RU",
+"city":null,
+"lat":51.5,
+"lon":36.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kurskadm/114841",
+"text":"🏫 Заместитель губернатора Курской области Сергей Фофанов посетил гимназию «Академия успеха» №63 и вошел в состав ее управляющего совета.\n\n✅️ В образовательном у"
 }
 ]
 }
