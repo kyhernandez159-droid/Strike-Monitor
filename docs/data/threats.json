@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T21:30:32Z",
+"updated":"2026-12-29T21:35:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9015,118 +9015,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247311",
 "text":"2 КАБи на Урожайне \n1 КАБ на Мостозагін"
-},
-{
-"t":"2026-12-22T21:30:52+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150951",
-"text":"❗️Пуски надзвукових ракет Х-22 в напрямку Київської області.\n\nТим часом Кличко пише, що пошкоджені декілька обʼєктів інфраструктури міста. На лівому березі та в"
-},
-{
-"t":"2026-12-22T21:30:52+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150951",
-"text":"❗️Пуски надзвукових ракет Х-22 в напрямку Київської області.\n\nТим часом Кличко пише, що пошкоджені декілька обʼєктів інфраструктури міста. На лівому березі та в"
-},
-{
-"t":"2026-12-22T21:31:36+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107152",
-"text":"🚀Балістичні ракети на Київ з Чернігівщини"
-},
-{
-"t":"2026-12-22T21:31:36+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107152",
-"text":"🚀Балістичні ракети на Київ з Чернігівщини"
-},
-{
-"t":"2026-12-22T21:33:17+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44337",
-"text":"❗️ Ще 2 ракети Х-32 перелітають з Брянщини на Чернігівщину."
-},
-{
-"t":"2026-12-22T21:33:17+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44337",
-"text":"❗️ Ще 2 ракети Х-32 перелітають з Брянщини на Чернігівщину."
-},
-{
-"t":"2026-12-22T21:33:35+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107153",
-"text":"🚀Балістична ракета на півночі Чернігівщини курсом на Київ"
-},
-{
-"t":"2026-12-22T21:33:35+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107153",
-"text":"🚀Балістична ракета на півночі Чернігівщини курсом на Київ"
 },
 {
 "t":"2026-12-22T21:35:26+00:00",
@@ -71116,6 +71004,48 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219770",
 "text":"Загальна по Реактивам: \n1 без фіксації на ТОТ\n1 Реактивний на Михайлівку/Херсонщину \n1 Реактивний на Токмак/Михайлівку\n+ 1 Реактивний з Донеччини на Пологи/Токм"
+},
+{
+"t":"2026-12-29T21:34:52+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251385",
+"text":"Відбуваються пуски КАБів по Дніпропетровщині"
+},
+{
+"t":"2026-12-29T21:30:11+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108741",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Кам'яний Брід, Андрушівку, Миропіль."
+},
+{
+"t":"2026-12-29T21:31:02+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108742",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Долинське/Компаніївку."
 }
 ]
 }

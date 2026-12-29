@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T21:30:32Z",
+"updated":"2026-12-29T21:35:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135636,7 +135636,7 @@
 {
 "id":"suspilne.media/1471483/region:Kherson",
 "first_t":"2026-12-29T21:19:01Z",
-"last_t":"2026-12-29T21:19:01Z",
+"last_t":"2026-12-29T21:32:43+00:00",
 "place_key":"region:Kherson",
 "city":null,
 "region":"Kherson",
@@ -135657,11 +135657,23 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"suspilnenews",
+"id":81859,
+"t":"2026-12-29T21:32:43+00:00",
+"url":"https://t.me/suspilnenews/81859",
+"text":"Російський дрон атакував 50-річного чоловіка у Приозерному на Херсонщині. У нього вибухова травма та уламкові поранення, повідомили в ОВА.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
