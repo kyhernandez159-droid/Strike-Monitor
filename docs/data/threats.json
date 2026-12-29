@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:40:21Z",
+"updated":"2026-12-29T07:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7995,32 +7995,6 @@
 ],
 "url":"https://t.me/kpszsu/106939",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-22T07:43:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213885",
-"text":"Реактивний від Сторчове на Солоне."
-},
-{
-"t":"2026-12-22T07:43:46+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163754",
-"text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-22T07:47:40+00:00",
@@ -68996,6 +68970,48 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83622",
 "text":"Вілкове один реактивний"
+},
+{
+"t":"2026-12-29T07:42:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219345",
+"text":"Канівське фпв"
+},
+{
+"t":"2026-12-29T07:41:09+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108542",
+"text":"🏍 Донеччина: реактивний БпЛА на півночі області курсом на Новоселівку"
+},
+{
+"t":"2026-12-29T07:43:04+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108543",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА в р-ні Просяної курсом на Дніпро"
 }
 ]
 }
