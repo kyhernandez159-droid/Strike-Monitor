@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:05:19Z",
+"updated":"2026-12-29T10:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70131,6 +70131,60 @@
 ],
 "url":"https://t.me/operatyvnohlep/251117",
 "text":"Знову пуски КАБ вектором на Новоолександрівку/Степне"
+},
+{
+"t":"2026-12-29T10:05:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219476",
+"text":"КАБи далі курсом до Лежине"
+},
+{
+"t":"2026-12-29T10:06:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219479",
+"text":"КАБи далі до Матвіївки"
+},
+{
+"t":"2026-12-29T10:06:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219480",
+"text":"Реактивний далі на Новотаврійське"
+},
+{
+"t":"2026-12-29T10:06:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251121",
+"text":"КАБи полетіли на Михайлівку"
 }
 ]
 }
