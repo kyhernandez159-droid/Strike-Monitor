@@ -3,19 +3,19 @@
 "eyes_everywhere_ua":219659,
 "operatyvnohlep":251273,
 "info_zp":180976,
-"suspilnezaporizhzhya":66926,
+"suspilnezaporizhzhya":66927,
 "yuzhny_front_ZOV":29239,
-"kpszsu":108658,
+"kpszsu":108660,
 "suspilnenews":81840,
 "astrapress":135244,
-"zoda_gov_ua":70480,
+"zoda_gov_ua":70481,
 "synegubov":28992,
 "dnipropetrovskaODA":34334,
 "odeskaODA":23426,
 "VA_Kyiv":23722,
 "chernigivskaODA":33506,
 "khersonskaODA":74396,
-"dsns_telegram":84283,
+"dsns_telegram":84284,
 "Ukrenergo":5792,
 "truexanewsua":151251,
 "monitorwarr":44495,
@@ -37,14 +37,14 @@
 "suspilnesumy":50096,
 "suspilnemykolaiv":81510,
 "suspilnepoltava":57115,
-"poltavskaODA":80152,
-"suspilnecherkasy":78512,
+"poltavskaODA":80155,
+"suspilnecherkasy":78514,
 "suspilnekherson":85980,
 "suspilnelviv":30994,
 "belgorod01":107112,
 "kurskadm":114856,
 "ivan_fedorov_zp":49593,
-"prozaporizhzhia":5804,
+"prozaporizhzhia":5805,
 "AMK_Mapping":42760,
 "GeneralStaffZSU":43314,
 "Sumy_news_ODA":46267,
@@ -63,12 +63,12 @@
 "wargonzo":39363,
 "voenacher":100072,
 "Brigada_VARYAG":615,
-"sashakots":66732
+"sashakots":66733
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T15:21:50Z",
+"last_t":"2026-12-29T15:25:19Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -131,6 +131,7 @@
 "suspilnezaporizhzhya/66906/zaporizhzhia",
 "suspilnezaporizhzhya/66921/zaporizhzhia",
 "suspilnezaporizhzhya/66923/zaporizhzhia",
+"suspilnezaporizhzhya/66927/zaporizhzhia",
 "zoda_gov_ua/70477/zaporizhzhia"
 ],
 "alerted_at":"2026-12-28T06:05:18Z",
@@ -413,28 +414,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T15:25:18Z",
-"errors":[
-"kurskadm: The read operation timed out",
-"AMK_Mapping: HTTP Error 502: Bad Gateway",
-"GeneralStaffZSU: HTTP Error 502: Bad Gateway",
-"Sumy_news_ODA: HTTP Error 502: Bad Gateway",
-"VadymFilashkin: HTTP Error 502: Bad Gateway",
-"suspilnedonbas: HTTP Error 502: Bad Gateway",
-"vchasnoua: HTTP Error 502: Bad Gateway",
-"kirovohradskaODA: HTTP Error 502: Bad Gateway",
-"robert_magyar: HTTP Error 502: Bad Gateway",
-"usf_army: HTTP Error 502: Bad Gateway",
-"ab3army: HTTP Error 502: Bad Gateway",
-"DeepStateUA: HTTP Error 502: Bad Gateway",
-"ssternenko: HTTP Error 502: Bad Gateway",
-"butusovplus: HTTP Error 502: Bad Gateway",
-"rybar: HTTP Error 502: Bad Gateway",
-"dva_majors: HTTP Error 502: Bad Gateway",
-"wargonzo: HTTP Error 502: Bad Gateway",
-"voenacher: HTTP Error 502: Bad Gateway",
-"sashakots: HTTP Error 502: Bad Gateway"
-],
+"last_run":"2026-12-29T15:30:25Z",
+"errors":[],
 "firms_last":"2026-12-29T14:55:35Z",
 "archive_queue":[],
 "archived":{
@@ -1096,11 +1077,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"сьогодніубарвінковомунахарківщинівнаслідокросійськоїатакизагинуличетверолюдейтроєчоловіківтажінкапошкодженоприватнібудинкийбагатоповерхівкуд":{
-"ch":"kharkivlife",
-"t":"2026-12-28T15:26:27+00:00",
-"region":"Kharkiv"
-},
 "менеприкриламативонапоручстоялаіїїодразунамісцісекунда50річнийюрійяцукдоостанньогозалишавсяуприфронтовійпреображенціпологівськогорайонузарад":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-28T15:34:31+00:00",
@@ -1485,6 +1461,16 @@
 "ch":"info_zp",
 "t":"2026-12-29T15:21:50+00:00",
 "region":"Zaporizhzhia"
+},
+"51річнийчоловікпораненийчерезросійськуатакупоазсувознесенівськомурайонізапоріжжяповідомивтвоочільникаовамихайлосемікін":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-29T15:29:55+00:00",
+"region":"Zaporizhzhia"
+},
+"донеччинаросійськийfpvдронвдаривповантажівціякарухаласяавтошляхомусловянськувнаслідокатакизагорівсякузовтранспортногозасобурятувальникиякіпр":{
+"ch":"dsns_telegram",
+"t":"2026-12-29T15:28:33+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
