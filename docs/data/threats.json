@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T06:50:20Z",
+"updated":"2026-12-29T06:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68680,6 +68680,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/251008",
 "text":"Пуски КАБ вектором на Оріхів/Таврійське"
+},
+{
+"t":"2026-12-29T06:51:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219306",
+"text":"КАБи пролітають ТОТ Нестерянку курс Зарічне/ Одарівка"
+},
+{
+"t":"2026-12-29T06:54:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219308",
+"text":"КАБи далі до Комишувахи"
 }
 ]
 }
