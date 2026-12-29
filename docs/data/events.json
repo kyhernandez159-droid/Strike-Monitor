@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:50:25Z",
+"updated":"2026-12-29T08:55:18Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -131370,7 +131370,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"energy"
+],
 "weapons":[],
 "reports":[
 {
@@ -131421,6 +131423,17 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilnenews",
+"id":81819,
+"t":"2026-12-29T08:52:42+00:00",
+"url":"https://t.me/suspilnenews/81819",
+"text":"Троє людей загинули через атаки Росії на Дніпровський та Шевченківський райони Запоріжжя. Кількість поранених зросла до чотирьох, повідомив т.в.о. керівника ОВА Семікін.\n\nТакож російські війська пошкодили лінію електропостачання острова Хортиця. Мешканці залишилися без світла.",
+"role":"national",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":"Shevchenkivskyi",
@@ -131434,9 +131447,9 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":4
 },
-"followups":3
+"followups":4
 },
 {
 "id":"vchasnoua/167067/region:Donetsk",

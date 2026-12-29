@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:50:25Z",
+"updated":"2026-12-29T08:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8065,34 +8065,6 @@
 ],
 "url":"https://t.me/info_zp/180007",
 "text":"💩  росіяни готуються до обстрілу перед різдвяним перемирʼям\n\nросія оголосила про припинення вогню з 24 грудня. Водночас дані моніторингу вказують на підготовку "
-},
-{
-"t":"2026-12-22T08:53:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/213966",
-"text":"Загроза КАБ."
-},
-{
-"t":"2026-12-22T08:54:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/246506",
-"text":"Загроза КАБ для Оріхівщини"
 },
 {
 "t":"2026-12-22T08:55:33+00:00",
@@ -69277,6 +69249,156 @@
 ],
 "url":"https://t.me/kpszsu/108560",
 "text":"💣 КАБи на Запорізьку область."
+},
+{
+"t":"2026-12-29T08:50:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219365",
+"text":"Реактивний з Донецька курсом на Пологи"
+},
+{
+"t":"2026-12-29T08:51:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219366",
+"text":"КАБи пролітають західніше Новопавлівки курс Зарічне/ Комишуваха"
+},
+{
+"t":"2026-12-29T08:52:28+00:00",
+"region":"Donetsk",
+"country":"UA-occ",
+"city":"Donetsk (occ.)",
+"lat":48.016,
+"lon":37.803,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251052",
+"text":"Ворогом здійснена доставка реактивних БпЛА:\n\n▫️Орєл – ~110 реактивних БпЛА «Гєрань»\n▫️Міллєрово – ~80 реактивних БпЛА «Гєрань»\n▫️Донецьк – ~30 реактивних БпЛА «"
+},
+{
+"t":"2026-12-29T08:53:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180901",
+"text":"❗️Комишуваха, уважно через КАБ"
+},
+{
+"t":"2026-12-29T08:50:40+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108561",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Коростень."
+},
+{
+"t":"2026-12-29T08:52:31+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108562",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Велику Димерку/Київ."
+},
+{
+"t":"2026-12-29T08:52:31+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108562",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Велику Димерку/Київ."
+},
+{
+"t":"2026-12-29T08:54:03+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108563",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Вишгород/Київ."
+},
+{
+"t":"2026-12-29T08:54:03+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108563",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Вишгород/Київ."
+},
+{
+"t":"2026-12-29T08:53:26+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23713",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-29T08:53:50+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83879",
+"text":"⚠️Гвардейск ⚠️\n12:00 если к нам\nРеактивные"
 }
 ]
 }
