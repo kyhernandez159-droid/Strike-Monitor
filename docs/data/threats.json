@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:45:21Z",
+"updated":"2026-12-29T08:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -69179,6 +69179,104 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83835",
 "text":"З моря повертається на Крижановку один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:46:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219360",
+"text":"КАБи пролітають західніше Новоандріївки курс Зарічне/ Комишуваха"
+},
+{
+"t":"2026-12-29T08:47:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219361",
+"text":"Ще пуск КАБів з під Токмаку курсом до Комишувахи"
+},
+{
+"t":"2026-12-29T08:48:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219362",
+"text":"КАБи підлітають Зарічне курс до Комишувахи"
+},
+{
+"t":"2026-12-29T08:48:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219363",
+"text":"І ще пуски КАБів з-під Токмаку \nКурс Комишуваха"
+},
+{
+"t":"2026-12-29T08:48:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251051",
+"text":"Знову КАБи вектором на Зарічне/Комишуваху"
+},
+{
+"t":"2026-12-29T08:47:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66899",
+"text":"КАБи на Запорізьку область, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-29T08:46:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108560",
+"text":"💣 КАБи на Запорізьку область."
 }
 ]
 }
