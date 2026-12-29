@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:15:21Z",
+"updated":"2026-12-29T14:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8387,34 +8387,6 @@
 "text":"КАБи на Запоріжжя — Повітряні Сили ЗСУ."
 },
 {
-"t":"2026-12-22T14:15:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214148",
-"text":"Реактивний пролітає Вільнянськ далі на Українку\n\nМолнія кружляє в районі селища Будівельників"
-},
-{
-"t":"2026-12-22T14:16:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107017",
-"text":"🏍 🛵 БпЛА над Запоріжжям."
-},
-{
 "t":"2026-12-22T14:17:36+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -8441,18 +8413,6 @@
 ],
 "url":"https://t.me/info_zp/180064",
 "text":"❗ Ще пуски КАБ будуть"
-},
-{
-"t":"2026-12-22T14:19:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214156",
-"text":"Реактивний повз заводи на мости"
 },
 {
 "t":"2026-12-22T14:20:09+00:00",
@@ -70177,6 +70137,34 @@
 ],
 "url":"https://t.me/kpszsu/108636",
 "text":"🏍 Київщина: реактивний БпЛА в напрямку Білої Церкви"
+},
+{
+"t":"2026-12-29T14:17:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219613",
+"text":"Невстановлений БпЛА на Новоолександрівку"
+},
+{
+"t":"2026-12-29T14:17:53+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108637",
+"text":"🏍 Київщина: реактивний БпЛА в напрямку н.п.Васильків"
 }
 ]
 }

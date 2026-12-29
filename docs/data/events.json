@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:15:21Z",
+"updated":"2026-12-29T14:20:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -128030,7 +128030,7 @@
 "text":"Президент України Володимир Зеленський присвоїв звання Героя України начальнику відділення піротехнічних робіт ГУ ДСНС у Сумській області Віталію Царіцину. Сапера нагородили орденом «Золота Зірка». Про це повідомили у ДСНС.\n\n29 вересня 2026 року під час розмінування території у Сумському районі Віталій Царіцин зазнав тяжких поранень унаслідок вибуху боєприпасу. Попри травми, сапер продовжив керува",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/rnzfN40U_m1k-t4TfSP1ze_GAcEX6xeCDmCdRm1saQy_DOhQcyliV9SFGEo5EblxmXfezKLkCljH8h1VKUjEqc55j3i9ddYY0UnAHrFFlOpWNyQtZcxijomcVnsepkUCucFYDfl48UEJehaG5EcCYcTRQfM5ORYFq1OpFM3GcEbZkwnQobYVwBQprNjrEVLrpoQ0aUJyvUYH9wqqbsoiOI1VHbfqzREcCO_cGOcwuJxKdDjG0rgfI2lF9xLcxM-0mbTw9kFSPNvGFH02VUQPbfECGpteug4bIQcMh0-Iwffp4nY8PMMsvezbD_2r_1JFbMSLrrU0yQ6p-A499d_WvQ.jpg"
+"thumb":"https://cdn4.telesco.pe/file/RmZMF8lvQix4ZqgSph5y8e86ruOWll4ycuY8idjSXcCGWI0cc23bJL8p_RD3cwQ4CetHOJp7pRqMLMLxUfmKyMM3b1SSNTJID3pqGznV3_3kYxq0myhTCBcDig-6Pd7_jRrY1w1-y_ie9KpnhtDygPuzsHVQ4OBbDuygbJvPKmUO-R1lOia2nPLvypDw1xILsLGGMCGa8WeAxeMIy-J-0annSNb2WCcpwiR6cyUNo08HdUHO0-q7Jh_dZk_MOzoZslA78scQngEpK65riPpow6PH6FnfNrNupeyQzvZfsZgYp3nNRdoPz5Tkm_u6eN_qfwToQs6oGPbUYtqL_ZoUGw.jpg"
 },
 {
 "ch":"vchasnoua",
@@ -133463,7 +133463,7 @@
 {
 "id":"suspilnezaporizhzhya/66923/zaporizhzhia",
 "first_t":"2026-12-29T13:56:30+00:00",
-"last_t":"2026-12-29T14:00:16+00:00",
+"last_t":"2026-12-29T14:16:02+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -133474,7 +133474,9 @@
 "industry",
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnezaporizhzhya",
@@ -133495,12 +133497,22 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/CYdyU5W4oPPBQhl6hvnQ_GDx7TR-RnHJNWFaB3yqD1ptr8QHbaIrhKGBXW8DZ7byihGoxdvPu5VvDbKY269SKYaDyYyMin4C9mMPrHIJmqr3d_Ewle-uloANacT0LcpGL3NAWPOygkboxqtipx0Btv57BvPTf4RiA892Wh8SZlxbmCxGoMSxXa462Jg5QvaDrplI-cob4RHf-MLLkabiTelOE4B9y7meYHiyLOFe43yqgykUUFtdL_xuAbyngZREgJDx3qIe7BNXCFIOI-0zgeGk0mhXoPW3p0wXZ4hlTV_T-YZ6zpgNppo0WgyCSCv7D4s7_l7gRWttMNJgwIKmCw.jpg"
+},
+{
+"ch":"info_zp",
+"id":180963,
+"t":"2026-12-29T14:16:02+00:00",
+"url":"https://t.me/info_zp/180963",
+"text":"💥 Точне влучання: дрон окупантів не долетів до Запоріжжя\n\nВоїни 61 ОМБР 💪  вражають російський ударний БпЛА під Нововасилівським Запорізького району.\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/pC0XC4oB-wd-ktMiv3Im1TeuQ5uI-NpeChmfrRUSVIDctKpvvBSTWwEQD8bNFMKbF-8AHdWWSg0wO5Vvirr-jkSfUiBFvX5kVwEpTAbjqhnf5FD26FLMLai8hqgmrM5DJCWgR3yWboxj9qVxoOD8Df8QzZDSy70nJnk89DmnXhgUkFvyzfFJPEe-3z5dQxnp_mKOmL8R38wzueSe-E2VyuipoW0_8nUFK8HWXXvBmpJuNUIzoTIY1uaROz0CBv-2RVoPsfVNGN92gA0Hyu1v5gGGlQlFTK-RKW9zJe0Lpuz0J89o_2QJAlrfCN0OGQeXYpTEu_ThOQmmWp0IBsFVAg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

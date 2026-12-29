@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219611,
+"eyes_everywhere_ua":219616,
 "operatyvnohlep":251229,
-"info_zp":180962,
+"info_zp":180963,
 "suspilnezaporizhzhya":66923,
 "yuzhny_front_ZOV":29239,
-"kpszsu":108636,
+"kpszsu":108637,
 "suspilnenews":81836,
 "astrapress":135240,
 "zoda_gov_ua":70480,
@@ -14,7 +14,7 @@
 "odeskaODA":23426,
 "VA_Kyiv":23721,
 "chernigivskaODA":33506,
-"khersonskaODA":74383,
+"khersonskaODA":74384,
 "dsns_telegram":84274,
 "Ukrenergo":5792,
 "truexanewsua":151248,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120700,
 "vilkul":19312,
 "suspilneodesa":85188,
-"odesa_infoo":84248,
+"odesa_infoo":84250,
 "vitaliy_klitschko":8591,
 "suspilnesumy":50095,
 "suspilnemykolaiv":81508,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20397,
 "suspilnedonbas":48158,
 "vchasnoua":167092,
-"kirovohradskaODA":55228,
+"kirovohradskaODA":55229,
 "robert_magyar":3097,
 "usf_army":2752,
 "ab3army":7785,
@@ -412,7 +412,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T14:15:21Z",
+"last_run":"2026-12-29T14:20:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1465,6 +1465,11 @@
 "панелькацеглачимонолітуякихбудинкахзапоріжжябільшешансівуцілітипідчасобстрілівузапоріжжівнаслідокросійськихатакпошкодженовжепонадполовинубаг":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-29T13:56:30+00:00",
+"region":"Zaporizhzhia"
+},
+"точневлучаннядронокупантівнедолетівдозапоріжжявоїни61омбрвражаютьросійськийударнийбплапіднововасилівськимзапорізькогорайонумивwhatsappinstag":{
+"ch":"info_zp",
+"t":"2026-12-29T14:16:02+00:00",
 "region":"Zaporizhzhia"
 }
 },
