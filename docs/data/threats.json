@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T05:40:21Z",
+"updated":"2026-12-29T05:45:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7939,62 +7939,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213825",
 "text":"Над містом локаційно чисто \n\nНевстановлений БпЛА на східних околицях Купріянівки \n\nАктивність авіації присутня в акваторії"
-},
-{
-"t":"2026-12-22T05:41:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213830",
-"text":"Невстановлений БпЛА Наталівка"
-},
-{
-"t":"2026-12-22T05:41:27+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106928",
-"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Синельникове."
-},
-{
-"t":"2026-12-22T05:41:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246423",
-"text":"Невстановлений БпЛА в районі Наталівки"
-},
-{
-"t":"2026-12-22T05:41:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106929",
-"text":"🛵 Запоріжжя: БпЛА курсом на місто"
 },
 {
 "t":"2026-12-22T05:47:03+00:00",
@@ -68406,6 +68350,118 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83536",
 "text":"На цю хвилину три реактивні в морі\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T05:39:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219229",
+"text":"КАБи пролітають східніше Новоандріївки курс Юрківка"
+},
+{
+"t":"2026-12-29T05:41:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219232",
+"text":"КАБи далі до Жовтої Кручи"
+},
+{
+"t":"2026-12-29T05:42:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219235",
+"text":"Ще пуск КАБів зі східних околиць Токмаку курсом на Юрківку"
+},
+{
+"t":"2026-12-29T05:42:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250975",
+"text":"Вектором на Жовту Кручу КАБи"
+},
+{
+"t":"2026-12-29T05:43:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/250977",
+"text":"Знову пуски КАБ вектором на Жовту Кручу"
+},
+{
+"t":"2026-12-29T05:40:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180865",
+"text":"🤬 Такий собі ранок\n\nКАБи на район Комишувахи"
+},
+{
+"t":"2026-12-29T05:43:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66886",
+"text":"Реактивний БпЛА у напрямку м. Запоріжжя з південного сходу, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2026-12-29T05:42:49+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81487",
+"text":"Реактивні БпЛА в Чорному морі у напрямку Очакова — Повітряні сили ЗСУ."
 }
 ]
 }
