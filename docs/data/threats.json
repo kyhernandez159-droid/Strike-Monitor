@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:10:23Z",
+"updated":"2026-12-29T07:15:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7967,20 +7967,6 @@
 ],
 "url":"https://t.me/kpszsu/106937",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T07:14:16+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Nizhyn",
-"lat":51.048,
-"lon":31.886,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/chernigivskaODA/33450",
-"text":"Учора ввечері унаслідок російської дронової атаки в селі Ріпкинської громади пошкоджений житловий будинок і два легковики. Повністю знищений гараж. \n\nБлизько 23"
 },
 {
 "t":"2026-12-22T07:16:01+00:00",
@@ -68788,6 +68774,34 @@
 ],
 "url":"https://t.me/kpszsu/108535",
 "text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-29T07:10:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251017",
+"text":"🏍 БпЛА над руслом. Летить на Червонодніпровку наразі"
+},
+{
+"t":"2026-12-29T07:11:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251018",
+"text":"Невстановлений БпЛА на Піски з русла"
 }
 ]
 }
