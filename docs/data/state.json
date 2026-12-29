@@ -385,11 +385,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T04:20:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-29T03:25:17Z",
+"last_run":"2026-12-29T04:25:19Z",
+"errors":[],
+"firms_last":"2026-12-29T04:25:19Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1037,7 +1035,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471048
+"suspilne.media":1471050
 },
 "frontline_last":"2026-12-28T23:54:15Z",
 "geoconfirmed_last":"2026-12-29T03:30:35Z",
