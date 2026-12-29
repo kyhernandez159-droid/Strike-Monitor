@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:15:24Z",
+"updated":"2026-12-29T16:20:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8553,32 +8553,6 @@
 ],
 "url":"https://t.me/kpszsu/107034",
 "text":"💣 КАБи на схід Харківщини та Донеччину."
-},
-{
-"t":"2026-12-22T16:16:16+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107048",
-"text":"🏍 Реактивний БпЛА курсом на Київ зі сходу."
-},
-{
-"t":"2026-12-22T16:16:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214339",
-"text":"Реактивні:\n1 зник\n1 на мости"
 },
 {
 "t":"2026-12-22T16:27:14+00:00",
@@ -70599,6 +70573,48 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78518",
 "text":"Україна домовилася про додаткові ракети для Patriot, повідомив голова МЗС Сибіга: «Президент Зеленський досяг певних домовленостей із певними столицями. Я не мо"
+},
+{
+"t":"2026-12-29T16:19:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219679",
+"text":"Невстановлений БпЛА на Новотавричеське"
+},
+{
+"t":"2026-12-29T16:17:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108675",
+"text":"🏍 Реактивний БпЛА курсом на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-29T16:18:59+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":"Kherson",
+"lat":46.636,
+"lon":32.617,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108676",
+"text":"🏍 Реактивний БпЛА на Херсон з півночі."
 }
 ]
 }
