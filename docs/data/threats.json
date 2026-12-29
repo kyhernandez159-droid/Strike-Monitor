@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:55:20Z",
+"updated":"2026-12-29T11:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8301,20 +8301,6 @@
 ],
 "url":"https://t.me/kpszsu/106971",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T10:59:22+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106974",
-"text":"🏍 Дніпропетровщина: Реактивні БпЛА повз Синельникове, курсом на Дніпро."
 },
 {
 "t":"2026-12-22T11:05:20+00:00",
@@ -70443,6 +70429,74 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84094",
 "text":"Центр реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T10:56:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219522",
+"text":"Невстановлений БпЛА на східних околицях Космосу"
+},
+{
+"t":"2026-12-29T10:56:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251139",
+"text":"Локаційно «Молнія» біля Космосу"
+},
+{
+"t":"2026-12-29T10:55:45+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108601",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Березну/Куликівку."
+},
+{
+"t":"2026-12-29T10:56:06+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85170",
+"text":"❗Реактивні БпЛА курсом на Овідіополь та Ізмаїл, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-29T10:59:19+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84115",
+"text":"Так ❗️на Орлівку два реактивних\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

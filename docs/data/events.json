@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:55:20Z",
+"updated":"2026-12-29T11:00:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132406,7 +132406,7 @@
 {
 "id":"dnipropetrovskaODA/34325/dnipro",
 "first_t":"2026-12-29T10:26:59+00:00",
-"last_t":"2026-12-29T10:33:28Z",
+"last_t":"2026-12-29T10:56:00+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -132445,6 +132445,16 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120690,
+"t":"2026-12-29T10:56:00+00:00",
+"url":"https://t.me/dnepr_operativ/120690",
+"text":"❗️Ворог атакував безпілотником інфраструктурний об’єкт у Новоолександрівській громаді. - ДніпроОВА \n\nДістали поранень троє чоловіків віком 56, 60 та 64 роки. Медики надають їм усю необхідну допомогу.\n\nПошкоджено адмінбудівлю та гараж.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -132453,7 +132463,7 @@
 "official":[
 "dnipropetrovskaODA"
 ],
-"sources":3
+"sources":4
 }
 },
 {
@@ -132582,6 +132592,45 @@
 "sources":5
 },
 "followups":1
+},
+{
+"id":"ProZaporizhzhia/5784/zaporizhzhia",
+"first_t":"2026-12-29T10:55:19+00:00",
+"last_t":"2026-12-29T10:55:19+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"ProZaporizhzhia",
+"id":5784,
+"t":"2026-12-29T10:55:19+00:00",
+"url":"https://t.me/ProZaporizhzhia/5784",
+"text":"Кадри з місця влучання по АЗС у Космічному районі\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/uWuOSP1wHZf_3tJh15h6AwnLLMECGEg6jLGR3Qajnc80qnpxgjSUNmLkAX0o9I_QasMB5WzJJHWYIeOldUr3nxJYFElgSbX80U0d6KrtUmosXF7uCsFIVYHIz9PjD9G5kg0rcf9pWysJ_ekpHmJIPCxpqkpezU1u50mVsR4VYKhUd86NRBMaXOeQ2tNxcTjGbbx5Zlu930vFN6u-KwM3pYSKrXOpbqeITKlAl2xFUHH9gPPrEEuUqMZWIlRL0QYPRWKVpQnNsXpsJW3nDcw2_jo9RVuIh02ZqVs-k42575GG4wRw91d9eeotsqaZsdwcmyGBHzKsV-ardIKddGOZcA.jpg",
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+},
+"confirm":{}
 }
 ]
 }
