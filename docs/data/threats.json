@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:35:22Z",
+"updated":"2026-12-29T17:40:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,34 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T17:37:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107089",
-"text":"🏍 🛵 БпЛА над Запоріжжям."
-},
-{
-"t":"2026-12-22T17:39:36+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Bila Tserkva",
-"lat":49.796,
-"lon":30.131,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107090",
-"text":"🏍 Реактивний БпЛА в напрямку Білої Церкви з півдня."
 },
 {
 "t":"2026-12-22T17:49:18+00:00",
@@ -70525,6 +70497,32 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81511",
 "text":"Реактивний БпЛА курсом на Південноукраїнськ — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-29T17:36:01+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219698",
+"text":"3 реактивних від ТОТ Донеччини на Гуляйполе"
+},
+{
+"t":"2026-12-29T17:37:24+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108690",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Славутич."
 }
 ]
 }
