@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:00:32Z",
+"updated":"2026-12-29T19:05:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -134938,7 +134938,7 @@
 {
 "id":"mod_russia/70386/dnipro",
 "first_t":"2026-12-29T18:32:22+00:00",
-"last_t":"2026-12-29T18:32:22+00:00",
+"last_t":"2026-12-29T19:04:26+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -134946,6 +134946,7 @@
 "lat":48.465,
 "lon":35.046,
 "targets":[
+"residential",
 "transport"
 ],
 "weapons":[
@@ -134961,6 +134962,37 @@
 "role":"russia_official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/X1UQ2ggM2Kaq0RUYpwo8r-hlPw8hun_THFzHq9k8s3ghMn-pNCyxLA5t1Ddt4cqb3LnwpjGa_cK4mwr0x64Ku1F5yT6oI9DyquwSGjq6n9W2IJen1bJ5eh6v5f0z8-yR5WOp9EjAEKo7H0tKjUFBnOPN4nccxrk6yoMr69lj7QLNSTTmAl8TK1q4eQCA4H4lhejNK5HeIvZ71PUK3WgQsdb0qZr7TCtwpoEmOaFoM3aRKJ8vLrvAs88OcaQJiiSjdw1WmhmZbRVMiCNmfi0FxjPvqBnr2Xczow2lROwCpUgTOE7pcU_yeAT53n6wRWMy4zsPx6UL5mEYggwbQEpm0w.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":76218,
+"t":"2026-12-29T19:04:26+00:00",
+"url":"https://t.me/suspilnednipro/76218",
+"text":"Загинув чоловік, ще п’ятеро людей дістали травми внаслідок вибухів, що пролунали у дворі багатоповерхівки у центрі Дніпра.\n \nНа місці події працюють усі профільні служби, зокрема спецпризначенці КОРД, працівники СБУ, слідчо-оперативна група, працівники карного розшуку та вибухотехніки. Поліцейські встановлюють обставини та причини вибухів.",
+"role":"regional",
+"media":null,
+"thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120722,
+"t":"2026-12-29T19:01:01+00:00",
+"url":"https://t.me/dnepr_operativ/120722",
+"text":"🔴🔴🔴 Кадри з місця події: на відео видно, що внаслідок вибуху постраждали декілька людей. Їх госпіталізували. \n\nЗа посередньою інформацією вибухнула граната. \n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/Gq9gatvvr99MEKN_zKV4iK9Mfr85eTPza8PV-icgTIiWhfrczHC2dQnWBD82Papf1MPqUHgJUPcAsPaXWJg1a7eVrSTrrdknXQEgC5Bw1CUv4lRzN6PlMNseSo6FgvE36FhMFrzwIoRi9NyvaiZ729HqcdqU7nwe5can-4NhPxDGdcwVqjjNNTqg7Z_AMI44ySCHxkPsgkB3k6W0ARe09OcpEjNfttdDVxsHSCMNG2okc1rk7RzX2dQeUUkpQ3kx5C5Mls07gUw-KoWDESXaLXtCuZ2o6em99kIHUzljVL5NEy_3QpV0r07TkQgCafDrSXvfNJ7C-m-vuRuhyjvCsA"
+},
+{
+"ch":"dnepr_operativ",
+"id":120723,
+"t":"2026-12-29T19:04:10+00:00",
+"url":"https://t.me/dnepr_operativ/120723",
+"text":"🔴🔴🔴🔴🔴upd: Офіційно від поліції: внаслідок вибухів у дворі багатоповерхівки в Центральному районі загинув чоловік, ще п’ятеро людей травмовані.\n\nНа місці працюють усі спецслужби — КОРД, СБУ, карний розшук, вибухотехніки та слідчі. \n\nОбставини події встановлюються.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -134968,8 +135000,10 @@
 "confirm":{
 "official":[
 "mod_russia"
-]
-}
+],
+"sources":3
+},
+"followups":1
 },
 {
 "id":"mod_russia/70386/region:Volgograd",
