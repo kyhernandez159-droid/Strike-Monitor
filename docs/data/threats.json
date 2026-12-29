@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T20:30:46Z",
+"updated":"2026-12-29T20:35:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8707,20 +8707,6 @@
 ],
 "url":"https://t.me/kpszsu/107131",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T20:31:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247253",
-"text":"БпЛА на Хортицький з півдня\n\nUDP. Мінус по ньому"
 },
 {
 "t":"2026-12-22T20:35:57+00:00",
@@ -71438,6 +71424,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84699",
 "text":"Дельжилер на вас реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T20:30:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219749",
+"text":"Реактивний повз Вільнянськ на Новогупалівку/Вербове"
+},
+{
+"t":"2026-12-29T20:30:24+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108724",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Олишівку, Остер."
+},
+{
+"t":"2026-12-29T20:33:21+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":"Khmelnytskyi",
+"lat":49.422,
+"lon":26.987,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108725",
+"text":"🏍 Реактивний БпЛА курсом на Хмельницький."
+},
+{
+"t":"2026-12-29T20:34:23+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/odeskaODA/23435",
+"text":"🛑 На жаль, підтверджується інформація від розвідки, що Росія готує новий удар. Будь ласка, бережіть себе, реагуйте на сигнали ракетної небезпеки й обов’язково д"
 }
 ]
 }
