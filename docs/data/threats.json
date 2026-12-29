@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T13:10:24Z",
+"updated":"2026-12-29T13:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,48 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T13:12:46+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107000",
-"text":"🛵 БпЛА на Харків з півночі."
-},
-{
-"t":"2026-12-22T13:13:07+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109079",
-"text":"БпЛА на Харків з півночі — Повітряні сили"
-},
-{
-"t":"2026-12-22T13:14:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107001",
-"text":"🏍 Реактивний БпЛА на Запоріжжя зі сходу."
 },
 {
 "t":"2026-12-22T13:15:25+00:00",
@@ -70215,6 +70173,48 @@
 ],
 "url":"https://t.me/kpszsu/108621",
 "text":"🏍 Реактивний БпЛА на півдні Одещини (Татарбунари) з Чорного моря"
+},
+{
+"t":"2026-12-29T13:10:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251194",
+"text":"Канівське – також акустика FPV"
+},
+{
+"t":"2026-12-29T13:10:24+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108622",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Красятичі."
+},
+{
+"t":"2026-12-29T13:13:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70381",
+"text":"Точное накрытие в зоне покрытия 💥\n\n🎮 Дроноводы группировки «Восток» настигли пункты управления беспилотниками ВСУ и антенны, использовавшиеся боевиками для связ"
 }
 ]
 }
