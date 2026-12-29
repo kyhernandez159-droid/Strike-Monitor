@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:50:24Z",
+"updated":"2026-12-29T16:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8555,20 +8555,6 @@
 "text":"💣 КАБи на схід Харківщини та Донеччину."
 },
 {
-"t":"2026-12-22T16:53:07+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107079",
-"text":"🏍 Реактивний БпЛА на Кременчук зі сходу."
-},
-{
 "t":"2026-12-22T16:53:38+00:00",
 "region":"Sumy",
 "country":"UA",
@@ -8581,20 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T16:53:57+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56924",
-"text":"Реактивний БпЛА на Кременчук зі сходу, повідомляють Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-22T16:59:21+00:00",
@@ -70601,6 +70573,62 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219686",
 "text":"Реактивні:\n1 на т.о. Новобогданівку"
+},
+{
+"t":"2026-12-29T16:52:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108680",
+"text":"🏍 Реактивний БпЛА на Карнаухівку на Дніпропетровщині з півночі."
+},
+{
+"t":"2026-12-29T16:53:51+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108681",
+"text":"🏍 Реактивні БпЛА на сході від Чернігова, на південно-західний напрямок."
+},
+{
+"t":"2026-12-29T16:54:45+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108682",
+"text":"🏍 Реактивні БпЛА на півночі Київщини, курс на Житомирщину."
+},
+{
+"t":"2026-12-29T16:54:45+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108682",
+"text":"🏍 Реактивні БпЛА на півночі Київщини, курс на Житомирщину."
 }
 ]
 }
