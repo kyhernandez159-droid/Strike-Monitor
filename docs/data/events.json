@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:00:33Z",
+"updated":"2026-12-29T14:05:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133463,7 +133463,7 @@
 {
 "id":"suspilnezaporizhzhya/66923/zaporizhzhia",
 "first_t":"2026-12-29T13:56:30+00:00",
-"last_t":"2026-12-29T13:56:30+00:00",
+"last_t":"2026-12-29T14:00:16+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -133471,8 +133471,8 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[
-"residential",
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -133485,11 +133485,23 @@
 "role":"local",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/f679un9Y559pl2TZ6a99EL547VUPpzvumgXNEplBh4v_4uFHa73IHUzqeBNn3MWJEHU0-gXs9GL58BGdHpNDNxYQJK6l05-XH75CnPk7X4sGxYmDcyPH_DUaP_x0Wtmdyr-4vimtM3ElBPcVpH2ER4vW_tH88Whd29pnaNicyQKEH_cKroOelraD9a2szzKDcBDxJQ9GkeTXE-giSh5x5WnFJso_mWxU336EMMHHXuPGHdvqHeDkVoxGmL-BHdc86vcKQthTdgFktxIiwTKzLDQ9SJOi5f5up9cvYE1r0-FCus706-jmc-tyaKEMARDdFwjQn2FPchHwK8dsmydlCQ.jpg"
+},
+{
+"ch":"astrapress",
+"id":135240,
+"t":"2026-12-29T14:00:16+00:00",
+"url":"https://t.me/astrapress/135240",
+"text":"Количество пострадавших в результате российской атаки на общежитие в Запорожье увеличилось до девяти. 70-летняя женщина погибла, — власти",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/CYdyU5W4oPPBQhl6hvnQ_GDx7TR-RnHJNWFaB3yqD1ptr8QHbaIrhKGBXW8DZ7byihGoxdvPu5VvDbKY269SKYaDyYyMin4C9mMPrHIJmqr3d_Ewle-uloANacT0LcpGL3NAWPOygkboxqtipx0Btv57BvPTf4RiA892Wh8SZlxbmCxGoMSxXa462Jg5QvaDrplI-cob4RHf-MLLkabiTelOE4B9y7meYHiyLOFe43yqgykUUFtdL_xuAbyngZREgJDx3qIe7BNXCFIOI-0zgeGk0mhXoPW3p0wXZ4hlTV_T-YZ6zpgNppo0WgyCSCv7D4s7_l7gRWttMNJgwIKmCw.jpg"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
