@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:55:23Z",
+"updated":"2026-12-29T12:00:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132977,7 +132977,7 @@
 {
 "id":"operatyvnohlep/251162/zaporizhzhia",
 "first_t":"2026-12-29T11:53:54+00:00",
-"last_t":"2026-12-29T11:53:54+00:00",
+"last_t":"2026-12-29T11:55:29+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -132997,11 +132997,23 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"astrapress",
+"id":135231,
+"t":"2026-12-29T11:55:29+00:00",
+"url":"https://t.me/astrapress/135231",
+"text":"До четырех раненых выросло число пострадавших от российского удара по общежитию в Запорожье, — ОВА\n\n«Уже 4 раненых в результате атаки противника — 1 мужчина и 3 женщины», — сообщил и. о. главы ОВА Михаил Семикин.",
+"role":"russia",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
