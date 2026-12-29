@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:10:24Z",
+"updated":"2026-12-29T19:15:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -134953,7 +134953,7 @@
 {
 "id":"mod_russia/70386/dnipro",
 "first_t":"2026-12-29T18:32:22+00:00",
-"last_t":"2026-12-29T19:04:26+00:00",
+"last_t":"2026-12-29T19:07:55Z",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -135008,6 +135008,16 @@
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/R25M7PxOc4dqTn_kmzgswY6v0jyO2PqpAhFe61lvt28O1-QDO3-HxlFTZ-1ajWDCp8zA2_zILQoxRLPYrtbh-JiTrgJ_5BOZ4gfgn4uCNyDRGUwktTbmeCpH_CPTNqCLoj0u_vs9-gvXkSpTMULHFJNdTjBp3OW6xM5AJMFiKhMeTjmuD4VooL9XoUoYUkKwpsGf0lioWNSFX8ZI6f4lu34VrBjAtXcy4_tYi203_18vwfWRxfCjeuThoJvuQmBC1o2ZDrOochX8sdAJJQPwWDBiZ8hFlYCYu0lgu9H9Rxgk4sKMckbl6_KPJ_yP9j26cUDOSZFOMU9TiQozKu0kHg.jpg",
 "followup":true
+},
+{
+"ch":"suspilne.media",
+"id":1471462,
+"t":"2026-12-29T19:07:55Z",
+"url":"https://suspilne.media/dnipro/1471462-u-dvori-bagatopoverhivki-v-dnipri-prolunali-vibuhi-zaginuv-colovik-patero-ludej-distali-travmi/",
+"text":"У дворі багатоповерхівки в Дніпрі пролунали вибухи: загинув чоловік, п'ятеро людей дістали травми. У Дніпрі 29 грудня у дворі багатоповерхового будинку в Центральному районі міста пролунали вибухи. За попередніми даними, загинув чоловік, травмовані п'ятеро людей. Новина доповнюється…",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -135016,7 +135026,7 @@
 "official":[
 "mod_russia"
 ],
-"sources":3
+"sources":4
 },
 "followups":1
 },
