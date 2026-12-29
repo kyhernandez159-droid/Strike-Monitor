@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:55:20Z",
+"updated":"2026-12-29T08:00:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -130908,7 +130908,7 @@
 {
 "id":"eyes_everywhere_ua/219344/zaporizhzhia",
 "first_t":"2026-12-29T07:37:08+00:00",
-"last_t":"2026-12-29T07:38:24+00:00",
+"last_t":"2026-12-29T08:00:04+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -130917,7 +130917,8 @@
 "lon":35.139,
 "targets":[
 "civilian",
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -131027,6 +131028,22 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilnenews",
+"id":81817,
+"t":"2026-12-29T08:00:04+00:00",
+"url":"https://t.me/suspilnenews/81817",
+"text":"Четверо людей постраждали внаслідок удару РФ по Дніпровському району Запоріжжя. Російські війська атакували територію підприємства, загорівся автомобіль, повідомив т.в.о. очільника ОВА Семікін.\n\nТакож під ударом опинився Шевченківський район. Пошкоджені житлові будинки, на місці виникла пожежа.\n\nВідео: Telegram/Михайло Семікін",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/MQbsIXumGNLxSFoRvCk8rcvq5PcX0NvpPCCRwj2cGsF03g664AZQre177g8jrP-KzD5dwe0f6u8zxcbAm8EgxFpDrCPFT_ZLa61Ce5uJrF3cRMMNQ5QZllzYf2ZNO8uTo6giMRKSFJtYfFf6k4FFCyx1YkuEvcnv8GcT3faVsEv8-LPVhUbbcRumKuRIedqmc-4v_JFIsy2lT3xeSLV2seOHgdQ6LM6S1GnxyNHQrlDgqgkB0w3zfDrE_08RYFUxfGHMx7t5O2ebNwCc7-tdGyYh3icuOMM_SL104jXGUakVUJS4JxY0Sz0sKrqGU54OraYXBg4EQJWlT1IZQ4-arw",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":47.8733,
+"lon":35.0433
+}
 }
 ],
 "district":"Dniprovskyi",
@@ -131040,7 +131057,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":6
+"sources":7
 },
 "followups":1
 },
