@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219554,
-"operatyvnohlep":251168,
-"info_zp":180954,
+"eyes_everywhere_ua":219563,
+"operatyvnohlep":251173,
+"info_zp":180955,
 "suspilnezaporizhzhya":66919,
 "yuzhny_front_ZOV":29239,
 "kpszsu":108619,
 "suspilnenews":81828,
 "astrapress":135235,
-"zoda_gov_ua":70477,
+"zoda_gov_ua":70478,
 "synegubov":28992,
 "dnipropetrovskaODA":34325,
 "odeskaODA":23425,
@@ -59,16 +59,16 @@
 "ssternenko":67855,
 "butusovplus":35888,
 "rybar":85710,
-"dva_majors":104093,
+"dva_majors":104094,
 "wargonzo":39360,
 "voenacher":100069,
 "Brigada_VARYAG":614,
-"sashakots":66730
+"sashakots":66731
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T12:49:38Z",
+"last_t":"2026-12-29T12:51:06Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -119,6 +119,7 @@
 "operatyvnohlep/251026/zaporizhzhia",
 "operatyvnohlep/251142/zaporizhzhia",
 "operatyvnohlep/251162/zaporizhzhia",
+"operatyvnohlep/251170/zaporizhzhia",
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia",
 "suspilnezaporizhzhya/66895/zaporizhzhia",
@@ -406,8 +407,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T12:50:33Z",
-"errors":[],
+"last_run":"2026-12-29T12:55:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T12:50:33Z",
 "archive_queue":[],
 "archived":{
@@ -1432,6 +1435,11 @@
 "внаслідокворожогообстрілузапоріжжязагинулитроєлюдейщешестеротравмованісереднихдитиназаоднієюзадреспошкодженоприватнийжитловийбудинокзаіншоюа":{
 "ch":"info_zp",
 "t":"2026-12-29T12:30:43+00:00",
+"region":"Zaporizhzhia"
+},
+"щенаслідкиатакиударуреактивапогуртожиткупідзаваламиможутьперебуватилюдитриваєліквідаціянаслідків":{
+"ch":"eyes_everywhere_ua",
+"t":"2026-12-29T12:53:28+00:00",
 "region":"Zaporizhzhia"
 }
 },
