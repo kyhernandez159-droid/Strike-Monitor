@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T12:40:25Z",
+"updated":"2026-12-29T12:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,76 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T12:42:30+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106994",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
-},
-{
-"t":"2026-12-22T12:42:30+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106994",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
-},
-{
-"t":"2026-12-22T12:43:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106995",
-"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-22T12:43:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214088",
-"text":"Фпв на полуторку"
-},
-{
-"t":"2026-12-22T12:44:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214089",
-"text":"Фпв на Балабине від полуторки"
 },
 {
 "t":"2026-12-22T12:45:36+00:00",
@@ -70437,6 +70367,20 @@
 ],
 "url":"https://t.me/belgorod01/107094",
 "text":"Вчера мы начали публиковать подборку постов за 2026 год, после которых Белгород стал чуточку лучше 🫶🏻\n\nСегодня вспоминаем публикации помощи читателям с мая по а"
+},
+{
+"t":"2026-12-29T12:40:17+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108618",
+"text":"🏍 Житомирщина: Реактивний БпЛА курсом на  Бучмани."
 }
 ]
 }
