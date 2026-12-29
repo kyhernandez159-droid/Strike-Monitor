@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T03:15:24Z",
+"updated":"2026-12-29T03:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7813,62 +7813,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246397",
 "text":"Без нових пусків КАБ наразі \n\nМісто/район - чисто"
-},
-{
-"t":"2026-12-22T03:16:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213793",
-"text":"Невстановлений БпЛА від Ясної Поляни курсом на Благовіщенське"
-},
-{
-"t":"2026-12-22T03:18:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213794",
-"text":"Зй Шевчік ФПВ"
-},
-{
-"t":"2026-12-22T03:18:34+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106918",
-"text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Ольшанське, Нову Одесу"
-},
-{
-"t":"2026-12-22T03:18:34+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106918",
-"text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Ольшанське, Нову Одесу"
 },
 {
 "t":"2026-12-22T03:23:02+00:00",
@@ -68174,6 +68118,48 @@
 ],
 "url":"https://t.me/kpszsu/108507",
 "text":"🏍 Реактивні БпЛА на півночі Сумщини курсом на південь"
+},
+{
+"t":"2026-12-29T03:15:13+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108508",
+"text":"🏍 Реактивний БпЛА  в р-ні Коростеня курсом на схід"
+},
+{
+"t":"2026-12-29T03:16:14+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108509",
+"text":"🏍 Реактивний БпЛА в р-ні Нової Одеси (Миколаївщина) курс західний"
+},
+{
+"t":"2026-12-29T03:16:14+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108509",
+"text":"🏍 Реактивний БпЛА в р-ні Нової Одеси (Миколаївщина) курс західний"
 }
 ]
 }
