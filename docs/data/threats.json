@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T06:15:19Z",
+"updated":"2026-12-29T06:20:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7939,58 +7939,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213825",
 "text":"Над містом локаційно чисто \n\nНевстановлений БпЛА на східних околицях Купріянівки \n\nАктивність авіації присутня в акваторії"
-},
-{
-"t":"2026-12-22T06:15:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213852",
-"text":"Ще один реактивний з русла на Канівське"
-},
-{
-"t":"2026-12-22T06:16:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106932",
-"text":"🏍 Запоріжжя: реактивні БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-22T06:17:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66586",
-"text":"Запоріжжя: реактивні БпЛА в напрямку міста, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-22T06:18:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213860",
-"text":"Новий реактивний з півночі на Петропіль"
 },
 {
 "t":"2026-12-22T06:19:43+00:00",
@@ -68568,6 +68516,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219259",
 "text":"Реактивний до Ясної Поляни зі сходу"
+},
+{
+"t":"2026-12-29T06:19:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250990",
+"text":"🏍 БпЛА на Кушугум/Балабине"
+},
+{
+"t":"2026-12-29T06:16:51+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83591",
+"text":"Пивденна реактивный\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
