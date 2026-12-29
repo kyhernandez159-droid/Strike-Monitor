@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T04:31:31Z",
+"updated":"2026-12-29T04:35:38Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -129973,6 +129973,35 @@
 "url":"https://t.me/suspilnemykolaiv/81485",
 "text":"У Миколаєві пролунав вибух, повідомляють наші кореспонденти.",
 "role":"regional",
+"media":null,
+"thumb":null,
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnenews/81811/kyiv",
+"first_t":"2026-12-29T04:33:36+00:00",
+"last_t":"2026-12-29T04:33:36+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81811,
+"t":"2026-12-29T04:33:36+00:00",
+"url":"https://t.me/suspilnenews/81811",
+"text":"У Києві пролунав вибух, повідомляють журналісти Суспільного.",
+"role":"national",
 "media":null,
 "thumb":null,
 "heard":true
