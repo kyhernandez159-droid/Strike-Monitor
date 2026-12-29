@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T23:10:23Z",
+"updated":"2026-12-29T23:15:38Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127518,7 +127518,7 @@
 "text":"За сім днів ми зафіксували сім ворожих ударів. \n\nНа жаль, загинув чоловік. Ще четверо людей постраждали.\n\nНаслідки ворожих ударів зафіксовані в Індустріальному, Основʼянському та Київському районах. Пошкоджень зазнали багатоповерхові житлові будинки, цивільний автомобіль та техніка рятувальників. \n\nОсобливо важкими були удари по енергетичній інфраструктурі, від роботи якої залежить і життєдіяльніс",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/mjyc1fYXYurU1QURr4ZDcryUcYmz82Q1EUbj9Q7apsarPR-Ya8a5Ar0Rnjua3qbGSNZm9HPTu0f18aMmEskkyq7Vrg6XBWVeAmAKUgEE5wp0csk2PT5X5as1qBy0ZJDjgHQbZHSw-xQBBhBS8OKXwO6sG_1dxQQDvAUWvhItwXX6yf-96wLVGBIcauNkm_cKivlZu4uFywy9XYXnMf4Z0QxjEqjc6D50ODwwLGdwtWLOy1g220HrplnfRazDATCAQcX34EgSNIcdwuIq3WRtEVL-8YoLFZ2M03bb3IXF5RGi3hfsoOk8DW55okbI6FgwnjIlHdIDCvLglYIbadab9A.jpg",
+"thumb":"https://cdn4.telesco.pe/file/UmaBWhJ2drVca8_b4nVR-qlmyVdONVvRKnf4zsUIFFQE13IPmPKZpkWZfmeNDbYvg7V5w022EbhPHLwtgmivjCNja2KGw909X3QAy3uaj5Rph9VX-BRrWvtIz9uCs0SAxmsvpDkV5Jb4bIELHZM7fgqLTGwLK9PSit5nq7Nr94yj9n60fLeFaTHWPMf9Fztl5iy-M8eqbcph7eXkk8s8SwQM1J8ZIKLhazzDJQOJ9KP4X5AGP_1GnBxlV2JUSWr_YjCYcbUp2rCnB3s4-l0FXrcPCnAhz4omkrasc1S7IWuIk0JGZESiH5PJvfjgS7I11wLLV5_YpuNQHrYyXCxGAQ.jpg",
 "followup":true,
 "late":true,
 "summary":true
@@ -135913,6 +135913,38 @@
 "VA_Kyiv"
 ]
 }
+},
+{
+"id":"operatyvnohlep/251407/zaporizhzhia",
+"first_t":"2026-12-29T23:12:31+00:00",
+"last_t":"2026-12-29T23:12:31+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"military"
+],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":251407,
+"t":"2026-12-29T23:12:31+00:00",
+"url":"https://t.me/operatyvnohlep/251407",
+"text":"Попередньо, щойно було завдано ракетного удару по військовому аеродрому «Ханська» в Республіці Адигея\n\n@operatyvnohlep",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/OU9X1thrMlRi_l4eXQ7FsCUaAUv81YWHte8yBXHWXRpE8sV-HGJ10jiQvGLKeyTOzv8SZL4Y1pS6IcSwTMMkK1jzH6WdoQQy4Z-3OEZJwIqqSPLf_PXuxggqqgQi-3OItymDM3wHnDGT5kiD9Y1fhYkbwi-B8P-rJdWCWRaJTdwSVBoTHuu-SFX4X9tP4AnZsXkLsuTNXLlo6k-2bFafm7D8wGwN9Ru91yQnB-sr-f2pJaIvkdL66XJ_ykI5KHJl-yp_iMinCDe3Ysv3dW3TfD0G0klBcpG4IfKFWVtbgCiGkSKv5RNWQDDa4MsAtZNDkcnYpR7Oada_xL58PffHTg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }

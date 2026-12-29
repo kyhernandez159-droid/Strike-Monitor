@@ -1,11 +1,11 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":219789,
-"operatyvnohlep":251406,
+"operatyvnohlep":251407,
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108762,
+"kpszsu":108764,
 "suspilnenews":81862,
 "astrapress":135291,
 "zoda_gov_ua":70483,
@@ -22,7 +22,7 @@
 "mod_russia":70387,
 "opershtab23":17373,
 "gusev_36":8341,
-"exilenova_plus":36536,
+"exilenova_plus":36537,
 "bazabazon":52104,
 "shot_shot":103733,
 "suspilne_kharkiv":109504,
@@ -45,7 +45,7 @@
 "kurskadm":114865,
 "ivan_fedorov_zp":49593,
 "prozaporizhzhia":5808,
-"AMK_Mapping":42766,
+"AMK_Mapping":42768,
 "GeneralStaffZSU":43315,
 "Sumy_news_ODA":46267,
 "VadymFilashkin":20408,
@@ -61,14 +61,14 @@
 "rybar":85723,
 "dva_majors":104105,
 "wargonzo":39369,
-"voenacher":100079,
+"voenacher":100080,
 "Brigada_VARYAG":615,
 "sashakots":66743
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T22:35:34Z",
+"last_t":"2026-12-29T23:12:31Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -137,6 +137,7 @@
 "operatyvnohlep/251332/zaporizhzhia",
 "operatyvnohlep/251343/zaporizhzhia",
 "operatyvnohlep/251365/zaporizhzhia",
+"operatyvnohlep/251407/zaporizhzhia",
 "suspilnezaporizhzhya/66845/zaporizhzhia",
 "suspilnezaporizhzhya/66853/zaporizhzhia",
 "suspilnezaporizhzhya/66895/zaporizhzhia",
@@ -431,11 +432,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T23:10:23Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2026-12-29T22:15:24Z",
+"last_run":"2026-12-29T23:15:38Z",
+"errors":[],
+"firms_last":"2026-12-29T23:15:38Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1588,6 +1587,11 @@
 "ch":"VA_Kyiv",
 "t":"2026-12-29T22:56:23+00:00",
 "region":"Kyiv city"
+},
+"попередньощойнобулозавданоракетногоударуповійськовомуаеродромуханськавреспубліціадигеяoperatyvnohlep":{
+"ch":"operatyvnohlep",
+"t":"2026-12-29T23:12:31+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
