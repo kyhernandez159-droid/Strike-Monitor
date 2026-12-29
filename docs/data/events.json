@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:05:24Z",
+"updated":"2026-12-29T19:10:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -134745,7 +134745,9 @@
 "country":"UA",
 "lat":49.993,
 "lon":36.23,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
 "drone"
 ],
@@ -134765,6 +134767,17 @@
 "lat":50.0416,
 "lon":36.293
 }
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109484,
+"t":"2026-12-29T19:08:07+00:00",
+"url":"https://t.me/suspilne_kharkiv/109484",
+"text":"Рятувальники показали наслідки ударів РФ по Київському району Харкова та Люботину ввечері 29 грудня.\n\nПошкоджені будинки та авто, зазначили в ДСНС області\n\nФото: ДСНС Харківщини",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/QLPK6AEFofo-PNjDhooGiNmgmAH4DmnvKzm80A2sVACqrOXsjLi08-66aSh-lnw822Dsl3YxLn9CWLyXh0SIFCpU0F7VPtKSt1hGNw1rdhAk6EWRxIA36MMgdvy2NfBnWDk5dIqzoHISkxGQb9ZFqVMS3AFM9pt1h9gMukAYO9dE4mYRE-Ol1-1NHUV0gM5zFeIwwuvV5mz9QAuwCo_iJNozt4FmDbFX6fo35QD2yNGO1FMeFXQP0W0CCLQ7-l0WbuT5v6_UsCAmUO2pLzx1zqH5SSJgx499brJTLK8wwS34lyuEaeGzyrQ6PzQpSMkpGZRcylH5nTpIMmJLS3Jy-A.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -134777,8 +134790,10 @@
 "confirm":{
 "official":[
 "synegubov"
-]
-}
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"belgorod01/107118/belgorod",
@@ -134991,7 +135006,7 @@
 "text":"🔴🔴🔴🔴🔴upd: Офіційно від поліції: внаслідок вибухів у дворі багатоповерхівки в Центральному районі загинув чоловік, ще п’ятеро людей травмовані.\n\nНа місці працюють усі спецслужби — КОРД, СБУ, карний розшук, вибухотехніки та слідчі. \n\nОбставини події встановлюються.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
 "role":"local",
 "media":null,
-"thumb":null,
+"thumb":"https://cdn4.telesco.pe/file/R25M7PxOc4dqTn_kmzgswY6v0jyO2PqpAhFe61lvt28O1-QDO3-HxlFTZ-1ajWDCp8zA2_zILQoxRLPYrtbh-JiTrgJ_5BOZ4gfgn4uCNyDRGUwktTbmeCpH_CPTNqCLoj0u_vs9-gvXkSpTMULHFJNdTjBp3OW6xM5AJMFiKhMeTjmuD4VooL9XoUoYUkKwpsGf0lioWNSFX8ZI6f4lu34VrBjAtXcy4_tYi203_18vwfWRxfCjeuThoJvuQmBC1o2ZDrOochX8sdAJJQPwWDBiZ8hFlYCYu0lgu9H9Rxgk4sKMckbl6_KPJ_yP9j26cUDOSZFOMU9TiQozKu0kHg.jpg",
 "followup":true
 }
 ],

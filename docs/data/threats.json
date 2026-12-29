@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:05:24Z",
+"updated":"2026-12-29T19:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,60 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T19:07:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/180119",
-"text":"🤬Над Бородком літали фпв"
-},
-{
-"t":"2026-12-22T19:08:15+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/247153",
-"text":"Локаційно по реактивних:\n\n1 Гортоп на Зелений \n1 Михайлівка \n1 Привітне"
-},
-{
-"t":"2026-12-22T19:09:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/info_zp/180120",
-"text":"❗ Загроза балістики"
-},
-{
-"t":"2026-12-22T19:09:53+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44302",
-"text":"Загроза балістики з Брянської області."
 },
 {
 "t":"2026-12-22T19:10:39+00:00",
@@ -70865,6 +70811,73 @@
 ],
 "url":"https://t.me/poltavskaoda/80161",
 "text":"🛑 На жаль, підтверджується інформація від розвідки, що Росія готує новий удар. Будь ласка, бережіть себе, реагуйте на сигнали ракетної небезпеки й обов’язково д"
+},
+{
+"t":"2026-12-29T19:05:22+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219716",
+"text":"Реактивні:\n2 від Токмака на Херсонщину\n1 на Гуляйполе з Донеччини"
+},
+{
+"t":"2026-12-29T19:05:22+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219716",
+"text":"Реактивні:\n2 від Токмака на Херсонщину\n1 на Гуляйполе з Донеччини"
+},
+{
+"t":"2026-12-29T19:05:32+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":"strategic",
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251344",
+"text":"У найближчі 24 години противник попередньо планує здійснити масований ракетно-дроновий удар\n\nДля удару можуть бути залучені наступні засоби ураження:\n\n▫️До 12 б"
+},
+{
+"t":"2026-12-29T19:07:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251345",
+"text":"На жаль, підтверджується інформація від розвідки, що росія готує новий удар. Будь ласка, бережіть себе, реагуйте на сигнали ракетної небезпеки й обов’язково доп"
+},
+{
+"t":"2026-12-29T19:05:59+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108710",
+"text":"🛵 БпЛА на Чернігівщині, курсом на Ніжин."
 }
 ]
 }
