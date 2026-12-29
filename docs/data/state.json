@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219724,
+"eyes_everywhere_ua":219726,
 "operatyvnohlep":251350,
 "info_zp":180993,
 "suspilnezaporizhzhya":66929,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108711,
+"kpszsu":108713,
 "suspilnenews":81853,
 "astrapress":135272,
 "zoda_gov_ua":70483,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23724,
 "chernigivskaODA":33508,
 "khersonskaODA":74419,
-"dsns_telegram":84292,
+"dsns_telegram":84297,
 "Ukrenergo":5794,
 "truexanewsua":151261,
 "monitorwarr":44495,
@@ -32,10 +32,10 @@
 "dnepr_operativ":120723,
 "vilkul":19313,
 "suspilneodesa":85201,
-"odesa_infoo":84595,
+"odesa_infoo":84598,
 "vitaliy_klitschko":8591,
 "suspilnesumy":50098,
-"suspilnemykolaiv":81513,
+"suspilnemykolaiv":81514,
 "suspilnepoltava":57117,
 "poltavskaODA":80161,
 "suspilnecherkasy":78524,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43314,
 "Sumy_news_ODA":46267,
 "VadymFilashkin":20398,
-"suspilnedonbas":48165,
+"suspilnedonbas":48166,
 "vchasnoua":167107,
 "kirovohradskaODA":55246,
 "robert_magyar":3098,
@@ -176,10 +176,11 @@
 },
 "UA|Kharkiv":{
 "first_t":"2026-12-29T17:14:14+00:00",
-"last_t":"2026-12-29T17:59:34Z",
+"last_t":"2026-12-29T19:26:18Z",
 "major":false,
 "why":[],
 "event_ids":[
+"dsns_telegram/84297/kharkiv",
 "kharkivlife/164152/kharkiv",
 "kharkivlife/164153/kharkiv",
 "suspilne_kharkiv/109481/kharkiv",
@@ -423,7 +424,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T19:25:19Z",
+"last_run":"2026-12-29T19:30:28Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1095,11 +1096,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"напревеликийжальпідчасрозборузавалівушостцівиявилищеодногозагиблогоцечоловікякийзагинувунаслідоксьогоднішньоговлучанняворожогобплапоцивільно":{
-"ch":"Sumy_news_ODA",
-"t":"2026-12-28T19:25:39+00:00",
-"region":null
-},
 "ураженокомандніпунктиукриттятасаміхокупантівнатотзапорізькоїобластіпрацюєавіаціяповітрянихсилзбройнихсилукраїниугрупованнявійськпівденьмивwh":{
 "ch":"info_zp",
 "t":"2026-12-28T20:40:26+00:00",
@@ -1529,6 +1525,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-29T19:04:10+00:00",
 "region":"Dnipropetrovsk"
+},
+"харківщина7людейсереднихдитинапостраждаливнаслідокросійськихатакухарковіумістілюботинхарківськогорайонувнаслідоквлучанняреактивногобезпілотн":{
+"ch":"dsns_telegram",
+"t":"2026-12-29T19:26:18+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

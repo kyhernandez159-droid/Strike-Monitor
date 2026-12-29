@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T19:25:19Z",
+"updated":"2026-12-29T19:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8581,34 +8581,6 @@
 ],
 "url":"https://t.me/kpszsu/107119",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T19:28:20+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107120",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
-},
-{
-"t":"2026-12-22T19:28:20+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107120",
-"text":"🏍 Київщина: реактивний БпЛА курсом на Борову/Київ"
 },
 {
 "t":"2026-12-22T19:29:31+00:00",
@@ -70936,6 +70908,100 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219723",
 "text":"Реактивний повз Михайлівку на Херсонщину"
+},
+{
+"t":"2026-12-29T19:25:35+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219725",
+"text":"Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-29T19:27:49+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219726",
+"text":"Ще Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2026-12-29T19:24:48+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108712",
+"text":"🏍 Миколаївщина: Реактивні БпЛА курсом на Ольшанське/Нову Одесу."
+},
+{
+"t":"2026-12-29T19:24:48+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108712",
+"text":"🏍 Миколаївщина: Реактивні БпЛА курсом на Ольшанське/Нову Одесу."
+},
+{
+"t":"2026-12-29T19:29:28+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108713",
+"text":"🏍 Реактивні БпЛА на півночі Житомирщини, курсом на Рівненщину."
+},
+{
+"t":"2026-12-29T19:29:28+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108713",
+"text":"🏍 Реактивні БпЛА на півночі Житомирщини, курсом на Рівненщину."
+},
+{
+"t":"2026-12-29T19:25:57+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81514",
+"text":"Реактивні БпЛА курсом на Ольшанське/Нову Одесу, повідомили у ПС ЗСУ."
 }
 ]
 }
