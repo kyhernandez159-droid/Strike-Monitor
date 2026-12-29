@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T06:45:25Z",
+"updated":"2026-12-29T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -68638,6 +68638,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81491",
 "text":"Реактивний БпЛА на півночі Миколаївщини курсом на Кіровоградщину — Повітряні сили ЗСУ."
+},
+{
+"t":"2026-12-29T06:48:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219304",
+"text":"Пуск КАБів в напрямку Оріхів"
+},
+{
+"t":"2026-12-29T06:47:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251007",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-29T06:49:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251008",
+"text":"Пуски КАБ вектором на Оріхів/Таврійське"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T06:45:25Z",
+"updated":"2026-12-29T06:50:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -130464,6 +130464,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/f6-I3Guwey2UdEaamB1NrBImWToknmCFWRS3wepkmWSMU2eC_PaJ4Yg_XuG2uhPwVfNErEtfdnIGQnl3-Rz1SZrH9EWGjHFPwSqDg2sCBsQEyOsV8CexEvO9-xblgNdghsNNzZz98BBQo7WWYcmB2W9VGsf0t0YT3V3o9lM7wRZ-GJxyV106FBt6NZ3Lq9VbXi__a1yoB9qJGcD3H-_sIE1q22dXYSuozBx20UTPt6RGsOosJPxB75qwARV0eggIlwYcJcZxVwHr0Yy5yMbToz6xZPcmiBZ2j03xF5zmEIEhSmr7USegZvNeQBRmN6KJbunjJYwmK5sJAe2wnQBtHw.jpg",
 "followup":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":219300,
+"t":"2026-12-29T06:45:08+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219300",
+"text":"Ще наслідки атаки по цивільному будинку в Шевченківському районі Запоріжжя",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/gYHASHTOIDqXXEnMGsMNVOvZ4rLxLAcz5gRZluYwUxjjxyvRSDYlBWtbXVuDy3BSOvePZwzJkshJIeFBeR-Ilq7ykSeFpFEGgqSXzkwgJUZgvjRXg8PnUQT33jIYB4VrODvuCf5wHftFoY-ixO6Ji2PCq5bu6ox2dCJLIiI1_YEeYjU-SQYTIJH2jFULiGzsk5B0KwqMnOzIjmI0OeDxM3dwIy1CCfkjxY15OOLPU9mxPOoUYW89Vin8zNvEp8XEwFJxTynunuq1DsCbexv8IJhuGEUM6tWbGRBGrPc1Egk-4RTpFP9ArTHmebOr3h9DYpRBoSE3Pu17e0yZ2HkzwA",
+"followup":true
 }
 ],
 "district":null,
@@ -130473,7 +130484,7 @@
 "lat":47.8453,
 "lon":35.2653
 },
-"followups":2,
+"followups":3,
 "confirm":{}
 },
 {
