@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T20:00:31Z",
+"updated":"2026-12-29T20:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8623,48 +8623,6 @@
 ],
 "url":"https://t.me/kpszsu/107125",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-22T20:01:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247229",
-"text":"«Молнія» над Степним"
-},
-{
-"t":"2026-12-22T20:04:11+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107126",
-"text":"🏍 Реактивні БпЛА на Чернігівщині в р-ні. Добрянки курс південно-західний."
-},
-{
-"t":"2026-12-22T20:05:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214729",
-"text":"Оченята , наші перехоплювачі намагаються ганятися за реактивами , тому чуєте звуки ФПВ"
 },
 {
 "t":"2026-12-22T20:12:15+00:00",
@@ -71176,6 +71134,58 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84662",
 "text":"Всі реактивні летять сюди на цю хвилину👆"
+},
+{
+"t":"2026-12-29T20:01:14+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219732",
+"text":"Реактивний пішов вглиб Херсонщини"
+},
+{
+"t":"2026-12-29T20:02:21+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108718",
+"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Кам'яний Брід."
+},
+{
+"t":"2026-12-29T20:02:39+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108719",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-29T20:01:07+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84667",
+"text":"Буду загроза повернуся на цю хвилину все добре😙\nЗ Миколаєва ще один реактивний поки далеченько"
 }
 ]
 }
