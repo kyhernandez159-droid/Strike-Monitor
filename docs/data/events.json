@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T13:05:21Z",
+"updated":"2026-12-29T13:10:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133278,6 +133278,17 @@
 "lat":47.8389,
 "lon":35.1235
 }
+},
+{
+"ch":"operatyvnohlep",
+"id":251185,
+"t":"2026-12-29T13:06:07+00:00",
+"url":"https://t.me/operatyvnohlep/251185",
+"text":"Ще кадри з місця удару росіян по гуртожитку у Вознесенівському районі Запоріжжя \n\nКількість поранених зросла до 9 людей – 3 чоловіка та 4 жінки.\n\n💔 \n\n@operatyvnohlep",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/pWgBhBFdTTo32xwIOqelqVzemJPg3M4rpLNOQjr2KZNUMfJ5gnGSUIQZFxYe44IeD2pOZzSHIlI1OL5iBWIdX1eTbIDhKTWruaJ6orCQUJOdaDrZbd4e6p2J8DOXGtm681GKjMLy-_HRiixPW4cN-kmOMluqdxVyb3xsjawPt1JpYPIJUdnSFqfu59mAkHMSobid4R-EMROhJH4OI_-7O9U_-TIcQFCp5kLWMJKJgZTfmGsLK-4ctnLYYc3uAxGzttZ1czK3uOGe7DXQ33T-WMqU3JCGy8JOpFp1G2Gs-AkofrwF1p1WX8VCRRb5vgeZw9sxxkTHFtHKIgKdNKunmw.jpg",
+"followup":true
 }
 ],
 "district":"Voznesenivskyi",
@@ -133289,7 +133300,8 @@
 },
 "confirm":{
 "sources":3
-}
+},
+"followups":1
 }
 ]
 }
