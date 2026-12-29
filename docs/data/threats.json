@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:25:19Z",
+"updated":"2026-12-29T17:30:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,46 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T17:27:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214450",
-"text":"Реактивні: \n1 Петропіль\n1 Любимівка із заходу"
-},
-{
-"t":"2026-12-22T17:29:00+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107086",
-"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Кременчук."
-},
-{
-"t":"2026-12-22T17:29:37+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56926",
-"text":"Реактивний БпЛА курсом на Кременчук - Повітряні Сили ЗС України"
 },
 {
 "t":"2026-12-22T17:32:37+00:00",
@@ -70551,6 +70511,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/219697",
 "text":"Вільнянськ уважно по ФПВ"
+},
+{
+"t":"2026-12-29T17:24:47+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108687",
+"text":"🏍 Реактивний БпЛА на південь Одещини з Чорного моря (Вилкове)"
 }
 ]
 }

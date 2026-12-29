@@ -2,12 +2,12 @@
 "last_ids":{
 "eyes_everywhere_ua":219697,
 "operatyvnohlep":251312,
-"info_zp":180984,
+"info_zp":180985,
 "suspilnezaporizhzhya":66928,
 "yuzhny_front_ZOV":29241,
-"kpszsu":108686,
+"kpszsu":108687,
 "suspilnenews":81844,
-"astrapress":135248,
+"astrapress":135249,
 "zoda_gov_ua":70483,
 "synegubov":28996,
 "dnipropetrovskaODA":34335,
@@ -17,7 +17,7 @@
 "khersonskaODA":74404,
 "dsns_telegram":84288,
 "Ukrenergo":5793,
-"truexanewsua":151256,
+"truexanewsua":151257,
 "monitorwarr":44495,
 "mod_russia":70385,
 "opershtab23":17373,
@@ -56,19 +56,19 @@
 "usf_army":2753,
 "ab3army":7786,
 "DeepStateUA":24342,
-"ssternenko":67869,
+"ssternenko":67870,
 "butusovplus":35901,
 "rybar":85718,
 "dva_majors":104097,
 "wargonzo":39369,
 "voenacher":100073,
 "Brigada_VARYAG":615,
-"sashakots":66737
+"sashakots":66741
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T17:10:31Z",
+"last_t":"2026-12-29T17:26:20Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -98,6 +98,7 @@
 "info_zp/180954/zaporizhzhia",
 "info_zp/180976/zaporizhzhia",
 "info_zp/180982/zaporizhzhia",
+"info_zp/180985/zaporizhzhia",
 "mod_russia/70369/region:Zaporizhzhia",
 "operatyvnohlep/250358/zaporizhzhia",
 "operatyvnohlep/250360/zaporizhzhia",
@@ -414,8 +415,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T17:25:19Z",
-"errors":[],
+"last_run":"2026-12-29T17:30:31Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T17:05:23Z",
 "archive_queue":[],
 "archived":{
@@ -1498,6 +1501,11 @@
 "ch":"synegubov",
 "t":"2026-12-29T17:22:56+00:00",
 "region":"Kharkiv"
+},
+"татишоівсівзалісидятьтаслухаютьцювиставивідпредставникарабсіїякапрямзаразготуєчерговиймасованийударпоукраїнцяхмивwhatsappinstagramtiktokthre":{
+"ch":"info_zp",
+"t":"2026-12-29T17:26:20+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
