@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219633,
-"operatyvnohlep":251245,
+"eyes_everywhere_ua":219641,
+"operatyvnohlep":251250,
 "info_zp":180967,
 "suspilnezaporizhzhya":66923,
 "yuzhny_front_ZOV":29239,
-"kpszsu":108645,
+"kpszsu":108648,
 "suspilnenews":81838,
-"astrapress":135241,
+"astrapress":135242,
 "zoda_gov_ua":70480,
 "synegubov":28992,
 "dnipropetrovskaODA":34333,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120702,
 "vilkul":19312,
 "suspilneodesa":85188,
-"odesa_infoo":84266,
+"odesa_infoo":84271,
 "vitaliy_klitschko":8591,
 "suspilnesumy":50095,
 "suspilnemykolaiv":81509,
@@ -52,14 +52,14 @@
 "suspilnedonbas":48158,
 "vchasnoua":167094,
 "kirovohradskaODA":55229,
-"robert_magyar":3097,
-"usf_army":2752,
+"robert_magyar":3098,
+"usf_army":2753,
 "ab3army":7785,
 "DeepStateUA":24340,
 "ssternenko":67862,
 "butusovplus":35897,
 "rybar":85714,
-"dva_majors":104094,
+"dva_majors":104095,
 "wargonzo":39362,
 "voenacher":100071,
 "Brigada_VARYAG":615,
@@ -412,7 +412,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T14:40:21Z",
+"last_run":"2026-12-29T14:45:26Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1470,6 +1470,11 @@
 "точневлучаннядронокупантівнедолетівдозапоріжжявоїни61омбрвражаютьросійськийударнийбплапіднововасилівськимзапорізькогорайонумивwhatsappinstag":{
 "ch":"info_zp",
 "t":"2026-12-29T14:16:02+00:00",
+"region":"Zaporizhzhia"
+},
+"унічна29грудняпідтвердженоураженнядронопортуутимчасовоокупованомудонецькуатакожураженоретрансляторmeshмережінатимчасовоокупованійтериторіїхе":{
+"ch":"operatyvnohlep",
+"t":"2026-12-29T14:41:14+00:00",
 "region":"Zaporizhzhia"
 }
 },

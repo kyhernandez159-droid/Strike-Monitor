@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:40:21Z",
+"updated":"2026-12-29T14:45:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8511,86 +8511,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246743",
 "text":"Ще група КАБів на Запоріжжя"
-},
-{
-"t":"2026-12-22T14:40:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214189",
-"text":"Реактивні:\n1 на Лукашеве\n1 на Новомиклаївку зі сходу"
-},
-{
-"t":"2026-12-22T14:41:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246751",
-"text":"Піски «Ланцет»"
-},
-{
-"t":"2026-12-22T14:42:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246755",
-"text":"Реактив Сонячне \n«Ланцет» Дубовка"
-},
-{
-"t":"2026-12-22T14:43:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214192",
-"text":"Ланцет на Космос"
-},
-{
-"t":"2026-12-22T14:43:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214193",
-"text":"Реактивний на мости"
-},
-{
-"t":"2026-12-22T14:44:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246759",
-"text":"«Ланцет» 26 квартал"
 },
 {
 "t":"2026-12-22T14:45:38+00:00",
@@ -70321,6 +70241,128 @@
 ],
 "url":"https://t.me/operatyvnohlep/251243",
 "text":"КАБи повз Юліївку на Шевченківське"
+},
+{
+"t":"2026-12-29T14:41:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219635",
+"text":"Ще пуск КАБів з під Токмака курсом до Юрківки"
+},
+{
+"t":"2026-12-29T14:42:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219636",
+"text":"1 реактивний завертає на Степногірськ \n1 реактивний на Малі Щербаки"
+},
+{
+"t":"2026-12-29T14:43:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219638",
+"text":"КАБи пролітають ТОТ Нестерянку курс на Запасне"
+},
+{
+"t":"2026-12-29T14:44:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219640",
+"text":"1 реактивний на Степногірськ"
+},
+{
+"t":"2026-12-29T14:41:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251248",
+"text":"Ще КАБи з району Токмака на Таврійське/Жовту Кручу"
+},
+{
+"t":"2026-12-29T14:41:34+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108646",
+"text":"🏍 Реактивний БпЛА  на н.п.Сарата на Одещині."
+},
+{
+"t":"2026-12-29T14:42:43+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108647",
+"text":"🏍 Реактивні БпЛА  на півночі Київщини та заході Чернігівщини, курс на захід."
+},
+{
+"t":"2026-12-29T14:42:43+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108647",
+"text":"🏍 Реактивні БпЛА  на півночі Київщини та заході Чернігівщини, курс на захід."
+},
+{
+"t":"2026-12-29T14:45:14+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108648",
+"text":"🏍 Реактивний БпЛА на Житомир зі сходу."
 }
 ]
 }
