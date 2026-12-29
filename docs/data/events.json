@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:50:25Z",
+"updated":"2026-12-29T14:55:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127531,7 +127531,7 @@
 "text":"🗣Упродовж минулого тижня ворожих ударів зазнали 25 населених пунктів Харківської області, зокрема м. Харків.\n\n🔻Внаслідок обстрілів постраждали 29 людей, серед них – 6 дітей.\n\nНа жаль, 5 людей загинули.\n\nОдин чоловік постраждав від вибуху невідомого предмета.\n\nВорог активно застосовував по Харківщині різні види озброєння:\n\n▪️1 ракета;\n▪️2 КАБ;\n▪️13 РСЗВ;\n▪️32 БпЛА типу «Герань»;\n▪️3 БпЛА типу «Молн",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/KAkHkMWA6YiuVmKAH89PqZQD89UWZ8A-4a_aQCmSjZEOIF1agwargEJckPtOz_mrOB6hKYaDfSLZe9deCudqKwU8zc8VL5b1lcJsQbcxqh9Byc_hwNPeCpKPheXsgCfyqoUsBPC_dUwlNVEap_pfDwS6biV3oLS-AaoWyO5y0mN8hvFV1VvsnrZLMZAnU9ktwF1rtOteZ7SfMjenvgDAL6pRy3EGhdmzBbV48W6y9_FVl6lFLD7hTJb_rRrU7k0Hr2F-myrGlp0jMEbMtWWGECVT71-K2kzNw7wUu2dnM7vShjXLrBHRL_ZlONMdI2j2WDcFfUQC81pbMW9AbyWCMw.jpg",
+"thumb":"https://cdn4.telesco.pe/file/KNV-VFgWmcCGMF3C2rQTwzWd9dBZ4OOqKBuzjsavGeShrt_n2ctrS6iVBxsWOv80p0re2jlnHvIC0xMwSHaXHqWEBqw4DyKOkTFQNGSYpWA5UfRPQMmYvb20RnGScqUg6henvxmLp1GRDDRgVSuS2wnNlBckgkoswFeoLP_QMRY-VyndJCNqPjKbxwoW_Fv8Ej06BvTX3SsiH4n2_q_0t-rT_sWVfHap37hHCGLh8aFkjAJf8DdOBUwMl03QYU5md9B6wxEKFrLeasY-ubJdvNldYCrxW27jVe2SfBzTSrCZEgRH6EhKJESm4u6KhxmHxJvfsAlxeDa3oxdTtc220Q.jpg",
 "followup":true,
 "summary":true
 }
@@ -127979,7 +127979,7 @@
 "text":"217 російських БпЛА знищено в небі над Запоріжжям за тиждень 🔥\n\nЩодня наші Захисники та Захисниці ліквідовували в середньому 31 повітряну ціль.\n\nГоловний результат цієї роботи - понад 5 тонн вибухівки, які не завдали ударів по людях та критичній інфраструктурі.\n\nДякуємо нашим силам протиповітряної оборони за роботу! 🇺🇦",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/lOjdHca6I9WLG2YfyhDpNR_FACmUwdpV6yf5ztTwtq_Xlp_IoRGiW__0UhhgfS0njp7E74y6ihKpLOholIn5tOAExA6OPTb7CE2VQprR4xWr-VjbnyBwADvEYE5FPdMOBD_B4XGJhuO5_ZPza8MGXzMDdlFES3OIeAUDo3FhIdydvmJTNXnuMGheukMJKoPW0VzE599Z4_zvyK0QieQ-f_nZbVfJ9bQ8X71VxUqOL62t0ilwdEebFrj6__Npi-FRFOiVheK-I53X_Vmb3463GB-YyyqS0wqnp26LkQbKXujQrJSi1C1i-dEP6EKisJ_KJn-UKTr7YyxPVbvlMBaT-Q.jpg",
+"thumb":"https://cdn4.telesco.pe/file/JNEm1nhH4b55Mewx9pJYlE-fUC2Dxq1pPdtN423akMP71tRFuVJcrJwOqF2Yyiibobh9AoDgIZj_n3YBpnbiHzIIAJ72sFBStlySbEx6zCCkQ7ns19Fpsd3o3QZX5Soob5uOK9Mj9liZMv1vA8HWCST8MN7yCvAq0vEG6YKUj1VmCpU6ZqzQ-_vi8CdGhABsPl8AS8BuJE_Nd2aqETJP3Mvv9wQrkadgWB8Y9pthLvntA9rXS5dKd2GQ3lu4qxkpF2gaZAqFd__zxr_wUmTaNVZ4Tww-f5QTrXbRs5Tpu4ByTMz4JGjSMhzVb7WAYLjBIzNsNd4HpqIPUTzQzbEf0w.jpg",
 "followup":true,
 "summary":true
 }
@@ -133577,7 +133577,7 @@
 },
 {
 "id":"suspilnepoltava/57115/kremenchuk",
-"first_t":"2026-12-29T14:48:19+00:00",
+"first_t":"2026-12-29T14:46:53Z",
 "last_t":"2026-12-29T14:48:19+00:00",
 "place_key":"kremenchuk",
 "city":"Kremenchuk",
@@ -133586,6 +133586,7 @@
 "lat":49.068,
 "lon":33.42,
 "targets":[
+"civilian",
 "residential"
 ],
 "weapons":[],
@@ -133599,6 +133600,49 @@
 "role":"regional",
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/FH9ako8cMyC6TXxmKPld-ZJJiQGmMa_F9WTc6E1obqK6kD2AGEKTZA7opXQWZ-43xLexpm1BRInCzdWMrVsPdA1Yzz5qiJCZP8MGwBFmcutuCQ6FqHXcEJSSvCfUYAWUTVDjlBLeWRgfkoLzfhfS3OqLql9BCio3xrEYlWg-wJC24W-MT8FqOb270aCrBc_g0VJw4pln_0HYzyS7PP429zyCLRYAx82w3Ga5Z9oZLItc0nbOjuBMM7JkMfRV_1Fe3QOSBXIne9Sigieh_NJhjv5xSmJFS4kPjVep_kZ4e5y9N1SBTDvRQG37dYiQ1JII0Um_XR5yfVDrsOeYSC05nw.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1471360,
+"t":"2026-12-29T14:46:53Z",
+"url":"https://suspilne.media/poltava/1471360-sestero-prodovzuut-likuvanna-u-akomu-stani-poraneni-pisla-obstrilu-kremencuka/",
+"text":"Шестеро продовжують лікування: у якому стані поранені після обстрілу Кременчука. Після російського удару по багатоповерхівці у Кременчуці 27 грудня у лікарню потрапили 7 людей. Один із них помер, ще шестеро продовжують лікування, зокрема пацієнт із тяжкими травмами",
+"role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"suspilne.media/1471335/kropyvnytskyi",
+"first_t":"2026-12-29T14:47:30Z",
+"last_t":"2026-12-29T14:47:30Z",
+"place_key":"kropyvnytskyi",
+"city":"Kropyvnytskyi",
+"region":"Kirovohrad",
+"country":"UA",
+"lat":48.508,
+"lon":32.262,
+"targets":[
+"residential",
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilne.media",
+"id":1471335,
+"t":"2026-12-29T14:47:30Z",
+"url":"https://suspilne.media/kropyvnytskiy/1471335-naslidki-ataki-28-grudna-u-kropivnickomu-zafiksuvali-poskodzenna-14-budinkiv-sesti-kvartir-j-skladu/",
+"text":"Наслідки атаки 28 грудня: у Кропивницькому зафіксували пошкодження 14 будинків, шести квартир й складу. У Кропивницькому після російської атаки безпілотниками 28 грудня обстежили 21 будинок. Один із двоповерхових будинків може бути непридатним для проживання",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T14:50:25Z",
+"updated":"2026-12-29T14:55:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8511,32 +8511,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246743",
 "text":"Ще група КАБів на Запоріжжя"
-},
-{
-"t":"2026-12-22T14:50:30+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107022",
-"text":"🏍 🛵 БпЛА на Суми з півночі та півдня."
-},
-{
-"t":"2026-12-22T14:53:46+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214212",
-"text":"Реактивний повз Дніпрорудне в напрямку Херсонщини"
 },
 {
 "t":"2026-12-22T14:59:47+00:00",
@@ -70435,6 +70409,106 @@
 ],
 "url":"https://t.me/dnipropetrovskaODA/34334",
 "text":"У Шахтарській громаді Синельниківського району росіяни вдарили авіабомбою по п’ятиповерховому будинку. Частина будівлі зруйнована, пошкоджено три поверхи.\n\nВдал"
+},
+{
+"t":"2026-12-29T14:50:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219649",
+"text":"Ще пуск КАБів з під Токмака курсом на Зарічне"
+},
+{
+"t":"2026-12-29T14:54:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219651",
+"text":"КАБи пролітають західніше Новоандріївки курс Юрківка"
+},
+{
+"t":"2026-12-29T14:50:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251259",
+"text":"Ще пуски КАБів з району Токмака на Комишуваху/сусідів"
+},
+{
+"t":"2026-12-29T14:54:18+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108651",
+"text":"🏍 Реактивні БпЛА на сході Житомирщини, курс на обласний центр."
+},
+{
+"t":"2026-12-29T14:51:37+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnednipro/76201",
+"text":"Авіабомбу скинули війська РФ на п'ятиповерхівку в Шахтарській громаді Синельниківського району. Частина будівлі зруйнована, пошкоджено три поверхи. Вдалося врят"
+},
+{
+"t":"2026-12-29T14:52:43+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/suspilnedonbas/48159",
+"text":"В Черкаській громаді Донеччини за тиждень різко погіршилась безпекова ситуація. Російські війська щодня завдають масованих ударів авіабомбами та реактивними дро"
+},
+{
+"t":"2026-12-29T14:52:43+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/suspilnedonbas/48159",
+"text":"В Черкаській громаді Донеччини за тиждень різко погіршилась безпекова ситуація. Російські війська щодня завдають масованих ударів авіабомбами та реактивними дро"
 }
 ]
 }
