@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T02:45:20Z",
+"updated":"2026-12-29T02:50:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7717,20 +7717,6 @@
 "text":"Пуск КАБів з під Токмака курс на Оріхів"
 },
 {
-"t":"2026-12-22T02:45:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246367",
-"text":"Додатково БпЛА-розвідник «Скат-350М» працює в цьому районі"
-},
-{
 "t":"2026-12-22T02:48:18+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -7743,32 +7729,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/213764",
 "text":"Ще пуски КАБів з під Петропавлівки курсом на Омельник"
-},
-{
-"t":"2026-12-22T02:48:46+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/213765",
-"text":"Новий реактивний з Дніпропетровщини курсом на Новогупалівка"
-},
-{
-"t":"2026-12-22T02:49:58+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106914",
-"text":"🏍 Запоріжжя: Реактивний БпЛА курсом на місто"
 },
 {
 "t":"2026-12-22T02:50:34+00:00",
@@ -68236,6 +68196,34 @@
 ],
 "url":"https://t.me/kpszsu/108502",
 "text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-29T02:45:26+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108503",
+"text":"🏍 Реактивний БпЛА з Чернігівщини на північ Київщини західним курсом"
+},
+{
+"t":"2026-12-29T02:45:26+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108503",
+"text":"🏍 Реактивний БпЛА з Чернігівщини на північ Київщини західним курсом"
 }
 ]
 }
