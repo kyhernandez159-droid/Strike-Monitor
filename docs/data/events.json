@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T20:35:31Z",
+"updated":"2026-12-29T20:40:12Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135432,6 +135432,34 @@
 "url":"https://t.me/suspilnedonbas/48169",
 "text":"На Донеччині під час роботи українську систему залпового вогню «Град» атакували чотири російські FPV-дрони. Військові прикриття їх збили, але один боєць дістав поранення, повідомляє 210 окремий штурмовий полк.",
 "role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/219751/zaporizhzhia",
+"first_t":"2026-12-29T20:35:08+00:00",
+"last_t":"2026-12-29T20:35:08+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":219751,
+"t":"2026-12-29T20:35:08+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219751",
+"text":"Вибух в районі набережної без фіксації/акустики",
+"role":"local",
 "media":null,
 "thumb":null
 }
