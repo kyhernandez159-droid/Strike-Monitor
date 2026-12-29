@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:05:23Z",
+"updated":"2026-12-29T17:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,76 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T17:07:47+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107081",
-"text":"🏍 Черкащина: реактивний БпЛА повз Чигирин ➡️  у північно-західному напрямку"
-},
-{
-"t":"2026-12-22T17:08:24+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78208",
-"text":"❗️Реактивний БпЛА повз Чигирин у північно-західному напрямку, повідомили в Повітряних силах."
-},
-{
-"t":"2026-12-22T17:08:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107082",
-"text":"🏍 Харківщина: реактивний БпЛА курсом на Берестин"
-},
-{
-"t":"2026-12-22T17:09:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107083",
-"text":"Запоріжжя: реактивний БпЛА над містом!"
-},
-{
-"t":"2026-12-22T17:09:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214417",
-"text":"Цей БпЛА без фіксації"
 },
 {
 "t":"2026-12-22T17:11:34+00:00",
@@ -70631,6 +70561,62 @@
 ],
 "url":"https://t.me/kpszsu/108684",
 "text":"🚀КАБи на Сумщину."
+},
+{
+"t":"2026-12-29T17:05:39+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108685",
+"text":"🏍 Реактивний БпЛА в центрі Черкащини, курс на Київщину."
+},
+{
+"t":"2026-12-29T17:05:39+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108685",
+"text":"🏍 Реактивний БпЛА в центрі Черкащини, курс на Київщину."
+},
+{
+"t":"2026-12-29T17:06:26+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78520",
+"text":"❗️ Реактивний БпЛА в центрі Черкащини курсом на Київщину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-29T17:06:26+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78520",
+"text":"❗️ Реактивний БпЛА в центрі Черкащини курсом на Київщину, повідомили у Повітряних силах."
 }
 ]
 }
