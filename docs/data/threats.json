@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:40:24Z",
+"updated":"2026-12-29T08:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8023,76 +8023,6 @@
 ],
 "url":"https://t.me/kpszsu/106947",
 "text":"💣 КАБи на Запорізьку область"
-},
-{
-"t":"2026-12-22T08:41:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106952",
-"text":"🏍 Запоріжжя: реактивні БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-22T08:42:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246490",
-"text":"2🏍 БпЛА зі сходу на Вільнянськ"
-},
-{
-"t":"2026-12-22T08:42:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66594",
-"text":"Запоріжжя: реактивні БпЛА в напрямку міста, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-22T08:43:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246491",
-"text":"Розумівка – уважно по БпЛА"
-},
-{
-"t":"2026-12-22T08:44:39+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kharkivlife/163765",
-"text":"‼️ У частині Харкова після ракетного обстрілу зникло світло\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-22T08:48:01+00:00",
@@ -69113,6 +69043,142 @@
 ],
 "url":"https://t.me/suspilnekherson/85978",
 "text":"Японія помітила поблизу своїх островів військові кораблі Китаю та Росії. Країна підняла винищувачі, – повідомили в Міноборони.\n\nЩе вчора нібито китайський дрон "
+},
+{
+"t":"2026-12-29T08:39:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219356",
+"text":"Загроза КАБів !\n\nЛітак на ТОТ \nСлідкуємо"
+},
+{
+"t":"2026-12-29T08:43:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219359",
+"text":"Пуски КАБів з-під Токмаку \nКурс Комишуваха"
+},
+{
+"t":"2026-12-29T08:40:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251048",
+"text":"Загроза КАБ"
+},
+{
+"t":"2026-12-29T08:44:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251050",
+"text":"Пуски КАБ вектором на Зарічне"
+},
+{
+"t":"2026-12-29T08:40:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180898",
+"text":"Загроза КАБ❗️"
+},
+{
+"t":"2026-12-29T08:41:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108558",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
+},
+{
+"t":"2026-12-29T08:43:13+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108559",
+"text":"🏍 Реактивний БпЛА з Чорного моря курсом на Одесу/Лиманку."
+},
+{
+"t":"2026-12-29T08:42:50+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85167",
+"text":"❗️Реактивний БпЛА курсом на Ізмаїл, повідомили в ПС."
+},
+{
+"t":"2026-12-29T08:40:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83832",
+"text":"Баранівка. Пойдовка. Ізмаїл реактивний летить\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T08:41:45+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/83835",
+"text":"З моря повертається на Крижановку один реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

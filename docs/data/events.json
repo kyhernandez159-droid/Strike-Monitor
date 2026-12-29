@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:40:24Z",
+"updated":"2026-12-29T08:45:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -131399,6 +131399,28 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"info_zp",
+"id":180899,
+"t":"2026-12-29T08:41:12+00:00",
+"url":"https://t.me/info_zp/180899",
+"text":"❗️29-річний та 25-річний чоловіки загинули внаслідок цього жорстокого російського удару по Дніпровському району міста. \n\nКількість поранених зросла до 3 людей, — ЗОВА\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66897,
+"t":"2026-12-29T08:40:47+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66897",
+"text":"29-річний та 25-річний чоловіки загинули внаслідок російського удару по Дніпровському району міста, повідомив т.в.о. очільника ОВА Михайло Семікін.  \n\nКількість поранених зросла до 3 людей.",
+"role":"local",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":"Shevchenkivskyi",
@@ -131412,9 +131434,9 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":2
+"sources":3
 },
-"followups":1
+"followups":3
 },
 {
 "id":"vchasnoua/167067/region:Donetsk",
@@ -131448,6 +131470,47 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnepoltava/57100/poltava",
+"first_t":"2026-12-29T08:44:27+00:00",
+"last_t":"2026-12-29T08:44:27+00:00",
+"place_key":"poltava",
+"city":"Poltava",
+"region":"Poltava",
+"country":"UA",
+"lat":49.588,
+"lon":34.551,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnepoltava",
+"id":57100,
+"t":"2026-12-29T08:44:27+00:00",
+"url":"https://t.me/suspilnepoltava/57100",
+"text":"У Полтаві розслідують справу щодо вибуху гранати у багатоповерхівці, де загинув 45-річний чоловік\n\nУ Полтаві поліція розпочала досудове розслідування справи щодо вибуху на 16 поверсі у багатоквартирному будинку в Шевченківському районі, який стався вдень 28 грудня. За даними слідства, 45-річний місцевий мешканець підірвав себе ручною гранатою.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/mXOq3k2tucXZcTCLnJgRlUtK7XXA6_ReEwlC-5xqIR-7HHRMauJ-Map9DtcQIyfso-9hUGoDKla87WqWIpTYGn3YsGZ9832IuRKQxQHLobCIzx-krJaXfhx9MaFWB99wFDfI28WhLTAl7EP-YLf3I59FslRzotBKsWTIOhmGQc_CWekEr5KX-THjOQpGONdOqrHGE3yPZbJu5b25lkU8vT6wqW68om2LHWiLnUQTnZdz_Bu1Oboi2I265DWMC8TPl3WGIJ7qMMW0KFR-OYTKaeY0frEZMK-CIdqttS8tBw7KQnmW7GLcQ_Gb3iqP6PlUsLNKu1UQVmDp56ERjKZrkA.jpg",
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":49.5691,
+"lon":34.5338
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":49.5691,
+"lon":34.5338
+},
 "confirm":{}
 }
 ]
