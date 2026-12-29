@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:15:23Z",
+"updated":"2026-12-29T11:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8301,20 +8301,6 @@
 ],
 "url":"https://t.me/kpszsu/106971",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:18:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106977",
-"text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
 },
 {
 "t":"2026-12-22T11:20:32+00:00",
@@ -70587,6 +70573,56 @@
 ],
 "url":"https://t.me/kpszsu/108604",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Димер"
+},
+{
+"t":"2026-12-29T11:16:08+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108605",
+"text":"🏍 Реактивні БпЛА на півночі Київщини, курс західний."
+},
+{
+"t":"2026-12-29T11:15:53+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84146",
+"text":"Затока два реактивних"
+},
+{
+"t":"2026-12-29T11:16:02+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84147",
+"text":"Сергіївка один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T11:18:22+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84154",
+"text":"Два реактивних напроти Затоки кружать\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

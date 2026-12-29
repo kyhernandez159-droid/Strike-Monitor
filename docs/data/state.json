@@ -5,18 +5,18 @@
 "info_zp":180929,
 "suspilnezaporizhzhya":66910,
 "yuzhny_front_ZOV":29236,
-"kpszsu":108604,
-"suspilnenews":81824,
+"kpszsu":108605,
+"suspilnenews":81825,
 "astrapress":135228,
-"zoda_gov_ua":70466,
+"zoda_gov_ua":70477,
 "synegubov":28992,
 "dnipropetrovskaODA":34325,
 "odeskaODA":23425,
-"VA_Kyiv":23716,
+"VA_Kyiv":23717,
 "chernigivskaODA":33506,
 "khersonskaODA":74376,
 "dsns_telegram":84253,
-"Ukrenergo":5791,
+"Ukrenergo":5792,
 "truexanewsua":151241,
 "monitorwarr":44495,
 "mod_russia":70375,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120691,
 "vilkul":19311,
 "suspilneodesa":85173,
-"odesa_infoo":84144,
+"odesa_infoo":84156,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50094,
 "suspilnemykolaiv":81504,
@@ -44,7 +44,7 @@
 "belgorod01":107085,
 "kurskadm":114841,
 "ivan_fedorov_zp":49592,
-"prozaporizhzhia":5792,
+"prozaporizhzhia":5800,
 "AMK_Mapping":42760,
 "GeneralStaffZSU":43313,
 "Sumy_news_ODA":46267,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T11:07:00Z",
+"last_t":"2026-12-29T11:18:50Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -121,7 +121,8 @@
 "suspilnezaporizhzhya/66853/zaporizhzhia",
 "suspilnezaporizhzhya/66895/zaporizhzhia",
 "suspilnezaporizhzhya/66896/zaporizhzhia",
-"suspilnezaporizhzhya/66906/zaporizhzhia"
+"suspilnezaporizhzhya/66906/zaporizhzhia",
+"zoda_gov_ua/70477/zaporizhzhia"
 ],
 "alerted_at":"2026-12-28T06:05:18Z",
 "updates_sent":[
@@ -403,8 +404,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T11:15:23Z",
-"errors":[],
+"last_run":"2026-12-29T11:20:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T10:45:42Z",
 "archive_queue":[],
 "archived":{
@@ -1425,6 +1428,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-29T11:07:52+00:00",
 "region":"Kherson"
+},
+"вже4пораненихвнаслідокворожоїатаки1чоловікта3жінкимедикинадаютьусюнеобхіднумедичнудопомогу":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-29T11:18:50+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
