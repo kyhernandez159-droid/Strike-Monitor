@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:45:24Z",
+"updated":"2026-12-29T16:50:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8553,74 +8553,6 @@
 ],
 "url":"https://t.me/kpszsu/107034",
 "text":"💣 КАБи на схід Харківщини та Донеччину."
-},
-{
-"t":"2026-12-22T16:45:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246930",
-"text":"Цілей не було, ймовірно низько без фіксації БпЛА заходять\n\nУважно"
-},
-{
-"t":"2026-12-22T16:47:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214379",
-"text":"Реактивні:\n1 кружляє біля т.о. Василівки\n1 кружляє біля Біленького"
-},
-{
-"t":"2026-12-22T16:48:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107073",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-22T16:48:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66631",
-"text":"Реактивні БпЛА на Запоріжжя з півдня — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-22T16:48:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/180102",
-"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня, - ПС"
 },
 {
 "t":"2026-12-22T16:53:07+00:00",
@@ -70657,6 +70589,18 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/219683",
 "text":"Реактивний на Пологи"
+},
+{
+"t":"2026-12-29T16:47:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219686",
+"text":"Реактивні:\n1 на т.о. Новобогданівку"
 }
 ]
 }
