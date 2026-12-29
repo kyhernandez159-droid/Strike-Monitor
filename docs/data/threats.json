@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T02:30:26Z",
+"updated":"2026-12-29T02:35:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7645,34 +7645,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42298",
 "text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of Geran-4 jet-drones and KAB glide-bombs. \n\nNearly 30"
-},
-{
-"t":"2026-12-22T02:34:41+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/213747",
-"text":"Реактивний БпЛА з Дніпропетровщини курсом курсом до Новоіванківки"
-},
-{
-"t":"2026-12-22T02:34:44+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106910",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Слобожанське."
 },
 {
 "t":"2026-12-22T02:36:23+00:00",
@@ -68318,6 +68290,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/250924",
 "text":"По реактивних БпЛА:\n\n1 повз Василівку на Дніпрорудне \n1 без фіксації на ТОТ"
+},
+{
+"t":"2026-12-29T02:33:30+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108502",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-29T02:33:30+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108502",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
