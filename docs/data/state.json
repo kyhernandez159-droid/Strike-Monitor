@@ -2,13 +2,13 @@
 "last_ids":{
 "eyes_everywhere_ua":219355,
 "operatyvnohlep":251047,
-"info_zp":180896,
+"info_zp":180897,
 "suspilnezaporizhzhya":66896,
 "yuzhny_front_ZOV":29234,
 "kpszsu":108557,
 "suspilnenews":81818,
 "astrapress":135216,
-"zoda_gov_ua":70452,
+"zoda_gov_ua":70453,
 "synegubov":28992,
 "dnipropetrovskaODA":34322,
 "odeskaODA":23424,
@@ -24,7 +24,7 @@
 "gusev_36":8337,
 "exilenova_plus":36515,
 "bazabazon":52083,
-"shot_shot":103700,
+"shot_shot":103701,
 "suspilne_kharkiv":109467,
 "kharkivlife":164134,
 "ihor_terekhov":5248,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120684,
 "vilkul":19311,
 "suspilneodesa":85166,
-"odesa_infoo":83812,
+"odesa_infoo":83831,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50092,
 "suspilnemykolaiv":81503,
@@ -47,10 +47,10 @@
 "prozaporizhzhia":5774,
 "AMK_Mapping":42760,
 "GeneralStaffZSU":43313,
-"Sumy_news_ODA":46264,
+"Sumy_news_ODA":46265,
 "VadymFilashkin":20397,
 "suspilnedonbas":48150,
-"vchasnoua":167066,
+"vchasnoua":167067,
 "kirovohradskaODA":55196,
 "robert_magyar":3097,
 "usf_army":2752,
@@ -393,7 +393,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T08:35:21Z",
+"last_run":"2026-12-29T08:40:24Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1281,6 +1281,11 @@
 "53річнийчоловіктакождіставпораненнявнаслідокатакинашевченківськийрайонзапоріжжяповідомивтвоочільникаовасемікін":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-29T08:27:40+00:00",
+"region":"Zaporizhzhia"
+},
+"нажаль29річнийта25річнийчоловікизагинуливнаслідокцьогожорстокогоросійськогоударуподніпровськомурайонумістакількістьпораненихзросладо3людейщи":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-29T08:39:50+00:00",
 "region":"Zaporizhzhia"
 }
 },
