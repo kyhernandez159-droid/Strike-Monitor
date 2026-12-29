@@ -5,9 +5,9 @@
 "info_zp":180943,
 "suspilnezaporizhzhya":66912,
 "yuzhny_front_ZOV":29237,
-"kpszsu":108613,
+"kpszsu":108614,
 "suspilnenews":81827,
-"astrapress":135231,
+"astrapress":135232,
 "zoda_gov_ua":70477,
 "synegubov":28992,
 "dnipropetrovskaODA":34325,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23717,
 "chernigivskaODA":33506,
 "khersonskaODA":74377,
-"dsns_telegram":84254,
+"dsns_telegram":84264,
 "Ukrenergo":5792,
 "truexanewsua":151244,
 "monitorwarr":44495,
@@ -25,14 +25,14 @@
 "exilenova_plus":36516,
 "bazabazon":52091,
 "shot_shot":103707,
-"suspilne_kharkiv":109473,
-"kharkivlife":164141,
+"suspilne_kharkiv":109474,
+"kharkivlife":164142,
 "ihor_terekhov":5248,
 "suspilnednipro":76198,
 "dnepr_operativ":120693,
 "vilkul":19312,
 "suspilneodesa":85177,
-"odesa_infoo":84210,
+"odesa_infoo":84214,
 "vitaliy_klitschko":8581,
 "suspilnesumy":50094,
 "suspilnemykolaiv":81505,
@@ -60,8 +60,8 @@
 "butusovplus":35887,
 "rybar":85709,
 "dva_majors":104092,
-"wargonzo":39359,
-"voenacher":100068,
+"wargonzo":39360,
+"voenacher":100069,
 "Brigada_VARYAG":614,
 "sashakots":66730
 },
@@ -405,7 +405,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T12:15:24Z",
+"last_run":"2026-12-29T12:20:22Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1424,6 +1424,11 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-29T12:06:20+00:00",
 "region":"Zaporizhzhia"
+},
+"наодещинівнаслідокросійськоїатакипошкодженийжитловийбудиноктанадвірнаспорудавиниклапожежаякурятувальникиоперативноліквідувалипідчасрозборуза":{
+"ch":"dsns_telegram",
+"t":"2026-12-29T12:18:37+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

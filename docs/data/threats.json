@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T12:15:24Z",
+"updated":"2026-12-29T12:20:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,60 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T12:17:04+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79452",
-"text":"Реактивний кружляє в морі✈️"
-},
-{
-"t":"2026-12-22T12:19:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106987",
-"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
-},
-{
-"t":"2026-12-22T12:19:59+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":"Belgorod",
-"lat":50.596,
-"lon":36.587,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/belgorod01/106796",
-"text":"О движении БПЛА в сторону Харгоры, Сити Молла сообщают мониторинговые каналы. \n\nОбъявлена повторная опасность атаки БПЛА. Оставайтесь в укрытии. \n\nСледим здесь:"
-},
-{
-"t":"2026-12-22T12:20:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66599",
-"text":"Запоріжжя: реактивний БпЛА в напрямку міста — Повітряні Сили ЗСУ."
 },
 {
 "t":"2026-12-22T12:22:31+00:00",
@@ -70609,6 +70555,48 @@
 ],
 "url":"https://t.me/vchasnoua/167086",
 "text":"📸 Світлина з Одеси на тлі російської атаки увійшла до добірки фотографій, що визначили 2026 рік, за версією The Guardian\n\nАвтор фото — український фотограф Кост"
+},
+{
+"t":"2026-12-29T12:17:10+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108614",
+"text":"🛵 БпЛА курсом на Харків з півночі"
+},
+{
+"t":"2026-12-29T12:18:02+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109474",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
+},
+{
+"t":"2026-12-29T12:16:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164142",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА 🟡\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
