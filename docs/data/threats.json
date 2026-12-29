@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T02:20:16Z",
+"updated":"2026-12-29T02:21:46Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -7633,20 +7633,6 @@
 ],
 "url":"https://t.me/kpszsu/106895",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T02:20:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246353",
-"text":"Космос/Піски - ще уважно по FPV"
 },
 {
 "t":"2026-12-22T02:31:00+00:00",
@@ -68318,6 +68304,20 @@
 "weapons":[],
 "url":"https://t.me/operatyvnohlep/250914",
 "text":"Загалом по реактивних:\n\n1 на Центр \n1 на Малокатеринівку \n1 на Василівку\n1 на Пологи"
+},
+{
+"t":"2026-12-29T02:20:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/250924",
+"text":"По реактивних БпЛА:\n\n1 повз Василівку на Дніпрорудне \n1 без фіксації на ТОТ"
 }
 ]
 }
