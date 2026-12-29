@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T22:55:22Z",
+"updated":"2026-12-29T23:00:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135806,7 +135806,8 @@
 "name":"Дніпровський район",
 "lat":50.4688,
 "lon":30.6494
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/suspilnenews/81862"
 },
 {
 "ch":"astrapress",
@@ -135816,7 +135817,8 @@
 "text":"ВС РФ атаковали Киев баллистическими ракетами, — мэр\n\nПо словам Виталия Кличко, в Днепровском районе зафиксировано попадание в здание заведения соцсферы.\n\nВ Дарницком районе обломки упали на территорию гаражного кооператива.\n\nРанее в Киеве несколько раз за ночь объявляли о баллистической угрозе из Брянска. Также сообщается, что в воздухе находятся не менее пяти бортов Ту-22М3 — дальних сверхзвуков",
 "role":"russia",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/astrapress/135291"
 },
 {
 "ch":"vitaliy_klitschko",
@@ -135832,7 +135834,8 @@
 "name":"Дніпровський район",
 "lat":50.4688,
 "lon":30.6494
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8592"
 },
 {
 "ch":"VA_Kyiv",
@@ -135848,7 +135851,8 @@
 "name":"Дніпровський район",
 "lat":50.4688,
 "lon":30.6494
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23730"
 }
 ],
 "district":null,
@@ -135864,6 +135868,50 @@
 "vitaliy_klitschko"
 ],
 "sources":4
+}
+},
+{
+"id":"VA_Kyiv/23731/kyiv",
+"first_t":"2026-12-29T22:56:23+00:00",
+"last_t":"2026-12-29T22:56:23+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"VA_Kyiv",
+"id":23731,
+"t":"2026-12-29T22:56:23+00:00",
+"url":"https://t.me/VA_Kyiv/23731",
+"text":"На іншій локації у Дніпровському районі внаслідок ворожої атаки пошкоджено будівлю паркінгу.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23731"
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+]
 }
 }
 ]

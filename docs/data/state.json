@@ -1,23 +1,23 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":219789,
-"operatyvnohlep":251405,
+"operatyvnohlep":251406,
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108761,
+"kpszsu":108762,
 "suspilnenews":81862,
 "astrapress":135291,
 "zoda_gov_ua":70483,
 "synegubov":29008,
 "dnipropetrovskaODA":34341,
 "odeskaODA":23436,
-"VA_Kyiv":23730,
+"VA_Kyiv":23732,
 "chernigivskaODA":33508,
 "khersonskaODA":74420,
 "dsns_telegram":84297,
 "Ukrenergo":5794,
-"truexanewsua":151269,
+"truexanewsua":151270,
 "monitorwarr":44517,
 "mod_russia":70387,
 "opershtab23":17373,
@@ -29,15 +29,15 @@
 "kharkivlife":164173,
 "ihor_terekhov":5251,
 "suspilnednipro":76224,
-"dnepr_operativ":120732,
+"dnepr_operativ":120733,
 "vilkul":19313,
 "suspilneodesa":85204,
-"odesa_infoo":84955,
+"odesa_infoo":84970,
 "vitaliy_klitschko":8592,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
 "suspilnepoltava":57119,
-"poltavskaODA":80181,
+"poltavskaODA":80185,
 "suspilnecherkasy":78539,
 "suspilnekherson":85985,
 "suspilnelviv":31001,
@@ -45,7 +45,7 @@
 "kurskadm":114865,
 "ivan_fedorov_zp":49593,
 "prozaporizhzhia":5808,
-"AMK_Mapping":42765,
+"AMK_Mapping":42766,
 "GeneralStaffZSU":43315,
 "Sumy_news_ODA":46267,
 "VadymFilashkin":20408,
@@ -288,15 +288,15 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-28T05:10:55+00:00",
-"last_t":"2026-12-28T06:01:24Z",
+"first_t":"2026-12-29T22:35:35+00:00",
+"last_t":"2026-12-29T22:56:23Z",
 "major":false,
 "why":[],
 "event_ids":[
-"VA_Kyiv/23689/kyiv",
-"dsns_telegram/84155/kyiv"
+"suspilnenews/81862/kyiv",
+"VA_Kyiv/23731/kyiv"
 ],
-"alerted_at":"2026-12-28T06:05:18Z",
+"alerted_at":"2026-12-29T23:00:35Z",
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
@@ -431,7 +431,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T22:55:22Z",
+"last_run":"2026-12-29T23:00:35Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1089,7 +1089,12 @@
 "https://t.me/kharkivlife/164152":"https://web.archive.org/web/2/https://t.me/kharkivlife/164152",
 "https://t.me/kharkivlife/164153":"https://web.archive.org/web/2/https://t.me/kharkivlife/164153",
 "https://t.me/ihor_terekhov/5249":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5249",
-"https://t.me/dnepr_operativ/120732":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120732"
+"https://t.me/dnepr_operativ/120732":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120732",
+"https://t.me/suspilnenews/81862":"https://web.archive.org/web/2/https://t.me/suspilnenews/81862",
+"https://t.me/astrapress/135291":"https://web.archive.org/web/2/https://t.me/astrapress/135291",
+"https://t.me/vitaliy_klitschko/8592":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8592",
+"https://t.me/VA_Kyiv/23730":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23730",
+"https://t.me/VA_Kyiv/23731":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23731"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1577,6 +1582,11 @@
 "запопередньоюінформацієюудніпровськомурайонівнаслідокворожоїатакипошкодженонежитловубудівлюударницькомурайоніфіксуютьсяпошкодженнянатериторі":{
 "ch":"VA_Kyiv",
 "t":"2026-12-29T22:44:04+00:00",
+"region":"Kyiv city"
+},
+"наіншійлокаціїудніпровськомурайонівнаслідокворожоїатакипошкодженобудівлюпаркінгу":{
+"ch":"VA_Kyiv",
+"t":"2026-12-29T22:56:23+00:00",
 "region":"Kyiv city"
 }
 },
