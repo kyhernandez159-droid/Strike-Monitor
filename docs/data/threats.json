@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T21:15:24Z",
+"updated":"2026-12-29T21:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8919,46 +8919,6 @@
 "text":"Пуски КАБів з-під Бурчаку \nКурс Запоріжжя"
 },
 {
-"t":"2026-12-22T21:15:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214850",
-"text":"Реактивний пройшов повз Пологи на Токмак"
-},
-{
-"t":"2026-12-22T21:16:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/247304",
-"text":"1 КАБ відділяється на Кушугум"
-},
-{
-"t":"2026-12-22T21:16:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/214852",
-"text":"1 КАБ до Лисогірки \n1 КАБ руслом на Канівське"
-},
-{
 "t":"2026-12-22T21:16:41+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -9029,32 +8989,6 @@
 "text":"1 КАБ на Новосергіївку \n1 КАБ на захід Розумівки"
 },
 {
-"t":"2026-12-22T21:18:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/247308",
-"text":"Хортицький уважно по КАБ"
-},
-{
-"t":"2026-12-22T21:18:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214857",
-"text":"Реактивний довертає вздовж ЛБЗ на Василівку"
-},
-{
 "t":"2026-12-22T21:18:25+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -9069,34 +9003,6 @@
 "text":"1 КАБ на Смоляне \n1 КАБ повз захід Розумівки \nКурс на мостозагін"
 },
 {
-"t":"2026-12-22T21:18:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/214859",
-"text":"1 КАБ повз околиці Бабурки села \nКурс Острів"
-},
-{
-"t":"2026-12-22T21:19:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/214860",
-"text":"1 КАБ біля Долинського \n1 КАБ острів"
-},
-{
 "t":"2026-12-22T21:19:09+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -9109,32 +9015,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247311",
 "text":"2 КАБи на Урожайне \n1 КАБ на Мостозагін"
-},
-{
-"t":"2026-12-22T21:19:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/214861",
-"text":"1 КАБ мостозанін"
-},
-{
-"t":"2026-12-22T21:19:53+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214864",
-"text":"Реактивний з Херсонщини на Енергодар"
 },
 {
 "t":"2026-12-22T21:25:40+00:00",
@@ -71214,6 +71094,88 @@
 ],
 "url":"https://t.me/kharkivlife/164171",
 "text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики з Брянська\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-29T21:15:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/219767",
+"text":"Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-29T21:15:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251382",
+"text":"Загроза балістики з Брянська"
+},
+{
+"t":"2026-12-29T21:19:35+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108739",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Бородянку/Макарів."
+},
+{
+"t":"2026-12-29T21:16:20+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnelviv/30999",
+"text":"На Львівщині реактивний БпЛА курсом на Журавно, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-29T21:18:09+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":"Lviv",
+"lat":49.839,
+"lon":24.029,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/suspilnelviv/31000",
+"text":"Реактивний безпілотник рухається курсом на Стрий, повідомив начальник Львівської ОВА Козицький."
+},
+{
+"t":"2026-12-29T21:16:09+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167116",
+"text":"🔴Повітряна тривога в місті Київ та низці областей через загрозу балістики"
 }
 ]
 }
