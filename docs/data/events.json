@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T08:20:37Z",
+"updated":"2026-12-29T08:25:39Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -126957,7 +126957,7 @@
 "text":"Велика Чернеччина через атаку РФ 27 грудня.\n\nУдари були КАБами, зокрема по навчальному закладу. Ще пошкоджені амбулаторія, пекарня. Також пошкоджень зазнали близько 30 домогосподарств. Про це Суспільному розповіла староста Олена Сітало.",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/mrMvvV2lswky1oqUHGiXAQtXhzmQNx-iiHJDSc8ty8v1vkPc1vPw6yAofrQ1g2Zm4Xh2v1dNX7mBN-ZtNK_69Ei3KXY5SPjbhbwi4vG2vaiOc1te1dMBaRDoTl7G70KO4PS3IDCiRJTk4ezxGYzmiBs6VdDPCvbLX5c6q3OAz0EqkSJou_2YDDaqT96eCcEBShsM-OC2isgEpMptcWTTIEoABIUaDHZX0w3Oo3Cbgt59-hSenIrjDEkmKWn_WGMKMI1T2o-ySvyeLQ3RPSlAcRbrVxVKE2Ic0ut6DkCy1kIHGAT21BSCvAZQJhKt6RT-4O47SwBWht2ZPdALB218_w.jpg"
+"thumb":"https://cdn4.telesco.pe/file/WVHRnBV5KdDxvTh93a9vmK6aQ3HOuu5frP3lnN5j2NzloVfWgzYoznudIjXgohd9pWwo4qkxrbbVtVplGnb_DDaCDiK2A-oM2eNmrJowzhrnhQUtR5hJk_87xIfykMstKMZhI1B0r437_PgdwCgYfT1SN1cxxT8wQxKvGHYW_504GTJPh2gsFlQ_jS1ZcOgZAYYq4RgSk-HTRpLr7xuQByJ8cMXqpJmxh-w8Nw-YVXG-1ibOWLW5FtEQKtc1MOeg755ilqLUPBqj--sC6TLBKueZb4xGSNVnXRNz33J6W0C_peF7j6fyswjtmEu8bAZICiJJTD4zykF8i6gvfHJBJw.jpg"
 },
 {
 "ch":"suspilnesumy",
@@ -131182,7 +131182,7 @@
 {
 "id":"suspilnezaporizhzhya/66895/zaporizhzhia",
 "first_t":"2026-12-29T08:10:20+00:00",
-"last_t":"2026-12-29T08:10:20+00:00",
+"last_t":"2026-12-29T08:25:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -131207,6 +131207,16 @@
 "lat":47.8453,
 "lon":35.2653
 }
+},
+{
+"ch":"zoda_gov_ua",
+"id":70452,
+"t":"2026-12-29T08:25:23+00:00",
+"url":"https://t.me/zoda_gov_ua/70452",
+"text":"Також у результаті цієї атаки поранено 53-річного чоловіка. \n\nЙому надають усю необхідну допомогу.",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":"Shevchenkivskyi",
@@ -131216,7 +131226,12 @@
 "lat":47.8453,
 "lon":35.2653
 },
-"confirm":{}
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":2
+}
 },
 {
 "id":"vchasnoua/167066/region:Vinnytsia",
