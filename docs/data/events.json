@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:20:25Z",
+"updated":"2026-12-29T07:25:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -130808,7 +130808,7 @@
 {
 "id":"dsns_telegram/84246/region:Vinnytsia",
 "first_t":"2026-12-29T07:13:12+00:00",
-"last_t":"2026-12-29T07:13:12+00:00",
+"last_t":"2026-12-29T07:15:56Z",
 "place_key":"region:Vinnytsia",
 "city":null,
 "region":"Vinnytsia",
@@ -130831,6 +130831,16 @@
 "role":"official",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/ChbCxEupKMtjLoM6TgCQUf2LxJw1GUCPVrV-q1fUBX_inW3nQbYAQNTUcIXyzammAj9rHfMeYgXWYR-lh-3r2iEHZTqA0jk84sGAXVyxwCSqwdrFKDax4DunrtN4vOsf_ZgMHu1WNYvs4NZZvoX2kfZKGIwYJMPirlmHxiNWVGXN73E-VKYDRc2O2z9UbJXnhgufqoFlSIqkeNLCqrqFoLvxRYI03u2Y8Q8KEIcheFlHfRA8-xxTdZ3qztjV01iuFeXD_yS659EMrbQN-xzjcUWLE1-S4oxdNs2w9QGRR15bIO4CQxSm_PIAkm1t-p1eZp1N-3OQfpJ6YwwEoxI_YA.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1471079,
+"t":"2026-12-29T07:15:56Z",
+"url":"https://suspilne.media/vinnytsia/1471079-rosijskij-dron-zrujnuvav-zitlovij-budinok-na-vinniccini-so-vidomo/",
+"text":"Російський дрон зруйнував житловий будинок на Вінниччині: що відомо. На Вінниччині 29 грудня російський дрон зруйнував житловий будинок. Троє людей, які перебували в оселі, встигли врятуватися. Рятувальники ліквідували пожежу",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -130838,7 +130848,8 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {
