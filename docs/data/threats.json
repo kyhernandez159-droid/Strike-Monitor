@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:20:37Z",
+"updated":"2026-12-29T16:25:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70615,6 +70615,34 @@
 ],
 "url":"https://t.me/kpszsu/108676",
 "text":"🏍 Реактивний БпЛА на Херсон з півночі."
+},
+{
+"t":"2026-12-29T16:23:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251291",
+"text":"Невстановлений БпЛА повз Острів на Набережну"
+},
+{
+"t":"2026-12-29T16:23:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108677",
+"text":"🏍 Реактивний БпЛА на Арциз на Одещині."
 }
 ]
 }
