@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T23:15:38Z",
+"updated":"2026-12-29T23:20:37Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135873,7 +135873,7 @@
 {
 "id":"VA_Kyiv/23731/kyiv",
 "first_t":"2026-12-29T22:56:23+00:00",
-"last_t":"2026-12-29T22:56:23+00:00",
+"last_t":"2026-12-29T23:17:18+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -135881,7 +135881,9 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[],
-"weapons":[],
+"weapons":[
+"missile"
+],
 "reports":[
 {
 "ch":"VA_Kyiv",
@@ -135899,6 +135901,17 @@
 "lon":30.6494
 },
 "archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23731"
+},
+{
+"ch":"kharkivlife",
+"id":164175,
+"t":"2026-12-29T23:17:18+00:00",
+"url":"https://t.me/kharkivlife/164175",
+"text":"🤬 Столиця знову під атакою балістики: в Києві сильні руйнування та пожежі\n\nПодробиці з місця - t.me/Kyiv",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/cXnP9XIzIQ2qBFtTGak-OzS65zg5KdYAd9vA9VWwLXdcW0bSEspX0PiAaD5VGn4nev1viVvN1RqckqRrwCYxuqAZyhCcyclC5LHdI5Lp4TsDbjAyzZWakeudkMZLMioEqffRF8l-DlspWw_f6Ug3Z-On-zpTMWNFl7Fo4mjaFVGYWXVZ2q2o4vNrBWQCq9Msf0xGF5T8qlALjA0uQ3W71h_7t3rCsfD2s7AMSFf3v-Edwy-Hb1DJobI7nry-wqFBF6IAXTXFuuiH_5my9bF51_PtIQVTyd7WMpWqqxbP2gzGMqKWjrSuuRtZCYHgNCbE5NwpbB5tPwR2NU2mO2rOIA",
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/164175"
 }
 ],
 "district":null,
@@ -135911,7 +135924,8 @@
 "confirm":{
 "official":[
 "VA_Kyiv"
-]
+],
+"sources":2
 }
 },
 {

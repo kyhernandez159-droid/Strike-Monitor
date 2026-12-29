@@ -5,7 +5,7 @@
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108764,
+"kpszsu":108766,
 "suspilnenews":81862,
 "astrapress":135291,
 "zoda_gov_ua":70483,
@@ -26,13 +26,13 @@
 "bazabazon":52104,
 "shot_shot":103733,
 "suspilne_kharkiv":109504,
-"kharkivlife":164174,
+"kharkivlife":164175,
 "ihor_terekhov":5251,
 "suspilnednipro":76224,
 "dnepr_operativ":120733,
 "vilkul":19313,
 "suspilneodesa":85204,
-"odesa_infoo":84971,
+"odesa_infoo":84972,
 "vitaliy_klitschko":8592,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20408,
 "suspilnedonbas":48170,
 "vchasnoua":167116,
-"kirovohradskaODA":55250,
+"kirovohradskaODA":55251,
 "robert_magyar":3098,
 "usf_army":2753,
 "ab3army":7786,
@@ -291,14 +291,18 @@
 "UA|Kyiv city":{
 "first_t":"2026-12-29T22:35:35+00:00",
 "last_t":"2026-12-29T22:56:23Z",
-"major":false,
-"why":[],
+"major":true,
+"why":[
+"missile / ballistic strike on Kyiv"
+],
 "event_ids":[
 "VA_Kyiv/23731/kyiv",
 "suspilnenews/81862/kyiv"
 ],
 "alerted_at":"2026-12-29T23:00:35Z",
-"updates_sent":[]
+"updates_sent":[
+2
+]
 },
 "UA|Kirovohrad":{
 "first_t":"2026-12-29T05:40:05+00:00",
@@ -432,7 +436,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T23:15:38Z",
+"last_run":"2026-12-29T23:20:37Z",
 "errors":[],
 "firms_last":"2026-12-29T23:15:38Z",
 "archive_queue":[],
@@ -1093,7 +1097,8 @@
 "https://t.me/astrapress/135291":"https://web.archive.org/web/2/https://t.me/astrapress/135291",
 "https://t.me/vitaliy_klitschko/8592":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8592",
 "https://t.me/VA_Kyiv/23730":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23730",
-"https://t.me/VA_Kyiv/23731":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23731"
+"https://t.me/VA_Kyiv/23731":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23731",
+"https://t.me/kharkivlife/164175":"https://web.archive.org/web/2/https://t.me/kharkivlife/164175"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1592,6 +1597,11 @@
 "ch":"operatyvnohlep",
 "t":"2026-12-29T23:12:31+00:00",
 "region":"Zaporizhzhia"
+},
+"столицязновупідатакоюбалістикивкиєвісильніруйнуваннятапожежіподробицізмісцяtmekyiv":{
+"ch":"kharkivlife",
+"t":"2026-12-29T23:17:18+00:00",
+"region":"Kharkiv"
 }
 },
 "fine_loc_v1":true,
