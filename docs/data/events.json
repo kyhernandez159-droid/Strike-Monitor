@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T05:55:17Z",
+"updated":"2026-12-29T06:00:34Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -130110,7 +130110,7 @@
 {
 "id":"dsns_telegram/84240/kropyvnytskyi",
 "first_t":"2026-12-29T05:40:05+00:00",
-"last_t":"2026-12-29T05:40:05+00:00",
+"last_t":"2026-12-29T05:57:02+00:00",
 "place_key":"kropyvnytskyi",
 "city":"Kropyvnytskyi",
 "region":"Kirovohrad",
@@ -130134,6 +130134,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/IPiKJ_ThJSvS-bBOOszo48IbmV8p3pVChr8D5n_-jy47e7jtvDMSmrSuN-4KCRgsFApC6mYbD7baw2z3OLeJ6Kt69ZGr-4Bi1gZspBcnhCQNmAv00Hv1KEsh8IjQgJgn6K3sImfqF4T1VPCoozVav35YnA7jcvBbAPMFmd5elSpOXTnAJQDT0JUrR6h0rF1Mq7RrYD3KW4BPQnfmk5lKgbSgYjKsQx7z0RTFQBE6bAxBgRrSCAqoDKQWq-O2RA16UhD3d71CLwGi-3g7fkF4uDOIUG0S1xhPy7HqDjv3ZNNefLpxMjdX5dK-Y4vlzYK7z1HiVAcrM9SNptUeErBaNA.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84240"
+},
+{
+"ch":"suspilnenews",
+"id":81813,
+"t":"2026-12-29T05:57:02+00:00",
+"url":"https://t.me/suspilnenews/81813",
+"text":"На Кіровоградщині внаслідок нічної російської атаки травмувалася людина. \n\nПід обстріл потрапили обʼєкт інфраструктури та житлові будинки у Кропивницькому та Голованівському районах. Виникла пожежа, повідомили у ДСНС.\n\nФото: Telegram/ДСНС",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ffS7LJXdrV99Rma8G4yIOS-Bjtg8xCNghHu5UZljFfvSo5APfm3UpoVW1pMAeS_vUgxucjGeahxe77lfumPjV7q1gkOXB7S4E_COUZdb5jIFsd5W3zfwbOzX3GLJv5QxclM6ToaDiZck_VjyNLzv5ntPV2uA40nA7D3GvSZs5F0MccOPc7DO0JOi795GLYF_B8bXDQHO_Z6KNtmmmdoVmT-nLz0db-39OaQPgiRfN0rtvto9IDkCaXSsTaSKi5-YV92Bw3Zq0W5THnjpZsz2qV7QfPfgAtstxqr79cqOWxu7BJTHcpbG68XW2yAGsGzcALQ7BuAW7CT05Et6DyJvdQ.jpg"
 }
 ],
 "district":null,
@@ -130141,7 +130151,8 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {
