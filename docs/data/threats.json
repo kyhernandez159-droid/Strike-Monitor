@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T16:00:52Z",
+"updated":"2026-12-29T16:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70505,6 +70505,46 @@
 ],
 "url":"https://t.me/kpszsu/108670",
 "text":"🏍 Реактивний БпЛА на південь Одещини з моря."
+},
+{
+"t":"2026-12-29T16:03:25+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219674",
+"text":"Реактивний на Софіївку з Дніпропетровщини"
+},
+{
+"t":"2026-12-29T16:00:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108671",
+"text":"🛵 Запоріжжя: БпЛА з півдня."
+},
+{
+"t":"2026-12-29T16:01:44+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108672",
+"text":"🏍 Реактивний БпЛА на сході Дніпропетровщини, курс на захід."
 }
 ]
 }
