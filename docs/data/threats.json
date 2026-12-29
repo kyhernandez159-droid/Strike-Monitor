@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:16:27Z",
+"updated":"2026-12-29T09:20:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8217,72 +8217,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/246522",
 "text":"Момент пуску КАБ з літака Су-34 \n\n@operatyvnohlep"
-},
-{
-"t":"2026-12-22T09:17:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246524",
-"text":"Нагадуємо вам за збір для хлопців! Ми, насправді, можемо швидко його закрити, якщо не будете ігнорувати\n\n\nПрохають допомогти з зарядними станціями, генератором,"
-},
-{
-"t":"2026-12-22T09:18:36+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/mod_russia/70186",
-"text":"💥 Дрон-биатлон от наших асов\n\nРасчёты противодействия БПЛА группировки «Север» сбили несколько разведывательных дронов ВСУ в Харьковской области.\n\n#ВойскаБПС\n🔹 "
-},
-{
-"t":"2026-12-22T09:18:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246525",
-"text":"Новий 🏍 БпЛА на Лисогірку"
-},
-{
-"t":"2026-12-22T09:18:54+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79318",
-"text":"Реактивний на Курортне\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-22T09:19:53+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79320",
-"text":"Кочкувате обережно по реактивному, він один\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-22T09:23:36+00:00",
@@ -69675,6 +69609,62 @@
 ],
 "url":"https://t.me/kpszsu/108578",
 "text":"🏍 Одещина: Реактивні БпЛА з акваторії Чорного моря, курсом на Вилкове"
+},
+{
+"t":"2026-12-29T09:18:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219392",
+"text":"КАБи пролітають Аеропорт курс Люцерна"
+},
+{
+"t":"2026-12-29T09:16:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251066",
+"text":"КАБи летять зараз в бік Новоолександрівки"
+},
+{
+"t":"2026-12-29T09:17:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251068",
+"text":"КАБи летять далі на Аеропорт"
+},
+{
+"t":"2026-12-29T09:16:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108579",
+"text":"💣 КАБи на Запорізьку область (Вільнянськ)."
 }
 ]
 }

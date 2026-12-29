@@ -1,14 +1,14 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219388,
-"operatyvnohlep":251065,
+"eyes_everywhere_ua":219393,
+"operatyvnohlep":251070,
 "info_zp":180906,
 "suspilnezaporizhzhya":66900,
 "yuzhny_front_ZOV":29235,
-"kpszsu":108578,
+"kpszsu":108579,
 "suspilnenews":81820,
 "astrapress":135218,
-"zoda_gov_ua":70454,
+"zoda_gov_ua":70455,
 "synegubov":28992,
 "dnipropetrovskaODA":34322,
 "odeskaODA":23424,
@@ -32,10 +32,10 @@
 "dnepr_operativ":120685,
 "vilkul":19311,
 "suspilneodesa":85167,
-"odesa_infoo":83907,
+"odesa_infoo":83913,
 "vitaliy_klitschko":8580,
 "suspilnesumy":50092,
-"suspilnemykolaiv":81503,
+"suspilnemykolaiv":81504,
 "suspilnepoltava":57103,
 "poltavskaODA":80122,
 "suspilnecherkasy":78505,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-28T04:05:47+00:00",
-"last_t":"2026-12-29T09:10:34Z",
+"last_t":"2026-12-29T09:16:35Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -82,6 +82,7 @@
 "eyes_everywhere_ua/219291/zaporizhzhia",
 "eyes_everywhere_ua/219326/zaporizhzhia",
 "eyes_everywhere_ua/219344/zaporizhzhia",
+"eyes_everywhere_ua/219389/zaporizhzhia",
 "info_zp/180760/zaporizhzhia",
 "info_zp/180786/zaporizhzhia",
 "info_zp/180789/zaporizhzhia",
@@ -394,8 +395,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-29T09:16:27Z",
-"errors":[],
+"last_run":"2026-12-29T09:20:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-29T08:35:21Z",
 "archive_queue":[],
 "archived":{
@@ -1057,11 +1060,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"місцевіжителіпринесликвітидозруйнованоговнаслідокросійськогообстрілубудинкувдніпровськомурайонізапоріжжядезагинулитроєлюдейзпідзаваліврятува":{
-"ch":"suspilnezaporizhzhya",
-"t":"2026-12-28T09:09:56+00:00",
-"region":"Zaporizhzhia"
-},
 "урешетилівськійгромадізафіксованопадінняворожогобпланавідкритіймісцевостівибуховоюхвилеюпошкодженоскліннявіконприлеглихприватнихбудинківталі":{
 "ch":"poltavskaoda",
 "t":"2026-12-28T10:22:39+00:00",
@@ -1295,6 +1293,16 @@
 "зауточненимиданими50річнажінкадісталапораненьвнаслідокударубплапообєктуінфраструктуриузапоріжжівчора28грудняповідомиливнацполіціїобласті":{
 "ch":"suspilnezaporizhzhya",
 "t":"2026-12-29T08:59:24+00:00",
+"region":"Zaporizhzhia"
+},
+"оченятаповідомляютьщоєвлучаннявбагатоповерхівкуповулперемогадайтеінфувботeyes88ua_bot":{
+"ch":"eyes_everywhere_ua",
+"t":"2026-12-29T09:16:35+00:00",
+"region":"Zaporizhzhia"
+},
+"друзіінодісамевашіфоточивідеодопомагаютьпершимизрозумітищосталосятаповідомитилюдейпронебезпекуякщовисталисвідкомважливоїподіїнадсилайтематер":{
+"ch":"operatyvnohlep",
+"t":"2026-12-29T09:17:03+00:00",
 "region":"Zaporizhzhia"
 }
 },
