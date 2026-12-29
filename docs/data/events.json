@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T21:40:24Z",
+"updated":"2026-12-29T21:45:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135674,6 +135674,34 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"astrapress/135290/kyiv",
+"first_t":"2026-12-29T21:41:17+00:00",
+"last_t":"2026-12-29T21:41:17+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":135290,
+"t":"2026-12-29T21:41:17+00:00",
+"url":"https://t.me/astrapress/135290",
+"text":"В аэропорту Кишинева эвакуировали персонал и пассажиров из-за угрозы взрыва, — СМИ\n\nПограничная полиция сообщает, что поступило сообщение о заминировании в международном аэропорту имени Евгения Доги в столице Молдовы, пишет ȘTIRI.\n\nПроцедура регистрации пассажиров приостановлена, расписание рейсов может быть изменено. На данный момент известно, что задерживаются два рейса: в Хургаду и Валенсию.\n\nВ",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/FIUjIYS1tALZqwia-oKaB2iB0P_3zpFTJiYPOUr9Dadl42xAae5P3ac0w1jnV2N7IsgWqpdGMYbnyIJy2Q0FAPvD32hyxQyVSlJzsj1AlsQLYkYvm6ywXcqlC1qIgOV8cZJ1IPdkqE34zf_mEyuZpiXRsJQA08BfkDKnjsf_rXrEX60H6nho68hWXSbrmPPUw5hQ_ZzqijtEtlR5syGOhfEmNcUWD58v1ZnM8lnuSkvdKHy2wbrcNVukV_XjAnMKhxGWw6vR8z1yu-2lt7R_o-m5I66VpQnQ9AUBx_y1RTBxS7GBL5h2fBKFZvu7SZfJj1eqpjbyZ7Qi012O_puC-Q.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
