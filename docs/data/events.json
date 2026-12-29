@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T00:50:20Z",
+"updated":"2026-12-29T00:55:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -129815,6 +129815,35 @@
 "url":"https://t.me/suspilnenews/81808",
 "text":"У Києві пролунали вибухи, повідомили кореспонденти Суспільного.",
 "role":"national",
+"media":null,
+"thumb":null,
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/250876/zaporizhzhia",
+"first_t":"2026-12-29T00:52:32+00:00",
+"last_t":"2026-12-29T00:52:32+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":250876,
+"t":"2026-12-29T00:52:32+00:00",
+"url":"https://t.me/operatyvnohlep/250876",
+"text":"Був вибух від нього",
+"role":"local",
 "media":null,
 "thumb":null,
 "heard":true
