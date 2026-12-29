@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:40:23Z",
+"updated":"2026-12-29T11:45:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132841,7 +132841,7 @@
 {
 "id":"zoda_gov_ua/70477/zaporizhzhia",
 "first_t":"2026-12-29T11:18:50+00:00",
-"last_t":"2026-12-29T11:19:43+00:00",
+"last_t":"2026-12-29T11:40:13+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -132904,6 +132904,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/TD4IKd8NyHoGyUjSi81cUzwA60FbI9fmunL60jxQ8mY8I35Qd3VxCohXZl55ceZq6x3LipHj1c947H9ZuAr5zBJ7b2kUpjQbXZ0cwVbIQG4u-LumwzGfsxx3k5NJX0g8uknWAWF5bDJCJwALdN36NxD_2adQGItlSRgqqZQLguHd93WBVD9yZVH38jxvuHAJr0Z3DHDBUJCLohbEmyi2UTkoG-HtVQzNZwKuL15M3sNJPUhirlAfCYJ7nZle9Dbgpb1vd9Rz6OMg9ondl8mjNJ-5pyoUvHYe24rjXx5G3VZtAN8VrG6KdNbhRpHR9nYMwnbaOquq_PU4zndMtUiJ3w.jpg",
 "followup":true
+},
+{
+"ch":"operatyvnohlep",
+"id":251149,
+"t":"2026-12-29T11:40:13+00:00",
+"url":"https://t.me/operatyvnohlep/251149",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
@@ -132918,7 +132929,7 @@
 "dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":5
+"sources":6
 },
 "followups":2
 },
