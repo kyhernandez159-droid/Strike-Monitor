@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T09:30:29Z",
+"updated":"2026-12-29T09:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8259,20 +8259,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/214001",
 "text":"1 реактив на Підгірне\nГрупа КАБ на Таврійське"
-},
-{
-"t":"2026-12-22T09:35:04+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnesumy/49997",
-"text":"Україна вперше успішно уразила російську військову ціль власною балістичною ракетою FP-7, повідомив президент Зеленський.\n\nВідео: Telegram/Zelenskiy"
 },
 {
 "t":"2026-12-22T09:35:31+00:00",
@@ -69759,6 +69745,62 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/83929",
 "text":"Кілія обережно 1\nЗатока обережно 1\nРеактивні\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T09:32:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219420",
+"text":"Ще пуск КАБів з під Молочанську курсом до Веселянки"
+},
+{
+"t":"2026-12-29T09:33:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251085",
+"text":"Знову пуски КАБ вектором на Новоолександрівку/Новооленівку"
+},
+{
+"t":"2026-12-29T09:33:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/180910",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-29T09:35:31+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109468",
+"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
 }
 ]
 }
