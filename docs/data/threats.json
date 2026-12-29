@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T10:15:23Z",
+"updated":"2026-12-29T10:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8287,62 +8287,6 @@
 ],
 "url":"https://t.me/kpszsu/106966",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-22T10:15:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/106968",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-22T10:16:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/180016",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя з півдня — ПС"
-},
-{
-"t":"2026-12-22T10:17:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnezaporizhzhya/66597",
-"text":"Реактивні БпЛА курсом на Запоріжжя з півдня — Повітряні Сили ЗСУ."
-},
-{
-"t":"2026-12-22T10:18:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246534",
-"text":"🏍 БпЛА на Острів/Мости повз Розумівку"
 },
 {
 "t":"2026-12-22T10:21:04+00:00",
@@ -70211,6 +70155,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/251123",
 "text":"Бородинський – акустично FPV"
+},
+{
+"t":"2026-12-29T10:16:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219495",
+"text":"Ще невстановлений БпЛА кружляє біля Дубовки"
+},
+{
+"t":"2026-12-29T10:15:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251125",
+"text":"Невстановлений БпЛА в районі Канівського"
+},
+{
+"t":"2026-12-29T10:17:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251126",
+"text":"Ще виліз БпЛА біля Дубовки"
+},
+{
+"t":"2026-12-29T10:15:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/180919",
+"text":"❗️Хортицький повідомляє про фпв"
 }
 ]
 }
