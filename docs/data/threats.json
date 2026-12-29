@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:25:22Z",
+"updated":"2026-12-29T11:30:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8315,34 +8315,6 @@
 ],
 "url":"https://t.me/kpszsu/106978",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-22T11:26:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/246577",
-"text":"Детально щодо системи: ідеальний засіб від крилатих ракет, але не від Сучок, дальності, на жаль, не вистачить\n\n@operatyvnohlep"
-},
-{
-"t":"2026-12-22T11:28:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/246578",
-"text":"Україна активно розробляє та очікує балістичну ракету FP-9, яка буде «зовсім іншим рівнем» – Зеленський.\n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-22T11:34:09+00:00",
@@ -70621,6 +70593,76 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84157",
 "text":"Санжейка реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T11:25:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219525",
+"text":"Невстановлений БпЛА над Розумівка"
+},
+{
+"t":"2026-12-29T11:26:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219526",
+"text":"БпЛА «Молнія»"
+},
+{
+"t":"2026-12-29T11:25:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251144",
+"text":"«Молнія» на Розумівку"
+},
+{
+"t":"2026-12-29T11:25:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108606",
+"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-29T11:26:22+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108607",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
 }
 ]
 }

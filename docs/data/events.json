@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T11:25:22Z",
+"updated":"2026-12-29T11:30:31Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132848,7 +132848,9 @@
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[],
 "reports":[
 {
@@ -132880,16 +132882,45 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":84254,
+"t":"2026-12-29T11:30:19+00:00",
+"url":"https://t.me/dsns_telegram/84254",
+"text":"‼️#Запоріжжя: внаслідок обстрілу рф 3 людини загинули, ще 6 травмовані, серед них — дитина\n\nЗа першою адресою внаслідок удару пошкоджений приватний житловий будинок. Рятувальники деблокували з-під завалів тіло загиблої жінки. Ще 3 людини отримали поранення, серед них — дитина.\n\nЗа іншою адресою загинули 2 людини, ще 3 травмовані. Внаслідок влучання зазнала руйнувань господарча будівля, знищені 6 л",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/T61zZK-qza_I_bWaxz_f7J4VrNPxUuoE_gxjFR4UONKM_RanfNMZz5wxP5oo8Jm4EVC5kGDaFRx9a_SO3DxZjDkyPAUzsyvZHW8u_qKgwXsTmfQLfZqaCGJzaBo5_gd49L-jRtqNMXNTQpam-EHLstbOu5lt-62COrEKwl_9UKmNyco_F_qfhodmcUbQMrsEnjW068zQCx6KR4WmEAD-6LnRdf1lxyO0tuH39FKuSybvMBrEw47P4Zgxkxji7vLvsBYlawEKEP2WNUT5DoMSgmBGrQM_nsxrjKIquXPcXOQcYt3OH10E_fQPG1LvDVh0vXY-IgJaI7bOpXb-1GGfvg.jpg",
+"followup":true
+},
+{
+"ch":"vchasnoua",
+"id":167078,
+"t":"2026-12-29T11:30:18+00:00",
+"url":"https://t.me/vchasnoua/167078",
+"text":"🤬Рашисти посеред дня росіяни вдарили по АЗС у центрі Запоріжжя\n\nВлучання зафіксували у Вознесенівському районі міста. Горять легкові автомобілі та бензовоз. Інформація про поранених наразі не надходила.\n\nВодночас кількість постраждалих унаслідок попередньої атаки зросла до трьох. Серед них — дитина.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/TD4IKd8NyHoGyUjSi81cUzwA60FbI9fmunL60jxQ8mY8I35Qd3VxCohXZl55ceZq6x3LipHj1c947H9ZuAr5zBJ7b2kUpjQbXZ0cwVbIQG4u-LumwzGfsxx3k5NJX0g8uknWAWF5bDJCJwALdN36NxD_2adQGItlSRgqqZQLguHd93WBVD9yZVH38jxvuHAJr0Z3DHDBUJCLohbEmyi2UTkoG-HtVQzNZwKuL15M3sNJPUhirlAfCYJ7nZle9Dbgpb1vd9Rz6OMg9ondl8mjNJ-5pyoUvHYe24rjXx5G3VZtAN8VrG6KdNbhRpHR9nYMwnbaOquq_PU4zndMtUiJ3w.jpg",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
 "confirm":{
 "official":[
+"dsns_telegram",
 "zoda_gov_ua"
 ],
-"sources":3
-}
+"sources":5
+},
+"followups":2
 },
 {
 "id":"suspilne.media/1471235/region:Kherson",
