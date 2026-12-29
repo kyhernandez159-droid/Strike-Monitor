@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T17:45:24Z",
+"updated":"2026-12-29T17:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8567,62 +8567,6 @@
 ],
 "url":"https://t.me/kpszsu/107080",
 "text":"🚀КАБи на Сумщину."
-},
-{
-"t":"2026-12-22T17:49:18+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44299",
-"text":"Загроза балістики з Брянської області."
-},
-{
-"t":"2026-12-22T17:49:31+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247040",
-"text":"Загроза балістики з Брянська"
-},
-{
-"t":"2026-12-22T17:49:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/info_zp/180109",
-"text":"❗️Загроза  балістики"
-},
-{
-"t":"2026-12-22T17:50:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247041",
-"text":"На ТОТ група «Гербер» на Оріхівщину"
 },
 {
 "t":"2026-12-22T17:50:36+00:00",
@@ -70595,6 +70539,68 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84448",
 "text":"Другий реактивний \nДолинка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T17:47:17+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108691",
+"text":"🏍 Рівненщина: реактивний БпЛА на Томашгород/Рокитне"
+},
+{
+"t":"2026-12-29T17:46:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84463",
+"text":"Арциз на вас два реактивних заходять з двох сторін \nМирнопілля перший \nДолинівка другий\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T17:46:48+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84464",
+"text":"Арциз 2 \nДва реактивних\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T17:49:20+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84468",
+"text":"Рівне перший реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-29T17:49:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/84470",
+"text":"Виноградівка другий реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
