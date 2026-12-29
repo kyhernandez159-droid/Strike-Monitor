@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T15:00:30Z",
+"updated":"2026-12-29T15:05:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -133643,6 +133643,39 @@
 "role":"web",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"vchasnoua/167095/sloviansk",
+"first_t":"2026-12-29T15:02:02+00:00",
+"last_t":"2026-12-29T15:02:02+00:00",
+"place_key":"sloviansk",
+"city":"Sloviansk",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.852,
+"lon":37.605,
+"targets":[
+"industry"
+],
+"weapons":[
+"drone",
+"glide bomb"
+],
+"reports":[
+{
+"ch":"vchasnoua",
+"id":167095,
+"t":"2026-12-29T15:02:02+00:00",
+"url":"https://t.me/vchasnoua/167095",
+"text":"💔 «Кожну годину-дві прилітають КАБи»: у Слов’янську стрімко погіршується безпекова ситуація, а евакуація стає дедалі складнішою\n\nЗа словами начальника Слов’янської МВА Вадима Ляха, за останні 10–15 діб кількість російських авіаударів по місту суттєво зросла. Якщо раніше фіксували два-три удари на добу, то тепер КАБи прилітають кожні годину-дві. Також росіяни атакують місто FPV-дронами.\n\nЧерез небе",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/PYi3abz0Flm3-DY68RX6349-GPg0P2ZsO8I0q7GAn_hWwzkjXRFL5hDIw92xziKRE5cVx8zNapcaMp36ejI9vGTzeWbp5QDDoS0P0aL69d40zYyiu5M-59vPhseiDB8BXu2mrBOpLuZrT83J1yMCaEEhA1MGot8XoWh2pL3QLB5Xez7ALhlhXZjTgKwnjhTDyOK9jNaI_lZ8zmvJPQuxVE1LQEvoooAzW7-U9tzV8JuniWkW8LZ1Le3hiCSqZBZyh-qcm5lkP25e6iQ_oSMnvaTDEea6vG7osg-eSp7GvCd4-t4zvIAh8NgCWE7U0ETMcXVObxyOSzFGU23pzAqUIA.jpg"
 }
 ],
 "district":null,

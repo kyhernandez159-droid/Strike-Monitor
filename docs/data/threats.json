@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T15:00:30Z",
+"updated":"2026-12-29T15:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -8525,88 +8525,6 @@
 ],
 "url":"https://t.me/kpszsu/107023",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-22T15:00:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246781",
-"text":"«Молнія» над Космосом, «Молнія» на Ростуще"
-},
-{
-"t":"2026-12-22T15:01:36+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Kremenchuk",
-"lat":49.068,
-"lon":33.42,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56920",
-"text":"Реактивний БпЛА в напрямку Кременчука зі сходу. Про це повідомили Повітряні Сили ЗС України"
-},
-{
-"t":"2026-12-22T15:02:42+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/246783",
-"text":"«Молнія» над Іванова на Малий"
-},
-{
-"t":"2026-12-22T15:04:45+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107025",
-"text":"🏍 Реактивний БпЛА на півдні Миколаївщини, курс на північ.\n🏍 🛵 БпЛА на Суми з півночі та півдня."
-},
-{
-"t":"2026-12-22T15:04:45+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107025",
-"text":"🏍 Реактивний БпЛА на півдні Миколаївщини, курс на північ.\n🏍 🛵 БпЛА на Суми з півночі та півдня."
-},
-{
-"t":"2026-12-22T15:04:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214226",
-"text":"Хортицький, погана фіксація \n\nЦе реактивний шах"
 },
 {
 "t":"2026-12-22T15:06:12+00:00",
@@ -70509,6 +70427,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/251264",
 "text":"«Молнія» на Новоолександрівку"
+},
+{
+"t":"2026-12-29T15:01:10+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108652",
+"text":"🏍 Реактивні БпЛА на сході Кіровоградщини, курс на захід.\n🏍 Реактивні БпЛА на півночі та центрі Житомирщини, курс на захід."
+},
+{
+"t":"2026-12-29T15:01:10+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108652",
+"text":"🏍 Реактивні БпЛА на сході Кіровоградщини, курс на захід.\n🏍 Реактивні БпЛА на півночі та центрі Житомирщини, курс на захід."
+},
+{
+"t":"2026-12-29T15:02:39+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/dnepr_operativ/120705",
+"text":"⚠️ Росіяни вдарили авіабомбою по п’ятиповерхівці у Шахтарській громаді на Синельниківщині — ДніпроОВА \n\nЧастина будинку зруйнована, пошкоджено три поверхи.\n\nЗ-п"
 }
 ]
 }
