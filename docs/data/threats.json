@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T22:00:31Z",
+"updated":"2026-12-29T22:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -70910,6 +70910,34 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42761",
 "text":"As I mentioned a few days ago, this large-scale Russian attack is expected to take place tonight through to the morning.\n\nUp to 4 Russian Tu-160M strategic bomb"
+},
+{
+"t":"2026-12-29T22:01:43+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108749",
+"text":"🏍 Волинь: Реактивний БпЛА курсом на Ковель."
+},
+{
+"t":"2026-12-29T22:04:34+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108750",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Ізяслав."
 }
 ]
 }
