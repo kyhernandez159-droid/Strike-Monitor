@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T16:31:20Z",
+"updated":"2026-12-30T16:35:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,32 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T16:32:02+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215862",
-"text":"Реактивні:\n1 Орлівське з Дніпропетровщини \n1 кружляє руслом"
-},
-{
-"t":"2026-12-23T16:32:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/248078",
-"text":"За уточненою інформацією, загроза малогабаритних ракет «Філін» впродовж наступних 10-20 хв ймовірна"
 },
 {
 "t":"2026-12-23T16:40:17+00:00",
@@ -72700,6 +72674,34 @@
 ],
 "url":"https://t.me/kpszsu/109073",
 "text":"🚀КАБи на Харківщину."
+},
+{
+"t":"2026-12-30T16:33:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/mod_russia/70407",
+"text":"Небо ведет – пехота берет ▫️\n\nБойцы группировки «Восток» зачистили укреплённый опорник ВСУ в Запорожской области. Оборону взломали благодаря четкой связке пехот"
+},
+{
+"t":"2026-12-30T16:31:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109562",
+"text":"КАБи на Харківщину — Повітряні сили"
 }
 ]
 }
