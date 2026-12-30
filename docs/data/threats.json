@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T20:10:25Z",
+"updated":"2026-12-30T20:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,34 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T20:12:12+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78267",
-"text":"SpaceX визнала, що обмежувала швидкість Starlink в Україні до 129 км/год, бо виявила використання терміналів на дронах, хоча контракт нібито дозволяв їх лише на"
-},
-{
-"t":"2026-12-23T20:14:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216112",
-"text":"БпЛА повз Червонодніпровку на Малокатеринівку"
 },
 {
 "t":"2026-12-23T20:15:51+00:00",
@@ -74043,6 +74015,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220614",
 "text":"Балабине/Кушугум уважно по ФПВ"
+},
+{
+"t":"2026-12-30T20:10:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181170",
+"text":"❗️Повідомляють мешканці Балабиного, що після ударів КАБ в одному з будинків під завалами люди"
+},
+{
+"t":"2026-12-30T20:14:27+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8351",
+"text":"Отбой ракетной опасности в регионе!"
+},
+{
+"t":"2026-12-30T20:11:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164248",
+"text":"🚨 м. Харків — повітряна тривога\n\nФпв на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
