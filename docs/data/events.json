@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T01:50:19Z",
+"updated":"2026-12-30T01:55:17Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -135995,7 +135995,7 @@
 {
 "id":"suspilnenews/81864/kyiv",
 "first_t":"2026-12-30T00:31:43+00:00",
-"last_t":"2026-12-30T00:31:43+00:00",
+"last_t":"2026-12-30T01:42:47Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -136015,11 +136015,23 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"suspilne.media",
+"id":1471496,
+"t":"2026-12-30T01:42:47Z",
+"url":"https://suspilne.media/kyiv/1471496-u-borispoli-cerez-rosijskij-udar-zaginula-ludina/",
+"text":"У Борисполі через російський удар загинула людина. Вночі 30 грудня Росія обстріляла Київську область: у Борисполі одна людина загинула, ще одна зазнала поранень; руйнування є і у Броварському районі",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"truexanewsua/151276/region:Ivano-Frankivsk",
@@ -136229,6 +136241,40 @@
 "loc":null,
 "confirm":{
 "sources":2
+}
+},
+{
+"id":"vilkul/19314/kryvyi_rih",
+"first_t":"2026-12-30T01:55:26+00:00",
+"last_t":"2026-12-30T01:55:26+00:00",
+"place_key":"kryvyi_rih",
+"city":"Kryvyi Rih",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":47.91,
+"lon":33.391,
+"targets":[
+"energy"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"vilkul",
+"id":19314,
+"t":"2026-12-30T01:55:26+00:00",
+"url":"https://t.me/vilkul/19314",
+"text":"Внаслідок ворожих ударів по енергосистемі України місто повністю у блекауті. \nУсі системи, де можливо, переходять на резервне живлення.",
+"role":"official",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"vilkul"
+]
 }
 }
 ]
