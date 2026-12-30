@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T00:30:30Z",
+"updated":"2026-12-30T00:35:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9165,44 +9165,6 @@
 ],
 "url":"https://t.me/kpszsu/107181",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-23T00:33:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214958",
-"text":"Реактивний довертає на Новосергіївку"
-},
-{
-"t":"2026-12-23T00:34:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/214959",
-"text":"Реактивний на Річпорт/Заводи"
-},
-{
-"t":"2026-12-23T00:34:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107183",
-"text":"🏍Запоріжжя: реактивний БпЛА над містом!"
 },
 {
 "t":"2026-12-23T00:54:22+00:00",
@@ -71886,6 +71848,30 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/84978",
 "text":"Вілкове реактивний1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T00:33:18+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42771",
+"text":"Additionally, for the first time in over 6 months, a Russian MiG-31K fighter launched a Kinzhal hypersonic aeroballistic missile at Ukraine. \n\nThe target was th"
+},
+{
+"t":"2026-12-30T00:33:18+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42771",
+"text":"Additionally, for the first time in over 6 months, a Russian MiG-31K fighter launched a Kinzhal hypersonic aeroballistic missile at Ukraine. \n\nThe target was th"
 }
 ]
 }
