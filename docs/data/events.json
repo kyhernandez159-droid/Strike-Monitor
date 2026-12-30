@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:25:22Z",
+"updated":"2026-12-30T10:30:29Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -138552,7 +138552,9 @@
 "lat":51.5,
 "lon":36.0,
 "targets":[
-"residential"
+"commercial",
+"residential",
+"transport"
 ],
 "weapons":[
 "drone"
@@ -138578,6 +138580,28 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/aQPS61ujnrYjdz9u41lgyAvXenxRRMxOMjtlHHX0LV1eYHUm2t8ZLCNn0EYmxhQXRytGy7qX4biQa7eQ0Peu_H36h2cx_JtFo-17B9xVaiQ4AlZMugaWEtH8qqvgK9ZMu0M0Jm66MokyWHDvUEPUvUrocWmqFbA0kIKlhNDxFyO94mIr3f3leO0t5OL_KSVdAUM0-_Au4ZhghQjKo_NRN6Xry_xB34-Oi17h9m_fZaS2nH4no43SJuwLlHgjUwoTwaJ7MLGLJv4pt1Ek3ytznUcTP9n8wa88iMq4XBA66TViMbc2m3D8bMdf2ZrW0ATuaQRTY7SDYv_Ditcxaks2gw.jpg"
+},
+{
+"ch":"bazabazon",
+"id":52118,
+"t":"2026-12-30T10:26:04+00:00",
+"url":"https://t.me/bazabazon/52118",
+"text":"Двое полицейских и восемь мирных жителей погибли при ударе ВСУ по Льгову в Курской области. Число пострадавших выросло до 27 человек.\n\nТела всех погибших спасатели извлекли из-под завалов продуктового магазина и отдела полиции на привокзальной площади. С пострадавшими работают медики, двое отказались от госпитализации. Число раненых может вырасти — разбор завалов продолжается, сообщил губернатор К",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Khl44M2uXyc3M0x6J3FB0TQ_vPG4ZdO2J_nQr_9_EjEXqZET4WUuTy6o3Um8gzXik3fUI7jmE5fo3MB-zO0TbD4nRZHiHfjxNSGQhwHydyPR7hkbv3aFlTuiKQ0LAMn1R71tnrRTKc-v4mFHa4-YBUoPpqk1RgBY6WzpLMXNOLLd_r_Ef2JkjLr6LvKN4FD1fi-WxOlJvFIREi9DGAYDmmxP-CMj5tfk5wdQETsQ9OyJ21TQoSV3c6R9UBEimRSOLAYZnvKG7spV4SWRUZ-jl59cSoTysqCH2xHYjxNX_vZOG__rxcD-eiycovheS5BGReAIodpjxRsyVHuBHUcMFg.jpg",
+"followup":true
+},
+{
+"ch":"kurskadm",
+"id":114878,
+"t":"2026-12-30T10:28:26+00:00",
+"url":"https://t.me/kurskadm/114878",
+"text":"❗️ Обновленная информация по удару киевского режима в городе Льгове: 10 человек погибло, количество пострадавших выросло до 27 человек.\n\n«Чудовищные вести. Из-за атаки ВСУ погибли 10 человек. Их тела уже извлечены из-под завалов продуктового магазина и отдела полиции. 8 мирных жителей города, 2 сотрудника полиции, которые трудились, готовились встречать праздник. Удары по отделу полиции, магазину ",
+"role":"russia_official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/V_G1YdYzeM9FpPYwuNcUZQnPT83MsbHK0iPrYrNhsYA8YX8jBYcAl62FGZxm7YoSXPw1gdLvuiSLvUnU8k6AHq-YRpi7hHFy9UJp7XHA9mwhTQSSM32fE9U1c3Yx1gW8fg7vakzNuyt3Jl7uMzf5EOjscBZSrXEA7Nknihzu-GyHmd1kRNT81VqfzKk1tW492jLhn0i36MjF-Q26B1SDwxZOu7IM7f0bMpV6dfanVhr7Sjf5IQZWJuog8YRMC3nXlYODxPgUhMcAiFUTJvQBPls4spQQWWv43vcRcgrSOwklQMrCf6o2ZK4ZhwsPfFXMYEZjkukuF_9GnJZNCTNvew.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -138586,8 +138610,9 @@
 "official":[
 "kurskadm"
 ],
-"sources":2
-}
+"sources":3
+},
+"followups":2
 },
 {
 "id":"suspilne_kharkiv/109534/kharkiv",
@@ -138966,6 +138991,36 @@
 "t":"2026-12-30T10:20:03+00:00",
 "url":"https://t.me/vchasnoua/167159",
 "text":"❗️Під час останньої повітряної тривоги ворог завдав удару «Кинджалом» по об’єкту енергетичної інфраструктури у Стрийському районі на Львівщині, – ОВА\n\nПопередньо, без постраждалих.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78572/cherkasy",
+"first_t":"2026-12-30T10:28:27+00:00",
+"last_t":"2026-12-30T10:28:27+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78572,
+"t":"2026-12-30T10:28:27+00:00",
+"url":"https://t.me/suspilnecherkasy/78572",
+"text":"❗️У Черкасах було чутно вибух, повідомляють кореспонденти Суспільного.\n\nУ Повітряних силах попереджали про крилату ракету курсом на Черкаси з півдня.",
 "role":"regional",
 "media":null,
 "thumb":null
