@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:15:25Z",
+"updated":"2026-12-30T19:20:35Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10177,36 +10177,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248253",
 "text":"Ще група КАБів на Трудове/Новомиколаївку"
-},
-{
-"t":"2026-12-23T19:18:00+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/astrapress/134781",
-"text":"Массированная атака РФ оставила без света ряд регионов Украины\n\nВ течение дня российские войска атаковали энергетическую инфраструктуру Украины. Под ударом оказ"
-},
-{
-"t":"2026-12-23T19:18:00+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/astrapress/134781",
-"text":"Массированная атака РФ оставила без света ряд регионов Украины\n\nВ течение дня российские войска атаковали энергетическую инфраструктуру Украины. Под ударом оказ"
 },
 {
 "t":"2026-12-23T19:27:02+00:00",
@@ -73453,6 +73423,146 @@
 ],
 "url":"https://t.me/kpszsu/109094",
 "text":"🏍 Чернігівщина: реактивний БпЛА повз Мену південним курсом"
+},
+{
+"t":"2026-12-30T19:15:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220572",
+"text":"Реактивний Сонячне/Бородок/ГЕС"
+},
+{
+"t":"2026-12-30T19:17:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220575",
+"text":"Реактивний Острів/НХ"
+},
+{
+"t":"2026-12-30T19:17:49+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220576",
+"text":"Реактивний З Дніпропетровщини на Біленьке"
+},
+{
+"t":"2026-12-30T19:18:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220577",
+"text":"Реактивний далі на Долинське"
+},
+{
+"t":"2026-12-30T19:19:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220579",
+"text":"Реактивний далі на Осіпок"
+},
+{
+"t":"2026-12-30T19:19:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220581",
+"text":"Реактивний далі на Малишівку"
+},
+{
+"t":"2026-12-30T19:19:47+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/252133",
+"text":"Цей реактивний відвернув на Дніпропетровщину"
+},
+{
+"t":"2026-12-30T19:15:05+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109095",
+"text":"🏍 Одещина: реактивний БпЛА на Катлабуг"
+},
+{
+"t":"2026-12-30T19:15:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109096",
+"text":"🏍 Запоріжжя: реактивний БпЛА на місто"
+},
+{
+"t":"2026-12-30T19:18:57+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109097",
+"text":"🏍 Реактивний БпЛА повз Липову Долину курсом на Чернігівщину"
+},
+{
+"t":"2026-12-30T19:18:12+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8349",
+"text":"Внимание! Воронежская агломерация — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от окон"
 }
 ]
 }
