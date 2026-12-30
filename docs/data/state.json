@@ -1,13 +1,13 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":219922,
-"operatyvnohlep":251533,
+"operatyvnohlep":251534,
 "info_zp":181015,
 "suspilnezaporizhzhya":66933,
 "yuzhny_front_ZOV":29243,
 "kpszsu":108889,
 "suspilnenews":81870,
-"astrapress":135308,
+"astrapress":135309,
 "zoda_gov_ua":70483,
 "synegubov":29008,
 "dnipropetrovskaODA":34342,
@@ -20,15 +20,15 @@
 "truexanewsua":151288,
 "monitorwarr":44563,
 "mod_russia":70391,
-"opershtab23":17373,
+"opershtab23":17374,
 "gusev_36":8343,
 "exilenova_plus":36539,
 "bazabazon":52108,
 "shot_shot":103735,
-"suspilne_kharkiv":109508,
+"suspilne_kharkiv":109509,
 "kharkivlife":164187,
 "ihor_terekhov":5251,
-"suspilnednipro":76228,
+"suspilnednipro":76229,
 "dnepr_operativ":120746,
 "vilkul":19318,
 "suspilneodesa":85205,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20408,
 "suspilnedonbas":48170,
 "vchasnoua":167116,
-"kirovohradskaODA":55276,
+"kirovohradskaODA":55277,
 "robert_magyar":3098,
 "usf_army":2753,
 "ab3army":7786,
@@ -363,11 +363,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T05:40:38Z",
-"errors":[
-"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
-],
-"firms_last":"2026-12-30T04:35:32Z",
+"last_run":"2026-12-30T05:45:22Z",
+"errors":[],
+"firms_last":"2026-12-30T05:45:22Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1032,7 +1030,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471507
+"suspilne.media":1471510
 },
 "frontline_last":"2026-12-30T00:00:36Z",
 "geoconfirmed_last":"2026-12-30T04:05:33Z",
