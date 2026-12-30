@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219940,
-"operatyvnohlep":251548,
+"eyes_everywhere_ua":219943,
+"operatyvnohlep":251550,
 "info_zp":181034,
 "suspilnezaporizhzhya":66934,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108911,
+"kpszsu":108912,
 "suspilnenews":81873,
 "astrapress":135313,
 "zoda_gov_ua":70484,
@@ -16,8 +16,8 @@
 "chernigivskaODA":33508,
 "khersonskaODA":74450,
 "dsns_telegram":84312,
-"Ukrenergo":5794,
-"truexanewsua":151294,
+"Ukrenergo":5795,
+"truexanewsua":151295,
 "monitorwarr":44564,
 "mod_russia":70393,
 "opershtab23":17374,
@@ -25,7 +25,7 @@
 "exilenova_plus":36539,
 "bazabazon":52110,
 "shot_shot":103740,
-"suspilne_kharkiv":109513,
+"suspilne_kharkiv":109514,
 "kharkivlife":164190,
 "ihor_terekhov":5251,
 "suspilnednipro":76233,
@@ -37,7 +37,7 @@
 "suspilnesumy":50104,
 "suspilnemykolaiv":81523,
 "suspilnepoltava":57122,
-"poltavskaODA":80208,
+"poltavskaODA":80214,
 "suspilnecherkasy":78550,
 "suspilnekherson":85994,
 "suspilnelviv":31001,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46268,
 "VadymFilashkin":20418,
 "suspilnedonbas":48172,
-"vchasnoua":167120,
+"vchasnoua":167124,
 "kirovohradskaODA":55281,
 "robert_magyar":3100,
 "usf_army":2754,
@@ -63,7 +63,7 @@
 "wargonzo":39370,
 "voenacher":100087,
 "Brigada_VARYAG":617,
-"sashakots":66743
+"sashakots":66744
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -359,7 +359,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T06:50:20Z",
+"last_run":"2026-12-30T06:55:19Z",
 "errors":[],
 "firms_last":"2026-12-30T06:50:20Z",
 "archive_queue":[],
@@ -1035,7 +1035,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471524
+"suspilne.media":1471529
 },
 "frontline_last":"2026-12-30T06:05:19Z",
 "geoconfirmed_last":"2026-12-30T06:10:40Z",
