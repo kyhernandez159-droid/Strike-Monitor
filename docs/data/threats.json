@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T03:30:28Z",
+"updated":"2026-12-30T03:35:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72134,6 +72134,62 @@
 ],
 "url":"https://t.me/kpszsu/108846",
 "text":"🏍 Миколаївщина: Реактивний БпЛА курсом на Вознесенськ зі сходу"
+},
+{
+"t":"2026-12-30T03:33:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219878",
+"text":"Пуск КАБ з під Старомлинівки вектор Тернувате"
+},
+{
+"t":"2026-12-30T03:34:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/219879",
+"text":"КАБ завертають на Покровське"
+},
+{
+"t":"2026-12-30T03:33:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108847",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА повз Черкаське, курс Магдалинівка"
+},
+{
+"t":"2026-12-30T03:33:29+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108847",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА повз Черкаське, курс Магдалинівка"
 }
 ]
 }
