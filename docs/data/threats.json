@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:20:22Z",
+"updated":"2026-12-30T13:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9897,32 +9897,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247800",
 "text":"За попередньою інформацією, здійснено пусковий маневр бортом Ту-160 з району «Енгельса»\n\nЯкщо пуски реальні, очікуємо ракети Х-101 через 30 хв в ППУ"
-},
-{
-"t":"2026-12-23T13:21:32+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163879",
-"text":"БПЛА на Пʼятихатки\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-23T13:22:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215568",
-"text":"Реактивні:\n2 на Біленьке\n1 на ТОТ в напрямку русла"
 },
 {
 "t":"2026-12-23T13:25:11+00:00",
@@ -72560,6 +72534,62 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85612",
 "text":"Реактивнийт1 Вілкове Ліски"
+},
+{
+"t":"2026-12-30T13:20:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251775",
+"text":"«Молнія» курсом на Полуторку\n\nДослідна/Піски/Космос – на уважному по FPV"
+},
+{
+"t":"2026-12-30T13:23:35+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109046",
+"text":"🏍 Реактивні БпЛА на Одесу із заходу та на Затоку з моря."
+},
+{
+"t":"2026-12-30T13:25:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109047",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня та сходу."
+},
+{
+"t":"2026-12-30T13:24:23+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85227",
+"text":"❗️Реактивні БпЛА на Одесу із заходу та на Затоку з моря — Повітряні сили"
 }
 ]
 }
