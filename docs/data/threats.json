@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:00:35Z",
+"updated":"2026-12-30T11:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,70 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T11:00:42+00:00",
-"region":"Leningrad",
-"country":"RU",
-"city":null,
-"lat":59.8,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/exilenova_plus/36263",
-"text":"Заявлено про ракету, яку нібито збили в Ленінградській області."
-},
-{
-"t":"2026-12-23T11:00:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247655",
-"text":"Космос/Піски – уважно по FPV"
-},
-{
-"t":"2026-12-23T11:00:54+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80226",
-"text":"Вілкове обережно реактивний"
-},
-{
-"t":"2026-12-23T11:01:18+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80227",
-"text":"Другий з Миколаєва залетів на Петрівку реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T11:03:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215412",
-"text":"Реактивний з півночі на Орлівське"
 },
 {
 "t":"2026-12-23T11:06:33+00:00",
@@ -73223,6 +73159,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85369",
 "text":"Чорноморський порт реактивний 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T11:00:13+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109019",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Самар/Черкаське."
+},
+{
+"t":"2026-12-30T11:00:13+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109019",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Самар/Черкаське."
+},
+{
+"t":"2026-12-30T11:00:55+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/monitorwarr/44605",
+"text":"⚠️ БпЛА з Польщі у бік Волині, Нововолинськ."
+},
+{
+"t":"2026-12-30T11:03:02+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85370",
+"text":"Реактивних 2 обережно\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
