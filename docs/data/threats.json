@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:55:18Z",
+"updated":"2026-12-30T12:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,86 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T11:55:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247714",
-"text":"Матвіївка невстановлений БпЛА"
-},
-{
-"t":"2026-12-23T11:56:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215471",
-"text":"Реактивний зі сходу на Вільнянськ"
-},
-{
-"t":"2026-12-23T11:58:11+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107371",
-"text":"🚀Повторно балістика на Київ!"
-},
-{
-"t":"2026-12-23T11:58:29+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44426",
-"text":"Балістика на Київ."
-},
-{
-"t":"2026-12-23T11:58:33+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150999",
-"text":"Ще балістика на Київ!\n\nСлідкувати за цілями в режимі онлайн: https://t.me/truexakyiv"
-},
-{
-"t":"2026-12-23T12:00:25+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80328",
-"text":"Приморське реактивний \nВилково обережно\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T12:04:01+00:00",
@@ -72626,6 +72546,116 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85449",
 "text":"Кілія підлітає реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T11:56:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220153",
+"text":"Оченята уважно до ФПВ на Фестивальній !\n\nЛокаційно не фіксуємо"
+},
+{
+"t":"2026-12-30T11:57:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/181074",
+"text":"🤬фпв в центрі вдарила"
+},
+{
+"t":"2026-12-30T11:57:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109027",
+"text":"🏍 Одеса: Реактивний БпЛА курсом на місто"
+},
+{
+"t":"2026-12-30T11:58:31+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109028",
+"text":"🏍 Група реактивних БпЛА з Херсонщини - на Миколаївщину, курсом на Снігурівку, Баштанку."
+},
+{
+"t":"2026-12-30T11:58:31+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109028",
+"text":"🏍 Група реактивних БпЛА з Херсонщини - на Миколаївщину, курсом на Снігурівку, Баштанку."
+},
+{
+"t":"2026-12-30T11:56:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/ProZaporizhzhia/5818",
+"text":"росіяни атакували «Ланцетом» вантажівку на оптовому ринку у Запоріжжі\n\n@prozaporizhzhia"
+},
+{
+"t":"2026-12-30T12:00:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164213",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-30T11:57:10+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85463",
+"text":"Нарубайське низько обережно реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
