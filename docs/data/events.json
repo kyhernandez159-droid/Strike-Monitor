@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:25:22Z",
+"updated":"2026-12-30T07:30:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -131134,7 +131134,7 @@
 "text":"Вночі росія завдала серію ударів по цивільних обʼєктах півдня Одещини. Пошкоджено складські приміщення, адміністративну будівлю та інфраструктуру.\n\nНа місцях виникли пожежі, які вже ліквідовані рятувальниками. Постраждалих немає. Наслідки атаки уточнюються.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/CXhA0XHePwABvieH9GNrwRw-eSUxP8RmmAuCBaEzLHSA6QrHjQLf4j7gOCKRUxJIcFDdEyJdt-iJ_xL90uB_enHmdngh-Iwm4TUROD4rkg8vofEW8PGsfV3MS2mrLkkPeTUvluYJM6Q2fAJbwmFyoBLpI59MB0FCGMCyMXpJtrs3wkhXFdeVu7wNE9W0TuI4nv0xDMtAIxqMFa3wKxbJNPVLlcUfzCW9Z0QViT-Bdglb-OBTBsYpMZmFMpk8Etpk_VR-CpHL1rFGgn8fi7JTcHbUJG4D6AgLsxwi86t7DkEy-W7ldhkzoN_lVyl8C7UoJw7ymOdelKA8A6AZbOcl_Q.jpg"
+"thumb":"https://cdn4.telesco.pe/file/S2HJG5L_QEzYtQO331wFzPnb7BJQ30pm2lomVQoxCE-MJnIN68DJLcSwOagcrPopARtRRFmhKOsj1RL9xORcVRXondjwmL7kzy4apte672FeACclc0vJy8rQm2NDeFreT5ggJCaieIet4euE0TiMDZXEzeITKV9PGLs4OMMabWbcnbuS_MTwQ8W-_ku0IVNzf1RaOMfVw6JyhVn7c86Mor1_FV18dKNDqqgpvsMJ8gq66Up5ddHA75mI-69a_YDU4V13k4QLAMmVEqB3adx4eVgDcajPV10e43Frm0E92rwbIW2FzmKGxbsJE6dwlmWnl-k1Of4mPiaqrHRd7gg5xA.jpg"
 }
 ],
 "district":null,
@@ -137343,6 +137343,50 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"vchasnoua/167135/kyiv",
+"first_t":"2026-12-30T07:28:58+00:00",
+"last_t":"2026-12-30T07:28:58+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential",
+"civilian"
+],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"vchasnoua",
+"id":167135,
+"t":"2026-12-30T07:28:58+00:00",
+"url":"https://t.me/vchasnoua/167135",
+"text":"💔 У Дніпровському районі Києва внаслідок російських атак пошкоджені житлові будинки, дитсадок та автомобілі\n\nПід час нічної атаки ракета впала у дворі багатоповерхівок. Вибухова хвиля вибила вікна, пошкодила фасади будинків і припарковані автомобілі. Пошкоджені щонайменше три багатоповерхівки та дитячий садок.\n\nУранці російські війська знову атакували район. Пошкоджені ще один житловий будинок і п",
+"role":"regional",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/aUH4pPBzfg_-Xm1uGFh4kZIfHQvHT4yZOffy2i3ylh_xWD6thlDopr9FovsBhEHPhwpxLxO29-yPDmO9Wepxxr9fgJjqzJgyJV8MocsrA431AHrzhyeB8vOlu2R_-Hby--03i_wiIx3jVoPGeuMCrV1iRAacLANfJh4kuMZ-BjLH-knVbiPAS6i0YZBn3OiGdgIynrQJW8qI0X__gV8KnbWYEQzqRxO6pQEqMLTBxyO5X49qM0-qno2J68bdvRj3w5G3ZsPlT0UsFtEPsBVLCwosAwc1DafzUfJapo4FyUwD98L8nb_cNHK38nTP7m54AlKCTxW4Qs2Wo-iDDzeHhg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
+"confirm":{}
 }
 ]
 }
