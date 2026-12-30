@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:10:20Z",
+"updated":"2026-12-30T13:15:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -140448,7 +140448,7 @@
 {
 "id":"operatyvnohlep/251767/zaporizhzhia",
 "first_t":"2026-12-30T13:03:55+00:00",
-"last_t":"2026-12-30T13:04:09+00:00",
+"last_t":"2026-12-30T13:13:39+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -140479,12 +140479,25 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"dsns_telegram",
+"id":84376,
+"t":"2026-12-30T13:13:39+00:00",
+"url":"https://t.me/dsns_telegram/84376",
+"text":"‼ #Запоріжжя: внаслідок російської атаки по території ринку постраждали 2 людини\n\nНа місці удару загорілися кабіна та частина фургона вантажного автомобіля. Кількість травмованих уточнюється.\n\nНа місці працювали всі екстрені служби.\n\n🆘  Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/hdNIWcmKJ4nDyl7iFbcUY8-4ng60AzArW84ICjGD4iPDObt9nN_kf2awemTrClkQ4i30hsZJrSToPpdlj3mOaZubKZuugJOSgtSCf1frZqP0LZjgMBJb3lRHCc3PjKsPMcJ-EDhAxnl1UztRhE-i8DYfbRWUZt2L_0lHbM2YdewuEkwrojaW4_60cnxKfomMNVb_Zi_ukKozMuHc_yuWGVP4QxuQSqEAE0-RzEh7j0pHbEfDKdrE2bXMSJ8GFYUVpzcah299FCaKvlYEnvraBmRKruUMX-sj0Vf8pw2Z-5jKS0RssT4iJYdjTJZqpCMkV1DW93d9imrVvdKOHVj1uw"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3,
+"official":[
+"dsns_telegram"
+]
 }
 }
 ]
