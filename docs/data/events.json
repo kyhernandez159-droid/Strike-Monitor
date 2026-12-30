@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:50:25Z",
+"updated":"2026-12-30T11:55:18Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -139782,7 +139782,9 @@
 "lat":47.838,
 "lon":35.139,
 "targets":[],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"operatyvnohlep",
@@ -139794,11 +139796,25 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":220152,
+"t":"2026-12-30T11:53:28+00:00",
+"url":"https://t.me/eyes_everywhere_ua/220152",
+"text":"Наслідки атаки кацапського ударного дрону по цивільній вантажівці в Запоріжжі",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/NEu-dcH2CgRx8ihsZt4RUXMESg0nwrlnu3a1rVGB3zoCUtJlmS1gNY_x_hWM91K2iHTx5zpdDWMBt-_q93nw-oyyLoSTPhCxjo6oCa29Aanw1rqAb0a4dGOPIU79kfxNsjEfPeBJ1iVK7r7jx_WISaHfwmT_jFNUQtnHqm7sDJt5PTFJfiz7zFFZlG61od76PnNYuzn4inLwfGNjYuNVeocYNpeHmRvsr1wMYkgQqIjK8MG1UZxYirg9GbF2lNt8_dQ88OJjerau-_BUlvGaO-_W28V1iA1eWSgwEVZqprrerqhL5iLLdZNfBPK7clhHD7Ca0vC2LLH8xWLP7KaPsw",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }

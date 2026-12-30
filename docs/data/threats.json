@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:50:25Z",
+"updated":"2026-12-30T11:55:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,49 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T11:50:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215465",
-"text":"Дослідна ФПВ"
-},
-{
-"t":"2026-12-23T11:50:29+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247708",
-"text":"Ще балістика на Київ"
-},
-{
-"t":"2026-12-23T11:51:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247710",
-"text":"Ймовірно, відбулися пуски ракето-дронів «Бандероль» з гелікоптерів Мі-28Н\n\nВпродовж години очікуємо на локаційну фіксацю.\n\nУ разі загрози на нашому напрямку – п"
 },
 {
 "t":"2026-12-23T11:55:24+00:00",
@@ -72615,6 +72572,60 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85417",
 "text":"Другий реактивний Ташине \nПрогресівка\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T11:51:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220150",
+"text":"Кацапська ФПВ вдарила по дорозі на Пісках"
+},
+{
+"t":"2026-12-30T11:52:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220151",
+"text":"Акустично ФПВ в районі Фестивальній !\n\nЛокаційно не фіксуємо \nУважно"
+},
+{
+"t":"2026-12-30T11:53:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251728",
+"text":"Донцова/Вернадського – FPV"
+},
+{
+"t":"2026-12-30T11:54:09+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85449",
+"text":"Кілія підлітає реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
