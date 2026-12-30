@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:50:38Z",
+"updated":"2026-12-30T19:55:24Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142893,7 +142893,7 @@
 {
 "id":"khersonskaODA/74528/kherson",
 "first_t":"2026-12-30T19:08:12+00:00",
-"last_t":"2026-12-30T19:23:03+00:00",
+"last_t":"2026-12-30T19:51:43Z",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -142940,6 +142940,16 @@
 "media":null,
 "thumb":null,
 "followup":true
+},
+{
+"ch":"suspilne.media",
+"id":1471981,
+"t":"2026-12-30T19:51:43Z",
+"url":"https://suspilne.media/kherson/1471981-cerez-rosijsku-ataku-hersona-tazko-travmovanij-43-ricnij-pracivnik-hokars/",
+"text":"Через російську атаку Херсона тяжко травмований 43-річний працівник ХОКАРС. Ввечері 30 грудня у Херсоні внаслідок російського обстрілу з артилерії поранений 43-річний працівник ХОКАРС. Він отримав тяжкі травми. Чоловік перебуває у лікарні",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -142949,7 +142959,7 @@
 "dsns_telegram",
 "khersonskaODA"
 ],
-"sources":2
+"sources":3
 },
 "followups":1
 },
