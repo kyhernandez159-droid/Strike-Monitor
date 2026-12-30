@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T21:45:22Z",
+"updated":"2026-12-30T21:50:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74170,6 +74170,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252189",
 "text":"Гучно у південних районах Запоріжжя \n\nЙмовірно від FPV"
+},
+{
+"t":"2026-12-30T21:50:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220644",
+"text":"Новоолександрівка уважно по ФПВ"
 }
 ]
 }
