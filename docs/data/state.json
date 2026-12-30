@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220248,
-"operatyvnohlep":251799,
+"eyes_everywhere_ua":220250,
+"operatyvnohlep":251802,
 "info_zp":181094,
 "suspilnezaporizhzhya":66948,
 "yuzhny_front_ZOV":29246,
@@ -12,7 +12,7 @@
 "synegubov":29013,
 "dnipropetrovskaODA":34344,
 "odeskaODA":23441,
-"VA_Kyiv":23767,
+"VA_Kyiv":23769,
 "chernigivskaODA":33517,
 "khersonskaODA":74503,
 "dsns_telegram":84376,
@@ -29,11 +29,11 @@
 "kharkivlife":164219,
 "ihor_terekhov":5252,
 "suspilnednipro":76266,
-"dnepr_operativ":120785,
+"dnepr_operativ":120786,
 "vilkul":19321,
-"suspilneodesa":85228,
-"odesa_infoo":85666,
-"vitaliy_klitschko":8594,
+"suspilneodesa":85229,
+"odesa_infoo":85670,
+"vitaliy_klitschko":8595,
 "suspilnesumy":50106,
 "suspilnemykolaiv":81538,
 "suspilnepoltava":57140,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46278,
 "VadymFilashkin":20420,
 "suspilnedonbas":48189,
-"vchasnoua":167171,
+"vchasnoua":167174,
 "kirovohradskaODA":55345,
 "robert_magyar":3101,
 "usf_army":2756,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T13:33:50Z",
+"last_t":"2026-12-30T13:48:16Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -96,6 +96,7 @@
 "operatyvnohlep/251726/zaporizhzhia",
 "operatyvnohlep/251744/zaporizhzhia",
 "operatyvnohlep/251767/zaporizhzhia",
+"operatyvnohlep/251800/zaporizhzhia",
 "suspilnezaporizhzhya/66933/zaporizhzhia"
 ],
 "alerted_at":"2026-12-30T05:25:21Z",
@@ -232,16 +233,15 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-30T05:20:57+00:00",
-"last_t":"2026-12-30T09:00:13Z",
+"first_t":"2026-12-30T13:28:48+00:00",
+"last_t":"2026-12-30T13:35:09Z",
 "major":false,
 "why":[],
 "event_ids":[
-"suspilnenews/81869/kyiv",
-"suspilnenews/81886/kyiv",
-"vchasnoua/167118/kyiv"
+"truexanewsua/151340/kyiv",
+"operatyvnohlep/251797/kyiv"
 ],
-"alerted_at":"2026-12-30T06:20:23Z",
+"alerted_at":"2026-12-30T13:50:23Z",
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
@@ -405,10 +405,16 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T13:45:25Z",
-"errors":[],
+"last_run":"2026-12-30T13:50:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-30T13:00:34Z",
-"archive_queue":[],
+"archive_queue":[
+"https://suspilne.media/kyiv/1471792-u-kievi-v-odnomu-z-biznes-centriv-prolunav-vibuh/",
+"https://t.me/VA_Kyiv/23768",
+"https://t.me/vitaliy_klitschko/8595"
+],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -1091,7 +1097,13 @@
 "https://t.me/kharkivlife/164211":"https://web.archive.org/web/2/https://t.me/kharkivlife/164211",
 "https://t.me/exilenova_plus/36542":"https://web.archive.org/web/2/https://t.me/exilenova_plus/36542",
 "https://t.me/dnepr_operativ/120783":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120783",
-"https://t.me/gusev_36/8347":"https://web.archive.org/web/2/https://t.me/gusev_36/8347"
+"https://t.me/gusev_36/8347":"https://web.archive.org/web/2/https://t.me/gusev_36/8347",
+"https://t.me/truexanewsua/151340":"https://web.archive.org/web/2/https://t.me/truexanewsua/151340",
+"https://t.me/operatyvnohlep/251792":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/251792",
+"https://t.me/operatyvnohlep/251797":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/251797",
+"https://t.me/astrapress/135358":"https://web.archive.org/web/2/https://t.me/astrapress/135358",
+"https://t.me/vchasnoua/167171":"https://web.archive.org/web/2/https://t.me/vchasnoua/167171",
+"https://t.me/suspilnenews/81909":"https://web.archive.org/web/2/https://t.me/suspilnenews/81909"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1555,6 +1567,21 @@
 "ch":"gusev_36",
 "t":"2026-12-30T13:42:23+00:00",
 "region":"Voronezh"
+},
+"усвятошинськомурайонівибухіпожежаводнійізофіснихбудівельпопередньопідзаваламизнаходятьсялюдикличкоoperatyvnohlep":{
+"ch":"operatyvnohlep",
+"t":"2026-12-30T13:48:16+00:00",
+"region":"Zaporizhzhia"
+},
+"усвятошинськомурайоністолиціставсявибухвофісномуцентріполіціявстановлюєобставиниподіїнамісцеподіївиїхалинарядиполіціїрятувальникитамедикипра":{
+"ch":"VA_Kyiv",
+"t":"2026-12-30T13:47:36+00:00",
+"region":"Kyiv city"
+},
+"усвятошинськомурайонівибухіпожежаводнійізофіснихбудівельпопередньопідзаваламизнаходятьсялюдиекстреніслужбипрямуютьнамісце":{
+"ch":"vitaliy_klitschko",
+"t":"2026-12-30T13:46:42+00:00",
+"region":"Kyiv city"
 }
 },
 "fine_loc_v1":true,
