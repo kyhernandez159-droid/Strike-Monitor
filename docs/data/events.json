@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:55:21Z",
+"updated":"2026-12-30T15:00:33Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141480,14 +141480,16 @@
 {
 "id":"truexanewsua/151354/kyiv",
 "first_t":"2026-12-30T14:49:29+00:00",
-"last_t":"2026-12-30T14:49:29+00:00",
+"last_t":"2026-12-30T14:58:45+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"industry"
+],
 "weapons":[],
 "reports":[
 {
@@ -141500,11 +141502,56 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"suspilnenews",
+"id":81923,
+"t":"2026-12-30T14:58:42+00:00",
+"url":"https://t.me/suspilnenews/81923",
+"text":"Унаслідок вибуху в офісному центрі на Академмістечку в Києві постраждали четверо людей, усіх госпіталізували. Кількість потерпілих уточнюють, повідомили в поліції.\n\nПопередньо, вибух стався через пожежу акумуляторів у підвальному складському приміщенні. Він пролунав біля офісу Державного науково-технічного центру з ядерної та радіаційної безпеки. Там повідомили, що через пошкодження серверного обл",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/VeTFhneNXk5AgKAMHhYZqyhhKkK3vwaCZlz7YLOqiSovcJ6XIHw4hDfWILRDEbiSuTNyuaGgVP_amf7Nsi8fxfLEV8RrOpx_9Ra_81ZOEgoEXCxW3z1kR4oBrxHXXcvldTcVlLlKAVxhKjaeJQ_LKjRYwxh11NvbOkiBlJZ3K2x316-P1F8GVczKcWoz7yDDcXdmSkUrdsJsn5K7UnRg-C7lmNObGtHOUEMzYYD-CsINcEbffwMvBqkW1yFHg4N7kz374tZxJS_r9fqNfu0yBiGLgb_BPzp3KtkuwAjiFzcBfRRi-1t4GU_zZzAi9m_cWbjKVdFgbltb_xL1vHVHgQ"
+},
+{
+"ch":"dnepr_operativ",
+"id":120799,
+"t":"2026-12-30T14:56:57+00:00",
+"url":"https://t.me/dnepr_operativ/120799",
+"text":"🔴 upd: У Києві внаслідок вибуху в офісному центрі постраждали четверо чоловіків. Усіх госпіталізували.\n\nПопередньо, перед вибухом у підвальному приміщенні шестиповерхової будівлі загорілися акумулятори.\n\nНа місці працюють правоохоронці та профільні служби. Кількість постраждалих уточнюється.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/lJGfkjJ1WVcV8c96w1wgux5aN0mJxcCZgBuhsP5Q9k6Awl-__5WUeQ-3csNqQ5rbeCAqNZTES0dspXZ4-r25otL7fo4w-GEfQfP2cfixHOg1nn9tZB4IFhN-FXdSVdTlhweu1t31bP5LT08RzTb3JqyNTGX5Nhqc9zANgfETDTbIKDBXP2UkSqI1iCcenICHd5kiuslbi9ImU9fkczRorP9_00wi4n2NUWh4P2-OGXXjP6PEZUJDzuL05WH7eyJHCsKFKyaXkFuKgA1WLO0c6aqALYSqdW5_qLkhuI8bOoi24B2ribiaa6r5pELZsJ6IpWriWpJvM7Bo2Oet1h0_xw.jpg",
+"followup":true
+},
+{
+"ch":"vchasnoua",
+"id":167196,
+"t":"2026-12-30T14:58:45+00:00",
+"url":"https://t.me/vchasnoua/167196",
+"text":"❗️Вибух у Святошинському районі Києва: вже четверо постраждалих чоловіків, їх шпиталізували — поліція\n\nПопередньо, за даними поліцейських, перед цим на складі у підвалі шестиповерхівки виникла пожежа акумуляторів, яка супроводжувалася вибухом.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ldmcm5eant5_6DfXhtVnWs6DgW1oaThpdCqdF0xk_DPXCV_k7J57lltZBG-ODmLh6pgb5FHcoOZGuWGujvqYLrZQbcTQ12I_6SMZRIOPjtT5v2N-fjJRrclVKFcMCydITIZoDlY_gQM8ecfswv6LdJXkFe8OTKb1tV-18oar-vbZxdOhL9WZ9NgWb11pjJJRSIprugt_sduO3Fjmw0_BP8hU731OObGrZsZ7JH_GB9Ywf-YEDNeUUFWYhrxer3dkFP01d9McwkmkX9Xv3ViUA8oKvFM2cksfXp28ScyvWY_8Whb4zFD7OcHB6VUMJR9dpC_WLKbOxwv-Y4Ab2i31qg.jpg",
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
 }
 ],
 "district":null,
-"loc":null,
-"confirm":{}
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+},
+"confirm":{
+"sources":4
+},
+"followups":1
 }
 ]
 }

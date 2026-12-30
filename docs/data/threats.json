@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:55:21Z",
+"updated":"2026-12-30T15:00:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10065,18 +10065,6 @@
 ],
 "url":"https://t.me/kpszsu/107416",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-23T14:57:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215704",
-"text":"Реактивні:\n1 на Розумівку\n1 на Новомиколаївку"
 },
 {
 "t":"2026-12-23T15:00:12+00:00",
@@ -72432,6 +72420,86 @@
 ],
 "url":"https://t.me/kpszsu/109056",
 "text":"🏍 Реактивні БпЛА на схід Вінниччини з Черкащини."
+},
+{
+"t":"2026-12-30T14:56:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220334",
+"text":"ФПВ Канівське на Розумівку"
+},
+{
+"t":"2026-12-30T14:58:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220336",
+"text":"ФПВ полуторка"
+},
+{
+"t":"2026-12-30T14:58:45+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220338",
+"text":"Новий реактивний на Самійлівку з Дніпропетровщини"
+},
+{
+"t":"2026-12-30T14:59:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220339",
+"text":"ФПВ від полуторки по трасі на космос"
+},
+{
+"t":"2026-12-30T15:00:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220340",
+"text":"Реактивні:\n1 на Барвінівку\n1 аеропорту"
+},
+{
+"t":"2026-12-30T14:55:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109058",
+"text":"🏍 Реактивні БпЛА на Запоріжжя зі сходу."
 }
 ]
 }
