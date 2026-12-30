@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T02:40:30Z",
+"updated":"2026-12-30T02:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9301,34 +9301,6 @@
 ],
 "url":"https://t.me/kpszsu/107201",
 "text":"🚀КАБи в напрямку Запоріжжя."
-},
-{
-"t":"2026-12-23T02:45:07+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107202",
-"text":"🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
-},
-{
-"t":"2026-12-23T02:45:07+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107202",
-"text":"🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
 },
 {
 "t":"2026-12-23T02:46:01+00:00",
@@ -72092,6 +72064,76 @@
 ],
 "url":"https://t.me/kpszsu/108830",
 "text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Гайдамацьке."
+},
+{
+"t":"2026-12-30T02:42:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/219848",
+"text":"Загроза Балістики"
+},
+{
+"t":"2026-12-30T02:42:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251475",
+"text":"Загроза балістики з Курська"
+},
+{
+"t":"2026-12-30T02:42:02+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108831",
+"text":"🏍 Реактивні БпЛА на Кропивницький з півночі"
+},
+{
+"t":"2026-12-30T02:42:52+00:00",
+"region":"Kursk",
+"country":"RU",
+"city":null,
+"lat":51.5,
+"lon":36.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44549",
+"text":"Загроза балістики з Курської області."
+},
+{
+"t":"2026-12-30T02:42:16+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/164183",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики з Курська\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
