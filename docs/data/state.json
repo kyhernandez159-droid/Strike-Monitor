@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220263,
-"operatyvnohlep":251825,
+"operatyvnohlep":251827,
 "info_zp":181096,
 "suspilnezaporizhzhya":66949,
 "yuzhny_front_ZOV":29251,
@@ -24,9 +24,9 @@
 "gusev_36":8347,
 "exilenova_plus":36586,
 "bazabazon":52123,
-"shot_shot":103764,
+"shot_shot":103765,
 "suspilne_kharkiv":109545,
-"kharkivlife":164219,
+"kharkivlife":164220,
 "ihor_terekhov":5252,
 "suspilnednipro":76266,
 "dnepr_operativ":120786,
@@ -37,21 +37,21 @@
 "suspilnesumy":50107,
 "suspilnemykolaiv":81539,
 "suspilnepoltava":57142,
-"poltavskaODA":80285,
+"poltavskaODA":80290,
 "suspilnecherkasy":78584,
 "suspilnekherson":86008,
 "suspilnelviv":31014,
 "belgorod01":107163,
-"kurskadm":114881,
+"kurskadm":114887,
 "ivan_fedorov_zp":49596,
 "prozaporizhzhia":5819,
 "AMK_Mapping":42827,
 "GeneralStaffZSU":43322,
 "Sumy_news_ODA":46278,
 "VadymFilashkin":20420,
-"suspilnedonbas":48194,
+"suspilnedonbas":48195,
 "vchasnoua":167175,
-"kirovohradskaODA":55349,
+"kirovohradskaODA":55350,
 "robert_magyar":3101,
 "usf_army":2756,
 "ab3army":7787,
@@ -235,10 +235,11 @@
 },
 "UA|Kyiv city":{
 "first_t":"2026-12-30T13:28:48+00:00",
-"last_t":"2026-12-30T13:35:09Z",
+"last_t":"2026-12-30T13:50:50Z",
 "major":false,
 "why":[],
 "event_ids":[
+"astrapress/135361/kyiv",
 "operatyvnohlep/251797/kyiv",
 "truexanewsua/151340/kyiv"
 ],
@@ -275,17 +276,16 @@
 "updates_sent":[]
 },
 "RU|Kursk":{
-"first_t":"2026-12-30T07:46:58+00:00",
-"last_t":"2026-12-30T09:15:12Z",
+"first_t":"2026-12-30T14:12:19+00:00",
+"last_t":"2026-12-30T14:12:19Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"kurskadm/114876/region:Kursk",
-"kurskadm/114877/region:Kursk"
+"kurskadm/114887/region:Kursk"
 ],
-"alerted_at":"2026-12-30T09:15:24Z",
+"alerted_at":"2026-12-30T14:15:25Z",
 "updates_sent":[]
 },
 "UA-occ|Crimea":{
@@ -406,8 +406,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T14:10:36Z",
-"errors":[],
+"last_run":"2026-12-30T14:15:25Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden",
+"send: <urlopen error [Errno 104] Connection reset by peer>"
+],
 "firms_last":"2026-12-30T14:05:23Z",
 "archive_queue":[],
 "archived":{
@@ -1101,7 +1104,8 @@
 "https://t.me/suspilnenews/81909":"https://web.archive.org/web/2/https://t.me/suspilnenews/81909",
 "https://suspilne.media/kyiv/1471792-u-kievi-v-odnomu-z-biznes-centriv-prolunav-vibuh/":"https://web.archive.org/web/2/https://suspilne.media/kyiv/1471792-u-kievi-v-odnomu-z-biznes-centriv-prolunav-vibuh/",
 "https://t.me/VA_Kyiv/23768":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23768",
-"https://t.me/vitaliy_klitschko/8595":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8595"
+"https://t.me/vitaliy_klitschko/8595":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8595",
+"https://t.me/kurskadm/114887":"https://web.archive.org/web/2/https://t.me/kurskadm/114887"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1116,11 +1120,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"панелькацеглачимонолітуякихбудинкахзапоріжжябільшешансівуцілітипідчасобстрілівузапоріжжівнаслідокросійськихатакпошкодженовжепонадполовинубаг":{
-"ch":"suspilnezaporizhzhya",
-"t":"2026-12-29T13:56:30+00:00",
-"region":"Zaporizhzhia"
-},
 "точневлучаннядронокупантівнедолетівдозапоріжжявоїни61омбрвражаютьросійськийударнийбплапіднововасилівськимзапорізькогорайонумивwhatsappinstag":{
 "ch":"info_zp",
 "t":"2026-12-29T14:16:02+00:00",
@@ -1580,6 +1579,11 @@
 "ch":"vitaliy_klitschko",
 "t":"2026-12-30T13:46:42+00:00",
 "region":"Kyiv city"
+},
+"дляродственниковпогибшихипострадавшихотатакивсувльговеработаетгорячаялиниявглавномуправлениимчсроссиипокурскойобластиоткрылигорячуюлиниювсвя":{
+"ch":"kurskadm",
+"t":"2026-12-30T14:12:19+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,

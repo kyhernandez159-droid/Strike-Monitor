@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:10:36Z",
+"updated":"2026-12-30T14:15:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -140975,7 +140975,7 @@
 {
 "id":"astrapress/135361/kyiv",
 "first_t":"2026-12-30T13:50:50+00:00",
-"last_t":"2026-12-30T14:07:49+00:00",
+"last_t":"2026-12-30T14:10:27+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -141003,14 +141003,35 @@
 "text":"🤯ПЗДЦ!: зʼявився момент вибуху в Києві.\n\nТРУХА⚡️Україна | Надіслати новину",
 "role":"national",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/YdBV_r7a4OV1nAhjMAJE4elcY8iKb8PFnqqgmjzY4_DR2g3BohWosO0eoPsLVZeUa6kGjo7rso-accVA_Z2WEkdWSv-BHP900vXnVhMTkGuDp9xEPnu-WBXtm8r4qRJ_KNUMbtisOzEB0bPTTlHIeaNks0qBX2tglvSVfZzJ_F7FRTnllx7FxpHl9FbFaTz2vr5k8ixeAVvoa6GCXE2tInLe86aRi8AUFvi9p3qf9hbF1qh_m4JhZxZytq4OaykfL9L9xfQZH0FYBd8PPBfC-Z5WqcxS3DU9iBbfN-LC_G0CWYEMAwgfdY7xI9A7zvQ1ZlJXVF9B7wrt3xgXllgi7A",
+"thumb":"https://cdn4.telesco.pe/file/KWeRZ-qhb6_aJtrqIl6r10mKAh2eG83qE8b--9w29pbDtR_0l82iptpXG0R1kMgzU6ksCHKz-nm0hr4Bdt7WGb2X3AN6PdmjhARJ2N250qnp_9e2qyQNNiQHYtbR592zgP65n0-mq7wbXwieZDQsKjRv43gh9M-hTTcWz765oq4pV8CF-cO5liAKNl9LeGSD-9y2BXn9tFekncGKvbz1Nl6Bdc050c33uHuHShDaiKs8RNP3v1eueZ3tYKu5Dl9EIOiElb17fl5rUklbRe6AcPjKs0B5awrVb5-8ASHOU73x4vzim0zb5E_ZReYCc8CWs9cPkiA7qdOwbUEbzU4-9g",
 "heard":true
+},
+{
+"ch":"operatyvnohlep",
+"id":251826,
+"t":"2026-12-30T14:10:27+00:00",
+"url":"https://t.me/operatyvnohlep/251826",
+"text":"Момент сильного вибуху в офісній будівлі в Святошинському районі столиці\n\nПиздець..",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/fY2PkbZk7nMbpVkc6A_18U_b7HAj1YmFpgx87VijxYUXtVYFGXcjLRn-Bwha82EaVgaAOBy7YVh0CZqqRWzWCYg1dh2rp_dv1ea-MsA8o7Zx9oM5MVkT9MGougDNuv1vod-gR3_wbLMQyU02SHYB26VOsPXT-W8W7t2oTz4iEeCF8I9V-MmpTj-VibtUAYNG9lSuMWUxeEm20StTdn55syeO_A3Xdb4_3jxg3HBOLyIh9RSoTOGbHQlrlYzTPLGfNiWp3fRKMDiquAZSDDx-p5SR3f5ZU8U3319clZDH3ZPb7wvNvVXI2AbMwwVlXqD8wx8ru4oKXkiBiJj1JvpEzQ",
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+},
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -141171,6 +141192,39 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"kurskadm/114887/region:Kursk",
+"first_t":"2026-12-30T14:12:19+00:00",
+"last_t":"2026-12-30T14:12:19+00:00",
+"place_key":"region:Kursk",
+"city":null,
+"region":"Kursk",
+"country":"RU",
+"lat":51.5,
+"lon":36.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"kurskadm",
+"id":114887,
+"t":"2026-12-30T14:12:19+00:00",
+"url":"https://t.me/kurskadm/114887",
+"text":"❗️ Для родственников погибших и пострадавших от атаки ВСУ в Льгове работает горячая линия.\n\nВ Главном управлении МЧС России по Курской области открыли горячую линию в связи с трагическими событиями в городе Льгове.\n\nПо телефону можно получить необходимую информацию о погибших и пострадавших.\n\nТелефон: +7 (4712) 72-30-03.\n\n🇷🇺 Курская область на связи в MAХ",
+"role":"russia_official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/EkKALY66gRz7nsB3uSXHBEFbsM3T9G1GWKSZ6iv9rl-45dzI_ay8worBETrNRMazP9bj3HAF7nTghi_BDzGqoVe2kCZk4TL9jYjbiYtjuxe8YZaLy9HUU33eF7nR6EzeLqxZcnLQtS6GHwYrjlFtgcvWVtu0Bz4idj_1IYFK20zZxqzpWmV0KFfoRZ3iwXmwX4rdpLH7F-injk2WszUNDb4iY6Wt4DZ069F_0Q7_0SIfT-NYpbbCrfmws06gRzepxDJK6iHARDPfBiKXninnYrtHrCLsHjfrEKAuRa7pUFXfWj5RGI-_z8qbINTZrItVxGWdY7IA3E94Jgv7EM52Qg.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/kurskadm/114887"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"official":[
+"kurskadm"
+]
+}
 }
 ]
 }
