@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T12:50:22Z",
+"updated":"2026-12-30T12:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9883,34 +9883,6 @@
 ],
 "url":"https://t.me/kpszsu/107392",
 "text":"💣 КАБи на Запоріжжя, Дніпропетровщину."
-},
-{
-"t":"2026-12-23T12:52:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247771",
-"text":"FPV Молочна\nFPV летовище"
-},
-{
-"t":"2026-12-23T12:54:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215533",
-"text":"Молнія надалі без фіксації."
 },
 {
 "t":"2026-12-23T12:56:05+00:00",
@@ -72556,6 +72528,62 @@
 ],
 "url":"https://t.me/kpszsu/109040",
 "text":"🏍 Одещина: Реактивний БпЛА курсом на Роздільну."
+},
+{
+"t":"2026-12-30T12:50:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251754",
+"text":"Пара FPV на Космос"
+},
+{
+"t":"2026-12-30T12:53:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251756",
+"text":"Обласна/Мирне – уважно по FPV"
+},
+{
+"t":"2026-12-30T12:52:44+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109041",
+"text":"🏍 Реактивний БпЛА з Дніпропетровщини - на Полтавщину, курсом на Кобеляки"
+},
+{
+"t":"2026-12-30T12:52:44+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109041",
+"text":"🏍 Реактивний БпЛА з Дніпропетровщини - на Полтавщину, курсом на Кобеляки"
 }
 ]
 }
