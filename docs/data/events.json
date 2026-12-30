@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T05:50:32Z",
+"updated":"2026-12-30T05:55:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -136613,7 +136613,7 @@
 "text":"Внаслідок нічної атаки у Києві є четверо постраждалих. Серед них — 14-річна дівчинка. Всім постраждалим медики надали допомогу на місці, повідомляє міський голова Кличко.",
 "role":"national",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/Za33VTehCn4EWIKfqYMUPiIcl-a-LnNn0wNsWMsIdz_lTyX5qNnNjeKoVzTKXeuynBOH26V8a1tQnR8Lxid-YbkzrmirskCYP9YBmGRQlrVx6UHPXhswDdjeWAau4vW0eSijWjqVxCvrs2PxLkn0WXV-qYikrOAcjtxCclcQXKfydFsVLdDGWJFv5K_CEI2l8pvnZ7TUskKp-chhzEJKv7_6_ZQPSEloXQPhAqwOzGzTXeRxunQeW6EkjEubK9Ri5K5d24G-8-7cV3cyNlwZZnMicZHV2HiZjkf74q5IDVyOh5SRZ26Fm0eQYAtpTHbcEqLBG7v9O512JgmInHQ-Iw.jpg"
 },
 {
 "ch":"vitaliy_klitschko",
@@ -136754,6 +136754,37 @@
 "role":"russia",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"info_zp/181017/sevastopol",
+"first_t":"2026-12-30T05:51:17+00:00",
+"last_t":"2026-12-30T05:51:17+00:00",
+"place_key":"sevastopol",
+"city":"Sevastopol",
+"region":"Crimea",
+"country":"UA-occ",
+"lat":44.616,
+"lon":33.525,
+"targets":[
+"military"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"info_zp",
+"id":181017,
+"t":"2026-12-30T05:51:17+00:00",
+"url":"https://t.me/info_zp/181017",
+"text":"💥 Гучні вибухи на аеродромі «Ханская» в адигеї та в Севастополі\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/az2hiD-AgI6FbSvmUgEjQptpPCwFidB2mzZd-eW3Zcao0f-eIFqiMd1lSf9Cl6tZO5ktvRrCWfgVGbYEe-elfGXx58i_wuyxgAbCNNuvqRzfGDOOTqd7CO98UDSRRR6IYpZQ9UZC11Agyh84Zuk0b2hdnYK6GYOSP7PyZzejt68St37Fo0D8fhzW8nmPTssVI7Q8eyDgP4emB7egkFRTE9f0UBp1lms7KjbJ6-fHoIPiRIH0OApmeOCx5mq2h_yaZO1iz0brZJa3uzxh8cb9Qbkx6GDC6qYid2mxJHEI9rqynTJMM8H4g5txwYcuHEocYBMhICJuvPBT1JXBAP3GyQ",
+"heard":true
 }
 ],
 "district":null,
