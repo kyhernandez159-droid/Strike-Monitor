@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T21:55:23Z",
+"updated":"2026-12-30T22:00:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,20 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T21:59:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248310",
-"text":"Невідомий БпЛА з півдня на Кам'яне \n\nЙмовірно «Молнія»"
 },
 {
 "t":"2026-12-23T22:03:47+00:00",
@@ -74198,6 +74184,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252190",
 "text":"FPV над Новомиколаївкою"
+},
+{
+"t":"2026-12-30T21:57:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220645",
+"text":"ФПВ через Лежине на Карʼєри/Аеропорт"
 }
 ]
 }
