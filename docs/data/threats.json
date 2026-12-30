@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T16:25:20Z",
+"updated":"2026-12-30T16:29:43Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,60 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T16:27:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248073",
-"text":"«Молнія» на село Бабурка"
-},
-{
-"t":"2026-12-23T16:27:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215857",
-"text":"Молнія, далі на с. Бабурку"
-},
-{
-"t":"2026-12-23T16:28:03+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Korosten",
-"lat":50.951,
-"lon":28.639,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107423",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Коростень."
-},
-{
-"t":"2026-12-23T16:28:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215858",
-"text":"Реактивні: \n1 Лисогірка\n1 Червонодніпровка"
 },
 {
 "t":"2026-12-23T16:30:08+00:00",
@@ -72741,6 +72687,20 @@
 ],
 "url":"https://t.me/kpszsu/109071",
 "text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
+},
+{
+"t":"2026-12-30T16:26:34+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109072",
+"text":"🏍 Реактивний БпЛА на Житомир півночі."
 }
 ]
 }
