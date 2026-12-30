@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T03:20:21Z",
+"updated":"2026-12-30T03:25:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9329,46 +9329,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215067",
 "text":"Ще  пуск КАБ з-під Новомихайлівки на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-23T03:22:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215108",
-"text":"За попередньою інформацією: Молнія вдарила в багатоповерхівку, на мість почалась пожежа"
-},
-{
-"t":"2026-12-23T03:23:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247467",
-"text":"🏍 БпЛА від Андріївки на ГЕС"
-},
-{
-"t":"2026-12-23T03:24:38+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215112",
-"text":"Реактивний з Донеччини на Пологи"
 },
 {
 "t":"2026-12-23T03:35:27+00:00",
@@ -72108,6 +72068,44 @@
 ],
 "url":"https://t.me/kpszsu/108842",
 "text":"🏍 Миколаївщина: реактивний БпЛА курсом на Новий Буг"
+},
+{
+"t":"2026-12-30T03:20:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219870",
+"text":"Реактивний завертає на Червонодніпровку"
+},
+{
+"t":"2026-12-30T03:24:33+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219873",
+"text":"Реактивний повертається з Дніпропетровщини на Долинське"
+},
+{
+"t":"2026-12-30T03:23:40+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108843",
+"text":"🏍 Полтавщина: Реактивний БпЛА курсом на Глобине."
 }
 ]
 }
