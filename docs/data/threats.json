@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:50:29Z",
+"updated":"2026-12-30T07:55:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9635,46 +9635,6 @@
 ],
 "url":"https://t.me/kpszsu/107268",
 "text":"💣 КАБи на Донеччину, Дніпропетровщину, південь Харківщини."
-},
-{
-"t":"2026-12-23T07:50:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107269",
-"text":"🏍🛵 БпЛА на Запоріжжя зі сходу та півдня."
-},
-{
-"t":"2026-12-23T07:52:29+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215277",
-"text":"Ще один реактивний з Дніпропетровщини курсом до Софіївки"
-},
-{
-"t":"2026-12-23T07:54:58+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247560",
-"text":"Новий 🏍 БпЛА в бік Новомиколаївки"
 },
 {
 "t":"2026-12-23T07:55:33+00:00",
@@ -72138,6 +72098,104 @@
 ],
 "url":"https://t.me/vchasnoua/167143",
 "text":"❗️Крилаті ракети вже на Харківщині, рухаються західним курсом – монітори\n\nБережіть себе 🫂"
+},
+{
+"t":"2026-12-30T07:50:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251570",
+"text":"Ще ракети Х-101 на Томаківку"
+},
+{
+"t":"2026-12-30T07:51:40+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251571",
+"text":"Загалом на Дніпропетровщині близько 8 крилатих ракет Х-101"
+},
+{
+"t":"2026-12-30T07:54:17+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251572",
+"text":"Близько 12 крилатих ракет Х-101 на Полтавщину"
+},
+{
+"t":"2026-12-30T07:54:00+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/181040",
+"text":"🚀Крилаті ракети на Дніпропетровщині - ПС"
+},
+{
+"t":"2026-12-30T07:51:40+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/108938",
+"text":"🚀Крилаті ракети на Дніпропетровщині повз Божедарівку курс північно-західний"
+},
+{
+"t":"2026-12-30T07:52:30+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/108939",
+"text":"🚀Крилаті ракети на Сумщині курс південний"
+},
+{
+"t":"2026-12-30T07:54:35+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167144",
+"text":"🔴Повітряна тривога в місті Київ та низці областей через загрозу балістики"
 }
 ]
 }
