@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:35:20Z",
+"updated":"2026-12-30T07:40:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -137401,7 +137401,7 @@
 {
 "id":"vchasnoua/167135/kyiv",
 "first_t":"2026-12-30T07:28:58+00:00",
-"last_t":"2026-12-30T07:28:58+00:00",
+"last_t":"2026-12-30T07:37:08+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -137409,8 +137409,8 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[
 "missile"
@@ -137431,6 +137431,17 @@
 "lat":50.4688,
 "lon":30.6494
 }
+},
+{
+"ch":"suspilnenews",
+"id":81876,
+"t":"2026-12-30T07:37:08+00:00",
+"url":"https://t.me/suspilnenews/81876",
+"text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
@@ -137440,12 +137451,14 @@
 "lat":50.4688,
 "lon":30.6494
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilne.media/1471557/dnipro",
 "first_t":"2026-12-30T07:34:13Z",
-"last_t":"2026-12-30T07:34:13Z",
+"last_t":"2026-12-30T07:38:55+00:00",
 "place_key":"dnipro",
 "city":"Dnipro",
 "region":"Dnipropetrovsk",
@@ -137466,11 +137479,23 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dnepr_operativ",
+"id":120752,
+"t":"2026-12-30T07:38:55+00:00",
+"url":"https://t.me/dnepr_operativ/120752",
+"text":"❗️201 родина у Шахтарській громаді Синельниківського району залишилася без газу через пошкодження мереж внаслідок обстрілів.\n\nВідновлювальні роботи розпочнуть, щойно дозволить безпекова ситуація.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
