@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T22:40:19Z",
+"updated":"2026-12-30T22:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74226,6 +74226,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252203",
 "text":"FPV над Новосергіївкою та Новотаврійським"
+},
+{
+"t":"2026-12-30T22:40:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220649",
+"text":"Акустика БпЛА від Канівське на Розумівку"
+},
+{
+"t":"2026-12-30T22:40:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252206",
+"text":"Акустично БпЛА повз Канівське на Розумівку/НХ"
 }
 ]
 }
