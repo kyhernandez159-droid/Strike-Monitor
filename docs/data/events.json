@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T09:00:33Z",
+"updated":"2026-12-30T09:05:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -138376,6 +138376,66 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"suspilnenews/81886/kyiv",
+"first_t":"2026-12-30T09:00:13+00:00",
+"last_t":"2026-12-30T09:01:44+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81886,
+"t":"2026-12-30T09:01:44+00:00",
+"url":"https://t.me/suspilnenews/81886",
+"text":"У Голосіївському районі Києва внаслідок атаки уламки впали на території медичного закладу, в Оболонському районі — на відкритій території, повідомили в КМВА.",
+"role":"national",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
+}
+},
+{
+"ch":"VA_Kyiv",
+"id":23754,
+"t":"2026-12-30T09:00:13+00:00",
+"url":"https://t.me/VA_Kyiv/23754",
+"text":"Також у Голосіївському районі внаслідок ворожої атаки уламки впали на території медичного закладу. Інформація щодо пошкоджень та постраждалих уточнюється.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Голосіївський район",
+"lat":50.3442,
+"lon":30.5337
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
+],
+"sources":2
+}
 }
 ]
 }
