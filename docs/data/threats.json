@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T16:55:22Z",
+"updated":"2026-12-30T17:00:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,18 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T16:57:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215883",
-"text":"Реактивні:\n1 Новомиколаївка зі сходу\n1 Петропіль"
 },
 {
 "t":"2026-12-23T17:01:35+00:00",
@@ -72776,6 +72764,88 @@
 ],
 "url":"https://t.me/operatyvnohlep/252007",
 "text":"Запуск української балістичної ракети «Сапсан» показали військові 19-ї ракетної бригади «Свята Варвара»\n\n😍\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-30T16:55:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220461",
+"text":"Невстановлений БпЛА на Кушугум"
+},
+{
+"t":"2026-12-30T16:56:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220462",
+"text":"Між Роздолом та Токмаком заходить на пуск КАБ"
+},
+{
+"t":"2026-12-30T16:56:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220463",
+"text":"Реактивний на Відрадне з півночі"
+},
+{
+"t":"2026-12-30T16:58:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220467",
+"text":"КАБи в напрямку Приморського"
+},
+{
+"t":"2026-12-30T16:59:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220469",
+"text":"Попередньо це розвіддрон, кружляє над Кушугумом"
+},
+{
+"t":"2026-12-30T16:58:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252008",
+"text":"КАБи на Приморське/МК"
 }
 ]
 }
