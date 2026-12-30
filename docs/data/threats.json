@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T05:00:28Z",
+"updated":"2026-12-30T05:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9441,18 +9441,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215172",
 "text":"Пуск КАБів з під Петропавлівки курсом на Оріхів"
-},
-{
-"t":"2026-12-23T05:02:30+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79962",
-"text":"З Миколаєва залетів реактивний Ряснопіль\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T05:03:16+00:00",
@@ -72290,6 +72278,34 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42776",
 "text":"6 Tu-95MS and 3 Tu-160M are confirmed airborne. \n\n3 Tu-160s and 4 Tu-95s are flying to their launch lines in Samara Oblast. \n\n2 Tu-95s are flying to their launc"
+},
+{
+"t":"2026-12-30T05:00:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108876",
+"text":"🏍 Київ: реактивний БпЛА курсом Бортничі"
+},
+{
+"t":"2026-12-30T05:02:20+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108877",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Вишгород"
 }
 ]
 }
