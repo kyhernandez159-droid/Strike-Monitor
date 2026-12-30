@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:35:21Z",
+"updated":"2026-12-30T10:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,48 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:38:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247646",
-"text":"Головний конструктор та співвласник Fire Point Штіллерман:\n\n▫️Ракета FP-7 вчора уразила бункер, ракета пробила перекриття та здетонувала\n\n▫️Раніше у нас виникло"
-},
-{
-"t":"2026-12-23T10:39:27+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107349",
-"text":"🏍 Київщина: реактивний БпЛА на Вишневе"
-},
-{
-"t":"2026-12-23T10:40:08+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23588",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 },
 {
 "t":"2026-12-23T10:40:59+00:00",
@@ -72771,6 +72729,172 @@
 ],
 "url":"https://t.me/kpszsu/109014",
 "text":"🏍 Реактивні БпЛА на півдні Дніпропетровщини, курс на захід."
+},
+{
+"t":"2026-12-30T10:34:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220059",
+"text":"Реактивний до Софіївки зі сходу"
+},
+{
+"t":"2026-12-30T10:36:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220064",
+"text":"КАБи летять далі до Адріанівки"
+},
+{
+"t":"2026-12-30T10:37:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220065",
+"text":"Пуск КАБів в напрямку Малокатеринівка"
+},
+{
+"t":"2026-12-30T10:39:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220068",
+"text":"КАБи пролітають ТОТ Плавні курс Малокатеринівка"
+},
+{
+"t":"2026-12-30T10:35:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251653",
+"text":"КАБи далі на Кущове/Щасливе"
+},
+{
+"t":"2026-12-30T10:37:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251655",
+"text":"Ще група КАБів з району Пришиба на Запоріжжя"
+},
+{
+"t":"2026-12-30T10:38:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251658",
+"text":"Лежине/Степне – уважно по «Молнії»"
+},
+{
+"t":"2026-12-30T10:39:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251659",
+"text":"КАБи пройшли ЛБЗ курсом МК/Кушугум/Балабине"
+},
+{
+"t":"2026-12-30T10:38:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181061",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-30T10:35:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109015",
+"text":"💣 КАБи на Запорізьку область"
+},
+{
+"t":"2026-12-30T10:39:32+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42811",
+"text":"Unusual Russian bombings in Dnipropetrovsk Oblast this morning. \n\nAt least 12 UMPB-5 jet-powered glide-bombs struck four different areas south, southeast, and e"
+},
+{
+"t":"2026-12-30T10:39:32+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/AMK_Mapping/42811",
+"text":"Unusual Russian bombings in Dnipropetrovsk Oblast this morning. \n\nAt least 12 UMPB-5 jet-powered glide-bombs struck four different areas south, southeast, and e"
 }
 ]
 }

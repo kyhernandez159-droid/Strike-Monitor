@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:35:21Z",
+"updated":"2026-12-30T10:40:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -138734,8 +138734,8 @@
 "lat":49.588,
 "lon":34.551,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[
 "missile"
@@ -138751,6 +138751,28 @@
 "media":null,
 "thumb":null,
 "archive":"https://web.archive.org/web/2/https://t.me/poltavskaoda/80244"
+},
+{
+"ch":"suspilnepoltava",
+"id":57135,
+"t":"2026-12-30T10:37:19+00:00",
+"url":"https://t.me/suspilnepoltava/57135",
+"text":"За уточненою інформацією, кількість поранених зросла до двох людей. В них гостра реакція на стрес. \n\nТакож, унаслідок падіння ракети пошкоджено скління 175 вікон Глобинської міської лікарні, покрівлю та скління 20 поряд розташованих приватних житлових будинків.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"followup":true
+},
+{
+"ch":"poltavskaoda",
+"id":80255,
+"t":"2026-12-30T10:37:04+00:00",
+"url":"https://t.me/poltavskaoda/80255",
+"text":"За уточненою інформацією, кількість постраждалих зросла до двох людей. В них гостра реакція на стрес. \n\nТакож, унаслідок падіння ракети пошкоджено скління 175 вікон Глобинської міської лікарні, покрівлю та скління 20 поряд розташованих приватних житлових будинків.",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -138758,8 +138780,10 @@
 "confirm":{
 "official":[
 "poltavskaoda"
-]
-}
+],
+"sources":2
+},
+"followups":2
 },
 {
 "id":"suspilnepoltava/57134/region:Poltava",
