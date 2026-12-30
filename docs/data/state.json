@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220645,
-"operatyvnohlep":252200,
+"eyes_everywhere_ua":220648,
+"operatyvnohlep":252203,
 "info_zp":181180,
-"suspilnezaporizhzhya":66965,
+"suspilnezaporizhzhya":66966,
 "yuzhny_front_ZOV":29259,
 "kpszsu":109106,
 "suspilnenews":81950,
-"astrapress":135393,
+"astrapress":135394,
 "zoda_gov_ua":70509,
 "synegubov":29024,
 "dnipropetrovskaODA":34367,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T19:21:08Z",
+"last_t":"2026-12-30T22:03:21Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -116,6 +116,7 @@
 "operatyvnohlep/252088/zaporizhzhia",
 "operatyvnohlep/252096/zaporizhzhia",
 "operatyvnohlep/252097/zaporizhzhia",
+"operatyvnohlep/252202/zaporizhzhia",
 "suspilnezaporizhzhya/66933/zaporizhzhia"
 ],
 "alerted_at":"2026-12-30T05:25:21Z",
@@ -429,10 +430,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T22:00:31Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-30T22:05:21Z",
+"errors":[],
 "firms_last":"2026-12-30T21:25:18Z",
 "archive_queue":[],
 "archived":{
@@ -1139,7 +1138,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471998
+"suspilne.media":1471999
 },
 "frontline_last":"2026-12-30T18:10:38Z",
 "geoconfirmed_last":"2026-12-30T20:25:39Z",

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T22:00:31Z",
+"updated":"2026-12-30T22:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,20 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T22:03:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216142",
-"text":"Був БпЛА в районі Черепіське, одразу локаційно зник"
 },
 {
 "t":"2026-12-24T00:49:06+00:00",
@@ -74198,6 +74184,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220645",
 "text":"ФПВ через Лежине на Карʼєри/Аеропорт"
+},
+{
+"t":"2026-12-30T22:03:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220647",
+"text":"Новотаврійське уважно по ФПВ"
+},
+{
+"t":"2026-12-30T22:03:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220648",
+"text":"Новосергіївка теж уважно по ФПВ"
+},
+{
+"t":"2026-12-30T22:04:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252203",
+"text":"FPV над Новосергіївкою та Новотаврійським"
 }
 ]
 }
