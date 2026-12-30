@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T09:10:24Z",
+"updated":"2026-12-30T09:15:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9663,133 +9663,6 @@
 ],
 "url":"https://t.me/kpszsu/107287",
 "text":"💣 КАБи на Донеччину."
-},
-{
-"t":"2026-12-23T09:12:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215341",
-"text":"Невстановлений БпЛА від Розумівки до Нижньої Хортиці"
-},
-{
-"t":"2026-12-23T09:12:33+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":"Chernihiv",
-"lat":51.498,
-"lon":31.289,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107328",
-"text":"🚀 Кілька груп крилатих ракет з півночі Чернігівщини, повз Чернігів, Славутич -  на Київщину, далі - на столицю."
-},
-{
-"t":"2026-12-23T09:12:33+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107328",
-"text":"🚀 Кілька груп крилатих ракет з півночі Чернігівщини, повз Чернігів, Славутич -  на Київщину, далі - на столицю."
-},
-{
-"t":"2026-12-23T09:13:01+00:00",
-"region":"Leningrad",
-"country":"RU",
-"city":"St Petersburg",
-"lat":59.939,
-"lon":30.316,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/bazabazon/51922",
-"text":"Ракетную опасность объявили в Петербурге и Ленобласти — в регионе звучат сирены.\n\nГубернатор Александр Дрозденко сообщил об угрозе и рекомендовал жителям Тихвин"
-},
-{
-"t":"2026-12-23T09:13:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247601",
-"text":"Невстановлений БпЛА курсом на Розумівку/НХ"
-},
-{
-"t":"2026-12-23T09:13:22+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107329",
-"text":"🏍 Реактивний БпЛА з Кіровоградщини - на Черкащину."
-},
-{
-"t":"2026-12-23T09:13:22+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107329",
-"text":"🏍 Реактивний БпЛА з Кіровоградщини - на Черкащину."
-},
-{
-"t":"2026-12-23T09:14:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107330",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півдня."
-},
-{
-"t":"2026-12-23T09:15:02+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/info_zp/180188",
-"text":"🤬 русня атакує ракетами та дронами Вишгородську ГЄС на Київщині \n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads"
 },
 {
 "t":"2026-12-23T09:15:27+00:00",
@@ -71924,6 +71797,32 @@
 ],
 "url":"https://t.me/kpszsu/108984",
 "text":"🏍 Одещина: Реактивний БпЛА курсом на Ізмаїл."
+},
+{
+"t":"2026-12-30T09:11:02+00:00",
+"region":"Chernivtsi",
+"country":"UA",
+"city":"Chernivtsi",
+"lat":48.292,
+"lon":25.935,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108985",
+"text":"🏍 Реактивний БпЛА курсом на Чернівці зі сходу."
+},
+{
+"t":"2026-12-30T09:11:30+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85213",
+"text":"НАГАДУВАННЯ ОДИН РЕАКТИВНИЙ ВІЛКОВЕ"
 }
 ]
 }

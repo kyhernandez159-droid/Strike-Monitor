@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219991,
-"operatyvnohlep":251607,
+"eyes_everywhere_ua":219992,
+"operatyvnohlep":251608,
 "info_zp":181049,
 "suspilnezaporizhzhya":66937,
 "yuzhny_front_ZOV":29245,
-"kpszsu":108984,
+"kpszsu":108985,
 "suspilnenews":81887,
 "astrapress":135335,
 "zoda_gov_ua":70485,
@@ -17,7 +17,7 @@
 "khersonskaODA":74480,
 "dsns_telegram":84324,
 "Ukrenergo":5795,
-"truexanewsua":151312,
+"truexanewsua":151313,
 "monitorwarr":44589,
 "mod_russia":70396,
 "opershtab23":17374,
@@ -25,14 +25,14 @@
 "exilenova_plus":36552,
 "bazabazon":52114,
 "shot_shot":103746,
-"suspilne_kharkiv":109533,
+"suspilne_kharkiv":109534,
 "kharkivlife":164202,
 "ihor_terekhov":5251,
 "suspilnednipro":76251,
-"dnepr_operativ":120753,
+"dnepr_operativ":120756,
 "vilkul":19319,
 "suspilneodesa":85215,
-"odesa_infoo":85206,
+"odesa_infoo":85218,
 "vitaliy_klitschko":8593,
 "suspilnesumy":50106,
 "suspilnemykolaiv":81528,
@@ -41,8 +41,8 @@
 "suspilnecherkasy":78564,
 "suspilnekherson":86003,
 "suspilnelviv":31005,
-"belgorod01":107141,
-"kurskadm":114876,
+"belgorod01":107147,
+"kurskadm":114877,
 "ivan_fedorov_zp":49595,
 "prozaporizhzhia":5814,
 "AMK_Mapping":42791,
@@ -51,7 +51,7 @@
 "VadymFilashkin":20420,
 "suspilnedonbas":48175,
 "vchasnoua":167150,
-"kirovohradskaODA":55294,
+"kirovohradskaODA":55295,
 "robert_magyar":3101,
 "usf_army":2755,
 "ab3army":7786,
@@ -60,7 +60,7 @@
 "butusovplus":35910,
 "rybar":85727,
 "dva_majors":104108,
-"wargonzo":39385,
+"wargonzo":39386,
 "voenacher":100095,
 "Brigada_VARYAG":618,
 "sashakots":66745
@@ -68,13 +68,14 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T06:59:02Z",
+"last_t":"2026-12-30T09:12:39Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
 "eyes_everywhere_ua/219928/zaporizhzhia",
+"eyes_everywhere_ua/219992/zaporizhzhia",
 "info_zp/181035/region:Zaporizhzhia",
 "suspilnezaporizhzhya/66933/zaporizhzhia"
 ],
@@ -259,16 +260,17 @@
 "updates_sent":[]
 },
 "RU|Kursk":{
-"first_t":"2026-12-24T06:17:30+00:00",
-"last_t":"2026-12-24T06:17:30Z",
+"first_t":"2026-12-30T07:46:58+00:00",
+"last_t":"2026-12-30T09:15:12Z",
 "major":true,
 "why":[
 "deaths reported"
 ],
 "event_ids":[
-"kurskadm/114574/region:Kursk"
+"kurskadm/114876/region:Kursk",
+"kurskadm/114877/region:Kursk"
 ],
-"alerted_at":"2026-12-24T06:20:19Z",
+"alerted_at":"2026-12-30T09:15:24Z",
 "updates_sent":[]
 },
 "UA-occ|Crimea":{
@@ -374,7 +376,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T09:10:24Z",
+"last_run":"2026-12-30T09:15:24Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1048,7 +1050,9 @@
 "https://t.me/vchasnoua/167117":"https://web.archive.org/web/2/https://t.me/vchasnoua/167117",
 "https://t.me/vchasnoua/167118":"https://web.archive.org/web/2/https://t.me/vchasnoua/167118",
 "https://t.me/suspilnenews/81872":"https://web.archive.org/web/2/https://t.me/suspilnenews/81872",
-"https://t.me/VA_Kyiv/23746":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23746"
+"https://t.me/VA_Kyiv/23746":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23746",
+"https://t.me/kurskadm/114876":"https://web.archive.org/web/2/https://t.me/kurskadm/114876",
+"https://t.me/kurskadm/114877":"https://web.archive.org/web/2/https://t.me/kurskadm/114877"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1557,6 +1561,11 @@
 "ch":"VA_Kyiv",
 "t":"2026-12-30T09:00:13+00:00",
 "region":"Kyiv city"
+},
+"уточнённаяинформацияпоударувсувгородельговепогиблитроечеловек11пострадаликогромнойскорбипопредварительнойинформациитроечеловекпогиблиинформа":{
+"ch":"kurskadm",
+"t":"2026-12-30T09:15:12+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,
