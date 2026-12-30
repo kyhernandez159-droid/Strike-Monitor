@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:10:21Z",
+"updated":"2026-12-30T17:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T17:10:37+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109171",
-"text":"Реактивні БпЛА курсом на Харків — Повітряні сили"
 },
 {
 "t":"2026-12-23T17:17:05+00:00",
@@ -72927,6 +72913,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252020",
 "text":"Реактив на Кічксс/Заводи \n\nFPV на Космос"
+},
+{
+"t":"2026-12-30T17:14:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220493",
+"text":"ФПВ полуторка"
+},
+{
+"t":"2026-12-30T17:14:18+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109075",
+"text":"🏍 Київщина: реактивний БпЛА курсом на Ставище/Володарку."
 }
 ]
 }
