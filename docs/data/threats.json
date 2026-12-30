@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:00:30Z",
+"updated":"2026-12-30T10:05:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9759,90 +9759,6 @@
 "text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
 },
 {
-"t":"2026-12-23T10:01:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247628",
-"text":"Новий 🏍 БпЛА курсом на Комишуваху"
-},
-{
-"t":"2026-12-23T10:01:18+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107344",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-23T10:01:18+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107344",
-"text":"🏍 Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину."
-},
-{
-"t":"2026-12-23T10:02:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215377",
-"text":"Молнія від Біленького на Канівське"
-},
-{
-"t":"2026-12-23T10:02:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247630",
-"text":"БпЛА «Молнія» на Канівське"
-},
-{
-"t":"2026-12-23T10:02:48+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107345",
-"text":"🛵 БпЛА курсом на Запоріжжя з півдня."
-},
-{
 "t":"2026-12-23T10:03:23+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -9869,32 +9785,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247631",
 "text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-23T10:04:46+00:00",
-"region":"Rivne",
-"country":"UA",
-"city":null,
-"lat":51.0,
-"lon":26.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107346",
-"text":"🏍 Рівненщина: Реактивний БпЛА курсом на Зарічне."
-},
-{
-"t":"2026-12-23T10:05:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215379",
-"text":"Реактивний бере курс до Веселянки"
 },
 {
 "t":"2026-12-23T10:06:57+00:00",
@@ -71999,6 +71889,140 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81529",
 "text":"Ракетна небезпека в Україні може тривати протягом дня. Головна ціль РФ в ударі — енергетика, постачання води та тепла. Уже були нові пуски крилатих ракет, заяви"
+},
+{
+"t":"2026-12-30T10:01:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220018",
+"text":"Пуск КАБів в напрямку Веселянка"
+},
+{
+"t":"2026-12-30T10:03:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220019",
+"text":"КАБи пролітають ТОТ Степове курс Веселянка"
+},
+{
+"t":"2026-12-30T10:01:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251623",
+"text":"Ще пуски КАБ вектором на Веселянку"
+},
+{
+"t":"2026-12-30T10:01:17+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/108999",
+"text":"🚀Ракета на Черкащину"
+},
+{
+"t":"2026-12-30T10:04:08+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/151319",
+"text":"Ракета на Черкащину, – ПС."
+},
+{
+"t":"2026-12-30T10:03:20+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85319",
+"text":"Баннівка реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T10:03:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85322",
+"text":"Горіхівка. Виноградний обережно по реактивному\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T10:05:27+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85327",
+"text":"Реактивний на Калчева\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T10:02:34+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78567",
+"text":"Ракета на Черкащину, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-30T10:04:00+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78568",
+"text":"❗️У Черкаській області — підвищена небезпека. Загроза застосування росіянами крилатих ракет, повідомив начальник Черкаської ОВА Ігор Табурець."
 }
 ]
 }
