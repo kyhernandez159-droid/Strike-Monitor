@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220469,
-"operatyvnohlep":252008,
-"info_zp":181138,
+"eyes_everywhere_ua":220480,
+"operatyvnohlep":252016,
+"info_zp":181142,
 "suspilnezaporizhzhya":66956,
 "yuzhny_front_ZOV":29257,
 "kpszsu":109074,
@@ -35,7 +35,7 @@
 "odesa_infoo":85736,
 "vitaliy_klitschko":8595,
 "suspilnesumy":50126,
-"suspilnemykolaiv":81554,
+"suspilnemykolaiv":81556,
 "suspilnepoltava":57162,
 "poltavskaODA":80323,
 "suspilnecherkasy":78615,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46295,
 "VadymFilashkin":20431,
 "suspilnedonbas":48200,
-"vchasnoua":167206,
+"vchasnoua":167207,
 "kirovohradskaODA":55364,
 "robert_magyar":3101,
 "usf_army":2757,
@@ -60,7 +60,7 @@
 "butusovplus":35918,
 "rybar":85745,
 "dva_majors":104135,
-"wargonzo":39401,
+"wargonzo":39402,
 "voenacher":100112,
 "Brigada_VARYAG":619,
 "sashakots":66761
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T16:27:36Z",
+"last_t":"2026-12-30T17:00:28Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -86,6 +86,7 @@
 "eyes_everywhere_ua/220170/zaporizhzhia",
 "eyes_everywhere_ua/220261/zaporizhzhia",
 "eyes_everywhere_ua/220449/zaporizhzhia",
+"eyes_everywhere_ua/220472/zaporizhzhia",
 "info_zp/181035/region:Zaporizhzhia",
 "info_zp/181071/zaporizhzhia",
 "info_zp/181076/zaporizhzhia",
@@ -418,9 +419,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T17:00:37Z",
+"last_run":"2026-12-30T17:05:43Z",
 "errors":[],
-"firms_last":"2026-12-30T16:05:23Z",
+"firms_last":"2026-12-30T17:05:43Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1118,7 +1119,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471925
+"suspilne.media":1471928
 },
 "frontline_last":"2026-12-30T12:05:40Z",
 "geoconfirmed_last":"2026-12-30T16:20:24Z",

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:00:37Z",
+"updated":"2026-12-30T17:05:43Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,21 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T17:01:35+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/suspilnecherkasy/78256",
-"text":"🇫🇮 У Фінляндії винищувач F/A-18 Hornet збив повітряну ціль, яка перетнула кордон зі східного боку. Це сталося в центральній частині країни. Ціллю міг бути дрон "
 },
 {
 "t":"2026-12-23T17:09:16+00:00",
@@ -72846,6 +72831,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/252008",
 "text":"КАБи на Приморське/МК"
+},
+{
+"t":"2026-12-30T17:00:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220471",
+"text":"КАБи пролітають ТОТ Камʼянське на Приморське !"
+},
+{
+"t":"2026-12-30T17:03:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220475",
+"text":"Невстановлений БпЛА на Вирву\n\nПо іншим без фіксації"
+},
+{
+"t":"2026-12-30T17:02:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252011",
+"text":"Кушугум/Балабине – увага по КАБ"
+},
+{
+"t":"2026-12-30T17:00:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181139",
+"text":"❗️Загроза КАБ для області/ району"
+},
+{
+"t":"2026-12-30T17:03:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181141",
+"text":"передмістя, уважно через КАБ!"
 }
 ]
 }
