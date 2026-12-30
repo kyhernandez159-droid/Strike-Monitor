@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T01:00:32Z",
+"updated":"2026-12-30T01:05:40Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -136097,6 +136097,34 @@
 "url":"https://t.me/truexanewsua/151276",
 "text":"❗️Пишуть про те, що на Франківщині, Львівщині та Тернопільщині чули потужний вибух, - місцеві ЗМІ.\n\nНаразі що це точно невідомо.\n\nТРУХА⚡️Україна | Надіслати новину",
 "role":"national",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/219815/zaporizhzhia",
+"first_t":"2026-12-30T01:04:51+00:00",
+"last_t":"2026-12-30T01:04:51+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":219815,
+"t":"2026-12-30T01:04:51+00:00",
+"url":"https://t.me/eyes_everywhere_ua/219815",
+"text":"Попередньо реактив ударив по території навчального закладу в центрі міста",
+"role":"local",
 "media":null,
 "thumb":null
 }
