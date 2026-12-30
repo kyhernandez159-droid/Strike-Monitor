@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:15:21Z",
+"updated":"2026-12-30T17:20:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,18 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T17:17:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215903",
-"text":"Реактивні:\n1 кружляє руслом \n1 Калантирівка"
 },
 {
 "t":"2026-12-23T17:20:49+00:00",
@@ -72941,6 +72929,104 @@
 ],
 "url":"https://t.me/kpszsu/109075",
 "text":"🏍 Київщина: реактивний БпЛА курсом на Ставище/Володарку."
+},
+{
+"t":"2026-12-30T17:17:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220495",
+"text":"ФПВ/молнія залітає на космос з траси\nкільце"
+},
+{
+"t":"2026-12-30T17:16:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252025",
+"text":"Центр/Соцмісто – уважно по FPV"
+},
+{
+"t":"2026-12-30T17:15:55+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109076",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Куликівку/Ніжин"
+},
+{
+"t":"2026-12-30T17:17:21+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109077",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Перещепине курсом на Полтавщину"
+},
+{
+"t":"2026-12-30T17:17:21+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109077",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА повз Перещепине курсом на Полтавщину"
+},
+{
+"t":"2026-12-30T17:17:49+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109078",
+"text":"🚀КАБи на Донеччину."
+},
+{
+"t":"2026-12-30T17:20:34+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109079",
+"text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Сновськ, Березна."
 }
 ]
 }
