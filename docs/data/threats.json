@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:25:19Z",
+"updated":"2026-12-30T19:30:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10177,20 +10177,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248253",
 "text":"Ще група КАБів на Трудове/Новомиколаївку"
-},
-{
-"t":"2026-12-23T19:27:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/info_zp/180297",
-"text":"❗️23 грудня російські окупанти в черговий раз спробували прорвати українську оборону в напрямку Новоданилівки біля Оріхова\n\nЦього разу ворог кинув у бій 7 танкі"
 },
 {
 "t":"2026-12-23T19:37:59+00:00",
@@ -73611,6 +73597,144 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/220587",
 "text":"Реактивний Соцмісто"
+},
+{
+"t":"2026-12-30T19:26:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220590",
+"text":"Акустика ФПВ Соцмісто"
+},
+{
+"t":"2026-12-30T19:29:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220591",
+"text":"Реактивний кружляє в районі Томаківки"
+},
+{
+"t":"2026-12-30T19:26:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252146",
+"text":"Соцмісто - акустика FPV"
+},
+{
+"t":"2026-12-30T19:25:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109098",
+"text":"🏍 Реактивний БпЛА на півдні Одещини, курсом на Рені."
+},
+{
+"t":"2026-12-30T19:27:23+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109099",
+"text":"🏍 Суми: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2026-12-30T19:28:31+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109100",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Велику Димерку/Київ)."
+},
+{
+"t":"2026-12-30T19:28:31+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109100",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Велику Димерку/Київ)."
+},
+{
+"t":"2026-12-30T19:28:31+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109100",
+"text":"🏍 Реактивний БпЛА з Чернігівщини, курсом на Київщину (Велику Димерку/Київ)."
+},
+{
+"t":"2026-12-30T19:29:26+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109101",
+"text":"🏍 Реактивний БпЛА на Ізмаїл на Одещині."
+},
+{
+"t":"2026-12-30T19:29:54+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/VA_Kyiv/23795",
+"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 }
 ]
 }
