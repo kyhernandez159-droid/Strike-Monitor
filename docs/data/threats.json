@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T06:45:21Z",
+"updated":"2026-12-30T06:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9523,48 +9523,6 @@
 ],
 "url":"https://t.me/kurskadm/114500",
 "text":"🎯 23 декабря отмечается День дальней авиации ВКС России. С праздником, воздушные стратеги! Русская дальняя авиация берет свое начало от эскадры воздушных корабл"
-},
-{
-"t":"2026-12-23T06:46:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215232",
-"text":"Полуторка Фпв"
-},
-{
-"t":"2026-12-23T06:47:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247536",
-"text":"БпЛА курсом на Райське"
-},
-{
-"t":"2026-12-23T06:50:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247537",
-"text":"Космос/Піски – уважно по FPV"
 },
 {
 "t":"2026-12-23T06:50:45+00:00",
@@ -72450,6 +72408,34 @@
 ],
 "url":"https://t.me/kpszsu/108909",
 "text":"🏍 Київ: реактивний БпЛА на місто з півночі"
+},
+{
+"t":"2026-12-30T06:46:39+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108910",
+"text":"🏍 Реактивні БпЛА на півночі Житомирщини, курс західний"
+},
+{
+"t":"2026-12-30T06:47:34+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108911",
+"text":"🏍 Кіровоградщина: реактивний БпЛА повз Новоукраїнку у південному напрямку"
 }
 ]
 }
