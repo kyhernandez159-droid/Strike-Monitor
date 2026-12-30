@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T04:25:21Z",
+"updated":"2026-12-30T04:30:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72190,6 +72190,60 @@
 ],
 "url":"https://t.me/VA_Kyiv/23743",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-30T04:27:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251503",
+"text":"🏍БпЛА на Веселянку/Григорівку"
+},
+{
+"t":"2026-12-30T04:25:13+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108864",
+"text":"🏍 Київ: реактивний БпЛА на Оболонь"
+},
+{
+"t":"2026-12-30T04:27:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108865",
+"text":"🏍 Реактивний БпЛА повз Комишуваху (Запоріжжя) курсом на захід"
+},
+{
+"t":"2026-12-30T04:27:44+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85114",
+"text":"З Миколаєва один реактивний на Березівській район"
 }
 ]
 }
