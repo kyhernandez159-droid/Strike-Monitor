@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:50:22Z",
+"updated":"2026-12-30T17:55:29Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,32 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T17:50:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163909",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-23T17:51:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215927",
-"text":"Реактивні:\n1 Петропіль\n1 на Малу Токмачку"
 },
 {
 "t":"2026-12-23T17:57:39+00:00",
@@ -73045,6 +73019,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/252037",
 "text":"Акустика FPV Малий"
+},
+{
+"t":"2026-12-30T17:50:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181156",
+"text":"😈 А найсмішніше, що на льгов рашисти уронили свої ж КАБи — про це пише речник ВМС ЗСУ\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads"
+},
+{
+"t":"2026-12-30T17:53:02+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/yuzhny_front_ZOV/29258",
+"text":"‼️🇷🇺🔥«ГЕРАНИ-5К»: НОВЫЙ УРОВЕНЬ РОССИЙСКОГО УДАРНОГО ПОТЕНЦИАЛА\n\n🔸Новый тип «Гераней» 5-го поколения (Герань-5к) имеет боевую часть от 200 кг! \n🔸Это в 6 раз бол"
+},
+{
+"t":"2026-12-30T17:53:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/yuzhny_front_ZOV/29258",
+"text":"‼️🇷🇺🔥«ГЕРАНИ-5К»: НОВЫЙ УРОВЕНЬ РОССИЙСКОГО УДАРНОГО ПОТЕНЦИАЛА\n\n🔸Новый тип «Гераней» 5-го поколения (Герань-5к) имеет боевую часть от 200 кг! \n🔸Это в 6 раз бол"
+},
+{
+"t":"2026-12-30T17:54:10+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109081",
+"text":"🏍 Реактивний БпЛА на Коростень зі сходу на Житомирщині."
+},
+{
+"t":"2026-12-30T17:55:21+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81557",
+"text":"Реактивний БпЛА на заході Миколаївщини, курс на північ — Повітряні сили ЗСУ"
 }
 ]
 }
