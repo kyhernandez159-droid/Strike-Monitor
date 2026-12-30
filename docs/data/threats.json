@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T03:40:23Z",
+"updated":"2026-12-30T03:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72148,6 +72148,20 @@
 ],
 "url":"https://t.me/kpszsu/108848",
 "text":"💣 КАБи на Дніпропетровщину"
+},
+{
+"t":"2026-12-30T03:39:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219883",
+"text":"Без БПЛА а області"
 }
 ]
 }
