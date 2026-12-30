@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T03:05:18Z",
+"updated":"2026-12-30T03:10:36Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9329,56 +9329,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215067",
 "text":"Ще  пуск КАБ з-під Новомихайлівки на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-23T03:07:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215084",
-"text":"Реактивний на Васильківське/Новогупалівка"
-},
-{
-"t":"2026-12-23T03:07:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247457",
-"text":"🏍 БпЛА на Новогупалівку"
-},
-{
-"t":"2026-12-23T03:08:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215085",
-"text":"Ще Реактивний зі сходу  вздовж перетину на Славгород"
-},
-{
-"t":"2026-12-23T03:09:50+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79754",
-"text":"Другий реактивний через Лимани Миколаївська область поки на Любопіль\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T03:11:08+00:00",
@@ -72154,6 +72104,48 @@
 ],
 "url":"https://t.me/VA_Kyiv/23741",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-30T03:10:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251489",
+"text":"🏍 БпЛА на Балабине"
+},
+{
+"t":"2026-12-30T03:06:10+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108840",
+"text":"🏍 Київ: реактивний БпЛА на Жуляни"
+},
+{
+"t":"2026-12-30T03:07:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108841",
+"text":"🏍 Запоріжжя: реактивний БпЛА на місто зі сходу"
 }
 ]
 }
