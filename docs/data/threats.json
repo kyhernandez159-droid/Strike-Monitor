@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T20:30:25Z",
+"updated":"2026-12-30T20:35:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74015,6 +74015,77 @@
 ],
 "url":"https://t.me/kharkivlife/164249",
 "text":"Фпв на Олексіївку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-30T20:33:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220617",
+"text":"БпЛА повз Степне на Космос"
+},
+{
+"t":"2026-12-30T20:33:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252164",
+"text":"Невідомий БпЛА над Степним"
+},
+{
+"t":"2026-12-30T20:32:17+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109104",
+"text":"🛵Харківщина ударний БпЛА курсом на Дергачі/Малу Данилівку з північного напрямку."
+},
+{
+"t":"2026-12-30T20:32:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109587",
+"text":"Ударний БпЛА курсом на Дергачі/Малу Данилівку з північного напрямку — Повітряні сили"
+},
+{
+"t":"2026-12-30T20:35:23+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/vchasnoua/167215",
+"text":"💔 Слов’янськ проживає ще одну зиму під російськими обстрілами\n\nСеред понівечених будинків і спалених автівок досі можна зустріти людей, які намагаються жити там"
 }
 ]
 }
