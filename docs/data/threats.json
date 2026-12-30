@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:15:21Z",
+"updated":"2026-12-30T07:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9551,76 +9551,6 @@
 ],
 "url":"https://t.me/kpszsu/107251",
 "text":"💣 КАБи на Донеччину, Дніпропетровщину."
-},
-{
-"t":"2026-12-23T07:15:52+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150972",
-"text":"❗️Рух усіма мостами Києва перекриють на період загрози ракетного обстрілу, – голова МВС Вигівський. \n\nВодіїв закликають враховувати обмеження, не скупчуватися п"
-},
-{
-"t":"2026-12-23T07:16:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215257",
-"text":"Біленьке фпв"
-},
-{
-"t":"2026-12-23T07:18:24+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107253",
-"text":"🏍 Реактивний БпЛА на півдні Київщини - курсом на Білу Церкву."
-},
-{
-"t":"2026-12-23T07:20:23+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107254",
-"text":"🏍 Реактивний БпЛА з Полтавщини - на Черкащину, курсом на Канів."
-},
-{
-"t":"2026-12-23T07:20:23+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107254",
-"text":"🏍 Реактивний БпЛА з Полтавщини - на Черкащину, курсом на Канів."
 },
 {
 "t":"2026-12-23T07:21:54+00:00",
@@ -72082,6 +72012,46 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78553",
 "text":"Реактивний БпЛА на/повз Золотоношу, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-30T07:16:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219958",
+"text":"Новий реактивний до Софіївки зі сходу"
+},
+{
+"t":"2026-12-30T07:16:21+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/108918",
+"text":"💣 КАБи на Харківщину"
+},
+{
+"t":"2026-12-30T07:16:48+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109518",
+"text":"КАБи на Харківщину — Повітряні сили\n\n📍 Читайте Суспільне Харків у WhatsApp"
 }
 ]
 }
