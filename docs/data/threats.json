@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T12:20:24Z",
+"updated":"2026-12-30T12:25:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,20 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T12:21:04+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107386",
-"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 },
 {
 "t":"2026-12-23T12:26:03+00:00",
@@ -72520,6 +72506,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/251745",
 "text":"Над Запоріжжям чисто локаційно наразі\n\n«Молнія» + FPV на Новотаврійське"
+},
+{
+"t":"2026-12-30T12:20:18+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109029",
+"text":"🏍 Миколаївщина: реактивні БпЛА на Веселинове"
+},
+{
+"t":"2026-12-30T12:23:02+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109030",
+"text":"💣 КАБи на Донеччину"
+},
+{
+"t":"2026-12-30T12:21:17+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81537",
+"text":"Реактивні БпЛА на Веселинове — ПС"
 }
 ]
 }
