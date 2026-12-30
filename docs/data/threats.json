@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:55:29Z",
+"updated":"2026-12-30T18:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T17:57:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215939",
-"text":"Була ФПВ в районі Трудолюбівки, попередньо її почули."
 },
 {
 "t":"2026-12-23T18:01:09+00:00",
@@ -73089,6 +73075,34 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81557",
 "text":"Реактивний БпЛА на заході Миколаївщини, курс на північ — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-30T17:54:52+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109082",
+"text":"🏍 Реактивний БпЛА на заході Миколаївщини, курс на північ."
+},
+{
+"t":"2026-12-30T17:58:08+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109083",
+"text":"🏍 Реактивний БпЛА на Житомир півночі."
 }
 ]
 }

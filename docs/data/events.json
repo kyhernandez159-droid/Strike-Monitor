@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:55:29Z",
+"updated":"2026-12-30T18:00:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142548,6 +142548,45 @@
 "name":"Генічеськ",
 "lat":46.1545,
 "lon":34.8009
+},
+"confirm":{}
+},
+{
+"id":"suspilnenews/81939/kyiv",
+"first_t":"2026-12-30T17:59:16+00:00",
+"last_t":"2026-12-30T17:59:16+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnenews",
+"id":81939,
+"t":"2026-12-30T17:59:16+00:00",
+"url":"https://t.me/suspilnenews/81939",
+"text":"Триває ліквідація пожежі у підвальному приміщенні офісної будівлі у Святошинському районі Києва, де через вибух постраждали четверо людей. Пожежу на другому поверсі вже загасили, рятувальники розбирають аварійні конструкції. Чи є люди під завалами, поки невідомо. \n\nУ Державному науково-технічному центрі з ядерної та радіаційної безпеки повідомили, що серед їхніх працівників загиблих і поранених не",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/v4JnR5qV7OY4GHi5Dg7416lgw12jpPcuzy5K3O5wo3WKUQC88muDJsaXKYESWOA3JNocZoAf-_4bWf_DA8mhWvirgkH9Hw_auppC3a0UDJPmKekcFkiIzerM6DAjE7PgteOfDCdfnT22oI_kMoIRIWGWOAfhyEWjWQlX-9n69brcXOiSAmzr8yPuiLU1nxQwIG5eLIqmzQAFlt7weoP-CKnPKz6fy8a17onGbf6YASq2__lcpf31TM5QZQcVJJqzDG6PCbOfBNqNZWWjBERyuKXAr8l3gR3qbhdesKArpyEvAPPjccQz2ajPyifmIVBW9It2wYFS-Y1M_Aov4GodYg.jpg",
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
 },
 "confirm":{}
 }
