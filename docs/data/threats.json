@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T06:15:31Z",
+"updated":"2026-12-30T06:20:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9495,56 +9495,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42350",
 "text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of KAB glide-bombs and Geran-4 jet-drones.\n\nBetween 2:"
-},
-{
-"t":"2026-12-23T06:18:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215215",
-"text":"Реактивний на Острів"
-},
-{
-"t":"2026-12-23T06:18:22+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80047",
-"text":"Реактивний на Лебедівка\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T06:18:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247526",
-"text":"🏍 БпЛА Острів/Мости"
-},
-{
-"t":"2026-12-23T06:20:05+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80055",
-"text":"Новий реактивний Очаків\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T06:21:23+00:00",
@@ -72390,6 +72340,62 @@
 ],
 "url":"https://t.me/odesa_infoo/85175",
 "text":"Доп.пуски ракет ⚠️⚠️⚠️\nС ТУ-160\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T06:14:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108899",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА західніше Кам'янського південним курсом"
+},
+{
+"t":"2026-12-30T06:17:50+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108900",
+"text":"🏍 Полтавщина: Реактивні БпЛА курсом на Черкаську область зі сходу"
+},
+{
+"t":"2026-12-30T06:17:50+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108900",
+"text":"🏍 Полтавщина: Реактивні БпЛА курсом на Черкаську область зі сходу"
+},
+{
+"t":"2026-12-30T06:18:35+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78548",
+"text":"❗️Реактивні БпЛА курсом на Черкаську область зі сходу, повідомили у Повітряних силах."
 }
 ]
 }
