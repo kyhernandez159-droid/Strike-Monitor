@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:25:20Z",
+"updated":"2026-12-30T13:30:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72590,6 +72590,34 @@
 ],
 "url":"https://t.me/suspilneodesa/85227",
 "text":"❗️Реактивні БпЛА на Одесу із заходу та на Затоку з моря — Повітряні сили"
+},
+{
+"t":"2026-12-30T13:25:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66948",
+"text":"Реактивні БпЛА на Запоріжжя з півдня та сходу — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-30T13:28:56+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109049",
+"text":"🚀КАБи на Донеччину."
 }
 ]
 }
