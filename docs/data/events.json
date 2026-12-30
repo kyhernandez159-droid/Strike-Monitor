@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:35:18Z",
+"updated":"2026-12-30T19:40:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142901,6 +142901,7 @@
 "lat":46.636,
 "lon":32.617,
 "targets":[
+"civilian",
 "residential"
 ],
 "weapons":[
@@ -142928,6 +142929,17 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/TbxOm2RQpPjvU_v8d2mVShkFH4zqhqXCIYKF7p8nj5L9ehrOWNpk4i-5GQ92ms0QftvmrSPl0cu-hrTHRj_FcVvbVDiRRHnkUVkJPigTnC9qkpMA-2XJfOb51AiiAV8-z1ocase2lNshdQbqV2NinTAZJKF4j7S2Aopzne1xuBHWwCfQOuxOvEUS_2lJrA7TWC8WxnBqKLJQUg4EKkymcnq79HsO6JGJqW4Lf487ZszYlTiuS4hGoQO6WlXb1jHANss2-o6WDL15A4r7wHvY3xK35PjWPfVdIogDuaVek_DJ68CgPcs4DnqzUjevWSHS785y3rYyRygMn2fda_i3MQ.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84401"
+},
+{
+"ch":"khersonskaODA",
+"id":74529,
+"t":"2026-12-30T19:35:50+00:00",
+"url":"https://t.me/khersonskaODA/74529",
+"text":"❗️Стало відомо ще про трьох постраждалих унаслідок російського вечірнього удару по центру Херсона. За уточненою інформацією, ворог атакував місто з артилерії.\n\nУ стані середньої тяжкості до лікарні доправили 32-річну матір пораненого немовляти та 51-річну жінку. Вони дістали контузії, вибухові та закриті черепно-мозкові травми. У молодшої херсонки також — уламкові поранення ніг.\n\nТяжкі травми діст",
+"role":"official",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -142938,7 +142950,8 @@
 "khersonskaODA"
 ],
 "sources":2
-}
+},
+"followups":1
 },
 {
 "id":"eyes_everywhere_ua/220584/zaporizhzhia",
