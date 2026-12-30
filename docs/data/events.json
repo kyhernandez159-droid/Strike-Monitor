@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:40:42Z",
+"updated":"2026-12-30T14:45:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141329,7 +141329,7 @@
 {
 "id":"truexanewsua/151349/kyiv",
 "first_t":"2026-12-30T14:24:15+00:00",
-"last_t":"2026-12-30T14:26:28+00:00",
+"last_t":"2026-12-30T14:41:57+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -141359,12 +141359,22 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/faP7b_OhVdJhkqfBbahlbcbOMCsDnFaYB06V7E5-T1yM0wQHSGq63RZZIaCDmI9m7HXmZbIidNMZmOEiThaMR_T4qjWKwsMnR8wnQNELePyem-fGZbGORqhnWe9sX1hyX4FjimuX9CD1fhXQTUtT7H-V571XsgQppaEILj5fgUjev0HtjpQRG3BgOjhjwT0fxiMdNSs17YRhY55-x_tRKCeGaXiieZbyxyUj4jRDVmCy87LNlPWCZlPExU1bxyHJX0lX2ky2S2DlIkVGRU4WmuRVwAK2lsw5VvFqAOYJwJlf4-4cVIv2QHer_0CR9vBGAMGy0ZMz12cAnCE7zJcvpA.jpg",
 "heard":true
+},
+{
+"ch":"dnepr_operativ",
+"id":120797,
+"t":"2026-12-30T14:41:57+00:00",
+"url":"https://t.me/dnepr_operativ/120797",
+"text":"⚠️ У Києві стався вибух біля офісу Центру ядерної та радіаційної безпеки.\n\nСпівробітники не постраждали, однак пошкоджено серверне обладнання. Через це профільні сайти тимчасово не працюють. \n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/W6MbNan1-I2EYORRe9VtBRo3_4PUMhuZlrspjnHDtvaj5Diaf-GPTnOAx4C7DlrCMGK4gBnod7RPGaHaoSjlLYBijUuPjiQn1A4T41jBq0F_x1dYadNqc_jVIO-HxhFk6oRjJxrqQLbp8sXO-hMHrRk34_xuNNlMb04EZT6eMHep8WLOaN6HIq_DIpzIiS2MqvJZVaXrcz29i2VxuSU03w1aAaF8oMiOmc7Zw_ZoEUWOFciiVYBq34_EVgmLWkoCuXIMCEj2ZfV2cQpupz8JL8qcGyHRE-tKE33z4nznkdIvwp9-aKJNcJtHZkxDj0W5Oq_zm1hdLypA3VXjKKHqgg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {
@@ -141438,6 +141448,34 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"yuzhny_front_ZOV/29255/region:Dnipropetrovsk",
+"first_t":"2026-12-30T14:42:02+00:00",
+"last_t":"2026-12-30T14:42:02+00:00",
+"place_key":"region:Dnipropetrovsk",
+"city":null,
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.3,
+"lon":35.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"yuzhny_front_ZOV",
+"id":29255,
+"t":"2026-12-30T14:42:02+00:00",
+"url":"https://t.me/yuzhny_front_ZOV/29255",
+"text":"‼️В Днепропетровске неизвестные взорвали украинского офицера.\n🔸 После прибытия полицейских сработало второе взрывное устройство.\n\nПодпишитесь на Южный фронт|\nПредложить новость",
+"role":"claims",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
