@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T09:50:36Z",
+"updated":"2026-12-30T09:55:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9705,46 +9705,6 @@
 ],
 "url":"https://t.me/kpszsu/107340",
 "text":"🚀КАБи на Запорізьку область."
-},
-{
-"t":"2026-12-23T09:50:58+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109125",
-"text":"Чотири модульні укриття встановили в Малоданилівській громаді Харківщини. Їх розмістили поблизу зупинок громадського транспорту на автошляхах у напрямку Харкова"
-},
-{
-"t":"2026-12-23T09:51:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247622",
-"text":"Невстановлений БпЛА над Космосом"
-},
-{
-"t":"2026-12-23T09:52:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215368",
-"text":"Реактивний з Донецька на Покровське \nДалі ймовірно до нас"
 },
 {
 "t":"2026-12-23T09:54:34+00:00",
@@ -71871,6 +71831,102 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85284",
 "text":"Ларжанка реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T09:52:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251620",
+"text":"На жаль, ракетна небезпека може тривати протягом дня аж до 23:00. Головна ціль в ударі – енергетика, тепло- та водопостачання – Зеленський \n\nПонад 420 тисяч род"
+},
+{
+"t":"2026-12-30T09:50:53+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108995",
+"text":"🏍 Дніпропетровщина: Реактивний БпЛА курсом на Кривий Ріг"
+},
+{
+"t":"2026-12-30T09:54:09+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108996",
+"text":"🏍 Реактивний БпЛА на півдні Одещини, курсом на Рені."
+},
+{
+"t":"2026-12-30T09:53:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilneodesa/85217",
+"text":"Ракетна небезпека в Україні може тривати протягом дня. Головна ціль РФ в ударі — енергетика, постачання води та тепла. Уже були нові пуски крилатих ракет, заяви"
+},
+{
+"t":"2026-12-30T09:51:44+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85288",
+"text":"Новосільське реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T09:53:14+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85291",
+"text":"Новий реактивний залітає вже на ВІЛКОВЕ\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T09:53:37+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78566",
+"text":"Ракетна небезпека в Україні може тривати протягом дня. Головна ціль РФ в ударі — енергетика, постачання води та тепла. Уже були нові пуски крилатих ракет, заяви"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T09:50:36Z",
+"updated":"2026-12-30T09:55:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -138751,7 +138751,7 @@
 "text":"У Глобинській громаді відбулося падіння російської ракети на відкритій місцевості. Вибуховою хвилею та уламками пошкоджено скління вікон лікарні та прилеглих приватних житлових будинків. За попередніми даними, одна людина отримала травми. \n\nУ Кам’янопотоківській громаді ракета впала на території приватного домоволодіння. Пошкоджено будинок, господарчу споруду, два автомобілі та скління вікон приле",
 "role":"regional",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/WaiJGje-rnXosijD7-0jvtBZe56Tiq35PLImAuLDrt_SYJgIzSawIN6TykDfW51ic3R-6HitbtmBZVOk4HeCNkFHW5WnVWeookFtsudlHg2eUYAcNIl4TBwqMrbV6pKK706xM6sZpQx1Nyjz6mJOmLaAQnbIV8rC4-GqFOdMr595Sa1caXgpDZvjz08yyI54eV7xgWusq380kuoqDeJ0WpqJfnPPMERrJoOyjPUQzeoOGlA4SDFV183a8G-mFx4B--_07ffAO9mZTouM-3zZ5pI5-WV-XOGURcoK6s3qgCv59vV2GPVa0Zw-xAXvCgSxBtE6YtRMVWwVu3adqf2I6A.jpg"
 },
 {
 "ch":"suspilne.media",
@@ -138805,6 +138805,36 @@
 "opershtab23"
 ]
 }
+},
+{
+"id":"operatyvnohlep/251621/zaporizhzhia",
+"first_t":"2026-12-30T09:53:19+00:00",
+"last_t":"2026-12-30T09:53:19+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":251621,
+"t":"2026-12-30T09:53:19+00:00",
+"url":"https://t.me/operatyvnohlep/251621",
+"text":"Вночі ворог завдав удару трьома балістичними ракетами по логістичному центру «Нової пошти» в Борисполі\n\nНажаль, є загиблі.\n\n@operatyvnohlep",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
