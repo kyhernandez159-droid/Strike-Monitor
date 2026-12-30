@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:20:35Z",
+"updated":"2026-12-30T19:25:19Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142163,7 +142163,8 @@
 "text":"❗️Орієнтовно о 17:10 через атаку російського дрона у Корабельному районі Херсона постраждав чоловік. \n\nУ 52-річного херсонця діагностували вибухову травму та уламкові поранення ноги. \n\nПотерпілий лікуватиметься амбулаторно.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74526"
 },
 {
 "ch":"suspilne.media",
@@ -142173,7 +142174,8 @@
 "text":"У Корабельному районі Херсона через атаку дрона поранений 50-річний чоловік. 30 грудня близько 18:00 російський дрон атакував Корабельний район Херсона. 50-річного чоловіка з вибуховою травмою до лікарні доправили поліцейські.",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/kherson/1471922-u-korabelnomu-rajoni-hersona-cerez-ataku-drona-poranenij-50-ricnij-colovik/"
 }
 ],
 "district":null,
@@ -142255,7 +142257,8 @@
 "text":"❗️Орієнтовно о 17:50 росіяни вчергове атакували дроном Корабельний район Херсона.\n\nПостраждав 50-річний чоловік. Попередньо, він дістав вибухову травму.\n\nПотерпілий перебуває у лікарні та отримує необхідну допомогу.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74527"
 }
 ],
 "district":null,
@@ -142890,7 +142893,7 @@
 {
 "id":"khersonskaODA/74528/kherson",
 "first_t":"2026-12-30T19:08:12+00:00",
-"last_t":"2026-12-30T19:08:12+00:00",
+"last_t":"2026-12-30T19:23:03+00:00",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -142912,15 +142915,148 @@
 "text":"Близько 20:20 у центрі Херсона російські терористи атакували дроном квартиру, у якій перебувало немовля.\n\nДівчинка, якій лише 12 днів від народження, дістала вибухову та відкриту черепно-мозкову травми.\n\nСтан дитини вкрай тяжкий. У ці хвилини медики борються за її життя.",
 "role":"official",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74528"
+},
+{
+"ch":"dsns_telegram",
+"id":84401,
+"t":"2026-12-30T19:23:03+00:00",
+"url":"https://t.me/dsns_telegram/84401",
+"text":"#Херсон: внаслідок влучання російського FPV-дрона виникла пожежа\n\nУвечері в одному з районів міста через атаку дрона сталося загоряння приватного легкового автомобіля.\n\nПопри загрозу повторних атак, рятувальники ліквідували пожежу.\n\n🆘 Сайт • Fb • X • IG • YT • TT",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/TbxOm2RQpPjvU_v8d2mVShkFH4zqhqXCIYKF7p8nj5L9ehrOWNpk4i-5GQ92ms0QftvmrSPl0cu-hrTHRj_FcVvbVDiRRHnkUVkJPigTnC9qkpMA-2XJfOb51AiiAV8-z1ocase2lNshdQbqV2NinTAZJKF4j7S2Aopzne1xuBHWwCfQOuxOvEUS_2lJrA7TWC8WxnBqKLJQUg4EKkymcnq79HsO6JGJqW4Lf487ZszYlTiuS4hGoQO6WlXb1jHANss2-o6WDL15A4r7wHvY3xK35PjWPfVdIogDuaVek_DJ68CgPcs4DnqzUjevWSHS785y3rYyRygMn2fda_i3MQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84401"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
 "official":[
+"dsns_telegram",
 "khersonskaODA"
-]
+],
+"sources":2
+}
+},
+{
+"id":"eyes_everywhere_ua/220584/zaporizhzhia",
+"first_t":"2026-12-30T19:21:08+00:00",
+"last_t":"2026-12-30T19:23:33+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":220584,
+"t":"2026-12-30T19:21:30+00:00",
+"url":"https://t.me/eyes_everywhere_ua/220584",
+"text":"46-річний чоловік постраждав внаслідок ворожої атаки на Запоріжжя.\n\nВорог завдав удару по Вознесенівському району міста.\n\nМедики надали постраждалому необхідну допомогу.\n\nВнаслідок удару зруйновано комплекс відпочинку.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Na9-_bdiw_QYTKJM1Wr2gZcnQeoPzPQfRwrhykjfkrwuZDhcpDW05mgmIvzLYNSC0Farj1tuZyaq8q4LbFzEkv9QIqgjHyqVumsKkLOzvy8Bam4WCTJCElt-1peLwwdDxxajpLcXQMGe5lnVzbaaM5YPizMQw_M-MYpHFCqgqeEC4qeif-zVxIbwVB1CojPVMljTugGQiewSNeiMgjtk_YAkCDzW9YBRMxx7xDwL8Ka-DXix8mffbiUiwKg67St2zbHACo8DXmeCeGan683ooWgSXjBN-r8jOwRwynrYuU1P5MOZ2pf5QXTK1RMMie1XwC_I_gQtfLuxwLyX3AWm8Q.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
+},
+{
+"ch":"operatyvnohlep",
+"id":252142,
+"t":"2026-12-30T19:23:09+00:00",
+"url":"https://t.me/operatyvnohlep/252142",
+"text":"Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
+},
+{
+"ch":"info_zp",
+"id":181167,
+"t":"2026-12-30T19:22:28+00:00",
+"url":"https://t.me/info_zp/181167",
+"text":"❗ Ворог завдав удару по Вознесенівському району міста.\n\n46-річний чоловік постраждав внаслідок ворожої атаки, - ЗОВА\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/UIhhs5GHznrsrvNYAojTOFghRQIuk9_uaeO7OjJi5LnLfkgK8zxSJjtal2q7dnLtDlhI9ioYBT9c40XxgnsH2YxO4QZDYr99PLcWSEFm0xNdirpGFXNgVT-668_ERwXLFebWE_B5HtgI7eK4AQbwupjr20nS0lkJDZuNOQ4BumSwT6xz8zirAv9lt5g7Ije6sSG6osd9qpIZuFXeHSSWI7MCDm3LkNkKmsLNCd-ffDFtR4xdQQTuOMJPP-Xjq5twxV_2VQhEWF4-Pm3vOXdUfqDM1WZmw0yRONHqpH2CsCuIa9vxedbkApiyPL3yxW_txungpRB-4gwLdv9UDSKyEg.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":66962,
+"t":"2026-12-30T19:23:33+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/66962",
+"text":"46-річний чоловік постраждав внаслідок російської атаки на Вознесенівський район Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nВнаслідок удару зруйнований комплекс відпочинку.\n\nФото: ЗОВА",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nVy8LYuKAB_STaIcLpNakWRAkmuYGUVm0De_wLED-31tpHN-XIKJGyaK7c0AvnsH1kCi9zXB9kodz898sp8W-UOM1wCOE8pAtgQpOAy1vEaA9YLnNDCfcZFnmZuJJSi6HQvEFrP2k2FtursGVZhBVkm9OFS_-1-2uSnMMouSRBhCjfoSiqtzy_bj9ZIzFM-yQxXYPTWnFrCzvzdoMAZ0ubpUQSgklij5VqO9ui7_jFHDcRNqig6fpFAQbLIUtYwq526PRSv7bPL9R12lnUylAU8w-tLP1l5gqjQyRmtpi_PTCLdhwHsj_-GJ-BJf0ssYC86vu-WoLPVqcHN0YX0y3w.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
+},
+{
+"ch":"zoda_gov_ua",
+"id":70508,
+"t":"2026-12-30T19:21:08+00:00",
+"url":"https://t.me/zoda_gov_ua/70508",
+"text":"46-річний чоловік постраждав внаслідок ворожої атаки на Запоріжжя.\n\nВорог завдав удару по Вознесенівському району міста.\n\nМедики надали постраждалому необхідну допомогу.\n\nВнаслідок удару зруйновано комплекс відпочинку.",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/qVW4M3F7ivPa4XBdsyXkbVYsgZnAzkhOgd-uN2kK-EmkO1S2plgEfImddzGc8BJYel9l2HPC07kCGZzJafb-1iZV-enIMitfzhNLV5YT5Vy7Fq5hGIV5bw09uLG7T6NcgiF7wyeIdmJCT_h7wblX7zYRKuyM0HZS73FoDDx4c_WvySVCdP0DkZ2STQj_2yYoI_F1SiIDXdJRd4HW5bPOqg_aTXFRaXPirrCcN-9Y7-ZiQm_pmQKTdhMynCIAFV-SgoZzxEtxsKl9nx3c7qgeO7-QyATWbfrYtZrqSIxUdzar1T5JcoQo3b9n0Q-mWLczmEcQYnubJQsOaQI_qFpfdQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5829,
+"t":"2026-12-30T19:22:19+00:00",
+"url":"https://t.me/ProZaporizhzhia/5829",
+"text":"46-річний чоловік постраждав внаслідок ворожої атаки на Запоріжжя – ОВА\n\nВорог завдав удару по Вознесенівському району міста.\n\nМедики надали постраждалому необхідну допомогу. Внаслідок удару зруйновано комплекс відпочинку.\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/MDQoXnu6Y8YwDgt907-Esmc5o73CurJ9NbOtl2njE2V2PWRRp64vn7ZnVLKgUqFvlaQ7tbwz4nv7NqekpFC3khXysrHbFnE3Bd3t6Klr4l9msWa58NQyCuJZUfJjLtY910gZIjDFRgkxYBE3GFwcU3oM9Olo7KgTPNj9bqgOTWEpObemqM67d90KBn0lC8m-s8Zs--lG9fQ_b9m4-bLXb4NmdW7uRNuQnP_8ue8fdMbCUl_CQuHJ8_wrI78cNXGWz6JPiRJA5tZPc-EOxBvc71e6Yft5vGuRvmon1112v5Q6jcjtqTyegvEyjQKKaoi2ifj0TRbAbEMDGR8RRewUmA.jpg",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+}
+}
+],
+"district":"Voznesenivskyi",
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
+"confirm":{
+"official":[
+"zoda_gov_ua"
+],
+"sources":6
 }
 }
 ]
