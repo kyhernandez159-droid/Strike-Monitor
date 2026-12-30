@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220613,
+"eyes_everywhere_ua":220614,
 "operatyvnohlep":252160,
-"info_zp":181167,
+"info_zp":181169,
 "suspilnezaporizhzhya":66962,
 "yuzhny_front_ZOV":29259,
 "kpszsu":109103,
@@ -25,7 +25,7 @@
 "exilenova_plus":36607,
 "bazabazon":52129,
 "shot_shot":103770,
-"suspilne_kharkiv":109584,
+"suspilne_kharkiv":109585,
 "kharkivlife":164247,
 "ihor_terekhov":5252,
 "suspilnednipro":76292,
@@ -40,7 +40,7 @@
 "poltavskaODA":80331,
 "suspilnecherkasy":78622,
 "suspilnekherson":86008,
-"suspilnelviv":31038,
+"suspilnelviv":31039,
 "belgorod01":107169,
 "kurskadm":114896,
 "ivan_fedorov_zp":49604,
@@ -424,7 +424,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T20:05:24Z",
+"last_run":"2026-12-30T20:10:25Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1142,11 +1142,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"нажальзагинула72річнажінкавнаслідокобстрілубагатоповерхівкиушахтарськомусинельниківськогорайонуїїтіловиявилипідзаваламибудинкукількістьпостр":{
-"ch":"dnepr_operativ",
-"t":"2026-12-29T19:42:45+00:00",
-"region":"Dnipropetrovsk"
-},
 "харківзалежитьвідзагальноїенергосистемиукраїнитомуповністюуникнутивідключеньнеможливотереховпоприпостійніобстріликомунальникитаенергетикиціл":{
 "ch":"kharkivlife",
 "t":"2026-12-29T20:40:05+00:00",
@@ -1561,6 +1556,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-30T19:35:50+00:00",
 "region":"Kherson"
+},
+"вхерсонірашистськінелюдівдарилидрономпоквартиріважкопоранене12денненемовлядівчинкадісталавибуховутавідкритучерепномозковутравмиїїстаноцінюют":{
+"ch":"info_zp",
+"t":"2026-12-30T20:07:47+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T20:05:24Z",
+"updated":"2026-12-30T20:10:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74029,6 +74029,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252160",
 "text":"По цим БпЛА без фіксації"
+},
+{
+"t":"2026-12-30T20:06:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220614",
+"text":"Балабине/Кушугум уважно по ФПВ"
 }
 ]
 }

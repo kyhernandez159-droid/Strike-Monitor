@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T20:05:24Z",
+"updated":"2026-12-30T20:10:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142893,7 +142893,7 @@
 {
 "id":"khersonskaODA/74528/kherson",
 "first_t":"2026-12-30T19:08:12+00:00",
-"last_t":"2026-12-30T19:51:43Z",
+"last_t":"2026-12-30T20:07:47+00:00",
 "place_key":"kherson",
 "city":"Kherson",
 "region":"Kherson",
@@ -142950,6 +142950,16 @@
 "role":"web",
 "media":null,
 "thumb":null
+},
+{
+"ch":"info_zp",
+"id":181169,
+"t":"2026-12-30T20:07:47+00:00",
+"url":"https://t.me/info_zp/181169",
+"text":"🤬 В Херсоні рашистські нелюді вдарили дроном по квартирі, важко поранене 12-денне немовля. \nДівчинка дістала вибухову та відкриту черепно-мозкову травми, її стан оцінюють як вкрай тяжкий. Також поранено матір дитини та ще двох дорослих, — ОВА.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -142959,7 +142969,7 @@
 "dsns_telegram",
 "khersonskaODA"
 ],
-"sources":3
+"sources":4
 },
 "followups":1
 },
