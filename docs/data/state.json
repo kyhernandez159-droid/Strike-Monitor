@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220614,
+"eyes_everywhere_ua":220615,
 "operatyvnohlep":252161,
-"info_zp":181170,
+"info_zp":181171,
 "suspilnezaporizhzhya":66962,
 "yuzhny_front_ZOV":29259,
 "kpszsu":109103,
@@ -14,7 +14,7 @@
 "odeskaODA":23461,
 "VA_Kyiv":23796,
 "chernigivskaODA":33528,
-"khersonskaODA":74529,
+"khersonskaODA":74530,
 "dsns_telegram":84401,
 "Ukrenergo":5797,
 "truexanewsua":151380,
@@ -281,16 +281,21 @@
 },
 "UA|Kherson":{
 "first_t":"2026-12-30T16:33:32+00:00",
-"last_t":"2026-12-30T19:08:12Z",
-"major":false,
-"why":[],
+"last_t":"2026-12-30T20:16:21Z",
+"major":true,
+"why":[
+"deaths reported"
+],
 "event_ids":[
 "khersonskaODA/74526/kherson",
 "khersonskaODA/74527/kherson",
-"khersonskaODA/74528/kherson"
+"khersonskaODA/74528/kherson",
+"khersonskaODA/74530/kherson"
 ],
 "alerted_at":"2026-12-30T19:25:19Z",
-"updates_sent":[]
+"updates_sent":[
+4
+]
 },
 "RU|Kursk":{
 "first_t":"2026-12-30T14:12:19+00:00",
@@ -424,11 +429,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T20:15:21Z",
+"last_run":"2026-12-30T20:20:25Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
+"wayback https://t.me/khersonskaODA/74530: HTTP Error 520: UNKNOWN"
 ],
-"firms_last":"2026-12-30T19:15:25Z",
+"firms_last":"2026-12-30T20:20:25Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1127,11 +1132,14 @@
 "https://suspilne.media/kherson/1471922-u-korabelnomu-rajoni-hersona-cerez-ataku-drona-poranenij-50-ricnij-colovik/":"https://web.archive.org/web/2/https://suspilne.media/kherson/1471922-u-korabelnomu-rajoni-hersona-cerez-ataku-drona-poranenij-50-ricnij-colovik/",
 "https://t.me/khersonskaODA/74527":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74527",
 "https://t.me/khersonskaODA/74528":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74528",
-"https://t.me/dsns_telegram/84401":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84401"
+"https://t.me/dsns_telegram/84401":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84401",
+"https://t.me/khersonskaODA/74529":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74529",
+"https://suspilne.media/kherson/1471981-cerez-rosijsku-ataku-hersona-tazko-travmovanij-43-ricnij-pracivnik-hokars/":"https://web.archive.org/web/2/https://suspilne.media/kherson/1471981-cerez-rosijsku-ataku-hersona-tazko-travmovanij-43-ricnij-pracivnik-hokars/",
+"https://t.me/info_zp/181169":"https://web.archive.org/web/2/https://t.me/info_zp/181169"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471981
+"suspilne.media":1471985
 },
 "frontline_last":"2026-12-30T18:10:38Z",
 "geoconfirmed_last":"2026-12-30T18:25:20Z",
@@ -1561,6 +1569,11 @@
 "ch":"info_zp",
 "t":"2026-12-30T20:07:47+00:00",
 "region":"Zaporizhzhia"
+},
+"орієнтовноо1645росіяниатакувалибезпілотникомселодудчанимилівськоїгромадиунаслідокударуворожогоfpvдронатравминесуміснізжиттямдістав67річнийчо":{
+"ch":"khersonskaODA",
+"t":"2026-12-30T20:16:21+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
