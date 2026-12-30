@@ -2,15 +2,15 @@
 "last_ids":{
 "eyes_everywhere_ua":219930,
 "operatyvnohlep":251541,
-"info_zp":181026,
+"info_zp":181027,
 "suspilnezaporizhzhya":66933,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108896,
+"kpszsu":108898,
 "suspilnenews":81871,
 "astrapress":135311,
 "zoda_gov_ua":70483,
 "synegubov":29008,
-"dnipropetrovskaODA":34342,
+"dnipropetrovskaODA":34343,
 "odeskaODA":23436,
 "VA_Kyiv":23745,
 "chernigivskaODA":33508,
@@ -23,16 +23,16 @@
 "opershtab23":17374,
 "gusev_36":8343,
 "exilenova_plus":36539,
-"bazabazon":52108,
+"bazabazon":52110,
 "shot_shot":103737,
 "suspilne_kharkiv":109510,
 "kharkivlife":164188,
 "ihor_terekhov":5251,
-"suspilnednipro":76230,
+"suspilnednipro":76232,
 "dnepr_operativ":120750,
 "vilkul":19318,
 "suspilneodesa":85206,
-"odesa_infoo":85174,
+"odesa_infoo":85175,
 "vitaliy_klitschko":8593,
 "suspilnesumy":50104,
 "suspilnemykolaiv":81520,
@@ -42,7 +42,7 @@
 "suspilnekherson":85994,
 "suspilnelviv":31001,
 "belgorod01":107130,
-"kurskadm":114866,
+"kurskadm":114875,
 "ivan_fedorov_zp":49594,
 "prozaporizhzhia":5810,
 "AMK_Mapping":42777,
@@ -364,10 +364,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T06:10:40Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-30T06:15:31Z",
+"errors":[],
 "firms_last":"2026-12-30T05:45:22Z",
 "archive_queue":[],
 "archived":{
@@ -1033,7 +1031,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471510
+"suspilne.media":1471517
 },
 "frontline_last":"2026-12-30T06:05:19Z",
 "geoconfirmed_last":"2026-12-30T06:10:40Z",
@@ -1573,6 +1571,11 @@
 "ch":"VA_Kyiv",
 "t":"2026-12-30T06:02:15+00:00",
 "region":"Kyiv city"
+},
+"александрхинштейнвсвоемканалевmaxопубликовалсводкуобоперативнойобстановкевкурскойобластизапрошедшиесуткивсеговпериодс90029декабрядо90030дека":{
+"ch":"kurskadm",
+"t":"2026-12-30T06:15:28+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,

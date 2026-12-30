@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T06:10:40Z",
+"updated":"2026-12-30T06:15:31Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9495,46 +9495,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42350",
 "text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of KAB glide-bombs and Geran-4 jet-drones.\n\nBetween 2:"
-},
-{
-"t":"2026-12-23T06:11:13+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80037",
-"text":"Нові реактивні в морі 2шт\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T06:11:15+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107231",
-"text":"🏍 Реактивний БпЛА на Переяслав зі сходу на Київщині.\n🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
-},
-{
-"t":"2026-12-23T06:11:15+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107231",
-"text":"🏍 Реактивний БпЛА на Переяслав зі сходу на Київщині.\n🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
 },
 {
 "t":"2026-12-23T06:18:05+00:00",
@@ -72402,6 +72362,34 @@
 ],
 "url":"https://t.me/suspilnepoltava/57121",
 "text":"Реактивні БпЛА курсом на Кобеляки, Семенівку зі сходу. Про це повідомили Повітряні Сили ЗС України"
+},
+{
+"t":"2026-12-30T06:13:08+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":"Rivne",
+"lat":50.619,
+"lon":26.251,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108898",
+"text":"🏍 Рівненщина: Реактивний БпЛА повз Рівне південним курсом"
+},
+{
+"t":"2026-12-30T06:12:44+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":"strategic",
+"weapons":[
+"missile"
+],
+"url":"https://t.me/odesa_infoo/85175",
+"text":"Доп.пуски ракет ⚠️⚠️⚠️\nС ТУ-160\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
