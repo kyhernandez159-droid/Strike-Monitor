@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T06:20:23Z",
+"updated":"2026-12-30T06:25:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9497,30 +9497,6 @@
 "text":"Russia continued their massive strike campaign against Zaporizhzhia City last night, using a large number of KAB glide-bombs and Geran-4 jet-drones.\n\nBetween 2:"
 },
 {
-"t":"2026-12-23T06:21:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215223",
-"text":"Виліз реактивний на Вантовий"
-},
-{
-"t":"2026-12-23T06:22:21+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80065",
-"text":"Софіївка підлітає реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
 "t":"2026-12-23T06:24:18+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -9533,18 +9509,6 @@
 ],
 "url":"https://t.me/info_zp/180162",
 "text":"❗️ Відбулись пуски крилатих ракет з раша-літаків стратегічної авіації. \nВ повітряному просторі країни будуть біля 10-ї години, — єрадар"
-},
-{
-"t":"2026-12-23T06:24:33+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80071",
-"text":"Вигон реактивний\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T06:27:35+00:00",
@@ -72396,6 +72360,20 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78548",
 "text":"❗️Реактивні БпЛА курсом на Черкаську область зі сходу, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-30T06:20:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219931",
+"text":"Біленьке фпв"
 }
 ]
 }
