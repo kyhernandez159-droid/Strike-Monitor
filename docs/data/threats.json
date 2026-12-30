@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T16:45:24Z",
+"updated":"2026-12-30T16:50:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72774,6 +72774,20 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66956",
 "text":"КАБи на Запорізьку область — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-30T16:45:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220456",
+"text":"Друга група КАБів пролітають Новопавлівку в напрямку Зарічного - Комишувахи !"
 }
 ]
 }

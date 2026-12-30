@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T16:45:24Z",
+"updated":"2026-12-30T16:50:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142111,6 +142111,51 @@
 "confirm":{
 "official":[
 "khersonskaODA"
+]
+}
+},
+{
+"id":"VA_Kyiv/23783/kyiv",
+"first_t":"2026-12-30T16:45:29+00:00",
+"last_t":"2026-12-30T16:45:29+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"VA_Kyiv",
+"id":23783,
+"t":"2026-12-30T16:45:29+00:00",
+"url":"https://t.me/VA_Kyiv/23783",
+"text":"На місці вибуху у Святошинському районі тривають аварійні роботи\n\nНаразі пожежі, що виникли внаслідок вибуху у нежитловій 6-поверховій будівлі ліквідовані на загальній площі 160 кв. м. \n\nНа місці події продовжують працювати рятувальники для розбирання аварійних конструкцій та перевірки підвального приміщення. Залучено кінологів ДСНС та важку інженерну техніку. \n\nНагадаємо, внаслідок вибуху відбуло",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/FtDLehi__GDJNcUojBr2I0JlMUKUQ19MOAe3JKTRh48UQ3Xr17d6HM12Xwod8nz8WJZC8nPWk_B3y5VN30wdUP6zhqmk8Me6RBgLIYNSgPAuwufC2XO-BAOmkYZtBZOgkTBrJF57O_Mh1zN9EQelzBTqE0oW931OHXhEangM6xuOVEwE-c05K_DlY3yIf1ONRY30crHslVJ39zMrdppAvovoLbVQORGykJpDF2yIeP2rcXaQeoSwgAblg4yDllQBZee-RuN0rDOZfxlai8m1GLx5Y5Js0fQ18PtiTaj8O__K0JhLg_FQczdAOBomY_dSzeg6w64Jsmw3EJMTjeGiKw.jpg",
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+},
+"confirm":{
+"official":[
+"VA_Kyiv"
 ]
 }
 }
