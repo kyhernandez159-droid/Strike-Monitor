@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219974,
-"operatyvnohlep":251578,
-"info_zp":181042,
+"eyes_everywhere_ua":219981,
+"operatyvnohlep":251582,
+"info_zp":181043,
 "suspilnezaporizhzhya":66936,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108944,
-"suspilnenews":81877,
+"kpszsu":108947,
+"suspilnenews":81878,
 "astrapress":135320,
 "zoda_gov_ua":70484,
 "synegubov":29012,
@@ -15,18 +15,18 @@
 "VA_Kyiv":23749,
 "chernigivskaODA":33517,
 "khersonskaODA":74466,
-"dsns_telegram":84319,
+"dsns_telegram":84324,
 "Ukrenergo":5795,
 "truexanewsua":151299,
-"monitorwarr":44571,
+"monitorwarr":44572,
 "mod_russia":70394,
 "opershtab23":17374,
 "gusev_36":8343,
 "exilenova_plus":36541,
 "bazabazon":52113,
-"shot_shot":103741,
+"shot_shot":103742,
 "suspilne_kharkiv":109521,
-"kharkivlife":164195,
+"kharkivlife":164196,
 "ihor_terekhov":5251,
 "suspilnednipro":76243,
 "dnepr_operativ":120753,
@@ -36,9 +36,9 @@
 "vitaliy_klitschko":8593,
 "suspilnesumy":50106,
 "suspilnemykolaiv":81525,
-"suspilnepoltava":57128,
-"poltavskaODA":80231,
-"suspilnecherkasy":78557,
+"suspilnepoltava":57129,
+"poltavskaODA":80232,
+"suspilnecherkasy":78559,
 "suspilnekherson":85998,
 "suspilnelviv":31003,
 "belgorod01":107136,
@@ -47,7 +47,7 @@
 "prozaporizhzhia":5813,
 "AMK_Mapping":42781,
 "GeneralStaffZSU":43319,
-"Sumy_news_ODA":46269,
+"Sumy_news_ODA":46270,
 "VadymFilashkin":20420,
 "suspilnedonbas":48174,
 "vchasnoua":167144,
@@ -56,9 +56,9 @@
 "usf_army":2754,
 "ab3army":7786,
 "DeepStateUA":24342,
-"ssternenko":67886,
+"ssternenko":67887,
 "butusovplus":35909,
-"rybar":85725,
+"rybar":85726,
 "dva_majors":104106,
 "wargonzo":39378,
 "voenacher":100089,
@@ -358,11 +358,25 @@
 ],
 "alerted_at":"2026-12-27T19:15:24Z",
 "updates_sent":[]
+},
+"UA|Kyiv":{
+"first_t":"2026-12-30T08:03:43+00:00",
+"last_t":"2026-12-30T08:03:43Z",
+"major":true,
+"why":[
+"deaths reported"
+],
+"event_ids":[
+"dsns_telegram/84324/region:Kyiv"
+],
+"alerted_at":"2026-12-30T08:05:23Z",
+"updates_sent":[]
 }
 },
-"last_run":"2026-12-30T08:00:28Z",
+"last_run":"2026-12-30T08:05:23Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
+"suspilne.media: HTTP Error 403: Forbidden",
+"wayback https://t.me/dsns_telegram/84324: HTTP Error 520: UNKNOWN"
 ],
 "firms_last":"2026-12-30T07:50:29Z",
 "archive_queue":[],
@@ -1563,6 +1577,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-30T07:54:55+00:00",
 "region":"Kherson"
+},
+"київщинавнаслідокнічноїросійськоїатакипомбориспільзагинула1людинаще2постраждалиунаслідокударувиниклапожежаускладськійбудівлірятувальникидснс":{
+"ch":"dsns_telegram",
+"t":"2026-12-30T08:03:43+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
