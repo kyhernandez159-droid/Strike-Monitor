@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:50:23Z",
+"updated":"2026-12-30T13:55:18Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -140827,7 +140827,8 @@
 "name":"Святошинський район",
 "lat":50.4622,
 "lon":30.3127
-}
+},
+"archive":"https://web.archive.org/web/2/https://suspilne.media/kyiv/1471792-u-kievi-v-odnomu-z-biznes-centriv-prolunav-vibuh/"
 },
 {
 "ch":"VA_Kyiv",
@@ -140843,7 +140844,8 @@
 "name":"Святошинський район",
 "lat":50.4622,
 "lon":30.3127
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/VA_Kyiv/23768"
 },
 {
 "ch":"vitaliy_klitschko",
@@ -140859,7 +140861,8 @@
 "name":"Святошинський район",
 "lat":50.4622,
 "lon":30.3127
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/vitaliy_klitschko/8595"
 }
 ],
 "district":null,
@@ -140963,6 +140966,64 @@
 "role":"local",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/135361/kyiv",
+"first_t":"2026-12-30T13:50:50+00:00",
+"last_t":"2026-12-30T13:50:50+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"astrapress",
+"id":135361,
+"t":"2026-12-30T13:50:50+00:00",
+"url":"https://t.me/astrapress/135361",
+"text":"В Святошинском районе Киева произошел взрыв в офисном центре, — полиция\n\nМэр украинской столицы Виталий Кличко также сообщил, что под завалами могут находиться люди. Экстренные службы направляются на место происшествия.\n\nПравоохранительные органы устанавливают обстоятельства взрыва.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/BlOua1qpdPT13q_j3fGXG_5pDVg3DEma68dS7WkzBvLvtVp7PLZ-8EgkUD2g61W1UK57Agu4YsTkN45JmdHuzXloW1oPGY-5PbOlCXsy5rDpWU5Cis9Yrs1nQefFGHDcfuRxGg4Az13O9hlkMKwH2JyNVlvkjdNcnRPRD16bxEaS_BZbncsTlBqrnrYECjSXx-swoo3rY3GvJElPBFUPh3f8oOvtyNWQpPzUrVxRP4t1j5YzUxI2aaG9cTpV6oDSHyoL_dK89cYcTOjJ29KqvbpZEuDRMhxNikpvhsBWHDuj894rSpocF_mRPyT2AF7R2tyEYgqz8C9bW8lqUfezFg.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnedonbas/48194/sloviansk",
+"first_t":"2026-12-30T13:54:42+00:00",
+"last_t":"2026-12-30T13:54:42+00:00",
+"place_key":"sloviansk",
+"city":"Sloviansk",
+"region":"Donetsk",
+"country":"UA",
+"lat":48.852,
+"lon":37.605,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnedonbas",
+"id":48194,
+"t":"2026-12-30T13:54:42+00:00",
+"url":"https://t.me/suspilnedonbas/48194",
+"text":"Внаслідок російського обстрілу Слов’янська ймовірно загинув працівник Донецькоблгазу, повідомили у компанії\n\n\"Під завалами багатоквартирного будинку у Слов’янську, в який 27 грудня влучив російський боєприпас, ймовірно, перебуває працівник Слов’янського управління по газопостачанню та газифікації Сергій Шевченко. Він водій аварійно-диспетчерської служби. Свого часу через бойові дії він був змушени",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/lvuCBrtV6jo7KnT5IGPt5uSYpmOpKlWjQ5kkYTMPk5PSfc3s91Bu_dXxxeBFPPmv8UCTSDQh1AUT50DUu10lgHIAlo5NnjwDWSeZOM3MWaKqkSsmvF1nUhjpwO6_wrcxbYsOdaMo6mxiqt4o261-CjzG4wWTCYyfZw9ivl9-XxdHEjdg00fOqEi1Ab6aTv3jkP1drZcZNiHSSZLVBFXsKCMr_6rzffNy5nc_8BxhABPZBI6paDazntaCMru74AUdS4eyyPNzk2gOCved26jn86dBd7DN19x5D0yrO_AqEGsh1bxEpnVObQA0tOX6pOKFte6NihZhT2H50osS3VPcTg.jpg"
 }
 ],
 "district":null,
