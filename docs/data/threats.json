@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T04:15:26Z",
+"updated":"2026-12-30T04:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9371,32 +9371,6 @@
 ],
 "url":"https://t.me/kpszsu/107207",
 "text":"🚀КАБи на Донеччину, курс на схід Дніпропетровщини.\n🚀КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-23T04:17:48+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84972",
-"text":"❗️Реактивний БпЛА в напрямку Одеси з півночі — Повітряні сили."
-},
-{
-"t":"2026-12-23T04:19:30+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/79866",
-"text":"На цю хвилину один реактивний ,Одеський район\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T04:27:51+00:00",
@@ -72134,6 +72108,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85111",
 "text":"Очаків один реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T04:15:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219886",
+"text":"Реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-30T04:18:02+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108860",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Димер"
+},
+{
+"t":"2026-12-30T04:18:36+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108861",
+"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Новоукраїнку."
 }
 ]
 }

@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":219885,
+"eyes_everywhere_ua":219886,
 "operatyvnohlep":251502,
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108859,
+"kpszsu":108861,
 "suspilnenews":81867,
 "astrapress":135304,
 "zoda_gov_ua":70483,
@@ -18,7 +18,7 @@
 "dsns_telegram":84297,
 "Ukrenergo":5794,
 "truexanewsua":151286,
-"monitorwarr":44553,
+"monitorwarr":44554,
 "mod_russia":70389,
 "opershtab23":17373,
 "gusev_36":8342,
@@ -37,7 +37,7 @@
 "suspilnesumy":50103,
 "suspilnemykolaiv":81518,
 "suspilnepoltava":57120,
-"poltavskaODA":80206,
+"poltavskaODA":80207,
 "suspilnecherkasy":78543,
 "suspilnekherson":85991,
 "suspilnelviv":31001,
@@ -45,8 +45,8 @@
 "kurskadm":114865,
 "ivan_fedorov_zp":49593,
 "prozaporizhzhia":5808,
-"AMK_Mapping":42774,
-"GeneralStaffZSU":43315,
+"AMK_Mapping":42775,
+"GeneralStaffZSU":43316,
 "Sumy_news_ODA":46267,
 "VadymFilashkin":20408,
 "suspilnedonbas":48170,
@@ -440,7 +440,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T04:15:26Z",
+"last_run":"2026-12-30T04:20:24Z",
 "errors":[],
 "firms_last":"2026-12-30T03:30:28Z",
 "archive_queue":[],
@@ -1106,7 +1106,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471500
+"suspilne.media":1471501
 },
 "frontline_last":"2026-12-30T00:00:36Z",
 "geoconfirmed_last":"2026-12-30T04:05:33Z",
