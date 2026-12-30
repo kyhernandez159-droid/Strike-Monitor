@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T21:00:33Z",
+"updated":"2026-12-30T21:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74114,6 +74114,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252173",
 "text":"«Молнія» на Троянди з півдня"
+},
+{
+"t":"2026-12-30T21:04:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220634",
+"text":"Біленьке уважно по ФПВ"
 }
 ]
 }
