@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:50:22Z",
+"updated":"2026-12-30T10:55:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,44 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:51:41+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80209",
-"text":"Реактивний з Миколаєва курсом Петрівка Іванівка\nПоки він один\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T10:54:27+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107350",
-"text":"🏍 Одещина: Реактивний БпЛА курсом на Ширяєве."
-},
-{
-"t":"2026-12-23T10:55:13+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215407",
-"text":"Виліз реактивний Українка курс Люцерна"
 },
 {
 "t":"2026-12-23T10:56:16+00:00",
@@ -73219,6 +73181,34 @@
 ],
 "url":"https://t.me/kharkivlife/164208",
 "text":"🚨 м. Харків — повітряна тривога\n\nФпв на Пʼятихатки \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-30T10:50:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220094",
+"text":"КАБи пролітають Новоандріївку курсом на Зарічне/Одарівку"
+},
+{
+"t":"2026-12-30T10:51:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220097",
+"text":"КАБи підлітають Зарічне далі на Щасливе Кущове"
 }
 ]
 }

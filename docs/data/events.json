@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:50:22Z",
+"updated":"2026-12-30T10:55:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132738,7 +132738,7 @@
 "text":"росіяни атакували АЗС у Вознесенівському районі Запоріжжя. \n\nПосеред дня. По центру міста. Тому вкотре закликаю – звертайте увагу на повітряну тривогу та дбайте про свою безпеку. \n\nГорять легкові автівки та бензовоз. Наразі інформація про поранених не надходила.\n\nДякую нашим рятувальникам, які впорались з пожежею.",
 "role":"official",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/fX1Cm9-RgJDRyrWSOwpMCgy9Dv_OY05uqbBj-a45SL-nfqYxf5F3fnuwiul9dizd_WdNEqEp9O-WFYwXFVt1rfBIK2grx6dNalMA0_2iT16EElXjP-aePRj8Nu7dF1-31b8qlZhd4UYGnZZuEeLjCVi3tGY_R7KugguF4UqhRcIRct7BMwld3mgUw_8r3WemawOWq76A5dCID6c2SpwUgxRTnVCf29nH5tvnEVH4JUci6egOAFD1iX6MlGULf8-WzLMugvuQ0tnxDspgPTaklitGJWbS3IND9D6ycsstV0MVVLrCzV6S7GKi8YVVnGSVFC9Fl3lgezG_rxd-ePiD1w",
+"thumb":"https://cdn4.telesco.pe/file/kH2rjw7DsKLOL1w4pjmZt_s9-byiRvpSpcxMewU1S7fIalk-vbor0MG1SGQk1Jqqz1p5hwBtcaMBNO9ZszjdE95hhR3-cJ67HtCzyzRb0rggGt-xztfYbH0jrrTPsOwLKWh41QFDFuBiGdGkvE15Jb6U9iQM6FylAZRNWmggHdP9ZOOxEEbgU-wD-G9klFTVuCb5N21hb2LEGBH-CYMSqn3LpXXa6CXMAYFMN3mamdOW3lwVjE2m4Nm_ZjYifX2SEFCgKnG_5LXGYgigjljB61P8cGpoAEA8p9olwtsDdk4AOLSwkEGe0zNJrxoxnaDxKSsfqezzKxJnf3vMZW3IIQ",
 "loc":{
 "precision":"district",
 "name":"Вознесенівський район",
@@ -132770,7 +132770,7 @@
 "text":"Ще наслідки атаки росіян на заправку",
 "role":"regional",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/UY1KTkTc0MFYJlOK3Pg0insHMINodScsi519_woWTr0EBPRORcW4qZyDeetm9o2rBblmSGh0IOSjxa7MGVVVPPH0jMXJ-McRMLnEmWSKxhOKGGlWLc7bvs_3I-pI-4NwNpLLB1FLr-fz6iwdfKKv9qeLCqfuepnS9Nfw9JB_ICHAF7gpWEiL42fJEoHuwOwXh8_ALUsGu1gmPokzQL8mrdTjPhAe-3ZS-oRR4Zmp2YOhPcZlIs9RyPJgGrHMjRpFBl9Wgw5As52Y3yqaQYCVWfE7auKI5KIYA1xjOW8Yoi6f3r_Z_6-ZYAk3c-98OY7NkWDPc8bY8VhDcs2fUZehgw.jpg",
+"thumb":"https://cdn4.telesco.pe/file/BrjXSLWkPrQs8apZ1AHkbQTwHjqutDSMBK84_MXq5og4KDBDsTJTnEnq2qcQCy5JhScsvLLyVXciIzBJDaJF5XPtqZvhz6a5fZ1ts5QRv8IBk7sFwCPzmmqFBK8DzZctk4-RJMj8K5Vxe3boFSkif7K5GTMS81IY1yApfolfnYV6TrbBXANwvfJ2hC0muUFOuK3oK5lVnPcDaXIdnHBHopTbppxxPxrRB9cudofXwD5_rVHN_S0YVGlNa7frLKeJDoauXbmxD8PCDzwXn6wf1atX3i5GSE-uHfeFYFX6DBn1O1z4RyI4DAacjhCb-feU7_qSGNGIz_PbNY0a9-QYmw.jpg",
 "followup":true
 },
 {
@@ -139176,6 +139176,36 @@
 "confirm":{
 "sources":2
 }
+},
+{
+"id":"operatyvnohlep/251688/zaporizhzhia",
+"first_t":"2026-12-30T10:54:59+00:00",
+"last_t":"2026-12-30T10:54:59+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"energy"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":251688,
+"t":"2026-12-30T10:54:59+00:00",
+"url":"https://t.me/operatyvnohlep/251688",
+"text":"Українські АЕС вимушено знизили потужність через масовану російську атаку на енергетику – Міненерго\n\n@operatyvnohlep",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
