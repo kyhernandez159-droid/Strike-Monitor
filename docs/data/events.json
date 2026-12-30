@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T18:10:38Z",
+"updated":"2026-12-30T18:15:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142593,7 +142593,7 @@
 {
 "id":"info_zp/181159/zaporizhzhia",
 "first_t":"2026-12-30T18:09:30+00:00",
-"last_t":"2026-12-30T18:09:30+00:00",
+"last_t":"2026-12-30T18:12:43+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -142613,11 +142613,24 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"operatyvnohlep",
+"id":252062,
+"t":"2026-12-30T18:12:43+00:00",
+"url":"https://t.me/operatyvnohlep/252062",
+"text":"Вибух ще",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
