@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:05:23Z",
+"updated":"2026-12-30T14:10:36Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -140975,7 +140975,7 @@
 {
 "id":"astrapress/135361/kyiv",
 "first_t":"2026-12-30T13:50:50+00:00",
-"last_t":"2026-12-30T13:50:50+00:00",
+"last_t":"2026-12-30T14:07:49+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -140994,11 +140994,24 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/BlOua1qpdPT13q_j3fGXG_5pDVg3DEma68dS7WkzBvLvtVp7PLZ-8EgkUD2g61W1UK57Agu4YsTkN45JmdHuzXloW1oPGY-5PbOlCXsy5rDpWU5Cis9Yrs1nQefFGHDcfuRxGg4Az13O9hlkMKwH2JyNVlvkjdNcnRPRD16bxEaS_BZbncsTlBqrnrYECjSXx-swoo3rY3GvJElPBFUPh3f8oOvtyNWQpPzUrVxRP4t1j5YzUxI2aaG9cTpV6oDSHyoL_dK89cYcTOjJ29KqvbpZEuDRMhxNikpvhsBWHDuj894rSpocF_mRPyT2AF7R2tyEYgqz8C9bW8lqUfezFg.jpg"
+},
+{
+"ch":"truexanewsua",
+"id":151345,
+"t":"2026-12-30T14:07:49+00:00",
+"url":"https://t.me/truexanewsua/151345",
+"text":"🤯ПЗДЦ!: зʼявився момент вибуху в Києві.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/YdBV_r7a4OV1nAhjMAJE4elcY8iKb8PFnqqgmjzY4_DR2g3BohWosO0eoPsLVZeUa6kGjo7rso-accVA_Z2WEkdWSv-BHP900vXnVhMTkGuDp9xEPnu-WBXtm8r4qRJ_KNUMbtisOzEB0bPTTlHIeaNks0qBX2tglvSVfZzJ_F7FRTnllx7FxpHl9FbFaTz2vr5k8ixeAVvoa6GCXE2tInLe86aRi8AUFvi9p3qf9hbF1qh_m4JhZxZytq4OaykfL9L9xfQZH0FYBd8PPBfC-Z5WqcxS3DU9iBbfN-LC_G0CWYEMAwgfdY7xI9A7zvQ1ZlJXVF9B7wrt3xgXllgi7A",
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnedonbas/48194/sloviansk",
@@ -141065,15 +141078,19 @@
 {
 "id":"eyes_everywhere_ua/220261/zaporizhzhia",
 "first_t":"2026-12-30T14:02:20+00:00",
-"last_t":"2026-12-30T14:03:01+00:00",
+"last_t":"2026-12-30T14:07:57+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
-"weapons":[],
+"targets":[
+"military"
+],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"eyes_everywhere_ua",
@@ -141107,12 +141124,22 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"suspilnenews",
+"id":81910,
+"t":"2026-12-30T14:07:57+00:00",
+"url":"https://t.me/suspilnenews/81910",
+"text":"Вночі Сили оборони уразили літаки Су-34 на російському військовому аеродромі «Ханська» в Адигеї, приблизно за 450 кілометрів від лінії бойового зіткнення. Там зафіксували вибухи, пожежу та детонацію. Кількість пошкоджених літаків уточнюють.\n\nСу-34 є основними носіями керованих авіабомб, якими армія РФ, зокрема, атакує Запоріжжя. Це вже шосте ураження аеродрому з жовтня 2024 року, повідомляє Мінобо",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
