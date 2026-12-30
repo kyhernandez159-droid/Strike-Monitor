@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T12:15:26Z",
+"updated":"2026-12-30T12:20:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,128 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T12:15:41+00:00",
-"region":"Kursk",
-"country":"RU",
-"city":null,
-"lat":51.5,
-"lon":36.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107380",
-"text":"🛵 БпЛА з Курської обл., рф - на північ Сумщини, курсом на Шостку."
-},
-{
-"t":"2026-12-23T12:15:41+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Shostka",
-"lat":51.866,
-"lon":33.48,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107380",
-"text":"🛵 БпЛА з Курської обл., рф - на північ Сумщини, курсом на Шостку."
-},
-{
-"t":"2026-12-23T12:16:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215495",
-"text":"Реактивний з півночі на Орлівське"
-},
-{
-"t":"2026-12-23T12:16:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/truexanewsua/151001",
-"text":"🤬Терор Запоріжжя триває майже цілодобово: реактивний БпЛА вдарив по будинку, – місцеві канали.\n\nУсі деталі: https://t.me/+kmm1BQu_MghjOTMy"
-},
-{
-"t":"2026-12-23T12:17:05+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107381",
-"text":"🏍 Реактивний БпЛА на Дніпро з півдня."
-},
-{
-"t":"2026-12-23T12:18:06+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107382",
-"text":"🏍 Реактивний БпЛА з Чорного моря - на південь Одещини, курсом на Вилкове."
-},
-{
-"t":"2026-12-23T12:18:58+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Brovary",
-"lat":50.511,
-"lon":30.79,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107383",
-"text":"Київщина:\n🏍 Реактивний БпЛА на Бровари з півночі."
-},
-{
-"t":"2026-12-23T12:19:48+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247736",
-"text":"росія атакувала балістикою автівки на дорозі в Подільському районі Києва \n\n@operatyvnohlep"
-},
-{
-"t":"2026-12-23T12:20:19+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80369",
-"text":"Ще один реактивний курсом \n Вілкове\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T12:21:04+00:00",
@@ -72628,6 +72506,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220164",
 "text":"Оченята , уважно до БпЛА «Молнія»\n\nЦентр"
+},
+{
+"t":"2026-12-30T12:15:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251745",
+"text":"Над Запоріжжям чисто локаційно наразі\n\n«Молнія» + FPV на Новотаврійське"
 }
 ]
 }

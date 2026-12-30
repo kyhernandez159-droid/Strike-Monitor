@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220169,
-"operatyvnohlep":251744,
-"info_zp":181077,
+"eyes_everywhere_ua":220170,
+"operatyvnohlep":251745,
+"info_zp":181078,
 "suspilnezaporizhzhya":66943,
 "yuzhny_front_ZOV":29245,
 "kpszsu":109028,
-"suspilnenews":81897,
+"suspilnenews":81898,
 "astrapress":135353,
 "zoda_gov_ua":70495,
 "synegubov":29012,
@@ -22,22 +22,22 @@
 "mod_russia":70399,
 "opershtab23":17375,
 "gusev_36":8345,
-"exilenova_plus":36567,
+"exilenova_plus":36568,
 "bazabazon":52121,
 "shot_shot":103762,
-"suspilne_kharkiv":109541,
-"kharkivlife":164214,
+"suspilne_kharkiv":109542,
+"kharkivlife":164215,
 "ihor_terekhov":5252,
 "suspilnednipro":76258,
 "dnepr_operativ":120773,
 "vilkul":19321,
-"suspilneodesa":85221,
+"suspilneodesa":85222,
 "odesa_infoo":85493,
 "vitaliy_klitschko":8594,
 "suspilnesumy":50106,
 "suspilnemykolaiv":81536,
 "suspilnepoltava":57137,
-"poltavskaODA":80258,
+"poltavskaODA":80262,
 "suspilnecherkasy":78576,
 "suspilnekherson":86004,
 "suspilnelviv":31012,
@@ -57,7 +57,7 @@
 "ab3army":7786,
 "DeepStateUA":24343,
 "ssternenko":67907,
-"butusovplus":35912,
+"butusovplus":35913,
 "rybar":85735,
 "dva_majors":104124,
 "wargonzo":39394,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T12:12:21Z",
+"last_t":"2026-12-30T12:18:25Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -83,6 +83,7 @@
 "eyes_everywhere_ua/220156/zaporizhzhia",
 "eyes_everywhere_ua/220162/zaporizhzhia",
 "eyes_everywhere_ua/220166/zaporizhzhia",
+"eyes_everywhere_ua/220170/zaporizhzhia",
 "info_zp/181035/region:Zaporizhzhia",
 "info_zp/181071/zaporizhzhia",
 "info_zp/181076/zaporizhzhia",
@@ -402,8 +403,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T12:15:26Z",
-"errors":[],
+"last_run":"2026-12-30T12:20:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-30T12:00:32Z",
 "archive_queue":[],
 "archived":{
@@ -1101,11 +1104,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"наодещинівнаслідокросійськоїатакипошкодженийжитловийбудиноктанадвірнаспорудавиниклапожежаякурятувальникиоперативноліквідувалипідчасрозборуза":{
-"ch":"dsns_telegram",
-"t":"2026-12-29T12:18:37+00:00",
-"region":null
-},
 "внаслідокворожогообстрілузапоріжжязагинулитроєлюдейщешестеротравмованісереднихдитиназаоднієюзадреспошкодженоприватнийжитловийбудинокзаіншоюа":{
 "ch":"info_zp",
 "t":"2026-12-29T12:30:43+00:00",
@@ -1549,6 +1547,11 @@
 "наслідкиударупоринку5редакціяякіжузкиєконченінемаєслівмивwhatsappinstagramtiktokthreads":{
 "ch":"info_zp",
 "t":"2026-12-30T12:12:22+00:00",
+"region":"Zaporizhzhia"
+},
+"кацапськамолніявдарилабіля15школиалеодиннюанстамбулиїхнійтуалетнийпапірзамістьвибухівкикацапивжопусобізасуньтецевсе":{
+"ch":"eyes_everywhere_ua",
+"t":"2026-12-30T12:18:25+00:00",
 "region":"Zaporizhzhia"
 }
 },
