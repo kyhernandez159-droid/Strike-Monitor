@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:20:23Z",
+"updated":"2026-12-30T07:25:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9553,34 +9553,6 @@
 "text":"💣 КАБи на Донеччину, Дніпропетровщину."
 },
 {
-"t":"2026-12-23T07:21:54+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78226",
-"text":"❗️Реактивний БпЛА через Полтавщину на Черкащину курсом на Канів, повідомили у Повітряних силах."
-},
-{
-"t":"2026-12-23T07:21:54+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78226",
-"text":"❗️Реактивний БпЛА через Полтавщину на Черкащину курсом на Канів, повідомили у Повітряних силах."
-},
-{
 "t":"2026-12-23T07:23:26+00:00",
 "region":"Cherkasy",
 "country":"UA",
@@ -9593,32 +9565,6 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78227",
 "text":"❗️Попередньо здійснено пуски крилатих ракет Х-101 з літаків стратегічної авіації, повідомили у Повітряних силах."
-},
-{
-"t":"2026-12-23T07:23:33+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215258",
-"text":"Реактивний з Дніпропетровщини курсом на Ясинувате"
-},
-{
-"t":"2026-12-23T07:25:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215260",
-"text":"Невстановлений БпЛА від Полуторки курс Космос"
 },
 {
 "t":"2026-12-23T07:26:14+00:00",
@@ -72052,6 +71998,104 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109518",
 "text":"КАБи на Харківщину — Повітряні сили\n\n📍 Читайте Суспільне Харків у WhatsApp"
+},
+{
+"t":"2026-12-30T07:23:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251561",
+"text":"Ще 🏍 БпЛА на Михайлівку зі Сходу"
+},
+{
+"t":"2026-12-30T07:20:49+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108919",
+"text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2026-12-30T07:21:42+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108920",
+"text":"🏍 Реактивний БпЛА в р-ні Канівського водосховища курсом на Київ"
+},
+{
+"t":"2026-12-30T07:23:34+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108921",
+"text":"🏍 Група реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки/Кременчук"
+},
+{
+"t":"2026-12-30T07:23:34+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108921",
+"text":"🏍 Група реактивних БпЛА з Харківщини - на Полтавщину, курсом на Кобеляки/Кременчук"
+},
+{
+"t":"2026-12-30T07:22:19+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78554",
+"text":"Реактивний БпЛА в р-ні Канівського водосховища курсом на Київ, повідомили в Повітряних силах."
+},
+{
+"t":"2026-12-30T07:21:01+00:00",
+"region":"Belgorod",
+"country":"RU",
+"city":"Belgorod",
+"lat":50.596,
+"lon":36.587,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/belgorod01/107134",
+"text":"Трое мужчин пострадали вчера при массированной атаке БПЛА в Валуйках. \n\nОдин из них — сотрудник МЧС. \n\nКроме того, повреждены 4 МКД, 6 частных домов, 6 автомоби"
 }
 ]
 }

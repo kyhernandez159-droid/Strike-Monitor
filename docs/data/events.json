@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:20:23Z",
+"updated":"2026-12-30T07:25:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -137303,7 +137303,7 @@
 {
 "id":"suspilne_kharkiv/109519/kharkiv",
 "first_t":"2026-12-30T07:18:36+00:00",
-"last_t":"2026-12-30T07:18:36+00:00",
+"last_t":"2026-12-30T07:22:03+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -137312,7 +137312,9 @@
 "lon":36.23,
 "targets":[],
 "weapons":[
-"glide bomb"
+"drone",
+"glide bomb",
+"missile"
 ],
 "reports":[
 {
@@ -137324,11 +137326,23 @@
 "role":"regional",
 "media":null,
 "thumb":null
+},
+{
+"ch":"astrapress",
+"id":135316,
+"t":"2026-12-30T07:22:03+00:00",
+"url":"https://t.me/astrapress/135316",
+"text":"11 человек пострадали от российских ударов по Харьковской области, женщина погибла при взрыве неизвестного предмета, — ОВА\n\n«В Харькове ранена 40-летняя женщина, еще у 50-летней женщины и 64-летнего мужчины диагностирована острая реакция на стресс. В Люботине острую реакцию на стресс получили женщины 53 и 78 лет, 56-летний мужчина и 12-летняя девочка. В селе Сороковка Ольховской общины — мужчины 5",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ThpZwV7lARtva9gycYbz13HHjbAPTg36Idq3IErkXngaQdd7okBl5lyWT3QvTDCNUHrPrz3T8Sn2kukw1IcoTwVVKZW461lu1pntTLgeG9jCwP6_C8mlEU9C1FhV7f6EykfHKTghIzyTpbjfQPdbV8vXwxMS25HszztYFIVpVMM9uCzuBdre-J8ZE2Mmp1tjtZoby-82GjCy8XY_2d7paznrxUhWLhnUU5z3-ljPS0ESoe_kMd1IlCXZ2wxJdUYhVFnEKA2Y2edjavQgis4YDH6dS_GA-_V-Wopwwq6jEy8VwtplmDsTgW46-H04MsjKa7SS96aioMmorjnD9GQ1Hw.jpg"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
