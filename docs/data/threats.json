@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T09:25:39Z",
+"updated":"2026-12-30T09:30:30Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9679,20 +9679,6 @@
 "text":"Пуски КАБ вектором на Комишуваху"
 },
 {
-"t":"2026-12-23T09:26:04+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81255",
-"text":"Реактивний БпЛА на Миколаївщину з півдня — Повітряні сили ЗСУ"
-},
-{
 "t":"2026-12-23T09:26:17+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -9719,20 +9705,6 @@
 ],
 "url":"https://t.me/kpszsu/107340",
 "text":"🚀КАБи на Запорізьку область."
-},
-{
-"t":"2026-12-23T09:30:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215356",
-"text":"Невстановлений БпЛА над Островом курс центр"
 },
 {
 "t":"2026-12-23T09:30:54+00:00",
@@ -71607,6 +71579,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85237",
 "text":"Кислиця дуже низько реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T09:27:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219995",
+"text":"Реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-30T09:27:30+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108989",
+"text":"🏍 Одещина: Реактивні БпЛА з акваторії Чорного моря, курсом на Вилкове"
+},
+{
+"t":"2026-12-30T09:27:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164204",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Пʼятихатки/ Сокільники \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
