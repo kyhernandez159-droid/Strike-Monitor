@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T15:40:26Z",
+"updated":"2026-12-30T15:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,18 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T15:42:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215794",
-"text":"Реактивні:\n1 на Світанок\n1 НХ - Розумівка"
 },
 {
 "t":"2026-12-23T15:58:09+00:00",
@@ -72485,6 +72473,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/251952",
 "text":"КАБи з Кінських Роздорів на Трудове/східний перетин"
+},
+{
+"t":"2026-12-30T15:41:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220402",
+"text":"КАБи в напрямку Терсянки"
+},
+{
+"t":"2026-12-30T15:43:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220407",
+"text":"КАБи далі на Новомиколаївку !"
+},
+{
+"t":"2026-12-30T15:40:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251956",
+"text":"КАБи на Терсянку/Новомиколаївку"
+},
+{
+"t":"2026-12-30T15:44:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251964",
+"text":"КАБи впали"
 }
 ]
 }
