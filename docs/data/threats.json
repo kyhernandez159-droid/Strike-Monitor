@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:45:24Z",
+"updated":"2026-12-30T19:50:38Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,34 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T19:46:35+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":"Zhytomyr",
-"lat":50.254,
-"lon":28.658,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107438",
-"text":"🏍 Реактивний БпЛА курсом на Житомир з півночі."
-},
-{
-"t":"2026-12-23T19:49:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248281",
-"text":"Молнія не Степне з півдня"
 },
 {
 "t":"2026-12-23T20:12:12+00:00",
@@ -73819,6 +73791,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/252150",
 "text":"Лежине - уважно по FPV"
+},
+{
+"t":"2026-12-30T19:46:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220600",
+"text":"Ланцет східніше Балабине на Полуторку"
+},
+{
+"t":"2026-12-30T19:47:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220601",
+"text":"Активність Молній над руслом"
+},
+{
+"t":"2026-12-30T19:44:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252152",
+"text":"Ще «Ланцет» з півдня до Полуторки"
+},
+{
+"t":"2026-12-30T19:45:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252153",
+"text":"Акустика БпЛА над ВХ"
+},
+{
+"t":"2026-12-30T19:46:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252154",
+"text":"«Молнія» на Піски/Дослідну з русла"
 }
 ]
 }
