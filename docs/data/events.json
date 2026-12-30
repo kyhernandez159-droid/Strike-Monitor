@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T15:35:35Z",
+"updated":"2026-12-30T15:40:26Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141491,7 +141491,7 @@
 {
 "id":"truexanewsua/151354/kyiv",
 "first_t":"2026-12-30T14:49:29+00:00",
-"last_t":"2026-12-30T15:10:02+00:00",
+"last_t":"2026-12-30T15:36:02+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -141577,6 +141577,16 @@
 "lat":50.4622,
 "lon":30.3127
 }
+},
+{
+"ch":"yuzhny_front_ZOV",
+"id":29256,
+"t":"2026-12-30T15:36:02+00:00",
+"url":"https://t.me/yuzhny_front_ZOV/29256",
+"text":"🇺🇦💥 Момент взрыва в Киеве\n\nУкроСМИ сообщают, что взрыв произошёл вблизи Государственного центра по ядерной и радиационной безопасности, в результате повреждено серверное оборудование.\n\nПодпишитесь на Южный фронт|\nПредложить новость",
+"role":"claims",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/k_YZdwGDrgRuZ-4YaigCx7h_h0pBgJFACn2IcYgutRMp9Kw7TrEuw7AscqOueoltrNmZpBS7YCqa61fM0miqYYXvun-3KRc5uYNVfsHIBfb88Kncd1yEWJpN06UFkJ4yn4If8Ay6qkRSkPz4hI43IUJrBeSyN-0ZoifBLtGqRt22aa-DWfyaUA9GvtzfYia-NMKsFR9Uaf8CqhkMJZ-JzBsvcTxCdA2p1CFYO2Zy2x16rUy6l1WKrwsZPkvOTZC-jiT4JRNKcc4XEZUl0U9_tA5RUumXR0zGLNRm9mN-lVRZi-vPDPQ_EmofB9D5-nnQqzenM1YeDbkzV0cgdsug3A"
 }
 ],
 "district":null,
@@ -141587,7 +141597,7 @@
 "lon":30.3127
 },
 "confirm":{
-"sources":6,
+"sources":7,
 "official":[
 "dsns_telegram"
 ]
