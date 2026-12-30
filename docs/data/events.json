@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:45:21Z",
+"updated":"2026-12-30T10:50:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -132655,7 +132655,7 @@
 "text":"Ворог продовжує тероризувати Одещину. Внаслідок чергової атаки рф пошкоджено приватне домоволодіння. Виникла пожежа. В ході ліквідації загорання підрозділом ДСНС врятовано 20 тварин.\n\nІнформація про постраждалих не надходила.",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/dbzzDrkEvXn_kS8OdwOUmPl19qaaT3ohJG1ZG_VnEeu_klRvpoWpz1HLAA0Y-F0agmYrfgtaY2a-sNEsQHNJGJHTPg6ZXkuhFP9rzF2E-XjEwlusZ351fAqA7WLI5Pb-bBZaFhDDbYj4UZSqffwqSKXiidToBn-RIHml0AqrxaIyx_vobtEOYvM5YJkFviGVquWvxAn-StU6L_3YrjdP4ZmXdptuJEDB12kBDvFGIXqwDI8YZtPGue4o6HBpkCOJzewdipjh8i_r46j8ZCWci2xwxMHL5cxHeh0Q3HfB_ol-f-yCTgmzM9c2Vf3-7iy-O7y0cTyhqNS5xBXzMWE00g.jpg"
+"thumb":"https://cdn4.telesco.pe/file/YVKq6qGNqAzgeTXIK4K9XtWIW6FTv_aYmHysoomuN9zKKeBLi7XDdYPVbBEVtPFICgvYF03bJj3RM1fv8OB90BpiWIbkPMbKLwdOs-utB1PsPqvfvsDBcYpZ2VKBu0UYSitcALSMPoa80G94AoU_n9ALGE6-yEE7aM1u6esAmbcmSKM7Mv-zhniM-X1GDr00ifcOD3vIUr9pBqNlDBUSCpVACkt9kEyhhQxbcGiy1AFTkjyIWv6rVmucKDU62lUTi9uTWk86E0qwROvHRpWT3lJFywf630aKOfDggo8W1N2H0DQaxUbprzxjEUa59mT543eQYyd4RX8IHTYDkJkbbQ.jpg"
 },
 {
 "ch":"suspilneodesa",
@@ -138411,7 +138411,7 @@
 {
 "id":"suspilnednipro/76251/region:Dnipropetrovsk",
 "first_t":"2026-12-30T08:56:00+00:00",
-"last_t":"2026-12-30T08:56:00+00:00",
+"last_t":"2026-12-30T10:48:11Z",
 "place_key":"region:Dnipropetrovsk",
 "city":null,
 "region":"Dnipropetrovsk",
@@ -138419,6 +138419,7 @@
 "lat":48.3,
 "lon":35.0,
 "targets":[
+"energy",
 "residential"
 ],
 "weapons":[],
@@ -138432,11 +138433,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/nnwFZpQWw0TIw9mX4moD4ffSfN2fmB5js8KRhHVTQB1ML_bMXi-4oOZA4D9N58FWu3YRhzQbNNpscGB_M6bdpY0K1ojRv0H4kMjDOqr9XUNJi2afWBsimuBjjPLFxH5oi7jh7L_jJlG5Uv5RCmNAIwWwnYYpvrrVlbkZNGHZlqKIXpXVllzAS7DAh_8MoD5ecja9unE3cdmdxbEMfdmIt_DHP21ep8HOEOGp92_noaU4PICHfqoppoBbgeK_exf0l1mDOaMO3jDk2qMNZklvjDtZEYeE2KciAtOmfSoezM3kmEP4_219nDSafoyO7EWUU0VkqlwYvMoMbHdl6Dp5Lg.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1471677,
+"t":"2026-12-30T10:48:11Z",
+"url":"https://suspilne.media/1471677-rf-zavdala-odnogo-z-najmasovanisih-udariv-po-ukrainskij-energetici-na-dnipropetrovsini-znestrumleni-sahti-koreckij/",
+"text":"РФ завдала одного з наймасованіших ударів по українській енергетиці, на Дніпропетровщині знеструмлені шахти — Корецький. Росія атакувала енергетичні об'єкти у п'яти областях України. На Дніпропетровщині знеструмлені шахти, триває підйом гірників на поверхню",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnenews/81886/kyiv",
@@ -139120,6 +139133,48 @@
 "official":[
 "dsns_telegram"
 ]
+}
+},
+{
+"id":"eyes_everywhere_ua/220089/zaporizhzhia",
+"first_t":"2026-12-30T10:47:34+00:00",
+"last_t":"2026-12-30T10:47:51+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":220089,
+"t":"2026-12-30T10:47:51+00:00",
+"url":"https://t.me/eyes_everywhere_ua/220089",
+"text":"Вибух який чули в Петро Михайлівці від КАБів на перетині",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":251678,
+"t":"2026-12-30T10:47:34+00:00",
+"url":"https://t.me/operatyvnohlep/251678",
+"text":"Впав без детонації на дорозі",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"sources":2
 }
 }
 ]

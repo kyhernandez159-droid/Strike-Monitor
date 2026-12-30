@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:45:21Z",
+"updated":"2026-12-30T10:50:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,48 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:46:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215403",
-"text":"Невстановлений БпЛА Степне"
-},
-{
-"t":"2026-12-23T10:47:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247649",
-"text":"Невстановлений БпЛА над Степним"
-},
-{
-"t":"2026-12-23T10:49:40+00:00",
-"region":"Leningrad",
-"country":"RU",
-"city":null,
-"lat":59.8,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/bazabazon/51928",
-"text":"⚡️Над Ленобластью впервые сбили ракету.\n\nКак сообщил «Базе» пресс-секретарь губернатора Ленинградской области — председатель комитета по информационной политике"
 },
 {
 "t":"2026-12-23T10:51:41+00:00",
@@ -73065,6 +73023,202 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81531",
 "text":"Реактивний БпЛА повз Казанку, курсом на Кіровоградщину — ПС ЗСУ"
+},
+{
+"t":"2026-12-30T10:45:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220086",
+"text":"Космос уважно по ФПВ"
+},
+{
+"t":"2026-12-30T10:45:59+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220087",
+"text":"КАБи далі на Дніпропетровщину"
+},
+{
+"t":"2026-12-30T10:46:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220088",
+"text":"КАБи пролітають західніше Новопавлівки курс Юрківка/ Одарівка"
+},
+{
+"t":"2026-12-30T10:48:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220090",
+"text":"Ще пуск КАБ зі східних околиць Токмаку в Зарічне"
+},
+{
+"t":"2026-12-30T10:48:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220091",
+"text":"КАБи далі до Новоіванівки"
+},
+{
+"t":"2026-12-30T10:45:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251672",
+"text":"КАБи далі на Вільноуланівське/Нагірне"
+},
+{
+"t":"2026-12-30T10:45:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251673",
+"text":"FPV Космос"
+},
+{
+"t":"2026-12-30T10:45:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251674",
+"text":"Ще група КАБів на Одарівку"
+},
+{
+"t":"2026-12-30T10:45:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251675",
+"text":"Ці КАБи далі на Улянівку"
+},
+{
+"t":"2026-12-30T10:46:24+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251677",
+"text":"Ці КАБи на Дніпропетровщину вилітають"
+},
+{
+"t":"2026-12-30T10:47:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251679",
+"text":"Ці КАБи повз Блакитне на Кущове/Новоіванівку"
+},
+{
+"t":"2026-12-30T10:48:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251680",
+"text":"Ще група КАБів з району Токмака на Одарівку/Блакитне"
+},
+{
+"t":"2026-12-30T10:48:33+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109018",
+"text":"🏍 Кіровоградщина: реактивні БпЛА повз/на Кам'янець курсом на Знам'янку."
+},
+{
+"t":"2026-12-30T10:49:25+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164208",
+"text":"🚨 м. Харків — повітряна тривога\n\nФпв на Пʼятихатки \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
