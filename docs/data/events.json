@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T12:55:20Z",
+"updated":"2026-12-30T13:00:34Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -137665,7 +137665,7 @@
 "text":"👮‍♀️ upd: У Дніпрі затримали 19-річну спільницю терориста, який влаштував подвійний теракт на замовлення рф.\n\nВнаслідок вчорашніх вибухів загинув 24-річний виконавець, якого російські спецслужби використали як терориста-смертника. Ще 12 людей постраждали, серед них четверо поліцейських.\n\nЗатримана допомагала купувати компоненти для вибухівки та надала свої дані для отримання грошей. Разом із загиб",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/WEw6LknLZ8T0CpVNJsRsyw2chppmdnq5tKX0oD8IZZOCmEAecWaPQh_qqJc9FLWbhlMij7Qs2b6Cxkler8QdP96BzZFB93AYz_tMyYuJDwro_43GbOw7QuZAVJWMcblogH6Rak3-AOBNDSObpGZzcCR5RRsLUpC7PBp2-TbzH7UXUu29jVHzrSv1Dx1m9oD-QT9BnfMJMVY8BaYMNe466WWBR9YbtzO3_yggjgC4mPE1n1HkB0eh_iHgp8QjA6T4Qj89ZqsPc6edPjXLSp0qjF1SoFer04ojWXIpq89JPC6bhR6v-7YUh-m0TAOO6-Y_tGTcRCRW4zl3hFGsOESFAQ.jpg",
+"thumb":"https://cdn4.telesco.pe/file/NxrKDjwt9qNY8lnYGTnCp9qeJ5NaMDVyWSFy9kfpUdXfFOTKnqeOfSzeTKF4hoGG93EArEGMf6Aci2n8S8LywAoaGvgAVKPi_fRN3XlGbHte7MeknuokCqDigU2OCySZ3tAKQIL5nYoQMxblWYHfo6J4WiIZ817871p6U7cm4VKzJY2zu6k7cy3iM6AUygrrcpqLuCE6NRe_FbBxFHEtEB6sN4MIOQdcc1keInIEiLi0WiYIa4t648zPd7jsnwPMdDL5qQYanA-74j0tvB5nsLVpew4uOrZxAns41rFTgsp-G4Lk4nnM46dFxOU7T2ABXZlqMfdPCIBiBc5C5r_jNg",
 "followup":true,
 "late":true
 }
@@ -140410,6 +140410,35 @@
 "media":null,
 "thumb":null,
 "heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"dnepr_operativ/120783/dnipro",
+"first_t":"2026-12-30T12:57:19+00:00",
+"last_t":"2026-12-30T12:57:19+00:00",
+"place_key":"dnipro",
+"city":"Dnipro",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"lat":48.465,
+"lon":35.046,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"dnepr_operativ",
+"id":120783,
+"t":"2026-12-30T12:57:19+00:00",
+"url":"https://t.me/dnepr_operativ/120783",
+"text":"🔴На цих кадрах момент ліквідації чоловіка, завербованого росіянами для закладання вибухівки в Центральному районі Дніпра \n\nВибухівку чоловік закласти встиг, але тільки одну. Другу російські спецслужбісти активували дистанційно, в результаті – зловмисник загинув.\n\nКоли на місце прибули спецслужби, кацапи активували і закладений в зазначене місце СВП. В результаті вибуху поранено дванадцять людей.\n\n",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/CA-ipLtY9DrxqGAMqRxtdxQg8JReDHH4Kwkp_QQwz8TOdvfE54hxRAYNICv3GS3XIAAi_Vd02lB7AyxytvxCnI6ba1DA_LINo-JzoiJL4iq2BQ6IYZyU8NM4-z6lNFU7_xnbVsOaIttKdw6hGE_XQSIrrbuEej6c-zLlJ2vhakCkspJuRhLS8ICh7BC55-NiCzi6eJx60T8tbFqu9VXnTzybke3CzCO__Rl8cjtGHMauBoTBA2ZYlZ3psqb3oG7mmAJZq1U5saXdlHy0AxfePBfngt-HrTR2Ponud4keL_FFFP1FiWGCjCvqOwZPXEjnkDxPXOUSEILPmdixASb9oQ",
+"archive":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120783"
 }
 ],
 "district":null,
