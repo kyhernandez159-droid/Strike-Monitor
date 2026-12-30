@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T18:20:20Z",
+"updated":"2026-12-30T18:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,48 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T18:21:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248205",
-"text":"Канівське під атакою FPV"
-},
-{
-"t":"2026-12-23T18:22:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215978",
-"text":"Молнія між Розумівкою та Канівським"
-},
-{
-"t":"2026-12-23T18:25:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215979",
-"text":"Молнія без фіксації"
 },
 {
 "t":"2026-12-23T18:27:02+00:00",
@@ -73153,6 +73111,76 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/220527",
 "text":"Запоріжжя / область - поки локаційно чисто\n\nАле, ще реактивний північним перетином, курс західний"
+},
+{
+"t":"2026-12-30T18:20:50+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109086",
+"text":"🏍 Реактивні БпЛА на півночі Київщини та Рівненщини, курс західний."
+},
+{
+"t":"2026-12-30T18:20:50+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109086",
+"text":"🏍 Реактивні БпЛА на півночі Київщини та Рівненщини, курс західний."
+},
+{
+"t":"2026-12-30T18:22:52+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Chernihiv",
+"lat":51.498,
+"lon":31.289,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109087",
+"text":"🏍 Реактивні БпЛА на півночі та півдні від Чернігова, курс на Київщину."
+},
+{
+"t":"2026-12-30T18:22:52+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109087",
+"text":"🏍 Реактивні БпЛА на півночі та півдні від Чернігова, курс на Київщину."
+},
+{
+"t":"2026-12-30T18:24:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109088",
+"text":"🏍 Реактивний БпЛА на Запоріжжя з півночі."
 }
 ]
 }
