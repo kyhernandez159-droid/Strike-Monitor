@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:25:22Z",
+"updated":"2026-12-30T14:30:31Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141329,7 +141329,7 @@
 {
 "id":"truexanewsua/151349/kyiv",
 "first_t":"2026-12-30T14:24:15+00:00",
-"last_t":"2026-12-30T14:24:15+00:00",
+"last_t":"2026-12-30T14:26:28+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -141346,6 +141346,51 @@
 "url":"https://t.me/truexanewsua/151349",
 "text":"❗️Вибух у Києві стався біля центру ядерної безпеки: пошкоджено сервери, – ДНТЦ ЯРБ\n\nТРУХА⚡️Україна | Надіслати новину",
 "role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"vchasnoua",
+"id":167189,
+"t":"2026-12-30T14:26:28+00:00",
+"url":"https://t.me/vchasnoua/167189",
+"text":"❗️ У Києві вибух пошкодив сервери центру ядерної безпеки, — ДНТЦ ЯРБ\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/faP7b_OhVdJhkqfBbahlbcbOMCsDnFaYB06V7E5-T1yM0wQHSGq63RZZIaCDmI9m7HXmZbIidNMZmOEiThaMR_T4qjWKwsMnR8wnQNELePyem-fGZbGORqhnWe9sX1hyX4FjimuX9CD1fhXQTUtT7H-V571XsgQppaEILj5fgUjev0HtjpQRG3BgOjhjwT0fxiMdNSs17YRhY55-x_tRKCeGaXiieZbyxyUj4jRDVmCy87LNlPWCZlPExU1bxyHJX0lX2ky2S2DlIkVGRU4WmuRVwAK2lsw5VvFqAOYJwJlf4-4cVIv2QHer_0CR9vBGAMGy0ZMz12cAnCE7zJcvpA.jpg",
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"sources":2
+}
+},
+{
+"id":"operatyvnohlep/251850/zaporizhzhia",
+"first_t":"2026-12-30T14:28:33+00:00",
+"last_t":"2026-12-30T14:28:33+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"commercial"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":251850,
+"t":"2026-12-30T14:28:33+00:00",
+"url":"https://t.me/operatyvnohlep/251850",
+"text":"На Пісках FPV намагалася атакувати торговий кіоск, влучила в дорогу поруч",
+"role":"local",
 "media":null,
 "thumb":null
 }
