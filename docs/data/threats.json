@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T04:35:32Z",
+"updated":"2026-12-30T04:40:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9427,20 +9427,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247495",
 "text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-23T04:38:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215165",
-"text":"Молнія повз Канівське на Розумівку"
 },
 {
 "t":"2026-12-23T04:42:34+00:00",
@@ -72272,6 +72258,20 @@
 ],
 "url":"https://t.me/kpszsu/108868",
 "text":"🏍 Київ: реактивний БпЛА на Бортничі"
+},
+{
+"t":"2026-12-30T04:36:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108869",
+"text":"🏍 Запоріжжя: реактивний БпЛА з півночі"
 }
 ]
 }
