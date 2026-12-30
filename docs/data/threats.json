@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:45:21Z",
+"updated":"2026-12-30T11:50:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,144 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T11:45:35+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107366",
-"text":"🚀Ще балістична ракета через Чернігівщину!"
-},
-{
-"t":"2026-12-23T11:46:20+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44421",
-"text":"Балістика на Київ."
-},
-{
-"t":"2026-12-23T11:46:29+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107367",
-"text":"🚀Балістика на Київ!"
-},
-{
-"t":"2026-12-23T11:47:16+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/247703",
-"text":"Ще 2 балістики на Київ"
-},
-{
-"t":"2026-12-23T11:47:21+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Brovary",
-"lat":50.511,
-"lon":30.79,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44422",
-"text":"2 ракети пролетіли Бровари на Київ."
-},
-{
-"t":"2026-12-23T11:47:21+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44422",
-"text":"2 ракети пролетіли Бровари на Київ."
-},
-{
-"t":"2026-12-23T11:48:10+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107369",
-"text":"🚀Балістика на Київ!"
-},
-{
-"t":"2026-12-23T11:48:24+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80322",
-"text":"Переморське реактивний він ще в морі\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T11:50:10+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107370",
-"text":"🚀Ще балістика на Київ!"
-},
-{
-"t":"2026-12-23T11:50:15+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/monitorwarr/44424",
-"text":"Ще ракета на Київ."
 },
 {
 "t":"2026-12-23T11:50:29+00:00",
@@ -72713,6 +72575,46 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85398",
 "text":"Два реактивних з Миколаєва на Доброслав\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T11:45:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251717",
+"text":"Ще FPV Піски"
+},
+{
+"t":"2026-12-30T11:46:54+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Izmail",
+"lat":45.351,
+"lon":28.837,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85219",
+"text":"❗️Реактивний БпЛА курсом на Ізмаїл — Повітряні сили"
+},
+{
+"t":"2026-12-30T11:46:25+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85417",
+"text":"Другий реактивний Ташине \nПрогресівка\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
