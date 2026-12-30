@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:10:24Z",
+"updated":"2026-12-30T11:15:20Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -138061,7 +138061,8 @@
 "text":"29 грудня 2023 року росія здійснила один із наймасованіших обстрілів України, застосувавши 158 засобів повітряного нападу. Понад 50 загиблих, сотні постраждалих, зруйновані житлові будинки, пошкоджені лікарні та інші об'єкти цивільної інфраструктури. Поки українські рятувальники розбирали завали та діставали з-під них людей, російська пропаганда звітувала про успішне ураження цілей.\n\nВже наступног",
 "role":"russia",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/u43qkvNApLI7YXtJ06Str2lH2DfQjDAzG-uBLSuT99QRBrlpcXtOGKL5NpfenMJ9EfGB7cwDT9vq99f0q1YlJSZj2NcJs8pxWqW3WoTY2JdVUSwxZ-R8zCRXYylXKmLvVUws6toDQhWGVYMJNquwTR5kiRJQcuyCbbmcEyO1QZneSJRidU27P0w2j3qgWaLqVoQNgXMrCx5cI8uKzsfCutK7ZHNwq8IpLzhw0joh2mz4AoXKcDhRFrvbzMxyTnXsHSPmj06VNjZDgZcQFSDqe5djIVblgDQXPp5qhuRD2ch_PIRH7jKfPg7t-zYYZ9d6IB2iy9WKpYVsLcOE6UhmpA"
+"thumb":"https://cdn4.telesco.pe/file/u43qkvNApLI7YXtJ06Str2lH2DfQjDAzG-uBLSuT99QRBrlpcXtOGKL5NpfenMJ9EfGB7cwDT9vq99f0q1YlJSZj2NcJs8pxWqW3WoTY2JdVUSwxZ-R8zCRXYylXKmLvVUws6toDQhWGVYMJNquwTR5kiRJQcuyCbbmcEyO1QZneSJRidU27P0w2j3qgWaLqVoQNgXMrCx5cI8uKzsfCutK7ZHNwq8IpLzhw0joh2mz4AoXKcDhRFrvbzMxyTnXsHSPmj06VNjZDgZcQFSDqe5djIVblgDQXPp5qhuRD2ch_PIRH7jKfPg7t-zYYZ9d6IB2iy9WKpYVsLcOE6UhmpA",
+"archive":"https://web.archive.org/web/2/https://t.me/exilenova_plus/36542"
 }
 ],
 "district":null,
@@ -139258,7 +139259,7 @@
 {
 "id":"kharkivlife/164209/kharkiv",
 "first_t":"2026-12-30T10:58:18+00:00",
-"last_t":"2026-12-30T10:58:37+00:00",
+"last_t":"2026-12-30T11:13:03+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -139266,7 +139267,8 @@
 "lat":49.993,
 "lon":36.23,
 "targets":[
-"energy"
+"energy",
+"residential"
 ],
 "weapons":[
 "drone"
@@ -139286,7 +139288,8 @@
 "name":"Шевченківський район",
 "lat":50.0471,
 "lon":36.2154
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/164209"
 },
 {
 "ch":"ihor_terekhov",
@@ -139302,7 +139305,19 @@
 "name":"Шевченківський район",
 "lat":50.0471,
 "lon":36.2154
-}
+},
+"archive":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5252"
+},
+{
+"ch":"astrapress",
+"id":135346,
+"t":"2026-12-30T11:13:03+00:00",
+"url":"https://t.me/astrapress/135346",
+"text":"В Валуйках Белгородской области Украина могла пытаться атаковать 752-й гвардейский мотострелковый полк, — OSINT-анализ ASTRA\n\nНовые свидетельства от Exilenova+ атаки беспилотников в Валуйках показали повреждения построек в том же районе, где ранее ASTRA уже геолоцировала следы попаданий. \n\nМеста повреждений расположены в одном районе и примерно в одном километре от территории 752-го гвардейского м",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YaJPTob3Lf1tE5HDg80TGD00e8jBTV150eWTX8_CGO-990vJNw-U2NEAq2Gnke0jLCfBKH0kdMZbAbjAns0fp1UXyktYY8CfJERg3u-jsc1L1btF005PagAwHR68X91u9FH_AeS0F-h8F-rnv2tj-7i2Y8F5LfTMymAroHcaSJUhzcjefQX1lCtT_BWqEQr9tXaK7XSB4O4y-pzJEtRfDAtQnZmduu_tqGveb1yd7mmHBKOo9pHKXmXli2k16r09Rr0qbVrKsqXqE_UTNoL1QTAHLyPqmJ03iAEw-Ps49F_p8RpWXkLMEcfC0SMUV3EXNwE6zfqK8M7ejRIeyUkqpQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/astrapress/135346"
 }
 ],
 "district":null,
@@ -139316,7 +139331,7 @@
 "official":[
 "ihor_terekhov"
 ],
-"sources":2
+"sources":3
 }
 },
 {
@@ -139345,6 +139360,69 @@
 "role":"regional",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"kharkivlife/164211/kharkiv",
+"first_t":"2026-12-30T11:11:45+00:00",
+"last_t":"2026-12-30T11:11:45+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"kharkivlife",
+"id":164211,
+"t":"2026-12-30T11:11:45+00:00",
+"url":"https://t.me/kharkivlife/164211",
+"text":"Після вибуху здійнявся сильний дим\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/aw5SmtsjddkYXjiwfWR00KQq2ttKhRsbOwR6BUpml2xmQAMPKVmMN9rXuh0vIZmpsxs2dwRTWM-FkHKhEbgefyODl8w795owAIkIGqEw4azf7izqPrl-wYv9WCDIQhsAf5Ljc121ziXmv9zvDNkafl9IpcZrTGEooX-lByxBquNtMGuPWoPSCC74OisysZJUzf0358VtOwQxP1Z4otLgcb9b3Rs-u9z86kzTDeOmSU-MuxX8pFy7MaUvPtGQzxkb9y4MUS9ZDqH2dSRTHWvUDPrzwIrOvOYqZhvqpOUvJpS34pkq8OxkBar71SMKFtQByLcA2oDuZeVQG7ZAki0Uzw",
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/kharkivlife/164211"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"astrapress/135346/region:Belgorod",
+"first_t":"2026-12-30T11:13:03+00:00",
+"last_t":"2026-12-30T11:13:03+00:00",
+"place_key":"region:Belgorod",
+"city":null,
+"region":"Belgorod",
+"country":"RU",
+"lat":50.7,
+"lon":37.2,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"astrapress",
+"id":135346,
+"t":"2026-12-30T11:13:03+00:00",
+"url":"https://t.me/astrapress/135346",
+"text":"В Валуйках Белгородской области Украина могла пытаться атаковать 752-й гвардейский мотострелковый полк, — OSINT-анализ ASTRA\n\nНовые свидетельства от Exilenova+ атаки беспилотников в Валуйках показали повреждения построек в том же районе, где ранее ASTRA уже геолоцировала следы попаданий. \n\nМеста повреждений расположены в одном районе и примерно в одном километре от территории 752-го гвардейского м",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/YaJPTob3Lf1tE5HDg80TGD00e8jBTV150eWTX8_CGO-990vJNw-U2NEAq2Gnke0jLCfBKH0kdMZbAbjAns0fp1UXyktYY8CfJERg3u-jsc1L1btF005PagAwHR68X91u9FH_AeS0F-h8F-rnv2tj-7i2Y8F5LfTMymAroHcaSJUhzcjefQX1lCtT_BWqEQr9tXaK7XSB4O4y-pzJEtRfDAtQnZmduu_tqGveb1yd7mmHBKOo9pHKXmXli2k16r09Rr0qbVrKsqXqE_UTNoL1QTAHLyPqmJ03iAEw-Ps49F_p8RpWXkLMEcfC0SMUV3EXNwE6zfqK8M7ejRIeyUkqpQ.jpg",
+"archive":"https://web.archive.org/web/2/https://t.me/astrapress/135346"
 }
 ],
 "district":null,
