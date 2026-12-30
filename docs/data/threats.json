@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:30:28Z",
+"updated":"2026-12-30T17:35:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,48 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T17:33:00+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107426",
-"text":"🏍 Група реактивних БпЛА із Сумщини курсом на Полтавщину (Зіньків)"
-},
-{
-"t":"2026-12-23T17:33:00+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107426",
-"text":"🏍 Група реактивних БпЛА із Сумщини курсом на Полтавщину (Зіньків)"
-},
-{
-"t":"2026-12-23T17:33:47+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":"Poltava",
-"lat":49.588,
-"lon":34.551,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnepoltava/56952",
-"text":"Група реактивних БпЛА курсом на Зіньків - Повітряні Сили ЗСУ"
 },
 {
 "t":"2026-12-23T17:37:25+00:00",
@@ -73071,6 +73029,20 @@
 ],
 "url":"https://t.me/kharkivlife/164245",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Пʼятихатки \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-30T17:32:56+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/85738",
+"text":"Карусель 2 шахеда в море\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
