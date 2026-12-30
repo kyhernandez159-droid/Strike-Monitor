@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:05:22Z",
+"updated":"2026-12-30T11:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,46 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T11:06:33+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107352",
-"text":"🚀 Ракета через Сумщину курсом на Лебедин"
-},
-{
-"t":"2026-12-23T11:07:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107353",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя"
-},
-{
-"t":"2026-12-23T11:08:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/info_zp/180199",
-"text":"❗ Реактивний над містом"
 },
 {
 "t":"2026-12-23T11:12:29+00:00",
@@ -73213,6 +73173,88 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85370",
 "text":"Реактивних 2 обережно\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T11:06:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220100",
+"text":"Невстановлений БпЛА з півдня курсом на Степне"
+},
+{
+"t":"2026-12-30T11:10:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251691",
+"text":"«Молнія» над Космосом на Дослідну"
+},
+{
+"t":"2026-12-30T11:08:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109020",
+"text":"🛵 Харків: БпЛА курсом на місто"
+},
+{
+"t":"2026-12-30T11:08:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109540",
+"text":"БпЛА курсом на Харків — Повітряні сили\n\n📍 Читайте Суспільне Харків у WhatsApp"
+},
+{
+"t":"2026-12-30T11:07:07+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164210",
+"text":"БПЛА на Жуки\n\nupd: без фіксації\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-30T11:08:36+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85372",
+"text":"Загальна кількість реактивних 4шт, в морі кружляють✈️\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
