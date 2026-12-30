@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:55:20Z",
+"updated":"2026-12-30T08:00:28Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -137327,7 +137327,7 @@
 {
 "id":"vchasnoua/167133/sloviansk",
 "first_t":"2026-12-30T07:17:23+00:00",
-"last_t":"2026-12-30T07:17:23+00:00",
+"last_t":"2026-12-30T07:59:37+00:00",
 "place_key":"sloviansk",
 "city":"Sloviansk",
 "region":"Donetsk",
@@ -137362,11 +137362,23 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/f3TSxTvsZ2zizRmxWKVEjYRc-i8xE_MvNEb3Yz0VKQm899CtI9qRBuT-F99Eh4EzpsoXa6wRecF7RyWEb3jwBqz3wlejTHqt6RQOZwSKdsv4Tt-pUqpzp_q6qzwF5CW1Xb5cTHlnPzK9BngOIbsLHi8sIVPjpOr3uurjXQGVXMDSL7Y4_Xd1ue4BsTOFnyENoGdA_JsYpNOX2yvRTfVptk7HSRUz6DKhT9Z4aFQNgl9LIwpZJhV4kQEIhpKQgbpKg235b9rb9NDUn5PxnR65jdhNqKXrPjvVjSiFq_nJf4iSzaAnxhTSuWADIs0RPCjJdpxnm2hyYDR4qmBEUAzt_A.jpg",
 "followup":true
+},
+{
+"ch":"suspilnedonbas",
+"id":48174,
+"t":"2026-12-30T07:59:37+00:00",
+"url":"https://t.me/suspilnedonbas/48174",
+"text":"Російські війська протягом усього дня 29 грудня завдавали ударів FPV-дронами по Слов’янську та селищу Мирне. Атаки забрали життя двох людей, ще шестеро зазнали поранень. Також пошкоджені автомобілі та комунальна техніка, повідомив начальник МВА Вадим Лях.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Z7vWhV1UpDDKpS-GgH3gofMZwdVIe0u0GyDmM26GakYbOnVjVVuI4OQ_o2Z61oPnAYsyO1ke1xuZkFSXewkJ1Al83Kb6-xl2zeIKIV1Y-KMm8EjLIqnd6RGa0phGaQvbJOC5iVydiwNQ1RBklusrXzkhjulq7xioIJzzf2WrtjPEwQyDcFnYcZI3m40qO0_zV9Hji9zBe7cOL0UZ2CCIKzDiM06y2zdDLVEGwmAuiT2GjfOhmLH7OEMEk0YU2sZMq_qSRI3cmhEVEtDBqk6LR9PTRi8yl-WRAa9KbuTrRe7pu0Eym3H5HTHY6cMPKvyCcNvnXjavmGPK3L2r1Iqx5Q.jpg"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{},
+"confirm":{
+"sources":2
+},
 "followups":1
 },
 {
