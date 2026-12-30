@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T00:40:24Z",
+"updated":"2026-12-30T00:45:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -71896,6 +71896,34 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42772",
 "text":"6 MiG-31K fighters are airborne, flying near Lipetsk Oblast. \n\nThere may be repeated launches of Kinzhals."
+},
+{
+"t":"2026-12-30T00:43:19+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/astrapress/135294",
+"text":"Три человека пострадали в результате баллистической атаки по Киеву, — КГВА\n\nВ Киевской городской военной администрации сообщили, что результате удара по украинс"
+},
+{
+"t":"2026-12-30T00:43:19+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/astrapress/135294",
+"text":"Три человека пострадали в результате баллистической атаки по Киеву, — КГВА\n\nВ Киевской городской военной администрации сообщили, что результате удара по украинс"
 }
 ]
 }
