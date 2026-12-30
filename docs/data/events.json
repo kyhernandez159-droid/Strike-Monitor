@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:55:23Z",
+"updated":"2026-12-30T11:00:35Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -139206,6 +139206,70 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"kharkivlife/164209/kharkiv",
+"first_t":"2026-12-30T10:58:18+00:00",
+"last_t":"2026-12-30T10:58:37+00:00",
+"place_key":"kharkiv",
+"city":"Kharkiv",
+"region":"Kharkiv",
+"country":"UA",
+"lat":49.993,
+"lon":36.23,
+"targets":[
+"energy"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"kharkivlife",
+"id":164209,
+"t":"2026-12-30T10:58:37+00:00",
+"url":"https://t.me/kharkivlife/164209",
+"text":"Зафіксовано влучання ворожого дрону по енергообєєкту у Шевченківському районі. Наслідки зʼясовуємо.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.0471,
+"lon":36.2154
+}
+},
+{
+"ch":"ihor_terekhov",
+"id":5252,
+"t":"2026-12-30T10:58:18+00:00",
+"url":"https://t.me/ihor_terekhov/5252",
+"text":"Зафіксовано влучання ворожого дрону по енергообєєкту у Шевченківському районі. Наслідки зʼясовуємо.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.0471,
+"lon":36.2154
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Шевченківський район",
+"lat":50.0471,
+"lon":36.2154
+},
+"confirm":{
+"official":[
+"ihor_terekhov"
+],
+"sources":2
+}
 }
 ]
 }
