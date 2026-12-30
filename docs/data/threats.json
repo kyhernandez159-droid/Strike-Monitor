@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:00:30Z",
+"updated":"2026-12-30T07:05:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9523,104 +9523,6 @@
 ],
 "url":"https://t.me/kurskadm/114500",
 "text":"🎯 23 декабря отмечается День дальней авиации ВКС России. С праздником, воздушные стратеги! Русская дальняя авиация берет свое начало от эскадры воздушных корабл"
-},
-{
-"t":"2026-12-23T07:01:49+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107247",
-"text":"🏍 Реактивний БпЛА з Одещини - на Кіровоградщину, курс на північний захід."
-},
-{
-"t":"2026-12-23T07:01:49+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107247",
-"text":"🏍 Реактивний БпЛА з Одещини - на Кіровоградщину, курс на північний захід."
-},
-{
-"t":"2026-12-23T07:02:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247546",
-"text":"БпЛА «Молнія» над Біленьким"
-},
-{
-"t":"2026-12-23T07:04:31+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/vitaliy_klitschko/8511",
-"text":"Попередньо, ворог цілив у Північний міст.\n\nНа місто ще йдуть ракети. \nНе перебувайте на вулицях під час ракетної атаки!"
-},
-{
-"t":"2026-12-23T07:04:38+00:00",
-"region":"Bryansk",
-"country":"RU",
-"city":null,
-"lat":53.0,
-"lon":33.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107248",
-"text":"🛵 БпЛА з Брянської обл., рф - на північ Сумщини, курсом на Шостку."
-},
-{
-"t":"2026-12-23T07:04:38+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Shostka",
-"lat":51.866,
-"lon":33.48,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107248",
-"text":"🛵 БпЛА з Брянської обл., рф - на північ Сумщини, курсом на Шостку."
-},
-{
-"t":"2026-12-23T07:05:15+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/150969",
-"text":"❗️Київ. Попередньо, ворог цілив у Північний міст, – мер.\n\nНа місто ще йдуть ракети. \n\nУсі деталі зі столиці: https://t.me/+Sv1FuC5oq9E0YzBi"
 },
 {
 "t":"2026-12-23T07:09:47+00:00",
@@ -72084,6 +71986,60 @@
 ],
 "url":"https://t.me/kpszsu/108912",
 "text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-30T07:03:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219949",
+"text":"Ще один реактивний до Софіївки зі сходу"
+},
+{
+"t":"2026-12-30T07:00:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251552",
+"text":"🏍 БпЛА на Георгіївське"
+},
+{
+"t":"2026-12-30T07:04:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251553",
+"text":"Загроза балістики з Курська"
+},
+{
+"t":"2026-12-30T07:04:43+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44565",
+"text":"Загроза балістики з Криму."
 }
 ]
 }
