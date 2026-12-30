@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:05:21Z",
+"updated":"2026-12-30T10:10:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,60 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:07:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247634",
-"text":"Набережна/Малий – уважно по FPV"
-},
-{
-"t":"2026-12-23T10:08:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247635",
-"text":"На Приморське летить тепер 🏍 БпЛА"
-},
-{
-"t":"2026-12-23T10:08:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247636",
-"text":"На Розумівку/НХ 🏍 БпЛА"
-},
-{
-"t":"2026-12-23T10:09:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215384",
-"text":"Реактивний пролітає Малокатеринівку курс Канівське"
 },
 {
 "t":"2026-12-23T10:14:23+00:00",
@@ -72023,6 +71969,171 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78568",
 "text":"❗️У Черкаській області — підвищена небезпека. Загроза застосування росіянами крилатих ракет, повідомив начальник Черкаської ОВА Ігор Табурець."
+},
+{
+"t":"2026-12-30T10:05:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220021",
+"text":"КАБи далі курсом Аеропорт/ Матвіївка"
+},
+{
+"t":"2026-12-30T10:09:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220024",
+"text":"КАБи далі до Грушівки"
+},
+{
+"t":"2026-12-30T10:07:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181057",
+"text":"❗️Загроза КАБ"
+},
+{
+"t":"2026-12-30T10:07:06+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109000",
+"text":"🚀 Дніпропетровщина: крилаті ракети«Філін»   ➡️ у північному напрямку"
+},
+{
+"t":"2026-12-30T10:07:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109001",
+"text":"🚀КАБи на Запоріжжя."
+},
+{
+"t":"2026-12-30T10:09:14+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109002",
+"text":"🚀Крилата ракета на заході від Черкас, курс на схід Київщини."
+},
+{
+"t":"2026-12-30T10:09:14+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109002",
+"text":"🚀Крилата ракета на заході від Черкас, курс на схід Київщини."
+},
+{
+"t":"2026-12-30T10:08:14+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85334",
+"text":"Калчева реактивний 1\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T10:08:52+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85336",
+"text":"Болград реактивний один\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T10:09:36+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78569",
+"text":"Крилата ракета на заході від Черкас, курс на схід Київщини, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-30T10:09:36+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78569",
+"text":"Крилата ракета на заході від Черкас, курс на схід Київщини, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-30T10:10:15+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":"Cherkasy",
+"lat":49.444,
+"lon":32.06,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilnecherkasy/78570",
+"text":"Вночі та вранці РФ атакувала Україну 310 дронами та 40 ракетами. ППО збила або подавила 350 цілей, повідомили в Повітряних силах ЗСУ.\n\nРосія застосувала 55 раке"
 }
 ]
 }
