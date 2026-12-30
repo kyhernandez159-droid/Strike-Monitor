@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:40:24Z",
+"updated":"2026-12-30T13:45:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -140748,7 +140748,7 @@
 {
 "id":"operatyvnohlep/251797/kyiv",
 "first_t":"2026-12-30T13:35:09+00:00",
-"last_t":"2026-12-30T13:39:50+00:00",
+"last_t":"2026-12-30T13:43:30+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -140790,12 +140790,84 @@
 "role":"regional",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/FXbfkf7yIkiqltOuy_5sUeZcgjEbi91DxRNHLhKPV4cF74cFiJIsxV9RtOT1QEwBwhHTBRfhDd2HagMPSE206UVRREJi9OW1WaWfggx1swWG8Z5G-6e5qi8y-0xE-cLMjXZve_weBjr-ObetAADHv6YKWreCCXrgeonUAupIA6OoloIRUtW7aka2mV-1NkjzbRs-qWZSEn5bMfnDKCF0lfMcHgzhoUGnI0BX6O4YsiJvvdFUO9qSpZsHgKK58aRhnIKsW7Aq2vNym-Ahu228yG9jgHt-hANfhFkRayvy8WcYmggyMM1MfIUBYDShAr3F2_ZB66AUuVnEngZlekLGEQ"
+},
+{
+"ch":"suspilnenews",
+"id":81909,
+"t":"2026-12-30T13:43:30+00:00",
+"url":"https://t.me/suspilnenews/81909",
+"text":"У Святошинському районі Києва стався вибух в офісному центрі. На місце події виїхали наряди поліції, рятувальники та медики. Правоохоронці встановлюють обставини вибуху та інформацію щодо можливих потерпілих, повідомили в поліції.\n\nВ цей час у столиці не була оголошена повітряна тривога.",
+"role":"national",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
+},
+{
+"ch":"suspilne.media",
+"id":1471792,
+"t":"2026-12-30T13:43:16Z",
+"url":"https://suspilne.media/kyiv/1471792-u-kievi-v-odnomu-z-biznes-centriv-prolunav-vibuh/",
+"text":"У Києві в одному з бізнес-центрів пролунав вибух. У Святошинському районі столиці стався вибух в офісному центрі. Поліція встановлює обставини події. Інформації про загиблих і поранених наразі немає",
+"role":"web",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+},
+"confirm":{
+"sources":5
+}
+},
+{
+"id":"gusev_36/8347/voronezh",
+"first_t":"2026-12-30T13:42:23+00:00",
+"last_t":"2026-12-30T13:42:23+00:00",
+"place_key":"voronezh",
+"city":"Voronezh",
+"region":"Voronezh",
+"country":"RU",
+"lat":51.672,
+"lon":39.184,
+"targets":[
+"transport"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"gusev_36",
+"id":8347,
+"t":"2026-12-30T13:42:23+00:00",
+"url":"https://t.me/gusev_36/8347",
+"text":"Преступление украинских нацистов оборвало жизни мирных граждан в соседней Курской области. Варварской атаке подвергся город Льгов. В результате удара по привокзальной площади уже известно о 10 погибших и 27 пострадавших. Спасательные работы продолжаются.\n\nОсобую чудовищность акту терроризма придает то, что он совершен в последние дни декабря, которые для всех нас связаны с подготовкой к новогодним",
+"role":"russia_official",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/gusev_36/8347"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":3
+"official":[
+"gusev_36"
+]
 }
 }
 ]

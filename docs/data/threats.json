@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:40:24Z",
+"updated":"2026-12-30T13:45:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9953,20 +9953,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215590",
 "text":"Пуск КАБів в напрямку Новомиколаївки !"
-},
-{
-"t":"2026-12-23T13:42:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247830",
-"text":"1 реактив на Василівку/водосховище\n1 ймовірно бензиновий «Шахед» на Таврійське"
 },
 {
 "t":"2026-12-23T13:42:25+00:00",
@@ -72604,6 +72590,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85655",
 "text":"Залишився один реактивний \nЛаржанка"
+},
+{
+"t":"2026-12-30T13:41:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220248",
+"text":"Нерозірваний фпв кацапів на Пісках (дитячий майданчик)"
+},
+{
+"t":"2026-12-30T13:42:43+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109050",
+"text":"🏍 Реактивний БпЛА на сході Київщини, курс на захід(Козин)."
 }
 ]
 }
