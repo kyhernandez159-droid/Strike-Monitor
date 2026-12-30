@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T11:35:22Z",
+"updated":"2026-12-30T11:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,72 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T11:36:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247694",
-"text":"Акустика FPV Піски/Старе південне"
-},
-{
-"t":"2026-12-23T11:37:12+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215453",
-"text":"По невстановленому БпЛА (встановлена як «Молнія») який фіксували на околицях Пісків по ньому мінусяра🫡"
-},
-{
-"t":"2026-12-23T11:38:37+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80317",
-"text":"Два нові з моря на Тузли\nРеактивні\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T11:39:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215454",
-"text":"Реактивний далі на Гергрівське"
-},
-{
-"t":"2026-12-23T11:40:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247696",
-"text":"Акустика FPV «Нова лікарня» на Космосі"
 },
 {
 "t":"2026-12-23T11:41:16+00:00",
@@ -72825,6 +72759,18 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85379",
 "text":"Попередньо загроза для  Вілкове ,Кілія, Ізмаїл, Рені, Орловка, по реактивним\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T11:37:55+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85380",
+"text":"Ліски реактивний\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
