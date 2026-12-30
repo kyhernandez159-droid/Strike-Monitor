@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T17:25:21Z",
+"updated":"2026-12-30T17:30:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -73015,6 +73015,62 @@
 ],
 "url":"https://t.me/kpszsu/109079",
 "text":"🏍 Чернігівщина: Реактивні БпЛА курсом на Сновськ, Березна."
+},
+{
+"t":"2026-12-30T17:28:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220503",
+"text":"Невстановлений БпЛА на Балабине"
+},
+{
+"t":"2026-12-30T17:27:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252032",
+"text":"FPV повз Дослідну на Космос"
+},
+{
+"t":"2026-12-30T17:28:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252033",
+"text":"Ще «Молнія» курсом на обласну"
+},
+{
+"t":"2026-12-30T17:26:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164245",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Пʼятихатки \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
