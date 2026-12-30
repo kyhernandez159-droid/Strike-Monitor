@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:55:24Z",
+"updated":"2026-12-30T20:00:33Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -73987,6 +73987,48 @@
 ],
 "url":"https://t.me/gusev_36/8350",
 "text":"Уважаемые воронежцы! Внимание, в регионе объявляется ракетная опасность! Работают системы оповещения.\n\nЕсли вы находитесь дома, необходимо укрыться в помещениях"
+},
+{
+"t":"2026-12-30T19:56:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220611",
+"text":"Малий акустика ФПВ, уважно"
+},
+{
+"t":"2026-12-30T19:55:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252159",
+"text":"FPV на Мар'ївку з півдня"
+},
+{
+"t":"2026-12-30T19:57:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252160",
+"text":"По цим БпЛА без фіксації"
 }
 ]
 }
