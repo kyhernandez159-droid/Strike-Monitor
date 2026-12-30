@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T01:40:19Z",
+"updated":"2026-12-30T01:45:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9203,34 +9203,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42337",
 "text":"At least 31 missiles of various types were used to target Kyiv tonight, including:\n\n~18 Zircon hypersonic cruise missiles\n~9 Kh-22/32 supersonic cruise missiles"
-},
-{
-"t":"2026-12-23T01:41:40+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107188",
-"text":"🛵 БпЛА на Суми з півночі."
-},
-{
-"t":"2026-12-23T01:43:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/214996",
-"text":"БпЛА західніше Новосергіївки на Новослобідку"
 },
 {
 "t":"2026-12-23T01:46:17+00:00",
@@ -72170,6 +72142,48 @@
 ],
 "url":"https://t.me/astrapress/135300",
 "text":"Аннексированный Крым под атакой БПЛА, в Севастополе работают ПВО и мобильные огневые группы, — «власти»\n\n«По предварительной информации сбито 5 БПЛА в Гагаринск"
+},
+{
+"t":"2026-12-30T01:40:02+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108818",
+"text":"🏍 Житомирщина: реактивний БпЛА в р-ні н.п Хорошів, курс західний"
+},
+{
+"t":"2026-12-30T01:43:08+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108819",
+"text":"🏍 Одещина: реактивний БпЛА повз Буялик курсом на Одесу"
+},
+{
+"t":"2026-12-30T01:44:19+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108820",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Ізяслав/Славуту"
 }
 ]
 }
