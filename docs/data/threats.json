@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T18:00:32Z",
+"updated":"2026-12-30T18:05:19Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,46 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T18:01:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215945",
-"text":"Реактивні:\n1 Лежине\n1 Шевченківське"
-},
-{
-"t":"2026-12-23T18:02:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107428",
-"text":"🏍 Нові реактивні БпЛА курсом на Запоріжжя."
-},
-{
-"t":"2026-12-23T18:04:18+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107429",
-"text":"🏍 Київщина: реактивний БпЛА в напрямку Борисполя зі сходу."
 },
 {
 "t":"2026-12-23T18:21:10+00:00",
@@ -73103,6 +73063,46 @@
 ],
 "url":"https://t.me/kpszsu/109083",
 "text":"🏍 Реактивний БпЛА на Житомир півночі."
+},
+{
+"t":"2026-12-30T18:03:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220509",
+"text":"Реактивні:\n1 на Лукашеве з Дніпропетровщини \n1 на Марʼївку з півдня"
+},
+{
+"t":"2026-12-30T18:04:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66959",
+"text":"Реактивні БпЛА на півночі та півдні від Запоріжжя, курс на місто — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-30T18:00:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109084",
+"text":"🏍 Реактивні БпЛА на півночі та півдні від Запоріжжя, курс на захід."
 }
 ]
 }
