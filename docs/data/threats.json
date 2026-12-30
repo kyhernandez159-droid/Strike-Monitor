@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T04:30:27Z",
+"updated":"2026-12-30T04:35:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72244,6 +72244,34 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85114",
 "text":"З Миколаєва один реактивний на Березівській район"
+},
+{
+"t":"2026-12-30T04:31:07+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108867",
+"text":"🏍 Київ: реактивний БпЛА на Дарницю"
+},
+{
+"t":"2026-12-30T04:31:36+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108868",
+"text":"🏍 Київ: реактивний БпЛА на Бортничі"
 }
 ]
 }
