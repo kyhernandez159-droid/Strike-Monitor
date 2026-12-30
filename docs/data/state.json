@@ -2,15 +2,15 @@
 "last_ids":{
 "eyes_everywhere_ua":219922,
 "operatyvnohlep":251533,
-"info_zp":181013,
+"info_zp":181014,
 "suspilnezaporizhzhya":66933,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108883,
+"kpszsu":108886,
 "suspilnenews":81869,
 "astrapress":135305,
 "zoda_gov_ua":70483,
 "synegubov":29008,
-"dnipropetrovskaODA":34341,
+"dnipropetrovskaODA":34342,
 "odeskaODA":23436,
 "VA_Kyiv":23743,
 "chernigivskaODA":33508,
@@ -29,7 +29,7 @@
 "kharkivlife":164187,
 "ihor_terekhov":5251,
 "suspilnednipro":76226,
-"dnepr_operativ":120744,
+"dnepr_operativ":120745,
 "vilkul":19317,
 "suspilneodesa":85205,
 "odesa_infoo":85174,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81519,
 "suspilnepoltava":57120,
 "poltavskaODA":80207,
-"suspilnecherkasy":78543,
+"suspilnecherkasy":78544,
 "suspilnekherson":85992,
 "suspilnelviv":31001,
 "belgorod01":107130,
@@ -363,10 +363,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T05:25:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-30T05:30:26Z",
+"errors":[],
 "firms_last":"2026-12-30T04:35:32Z",
 "archive_queue":[],
 "archived":{
@@ -1562,6 +1560,11 @@
 "ch":"vitaliy_klitschko",
 "t":"2026-12-30T05:20:57+00:00",
 "region":"Kyiv city"
+},
+"дніпропетровщина30грудня730безпілотникамитаfpvдронамиворогатакувавпятьрайонівобластісинельниківськийрайонузайцівськійгромадівиниклапожежаупа":{
+"ch":"dnipropetrovskaODA",
+"t":"2026-12-30T05:30:01+00:00",
+"region":"Dnipropetrovsk"
 }
 },
 "fine_loc_v1":true,

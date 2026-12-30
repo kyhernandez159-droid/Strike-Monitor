@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T05:25:21Z",
+"updated":"2026-12-30T05:30:26Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9483,34 +9483,6 @@
 ],
 "url":"https://t.me/kpszsu/107217",
 "text":"🚀КАБи на Запорізьку область."
-},
-{
-"t":"2026-12-23T05:25:22+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107223",
-"text":"🏍 Реактивні БпЛА на Велику Димерку на Київщині."
-},
-{
-"t":"2026-12-23T05:28:51+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":"Bila Tserkva",
-"lat":49.796,
-"lon":30.131,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107224",
-"text":"🏍 Реактивний БпЛА в напрямку Білої Церкви з півдня."
 },
 {
 "t":"2026-12-23T05:31:06+00:00",
@@ -72254,6 +72226,48 @@
 ],
 "url":"https://t.me/kpszsu/108883",
 "text":"🏍 Київ: реактивний БпЛА зі сходу"
+},
+{
+"t":"2026-12-30T05:26:10+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108884",
+"text":"🏍 Реактивні БпЛА на Кіровоградщині - курсом на Компанівку"
+},
+{
+"t":"2026-12-30T05:27:49+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108885",
+"text":"🏍 Київ: реактивний БпЛА на Дарницю"
+},
+{
+"t":"2026-12-30T05:29:16+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108886",
+"text":"🏍 Київ: реактивний БпЛА на Видубичі"
 }
 ]
 }
