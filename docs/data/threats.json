@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T20:20:25Z",
+"updated":"2026-12-30T20:25:39Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,20 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T20:21:39+00:00",
-"region":"Rostov",
-"country":"RU",
-"city":"Rostov-on-Don",
-"lat":47.222,
-"lon":39.72,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/exilenova_plus/36295",
-"text":"У Ростові ракети від російських ЗРК бʼють по багатоповерхівках місцевих."
 },
 {
 "t":"2026-12-23T20:43:28+00:00",
@@ -73987,6 +73973,34 @@
 ],
 "url":"https://t.me/kharkivlife/164248",
 "text":"🚨 м. Харків — повітряна тривога\n\nФпв на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-30T20:20:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220616",
+"text":"Канівське під атакою ФПВ/Молній"
+},
+{
+"t":"2026-12-30T20:20:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252162",
+"text":"Гучно від FPV/«Молнії» у Канівському"
 }
 ]
 }
