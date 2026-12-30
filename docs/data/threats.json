@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T04:55:31Z",
+"updated":"2026-12-30T05:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9427,34 +9427,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247495",
 "text":"Знову пуски КАБ вектором на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-23T04:59:42+00:00",
-"region":"Moscow",
-"country":"RU",
-"city":"Moscow",
-"lat":55.756,
-"lon":37.617,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/astrapress/134667",
-"text":"В Ярославской области из-за угрозы БПЛА повторно перекрыто движение в сторону Москву, — губернатор\n\n«В целях обеспечения безопасности перекрыто движение транспо"
-},
-{
-"t":"2026-12-23T04:59:42+00:00",
-"region":"Yaroslavl",
-"country":"RU",
-"city":"Yaroslavl",
-"lat":57.626,
-"lon":39.894,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/astrapress/134667",
-"text":"В Ярославской области из-за угрозы БПЛА повторно перекрыто движение в сторону Москву, — губернатор\n\n«В целях обеспечения безопасности перекрыто движение транспо"
 },
 {
 "t":"2026-12-23T05:02:10+00:00",
@@ -72264,6 +72236,60 @@
 ],
 "url":"https://t.me/kpszsu/108872",
 "text":"🏍 Київщина: Реактивний БпЛА курсом на Бориспіль"
+},
+{
+"t":"2026-12-30T04:55:04+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108873",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-30T04:55:04+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108873",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2026-12-30T04:59:19+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108875",
+"text":"🏍 Київ: реактивний БпЛА курсом Дарницю"
+},
+{
+"t":"2026-12-30T04:57:12+00:00",
+"region":"Samara",
+"country":"RU",
+"city":"Samara",
+"lat":53.195,
+"lon":50.1,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42776",
+"text":"6 Tu-95MS and 3 Tu-160M are confirmed airborne. \n\n3 Tu-160s and 4 Tu-95s are flying to their launch lines in Samara Oblast. \n\n2 Tu-95s are flying to their launc"
 }
 ]
 }
