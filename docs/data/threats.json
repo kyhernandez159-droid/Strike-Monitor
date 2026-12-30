@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T12:00:32Z",
+"updated":"2026-12-30T12:05:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,18 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T12:04:01+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80338",
-"text":"Нагадування він один реактивний ізмаїльський район\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T12:07:15+00:00",
@@ -72656,6 +72644,102 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85463",
 "text":"Нарубайське низько обережно реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T12:03:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220157",
+"text":"Бпла зі сходу на Мокрянку"
+},
+{
+"t":"2026-12-30T12:02:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251737",
+"text":"«Молнія» на Друготравневе"
+},
+{
+"t":"2026-12-30T12:02:35+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85486",
+"text":"Ізмаїльський район фіксації один реактивний залишився\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2026-12-30T12:01:30+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81536",
+"text":"Група реактивних БпЛА з Херсонщини на Миколаївщину, курсом на Снігурівку, Баштанку — ПС ЗСУ"
+},
+{
+"t":"2026-12-30T12:01:30+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81536",
+"text":"Група реактивних БпЛА з Херсонщини на Миколаївщину, курсом на Снігурівку, Баштанку — ПС ЗСУ"
+},
+{
+"t":"2026-12-30T12:03:18+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48183",
+"text":"«Щедрик» на даху десятиповерхівки у Краматорську виконав боєць 100-ї ОМБр Максим на псевдо «Немо». Йому 26 років, він родом із Волинської області. Першим вірусн"
+},
+{
+"t":"2026-12-30T12:03:18+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48183",
+"text":"«Щедрик» на даху десятиповерхівки у Краматорську виконав боєць 100-ї ОМБр Максим на псевдо «Немо». Йому 26 років, він родом із Волинської області. Першим вірусн"
 }
 ]
 }
