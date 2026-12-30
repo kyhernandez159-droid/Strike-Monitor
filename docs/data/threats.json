@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:30:29Z",
+"updated":"2026-12-30T10:35:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,20 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:34:14+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107348",
-"text":"🏍 Київщина: реактивний БпЛА на Макарів з півдня"
 },
 {
 "t":"2026-12-23T10:38:14+00:00",
@@ -72715,6 +72701,76 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78573",
 "text":"Крилата ракета на заході від Черкас, курс на схід Київщини, повідомили у Повітряних силах."
+},
+{
+"t":"2026-12-30T10:30:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220055",
+"text":"Пуск КАБів зі східних околиць Токмаку в напрямку Зарічне"
+},
+{
+"t":"2026-12-30T10:33:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220058",
+"text":"КАБи пролітають східніше Новоандріївки курс Юрківка Зарічне Одарівка"
+},
+{
+"t":"2026-12-30T10:31:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251649",
+"text":"Пуски КАБ з-під Токмака вектором на Зарічне/Одарівку"
+},
+{
+"t":"2026-12-30T10:33:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251652",
+"text":"Дорозвідка по крилатим ракетам в ППУ"
+},
+{
+"t":"2026-12-30T10:31:17+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109014",
+"text":"🏍 Реактивні БпЛА на півдні Дніпропетровщини, курс на захід."
 }
 ]
 }
