@@ -5,12 +5,12 @@
 "info_zp":181137,
 "suspilnezaporizhzhya":66955,
 "yuzhny_front_ZOV":29256,
-"kpszsu":109072,
+"kpszsu":109073,
 "suspilnenews":81926,
 "astrapress":135372,
 "zoda_gov_ua":70498,
 "synegubov":29024,
-"dnipropetrovskaODA":34361,
+"dnipropetrovskaODA":34364,
 "odeskaODA":23461,
 "VA_Kyiv":23782,
 "chernigivskaODA":33528,
@@ -37,8 +37,8 @@
 "suspilnesumy":50124,
 "suspilnemykolaiv":81553,
 "suspilnepoltava":57162,
-"poltavskaODA":80321,
-"suspilnecherkasy":78612,
+"poltavskaODA":80322,
+"suspilnecherkasy":78613,
 "suspilnekherson":86008,
 "suspilnelviv":31030,
 "belgorod01":107165,
@@ -61,7 +61,7 @@
 "rybar":85744,
 "dva_majors":104134,
 "wargonzo":39400,
-"voenacher":100107,
+"voenacher":100110,
 "Brigada_VARYAG":619,
 "sashakots":66756
 },
@@ -416,7 +416,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T16:29:43Z",
+"last_run":"2026-12-30T16:31:20Z",
 "errors":[],
 "firms_last":"2026-12-30T16:05:23Z",
 "archive_queue":[],
@@ -1127,11 +1127,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"дніпропетровщина29грудня183011людейдісталипораненьвнаслідокворожихатакнаобластьпідударомопинилисятрирайонидніпровськийрайонворогатакувавбезп":{
-"ch":"dnipropetrovskaODA",
-"t":"2026-12-29T16:29:58+00:00",
-"region":"Dnipropetrovsk"
-},
 "11людейдісталипораненьвнаслідокворожихатакнаобластьдніпроовадніпровськийрайонворогатакувавбезпілотникомінфраструктурнийобєктуновоолександрів":{
 "ch":"dnepr_operativ",
 "t":"2026-12-29T16:32:02+00:00",
@@ -1591,6 +1586,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-30T16:27:46+00:00",
 "region":"Kherson"
+},
+"дніпропетровщина30грудня1830травмованодвілюдинивпродовждняворогатакувавобластьрізнимивидамиозброєнняздійснивпонад35ударівкамянськийрайонувер":{
+"ch":"dnipropetrovskaODA",
+"t":"2026-12-30T16:30:14+00:00",
+"region":"Dnipropetrovsk"
 }
 },
 "fine_loc_v1":true,
