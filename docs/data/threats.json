@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:30:31Z",
+"updated":"2026-12-30T14:35:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10053,18 +10053,6 @@
 "text":"Ще КАБи на Комишуваху/Щасливе"
 },
 {
-"t":"2026-12-23T14:30:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80380",
-"text":"Цей сектор обережно реактивний один висота 100 м\n\n🇺🇦Канал | чат | связь"
-},
-{
 "t":"2026-12-23T14:31:41+00:00",
 "region":"Kharkiv",
 "country":"UA",
@@ -10077,46 +10065,6 @@
 ],
 "url":"https://t.me/kpszsu/107416",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-23T14:33:54+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/monitorwarr/44434",
-"text":"1х звичайний БпЛА на центр Києва."
-},
-{
-"t":"2026-12-23T14:34:29+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215664",
-"text":"Молнія над Кушугумом"
-},
-{
-"t":"2026-12-23T14:35:03+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215665",
-"text":"Реактивні:\n1 Новогупалівка\n1 повз Орлівське, руслом на південь\n1 на Новомиколаївку з Дніпропетровщини"
 },
 {
 "t":"2026-12-23T14:35:54+00:00",
@@ -72540,6 +72488,88 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220286",
 "text":"Кушугум лікарня ФПВ. в бік Балабине"
+},
+{
+"t":"2026-12-30T14:30:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220287",
+"text":"Балабине ФПВ"
+},
+{
+"t":"2026-12-30T14:31:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220290",
+"text":"ФПВ в бік очисних"
+},
+{
+"t":"2026-12-30T14:32:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220291",
+"text":"ФПВ космос\nвдарив"
+},
+{
+"t":"2026-12-30T14:32:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220292",
+"text":"Реактивні:\n1 кружляє в районі Матвіївки\n1 на Новослобідку із заходу"
+},
+{
+"t":"2026-12-30T14:31:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251858",
+"text":"FPV на Дослідну \n\nПіски/Космос – все ще уважно"
+},
+{
+"t":"2026-12-30T14:32:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251860",
+"text":"Туди ж і «Молнія»"
 }
 ]
 }
