@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T18:40:23Z",
+"updated":"2026-12-30T18:45:25Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -142722,11 +142722,30 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5827,
+"t":"2026-12-30T18:41:43+00:00",
+"url":"https://t.me/ProZaporizhzhia/5827",
+"text":"Наслідки ворожого удару по Вознесенівському району\n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ZalAYYRXgl5xU8tgQu9a8h1IGBFTILYLDiGI_kX8PTldGpyFh9ApwiFyg9eBBazlLf6p6M7K0I9RWquhEBViGBag4iscYBroPNd89KTqfT2QuG6204G0wroEjVTpUNVS2xMhex7KiGL9uleTMI23YgsavRx30x-dSOoIP52IlmuDM9DTrVvP3RFNOS8QIfZ8uWdc0R-tBdhlkIPJweYXwz1h_B3bTOz5MUyA5WjHGHL_5sOxEOv3UtNqvkvGb-8CbTvk2ZQOkhfZWUvFUZrydNQ-yjN_vNZZZ1dMTIYByT9KvS_dVHLicSlkU-5803pJ2gEOC6tejI8hM4XDPbGr1g.jpg",
+"followup":true
 }
 ],
 "district":"Khortytskyi",
-"loc":null,
-"confirm":{}
+"loc":{
+"precision":"district",
+"name":"Вознесенівський район",
+"lat":47.8389,
+"lon":35.1235
+},
+"confirm":{
+"sources":2
+},
+"followups":1
 }
 ]
 }
