@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T15:05:23Z",
+"updated":"2026-12-30T15:10:23Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141480,7 +141480,7 @@
 {
 "id":"truexanewsua/151354/kyiv",
 "first_t":"2026-12-30T14:49:29+00:00",
-"last_t":"2026-12-30T14:58:45+00:00",
+"last_t":"2026-12-30T15:10:02+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -141488,7 +141488,8 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
-"industry"
+"industry",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -141539,6 +141540,32 @@
 "lat":50.4622,
 "lon":30.3127
 }
+},
+{
+"ch":"astrapress",
+"id":135368,
+"t":"2026-12-30T15:05:22+00:00",
+"url":"https://t.me/astrapress/135368",
+"text":"Четверо мужчин пострадали при взрыве в офисном центре Киева, — полиция\n\nПо предварительным данным, причиной взрыва в Святошинском районе стали загоревшиеся аккумуляторы в подвальном складском помещении шестиэтажного здания. \n\nКроме того, взрыв повредил серверное оборудование Центра ядерной и радиационной безопасности Украины. В результате два интернет-ресурса организации — официальный сайт и порта",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/bIWU0plC7K45mAQ9kIQ3qLFzjeSZKpcEyHGxl4feyr0jXLHsymposeCvduWT0VyYBMg2cthKczSgcR7z3Sfl6OPZaiSRtXsaJtel4WJs8JqHntUUgT7I5V3pqy-MXTy2-nWKUr_GUxs08cQtqfHWoZR9vKTqSwQToVEZ48up9DtoXo0EnW96JguWd6HJxIW6T2UKbC9DI9X6PbzaWsNSE1tAEu9DVWISPJ4D-50RncM54Yg0Q-54RRs-xgm6onf8DczLr7rdiMtghjpk8mdrYTGWrUVa6gnHdbDkX__c7WY_zUi44FYeuQG-Os6vz6MzWwwkDJPywLz4yilsYjl1dQ.jpg"
+},
+{
+"ch":"dsns_telegram",
+"id":84383,
+"t":"2026-12-30T15:10:02+00:00",
+"url":"https://t.me/dsns_telegram/84383",
+"text":"#Київ: внаслідок вибуху в 6-поверховій нежитловій будівлі Святошинського району постраждали люди\n\nСталося часткове руйнування будівлі на орієнтовній площі 400 кв. м та виникли пожежі на двох осередках. Вогнеборці ліквідували загоряння на сходовому майданчику на рівні 2 поверху. Триває гасіння вогню у підвальному приміщені та розбирання аварійних конструкцій фасаду. \n\nНадзвичайники врятували 4 пост",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Du0m3wG8y0H9Pg1MQVvUZRelkLn-xx0nMe6IUTEbZ2bDc3dSXvPWvRTwilzvTKkZ8oi8-dZvzG4gtVjzdxC6U3iWzkTzyJ-JBoUJwj-swiDMVb2Y3sWqd-ngMb3spAL0HsQDcdJoopvP0VFjTv9N8SqyvfM1i3G8mnoo-YsIp7A4-cuYfJdOecq0ULFsW5IM-_JHL1dc-ZZtpHFIaNXgWCBrAY5May5-gYoT2mLfdPRd6BYM85pvNMVOh0rmKDkpcVZewoMG-tH8oWziXNqdjcTypK2r5rOuZpX4J30t7J2-_tkItMiXOHC7lAal210TLyU1trLW0RKIPHgBKs7xAg.jpg",
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
 }
 ],
 "district":null,
@@ -141549,7 +141576,10 @@
 "lon":30.3127
 },
 "confirm":{
-"sources":4
+"sources":6,
+"official":[
+"dsns_telegram"
+]
 },
 "followups":1
 },
