@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T13:55:18Z",
+"updated":"2026-12-30T14:00:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141024,6 +141024,38 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/lvuCBrtV6jo7KnT5IGPt5uSYpmOpKlWjQ5kkYTMPk5PSfc3s91Bu_dXxxeBFPPmv8UCTSDQh1AUT50DUu10lgHIAlo5NnjwDWSeZOM3MWaKqkSsmvF1nUhjpwO6_wrcxbYsOdaMo6mxiqt4o261-CjzG4wWTCYyfZw9ivl9-XxdHEjdg00fOqEi1Ab6aTv3jkP1drZcZNiHSSZLVBFXsKCMr_6rzffNy5nc_8BxhABPZBI6paDazntaCMru74AUdS4eyyPNzk2gOCved26jn86dBd7DN19x5D0yrO_AqEGsh1bxEpnVObQA0tOX6pOKFte6NihZhT2H50osS3VPcTg.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"yuzhny_front_ZOV/29251/region:Lviv",
+"first_t":"2026-12-30T13:59:02+00:00",
+"last_t":"2026-12-30T13:59:02+00:00",
+"place_key":"region:Lviv",
+"city":null,
+"region":"Lviv",
+"country":"UA",
+"lat":49.7,
+"lon":24.0,
+"targets":[
+"oil & gas"
+],
+"weapons":[
+"missile"
+],
+"reports":[
+{
+"ch":"yuzhny_front_ZOV",
+"id":29251,
+"t":"2026-12-30T13:59:02+00:00",
+"url":"https://t.me/yuzhny_front_ZOV/29251",
+"text":"‼️🇷🇺🇺🇦 Пожар в городе Стрый Львовской области после обстрела. \n\nПредположительно, ракетой было поражено Бильче-Волыцко-Угерское подземное газовое хранилище.\n\nПодпишитесь на Южный фронт|\nПредложить новость",
+"role":"claims",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/cEHwLaCkgGxdeE9UoQvS5PgjZ4gZYcgVhD1Gw2AJhcZ9wC43dV7jbTttEfF0Mt-v9IZBSlu-EE5gsu5eK8GFzE1djWdWtxaCAzV9q78IOybN8_Za9aNrymzo32gLUPk6Sg-vTwhm3aj4lxOuWUF70eYFCpoRA0KsfceKavse3QrktD6KKbWnd7MHOZT2C6uKWAUif8XLp1lYdAWwsXnt2BdbwvS9m8orjQVnSknt1ECOJRIs7km-jZ_rWaQrBafQelhbRwJdGEkTtzFriNKvpE3mhUbmrnYTVV9gVJFRcxTGSx7tnEPCrOQZPi4PC-dYUvKPt_S4M8UCn_b83HRb3g.jpg"
 }
 ],
 "district":null,
