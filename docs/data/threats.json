@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T12:05:40Z",
+"updated":"2026-12-30T12:10:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9827,76 +9827,6 @@
 ],
 "url":"https://t.me/kpszsu/107355",
 "text":"💣 КАБи на Запоріжжя."
-},
-{
-"t":"2026-12-23T12:07:15+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163871",
-"text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-23T12:07:29+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Izmail",
-"lat":45.351,
-"lon":28.837,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107372",
-"text":"🏍 Одещина: реактивний БпЛА на Ізмаїл зі сходу."
-},
-{
-"t":"2026-12-23T12:08:56+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107373",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
-},
-{
-"t":"2026-12-23T12:08:56+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107373",
-"text":"🏍 Реактивний БпЛА з Чернігівщини - на Київщину, курсом на Чорнобиль."
-},
-{
-"t":"2026-12-23T12:09:09+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Izmail",
-"lat":45.351,
-"lon":28.837,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/84990",
-"text":"❗Реактивний БпЛА на Ізмаїл зі сходу, повідомили в Повітряних силах."
 },
 {
 "t":"2026-12-23T12:10:28+00:00",
@@ -72740,6 +72670,34 @@
 ],
 "url":"https://t.me/suspilnedonbas/48183",
 "text":"«Щедрик» на даху десятиповерхівки у Краматорську виконав боєць 100-ї ОМБр Максим на псевдо «Немо». Йому 26 років, він родом із Волинської області. Першим вірусн"
+},
+{
+"t":"2026-12-30T12:08:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220163",
+"text":"Попередньо Молнія 15№ школа!"
+},
+{
+"t":"2026-12-30T12:09:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220164",
+"text":"Оченята , уважно до БпЛА «Молнія»\n\nЦентр"
 }
 ]
 }
