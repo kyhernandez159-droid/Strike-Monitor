@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:45:25Z",
+"updated":"2026-12-30T14:50:27Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10065,70 +10065,6 @@
 ],
 "url":"https://t.me/kpszsu/107416",
 "text":"💣 КАБи на Харківщину."
-},
-{
-"t":"2026-12-23T14:45:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215684",
-"text":"Реактивні:\n1 на Світанок\n1 Юльївка"
-},
-{
-"t":"2026-12-23T14:46:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215685",
-"text":"+ Реактивний на Дніпрорудне з півдня"
-},
-{
-"t":"2026-12-23T14:47:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247908",
-"text":"Кількісна акустика FPV Космос\n\nУважно!"
-},
-{
-"t":"2026-12-23T14:47:19+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8285",
-"text":"Внимание! Верхнемамонский и Петропавловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение,"
-},
-{
-"t":"2026-12-23T14:48:24+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215686",
-"text":"Реактивні:\n1 на Вільнокурʼянівське з півночі\n1 повз Широке на Дніпропетровщину\n1 на Біленьке зі сходу\n2 на т.о. Василівку"
 },
 {
 "t":"2026-12-23T14:50:38+00:00",
@@ -72508,6 +72444,20 @@
 ],
 "url":"https://t.me/kpszsu/109055",
 "text":"🏍 Реактивні БпЛА на південь Одещини з моря."
+},
+{
+"t":"2026-12-30T14:49:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251890",
+"text":"Так і кружляє в районі Лежине/Степне\n\nДодатково «Молнія» на Розумівку"
 }
 ]
 }

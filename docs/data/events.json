@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:45:25Z",
+"updated":"2026-12-30T14:50:27Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141471,6 +141471,35 @@
 "role":"claims",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"truexanewsua/151354/kyiv",
+"first_t":"2026-12-30T14:49:29+00:00",
+"last_t":"2026-12-30T14:49:29+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"truexanewsua",
+"id":151354,
+"t":"2026-12-30T14:49:29+00:00",
+"url":"https://t.me/truexanewsua/151354",
+"text":"😱У Києві вибухнули акумулятори: вже четверо потерпілих, – поліція Києва.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
