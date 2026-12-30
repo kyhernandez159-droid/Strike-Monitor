@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T05:45:22Z",
+"updated":"2026-12-30T05:50:32Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -136589,7 +136589,7 @@
 {
 "id":"suspilnenews/81869/kyiv",
 "first_t":"2026-12-30T05:20:57+00:00",
-"last_t":"2026-12-30T05:35:44+00:00",
+"last_t":"2026-12-30T05:49:23+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -136597,7 +136597,9 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
-"energy"
+"civilian",
+"energy",
+"residential"
 ],
 "weapons":[
 "missile"
@@ -136632,15 +136634,37 @@
 "role":"russia",
 "media":null,
 "thumb":null
+},
+{
+"ch":"dsns_telegram",
+"id":84305,
+"t":"2026-12-30T05:49:23+00:00",
+"url":"https://t.me/dsns_telegram/84305",
+"text":"#Київ: 4 особи постраждали внаслідок нічної російської атаки!\n\nУ Дніпровському районі пошкоджене скління будівлі дитячого садка, фасади та вікна щонайменше трьох багатоповерхових житлових будинків. Також пошкоджений автомобіль та нежитлова будівля.\n\nПопередньо, по медичну допомогу звернулися четверо людей з незначними ушкодженнями.\n\nЗа іншою адресою на території житлового комплексу пошкоджено п’ят",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/A0Iz6Fd85C1TpF6ezPgoNEhH1UlkBP4bw2sjZT_UkqXJ_HQcGpGuKtRrXqA6xAH9ZYBEXe_3_6yW_7esSnAj8WkIAMNmOAz3LvAUZOPtHyDS3zHh84CcG4AbH17H0DyKOdBN0yhD-zCmarW1DyVwPGNT0MtaG3cFrMVQ0qrPypf3UG3swYsL9iDmiynoWQysKVprlvTyCTeZjYKcSPftxfJ_JQVExh-tYzEgLrzvzB4I7uTnt-xG0uYGLMTizBgTa9kd72GTKAVwoFbdXVPrwacsayFauuuoufqst3xjLhV2wWoI6HGyxCeAJtpEHTpwHEV81JuJAGqXtIte2FWbqQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+}
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Дніпровський район",
+"lat":50.4688,
+"lon":30.6494
+},
 "confirm":{
 "official":[
+"dsns_telegram",
 "vitaliy_klitschko"
 ],
-"sources":3
+"sources":4
 }
 },
 {
