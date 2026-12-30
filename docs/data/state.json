@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220497,
-"operatyvnohlep":252026,
-"info_zp":181152,
+"eyes_everywhere_ua":220502,
+"operatyvnohlep":252031,
+"info_zp":181154,
 "suspilnezaporizhzhya":66956,
 "yuzhny_front_ZOV":29257,
 "kpszsu":109079,
-"suspilnenews":81937,
+"suspilnenews":81938,
 "astrapress":135373,
 "zoda_gov_ua":70498,
 "synegubov":29024,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81556,
 "suspilnepoltava":57163,
 "poltavskaODA":80324,
-"suspilnecherkasy":78615,
+"suspilnecherkasy":78616,
 "suspilnekherson":86008,
 "suspilnelviv":31033,
 "belgorod01":107168,
@@ -56,7 +56,7 @@
 "usf_army":2757,
 "ab3army":7788,
 "DeepStateUA":24346,
-"ssternenko":67930,
+"ssternenko":67931,
 "butusovplus":35918,
 "rybar":85745,
 "dva_majors":104135,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T17:11:35Z",
+"last_t":"2026-12-30T17:22:02Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -108,6 +108,7 @@
 "operatyvnohlep/251979/zaporizhzhia",
 "operatyvnohlep/251991/zaporizhzhia",
 "operatyvnohlep/252001/zaporizhzhia",
+"operatyvnohlep/252031/zaporizhzhia",
 "suspilnezaporizhzhya/66933/zaporizhzhia"
 ],
 "alerted_at":"2026-12-30T05:25:21Z",
@@ -420,7 +421,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T17:20:33Z",
+"last_run":"2026-12-30T17:25:21Z",
 "errors":[],
 "firms_last":"2026-12-30T17:05:43Z",
 "archive_queue":[],
@@ -1120,7 +1121,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471930
+"suspilne.media":1471934
 },
 "frontline_last":"2026-12-30T12:05:40Z",
 "geoconfirmed_last":"2026-12-30T16:20:24Z",
