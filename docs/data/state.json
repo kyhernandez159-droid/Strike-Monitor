@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220550,
-"operatyvnohlep":252094,
+"eyes_everywhere_ua":220551,
+"operatyvnohlep":252098,
 "info_zp":181163,
 "suspilnezaporizhzhya":66960,
 "yuzhny_front_ZOV":29258,
@@ -22,7 +22,7 @@
 "mod_russia":70411,
 "opershtab23":17375,
 "gusev_36":8348,
-"exilenova_plus":36604,
+"exilenova_plus":36606,
 "bazabazon":52129,
 "shot_shot":103769,
 "suspilne_kharkiv":109581,
@@ -40,7 +40,7 @@
 "poltavskaODA":80327,
 "suspilnecherkasy":78619,
 "suspilnekherson":86008,
-"suspilnelviv":31035,
+"suspilnelviv":31036,
 "belgorod01":107168,
 "kurskadm":114896,
 "ivan_fedorov_zp":49604,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T18:36:57Z",
+"last_t":"2026-12-30T18:53:34Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -112,6 +112,8 @@
 "operatyvnohlep/252001/zaporizhzhia",
 "operatyvnohlep/252031/zaporizhzhia",
 "operatyvnohlep/252088/zaporizhzhia",
+"operatyvnohlep/252096/zaporizhzhia",
+"operatyvnohlep/252097/zaporizhzhia",
 "suspilnezaporizhzhya/66933/zaporizhzhia"
 ],
 "alerted_at":"2026-12-30T05:25:21Z",
@@ -424,7 +426,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T18:50:21Z",
+"last_run":"2026-12-30T18:55:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
