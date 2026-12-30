@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220040,
-"operatyvnohlep":251636,
-"info_zp":181057,
+"eyes_everywhere_ua":220047,
+"operatyvnohlep":251641,
+"info_zp":181058,
 "suspilnezaporizhzhya":66938,
 "yuzhny_front_ZOV":29245,
-"kpszsu":109006,
+"kpszsu":109009,
 "suspilnenews":81893,
 "astrapress":135338,
 "zoda_gov_ua":70493,
@@ -17,8 +17,8 @@
 "khersonskaODA":74482,
 "dsns_telegram":84334,
 "Ukrenergo":5795,
-"truexanewsua":151320,
-"monitorwarr":44598,
+"truexanewsua":151322,
+"monitorwarr":44600,
 "mod_russia":70397,
 "opershtab23":17375,
 "gusev_36":8343,
@@ -29,11 +29,11 @@
 "kharkivlife":164206,
 "ihor_terekhov":5251,
 "suspilnednipro":76256,
-"dnepr_operativ":120768,
+"dnepr_operativ":120769,
 "vilkul":19321,
-"suspilneodesa":85217,
-"odesa_infoo":85357,
-"vitaliy_klitschko":8593,
+"suspilneodesa":85218,
+"odesa_infoo":85359,
+"vitaliy_klitschko":8594,
 "suspilnesumy":50106,
 "suspilnemykolaiv":81530,
 "suspilnepoltava":57134,
@@ -45,7 +45,7 @@
 "kurskadm":114877,
 "ivan_fedorov_zp":49596,
 "prozaporizhzhia":5816,
-"AMK_Mapping":42807,
+"AMK_Mapping":42808,
 "GeneralStaffZSU":43320,
 "Sumy_news_ODA":46271,
 "VadymFilashkin":20420,
@@ -61,7 +61,7 @@
 "rybar":85733,
 "dva_majors":104110,
 "wargonzo":39386,
-"voenacher":100096,
+"voenacher":100097,
 "Brigada_VARYAG":618,
 "sashakots":66747
 },
@@ -379,10 +379,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T10:20:40Z",
-"errors":[
-"kirovohradskaODA: <urlopen error [Errno 104] Connection reset by peer>"
-],
+"last_run":"2026-12-30T10:25:22Z",
+"errors":[],
 "firms_last":"2026-12-30T09:55:22Z",
 "archive_queue":[],
 "archived":{
