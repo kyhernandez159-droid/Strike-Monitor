@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T15:45:24Z",
+"updated":"2026-12-30T15:50:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -72529,6 +72529,104 @@
 ],
 "url":"https://t.me/operatyvnohlep/251964",
 "text":"КАБи впали"
+},
+{
+"t":"2026-12-30T15:47:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220416",
+"text":"КАБи на Новопавлівку - Таврійське"
+},
+{
+"t":"2026-12-30T15:48:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220417",
+"text":"Ще пуски КАБ з-під Токмака в напрямку Оріхова"
+},
+{
+"t":"2026-12-30T15:49:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220418",
+"text":"1 група КАБ на Комишуваху\n1 група КАБ на Оріхів"
+},
+{
+"t":"2026-12-30T15:46:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251967",
+"text":"Ще КАБи на Комишуваху/Щасливе"
+},
+{
+"t":"2026-12-30T15:48:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251970",
+"text":"Ще КАБи з району Токмака на Комишуваху/Одарівку"
+},
+{
+"t":"2026-12-30T15:49:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251971",
+"text":"Ці КАБи далі на Оленівку/Щасливе"
+},
+{
+"t":"2026-12-30T15:49:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109067",
+"text":"🚀КАБи на Запорізьку область."
 }
 ]
 }
