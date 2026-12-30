@@ -5,7 +5,7 @@
 "info_zp":181007,
 "suspilnezaporizhzhya":66932,
 "yuzhny_front_ZOV":29243,
-"kpszsu":108824,
+"kpszsu":108825,
 "suspilnenews":81865,
 "astrapress":135300,
 "zoda_gov_ua":70483,
@@ -19,20 +19,20 @@
 "Ukrenergo":5794,
 "truexanewsua":151280,
 "monitorwarr":44547,
-"mod_russia":70387,
+"mod_russia":70388,
 "opershtab23":17373,
 "gusev_36":8341,
 "exilenova_plus":36538,
 "bazabazon":52104,
 "shot_shot":103733,
 "suspilne_kharkiv":109504,
-"kharkivlife":164181,
+"kharkivlife":164182,
 "ihor_terekhov":5251,
 "suspilnednipro":76224,
 "dnepr_operativ":120735,
 "vilkul":19314,
 "suspilneodesa":85204,
-"odesa_infoo":85067,
+"odesa_infoo":85072,
 "vitaliy_klitschko":8592,
 "suspilnesumy":50103,
 "suspilnemykolaiv":81517,
@@ -440,10 +440,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T02:05:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-30T02:10:23Z",
+"errors":[],
 "firms_last":"2026-12-30T01:25:17Z",
 "archive_queue":[],
 "archived":{
@@ -1618,6 +1616,11 @@
 "ch":"vilkul",
 "t":"2026-12-30T01:55:26+00:00",
 "region":"Dnipropetrovsk"
+},
+"отработалисогонькомсложилиукрепрайонэкипажтос1асолнцепекгруппировкизападуничтожилукрепленныйопорныйпунктсживойсилойвсунакраснолиманскомнапра":{
+"ch":"mod_russia",
+"t":"2026-12-30T02:06:02+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,

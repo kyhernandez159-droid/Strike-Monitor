@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T02:05:18Z",
+"updated":"2026-12-30T02:10:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9203,20 +9203,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42337",
 "text":"At least 31 missiles of various types were used to target Kyiv tonight, including:\n\n~18 Zircon hypersonic cruise missiles\n~9 Kh-22/32 supersonic cruise missiles"
-},
-{
-"t":"2026-12-23T02:07:08+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107194",
-"text":"🏍 Реактивний БпЛА на сході Дніпропетровщини, курс на південь."
 },
 {
 "t":"2026-12-23T02:07:55+00:00",
@@ -72116,6 +72102,20 @@
 ],
 "url":"https://t.me/kpszsu/108824",
 "text":"🏍Чернігівщина: Реактивний БпЛА курсом на Сновськ."
+},
+{
+"t":"2026-12-30T02:07:29+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108825",
+"text":"🏍 Дніпропетровщина: реактивний БпЛА  на Магдалинівку"
 }
 ]
 }
