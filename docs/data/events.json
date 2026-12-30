@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T14:35:40Z",
+"updated":"2026-12-30T14:40:42Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -127979,7 +127979,7 @@
 "text":"217 російських БпЛА знищено в небі над Запоріжжям за тиждень 🔥\n\nЩодня наші Захисники та Захисниці ліквідовували в середньому 31 повітряну ціль.\n\nГоловний результат цієї роботи - понад 5 тонн вибухівки, які не завдали ударів по людях та критичній інфраструктурі.\n\nДякуємо нашим силам протиповітряної оборони за роботу! 🇺🇦",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/JNEm1nhH4b55Mewx9pJYlE-fUC2Dxq1pPdtN423akMP71tRFuVJcrJwOqF2Yyiibobh9AoDgIZj_n3YBpnbiHzIIAJ72sFBStlySbEx6zCCkQ7ns19Fpsd3o3QZX5Soob5uOK9Mj9liZMv1vA8HWCST8MN7yCvAq0vEG6YKUj1VmCpU6ZqzQ-_vi8CdGhABsPl8AS8BuJE_Nd2aqETJP3Mvv9wQrkadgWB8Y9pthLvntA9rXS5dKd2GQ3lu4qxkpF2gaZAqFd__zxr_wUmTaNVZ4Tww-f5QTrXbRs5Tpu4ByTMz4JGjSMhzVb7WAYLjBIzNsNd4HpqIPUTzQzbEf0w.jpg",
+"thumb":"https://cdn4.telesco.pe/file/g-4-4eljbrok1VxYqwsE2ozjkRsyuWTYRh0sQxECOYquK1WSzhWzVgptS7oMsHNm6tA_pITbhnaRaqQd0Ndn93DWqMrr2xkq9cqtxN9GxUHTjAeWOCLLppg2sswa0HGQ5DRnxPLWxH0aeG86g02E9jT9twJ7tKw3NLUz-besUte8ZxOuIohmc7Sq3xSM57mwaa3WEtGU_yRHlKb7GTL6ZL60DI3dmzPkpPMGfrtgFWRb3DC0CPr6qXTd9rWUFmUVWxrckNEvE0e-s1epDrN0JGtjJs_Y3ZenOUUYESQUTSo0hStDJkyIu2CLYc10bHzVB-GSLp4LsLCrxzlx1LBvKQ.jpg",
 "followup":true,
 "summary":true
 }
@@ -141398,6 +141398,46 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"operatyvnohlep/251875/zaporizhzhia",
+"first_t":"2026-12-30T14:39:29+00:00",
+"last_t":"2026-12-30T14:40:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":251875,
+"t":"2026-12-30T14:39:29+00:00",
+"url":"https://t.me/operatyvnohlep/251875",
+"text":"Вибух на Хортицькому \n\nДо цього виліз реактив вже над районом",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"astrapress",
+"id":135365,
+"t":"2026-12-30T14:40:01+00:00",
+"url":"https://t.me/astrapress/135365",
+"text":"В Запорожье прилет по территории рынка. Пострадали два человека, — ГСЧС\n\nНа месте удара загорелись кабина и часть фургона грузового автомобиля.",
+"role":"russia",
+"media":"photo",
+"thumb":"https://cdn1.telesco.pe/file/C3C1EPwQolgE_vG06dreI7RlmUH95XuD6j1cKqw5rrFHpWgsBZpiFJSXR6IAJ9BA3ftzqUgNr3tKkWZtpzisjWJW8jGv0-jl7VZy-Qa5qqfNcbulCrFMiRTlbgIqmdZDLTzjGZWB7xgrU4gPsnY-Rldm19owEHJ-Xm2mRv0ViSjPs2-zjSjEVABm9uiLVBicOVHJU5FxpkeCR5hBe_7J6RZNjs6lCGFRKizEPtLRDrJKEUY3EomYZJCalZzgdEkkcHxWjHSYsoQFrNJFdCi8YNvtGWx-QV69MXRdIrlovISExWv2gw40YB5BxAAzVLn5gR59Li-kCbRaK7fNT0imJA.jpg"
+}
+],
+"district":"Khortytskyi",
+"loc":null,
+"confirm":{
+"sources":2
+}
 }
 ]
 }
