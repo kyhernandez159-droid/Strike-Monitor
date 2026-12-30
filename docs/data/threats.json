@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:30:29Z",
+"updated":"2026-12-30T19:35:18Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -73735,6 +73735,48 @@
 ],
 "url":"https://t.me/VA_Kyiv/23795",
 "text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
+},
+{
+"t":"2026-12-30T19:30:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220594",
+"text":"Ланцет від Малокатеринівки на Балабине"
+},
+{
+"t":"2026-12-30T19:32:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252147",
+"text":"«Ланцет» з півдня в район Полуторки"
+},
+{
+"t":"2026-12-30T19:34:17+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vchasnoua/167212",
+"text":"🟡 У Києві та низці областей оголошено повітряну тривогу через дронову загрозу"
 }
 ]
 }
