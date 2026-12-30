@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T02:15:23Z",
+"updated":"2026-12-30T02:20:37Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9217,20 +9217,6 @@
 ],
 "url":"https://t.me/kpszsu/107195",
 "text":"🚀КАБи на Донеччину."
-},
-{
-"t":"2026-12-23T02:18:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247435",
-"text":"Ударний БпЛА зі сходу на Мокрянку"
 },
 {
 "t":"2026-12-23T02:29:12+00:00",
@@ -72076,6 +72062,32 @@
 ],
 "url":"https://t.me/kpszsu/108825",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА  на Магдалинівку"
+},
+{
+"t":"2026-12-30T02:15:31+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/251453",
+"text":"Реактивний з Дніпропетровщини в бік Софіївки"
+},
+{
+"t":"2026-12-30T02:17:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108826",
+"text":"🏍 Запоріжжя: Реактивний БпЛА курсом на Вільнянськ/Запоріжжя."
 }
 ]
 }
