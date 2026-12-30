@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T18:35:19Z",
+"updated":"2026-12-30T18:40:23Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -73279,6 +73279,44 @@
 ],
 "url":"https://t.me/kpszsu/109090",
 "text":"🏍 Реактивний БпЛА на Березань з півночі на Київщині."
+},
+{
+"t":"2026-12-30T18:36:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220546",
+"text":"Реактивний на Воздвижівську з ТОТ\nЩе 1 на Гуляйполе"
+},
+{
+"t":"2026-12-30T18:39:26+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220548",
+"text":"Реактивні:\n1 на Петро-Свистунове з Дніпропетровщини \n1 на Роботине"
+},
+{
+"t":"2026-12-30T18:38:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252089",
+"text":"FPV Піски на ЗАЗ"
 }
 ]
 }
