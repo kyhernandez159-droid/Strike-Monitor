@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T07:05:20Z",
+"updated":"2026-12-30T07:10:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9523,20 +9523,6 @@
 ],
 "url":"https://t.me/kurskadm/114500",
 "text":"🎯 23 декабря отмечается День дальней авиации ВКС России. С праздником, воздушные стратеги! Русская дальняя авиация берет свое начало от эскадры воздушных корабл"
-},
-{
-"t":"2026-12-23T07:09:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215252",
-"text":"Невстановлений БпЛА від Світлої Долини курс Нововікторівка"
 },
 {
 "t":"2026-12-23T07:11:53+00:00",
@@ -72040,6 +72026,118 @@
 ],
 "url":"https://t.me/monitorwarr/44565",
 "text":"Загроза балістики з Криму."
+},
+{
+"t":"2026-12-30T07:06:16+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/219953",
+"text":"Загроза балістики з Криму"
+},
+{
+"t":"2026-12-30T07:05:42+00:00",
+"region":"Crimea",
+"country":"UA-occ",
+"city":null,
+"lat":45.3,
+"lon":34.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251555",
+"text":"Загроза балістики з Криму"
+},
+{
+"t":"2026-12-30T07:06:32+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/251556",
+"text":"Ракета на Миколаївщині"
+},
+{
+"t":"2026-12-30T07:05:38+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/108914",
+"text":"🚀Балістична ракета на Миколаївщині курс північний"
+},
+{
+"t":"2026-12-30T07:09:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108915",
+"text":"🏍 Реактивний БпЛА повз Вільнянськ, курсом на Запоріжжя."
+},
+{
+"t":"2026-12-30T07:06:43+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/151296",
+"text":"❗️Балістична ракета на Миколаївщині курс північний, – ПС."
+},
+{
+"t":"2026-12-30T07:06:43+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnemykolaiv/81525",
+"text":"Балістична ракета на Миколаївщині курс північний — Повітряні сили ЗСУ"
+},
+{
+"t":"2026-12-30T07:06:08+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167132",
+"text":"🔴Повітряна тривога в місті Київ та низці областей через загрозу балістики"
 }
 ]
 }
