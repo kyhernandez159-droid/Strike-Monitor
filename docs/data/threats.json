@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:10:23Z",
+"updated":"2026-12-30T19:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -73373,6 +73373,86 @@
 ],
 "url":"https://t.me/operatyvnohlep/252109",
 "text":"Новотаврійське – уважно по FPV"
+},
+{
+"t":"2026-12-30T19:12:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220569",
+"text":"Реактивний на Ручаївку"
+},
+{
+"t":"2026-12-30T19:13:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220570",
+"text":"Реактивний далі на Дніпропетровщину"
+},
+{
+"t":"2026-12-30T19:14:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252121",
+"text":"Реактивний повз Марганець на Мар'ївку \n\nFPV над Біленьким"
+},
+{
+"t":"2026-12-30T19:13:19+00:00",
+"region":"Rivne",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":26.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109093",
+"text":"🏍 Реактивний БпЛА  повз Рафалівку на Рівненщині  ➡️ курсом  на Волинь"
+},
+{
+"t":"2026-12-30T19:13:19+00:00",
+"region":"Volyn",
+"country":"UA",
+"city":null,
+"lat":51.0,
+"lon":25.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109093",
+"text":"🏍 Реактивний БпЛА  повз Рафалівку на Рівненщині  ➡️ курсом  на Волинь"
+},
+{
+"t":"2026-12-30T19:14:18+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109094",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Мену південним курсом"
 }
 ]
 }
