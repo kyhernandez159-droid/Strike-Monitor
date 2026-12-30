@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:40:22Z",
+"updated":"2026-12-30T10:45:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,60 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:40:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215399",
-"text":"Реактивний зі сходу до Софіївки"
-},
-{
-"t":"2026-12-23T10:41:28+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247647",
-"text":"Новий 🏍 БпЛА з Дніпропетровщини на Софіївку"
-},
-{
-"t":"2026-12-23T10:41:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215400",
-"text":"Так виглядає будинок та квартири після ранкової атаки реактивного БпЛА"
-},
-{
-"t":"2026-12-23T10:45:16+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/163861",
-"text":"БПЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-23T10:46:32+00:00",
@@ -72895,6 +72841,230 @@
 ],
 "url":"https://t.me/AMK_Mapping/42811",
 "text":"Unusual Russian bombings in Dnipropetrovsk Oblast this morning. \n\nAt least 12 UMPB-5 jet-powered glide-bombs struck four different areas south, southeast, and e"
+},
+{
+"t":"2026-12-30T10:40:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220071",
+"text":"КАБи підлітають Приморське курс Кушугум/ Балабине"
+},
+{
+"t":"2026-12-30T10:42:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220077",
+"text":"КАБи далі до Мокрянки"
+},
+{
+"t":"2026-12-30T10:43:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220079",
+"text":"КАБи далі до Запоріжжя Ліве"
+},
+{
+"t":"2026-12-30T10:43:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220080",
+"text":"Пуск КАБів зі східних околиць Токмаку в напрямку Зарічне"
+},
+{
+"t":"2026-12-30T10:44:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220083",
+"text":"КАБи далі на Вільноуланівське"
+},
+{
+"t":"2026-12-30T10:41:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251660",
+"text":"КАБи проходять східніше МК на Полуторку/Космос"
+},
+{
+"t":"2026-12-30T10:42:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251661",
+"text":"КАБи далі на Молочну/Мокрянку"
+},
+{
+"t":"2026-12-30T10:42:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251663",
+"text":"КАБи Мокрянка!"
+},
+{
+"t":"2026-12-30T10:43:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251665",
+"text":"КАБи далі на ДД"
+},
+{
+"t":"2026-12-30T10:43:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251667",
+"text":"КАБи на Скворцова"
+},
+{
+"t":"2026-12-30T10:44:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/251670",
+"text":"КАБи Богатирівка"
+},
+{
+"t":"2026-12-30T10:43:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181064",
+"text":"❗️КАБи на місто - Шевчик. Кічкас теж уважно"
+},
+{
+"t":"2026-12-30T10:41:37+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109016",
+"text":"🏍 Миколаївщина: реактивний БпЛА повз Казанку ➡️ курсом на Кіровоградщину"
+},
+{
+"t":"2026-12-30T10:41:37+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109016",
+"text":"🏍 Миколаївщина: реактивний БпЛА повз Казанку ➡️ курсом на Кіровоградщину"
+},
+{
+"t":"2026-12-30T10:42:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109017",
+"text":"🚀КАБи на Запоріжжя."
+},
+{
+"t":"2026-12-30T10:42:50+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81531",
+"text":"Реактивний БпЛА повз Казанку, курсом на Кіровоградщину — ПС ЗСУ"
 }
 ]
 }
