@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T10:15:25Z",
+"updated":"2026-12-30T10:20:40Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9799,34 +9799,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/247633",
 "text":"Летять КАБи на Комишуваху"
-},
-{
-"t":"2026-12-23T10:18:40+00:00",
-"region":"Volyn",
-"country":"UA",
-"city":"Lutsk",
-"lat":50.747,
-"lon":25.325,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107347",
-"text":"🏍 Реактивний БпЛА у напрямку Луцька з півночі."
-},
-{
-"t":"2026-12-23T10:19:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215393",
-"text":"Розумівка ФПВ"
 },
 {
 "t":"2026-12-23T10:26:30+00:00",
@@ -72286,6 +72258,173 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78571",
 "text":"Вночі та вранці РФ атакувала Україну 350 дронами та 55 ракетами. ППО збила або подавила 350 цілей, повідомили в Повітряних силах ЗСУ.\n\nРосія застосувала 55 раке"
+},
+{
+"t":"2026-12-30T10:15:26+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220033",
+"text":"КАБи з Дніпропетровщини до Трудове/Софіївка"
+},
+{
+"t":"2026-12-30T10:19:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220040",
+"text":"Пуск КАБів з ТОТ Полтавка курсом на Трудове"
+},
+{
+"t":"2026-12-30T10:16:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251633",
+"text":"🏍 БпЛА підлітає до Новоолександрівки"
+},
+{
+"t":"2026-12-30T10:17:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251634",
+"text":"На Заводи БпЛА"
+},
+{
+"t":"2026-12-30T10:16:17+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109006",
+"text":"🚀Крилаті ракети курсом на Кропивницький зі сходу."
+},
+{
+"t":"2026-12-30T10:19:15+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":null,
+"lat":49.7,
+"lon":24.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnenews/81893",
+"text":"На Львівщині під час останньої повітряної тривоги РФ завдала удару аеробалістичною ракетою «Кинджал» по об’єкту енергетичної інфраструктури у Стрийському районі"
+},
+{
+"t":"2026-12-30T10:16:37+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/151320",
+"text":"Крилаті ракети залітають в Україну \n\nКурс на Кропивницький!"
+},
+{
+"t":"2026-12-30T10:18:01+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/suspilnemykolaiv/81530",
+"text":"Вночі та вранці РФ атакувала Україну 350 дронами та 55 ракетами. ППО збила або подавила 350 цілей, повідомили в Повітряних силах ЗСУ.\n\nРосія застосувала 55 раке"
+},
+{
+"t":"2026-12-30T10:18:23+00:00",
+"region":"Lviv",
+"country":"UA",
+"city":"Lviv",
+"lat":49.839,
+"lon":24.029,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnelviv/31008",
+"text":"Під час останньої повітряної тривоги росіяни завдали удару аеробалістичною ракетою «Кинджал» по об’єкту енергетичної інфраструктури у Стрийському районі, повідо"
+},
+{
+"t":"2026-12-30T10:18:52+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":"strategic",
+"weapons":[],
+"url":"https://t.me/AMK_Mapping/42806",
+"text":"These last groups of Kh-101 cruise missiles that were launched by two Tu-95MS earlier are now entering Ukrainian airspace via Kharkiv Oblast."
+},
+{
+"t":"2026-12-30T10:16:43+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Kryvyi Rih",
+"lat":47.91,
+"lon":33.391,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167157",
+"text":"🤬‼️Нова група ракет Х-101 залітає в Україну, – пишуть монітори.\n\nПС пишуть про крилату ракету на сході від Кривого Рогу, курсом на Кіровоградщину.\n\nПідписатись "
+},
+{
+"t":"2026-12-30T10:16:43+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167157",
+"text":"🤬‼️Нова група ракет Х-101 залітає в Україну, – пишуть монітори.\n\nПС пишуть про крилату ракету на сході від Кривого Рогу, курсом на Кіровоградщину.\n\nПідписатись "
 }
 ]
 }
