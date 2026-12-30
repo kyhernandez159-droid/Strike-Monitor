@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T06:35:40Z",
+"updated":"2026-12-30T06:40:22Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -136833,7 +136833,7 @@
 {
 "id":"astrapress/135310/region:Dnipropetrovsk",
 "first_t":"2026-12-30T05:58:09+00:00",
-"last_t":"2026-12-30T05:58:09+00:00",
+"last_t":"2026-12-30T06:36:10+00:00",
 "place_key":"region:Dnipropetrovsk",
 "city":null,
 "region":"Dnipropetrovsk",
@@ -136841,7 +136841,8 @@
 "lat":48.3,
 "lon":35.0,
 "targets":[
-"civilian"
+"civilian",
+"energy"
 ],
 "weapons":[
 "drone"
@@ -136856,11 +136857,23 @@
 "role":"russia",
 "media":null,
 "thumb":"https://cdn4.telesco.pe/file/cGsmB4tmcefUR_2nA7wOmNgJasZUjQFWaTL87_M1w99QfeFlI30IPGffizAyl9vy-xTr_P1SEALwWLlyKYoJyhxzVxZKxKWnoSlKuFtv98GwE7LFZM6im7iDA-loPbrF7UVbNEO0Pa_7pFXDZD5eK8NNeDCxhH2c6kjxo_zf4rn7IzCYiu--rtfIHp1YwPKpjwU0OhgyYV4268CijDYspMEQK2JG5avuwDaC8qWvB-kBLdYyjj9FVQHDKERqTlbUdZJCE9a7jLsvkl-ZAyaOwIXE5I12i_FWQd69mLiSdDRSwH2G-12gyjvSuMRAeFofD7v0rMydGzgJIQsS1RETvA.jpg"
+},
+{
+"ch":"truexanewsua",
+"id":151293,
+"t":"2026-12-30T06:36:10+00:00",
+"url":"https://t.me/truexanewsua/151293",
+"text":"‼Через масштабну атаку на енергосистему України сталася аварія: з ночі Дніпропетровщина без світла, – ДТЕК.\n\nЕнергетики вже працюють, щоб поступово повернути світло у домівки та обʼєктам критичної інфраструктури. \n\nБільше інформації – https://t.me/+NWxo689pxScyYmFi",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnemykolaiv/81520/region:Mykolaiv",

@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T06:35:40Z",
+"updated":"2026-12-30T06:40:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9511,98 +9511,6 @@
 "text":"❗️ Відбулись пуски крилатих ракет з раша-літаків стратегічної авіації. \nВ повітряному просторі країни будуть біля 10-ї години, — єрадар"
 },
 {
-"t":"2026-12-23T06:36:49+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80090",
-"text":"Ще один реактивний\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T06:37:35+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80092",
-"text":"Один реактивний на Миколаїв полетів\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T06:37:46+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107234",
-"text":"🏍 Реактивний БпЛА на заході Черкащини, курс на Київщину."
-},
-{
-"t":"2026-12-23T06:37:46+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107234",
-"text":"🏍 Реактивний БпЛА на заході Черкащини, курс на Київщину."
-},
-{
-"t":"2026-12-23T06:37:48+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80093",
-"text":"Другий реактивний УЛЬЯНІВКА\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-23T06:38:41+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78223",
-"text":"❗️Реактивний БпЛА на заході Черкащини курсом на Київщину, повідомили у Повітряних силах."
-},
-{
-"t":"2026-12-23T06:38:41+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78223",
-"text":"❗️Реактивний БпЛА на заході Черкащини курсом на Київщину, повідомили у Повітряних силах."
-},
-{
 "t":"2026-12-23T06:39:09+00:00",
 "region":"Kursk",
 "country":"RU",
@@ -9615,18 +9523,6 @@
 ],
 "url":"https://t.me/kurskadm/114500",
 "text":"🎯 23 декабря отмечается День дальней авиации ВКС России. С праздником, воздушные стратеги! Русская дальняя авиация берет свое начало от эскадры воздушных корабл"
-},
-{
-"t":"2026-12-23T06:40:16+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80097",
-"text":"Другий реактивний на Кошари\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-23T06:40:50+00:00",
@@ -72444,6 +72340,74 @@
 ],
 "url":"https://t.me/kpszsu/108904",
 "text":"🏍 Чернігівщина: Реактивні БпЛА на заході області курсом на південь"
+},
+{
+"t":"2026-12-30T06:37:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/219932",
+"text":"Реактивний з Донецька на Гуляйполе"
+},
+{
+"t":"2026-12-30T06:38:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/219933",
+"text":"Невстановлений БпЛА Піски"
+},
+{
+"t":"2026-12-30T06:38:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/251543",
+"text":"Локаційно БпЛА над Пісками"
+},
+{
+"t":"2026-12-30T06:39:07+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108905",
+"text":"🏍 Реактивні БпЛА з Київщини, курсом на Житомирщину (Народичі/Овруч)."
+},
+{
+"t":"2026-12-30T06:39:07+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108905",
+"text":"🏍 Реактивні БпЛА з Київщини, курсом на Житомирщину (Народичі/Овруч)."
 }
 ]
 }
