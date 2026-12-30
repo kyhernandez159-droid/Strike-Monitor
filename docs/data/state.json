@@ -1,9 +1,9 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220634,
-"operatyvnohlep":252177,
+"eyes_everywhere_ua":220638,
+"operatyvnohlep":252180,
 "info_zp":181177,
-"suspilnezaporizhzhya":66964,
+"suspilnezaporizhzhya":66965,
 "yuzhny_front_ZOV":29259,
 "kpszsu":109106,
 "suspilnenews":81948,
@@ -24,7 +24,7 @@
 "gusev_36":8351,
 "exilenova_plus":36607,
 "bazabazon":52130,
-"shot_shot":103770,
+"shot_shot":103771,
 "suspilne_kharkiv":109587,
 "kharkivlife":164250,
 "ihor_terekhov":5252,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43330,
 "Sumy_news_ODA":46295,
 "VadymFilashkin":20432,
-"suspilnedonbas":48206,
+"suspilnedonbas":48207,
 "vchasnoua":167223,
 "kirovohradskaODA":55365,
 "robert_magyar":3101,
@@ -429,10 +429,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T21:05:22Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-30T21:10:22Z",
+"errors":[],
 "firms_last":"2026-12-30T20:20:25Z",
 "archive_queue":[],
 "archived":{
@@ -1139,7 +1137,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1471985
+"suspilne.media":1471993
 },
 "frontline_last":"2026-12-30T18:10:38Z",
 "geoconfirmed_last":"2026-12-30T20:25:39Z",

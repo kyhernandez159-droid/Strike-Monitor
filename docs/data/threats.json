@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T21:05:22Z",
+"updated":"2026-12-30T21:10:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74128,6 +74128,76 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220634",
 "text":"Біленьке уважно по ФПВ"
+},
+{
+"t":"2026-12-30T21:05:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220635",
+"text":"Лисогріка/Канівьске теж уважно по акустиці ФПВ"
+},
+{
+"t":"2026-12-30T21:07:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220637",
+"text":"Новосергіївка теж уважно по ФПВ"
+},
+{
+"t":"2026-12-30T21:08:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220638",
+"text":"Попередньо почули ФПВ"
+},
+{
+"t":"2026-12-30T21:05:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252178",
+"text":"Канівське – уважно по FPV"
+},
+{
+"t":"2026-12-30T21:05:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66965",
+"text":"Сили оборони України уразили літаки Су-34 Повітряно-космічних сил РФ на авіабазі «Ханська», що у російській Республіці Адигея у ніч проти 30 грудня, повідомили "
 }
 ]
 }
