@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T01:55:17Z",
+"updated":"2026-12-30T02:00:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9203,34 +9203,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42337",
 "text":"At least 31 missiles of various types were used to target Kyiv tonight, including:\n\n~18 Zircon hypersonic cruise missiles\n~9 Kh-22/32 supersonic cruise missiles"
-},
-{
-"t":"2026-12-23T01:58:58+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107190",
-"text":"🏍 Реактивний БпЛА на Вапнярку з півдня на Вінниччині."
-},
-{
-"t":"2026-12-23T02:00:04+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107191",
-"text":"🏍 Реактивний БпЛА на південь Київщини, на північно-західний напрямок."
 },
 {
 "t":"2026-12-23T02:00:54+00:00",
@@ -72128,6 +72100,48 @@
 ],
 "url":"https://t.me/kpszsu/108820",
 "text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Ізяслав/Славуту"
+},
+{
+"t":"2026-12-30T01:55:21+00:00",
+"region":"Khmelnytskyi",
+"country":"UA",
+"city":null,
+"lat":49.5,
+"lon":27.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108822",
+"text":"🏍 Хмельниччина: Реактивний БпЛА курсом на Славуту"
+},
+{
+"t":"2026-12-30T01:56:41+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108823",
+"text":"🏍 Одещина: реактивний БпЛА на н.п.Кілія"
+},
+{
+"t":"2026-12-30T01:57:24+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108824",
+"text":"🏍Чернігівщина: Реактивний БпЛА курсом на Сновськ."
 }
 ]
 }
