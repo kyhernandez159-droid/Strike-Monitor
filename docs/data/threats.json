@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T16:20:24Z",
+"updated":"2026-12-30T16:25:20Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T16:25:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215853",
-"text":"Невстановлений БпЛА над Розумівкою"
 },
 {
 "t":"2026-12-23T16:27:35+00:00",
@@ -72727,6 +72713,34 @@
 ],
 "url":"https://t.me/kpszsu/109070",
 "text":"🏍 Реактивний БпЛА на північ Хмельниччини з Житомирщини."
+},
+{
+"t":"2026-12-30T16:22:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/66954",
+"text":"Реактивні БпЛА на Запоріжжя з півночі — Повітряні Сили ЗСУ."
+},
+{
+"t":"2026-12-30T16:22:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109071",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півночі."
 }
 ]
 }

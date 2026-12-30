@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220443,
-"operatyvnohlep":251994,
-"info_zp":181136,
-"suspilnezaporizhzhya":66953,
+"eyes_everywhere_ua":220449,
+"operatyvnohlep":252000,
+"info_zp":181137,
+"suspilnezaporizhzhya":66954,
 "yuzhny_front_ZOV":29256,
-"kpszsu":109070,
+"kpszsu":109071,
 "suspilnenews":81926,
 "astrapress":135371,
 "zoda_gov_ua":70498,
@@ -53,7 +53,7 @@
 "vchasnoua":167203,
 "kirovohradskaODA":55362,
 "robert_magyar":3101,
-"usf_army":2756,
+"usf_army":2757,
 "ab3army":7787,
 "DeepStateUA":24346,
 "ssternenko":67927,
@@ -63,12 +63,12 @@
 "wargonzo":39400,
 "voenacher":100107,
 "Brigada_VARYAG":619,
-"sashakots":66755
+"sashakots":66756
 },
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-30T05:23:30+00:00",
-"last_t":"2026-12-30T16:10:29Z",
+"last_t":"2026-12-30T16:21:58Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -85,6 +85,7 @@
 "eyes_everywhere_ua/220166/zaporizhzhia",
 "eyes_everywhere_ua/220170/zaporizhzhia",
 "eyes_everywhere_ua/220261/zaporizhzhia",
+"eyes_everywhere_ua/220449/zaporizhzhia",
 "info_zp/181035/region:Zaporizhzhia",
 "info_zp/181071/zaporizhzhia",
 "info_zp/181076/zaporizhzhia",
@@ -414,8 +415,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-30T16:20:24Z",
-"errors":[],
+"last_run":"2026-12-30T16:25:20Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-30T16:05:23Z",
 "archive_queue":[],
 "archived":{
