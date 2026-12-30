@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T19:40:21Z",
+"updated":"2026-12-30T19:45:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,48 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T19:40:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216103",
-"text":"БпЛА східніше Новосергіївки на с.Бабурка"
-},
-{
-"t":"2026-12-23T19:40:46+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107437",
-"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
-},
-{
-"t":"2026-12-23T19:43:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216105",
-"text":"Попередньо «Шахед»"
 },
 {
 "t":"2026-12-23T19:46:35+00:00",
@@ -73819,6 +73777,48 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109584",
 "text":"Реактивний БпЛА курсом на Лозову — Повітряні сили\n\n📍 Читайте Суспільне Харків у WhatsApp"
+},
+{
+"t":"2026-12-30T19:41:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220598",
+"text":"Акустика БпЛА на ВХ"
+},
+{
+"t":"2026-12-30T19:45:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220599",
+"text":"Молнія над руслом повз Кушугум на Піски"
+},
+{
+"t":"2026-12-30T19:40:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252150",
+"text":"Лежине - уважно по FPV"
 }
 ]
 }
