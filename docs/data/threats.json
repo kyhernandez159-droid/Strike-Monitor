@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T02:55:21Z",
+"updated":"2026-12-30T03:00:28Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -9329,60 +9329,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215067",
 "text":"Ще  пуск КАБ з-під Новомихайлівки на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-23T02:55:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247454",
-"text":"Піски – уважно по «Молнії»"
-},
-{
-"t":"2026-12-23T02:56:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/215073",
-"text":"БпЛА руслом повз Розумівку на Балабине/Дослдіну"
-},
-{
-"t":"2026-12-23T02:59:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/247455",
-"text":"Також акустика FPV над Космосом"
-},
-{
-"t":"2026-12-23T02:59:51+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215078",
-"text":"Реактивний на Дніпропетровщині на Покровське зі сходу"
 },
 {
 "t":"2026-12-23T03:02:05+00:00",
@@ -72150,6 +72096,20 @@
 ],
 "url":"https://t.me/gusev_36/8342",
 "text":"Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохраняется на всей территории региона!"
+},
+{
+"t":"2026-12-30T02:58:47+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/108836",
+"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Єланець з півночі"
 }
 ]
 }
