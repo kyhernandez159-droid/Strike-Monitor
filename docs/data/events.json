@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T15:10:23Z",
+"updated":"2026-12-30T15:15:21Z",
 "events":[
 {
 "id":"info_zp/176252/zaporizhzhia",
@@ -141412,7 +141412,7 @@
 {
 "id":"operatyvnohlep/251875/zaporizhzhia",
 "first_t":"2026-12-30T14:39:29+00:00",
-"last_t":"2026-12-30T14:40:01+00:00",
+"last_t":"2026-12-30T15:13:12+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -141441,12 +141441,23 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn1.telesco.pe/file/C3C1EPwQolgE_vG06dreI7RlmUH95XuD6j1cKqw5rrFHpWgsBZpiFJSXR6IAJ9BA3ftzqUgNr3tKkWZtpzisjWJW8jGv0-jl7VZy-Qa5qqfNcbulCrFMiRTlbgIqmdZDLTzjGZWB7xgrU4gPsnY-Rldm19owEHJ-Xm2mRv0ViSjPs2-zjSjEVABm9uiLVBicOVHJU5FxpkeCR5hBe_7J6RZNjs6lCGFRKizEPtLRDrJKEUY3EomYZJCalZzgdEkkcHxWjHSYsoQFrNJFdCi8YNvtGWx-QV69MXRdIrlovISExWv2gw40YB5BxAAzVLn5gR59Li-kCbRaK7fNT0imJA.jpg"
+},
+{
+"ch":"info_zp",
+"id":181125,
+"t":"2026-12-30T15:13:12+00:00",
+"url":"https://t.me/info_zp/181125",
+"text":"❗ Вибух",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":"Khortytskyi",
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

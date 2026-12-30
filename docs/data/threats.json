@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T15:10:23Z",
+"updated":"2026-12-30T15:15:21Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10109,32 +10109,6 @@
 "text":"КАБи на Запоріжжя/передмістя з району Пришиба"
 },
 {
-"t":"2026-12-23T15:11:01+00:00",
-"region":"Belgorod",
-"country":"RU",
-"city":"Belgorod",
-"lat":50.596,
-"lon":36.587,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/belgorod01/106832",
-"text":"«Начнутся опять удары ракетами большой дальности»\n\nАлександр Шуваев считает, что с приходом морозов могут возобновиться обстрелы объектов энергетической инфраст"
-},
-{
-"t":"2026-12-23T15:11:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215727",
-"text":"Реактивний руслом довертає у бік Пісків!"
-},
-{
 "t":"2026-12-23T15:12:06+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10175,18 +10149,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/215732",
 "text":"КАБи на ДД"
-},
-{
-"t":"2026-12-23T15:13:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/215734",
-"text":"Реактивні:\n1 Мостозагін\n1 Розумівка"
 },
 {
 "t":"2026-12-23T15:18:35+00:00",
@@ -72464,6 +72426,48 @@
 ],
 "url":"https://t.me/kpszsu/109060",
 "text":"🏍 Реактивний БпЛА курсом на Козятин з півдня на Вінниччині, в напрямку Житомирщини."
+},
+{
+"t":"2026-12-30T15:11:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109061",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2026-12-30T15:12:02+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109062",
+"text":"🏍 Реактивні БпЛА на півночі Житомирщини та Дніпропетровщини, курс західний."
+},
+{
+"t":"2026-12-30T15:12:02+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109062",
+"text":"🏍 Реактивні БпЛА на півночі Житомирщини та Дніпропетровщини, курс західний."
 }
 ]
 }
