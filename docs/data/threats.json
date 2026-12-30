@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T21:10:22Z",
+"updated":"2026-12-30T21:15:25Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,48 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-23T21:13:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248304",
-"text":"FPV/«Молнія» в районі Полуторки"
-},
-{
-"t":"2026-12-23T21:14:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216139",
-"text":"ФПВ повз Балабине в бік Обласної"
-},
-{
-"t":"2026-12-23T21:15:06+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109183",
-"text":"«Протиповітряна оборона противника не змогла побачити все, і тому дрони прицільно та точно атакували ціль. Територія, де впіймали, — розкривати відомостей не бу"
 },
 {
 "t":"2026-12-23T21:16:50+00:00",
@@ -74198,6 +74156,20 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66965",
 "text":"Сили оборони України уразили літаки Су-34 Повітряно-космічних сил РФ на авіабазі «Ханська», що у російській Республіці Адигея у ніч проти 30 грудня, повідомили "
+},
+{
+"t":"2026-12-30T21:12:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252181",
+"text":"Гучно від FPV у Канівському"
 }
 ]
 }
