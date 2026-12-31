@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T12:20:18Z",
+"updated":"2026-12-31T12:25:20Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,50 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T12:22:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248390",
-"text":"Станом на цей час від початку доби не зафіксовано російських ракетних ударів, застосування авіабомб і масованих дронових атак\n\nНа більшості напрямків фронту сит"
-},
-{
-"t":"2026-12-24T12:23:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216207",
-"text":"Космос/мирне  уважно, молнія скоро буде падати"
-},
-{
-"t":"2026-12-24T12:24:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248391",
-"text":"Молочна/Мирне/Космос – уважно по «Молнії»"
 },
 {
 "t":"2026-12-24T12:29:55+00:00",
@@ -73405,6 +73361,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220698",
 "text":"Марʼївка фпв"
+},
+{
+"t":"2026-12-31T12:22:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220701",
+"text":"Полуторка фпв"
+},
+{
+"t":"2026-12-31T12:22:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252279",
+"text":"Ще FPV на Дослідну/Балабине\n\nКосмос/Піски – на уважному"
+},
+{
+"t":"2026-12-31T12:24:55+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164266",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Кутузівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
