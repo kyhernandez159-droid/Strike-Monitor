@@ -29,18 +29,18 @@
 "kharkivlife":164259,
 "ihor_terekhov":5252,
 "suspilnednipro":76303,
-"dnepr_operativ":120824,
+"dnepr_operativ":120825,
 "vilkul":19333,
 "suspilneodesa":85269,
 "odesa_infoo":85791,
 "vitaliy_klitschko":8595,
-"suspilnesumy":50143,
+"suspilnesumy":50147,
 "suspilnemykolaiv":81569,
-"suspilnepoltava":57180,
+"suspilnepoltava":57186,
 "poltavskaODA":80345,
 "suspilnecherkasy":78639,
 "suspilnekherson":86014,
-"suspilnelviv":31045,
+"suspilnelviv":31051,
 "belgorod01":107179,
 "kurskadm":114902,
 "ivan_fedorov_zp":49614,
@@ -48,7 +48,7 @@
 "AMK_Mapping":42848,
 "GeneralStaffZSU":43336,
 "Sumy_news_ODA":46301,
-"VadymFilashkin":20438,
+"VadymFilashkin":20441,
 "suspilnedonbas":48214,
 "vchasnoua":167239,
 "kirovohradskaODA":55370,
@@ -60,7 +60,7 @@
 "butusovplus":35934,
 "rybar":85756,
 "dva_majors":104152,
-"wargonzo":39415,
+"wargonzo":39416,
 "voenacher":100125,
 "Brigada_VARYAG":622,
 "sashakots":66766
@@ -389,8 +389,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T10:25:20Z",
-"errors":[],
+"last_run":"2026-12-31T10:30:30Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T10:05:19Z",
 "archive_queue":[],
 "archived":{
