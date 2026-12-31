@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T15:20:23Z",
+"updated":"2026-12-31T15:25:26Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73588,6 +73588,62 @@
 ],
 "url":"https://t.me/kharkivlife/164283",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на ХТЗ\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T15:21:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220742",
+"text":"Невстановлений БпЛА в районі Долинського"
+},
+{
+"t":"2026-12-31T15:22:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252319",
+"text":"Західний перетин «Молнія»"
+},
+{
+"t":"2026-12-31T15:22:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252320",
+"text":"Нове Запоріжжя/околиці Хортицького – уважно по FPV"
+},
+{
+"t":"2026-12-31T15:21:05+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164286",
+"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }

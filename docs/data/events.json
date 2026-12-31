@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T15:20:23Z",
+"updated":"2026-12-31T15:25:26Z",
 "events":[
 {
 "id":"dnepr_operativ/118963/dnipro",
@@ -138588,7 +138588,7 @@
 "text":"🇺🇦💥 Момент взрыва в Киеве\n\nУкроСМИ сообщают, что взрыв произошёл вблизи Государственного центра по ядерной и радиационной безопасности, в результате повреждено серверное оборудование.\n\nПодпишитесь на Южный фронт|\nПредложить новость",
 "role":"claims",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/k_YZdwGDrgRuZ-4YaigCx7h_h0pBgJFACn2IcYgutRMp9Kw7TrEuw7AscqOueoltrNmZpBS7YCqa61fM0miqYYXvun-3KRc5uYNVfsHIBfb88Kncd1yEWJpN06UFkJ4yn4If8Ay6qkRSkPz4hI43IUJrBeSyN-0ZoifBLtGqRt22aa-DWfyaUA9GvtzfYia-NMKsFR9Uaf8CqhkMJZ-JzBsvcTxCdA2p1CFYO2Zy2x16rUy6l1WKrwsZPkvOTZC-jiT4JRNKcc4XEZUl0U9_tA5RUumXR0zGLNRm9mN-lVRZi-vPDPQ_EmofB9D5-nnQqzenM1YeDbkzV0cgdsug3A"
+"thumb":"https://cdn4.telesco.pe/file/a_c800LVQYzWEAvlc3AKBjj1HCP_eMH68v8sDoCLFBZgRhcSm7DtrYIttn7ucgfRzOcsdqLaTzRYNJSoaonNSriGNWWrcr_fa8ndqbUCWy5r4rhZi_NgzdaPhRTbttYFKRNHU_ViNHx6EEH19X1WtdwiiBI4-4oHUnmM2CM5Yb1L5dlfzzf6KCTptqJ80nJMkD1kPazXYKuLETe7KWr-kspqN1bNMvMNM-9iJ8cCIrXhXwdAhWwwU3aAuupqI0xH4ELySdXRO34QRWwfS63Sd4unhcemfaBDzWYwoKGPuy3iqjE5PTpKcRK-VrDE9jwGThR8spJBmISml2FDGZiQ-g"
 }
 ],
 "district":null,
@@ -142198,7 +142198,7 @@
 {
 "id":"suspilne_kharkiv/109624/kharkiv",
 "first_t":"2026-12-31T14:41:00+00:00",
-"last_t":"2026-12-31T15:12:05+00:00",
+"last_t":"2026-12-31T15:25:01+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -142240,6 +142240,16 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/HgA0gjdToKNUYHDKSf4whyJC-dZKbB_prP3eI0WezCe2pjx9hVxBM24qKOUi_WVfXfFdpLj745oEwkXUfkhrxsQmio-mE_sWnSqIdPuyJkOkK6jvKYMcfoIJmYYisA6cWmHs4p2kWEdu_oRP2eHsXzUDUamTWaB-dFcesy8FUYcAW2e9HWoi3hdoJeUn4N4BQFEEIDoytcJ7goFCpIL8dqhCvsuAJMupZckxLjvhZaYeP8Ydr37v8f4iGaxuW-f5uT5EjDRtB6bbFZxYmpb0SRg4aatpVQ9tGB64zgZql9PjitHcwmpuDDfVkbhrExY6uUX0ZC4BJ8dIF3qUTF_Brg",
 "followup":true
+},
+{
+"ch":"vchasnoua",
+"id":167283,
+"t":"2026-12-31T15:25:01+00:00",
+"url":"https://t.me/vchasnoua/167283",
+"text":"💔😢На кадрах  – машина, яку нині під час перемирʼя росія атакувала дроном на виїзді з Харкова.\n\nВнаслідок обстрілу загинув 16-річний підліток, а ще двоє людей – поранені.\n\n📷: Суспільне\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/eA9iN6WSa15t8rarREr6bHXKIQ-OIzmPaHB6x-eMuHAg6NCv_6_rzOktvwsIurCelEFdEcZguX6BRCqjlztmp2--0jgxLaqatTltyHkyqGNP82F6d9O9i45yMtJ-l_BmJuj2RVgGvegl9-TXhZyhmu_pCrgI1mtxuCPs_Sy9lSC1uNWeGXvQ-T_66ZFm_eK0cNUn43bg5B7d7qr3w3vyEhL52V9tLPDUu0B6cI9PqVujhe_UY5n9agz9eTqnd_9GQHGKpeANgF338yV1J2goymlaWKxnm-bQQML2iW6fwgmavdM0d4Ezu177YiNGWnAbyt_SHEppHD9BzglzUc2w7A.jpg"
 }
 ],
 "district":null,
@@ -142250,7 +142260,7 @@
 "lon":36.3334
 },
 "confirm":{
-"sources":3
+"sources":4
 },
 "followups":1
 },
