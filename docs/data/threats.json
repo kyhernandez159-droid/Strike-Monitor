@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T02:05:21Z",
+"updated":"2026-12-31T02:10:24Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74310,6 +74310,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252218",
 "text":"«Молнія» на Григорівське/Шевченківське від Юльївки"
+},
+{
+"t":"2026-12-31T02:08:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220656",
+"text":"Новоолександрівка активність Молній"
 }
 ]
 }
