@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T23:25:27Z",
+"updated":"2026-12-31T23:30:36Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73322,6 +73322,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220764",
 "text":"Вільнянськ уважно по ФПВ"
+},
+{
+"t":"2026-12-31T23:25:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220766",
+"text":"Молнія Новотаврійське"
+},
+{
+"t":"2026-12-31T23:25:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252367",
+"text":"«Молнія» над Новотаврійським"
 }
 ]
 }
