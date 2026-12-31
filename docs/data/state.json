@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220749,
-"operatyvnohlep":252334,
+"operatyvnohlep":252335,
 "info_zp":181293,
 "suspilnezaporizhzhya":67002,
 "yuzhny_front_ZOV":29269,
@@ -15,14 +15,14 @@
 "VA_Kyiv":23814,
 "chernigivskaODA":33552,
 "khersonskaODA":74603,
-"dsns_telegram":84471,
+"dsns_telegram":84473,
 "Ukrenergo":5803,
 "truexanewsua":151416,
 "monitorwarr":44616,
 "mod_russia":70466,
 "opershtab23":17376,
 "gusev_36":8354,
-"exilenova_plus":36619,
+"exilenova_plus":36620,
 "bazabazon":52139,
 "shot_shot":103796,
 "suspilne_kharkiv":109651,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43348,
 "Sumy_news_ODA":46316,
 "VadymFilashkin":20463,
-"suspilnedonbas":48258,
+"suspilnedonbas":48259,
 "vchasnoua":167310,
 "kirovohradskaODA":55376,
 "robert_magyar":3104,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-31T05:01:42+00:00",
-"last_t":"2026-12-31T18:44:01Z",
+"last_t":"2026-12-31T20:36:00Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -90,6 +90,7 @@
 "operatyvnohlep/252291/zaporizhzhia",
 "operatyvnohlep/252293/zaporizhzhia",
 "operatyvnohlep/252326/zaporizhzhia",
+"operatyvnohlep/252335/zaporizhzhia",
 "zoda_gov_ua/70510/zaporizhzhia"
 ],
 "alerted_at":"2026-12-31T06:25:19Z",
@@ -406,7 +407,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T20:35:17Z",
+"last_run":"2026-12-31T20:40:19Z",
 "errors":[],
 "firms_last":"2026-12-31T20:25:17Z",
 "archive_queue":[],
@@ -1133,21 +1134,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"вхерсонірашистськінелюдівдарилидрономпоквартиріважкопоранене12денненемовлядівчинкадісталавибуховутавідкритучерепномозковутравмиїїстаноцінюют":{
-"ch":"info_zp",
-"t":"2026-12-30T20:07:47+00:00",
-"region":"Zaporizhzhia"
-},
-"орієнтовноо1645росіяниатакувалибезпілотникомселодудчанимилівськоїгромадиунаслідокударуворожогоfpvдронатравминесуміснізжиттямдістав67річнийчо":{
-"ch":"khersonskaODA",
-"t":"2026-12-30T20:16:21+00:00",
-"region":"Kherson"
-},
-"всеверскомрайонеприатакебплапострадалодинчеловекженщинеоказываютнеобходимуюмедицинскуюпомощьиззападенияобломковбеспилотниковповрежденычетыре":{
-"ch":"opershtab23",
-"t":"2026-12-30T20:21:55+00:00",
-"region":"Krasnodar"
-},
 "нуосьінасталоперемирявонотриватимез230130грудня2026рокудо23011січня2027рокувідщирогосерцяхочетьсявіритищоцідніминутьтихотаспокійнобезтривогв":{
 "ch":"odesa_infoo",
 "t":"2026-12-30T21:01:04+00:00",
@@ -1307,6 +1293,11 @@
 "ch":"kharkivlife",
 "t":"2026-12-31T20:01:09+00:00",
 "region":"Kharkiv"
+},
+"відпочаткуцієїдобипоприрежимтишінафронтівідбулося96бойовихзіткненьгенштабпідчасдіїрежимуприпиненнявогнюпротивникзалучивдляураження3142дроник":{
+"ch":"operatyvnohlep",
+"t":"2026-12-31T20:36:00+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
