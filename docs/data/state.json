@@ -35,7 +35,7 @@
 "odesa_infoo":85800,
 "vitaliy_klitschko":8595,
 "suspilnesumy":50167,
-"suspilnemykolaiv":81582,
+"suspilnemykolaiv":81583,
 "suspilnepoltava":57207,
 "poltavskaODA":80359,
 "suspilnecherkasy":78680,
@@ -401,10 +401,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T17:35:15Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T17:38:42Z",
+"errors":[],
 "firms_last":"2026-12-31T17:20:33Z",
 "archive_queue":[],
 "archived":{
@@ -1117,7 +1115,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472351
+"suspilne.media":1472357
 },
 "frontline_last":"2026-12-31T12:20:18Z",
 "geoconfirmed_last":"2026-12-31T16:50:19Z",
