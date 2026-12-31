@@ -42,7 +42,7 @@
 "suspilnekherson":86012,
 "suspilnelviv":31044,
 "belgorod01":107179,
-"kurskadm":114898,
+"kurskadm":114900,
 "ivan_fedorov_zp":49614,
 "prozaporizhzhia":5834,
 "AMK_Mapping":42848,
@@ -56,7 +56,7 @@
 "usf_army":2759,
 "ab3army":7788,
 "DeepStateUA":24355,
-"ssternenko":67948,
+"ssternenko":67949,
 "butusovplus":35934,
 "rybar":85755,
 "dva_majors":104151,
@@ -389,10 +389,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T09:54:51Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T09:55:53Z",
+"errors":[],
 "firms_last":"2026-12-31T09:00:46Z",
 "archive_queue":[],
 "archived":{
@@ -1104,7 +1102,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472137
+"suspilne.media":1472156
 },
 "frontline_last":"2026-12-31T06:15:35Z",
 "geoconfirmed_last":"2026-12-31T08:40:24Z",
