@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T13:10:24Z",
+"updated":"2026-12-31T13:15:20Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,34 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T13:12:52+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216213",
-"text":"Канівське акустика ФПВ"
-},
-{
-"t":"2026-12-24T13:14:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216214",
-"text":"Космос ФПВ"
 },
 {
 "t":"2026-12-24T13:16:23+00:00",
@@ -73517,6 +73489,34 @@
 ],
 "url":"https://t.me/suspilnesumy/50155",
 "text":"Отримав контузію та порізи, коли рятував матір після удару дрона:  російський безпілотник вдарив у приватний будинок в селищі Низи Садівської громади 30 грудня "
+},
+{
+"t":"2026-12-31T13:13:28+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109619",
+"text":"Чергова повітряна тривога у Харкові через загрозу ударних БпЛА\n\n📍 Підпишіться на Instagram Суспільне Харків"
+},
+{
+"t":"2026-12-31T13:12:45+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164274",
+"text":"🚨 м. Харків — повітряна тривога\n\nФПВ на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
