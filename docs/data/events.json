@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T22:05:30Z",
+"updated":"2026-12-31T22:10:16Z",
 "events":[
 {
 "id":"gusev_36/8073/region:Voronezh",
@@ -142013,6 +142013,38 @@
 "url":"https://suspilne.media/donbas/1472384-pid-cas-ogolosenogo-peremira-31-grudna-v-kramatorskij-gromadi-e-poranenij-vnaslidok-obstrilu/",
 "text":"Під час оголошеного перемир'я 31 грудня в Краматорській громаді є поранений внаслідок обстрілу. Внаслідок російського обстрілу 31 грудня в Донецькій області в Краматорській громаді дістав поранення чоловік. 31 грудня діє другий етап оголошеного на свята перемир'я між РФ та Україною",
 "role":"web",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"belgorod01/107215/belgorod",
+"first_t":"2026-12-31T22:07:18+00:00",
+"last_t":"2026-12-31T22:07:18+00:00",
+"place_key":"belgorod",
+"city":"Belgorod",
+"region":"Belgorod",
+"country":"RU",
+"lat":50.596,
+"lon":36.587,
+"targets":[
+"residential"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"belgorod01",
+"id":107215,
+"t":"2026-12-31T22:07:18+00:00",
+"url":"https://t.me/belgorod01/107215",
+"text":"Мужчина пострадал при ударе БПЛА по МКД в Разумном. \n\nУ него термические ожоги. Повреждены остекление и внутренняя отделка одной из квартир.\n\nПрислать фото и видео: @NewsBelgorodBot\n\n❤️ Подпишись на Белгород №1",
+"role":"russia",
 "media":null,
 "thumb":null
 }
