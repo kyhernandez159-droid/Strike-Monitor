@@ -28,7 +28,7 @@
 "suspilne_kharkiv":109636,
 "kharkivlife":164293,
 "ihor_terekhov":5256,
-"suspilnednipro":76332,
+"suspilnednipro":76336,
 "dnepr_operativ":120843,
 "vilkul":19343,
 "suspilneodesa":85293,
@@ -59,7 +59,7 @@
 "ssternenko":67974,
 "butusovplus":35946,
 "rybar":85768,
-"dva_majors":104175,
+"dva_majors":104176,
 "wargonzo":39434,
 "voenacher":100132,
 "Brigada_VARYAG":623,
@@ -401,8 +401,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T17:20:33Z",
-"errors":[],
+"last_run":"2026-12-31T17:25:14Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T17:20:33Z",
 "archive_queue":[],
 "archived":{
