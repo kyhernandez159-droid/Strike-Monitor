@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T14:00:36Z",
+"updated":"2026-12-31T14:05:17Z",
 "events":[
 {
 "id":"ihor_terekhov/5139/kharkiv",
@@ -59,40 +59,6 @@
 "name":"Київський район",
 "lat":50.0416,
 "lon":36.293
-}
-},
-{
-"id":"dsns_telegram/82190/region:Kyiv",
-"first_t":"2026-12-01T14:05:13+00:00",
-"last_t":"2026-12-01T14:05:13+00:00",
-"place_key":"region:Kyiv",
-"city":null,
-"region":"Kyiv",
-"country":"UA",
-"lat":50.25,
-"lon":30.5,
-"targets":[
-"residential",
-"commercial"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"dsns_telegram",
-"id":82190,
-"t":"2026-12-01T14:05:13+00:00",
-"url":"https://t.me/dsns_telegram/82190",
-"text":"#Київщина: внаслідок російської атаки у Вишгородському районі через гостру реакцію на стрес загинув 70-річний чоловік \n\nВиникла пожежа у приватному житловому будинку та господарській будівлі. Пошкоджені 4 приватні житлові будинки, магазин, господарська будівля та автомобіль. Рятувальники ліквідували загоряння.\n\n🔻У Броварському районі внаслідок ворожого удару пошкоджені 8 приватних житлових будинкі",
-"role":"official",
-"media":"video",
-"thumb":"https://cdn4.telesco.pe/file/Sl4VKychvDjGCFEEwr1wI-Z7oqeweESeoUiC5B6EFZx0u9tVDzymUdt94H9QmKYnNAJirC8YZ6LFOhOwy2MTn9YNkAUlzp6p8TaQmpIYTO_a4PR1tIhul79cZ2kqPMwQ9Wl-lyCmYmWk6FTb7JJKY2Svo6-23VgmihP4WAPoOrrp6EP_5IRvBOwDL6k2Xd1GK8_qHutcaeZ2I6GlCunAElLuC-KF-cX7vwtFWCI7bYTymD1tV8tAS8X4t674mSoUysZy68HVu0HvyoQWqE1LIss5sWg14ZsDwRuzhduVKGmVkQH2uKBZbDRG6t7VNi9kW4Xdj9IndYzIBq24egBlDw"
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"dsns_telegram"
-]
 }
 },
 {
