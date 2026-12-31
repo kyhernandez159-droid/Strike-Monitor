@@ -7,7 +7,7 @@
 "yuzhny_front_ZOV":29269,
 "kpszsu":109108,
 "suspilnenews":82006,
-"astrapress":135451,
+"astrapress":135452,
 "zoda_gov_ua":70552,
 "synegubov":29046,
 "dnipropetrovskaODA":34387,
@@ -28,7 +28,7 @@
 "suspilne_kharkiv":109648,
 "kharkivlife":164298,
 "ihor_terekhov":5256,
-"suspilnednipro":76343,
+"suspilnednipro":76344,
 "dnepr_operativ":120848,
 "vilkul":19344,
 "suspilneodesa":85298,
@@ -406,10 +406,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T19:15:22Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T19:20:19Z",
+"errors":[],
 "firms_last":"2026-12-31T18:20:39Z",
 "archive_queue":[],
 "archived":{
@@ -1124,7 +1122,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472372
+"suspilne.media":1472374
 },
 "frontline_last":"2026-12-31T18:20:39Z",
 "geoconfirmed_last":"2026-12-31T18:55:14Z",
