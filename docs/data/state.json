@@ -8,7 +8,7 @@
 "kpszsu":109106,
 "suspilnenews":81959,
 "astrapress":135404,
-"zoda_gov_ua":70509,
+"zoda_gov_ua":70510,
 "synegubov":29028,
 "dnipropetrovskaODA":34368,
 "odeskaODA":23465,
@@ -39,7 +39,7 @@
 "suspilnepoltava":57173,
 "poltavskaODA":80343,
 "suspilnecherkasy":78635,
-"suspilnekherson":86009,
+"suspilnekherson":86010,
 "suspilnelviv":31041,
 "belgorod01":107176,
 "kurskadm":114898,
@@ -68,14 +68,15 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-31T05:01:42+00:00",
-"last_t":"2026-12-31T07:10:24Z",
+"last_t":"2026-12-31T08:42:57Z",
 "major":false,
 "why":[],
 "event_ids":[
 "info_zp/181192/region:Zaporizhzhia",
 "operatyvnohlep/252221/zaporizhzhia",
 "operatyvnohlep/252229/zaporizhzhia",
-"operatyvnohlep/252230/zaporizhzhia"
+"operatyvnohlep/252230/zaporizhzhia",
+"zoda_gov_ua/70510/zaporizhzhia"
 ],
 "alerted_at":"2026-12-31T06:25:19Z",
 "updates_sent":[]
@@ -388,10 +389,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T08:40:24Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T08:45:25Z",
+"errors":[],
 "firms_last":"2026-12-31T08:00:31Z",
 "archive_queue":[],
 "archived":{
@@ -1103,7 +1102,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472091
+"suspilne.media":1472105
 },
 "frontline_last":"2026-12-31T06:15:35Z",
 "geoconfirmed_last":"2026-12-31T08:40:24Z",
@@ -1114,11 +1113,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"орієнтовноо0940російськізагарбникиатакувалибезпілотникомбілозеркучерезворожийударпостраждалидвоєжіноквіком58та67роківпопередньовонидісталиви":{
-"ch":"khersonskaODA",
-"t":"2026-12-30T08:43:40+00:00",
-"region":"Kherson"
-},
 "близько1000росіяниатакувалидрономчоловікаукомишанахпопередньо58річниймісцевийжительдіставвибуховутравмунаразіпостраждалийперебуваєпіднаглядо":{
 "ch":"khersonskaODA",
 "t":"2026-12-30T08:46:06+00:00",
@@ -1448,6 +1442,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-31T08:38:28+00:00",
 "region":"Kherson"
+},
+"щоднянашівійськовівідбиваютьворожіштурмиведутьрозвідкузахищаютьнебонадзапоріжжямевакуюютьпораненихзакожнимвиконанимзавданнямроботалюдейякихм":{
+"ch":"zoda_gov_ua",
+"t":"2026-12-31T08:42:57+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
