@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T08:25:22Z",
+"updated":"2026-12-31T08:30:26Z",
 "events":[
 {
 "id":"vitaliy_klitschko/8270/kyiv",
@@ -50,41 +50,6 @@
 "name":"Солом’янський район",
 "lat":50.4142,
 "lon":30.4631
-}
-},
-{
-"id":"synegubov/28239/kharkiv",
-"first_t":"2026-12-01T08:27:29+00:00",
-"last_t":"2026-12-01T08:27:29+00:00",
-"place_key":"kharkiv",
-"city":"Kharkiv",
-"region":"Kharkiv",
-"country":"UA",
-"lat":49.993,
-"lon":36.23,
-"targets":[
-"residential"
-],
-"weapons":[
-"glide bomb"
-],
-"reports":[
-{
-"ch":"synegubov",
-"id":28239,
-"t":"2026-12-01T08:27:29+00:00",
-"url":"https://t.me/synegubov/28239",
-"text":"🔻Окупанти вдарили КАБ по Ізюму. \n\nНаразі відомо про трьох постраждалих, їм надається медична допомога. \n\nПопередньо, є влучання по багатоповерхівці та на територію приватного домоволодіння.",
-"role":"official",
-"media":null,
-"thumb":null
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"synegubov"
-]
 }
 },
 {
