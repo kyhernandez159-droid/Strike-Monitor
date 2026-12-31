@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T09:30:30Z",
+"updated":"2026-12-31T09:35:20Z",
 "events":[
 {
 "id":"kharkivlife/162087/kharkiv",
@@ -66,45 +66,6 @@
 "name":"Немишлянський район",
 "lat":49.9498,
 "lon":36.3334
-}
-},
-{
-"id":"vitaliy_klitschko/8274/kyiv",
-"first_t":"2026-12-01T09:31:40+00:00",
-"last_t":"2026-12-01T09:31:40+00:00",
-"place_key":"kyiv",
-"city":"Kyiv",
-"region":"Kyiv city",
-"country":"UA",
-"lat":50.45,
-"lon":30.523,
-"targets":[
-"residential"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"vitaliy_klitschko",
-"id":8274,
-"t":"2026-12-01T09:31:40+00:00",
-"url":"https://t.me/vitaliy_klitschko/8274",
-"text":"В Оболонському районі влучання уламків на рівні першого поверху 25-поверхового житлового будинку.\n\nЗа іншою адресою теж влучання із загорянням на нижніх поверхах житлового будинку.\n\nЕкстрені служби прямують на місце.",
-"role":"official",
-"media":null,
-"thumb":null
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"vitaliy_klitschko"
-]
-},
-"loc":{
-"precision":"district",
-"name":"Оболонський район",
-"lat":50.5306,
-"lon":30.4301
 }
 },
 {
