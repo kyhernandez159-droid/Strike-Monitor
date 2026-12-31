@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T21:45:20Z",
+"updated":"2026-12-31T21:50:22Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,62 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T21:47:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216278",
-"text":"Молнія східніше Троянд кружляє"
-},
-{
-"t":"2026-12-24T21:48:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216280",
-"text":"ФПВ руслом на Розумівку"
-},
-{
-"t":"2026-12-24T21:48:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216281",
-"text":"Молнія західніше Смоляне на Долинське"
-},
-{
-"t":"2026-12-24T21:47:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248450",
-"text":"По цій без фіксації \n\nЩе «Молнія» повз Смоляне в бік Долинського"
 },
 {
 "t":"2026-12-24T21:51:17+00:00",
@@ -73434,6 +73378,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252345",
 "text":"Будуть в лютому у нас «Гріпени», щоб збивати КАБи, які руйнують наші міста – Зеленський"
+},
+{
+"t":"2026-12-31T21:49:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/252347",
+"text":"Українська балістика вийде на регулярне застосування у 2027 році – Зеленський\n\nТакож сподіваємось, що у 2027 році буде наша антибалістична система Freya."
 }
 ]
 }
