@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T22:25:19Z",
+"updated":"2026-12-31T22:30:24Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73406,6 +73406,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252356",
 "text":"Президент у новорічному зверненні показав виробництво балістичних ракет FP-7"
+},
+{
+"t":"2026-12-31T22:28:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220764",
+"text":"Вільнянськ уважно по ФПВ"
 }
 ]
 }
