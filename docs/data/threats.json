@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T04:45:21Z",
+"updated":"2026-12-31T04:50:20Z",
 "threats":[
 {
 "t":"2026-12-01T06:48:15+00:00",
@@ -74254,6 +74254,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220656",
 "text":"Новоолександрівка активність Молній"
+},
+{
+"t":"2026-12-31T04:46:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220657",
+"text":"Марʼївка під атакою ФПВ"
 }
 ]
 }
