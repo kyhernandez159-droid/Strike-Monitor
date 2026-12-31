@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T21:05:17Z",
+"updated":"2026-12-31T21:10:25Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T21:10:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216268",
-"text":"Була Молнія в районі Новооленівки, одразу без фіксації \nПо ній була тривога"
 },
 {
 "t":"2026-12-24T21:23:01+00:00",
@@ -73474,6 +73460,34 @@
 ],
 "url":"https://t.me/suspilnedonbas/48258",
 "text":"«Мій рік? Нормально. Поїв і в шапці, не мерзну. Літали багато».\nБоєць на псевдо «Кокі» у бліндажі на позиції на Донеччині підсумовує 2026-й рік. Він — оператор "
+},
+{
+"t":"2026-12-31T21:07:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220750",
+"text":"Молнія Тарасівка"
+},
+{
+"t":"2026-12-31T21:05:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252337",
+"text":"«Молнія» від Шевченківського на Новотаврійське"
 }
 ]
 }
