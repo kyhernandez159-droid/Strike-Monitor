@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T11:45:22Z",
+"updated":"2026-12-31T11:50:24Z",
 "events":[
 {
 "id":"VA_Kyiv/23106/kyiv",
@@ -142717,7 +142717,7 @@
 {
 "id":"ihor_terekhov/5253/kharkiv",
 "first_t":"2026-12-31T11:45:37+00:00",
-"last_t":"2026-12-31T11:45:37+00:00",
+"last_t":"2026-12-31T11:48:01+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -142745,6 +142745,42 @@
 "lon":36.3334
 },
 "archive":"https://web.archive.org/web/2/https://t.me/ihor_terekhov/5253"
+},
+{
+"ch":"operatyvnohlep",
+"id":252271,
+"t":"2026-12-31T11:48:01+00:00",
+"url":"https://t.me/operatyvnohlep/252271",
+"text":"У Харкові влучання ворожого дрону типу «Молнія». Удар прийшовся по приватному авто – водій загинув – міський голова Терехов\n\n@operatyvnohlep",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"truexanewsua",
+"id":151402,
+"t":"2026-12-31T11:47:04+00:00",
+"url":"https://t.me/truexanewsua/151402",
+"text":"❗️❗️рф порушила перемир'я. Зафіксовано влучання ворожого дрону типу «Молнія» у Харкові. Удар прийшовся по приватному авто - водій загинув, – Терехов.\n\nТРУХА⚡️Україна | Надіслати новину",
+"role":"national",
+"media":null,
+"thumb":null
+},
+{
+"ch":"kharkivlife",
+"id":164262,
+"t":"2026-12-31T11:45:53+00:00",
+"url":"https://t.me/kharkivlife/164262",
+"text":"Зафіксовано влучання ворожого дрону типу «Молнія» у Немишлянському районі. Удар прийшовся по приватному авто - водій загинув.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+}
 }
 ],
 "district":null,
@@ -142757,7 +142793,8 @@
 "confirm":{
 "official":[
 "ihor_terekhov"
-]
+],
+"sources":4
 }
 }
 ]
