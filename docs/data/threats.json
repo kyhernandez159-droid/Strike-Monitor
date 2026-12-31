@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T11:20:23Z",
+"updated":"2026-12-31T11:25:21Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,62 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T11:20:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216194",
-"text":"Оченята ,ми вчора писали вам пост стосовно ФПВ!\n\nХто не прочитав , оновили"
-},
-{
-"t":"2026-12-24T11:22:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216195",
-"text":"Космос стадіон фпв"
-},
-{
-"t":"2026-12-24T11:23:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216196",
-"text":"Набережна заз фпв"
-},
-{
-"t":"2026-12-24T11:24:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216198",
-"text":"Уважно !\nФпв по набережній"
 },
 {
 "t":"2026-12-24T11:25:50+00:00",
@@ -73418,6 +73362,21 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220684",
 "text":"Попередньо це Молнія/ФПВ наразі курс Піски/Розумівка."
+},
+{
+"t":"2026-12-31T11:20:46+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109609",
+"text":"У межах відповідальності 10 армійського корпусу на Куп’янському напрямку упродовж цієї доби не фіксували ударів КАБ та артилерії, розповів Суспільному старший о"
 }
 ]
 }
