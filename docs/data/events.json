@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T09:25:34Z",
+"updated":"2026-12-31T09:30:30Z",
 "events":[
 {
 "id":"kharkivlife/162087/kharkiv",
@@ -66,39 +66,6 @@
 "name":"Немишлянський район",
 "lat":49.9498,
 "lon":36.3334
-}
-},
-{
-"id":"dsns_telegram/82138/sloviansk",
-"first_t":"2026-12-01T09:29:57+00:00",
-"last_t":"2026-12-01T09:29:57+00:00",
-"place_key":"sloviansk",
-"city":"Sloviansk",
-"region":"Donetsk",
-"country":"UA",
-"lat":48.852,
-"lon":37.605,
-"targets":[
-"residential"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"dsns_telegram",
-"id":82138,
-"t":"2026-12-01T09:29:57+00:00",
-"url":"https://t.me/dsns_telegram/82138",
-"text":"#Донеччина: сьогодні вночі росіяни завдали авіаудару по житловій забудові Слов’янська. Поранений чоловік, пошкоджені 10 багатоквартирних будинків.\n\nВиникла пожежа у квартирі на першому поверсі житлової п’ятиповерхівки. Надзвичайники ліквідували займання.\n\nКрім того, рятувальники відчинили троє пошкоджених вхідних дверей до квартир, у яких перебували люди.\n\n🆘 Сайт • Fb • X • IG • YT • TT",
-"role":"official",
-"media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/qZHsI3Quz9SvNGDzCwcMgL-sNLtmp4cnhkCAcfCha_QuppuHMGEv1n-VZmpxRluCrdZ1Ko43WvhSiURwos1xK5PrdJMhKG2X1yrFy4gDzBGDUezbl9mzg1lDKbsUxugB8goip2T74XNiH5rxD2N74lUPaSjJIMbwiVnzPvt90iDaPt15Mq5rGwkFPHOOevpnYoJ9wQQX0tYwPzZggdHrGXauPQ5HEXEXg3ClqTiPRewiYYohGopQoy7C5TnED_gcCjX_cDoBl0sm3nyPLrKWHLzm6VDJ78zQI7rFTAdH128emnKdKoEWxcO7TkegQIPMpbSfQ3p6CYa-WUS0WPLrig.jpg"
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"dsns_telegram"
-]
 }
 },
 {
