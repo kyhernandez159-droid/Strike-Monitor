@@ -45,7 +45,7 @@
 "kurskadm":114896,
 "ivan_fedorov_zp":49604,
 "prozaporizhzhia":5832,
-"AMK_Mapping":42835,
+"AMK_Mapping":42837,
 "GeneralStaffZSU":43330,
 "Sumy_news_ODA":46295,
 "VadymFilashkin":20432,
@@ -431,10 +431,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T04:05:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T04:10:22Z",
+"errors":[],
 "firms_last":"2026-12-31T03:40:22Z",
 "archive_queue":[],
 "archived":{
