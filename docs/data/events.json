@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T06:40:22Z",
+"updated":"2026-12-31T06:45:24Z",
 "events":[
 {
 "id":"odeskaODA/22933/odesa",
@@ -143305,6 +143305,51 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"dsns_telegram/84405/kyiv",
+"first_t":"2026-12-31T06:43:54+00:00",
+"last_t":"2026-12-31T06:43:54+00:00",
+"place_key":"kyiv",
+"city":"Kyiv",
+"region":"Kyiv city",
+"country":"UA",
+"lat":50.45,
+"lon":30.523,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"dsns_telegram",
+"id":84405,
+"t":"2026-12-31T06:43:54+00:00",
+"url":"https://t.me/dsns_telegram/84405",
+"text":"#Київ: тривають роботи на місці вибуху\n\nВідучора тривають аварійно-пошукові роботи на місці вибуху в нежитловій 6-поверховій будівлі у Святошинському районі. Упродовж ночі вивезено понад 159 куб. м будівельного сміття та конструкцій.\n\nДо робіт залучено понад 10 одиниць пожежно-рятувальної та спеціальної техніки, зокрема важкої інженерної, а також понад 50 рятувальників.\n\nНагадаємо, повідомлення пр",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/ldDm-epP2--CUvHacu96O3GMZC0yLe49paGN_tVCN92eTMN96gBGZc2VQJoXfKvQIOjKFOOnSAxCNgVfvS7U7pGa-HxThcL6nxHyOLKNkDhcXwVivpNsd5lZsHuFV2kTyBVgAeSPNIGUyHWhkE8KrPUHCo27u5hC1e4Uq1UsCEujujPXva4VwnamH5uBLgL5j9jUy2i7u7x0oSDEtDjml4-RFDE16UR6Puibkd-N9z3U_daEsaCkjSs5RAwWdIJspMWiggKOFNW7aVVLNwNZUwgWunXoaEeCFpXF4prUoQ5LkAzsbrbn0Ogle_YMAT8buyiZ13zsU2OIbTuQLwI6-g.jpg",
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Святошинський район",
+"lat":50.4622,
+"lon":30.3127
+},
+"confirm":{
+"official":[
+"dsns_telegram"
+]
+}
 }
 ]
 }

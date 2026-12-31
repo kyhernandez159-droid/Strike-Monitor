@@ -6,7 +6,7 @@
 "suspilnezaporizhzhya":66968,
 "yuzhny_front_ZOV":29260,
 "kpszsu":109106,
-"suspilnenews":81955,
+"suspilnenews":81956,
 "astrapress":135401,
 "zoda_gov_ua":70509,
 "synegubov":29027,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23796,
 "chernigivskaODA":33528,
 "khersonskaODA":74532,
-"dsns_telegram":84401,
+"dsns_telegram":84405,
 "Ukrenergo":5797,
 "truexanewsua":151386,
 "monitorwarr":44615,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81564,
 "suspilnepoltava":57170,
 "poltavskaODA":80332,
-"suspilnecherkasy":78630,
+"suspilnecherkasy":78631,
 "suspilnekherson":86009,
 "suspilnelviv":31039,
 "belgorod01":107172,
@@ -387,8 +387,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T06:40:22Z",
-"errors":[],
+"last_run":"2026-12-31T06:45:24Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T05:50:23Z",
 "archive_queue":[],
 "archived":{
@@ -1465,6 +1467,11 @@
 "ch":"kurskadm",
 "t":"2026-12-31T06:25:20+00:00",
 "region":"Kursk"
+},
+"київтриваютьроботинамісцівибухувідучоратриваютьаварійнопошуковіроботинамісцівибухувнежитловій6поверховійбудівліусвятошинськомурайоніупродовж":{
+"ch":"dsns_telegram",
+"t":"2026-12-31T06:43:54+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
