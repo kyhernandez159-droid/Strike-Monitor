@@ -3,7 +3,7 @@
 "eyes_everywhere_ua":220742,
 "operatyvnohlep":252320,
 "info_zp":181266,
-"suspilnezaporizhzhya":66990,
+"suspilnezaporizhzhya":66995,
 "yuzhny_front_ZOV":29268,
 "kpszsu":109108,
 "suspilnenews":81988,
@@ -12,9 +12,9 @@
 "synegubov":29040,
 "dnipropetrovskaODA":34375,
 "odeskaODA":23477,
-"VA_Kyiv":23812,
+"VA_Kyiv":23813,
 "chernigivskaODA":33551,
-"khersonskaODA":74588,
+"khersonskaODA":74596,
 "dsns_telegram":84461,
 "Ukrenergo":5801,
 "truexanewsua":151411,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81581,
 "suspilnepoltava":57194,
 "poltavskaODA":80357,
-"suspilnecherkasy":78668,
+"suspilnecherkasy":78678,
 "suspilnekherson":86015,
 "suspilnelviv":31069,
 "belgorod01":107191,
@@ -59,7 +59,7 @@
 "ssternenko":67967,
 "butusovplus":35941,
 "rybar":85765,
-"dva_majors":104174,
+"dva_majors":104175,
 "wargonzo":39431,
 "voenacher":100130,
 "Brigada_VARYAG":623,
@@ -400,8 +400,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T15:25:26Z",
-"errors":[],
+"last_run":"2026-12-31T15:30:30Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T15:20:23Z",
 "archive_queue":[],
 "archived":{
@@ -1344,6 +1346,16 @@
 "ch":"kharkivlife",
 "t":"2026-12-31T15:18:16+00:00",
 "region":"Kharkiv"
+},
+"атаканамуніципальнийавтобусбалістикапопромисловихпідприємствахзруйнованікабамибагатоповерхівкитаприватніоселісвятинійісторичнікорпустакимбув":{
+"ch":"suspilnezaporizhzhya",
+"t":"2026-12-31T15:28:41+00:00",
+"region":"Zaporizhzhia"
+},
+"щепонад330одиницьросійськоївибухівкизнешкодилисаперинаправобережжіхерсонщиниупродовжостанніхсемиднівфахівцізробилибезпечнішимибільшніж240гек":{
+"ch":"khersonskaODA",
+"t":"2026-12-31T15:28:04+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
