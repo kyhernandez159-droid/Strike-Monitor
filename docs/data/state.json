@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220704,
-"operatyvnohlep":252285,
+"eyes_everywhere_ua":220705,
+"operatyvnohlep":252286,
 "info_zp":181254,
 "suspilnezaporizhzhya":66982,
 "yuzhny_front_ZOV":29265,
@@ -34,7 +34,7 @@
 "suspilneodesa":85283,
 "odesa_infoo":85798,
 "vitaliy_klitschko":8595,
-"suspilnesumy":50153,
+"suspilnesumy":50155,
 "suspilnemykolaiv":81578,
 "suspilnepoltava":57191,
 "poltavskaODA":80357,
@@ -396,8 +396,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T12:55:14Z",
-"errors":[],
+"last_run":"2026-12-31T13:00:30Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T12:10:36Z",
 "archive_queue":[],
 "archived":{
@@ -1115,8 +1117,8 @@
 "frontline_last":"2026-12-31T12:20:18Z",
 "geoconfirmed_last":"2026-12-31T12:45:20Z",
 "digest_last":"2026-12-15",
-"digest_slot":"2026-12-30T20:00:00-05:00",
-"digest_last_sent":"2026-12-31T01:00:29Z",
+"digest_slot":"2026-12-31T08:00:00-05:00",
+"digest_last_sent":"2026-12-31T13:00:30Z",
 "history_from":"2026-12-09T14:17:26Z",
 "followups_regrouped":true,
 "review2_reflagged":true,
