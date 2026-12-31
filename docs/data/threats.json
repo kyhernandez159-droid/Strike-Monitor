@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T00:20:22Z",
+"updated":"2026-12-31T00:25:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -74296,6 +74296,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220652",
 "text":"Новомиколаївка/сусіди під масованою атакою ФПВ"
+},
+{
+"t":"2026-12-31T00:20:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252210",
+"text":"FPV поблизу Біленького \n\nКанівське/Лисогірка – також уважно"
 }
 ]
 }
