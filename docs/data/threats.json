@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T12:50:31Z",
+"updated":"2026-12-31T12:55:14Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T12:50:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216210",
-"text":"Космос ще уважно по ФПВ акустика"
 },
 {
 "t":"2026-12-24T13:08:25+00:00",
@@ -73417,6 +73403,92 @@
 ],
 "url":"https://t.me/vchasnoua/167263",
 "text":"😤рф вже вдруге порушила перемир’я, атакувавши FPV-дроном будівлю Запорізької ОВА, – місцеві ЗМІ\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину"
+},
+{
+"t":"2026-12-31T12:51:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252285",
+"text":"На вежі в Куп’янську встановили новорічну ялинку за допомогою дрона\n\n@operatyvnohlep"
+},
+{
+"t":"2026-12-31T12:54:02+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109616",
+"text":"Росіяни завдали повторного удару бойовим дроном у те ж місце Немишлянського району Харкова, повідомив міський голова Ігор Терехов\n\n📍 Підпишіться на Instagram Су"
+},
+{
+"t":"2026-12-31T12:51:57+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164271",
+"text":"Ворог завдав повторного удару  бойовим дроном у те ж саме місце Немишлянського району.\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T12:51:47+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/ihor_terekhov/5255",
+"text":"Ворог завдав повторного удару  бойовим дроном у те ж саме місце Немишлянського району."
+},
+{
+"t":"2026-12-31T12:53:43+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Sloviansk",
+"lat":48.852,
+"lon":37.605,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/suspilnedonbas/48220",
+"text":"За рік з Донецької області виїхали понад 145 тисяч людей. Залишаються — 47 тисяч жителів. Це дані обласної військової адміністрації на середину грудня. На всій "
+},
+{
+"t":"2026-12-31T12:53:43+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":"Kramatorsk",
+"lat":48.738,
+"lon":37.584,
+"avn":null,
+"weapons":[
+"drone",
+"glide bomb"
+],
+"url":"https://t.me/suspilnedonbas/48220",
+"text":"За рік з Донецької області виїхали понад 145 тисяч людей. Залишаються — 47 тисяч жителів. Це дані обласної військової адміністрації на середину грудня. На всій "
 }
 ]
 }
