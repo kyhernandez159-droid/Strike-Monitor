@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T10:40:34Z",
+"updated":"2026-12-31T10:45:21Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,34 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T10:41:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248372",
-"text":"Канівське – уважно по FPV"
-},
-{
-"t":"2026-12-24T10:43:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216183",
-"text":"Момент атаки кацапської ФПВ по цивільному автомобілю про яку ми вам писали"
 },
 {
 "t":"2026-12-24T10:52:42+00:00",
@@ -73541,6 +73513,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252250",
 "text":"За рік росіяни втратили 561 116 дронів – це 85% з усіх БпЛА, які українські військові знешкодили за весь час війни – Генштаб ЗСУ\n\nСтаном на ранок 31 грудня росі"
+},
+{
+"t":"2026-12-31T10:40:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220669",
+"text":"Невстановлений БпЛА західніше Трудооленівки"
+},
+{
+"t":"2026-12-31T10:41:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252264",
+"text":"Виліз БпЛА біля Трудооленівки"
 }
 ]
 }
