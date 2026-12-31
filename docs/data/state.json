@@ -2,7 +2,7 @@
 "last_ids":{
 "eyes_everywhere_ua":220764,
 "operatyvnohlep":252360,
-"info_zp":181312,
+"info_zp":181313,
 "suspilnezaporizhzhya":67002,
 "yuzhny_front_ZOV":29269,
 "kpszsu":109109,
@@ -28,7 +28,7 @@
 "suspilne_kharkiv":109655,
 "kharkivlife":164302,
 "ihor_terekhov":5256,
-"suspilnednipro":76348,
+"suspilnednipro":76349,
 "dnepr_operativ":120855,
 "vilkul":19344,
 "suspilneodesa":85303,
@@ -407,7 +407,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T22:40:24Z",
+"last_run":"2026-12-31T22:45:19Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
