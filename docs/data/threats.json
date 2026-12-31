@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T13:45:24Z",
+"updated":"2026-12-31T13:50:23Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,62 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T13:46:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248399",
-"text":"Канівське FPV та ймовірно «Ланцет» візуально"
-},
-{
-"t":"2026-12-24T13:47:08+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216220",
-"text":"Канівське фпв"
-},
-{
-"t":"2026-12-24T13:48:01+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnekherson/85879",
-"text":"Що розповідають військові про різдвяне перемир’я на фронті:\n\nХерсонщина. На Придніпровському напрямку станом на 08:00 не фіксували обстрілів і застосування армі"
-},
-{
-"t":"2026-12-24T13:49:56+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216221",
-"text":"Космос ФПВ"
 },
 {
 "t":"2026-12-24T14:02:15+00:00",
@@ -73559,6 +73503,20 @@
 ],
 "url":"https://t.me/kharkivlife/164277",
 "text":"🚨 м. Харків — повітряна тривога\n\nФпв на Пʼятихатки \n\nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T13:46:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252292",
+"text":"Степне/Лежине – уважно по «Молнії»"
 }
 ]
 }
