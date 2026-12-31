@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T08:50:21Z",
+"updated":"2026-12-31T08:55:20Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,48 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T08:52:33+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/Ukrenergo/5778",
-"text":"⚡️ Ситуація в енергосистемі станом на ранок 24 грудня\n\nЧерез значні пошкодження у низці регіонів є проблеми з електропостачанням.\n\n🔹Складною залишається ситуаці"
-},
-{
-"t":"2026-12-24T08:52:33+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/Ukrenergo/5778",
-"text":"⚡️ Ситуація в енергосистемі станом на ранок 24 грудня\n\nЧерез значні пошкодження у низці регіонів є проблеми з електропостачанням.\n\n🔹Складною залишається ситуаці"
-},
-{
-"t":"2026-12-24T08:53:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216165",
-"text":"Невстановлений БпЛА Тернувате \nЧерез нього тривога"
 },
 {
 "t":"2026-12-24T08:55:43+00:00",
@@ -74003,6 +73961,62 @@
 ],
 "url":"https://t.me/kharkivlife/164258",
 "text":"🎄 На вежі в Куп’янську встановили новорічну ялинку за допомогою дрона\n\nЇї прикрасили шевронами підрозділів 101-ї окремої бригади, які обороняють цей напрямок. Я"
+},
+{
+"t":"2026-12-31T08:49:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220661",
+"text":"Невстановлений БпЛА поблизу Терсянки"
+},
+{
+"t":"2026-12-31T08:52:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220662",
+"text":"Молнія Володимирівське"
+},
+{
+"t":"2026-12-31T08:49:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252241",
+"text":"Невстановлений БпЛА поблизу Терсянки"
+},
+{
+"t":"2026-12-31T08:53:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252242",
+"text":"Великий Луг/Володимирівське – уважно по БпЛА «Молнія»"
 }
 ]
 }
