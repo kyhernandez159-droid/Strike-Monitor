@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T13:15:20Z",
+"updated":"2026-12-31T13:20:19Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T13:16:23+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248397",
-"text":"FPV атакував автівку в Марʼївці\n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-24T13:32:20+00:00",
@@ -73517,6 +73503,62 @@
 ],
 "url":"https://t.me/kharkivlife/164274",
 "text":"🚨 м. Харків — повітряна тривога\n\nФПВ на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T13:18:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220707",
+"text":"ФПВ в районі полуторки"
+},
+{
+"t":"2026-12-31T13:16:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252288",
+"text":"Космос – уважно по FPV"
+},
+{
+"t":"2026-12-31T13:19:18+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/info_zp/181255",
+"text":"🤬 Ворог завдав повторного удару  бойовим дроном у те ж саме місце Харкова, - мер\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads"
+},
+{
+"t":"2026-12-31T13:19:02+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilne_kharkiv/109621",
+"text":"У Харкові пролунала повітряна тривога через ракетну небезпеку \n\n📍 Підпишіться на Instagram Суспільне Харків"
 }
 ]
 }
