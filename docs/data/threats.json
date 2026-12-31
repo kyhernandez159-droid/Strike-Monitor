@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T14:50:25Z",
+"updated":"2026-12-31T14:55:18Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73545,6 +73545,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220709",
 "text":"Військове містечко уважно по ФПВ"
+},
+{
+"t":"2026-12-31T14:51:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252315",
+"text":"Летовище/Тепличне – уважно по FPV"
+},
+{
+"t":"2026-12-31T14:54:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252316",
+"text":"Акустика FPV ДД/Ліве"
 }
 ]
 }
