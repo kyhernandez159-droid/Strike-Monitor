@@ -53,7 +53,7 @@
 "vchasnoua":167298,
 "kirovohradskaODA":55374,
 "robert_magyar":3104,
-"usf_army":2759,
+"usf_army":2760,
 "ab3army":7790,
 "DeepStateUA":24356,
 "ssternenko":67972,
@@ -401,8 +401,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T17:05:19Z",
-"errors":[],
+"last_run":"2026-12-31T17:10:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T16:20:26Z",
 "archive_queue":[],
 "archived":{
