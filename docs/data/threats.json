@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T12:10:36Z",
+"updated":"2026-12-31T12:15:20Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73391,6 +73391,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252275",
 "text":"«Молнія» на Новоолександрівку/Новооленівку"
+},
+{
+"t":"2026-12-31T12:12:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220698",
+"text":"Марʼївка фпв"
 }
 ]
 }
