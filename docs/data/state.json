@@ -22,7 +22,7 @@
 "mod_russia":70428,
 "opershtab23":17376,
 "gusev_36":8354,
-"exilenova_plus":36607,
+"exilenova_plus":36608,
 "bazabazon":52130,
 "shot_shot":103773,
 "suspilne_kharkiv":109597,
@@ -57,10 +57,10 @@
 "ab3army":7788,
 "DeepStateUA":24355,
 "ssternenko":67940,
-"butusovplus":35924,
+"butusovplus":35928,
 "rybar":85753,
 "dva_majors":104149,
-"wargonzo":39413,
+"wargonzo":39414,
 "voenacher":100120,
 "Brigada_VARYAG":620,
 "sashakots":66764
@@ -388,10 +388,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T07:40:25Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T07:45:32Z",
+"errors":[],
 "firms_last":"2026-12-31T06:55:22Z",
 "archive_queue":[],
 "archived":{
@@ -1103,7 +1101,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472055
+"suspilne.media":1472060
 },
 "frontline_last":"2026-12-31T06:15:35Z",
 "geoconfirmed_last":"2026-12-31T06:40:22Z",
