@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T17:00:29Z",
+"updated":"2026-12-31T17:05:19Z",
 "events":[
 {
 "id":"dsns_telegram/82226/kharkiv",
@@ -141990,6 +141990,17 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/eA9iN6WSa15t8rarREr6bHXKIQ-OIzmPaHB6x-eMuHAg6NCv_6_rzOktvwsIurCelEFdEcZguX6BRCqjlztmp2--0jgxLaqatTltyHkyqGNP82F6d9O9i45yMtJ-l_BmJuj2RVgGvegl9-TXhZyhmu_pCrgI1mtxuCPs_Sy9lSC1uNWeGXvQ-T_66ZFm_eK0cNUn43bg5B7d7qr3w3vyEhL52V9tLPDUu0B6cI9PqVujhe_UY5n9agz9eTqnd_9GQHGKpeANgF338yV1J2goymlaWKxnm-bQQML2iW6fwgmavdM0d4Ezu177YiNGWnAbyt_SHEppHD9BzglzUc2w7A.jpg"
+},
+{
+"ch":"suspilne_kharkiv",
+"id":109636,
+"t":"2026-12-31T17:03:00+00:00",
+"url":"https://t.me/suspilne_kharkiv/109636",
+"text":"Детальніше про наслідки влучання російського дрона по Харкову у перемир'я 31 грудня — у включенні кореспондента Суспільного Дмитра Гребінника",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/prv3gLQjFR7H2Tl8pDa54dG5ZtCvCa80x20KuApjZ2gTuXtVHv33iEfF8ejIyzoAPf7rXgk1kaRywpSrKuZb_Wbb-QTRVM7_MVSHWXxnUv0J9bbByryH2ncGSOe_WR-NpqgXSEI8lkIbBWyT1grQdWZJ1OfLIHqgs3xZKsG0LpDhfnBDesrn_bbUDOjhYjoD4nzsla7G1ivDM8-CeUznP-jerYov1GSBG_vsrbkVdcV3v_I97C5Pk7hU0rjAgyfCt8-ozF1htUbB-jHrHt4qfKOBUHqlH6TMdvfpnOZCjesNcrj2rphx7ISxfPJI3581TxambaA96g4xpkBZ_g_ZfA.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -142002,7 +142013,7 @@
 "confirm":{
 "sources":4
 },
-"followups":1
+"followups":2
 },
 {
 "id":"suspilnepoltava/57194/poltava",
