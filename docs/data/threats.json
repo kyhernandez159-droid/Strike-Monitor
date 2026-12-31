@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T01:00:29Z",
+"updated":"2026-12-31T01:05:22Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,34 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T01:04:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216146",
-"text":"ФПВ кружляє південніше Червонодніпровки"
-},
-{
-"t":"2026-12-24T01:04:33+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248319",
-"text":"FPV/«Молнія» над руслом поблизу Червонодніпровки"
 },
 {
 "t":"2026-12-24T01:39:55+00:00",
@@ -74338,6 +74310,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252212",
 "text":"Гучно у південних районах міста \n\nЙмовірно від FPV"
+},
+{
+"t":"2026-12-31T01:04:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252215",
+"text":"Тривога через цю «Молнію»\n\nНаразі над Запоріжжям та областью чисто"
 }
 ]
 }
