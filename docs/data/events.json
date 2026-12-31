@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T08:45:25Z",
+"updated":"2026-12-31T08:50:21Z",
 "events":[
 {
 "id":"vitaliy_klitschko/8270/kyiv",
@@ -51,38 +51,6 @@
 "lat":50.4142,
 "lon":30.4631
 }
-},
-{
-"id":"suspilnezaporizhzhya/65436/zaporizhzhia",
-"first_t":"2026-12-01T08:49:34+00:00",
-"last_t":"2026-12-01T08:49:34+00:00",
-"place_key":"zaporizhzhia",
-"city":"Zaporizhzhia",
-"region":"Zaporizhzhia",
-"country":"UA",
-"lat":47.838,
-"lon":35.139,
-"targets":[
-"residential",
-"commercial"
-],
-"weapons":[
-"glide bomb"
-],
-"reports":[
-{
-"ch":"suspilnezaporizhzhya",
-"id":65436,
-"t":"2026-12-01T08:49:34+00:00",
-"url":"https://t.me/suspilnezaporizhzhya/65436",
-"text":"«Я ж спала, 4:00 – 5:00 ранку – було темно. Наснився віщий сон, що має статися сьогодні щось...», — розповіла місцева жителька Лариса, квартира якої опинилася в самому епіцентрі удару. Внаслідок обвалу перекриттів жінка разом із помешканням фактично впала з третього поверху на перший, а її кухня провалилася в магазин знизу. \n\nВранці 1 грудня російський  КАБ влучив в триповерховий будинок у Вознесе",
-"role":"local",
-"media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/ZjJioCeOw3PX1C0eejmVhsZpYLxYg5n5UU-A_OAeyXrMS5kRJKAj8nlx4teuLaPLynXjjUvyZpETu-WwRrl8-2wpGMQ9GXAc-oBOb-Qz0iqWHnlkhIZ_fyJRi_Mz3XYspoccxGAlg_nh_oZFn-uKW0FPK-B_mptVOkVh00v6cPuc_F0UN1DnTFab-yMDXOzzUHh8wUa9RWsO6M_sbqqMjrwNihG7-rWE_o7Zd3-AK0N4EmKpnoZqrSwCjo06XcKtmo-v4VjE4eNMwRDz_TSYMnGqBfzBPblum1DXSy_7MtI2dLRttEBF9mcKiT_ttVELtaCJuWPzO2Cil0caFiPCOA.jpg"
-}
-],
-"district":"Voznesenivskyi",
-"confirm":{}
 },
 {
 "id":"VA_Kyiv/23088/kyiv",
