@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T00:50:23Z",
+"updated":"2026-12-31T00:55:32Z",
 "threats":[
 {
 "t":"2026-12-01T02:52:48+00:00",
@@ -10191,20 +10191,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T00:54:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216144",
-"text":"Молнія повз Черепівське на Камʼяне"
 },
 {
 "t":"2026-12-24T00:56:50+00:00",
@@ -74310,6 +74296,34 @@
 ],
 "url":"https://t.me/kharkivlife/164254",
 "text":"1 БпЛА над Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T00:54:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220653",
+"text":"ФПВ руслом біля Канівського \n\nМолнія руслом на Кушугум \n\nМолнія Магдалинівка в бік Комишувахи"
+},
+{
+"t":"2026-12-31T00:52:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252211",
+"text":"«Молнія» руслом на Лисогірку/Канівське"
 }
 ]
 }
