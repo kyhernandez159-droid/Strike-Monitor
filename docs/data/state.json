@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220745,
-"operatyvnohlep":252325,
+"operatyvnohlep":252326,
 "info_zp":181269,
 "suspilnezaporizhzhya":66995,
 "yuzhny_front_ZOV":29268,
@@ -10,7 +10,7 @@
 "astrapress":135441,
 "zoda_gov_ua":70542,
 "synegubov":29045,
-"dnipropetrovskaODA":34375,
+"dnipropetrovskaODA":34376,
 "odeskaODA":23483,
 "VA_Kyiv":23813,
 "chernigivskaODA":33551,
@@ -26,10 +26,10 @@
 "bazabazon":52137,
 "shot_shot":103788,
 "suspilne_kharkiv":109634,
-"kharkivlife":164289,
+"kharkivlife":164290,
 "ihor_terekhov":5255,
 "suspilnednipro":76323,
-"dnepr_operativ":120842,
+"dnepr_operativ":120843,
 "vilkul":19333,
 "suspilneodesa":85293,
 "odesa_infoo":85800,
@@ -38,19 +38,19 @@
 "suspilnemykolaiv":81581,
 "suspilnepoltava":57205,
 "poltavskaODA":80358,
-"suspilnecherkasy":78679,
+"suspilnecherkasy":78680,
 "suspilnekherson":86015,
 "suspilnelviv":31071,
-"belgorod01":107191,
+"belgorod01":107192,
 "kurskadm":114918,
 "ivan_fedorov_zp":49617,
 "prozaporizhzhia":5837,
 "AMK_Mapping":42849,
 "GeneralStaffZSU":43344,
 "Sumy_news_ODA":46312,
-"VadymFilashkin":20462,
+"VadymFilashkin":20463,
 "suspilnedonbas":48229,
-"vchasnoua":167293,
+"vchasnoua":167294,
 "kirovohradskaODA":55374,
 "robert_magyar":3104,
 "usf_army":2759,
@@ -60,7 +60,7 @@
 "butusovplus":35944,
 "rybar":85767,
 "dva_majors":104175,
-"wargonzo":39431,
+"wargonzo":39432,
 "voenacher":100131,
 "Brigada_VARYAG":623,
 "sashakots":66775
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2026-12-31T05:01:42+00:00",
-"last_t":"2026-12-31T14:54:30Z",
+"last_t":"2026-12-31T16:10:15Z",
 "major":false,
 "why":[],
 "event_ids":[
@@ -86,6 +86,7 @@
 "operatyvnohlep/252289/zaporizhzhia",
 "operatyvnohlep/252291/zaporizhzhia",
 "operatyvnohlep/252293/zaporizhzhia",
+"operatyvnohlep/252326/zaporizhzhia",
 "zoda_gov_ua/70510/zaporizhzhia"
 ],
 "alerted_at":"2026-12-31T06:25:19Z",
@@ -400,10 +401,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T16:10:21Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2026-12-31T16:15:21Z",
+"errors":[],
 "firms_last":"2026-12-31T15:20:23Z",
 "archive_queue":[],
 "archived":{
@@ -1127,11 +1126,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"заповідомленнямукренергоувосьмиобластяхукраїнивключнозполтавщиноючерезсьогоднішніросійськіатакиспостерігаютьсямасштабнізнеструмленняенергети":{
-"ch":"poltavskaoda",
-"t":"2026-12-30T16:10:48+00:00",
-"region":"Poltava"
-},
 "зачасповномасштабноївійниросійськівійськапонад700разівобстрілювалитаатакувалибезпілотникамизакладиохорониздоровяхерсонщинипоприпостійнунебез":{
 "ch":"khersonskaODA",
 "t":"2026-12-30T16:27:46+00:00",
@@ -1356,6 +1350,11 @@
 "ch":"khersonskaODA",
 "t":"2026-12-31T15:28:04+00:00",
 "region":"Kherson"
+},
+"друзізнаступаючимновим2027рокомщеодинскладнийрікпозадурікбезсоннихночейтривогвибухівболючихвтратінескінченноїборотьбизанашемайбутнєдякуюкожн":{
+"ch":"operatyvnohlep",
+"t":"2026-12-31T16:10:15+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

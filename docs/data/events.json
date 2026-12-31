@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T16:10:21Z",
+"updated":"2026-12-31T16:15:21Z",
 "events":[
 {
 "id":"dnipropetrovskaODA/33701/dnipro",
@@ -138795,7 +138795,7 @@
 "text":"Дніпропетровщина\n30 грудня\n18:30\n\nТравмовано дві людини. Впродовж дня ворог атакував область різними видами озброєння - здійснив понад 35 ударів.\n\n▪️Кам’янський район. У Верхньодніпровську росіяни атакували приватне підприємство. Постраждала 48-річна жінка. Медики надали їй допомогу на місці.\n\n▪️Нікопольський район. У Нікополі пошкоджено адмінбудівлю, об’єкти інфраструктури та житлові будинки. Пос",
 "role":"official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/fdMkiNDdh-1rkv8q3lWGjEHi4U7zThzBpxuiEdWS4LSVYyJAlA6AqK4rp19S_xSUmo7X361CMcEjs0N8v9GE1PSwGobjd8IQMA8jklqadmyBmySPtcILcQ-iR5BUrjT0ScdJX3gZezWJukq5K8ntbBftx1EaJmGvm9HAtejddSXjlECDwW1tYVQcErYw4L-kHALskT6yCmVngykUqJOnHTIqYeYoZ06kNBhZKRybygTpyWJx72SA_h9T6z6iwXPrpn1hQLokl64EGW8GbGp0M1kQuqx_08DYkDlDkybyrc0dg1XpANWNFn6EnEvPZOiMaxMm30shO0-dL90W74ur_A.jpg",
+"thumb":"https://cdn4.telesco.pe/file/FH0gav2uf3GmkBs6xArjVKdHENrz_DPgQI_bAlO489crQakbUZrb9aPMfg6ztfVT-ZP1Z98cgz6pgUk1eR-9nfvVgOtScOf2lR_OsraOdR1vXu951Yqoj7w4pwCp3bFsZ_jmFpQbX2STmHd02Rrs5MuyG9GjxLDwQEuANWP9MgzsQItX2MoDIoPNtaeOQW-GNzWtYIku7AFNXYtP9hVklmykXQSSxI7SCre0FDId1HshCLwlUV9HxtTCXI-ZuFqYjYXNCh6sRnWXWcRgp8Pl6ACS0iGgXNpBo3Y1TB00BY6xEbVhzoJMFtLAeaaLpDAhp_1tvh92bEyYpNxOBUjRMA.jpg",
 "loc":{
 "precision":"town",
 "name":"Верхньодніпровськ",
@@ -142287,6 +142287,36 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/oStBT3Of8WVBYedbXTD35qjkdJfdaPehbZoDk5p-MLOJDwU6cew8c0nGziE9Vy2vcXhLZKV5KEvBzWWJqItrCxSiXxVlcCb3aRPiBQfWbakQZtaMFyN7y5v1qESL5LgKsGDJ2lyfTptpjFYl34VJCxiA2EAKrBpO9oTTYRIYermHkccq7TG5FGMBN-K9G9Ch8yw8XAIeV2sHgrPH8EVEniyK6Tbk76CLY7p2T2Kf_yOJ6UbdcRawCa6IL7Vvpb6CaSZZbE5fise87uw7feJrAHUQ6tHRw7NjdnQKoEgYBKrIhxy5gCddsgzY8OTBQhwMBvh4dB__dsv2nFZcNNCa4Q.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/252326/zaporizhzhia",
+"first_t":"2026-12-31T16:10:15+00:00",
+"last_t":"2026-12-31T16:10:15+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"industry"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":252326,
+"t":"2026-12-31T16:10:15+00:00",
+"url":"https://t.me/operatyvnohlep/252326",
+"text":"Друзі, з наступаючим Новим 2027 роком! 🎄\n\nЩе один складний рік позаду. Рік безсонних ночей, тривог, вибухів, болючих втрат і нескінченної боротьби за наше майбутнє.\n\nДякую кожному з вас за довіру, підтримку, за кожне повідомлення та за те, що весь цей час ми були разом.\n\nОсоблива вдячність нашим захисникам і захисницям, завдяки яким ми сьогодні маємо можливість зустрічати Новий рік. Низький уклін ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
