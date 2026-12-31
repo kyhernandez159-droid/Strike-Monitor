@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220659,
-"operatyvnohlep":252230,
+"operatyvnohlep":252231,
 "info_zp":181189,
 "suspilnezaporizhzhya":66968,
 "yuzhny_front_ZOV":29260,
@@ -25,13 +25,13 @@
 "exilenova_plus":36607,
 "bazabazon":52130,
 "shot_shot":103772,
-"suspilne_kharkiv":109592,
+"suspilne_kharkiv":109593,
 "kharkivlife":164257,
 "ihor_terekhov":5252,
 "suspilnednipro":76294,
 "dnepr_operativ":120817,
-"vilkul":19331,
-"suspilneodesa":85256,
+"vilkul":19332,
+"suspilneodesa":85257,
 "odesa_infoo":85787,
 "vitaliy_klitschko":8595,
 "suspilnesumy":50140,
@@ -42,7 +42,7 @@
 "suspilnekherson":86009,
 "suspilnelviv":31039,
 "belgorod01":107172,
-"kurskadm":114896,
+"kurskadm":114897,
 "ivan_fedorov_zp":49614,
 "prozaporizhzhia":5834,
 "AMK_Mapping":42847,
@@ -58,7 +58,7 @@
 "DeepStateUA":24355,
 "ssternenko":67939,
 "butusovplus":35923,
-"rybar":85750,
+"rybar":85751,
 "dva_majors":104147,
 "wargonzo":39406,
 "voenacher":100116,
@@ -387,17 +387,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T06:25:19Z",
-"errors":[
-"wayback https://suspilne.media/zaporizhzhia/1472021-na-zaporizzi-armia-rf-zavdala-1018-udariv-po-teritorii-53-naselenih-punktiv-e-poraneni/: HTTP Error 520: UNKNOWN"
-],
+"last_run":"2026-12-31T06:30:24Z",
+"errors":[],
 "firms_last":"2026-12-31T05:50:23Z",
-"archive_queue":[
-"https://t.me/eyes_everywhere_ua/220658",
-"https://t.me/operatyvnohlep/252229",
-"https://t.me/operatyvnohlep/252230",
-"https://t.me/info_zp/181189"
-],
+"archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -1099,11 +1092,15 @@
 "https://t.me/khersonskaODA/74529":"https://web.archive.org/web/2/https://t.me/khersonskaODA/74529",
 "https://suspilne.media/kherson/1471981-cerez-rosijsku-ataku-hersona-tazko-travmovanij-43-ricnij-pracivnik-hokars/":"https://web.archive.org/web/2/https://suspilne.media/kherson/1471981-cerez-rosijsku-ataku-hersona-tazko-travmovanij-43-ricnij-pracivnik-hokars/",
 "https://t.me/info_zp/181169":"https://web.archive.org/web/2/https://t.me/info_zp/181169",
-"https://t.me/operatyvnohlep/252221":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252221"
+"https://t.me/operatyvnohlep/252221":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252221",
+"https://t.me/eyes_everywhere_ua/220658":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/220658",
+"https://t.me/operatyvnohlep/252229":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252229",
+"https://t.me/operatyvnohlep/252230":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252230",
+"https://t.me/info_zp/181189":"https://web.archive.org/web/2/https://t.me/info_zp/181189"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472034
+"suspilne.media":1472036
 },
 "frontline_last":"2026-12-31T06:15:35Z",
 "geoconfirmed_last":"2026-12-31T04:40:21Z",
@@ -1114,11 +1111,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"внаслідокпадінняуламківудніпровськомурайоніпошкодженопʼятьавтомобіліводналюдинапостраждалаїйнадаєтьсянеобхіднамедичнадопомога":{
-"ch":"VA_Kyiv",
-"t":"2026-12-30T06:15:43+00:00",
-"region":"Kyiv city"
-},
 "о900зупинітьсяпригадайтетихкоговбилиросійськізлочинціхтовіддавнайціннішевційстрашнійвійніунаслідокударуворожогобезпілотникапоприватномужитло":{
 "ch":"info_zp",
 "t":"2026-12-30T06:59:02+00:00",
@@ -1468,6 +1460,11 @@
 "ch":"dnepr_operativ",
 "t":"2026-12-31T06:15:31+00:00",
 "region":"Dnipropetrovsk"
+},
+"александрхинштейнопубликовалсводкуобоперативнойобстановкевкурскойобластизапрошедшиесуткивсеговпериодс090030декабрядо090031декабрясбито28враж":{
+"ch":"kurskadm",
+"t":"2026-12-31T06:25:20+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,
