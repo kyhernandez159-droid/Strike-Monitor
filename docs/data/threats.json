@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T15:35:21Z",
+"updated":"2026-12-31T15:40:21Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,22 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T15:37:39+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248405",
-"text":"Дякуємо бельгійським партнерам за новий крок в посиленні бойової авіації України та можливостей захищати життя людей. F-16 допомагають протидіяти російським рак"
 },
 {
 "t":"2026-12-24T15:45:58+00:00",
@@ -73628,6 +73612,20 @@
 ],
 "url":"https://t.me/kharkivlife/164286",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Циркуни \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T15:35:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252322",
+"text":"Ручаївка/Широке – уважно по FPV"
 }
 ]
 }
