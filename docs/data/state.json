@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220660,
-"operatyvnohlep":252235,
+"operatyvnohlep":252236,
 "info_zp":181199,
 "suspilnezaporizhzhya":66969,
 "yuzhny_front_ZOV":29261,
@@ -14,7 +14,7 @@
 "odeskaODA":23465,
 "VA_Kyiv":23797,
 "chernigivskaODA":33531,
-"khersonskaODA":74533,
+"khersonskaODA":74534,
 "dsns_telegram":84405,
 "Ukrenergo":5797,
 "truexanewsua":151389,
@@ -24,8 +24,8 @@
 "gusev_36":8354,
 "exilenova_plus":36608,
 "bazabazon":52130,
-"shot_shot":103773,
-"suspilne_kharkiv":109597,
+"shot_shot":103774,
+"suspilne_kharkiv":109598,
 "kharkivlife":164257,
 "ihor_terekhov":5252,
 "suspilnednipro":76298,
@@ -37,7 +37,7 @@
 "suspilnesumy":50142,
 "suspilnemykolaiv":81565,
 "suspilnepoltava":57171,
-"poltavskaODA":80333,
+"poltavskaODA":80334,
 "suspilnecherkasy":78634,
 "suspilnekherson":86009,
 "suspilnelviv":31040,
@@ -63,7 +63,7 @@
 "wargonzo":39414,
 "voenacher":100120,
 "Brigada_VARYAG":620,
-"sashakots":66764
+"sashakots":66765
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -388,7 +388,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T07:50:24Z",
+"last_run":"2026-12-31T07:55:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1114,26 +1114,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"201родинаушахтарськійгромадісинельниківськогорайонузалишиласябезгазучерезпошкодженнямережвнаслідокобстріліввідновлювальніроботирозпочнутьщой":{
-"ch":"dnepr_operativ",
-"t":"2026-12-30T07:38:55+00:00",
-"region":"Dnipropetrovsk"
-},
-"наодещинівнаслідокчерговоїворожоїатакипостраждалодвоєлюдейпошкодженообʼєктиінфраструктуридваприватнихбудинкитаприбудовипожежіщовиниклирятува":{
-"ch":"odeskaODA",
-"t":"2026-12-30T07:44:43+00:00",
-"region":"Odesa"
-},
-"всуатаковалигородльговиобъектэнергетикивсуатаковалигородльговприлётыпроизошлипонедействующейшколеиотделуполицииузданийповрежденыфасадиостекл":{
-"ch":"kurskadm",
-"t":"2026-12-30T07:46:58+00:00",
-"region":"Kursk"
-},
-"близько0925російськізагарбникиатакувалидрономавтівкуунововоронцовцічерезворожийударпостраждав78річнийчоловіквіндіставтравматичнуампутаціюкис":{
-"ch":"khersonskaODA",
-"t":"2026-12-30T07:54:55+00:00",
-"region":"Kherson"
-},
 "київщинавнаслідокнічноїросійськоїатакипомбориспільзагинула1людинаще2постраждалиунаслідокударувиниклапожежаускладськійбудівлірятувальникидснс":{
 "ch":"dsns_telegram",
 "t":"2026-12-30T08:03:43+00:00",
@@ -1463,6 +1443,11 @@
 "ch":"info_zp",
 "t":"2026-12-31T07:10:24+00:00",
 "region":"Zaporizhzhia"
+},
+"учораввечеріросіяниобстрілялицейбудинокуцентріхерсоназартилеріїунаслідокворожогоударутяжкітравмидісталонемовлядівчинкуевакуювалидолікарнівін":{
+"ch":"khersonskaODA",
+"t":"2026-12-31T07:50:07+00:00",
+"region":"Kherson"
 }
 },
 "fine_loc_v1":true,
