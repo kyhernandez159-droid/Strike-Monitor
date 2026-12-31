@@ -1,8 +1,8 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220657,
-"operatyvnohlep":252226,
-"info_zp":181185,
+"operatyvnohlep":252227,
+"info_zp":181186,
 "suspilnezaporizhzhya":66967,
 "yuzhny_front_ZOV":29259,
 "kpszsu":109106,
@@ -56,7 +56,7 @@
 "usf_army":2758,
 "ab3army":7788,
 "DeepStateUA":24355,
-"ssternenko":67938,
+"ssternenko":67939,
 "butusovplus":35923,
 "rybar":85750,
 "dva_majors":104146,
@@ -431,11 +431,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T05:45:17Z",
+"last_run":"2026-12-31T05:50:23Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2026-12-31T04:45:21Z",
+"firms_last":"2026-12-31T05:50:23Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
