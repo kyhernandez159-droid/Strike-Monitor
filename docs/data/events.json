@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T15:15:22Z",
+"updated":"2026-12-31T15:20:23Z",
 "events":[
 {
 "id":"dnepr_operativ/118963/dnipro",
@@ -142229,13 +142229,30 @@
 "role":"national",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/TV0qld3OSW0QpAdt1jtqkTg0T3_TUx6w7qhM9Eiem8gItEXcCOUMjdQh3nooHbxmkxZ7qfCiHksFFkvMxOhHXL6J23NQWV2ohzk6NNeqvZsWEMQVOjDw5pcy5DyvJxns1hJ4q-3NprrbGc1k8unbIAsXm4H8wODYxAdbXdMfdU2Jd6DHw99PtDmLSJnYwSY6e8v2q3oYYTQl97_nlB56glxTG9pE8aJ0gU6JsB40KfWuBIoykbAuPGCc__W4w5w5t01Pdb7UL6mQt9UwazdBqLJZm-bxITDHamXVyXFT-z3DxMhc4MvNWKizh66jOAW8FU1WiWVuSrGETjtl9gQhYQ.jpg"
+},
+{
+"ch":"kharkivlife",
+"id":164285,
+"t":"2026-12-31T15:18:16+00:00",
+"url":"https://t.me/kharkivlife/164285",
+"text":"❗️Наслідки російської атаки у Немишлянському районі Харкова, через яку загинула дитина\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/HgA0gjdToKNUYHDKSf4whyJC-dZKbB_prP3eI0WezCe2pjx9hVxBM24qKOUi_WVfXfFdpLj745oEwkXUfkhrxsQmio-mE_sWnSqIdPuyJkOkK6jvKYMcfoIJmYYisA6cWmHs4p2kWEdu_oRP2eHsXzUDUamTWaB-dFcesy8FUYcAW2e9HWoi3hdoJeUn4N4BQFEEIDoytcJ7goFCpIL8dqhCvsuAJMupZckxLjvhZaYeP8Ydr37v8f4iGaxuW-f5uT5EjDRtB6bbFZxYmpb0SRg4aatpVQ9tGB64zgZql9PjitHcwmpuDDfVkbhrExY6uUX0ZC4BJ8dIF3qUTF_Brg",
+"followup":true
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Немишлянський район",
+"lat":49.9498,
+"lon":36.3334
+},
 "confirm":{
-"sources":2
-}
+"sources":3
+},
+"followups":1
 },
 {
 "id":"suspilnepoltava/57194/poltava",
