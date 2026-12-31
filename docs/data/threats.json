@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T19:05:16Z",
+"updated":"2026-12-31T19:10:18Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,34 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-24T19:05:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248424",
-"text":"Ймовірно «Молнія» від Бекарівки на Яковлеве"
-},
-{
-"t":"2026-12-24T19:08:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248425",
-"text":"Не фіксується \n\nЩе «Молнія» руслом на Біленьке"
 },
 {
 "t":"2026-12-24T19:12:45+00:00",
@@ -73662,6 +73634,20 @@
 ],
 "url":"https://t.me/kharkivlife/164297",
 "text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Дергачі \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2026-12-31T19:06:22+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnesumy/50169",
+"text":"🔹Ще 15 жителів Сумщини повернулися з російського полону. \n\n🔹«Росіянам не можна вірити»: мешканці Битиці про новорічне перемир'я.\n \n🔹Як напередодні новорічних св"
 }
 ]
 }
