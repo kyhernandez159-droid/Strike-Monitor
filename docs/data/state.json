@@ -31,10 +31,10 @@
 "suspilnednipro":76323,
 "dnepr_operativ":120842,
 "vilkul":19333,
-"suspilneodesa":85292,
+"suspilneodesa":85293,
 "odesa_infoo":85800,
 "vitaliy_klitschko":8595,
-"suspilnesumy":50157,
+"suspilnesumy":50158,
 "suspilnemykolaiv":81581,
 "suspilnepoltava":57205,
 "poltavskaODA":80358,
@@ -400,8 +400,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2026-12-31T16:05:19Z",
-"errors":[],
+"last_run":"2026-12-31T16:10:21Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2026-12-31T15:20:23Z",
 "archive_queue":[],
 "archived":{
