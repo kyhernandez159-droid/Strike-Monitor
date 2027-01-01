@@ -45,11 +45,11 @@
 "kurskadm":114925,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5843,
-"AMK_Mapping":42875,
+"AMK_Mapping":42876,
 "GeneralStaffZSU":43352,
 "Sumy_news_ODA":46318,
 "VadymFilashkin":20467,
-"suspilnedonbas":48264,
+"suspilnedonbas":48265,
 "vchasnoua":167327,
 "kirovohradskaODA":55379,
 "robert_magyar":3104,
@@ -57,7 +57,7 @@
 "ab3army":7791,
 "DeepStateUA":24358,
 "ssternenko":67990,
-"butusovplus":35949,
+"butusovplus":35950,
 "rybar":85791,
 "dva_majors":104196,
 "wargonzo":39439,
@@ -396,8 +396,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T08:35:35Z",
-"errors":[],
+"last_run":"2027-01-01T08:40:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T07:50:16Z",
 "archive_queue":[],
 "archived":{
