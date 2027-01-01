@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220819,
+"eyes_everywhere_ua":220820,
 "operatyvnohlep":252428,
-"info_zp":181328,
+"info_zp":181329,
 "suspilnezaporizhzhya":67003,
 "yuzhny_front_ZOV":29269,
 "kpszsu":109109,
@@ -12,7 +12,7 @@
 "synegubov":29048,
 "dnipropetrovskaODA":34388,
 "odeskaODA":23486,
-"VA_Kyiv":23815,
+"VA_Kyiv":23816,
 "chernigivskaODA":33553,
 "khersonskaODA":74605,
 "dsns_telegram":84475,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43351,
 "Sumy_news_ODA":46317,
 "VadymFilashkin":20465,
-"suspilnedonbas":48261,
+"suspilnedonbas":48262,
 "vchasnoua":167322,
 "kirovohradskaODA":55377,
 "robert_magyar":3104,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T06:03:13Z",
+"last_t":"2027-01-01T06:54:49Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -77,6 +77,7 @@
 "eyes_everywhere_ua/220773/zaporizhzhia",
 "eyes_everywhere_ua/220816/zaporizhzhia",
 "info_zp/181320/zaporizhzhia",
+"info_zp/181329/zaporizhzhia",
 "operatyvnohlep/252371/zaporizhzhia",
 "operatyvnohlep/252379/zaporizhzhia",
 "operatyvnohlep/252411/zaporizhzhia"
@@ -395,8 +396,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T06:50:15Z",
-"errors":[],
+"last_run":"2027-01-01T06:55:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T06:50:15Z",
 "archive_queue":[],
 "archived":{
@@ -1130,11 +1133,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"київтриваютьроботинамісцівибухувідучоратриваютьаварійнопошуковіроботинамісцівибухувнежитловій6поверховійбудівліусвятошинськомурайоніупродовж":{
-"ch":"dsns_telegram",
-"t":"2026-12-31T06:43:54+00:00",
-"region":null
-},
 "внаслідокворожогоударузначнихпошкодженьзазнавнавчальнийкорпусзапорізькогодержавногомедикофармацевтичногоуніверситетупошкодженофасадбудівліві":{
 "ch":"info_zp",
 "t":"2026-12-31T07:10:24+00:00",
@@ -1279,6 +1277,11 @@
 "ch":"kurskadm",
 "t":"2027-01-01T06:39:14+00:00",
 "region":"Kursk"
+},
+"запоріжжялівийберегрозшуккотаубудьякомустаніживиймертвимтравмованиййогонезнайшлипісляобстрілутапожежіввечері22груднягенералхвост380507466090":{
+"ch":"info_zp",
+"t":"2027-01-01T06:54:49+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
