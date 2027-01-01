@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220897,
+"eyes_everywhere_ua":220899,
 "operatyvnohlep":252482,
 "info_zp":181370,
 "suspilnezaporizhzhya":67015,
@@ -36,7 +36,7 @@
 "vitaliy_klitschko":8597,
 "suspilnesumy":50180,
 "suspilnemykolaiv":81600,
-"suspilnepoltava":57218,
+"suspilnepoltava":57219,
 "poltavskaODA":80365,
 "suspilnecherkasy":78700,
 "suspilnekherson":86018,
@@ -58,7 +58,7 @@
 "DeepStateUA":24359,
 "ssternenko":67998,
 "butusovplus":35958,
-"rybar":85794,
+"rybar":85795,
 "dva_majors":104207,
 "wargonzo":39442,
 "voenacher":100145,
@@ -406,10 +406,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T13:25:16Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-01T13:30:37Z",
+"errors":[],
 "firms_last":"2027-01-01T12:55:15Z",
 "archive_queue":[],
 "archived":{
@@ -1137,7 +1135,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472544
+"suspilne.media":1472561
 },
 "frontline_last":"2027-01-01T12:30:22Z",
 "geoconfirmed_last":"2027-01-01T13:05:16Z",
