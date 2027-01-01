@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T16:30:24Z",
+"updated":"2027-01-01T16:35:14Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -74287,6 +74287,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220902",
 "text":"Невстановлений БпЛА над аеропортом"
+},
+{
+"t":"2027-01-01T16:31:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220904",
+"text":"Невстановлений БпЛА біля ВХ"
 }
 ]
 }
