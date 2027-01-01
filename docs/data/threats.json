@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T19:10:19Z",
+"updated":"2027-01-01T19:15:34Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,48 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T19:12:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216395",
-"text":"Далі у бік Степного цей невстановлений\n\nТакож невст. БпЛА поблизу Кушугума, руслом на Піски"
-},
-{
-"t":"2026-12-25T19:12:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216396",
-"text":"Акустично ФПВ Піски"
-},
-{
-"t":"2026-12-25T19:11:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248567",
-"text":"Космос/Піски – уважно по FPV"
 },
 {
 "t":"2026-12-25T19:25:44+00:00",
@@ -74469,6 +74427,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252512",
 "text":"Без фіксації \n\nЩе FPV на Новотаврійське з півдня"
+},
+{
+"t":"2027-01-01T19:12:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220933",
+"text":"Залишились Молнія поблизу Космосу"
 }
 ]
 }

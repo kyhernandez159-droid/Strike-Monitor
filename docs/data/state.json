@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220932,
+"eyes_everywhere_ua":220933,
 "operatyvnohlep":252512,
 "info_zp":181396,
 "suspilnezaporizhzhya":67020,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78712,
 "suspilnekherson":86018,
 "suspilnelviv":31093,
-"belgorod01":107239,
+"belgorod01":107240,
 "kurskadm":114927,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5849,
@@ -411,10 +411,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T19:10:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-01T19:15:34Z",
+"errors":[],
 "firms_last":"2027-01-01T19:05:16Z",
 "archive_queue":[],
 "archived":{
