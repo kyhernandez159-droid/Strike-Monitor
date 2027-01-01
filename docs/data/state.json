@@ -1,16 +1,16 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220827,
-"operatyvnohlep":252437,
-"info_zp":181335,
+"eyes_everywhere_ua":220828,
+"operatyvnohlep":252438,
+"info_zp":181336,
 "suspilnezaporizhzhya":67005,
-"yuzhny_front_ZOV":29270,
+"yuzhny_front_ZOV":29271,
 "kpszsu":109109,
-"suspilnenews":82014,
+"suspilnenews":82015,
 "astrapress":135472,
 "zoda_gov_ua":70554,
 "synegubov":29049,
-"dnipropetrovskaODA":34388,
+"dnipropetrovskaODA":34389,
 "odeskaODA":23486,
 "VA_Kyiv":23816,
 "chernigivskaODA":33554,
@@ -25,7 +25,7 @@
 "exilenova_plus":36633,
 "bazabazon":52140,
 "shot_shot":103800,
-"suspilne_kharkiv":109660,
+"suspilne_kharkiv":109661,
 "kharkivlife":164309,
 "ihor_terekhov":5256,
 "suspilnednipro":76353,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78693,
 "suspilnekherson":86018,
 "suspilnelviv":31080,
-"belgorod01":107218,
+"belgorod01":107219,
 "kurskadm":114925,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5843,
@@ -63,7 +63,7 @@
 "wargonzo":39439,
 "voenacher":100143,
 "Brigada_VARYAG":625,
-"sashakots":66781
+"sashakots":66782
 },
 "series":{
 "UA|Zaporizhzhia":{
@@ -398,8 +398,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T08:10:16Z",
-"errors":[],
+"last_run":"2027-01-01T08:15:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T07:50:16Z",
 "archive_queue":[],
 "archived":{
