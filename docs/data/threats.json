@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T16:35:14Z",
+"updated":"2027-01-01T16:40:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T16:36:21+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":"Kramatorsk",
-"lat":48.738,
-"lon":37.584,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnedonbas/48049",
-"text":"Російські окупанти дроном вбили літнього чоловіка на дорозі між Дружківкою та Краматорськом, розповіла речниця обласної прокуратури Анастасія Мєдвєдєва."
 },
 {
 "t":"2026-12-25T16:49:01+00:00",
@@ -74301,6 +74287,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220904",
 "text":"Невстановлений БпЛА біля ВХ"
+},
+{
+"t":"2027-01-01T16:39:33+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/252496",
+"text":"Ймовірне застосування ворогом балістики після завершення перемирʼя о 23:01\n\nОсновна увага – Київщина \n\n@operatyvnohlep"
+},
+{
+"t":"2027-01-01T16:36:54+00:00",
+"region":"Luhansk",
+"country":"UA",
+"city":null,
+"lat":48.8,
+"lon":39.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48281",
+"text":"У грудні 2026 року Сили оборони України атакували російські тилові склади, переправи через річку Бахмутку, пункти управління безпілотниками, майданчики запуску "
+},
+{
+"t":"2027-01-01T16:36:54+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnedonbas/48281",
+"text":"У грудні 2026 року Сили оборони України атакували російські тилові склади, переправи через річку Бахмутку, пункти управління безпілотниками, майданчики запуску "
 }
 ]
 }
