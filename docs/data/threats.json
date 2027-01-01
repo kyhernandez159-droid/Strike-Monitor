@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T02:40:18Z",
+"updated":"2027-01-01T02:45:20Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73603,6 +73603,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252406",
 "text":"«Молнія» над кар'єрами"
+},
+{
+"t":"2027-01-01T02:40:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252408",
+"text":"Не фіксується \n\nЛежине – уважно по FPV"
 }
 ]
 }
