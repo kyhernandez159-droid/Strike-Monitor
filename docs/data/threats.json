@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T03:20:23Z",
+"updated":"2027-01-01T03:21:41Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73645,6 +73645,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220800",
 "text":"Молнія Космос Кільце"
+},
+{
+"t":"2027-01-01T03:19:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220802",
+"text":"БПЛА на Піски з русла"
+},
+{
+"t":"2027-01-01T03:19:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252412",
+"text":"Космос та Піски – уважно по БпЛА «Молнія»"
 }
 ]
 }
