@@ -23,13 +23,13 @@
 "opershtab23":17376,
 "gusev_36":8354,
 "exilenova_plus":36633,
-"bazabazon":52140,
+"bazabazon":52141,
 "shot_shot":103803,
 "suspilne_kharkiv":109662,
 "kharkivlife":164310,
 "ihor_terekhov":5256,
 "suspilnednipro":76353,
-"dnepr_operativ":120857,
+"dnepr_operativ":120858,
 "vilkul":19345,
 "suspilneodesa":85306,
 "odesa_infoo":85805,
@@ -396,10 +396,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T08:40:15Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-01T08:45:34Z",
+"errors":[],
 "firms_last":"2027-01-01T07:50:16Z",
 "archive_queue":[],
 "archived":{
@@ -1125,7 +1123,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472427
+"suspilne.media":1472434
 },
 "frontline_last":"2027-01-01T06:30:22Z",
 "geoconfirmed_last":"2027-01-01T07:00:26Z",
