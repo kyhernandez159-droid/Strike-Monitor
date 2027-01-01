@@ -2429,6 +2429,39 @@
 "text":"❗️Усього з початку другого етапу режиму припинення вогню станом на 20:00 зафіксовано 3940 порушень росією, з них: 3142 у"
 }
 ]
+},
+{
+"t":"2027-01-01T01:00:25Z",
+"type":"series",
+"region":"Zaporizhzhia",
+"regions":null,
+"count":3,
+"why":[
+"3 impacts from 2 independent channels"
+],
+"posts":[
+{
+"url":"https://t.me/operatyvnohlep/252371",
+"ch":"operatyvnohlep",
+"t":"2027-01-01T00:04:12+00:00",
+"place":"Zaporizhzhia",
+"text":"Тим часом США завдають масованого удару по Ірану\n\nТрамп повідомив своїм найближчим радникам, що прийняв рішення «повалит"
+},
+{
+"url":"https://t.me/eyes_everywhere_ua/220773",
+"ch":"eyes_everywhere_ua",
+"t":"2027-01-01T00:49:16+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух можливо від ФПВ в південному районі"
+},
+{
+"url":"https://t.me/operatyvnohlep/252379",
+"ch":"operatyvnohlep",
+"t":"2027-01-01T00:55:13+00:00",
+"place":"Zaporizhzhia",
+"text":"Знову вибух, локаційно цілей не фіксується"
+}
+]
 }
 ]
 }

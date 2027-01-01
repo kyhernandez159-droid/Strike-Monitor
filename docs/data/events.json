@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T00:55:16Z",
+"updated":"2027-01-01T01:00:25Z",
 "events":[
 {
 "id":"gusev_36/8073/region:Voronezh",
@@ -142104,7 +142104,8 @@
 "text":"Тим часом США завдають масованого удару по Ірану\n\nТрамп повідомив своїм найближчим радникам, що прийняв рішення «повалити режим» в Ірані, незважаючи на попередження про глобальну енергетичну кризу – Channel 14 (Ізраїль)\n\n@operatyvnohlep",
 "role":"local",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/mC7XbULDLHOpDPnAAslkeKnBgKz2715IboNYkwal0mKI9XONcmAEDHewinEZfeI066FZAeml1LJPVgYiKbjYV6HQzoZeXcSx1hC246SNKS463wt1yP4D0sPRgQscO2SY0PKePwLOnUQDAPq89NRXOPbec1pFoCVW72ni6p_CgKhsMtOpoLIMFvGVigp27PvnWcub3-7F1fbpk-XBPU9AVkdxa2InrrE_Dy2jiBTmfD9qVynJdrrZSCsjx0hCl09AUw5a1UGr6U2usODuyi10va1sQIv0OpSLVCTLvPJW1ToKtkkOQl-i6vdHMiCvtjqojFxi_5g-yEUJLKhGJauwEg"
+"thumb":"https://cdn4.telesco.pe/file/mC7XbULDLHOpDPnAAslkeKnBgKz2715IboNYkwal0mKI9XONcmAEDHewinEZfeI066FZAeml1LJPVgYiKbjYV6HQzoZeXcSx1hC246SNKS463wt1yP4D0sPRgQscO2SY0PKePwLOnUQDAPq89NRXOPbec1pFoCVW72ni6p_CgKhsMtOpoLIMFvGVigp27PvnWcub3-7F1fbpk-XBPU9AVkdxa2InrrE_Dy2jiBTmfD9qVynJdrrZSCsjx0hCl09AUw5a1UGr6U2usODuyi10va1sQIv0OpSLVCTLvPJW1ToKtkkOQl-i6vdHMiCvtjqojFxi_5g-yEUJLKhGJauwEg",
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252371"
 }
 ],
 "district":null,
@@ -142134,7 +142135,38 @@
 "text":"Вибух можливо від ФПВ в південному районі",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/220773"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/252379/zaporizhzhia",
+"first_t":"2027-01-01T00:55:13+00:00",
+"last_t":"2027-01-01T00:55:13+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":252379,
+"t":"2027-01-01T00:55:13+00:00",
+"url":"https://t.me/operatyvnohlep/252379",
+"text":"Знову вибух, локаційно цілей не фіксується",
+"role":"local",
+"media":null,
+"thumb":null,
+"heard":true,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252379"
 }
 ],
 "district":null,
