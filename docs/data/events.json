@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T09:40:18Z",
+"updated":"2027-01-01T09:45:17Z",
 "events":[
 {
 "id":"kharkivlife/162202/kharkiv",
@@ -141624,7 +141624,7 @@
 {
 "id":"suspilnekherson/86018/region:Kherson",
 "first_t":"2027-01-01T07:26:03+00:00",
-"last_t":"2027-01-01T07:26:03+00:00",
+"last_t":"2027-01-01T09:28:26Z",
 "place_key":"region:Kherson",
 "city":null,
 "region":"Kherson",
@@ -141643,11 +141643,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/ISo-3CkK8NvbaEuV8x7adV2GVpodT3uqFIwCKPxNSmyKQgVB28BVorl4vOcxdhqvCoDCwaxj7XIy_ESbZPYOWpe_DHLTDx_KH0BqMonA_02bAiQtE-trIgKCWKczxNy4K5Zwdh9QMSPfh-4ZEDHJ3GJFAsCVkYwrVGVdRoWI8ZwCOEa6U98OdlKL80Jd731CG6cP8U1M30nlhas-m2g9f0DgrKs0qXda7S31bwTOhuZYKHcFnTYUbm55IMPSG9G8NrZFBI22xHIoAhAaAX3N001W8T_6pobv5ee1uRpybIiLwrQ8SLAlThQVeihrWoyOuntW5yVzLCZTcIbfrPQltw.jpg"
+},
+{
+"ch":"suspilne.media",
+"id":1472446,
+"t":"2027-01-01T09:28:26Z",
+"url":"https://suspilne.media/kherson/1472446-u-hersonskij-gromadi-za-misac-cerez-ataki-rf-troe-zagiblih-ta-73-poranenih/",
+"text":"У Херсонській громаді за місяць через атаки РФ троє загиблих та 73 поранених. Внаслідок російських обстрілів у Херсонській громаді у грудні загинули троє людей. Ще 73 жителів отримали поранення, серед них дитина",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"exilenova_plus/36633/region:Belgorod",
