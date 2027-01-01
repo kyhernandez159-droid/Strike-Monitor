@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220945,
-"operatyvnohlep":252521,
-"info_zp":181398,
+"eyes_everywhere_ua":220949,
+"operatyvnohlep":252524,
+"info_zp":181399,
 "suspilnezaporizhzhya":67020,
 "yuzhny_front_ZOV":29297,
 "kpszsu":109109,
@@ -34,7 +34,7 @@
 "suspilneodesa":85324,
 "odesa_infoo":85809,
 "vitaliy_klitschko":8597,
-"suspilnesumy":50183,
+"suspilnesumy":50184,
 "suspilnemykolaiv":81605,
 "suspilnepoltava":57224,
 "poltavskaODA":80369,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T18:56:46Z",
+"last_t":"2027-01-01T19:42:01Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -87,6 +87,7 @@
 "info_zp/181320/zaporizhzhia",
 "info_zp/181329/zaporizhzhia",
 "info_zp/181331/zaporizhzhia",
+"info_zp/181399/zaporizhzhia",
 "operatyvnohlep/252371/zaporizhzhia",
 "operatyvnohlep/252379/zaporizhzhia",
 "operatyvnohlep/252411/zaporizhzhia",
@@ -411,7 +412,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T19:40:20Z",
+"last_run":"2027-01-01T19:45:21Z",
 "errors":[],
 "firms_last":"2027-01-01T19:05:16Z",
 "archive_queue":[],
@@ -1151,11 +1152,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"усьогозпочаткудругогоетапурежимуприпиненнявогнюстаномна2000зафіксовано3940порушеньросієюзних3142ударибпла750обстрілівта48штурмовихдійвнаслід":{
-"ch":"info_zp",
-"t":"2026-12-31T18:44:01+00:00",
-"region":"Zaporizhzhia"
-},
 "знаступаючим2027рокомщеодинрікякиймипройшлирікуякомубулобагатоболютривогбезсоннихночейвибухіввідключеньсвітлатановинякихніхтонехотівбичитати":{
 "ch":"kharkivlife",
 "t":"2026-12-31T20:01:09+00:00",
@@ -1244,6 +1240,11 @@
 "кадримоментувлучанняіранськогобплаshahed136вамериканськийлітакдрлвтауправлінняe3sentryawacsнаавіабазіпринцсултанусаудівськійаравіївберезніми":{
 "ch":"operatyvnohlep",
 "t":"2027-01-01T16:13:36+00:00",
+"region":"Zaporizhzhia"
+},
+"росіянизнялифейковуевакуаціюпораненогоокупантащобзвинуватитиукраїнувпорушенніперемиряднямигалицькідесантники80їокремоїдесантноштурмовоїбрига":{
+"ch":"info_zp",
+"t":"2027-01-01T19:42:01+00:00",
 "region":"Zaporizhzhia"
 }
 },
