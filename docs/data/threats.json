@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:50:18Z",
+"updated":"2027-01-01T10:55:16Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -74161,6 +74161,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252464",
 "text":"Додатково БпЛА «Молнія» на Розумівку/НХ"
+},
+{
+"t":"2027-01-01T10:54:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220871",
+"text":"Загальна: \n\nМолнія з півдня на Кушугум\nФПВ Малокатеринівка\nФПВ Канівське\nМолнія Аеропорт"
+},
+{
+"t":"2027-01-01T10:49:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252466",
+"text":"Ще «Молнія» над Матвіївкою Вилізла"
 }
 ]
 }
