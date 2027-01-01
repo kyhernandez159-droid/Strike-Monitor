@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T19:25:17Z",
+"updated":"2027-01-01T19:30:24Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T19:25:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248569",
-"text":"Гучно на Космосі/Пісках\n\nЙмовірно FPV"
 },
 {
 "t":"2026-12-25T19:39:25+00:00",
@@ -74483,6 +74469,48 @@
 ],
 "url":"https://t.me/info_zp/181398",
 "text":"❗ Шевчик, уважно через БпЛА"
+},
+{
+"t":"2027-01-01T19:26:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220938",
+"text":"БпЛА пішов курсом на Мокрянку"
+},
+{
+"t":"2027-01-01T19:29:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220940",
+"text":"Молнія повз Оленівку на Новотаврійське"
+},
+{
+"t":"2027-01-01T19:29:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252517",
+"text":"Не фіксується \n\n«Молнія» на Новотаврійське з півдня"
 }
 ]
 }
