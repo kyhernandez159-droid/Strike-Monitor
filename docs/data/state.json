@@ -4,7 +4,7 @@
 "operatyvnohlep":252488,
 "info_zp":181377,
 "suspilnezaporizhzhya":67016,
-"yuzhny_front_ZOV":29288,
+"yuzhny_front_ZOV":29292,
 "kpszsu":109109,
 "suspilnenews":82030,
 "astrapress":135490,
@@ -22,7 +22,7 @@
 "mod_russia":70479,
 "opershtab23":17376,
 "gusev_36":8354,
-"exilenova_plus":36638,
+"exilenova_plus":36640,
 "bazabazon":52143,
 "shot_shot":103808,
 "suspilne_kharkiv":109687,
@@ -38,7 +38,7 @@
 "suspilnemykolaiv":81600,
 "suspilnepoltava":57219,
 "poltavskaODA":80365,
-"suspilnecherkasy":78701,
+"suspilnecherkasy":78702,
 "suspilnekherson":86018,
 "suspilnelviv":31090,
 "belgorod01":107224,
@@ -56,7 +56,7 @@
 "usf_army":2761,
 "ab3army":7792,
 "DeepStateUA":24359,
-"ssternenko":67999,
+"ssternenko":68000,
 "butusovplus":35960,
 "rybar":85796,
 "dva_majors":104208,
@@ -407,7 +407,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T15:00:26Z",
+"last_run":"2027-01-01T15:05:16Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1141,7 +1141,7 @@
 "suspilne.media":1472583
 },
 "frontline_last":"2027-01-01T12:30:22Z",
-"geoconfirmed_last":"2027-01-01T13:05:16Z",
+"geoconfirmed_last":"2027-01-01T15:05:16Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2027-01-01T08:00:00-05:00",
 "digest_last_sent":"2027-01-01T13:00:26Z",
