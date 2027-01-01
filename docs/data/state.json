@@ -35,7 +35,7 @@
 "odesa_infoo":85803,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50171,
-"suspilnemykolaiv":81589,
+"suspilnemykolaiv":81590,
 "suspilnepoltava":57210,
 "poltavskaODA":80360,
 "suspilnecherkasy":78688,
@@ -48,9 +48,9 @@
 "AMK_Mapping":42867,
 "GeneralStaffZSU":43351,
 "Sumy_news_ODA":46317,
-"VadymFilashkin":20464,
+"VadymFilashkin":20465,
 "suspilnedonbas":48260,
-"vchasnoua":167319,
+"vchasnoua":167320,
 "kirovohradskaODA":55377,
 "robert_magyar":3104,
 "usf_army":2760,
@@ -391,7 +391,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T06:05:14Z",
+"last_run":"2027-01-01T06:10:18Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
