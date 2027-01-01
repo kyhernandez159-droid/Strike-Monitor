@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:10:19Z",
+"updated":"2027-01-01T23:15:37Z",
 "events":[
 {
 "id":"kharkivlife/162280/kharkiv",
@@ -140794,7 +140794,7 @@
 {
 "id":"shot_shot/103814/kyiv",
 "first_t":"2027-01-01T22:47:31+00:00",
-"last_t":"2027-01-01T22:57:57+00:00",
+"last_t":"2027-01-01T23:10:50+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -140827,12 +140827,22 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/lCw2xWnPaEc24bkxOunSKyY0-rdJR7v93WtMLffkzqKjUEDIVx4ypuujZK4tubW9jXl4dq1XnEzRT8c_-Ho-fcpg5BeSeAQJ267hlOqAHE0typUL3FwtO4uK4txl2bEzqUjhHz8vPg4DP38ccxbqL2Z2Dvm3Q5ox9OYO-6QHS4sDUm6ckc4Br9Qfg21THXPxJTtm6LRIHKeEts5zzGF3HdbUxLo9VE_sl59AlL_CBVdVjdH2VgUsCGZU22Q77MD2nhOxP1nO3R_ECOFyUQNcm256hXAiVQHCwDn6fLhHIYG8_t-Zxn8lcvPmmr9nrYlH1gD2-6yPQjA-q50h0RDZFA"
+},
+{
+"ch":"suspilnenews",
+"id":82052,
+"t":"2027-01-01T23:10:50+00:00",
+"url":"https://t.me/suspilnenews/82052",
+"text":"У Тегерані та ще кількох містах Ірану пролунали вибухи. У різних районах міста запрацювала протиповітряна оборона, повідомляють державний мовник Ірану IRIB і напівофіційна агенція Tasnim.\n\nЗа інформацією Tasnim, спершу три вибухи пролунали в місті Мешхед, що на північному сході країни, там є постраждалі. Пізніше мовник IRIB повідомив, що кілька вибухів чули в Тегерані та однойменній провінції. За ",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 },
 {

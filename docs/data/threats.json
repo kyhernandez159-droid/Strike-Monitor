@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:10:19Z",
+"updated":"2027-01-01T23:15:37Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10458,48 +10458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216539",
 "text":"Ще пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-25T23:10:48+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107482",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Чуднів/Миропіль."
-},
-{
-"t":"2026-12-25T23:11:15+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107483",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Малин."
-},
-{
-"t":"2026-12-25T23:11:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107484",
-"text":"🏍 Реактивні БпЛА курсом на Запоріжжя зі сходу."
 },
 {
 "t":"2026-12-25T23:16:18+00:00",
@@ -74978,6 +74936,84 @@
 ],
 "url":"https://t.me/gusev_36/8357",
 "text":"Внимание! Верхнемамонский, Павловский и Петропавловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите "
+},
+{
+"t":"2027-01-01T23:11:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221141",
+"text":"Реактивний далі на Смоляне"
+},
+{
+"t":"2027-01-01T23:11:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221143",
+"text":"Реактивний повертається на Долинське"
+},
+{
+"t":"2027-01-01T23:12:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221144",
+"text":"Реактивний на Біленьке"
+},
+{
+"t":"2027-01-01T23:10:29+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109132",
+"text":"🏍 Одещина: реактивний БпЛА курсом на Затоку з акваторії Чорного моря"
+},
+{
+"t":"2027-01-01T23:12:13+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109133",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2027-01-01T23:12:13+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109133",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }

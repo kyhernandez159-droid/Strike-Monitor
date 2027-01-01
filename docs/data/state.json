@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221139,
-"operatyvnohlep":252657,
+"eyes_everywhere_ua":221146,
+"operatyvnohlep":252661,
 "info_zp":181415,
 "suspilnezaporizhzhya":67028,
 "yuzhny_front_ZOV":29297,
-"kpszsu":109131,
-"suspilnenews":82044,
+"kpszsu":109133,
+"suspilnenews":82052,
 "astrapress":135507,
 "zoda_gov_ua":70555,
 "synegubov":29050,
@@ -24,7 +24,7 @@
 "gusev_36":8357,
 "exilenova_plus":36641,
 "bazabazon":52147,
-"shot_shot":103814,
+"shot_shot":103817,
 "suspilne_kharkiv":109705,
 "kharkivlife":164333,
 "ihor_terekhov":5256,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120874,
 "vilkul":19346,
 "suspilneodesa":85325,
-"odesa_infoo":85844,
+"odesa_infoo":85861,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50186,
 "suspilnemykolaiv":81606,
@@ -58,10 +58,10 @@
 "DeepStateUA":24362,
 "ssternenko":68012,
 "butusovplus":35970,
-"rybar":85799,
+"rybar":85800,
 "dva_majors":104222,
 "wargonzo":39445,
-"voenacher":100151,
+"voenacher":100152,
 "Brigada_VARYAG":627,
 "sashakots":66789
 },
@@ -419,8 +419,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T23:10:19Z",
-"errors":[],
+"last_run":"2027-01-01T23:15:37Z",
+"errors":[
+"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
+],
 "firms_last":"2027-01-01T22:15:33Z",
 "archive_queue":[],
 "archived":{
@@ -1152,7 +1154,7 @@
 "suspilne.media":1472666
 },
 "frontline_last":"2027-01-01T18:30:23Z",
-"geoconfirmed_last":"2027-01-01T21:10:37Z",
+"geoconfirmed_last":"2027-01-01T23:15:37Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2027-01-01T14:00:00-05:00",
 "digest_last_sent":"2027-01-01T19:00:25Z",
