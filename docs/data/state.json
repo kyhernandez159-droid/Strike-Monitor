@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220925,
-"operatyvnohlep":252505,
+"eyes_everywhere_ua":220927,
+"operatyvnohlep":252506,
 "info_zp":181395,
 "suspilnezaporizhzhya":67019,
 "yuzhny_front_ZOV":29296,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T18:46:21Z",
+"last_t":"2027-01-01T18:56:46Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -83,6 +83,7 @@
 "eyes_everywhere_ua/220881/zaporizhzhia",
 "eyes_everywhere_ua/220894/zaporizhzhia",
 "eyes_everywhere_ua/220918/zaporizhzhia",
+"eyes_everywhere_ua/220926/zaporizhzhia",
 "info_zp/181320/zaporizhzhia",
 "info_zp/181329/zaporizhzhia",
 "info_zp/181331/zaporizhzhia",
@@ -410,7 +411,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T18:55:15Z",
+"last_run":"2027-01-01T18:58:33Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],

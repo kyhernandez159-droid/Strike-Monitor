@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T18:55:15Z",
+"updated":"2027-01-01T18:58:33Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T18:55:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248563",
-"text":"Канівське/Мар'ївка також уважно по FPV"
 },
 {
 "t":"2026-12-25T19:03:06+00:00",
@@ -74413,6 +74399,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252505",
 "text":"FPV на Космос з півдня"
+},
+{
+"t":"2027-01-01T18:57:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220927",
+"text":"Зелений фпв"
+},
+{
+"t":"2027-01-01T18:56:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252506",
+"text":"FPV в районі Запоріжжя-1"
 }
 ]
 }
