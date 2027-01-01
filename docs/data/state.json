@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221146,
-"operatyvnohlep":252661,
+"eyes_everywhere_ua":221156,
+"operatyvnohlep":252669,
 "info_zp":181415,
 "suspilnezaporizhzhya":67028,
 "yuzhny_front_ZOV":29297,
@@ -14,14 +14,14 @@
 "odeskaODA":23486,
 "VA_Kyiv":23821,
 "chernigivskaODA":33555,
-"khersonskaODA":74626,
+"khersonskaODA":74627,
 "dsns_telegram":84524,
 "Ukrenergo":5805,
 "truexanewsua":151454,
 "monitorwarr":44621,
 "mod_russia":70483,
 "opershtab23":17376,
-"gusev_36":8357,
+"gusev_36":8359,
 "exilenova_plus":36641,
 "bazabazon":52147,
 "shot_shot":103817,
@@ -32,14 +32,14 @@
 "dnepr_operativ":120874,
 "vilkul":19346,
 "suspilneodesa":85325,
-"odesa_infoo":85861,
+"odesa_infoo":85863,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50186,
 "suspilnemykolaiv":81606,
 "suspilnepoltava":57224,
 "poltavskaODA":80377,
 "suspilnecherkasy":78714,
-"suspilnekherson":86026,
+"suspilnekherson":86027,
 "suspilnelviv":31094,
 "belgorod01":107240,
 "kurskadm":114936,
@@ -419,11 +419,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T23:15:37Z",
+"last_run":"2027-01-01T23:20:18Z",
 "errors":[
-"FIRMS: <urlopen error [Errno 101] Network is unreachable>"
+"suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2027-01-01T22:15:33Z",
+"firms_last":"2027-01-01T23:20:18Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
