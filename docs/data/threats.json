@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T22:30:23Z",
+"updated":"2027-01-01T22:35:34Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10332,62 +10332,6 @@
 ],
 "url":"https://t.me/kpszsu/107465",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-25T22:30:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107467",
-"text":"🏍 Реактивний БпЛА курсом на Запоріжжя зі сходу."
-},
-{
-"t":"2026-12-25T22:32:46+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107468",
-"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Олександрівку."
-},
-{
-"t":"2026-12-25T22:34:14+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107470",
-"text":"🏍 Житомирщина: Реактивні БпЛА курсом на Малин/Чоповичі."
-},
-{
-"t":"2026-12-25T22:35:31+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107471",
-"text":"🏍 Харківщина: Реактивні БпЛА курсом на Сахновщину/Зачепилівку."
 },
 {
 "t":"2026-12-25T22:43:02+00:00",
@@ -74970,6 +74914,94 @@
 ],
 "url":"https://t.me/operatyvnohlep/252605",
 "text":"КАБи впали \n\nПрикриття відлетіло в акваторію"
+},
+{
+"t":"2027-01-01T22:31:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221080",
+"text":"Реактивний через Зелене на Річпорт"
+},
+{
+"t":"2027-01-01T22:32:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221081",
+"text":"Реактивний на Великий Луг"
+},
+{
+"t":"2027-01-01T22:35:00+00:00",
+"region":"Luhansk",
+"country":"UA",
+"city":null,
+"lat":48.8,
+"lon":39.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221084",
+"text":"2 нових реактивних з Луганщини рухаються по ТОТ Донеччині на Запорізьку обл."
+},
+{
+"t":"2027-01-01T22:35:00+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221084",
+"text":"2 нових реактивних з Луганщини рухаються по ТОТ Донеччині на Запорізьку обл."
+},
+{
+"t":"2027-01-01T22:35:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221084",
+"text":"2 нових реактивних з Луганщини рухаються по ТОТ Донеччині на Запорізьку обл."
+},
+{
+"t":"2027-01-01T22:30:56+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":null,
+"lat":51.0,
+"lon":40.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8355",
+"text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
+},
+{
+"t":"2027-01-01T22:32:28+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8356",
+"text":"Внимание! Богучарский, Кантемировский и Россошанский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в п"
 }
 ]
 }
