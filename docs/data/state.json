@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220799,
-"operatyvnohlep":252410,
+"eyes_everywhere_ua":220800,
+"operatyvnohlep":252411,
 "info_zp":181320,
 "suspilnezaporizhzhya":67002,
 "yuzhny_front_ZOV":29269,
@@ -59,7 +59,7 @@
 "ssternenko":67987,
 "butusovplus":35947,
 "rybar":85780,
-"dva_majors":104182,
+"dva_majors":104184,
 "wargonzo":39438,
 "voenacher":100141,
 "Brigada_VARYAG":623,
@@ -68,14 +68,15 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T01:30:30Z",
+"last_t":"2027-01-01T03:18:48Z",
 "major":false,
 "why":[],
 "event_ids":[
 "eyes_everywhere_ua/220773/zaporizhzhia",
 "info_zp/181320/zaporizhzhia",
 "operatyvnohlep/252371/zaporizhzhia",
-"operatyvnohlep/252379/zaporizhzhia"
+"operatyvnohlep/252379/zaporizhzhia",
+"operatyvnohlep/252411/zaporizhzhia"
 ],
 "alerted_at":"2027-01-01T01:00:25Z",
 "updates_sent":[]
@@ -389,8 +390,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T03:15:38Z",
-"errors":[],
+"last_run":"2027-01-01T03:20:23Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T02:35:15Z",
 "archive_queue":[],
 "archived":{
