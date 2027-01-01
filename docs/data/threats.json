@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:00:26Z",
+"updated":"2027-01-01T10:05:15Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -73967,6 +73967,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252457",
 "text":"Ця падла могла скинули FPV. Дивіться уважно!"
+},
+{
+"t":"2027-01-01T10:00:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252458",
+"text":"Лежине – уважно по FPV"
 }
 ]
 }
