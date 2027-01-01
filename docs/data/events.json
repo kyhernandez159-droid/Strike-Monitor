@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T12:10:20Z",
+"updated":"2027-01-01T12:15:16Z",
 "events":[
 {
 "id":"info_zp/176428/zaporizhzhia",
@@ -139567,7 +139567,7 @@
 "text":"🛡️Оборона Запоріжжя - наш безумовний пріоритет.\n\nМайже 8,5 мільярда гривень за три роки Запорізька область спрямувала на оснащення Сил безпеки і оборони України.\n\nУ 2024 році разом із громадами регіону створили спільний оборонний фонд. Відтоді забезпечили технікою та обладнанням понад 300 підрозділів.\n\nПередали:\n✔️ майже 100 000 безпілотників для розвідки та знищення ворожих цілей у небі, на фронт",
 "role":"official",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/oKd335kAvY-G5Ux5pATJ52sHOH9ZlB4wPLPE5TEqsE514cJKTWs8hsZs_aJQtVLiFWGMQdMmS9VxFjvyviNF-WUoWQgCb-YoUk01SPbdRr-bCF4mw6l0R2slYrrjKU0qFSE57X8trhqZD8Gb9uRPYCsAe-z_ggx5B9cojQGBITrZBy091ABL2hVg9GDh1MP-qhgj71AW0p8ZDKlZ8bva3W7d90YCX42ygVyOik0IML4vcP0BWVNsbivZEwUsaZJVVMiI1f7y71cYde3nZYMY9DqkzylaS9uJMSz0-Nqp9VQ1vylXKx28_oQmlJ9f3NDupEtWQ1fxqx8UNeeXn1HJpA"
+"thumb":"https://cdn4.telesco.pe/file/NAWmcAQ_UuHhyjPU5Sqsnk2llT96r5zhDOPeG8YbC1JE3hMjmgjc-GNIAxz-pWqGfpLhQ60MyEDqQewOFMfC6chYkzpcArP1LfvUIP4w2CI8YOymFWKTyrYOEROYNFvpdxxyTHBGoh8hUaozhp1Xa8kkzCu0cFMI0gNTOD6vjQOrPKM0VXrtuh9NtZG5zEBqJcCElt1FuafgJs9PGIFlRyI8qkP-kJVTRpSNARJuBFcgr-bXKuAoVwM2p74PdE15dorFWj1vIQLHjLmc1NkvebI9K5-D1ctUv7lSXaZFZolVuOd_OZc5hMC-XaUxikBYSKzwv04FpxbVOFZSoNmYYg"
 },
 {
 "ch":"eyes_everywhere_ua",
@@ -142273,6 +142273,38 @@
 "role":"local",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/JzpEVaVIaSfhj3lFOHVHf946pYLQBed9_VxSxog7e63DYD-GPSAyMSBUi2HW9bt7FPTWH5X_NHtR8bVev4hlMLgPg4BqxVfUHx4zbmAKkz8giZwOIGrPIJy3TAQ3SfS-JcW_DKcRZrbQK30Znp--6V-5Xo4lCzgBmdptYO6tAoGYvTsZF4zbMBIlXmHc-AmgiScJcOQdF2sdxsmAmBJ-2bl3H6cfto8qXvL3D-9hENlYwBMF6pYiFpnR74xyqkKG63rX92_FdhSuZPpiVUnreSu9rXFEehCZUA8xuY5MvlcYzxMHcYP74CeHQTetj8e3El-R9pM-MpMxUGbWi15JFA"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/252475/zaporizhzhia",
+"first_t":"2027-01-01T12:13:01+00:00",
+"last_t":"2027-01-01T12:13:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[
+"civilian"
+],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":252475,
+"t":"2027-01-01T12:13:01+00:00",
+"url":"https://t.me/operatyvnohlep/252475",
+"text":"На Пісках влучання FPV в дитячий майданчик, без постраждалих, на щастя \n\nЩе FPV на Дослідну",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,

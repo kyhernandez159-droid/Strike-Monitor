@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220881,
-"operatyvnohlep":252474,
+"eyes_everywhere_ua":220882,
+"operatyvnohlep":252475,
 "info_zp":181360,
 "suspilnezaporizhzhya":67015,
 "yuzhny_front_ZOV":29280,
@@ -25,8 +25,8 @@
 "exilenova_plus":36635,
 "bazabazon":52142,
 "shot_shot":103805,
-"suspilne_kharkiv":109684,
-"kharkivlife":164314,
+"suspilne_kharkiv":109685,
+"kharkivlife":164315,
 "ihor_terekhov":5256,
 "suspilnednipro":76356,
 "dnepr_operativ":120861,
@@ -41,7 +41,7 @@
 "suspilnecherkasy":78698,
 "suspilnekherson":86018,
 "suspilnelviv":31087,
-"belgorod01":107222,
+"belgorod01":107223,
 "kurskadm":114925,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5845,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46319,
 "VadymFilashkin":20467,
 "suspilnedonbas":48270,
-"vchasnoua":167350,
+"vchasnoua":167354,
 "kirovohradskaODA":55383,
 "robert_magyar":3104,
 "usf_army":2760,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T12:07:32Z",
+"last_t":"2027-01-01T12:13:01Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -90,7 +90,8 @@
 "operatyvnohlep/252430/zaporizhzhia",
 "operatyvnohlep/252441/zaporizhzhia",
 "operatyvnohlep/252465/zaporizhzhia",
-"operatyvnohlep/252474/zaporizhzhia"
+"operatyvnohlep/252474/zaporizhzhia",
+"operatyvnohlep/252475/zaporizhzhia"
 ],
 "alerted_at":"2027-01-01T01:00:25Z",
 "updates_sent":[
@@ -402,7 +403,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T12:10:20Z",
+"last_run":"2027-01-01T12:15:16Z",
 "errors":[],
 "firms_last":"2027-01-01T11:50:41Z",
 "archive_queue":[],
