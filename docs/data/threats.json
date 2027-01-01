@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:40:18Z",
+"updated":"2027-01-01T23:45:19Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10488,30 +10488,6 @@
 "text":"Пуск КАБ з Гуляйпільшіни на Тернувате/Новомиколаївку"
 },
 {
-"t":"2026-12-25T23:42:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216591",
-"text":"Реактивний завертає на Ясну Поляну"
-},
-{
-"t":"2026-12-25T23:44:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216595",
-"text":"Реактивний на Новоіванівку"
-},
-{
 "t":"2026-12-25T23:42:47+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10524,76 +10500,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248733",
 "text":"КАБи на Новомиколаївку/сусідів \n\n⚠️ На Ясну Поляну"
-},
-{
-"t":"2026-12-25T23:41:59+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107492",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Ріпки/Славутич, курсом на Київщину."
-},
-{
-"t":"2026-12-25T23:41:59+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107492",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Ріпки/Славутич, курсом на Київщину."
-},
-{
-"t":"2026-12-25T23:43:09+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107493",
-"text":"🏍 Реактивні БпЛА на півночі Київщини, курсом на Житомирщину (Малин, Чоповичі)."
-},
-{
-"t":"2026-12-25T23:43:09+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107493",
-"text":"🏍 Реактивні БпЛА на півночі Київщини, курсом на Житомирщину (Малин, Чоповичі)."
-},
-{
-"t":"2026-12-25T23:43:43+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107494",
-"text":"🏍 Кіровоградщина: Реактивний БпЛА курсом на Новомиргород."
 },
 {
 "t":"2026-12-25T23:44:32+00:00",
@@ -74964,6 +74870,44 @@
 ],
 "url":"https://t.me/gusev_36/8360",
 "text":"Внимание! Лискинский и Острогожский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдит"
+},
+{
+"t":"2027-01-01T23:40:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221184",
+"text":"Реактивний з ТОТ на Таврійське"
+},
+{
+"t":"2027-01-01T23:40:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221185",
+"text":"Гучно в одному з районів місто, попередньо від ФПВ"
+},
+{
+"t":"2027-01-01T23:41:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221186",
+"text":"Реактивний далі на Новоолександрівку"
 }
 ]
 }
