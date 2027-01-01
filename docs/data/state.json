@@ -14,7 +14,7 @@
 "odeskaODA":23486,
 "VA_Kyiv":23816,
 "chernigivskaODA":33555,
-"khersonskaODA":74615,
+"khersonskaODA":74623,
 "dsns_telegram":84501,
 "Ukrenergo":5804,
 "truexanewsua":151441,
@@ -53,16 +53,16 @@
 "vchasnoua":167358,
 "kirovohradskaODA":55383,
 "robert_magyar":3104,
-"usf_army":2760,
+"usf_army":2761,
 "ab3army":7792,
 "DeepStateUA":24359,
-"ssternenko":67998,
+"ssternenko":67999,
 "butusovplus":35959,
 "rybar":85795,
-"dva_majors":104207,
+"dva_majors":104208,
 "wargonzo":39442,
 "voenacher":100145,
-"Brigada_VARYAG":626,
+"Brigada_VARYAG":627,
 "sashakots":66782
 },
 "series":{
@@ -407,7 +407,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T14:00:26Z",
+"last_run":"2027-01-01T14:05:16Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],

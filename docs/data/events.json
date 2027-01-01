@@ -1,70 +1,6 @@
 {
-"updated":"2027-01-01T14:00:26Z",
+"updated":"2027-01-01T14:05:16Z",
 "events":[
-{
-"id":"suspilnezaporizhzhya/65486/zaporizhzhia",
-"first_t":"2026-12-02T14:03:33+00:00",
-"last_t":"2026-12-02T14:04:48+00:00",
-"place_key":"zaporizhzhia",
-"city":"Zaporizhzhia",
-"region":"Zaporizhzhia",
-"country":"UA",
-"lat":47.838,
-"lon":35.139,
-"targets":[
-"residential"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"suspilnezaporizhzhya",
-"id":65486,
-"t":"2026-12-02T14:03:33+00:00",
-"url":"https://t.me/suspilnezaporizhzhya/65486",
-"text":"До трьох зросла кількість постраждалих внаслідок російського авіаудару по Шевченківському району Запоріжжя, серед них — дитина, повідомили в ДСНС.",
-"role":"local",
-"media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/NjI_Z1xmUl6SWe19x8w7SnySoeGsW7KPevj0_UMfjsZ5iKQ-8pkNaaGHgfu8cp3biRKAWnsG5_AYhzMpG7MMY1ACTlfzG6JFC4oqxpDV1pbnkrS6numxWuWQUgI_e34JgzlsdOoUjvGEjOK8429mrlDM9xwimIeM1MCvlx2O8VW4W5k6cEUN74bZv1SvDN_otvzt-iCqw2Ti5DVuOWW2jBE7vKkSR3e79y7XWtc1fJkKgP8sEJDWsDm8F3HWcCfsum1spbHdGOHvhP9zC6wp5Y6C5Yh1K6a-sXqkfpA19uqPTcM59SI_RGCRoXz9b0nZ26_Of-Kmj3i5r084kYTGVA.jpg"
-},
-{
-"ch":"info_zp",
-"id":176460,
-"t":"2026-12-02T14:07:13+00:00",
-"url":"https://t.me/info_zp/176460",
-"text":"❗️Наслідки ранкового удару по місту троє людей постраждали, серед них — дитина\n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
-"role":"local",
-"media":"video",
-"thumb":"https://cdn4.telesco.pe/file/Wov4Uyvqv_lLOR269xEy-iLCT8Stj9hCz8g5SmX2uoujhdiDqwLDC1s7diCIQ6cTDv_yGi1mwi4q3zqa4THCG8ptwdQ7NafeMAkb_UI2CYvdYxc9IfWhBQzuamDMLMtK6tWvNtbcBZUQht34XCjxN-lm32MEgQ-Bzg_z-KY9DUYRPiS9WCAPbf12A2oAUYpsFHvV_YNJcxJ35M9E5dPlvZBSaIUYRLpF19DJ5bkKuPXVWtuby-e3eWqAOdRptU8oLu6liyVO6YPJxmQOvRKw3SfKaIKZd-s8A_GYHxx3__1zU0tlBeO9xE_w877fjnYT-2ErqZX8EKCo3f3jMpLZqQ.jpg",
-"followup":true
-},
-{
-"ch":"ivan_fedorov_zp",
-"id":49343,
-"t":"2026-12-02T14:13:36+00:00",
-"url":"https://t.me/ivan_fedorov_zp/49343",
-"text":"❗️Наслідки ворожої атаки на Запоріжжя. \n\nЗруйновано багатоповерховий житловий будинок. Понівечені прилеглі будинки. \n\n❗️Всі, хто потребує допомоги, можуть звернутися: \n\n📲міський кол-центр: \n15-80\n(050) 414 15 80\n(067) 656 15 80\n\n📲 гаряча лінія Запорізької ОДА: евакуація та допомога постраждалим від ворожих атак \n+38 0800 331 630\n\nℹ️ Детальніша інформація про можливість отримання допомоги ТУТ.",
-"role":"official",
-"media":"video",
-"thumb":"https://cdn4.telesco.pe/file/gypffs5JicKMFrmKafAoPKc5HddnIspC3QhIgjiXtUW4TopC7bNCfJQNPJkzXOtSwb-AYoEIhglu6MFuSIpDqNBkIu9C0gBCAznkvYbozMrqScPAdNhjWK_JVQ-knhtXpL356rhp4ao4l9cQL9igSDjljzzCM7xIBhV9ZcA3Bz-XfkwGMUbjinLW0g7NFG2f03Xw_jkS-Wtr_7D_DF4HZ7IRODM123Yk9axzAhavOaexlsttOcl5oNWTZQqafM2MFIoLvIfmX0wBn9w67mC-mcyAT5eB2BPlz2-Vz7z6SJTGDr3LLnqKv1LUN5T1FKe5VCAJ8iTp8LeeqbZ-lG6TeA",
-"followup":true
-}
-],
-"district":"Shevchenkivskyi",
-"followups":2,
-"confirm":{
-"official":[
-"ivan_fedorov_zp",
-"zoda_gov_ua"
-],
-"sources":4
-},
-"loc":{
-"precision":"district",
-"name":"Шевченківський район",
-"lat":47.8453,
-"lon":35.2653
-}
-},
 {
 "id":"dnepr_operativ/119026/samara",
 "first_t":"2026-12-02T14:22:23+00:00",
@@ -141977,7 +141913,7 @@
 "text":"😨У Дарницькому районі Києва, імовірно, вибухнула граната, відомо про 3 поранених, повідомили у поліції\n\nВибух стався поблизу житлового будинку на вулиці Здолбунівській. \n\nНа місці працюють слідчі та вибухотехніки. Обставини події встановлюють.\n\nПідписатись  | Сайт | Facebook | Instagram | Надіслати новину",
 "role":"regional",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/I1JwEJsFI6Wlx_zb9DXwSGblWMgjkLpEcHbvZ1VcdplwWaylQIbBS6nEEnDKgoFVE566T-8B8cXgQZj89BrwQtHW6KJQWigrBJU22Myuc7UixkcAga2UOUvPutbXdMwA4mFBK0bvymq3bpnWv59YUnOVgdZ3cbJtlK2f1hGjldwOxqpJdPNbpECebD08lYT412aL7-p-Yzij-_JxlXLxCpOFA0TZQe_S2La_FgHlh9muDkOabgOQHPRnMLpRqM3duJkkf-W4NvgfeOoYk_oFOGKaFtVDS8g53WG39Ljvv0zcYrfqMlp9NDT8Tk5ByKz0Ri-MtoH-0BLWu1bvCC75MA",
+"thumb":"https://cdn4.telesco.pe/file/FSiO6mbQ0HcztvAt8yeDowYnNI_yW7BjHEp2lzPSl1Q4Jt6onOlImKgVQgCDtJyQEXMvjICTNE24XUhkMtk6icZlsfu-gFrKghBu1mmyZ1FeW0fh1lfhaADLqDEZEi6L_4oxCR3EAkB5OXxCL5Ji67GvQoEFlIZGQ936ygurkLAJkMw_uoFmG4ArLfKQIHe2JYFNu88nZoyOGY4Z5ycke8I2wna_Yc6MRr7GglmOU3WPjs67sTvdXc8O66HurAPNakqCRFag9faXmmAL4yHxh6wI98p2cdVmimvREAQcHBlc1oN6d9eWZgiW7kUXvxUMpDZ_n0oPKp8n0p2hEmEaOA",
 "loc":{
 "precision":"district",
 "name":"Дарницький район",
