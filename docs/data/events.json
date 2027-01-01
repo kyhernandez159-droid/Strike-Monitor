@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T08:20:18Z",
+"updated":"2027-01-01T08:25:15Z",
 "events":[
 {
 "id":"suspilnezaporizhzhya/65460/zaporizhzhia",
@@ -62,56 +62,6 @@
 "name":"Шевченківський район",
 "lat":47.8453,
 "lon":35.2653
-}
-},
-{
-"id":"kharkivlife/162182/kharkiv",
-"first_t":"2026-12-02T08:15:17+00:00",
-"last_t":"2026-12-02T08:24:02+00:00",
-"place_key":"kharkiv",
-"city":"Kharkiv",
-"region":"Kharkiv",
-"country":"UA",
-"lat":49.993,
-"lon":36.23,
-"targets":[
-"transport"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"kharkivlife",
-"id":162182,
-"t":"2026-12-02T08:15:17+00:00",
-"url":"https://t.me/kharkivlife/162182",
-"text":"Ворог вдарив по автовокзалу. За попередньою інформацією, є загиблі та поранені.\n\n🤫 маєте власні кадри - чекаємо в нашому боті @kharkiv_lifebot ✨\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
-"role":"local",
-"media":null,
-"thumb":null
-},
-{
-"ch":"synegubov",
-"id":28269,
-"t":"2026-12-02T08:24:02+00:00",
-"url":"https://t.me/synegubov/28269",
-"text":"❗️Попередньо, через ворожий удар по Основ'янському району загинули 6 людей. \n\nЕкстрені служби працюють на місці.",
-"role":"official",
-"media":null,
-"thumb":null
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"synegubov"
-],
-"sources":2
-},
-"loc":{
-"precision":"district",
-"name":"Основ’янський район",
-"lat":49.9229,
-"lon":36.2346
 }
 },
 {
@@ -142245,7 +142195,7 @@
 {
 "id":"dsns_telegram/84477/kyiv",
 "first_t":"2027-01-01T08:16:32+00:00",
-"last_t":"2027-01-01T08:16:32+00:00",
+"last_t":"2027-01-01T08:22:27+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -142267,6 +142217,16 @@
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/pRoKTbkMX2pH1CdhC67Xoj1NtNkd86wDPFMofS0OGVNSBkEoZXRzJDUVY0yytQ4OdgfprNx5Q5bweEzgkZ-dA0j8w71070vv-_nFevH8b_GWB1eq7Qk54hUEEctyTk5Mm9rqtQbicCzpoOm3IS95R_JVCr_gepg3c99NMQSbv3TM2AuwLEaHPYsLHw7DCQ97YD99-4khHRghbNt0UO1wI5qWtz4YwQkObb7kcTM2OkRluwKYj0km0WmqYEkNQw_Olrw8q18CWCp5OFLnOlvZQ6muMk-iqWX6GN1bqMtAb8DfNUfCuotPv9uyjTx4c4U3lGOQSKw1co0SMB1JUulMlg.jpg",
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84477"
+},
+{
+"ch":"suspilnenews",
+"id":82016,
+"t":"2027-01-01T08:22:27+00:00",
+"url":"https://t.me/suspilnenews/82016",
+"text":"У Києві троє людей, серед них двоє дітей, загинули під час пожежі у багатоповерхівці в Дарницькому районі. Ще четверо людей травмовані, повідомили у ДСНС.\n\nНа проспекті Миколи Бажана загорілася квартира на 26-му поверсі. Також загорілися електрощитові, вогонь поширився кабельними тунелями з першого до 28-го поверху. Пожежу загасили, її причину встановлюють правоохоронці.",
+"role":"national",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -142274,7 +142234,8 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 }
 ]
