@@ -40,7 +40,7 @@
 "poltavskaODA":80365,
 "suspilnecherkasy":78698,
 "suspilnekherson":86018,
-"suspilnelviv":31086,
+"suspilnelviv":31087,
 "belgorod01":107222,
 "kurskadm":114925,
 "ivan_fedorov_zp":49620,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46318,
 "VadymFilashkin":20467,
 "suspilnedonbas":48270,
-"vchasnoua":167345,
+"vchasnoua":167350,
 "kirovohradskaODA":55382,
 "robert_magyar":3104,
 "usf_army":2760,
@@ -400,8 +400,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T11:30:53Z",
-"errors":[],
+"last_run":"2027-01-01T11:35:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T10:50:18Z",
 "archive_queue":[],
 "archived":{
