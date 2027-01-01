@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220899,
-"operatyvnohlep":252482,
+"operatyvnohlep":252484,
 "info_zp":181370,
 "suspilnezaporizhzhya":67015,
 "yuzhny_front_ZOV":29287,
@@ -22,7 +22,7 @@
 "mod_russia":70478,
 "opershtab23":17376,
 "gusev_36":8354,
-"exilenova_plus":36635,
+"exilenova_plus":36636,
 "bazabazon":52142,
 "shot_shot":103805,
 "suspilne_kharkiv":109686,
@@ -42,7 +42,7 @@
 "suspilnekherson":86018,
 "suspilnelviv":31088,
 "belgorod01":107224,
-"kurskadm":114926,
+"kurskadm":114927,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5845,
 "AMK_Mapping":42885,
@@ -406,8 +406,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T13:30:37Z",
-"errors":[],
+"last_run":"2027-01-01T13:35:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T12:55:15Z",
 "archive_queue":[],
 "archived":{
@@ -1250,6 +1252,11 @@
 "ch":"dnepr_operativ",
 "t":"2027-01-01T13:20:24+00:00",
 "region":"Dnipropetrovsk"
+},
+"наканунегубернаторкурскойобластиалександрхинштейнвыезжалнаместопадениябеспилотниканаулицеорловскойвкурске30декабрявражескийбплаупалнатеррито":{
+"ch":"kurskadm",
+"t":"2027-01-01T13:31:30+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,

@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T13:30:37Z",
+"updated":"2027-01-01T13:35:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,34 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T13:33:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216339",
-"text":"Канівське уважно по ФПВ"
-},
-{
-"t":"2026-12-25T13:34:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248533",
-"text":"FPV над Канівським"
 },
 {
 "t":"2026-12-25T14:22:06+00:00",
@@ -74273,6 +74245,20 @@
 ],
 "url":"https://t.me/suspilnedonbas/48274",
 "text":"«Доставляли у кілька етапів: спочатку пікапом, потім вона доставлялася наземним роботизованим комплексом до пілотної позиції, а звідти — до Сергіївки, де її зус"
+},
+{
+"t":"2027-01-01T13:31:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252483",
+"text":"Українка/Матвіївка – уважно по FPV"
 }
 ]
 }
