@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T20:25:35Z",
+"updated":"2027-01-01T20:30:22Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,34 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T20:26:13+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216403",
-"text":"Невстановлений БпЛА поблизу с. Широке, вилітає на Дніпропетровщину"
-},
-{
-"t":"2026-12-25T20:25:41+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248579",
-"text":"Цей не фіксується \n\nБпЛА від Ручаївки на Дніпропетровщину курсує"
 },
 {
 "t":"2026-12-25T20:32:31+00:00",
@@ -74553,6 +74525,20 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220955",
 "text":"БпЛА далі на Наталівку"
+},
+{
+"t":"2027-01-01T20:24:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220957",
+"text":"БпЛА далі на  Нововасилівка/Михайло-Лукашеве"
 }
 ]
 }
