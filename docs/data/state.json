@@ -17,7 +17,7 @@
 "khersonskaODA":74623,
 "dsns_telegram":84514,
 "Ukrenergo":5804,
-"truexanewsua":151443,
+"truexanewsua":151444,
 "monitorwarr":44617,
 "mod_russia":70479,
 "opershtab23":17376,
@@ -40,7 +40,7 @@
 "poltavskaODA":80367,
 "suspilnecherkasy":78706,
 "suspilnekherson":86018,
-"suspilnelviv":31091,
+"suspilnelviv":31093,
 "belgorod01":107231,
 "kurskadm":114927,
 "ivan_fedorov_zp":49620,
@@ -408,8 +408,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T15:40:37Z",
-"errors":[],
+"last_run":"2027-01-01T15:45:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T15:00:26Z",
 "archive_queue":[],
 "archived":{
