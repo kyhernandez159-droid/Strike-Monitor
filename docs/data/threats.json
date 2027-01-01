@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:30:43Z",
+"updated":"2027-01-01T21:35:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,46 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T21:31:21+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216408",
-"text":"Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-25T21:33:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216409",
-"text":"БпЛА від Лежине на Карʼєри"
-},
-{
-"t":"2026-12-25T21:33:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248589",
-"text":"Невідомий БпЛА з півдня на кар'єри"
 },
 {
 "t":"2026-12-25T21:41:38+00:00",
@@ -75027,6 +74987,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220979",
 "text":"Акустика ФПВ на Хортицьком, уважно"
+},
+{
+"t":"2027-01-01T21:30:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220981",
+"text":"БпЛА кружляє над Аеропортом"
+},
+{
+"t":"2027-01-01T21:33:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252546",
+"text":"Кружляє тут \n\nЩе FPV над Дослідною"
 }
 ]
 }
