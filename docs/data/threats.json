@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T22:25:16Z",
+"updated":"2027-01-01T22:30:23Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10332,20 +10332,6 @@
 ],
 "url":"https://t.me/kpszsu/107465",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-25T22:29:08+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107466",
-"text":"🏍 Київщина: Реактивні БпЛА курсом на Іванків."
 },
 {
 "t":"2026-12-25T22:30:40+00:00",
@@ -74956,6 +74942,34 @@
 ],
 "url":"https://t.me/kpszsu/109126",
 "text":"🏍 Чернігівщина: Реактивний БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2027-01-01T22:25:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221070",
+"text":"КАБи підлітають до Комишувахи, знижуються"
+},
+{
+"t":"2027-01-01T22:28:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252605",
+"text":"КАБи впали \n\nПрикриття відлетіло в акваторію"
 }
 ]
 }
