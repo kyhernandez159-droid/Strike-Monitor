@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T09:15:18Z",
+"updated":"2027-01-01T09:20:32Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T09:20:26+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Kryvyi Rih",
-"lat":47.91,
-"lon":33.391,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vilkul/19235",
-"text":"З ТЕПЛОМ СЕРДЕЦЬ УСІЄЇ КРИВОРІЗЬКОЇ ГРОМАДИ\n\nВідвідав Захисників й Захисниць, які проходять лікування та реабілітацію у Кривому Розі, привітав зі святами, перед"
 },
 {
 "t":"2026-12-25T10:26:34+00:00",
@@ -73757,6 +73743,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252447",
 "text":"Вільнянськ – уважно по FPV"
+},
+{
+"t":"2027-01-01T09:14:40+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/chernigivskaODA/33555",
+"text":"Дякую вартовим неба за наш 2026-й. Українські захисники професійно знищували російські дрони над Чернігівщиною. Еволюціонували технології і вправність. Наші обо"
 }
 ]
 }
