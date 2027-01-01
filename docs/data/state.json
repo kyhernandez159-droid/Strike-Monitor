@@ -42,7 +42,7 @@
 "suspilnekherson":86016,
 "suspilnelviv":31079,
 "belgorod01":107216,
-"kurskadm":114924,
+"kurskadm":114925,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5842,
 "AMK_Mapping":42867,
@@ -395,7 +395,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T06:35:16Z",
+"last_run":"2027-01-01T06:40:20Z",
 "errors":[],
 "firms_last":"2027-01-01T05:45:38Z",
 "archive_queue":[],
@@ -1274,6 +1274,11 @@
 "ch":"info_zp",
 "t":"2027-01-01T06:34:01+00:00",
 "region":"Zaporizhzhia"
+},
+"александрхинштейнопубликовалсводкуобоперативнойобстановкевкурскойобластизапрошедшиесуткивсеговпериодс090031декабрядо09001январясбито10вражес":{
+"ch":"kurskadm",
+"t":"2027-01-01T06:39:14+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,
