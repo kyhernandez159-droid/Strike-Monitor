@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:25:17Z",
+"updated":"2027-01-01T21:30:43Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T21:25:31+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248588",
-"text":"Реактивний БпЛА ⚠️ вилетів з Донецька в курсом до Запорізької області"
 },
 {
 "t":"2026-12-25T21:31:21+00:00",
@@ -74971,6 +74957,76 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109705",
 "text":"Ударні БпЛА курсом на Барвінкове — Повітряні сили"
+},
+{
+"t":"2027-01-01T21:25:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220974",
+"text":"БпЛА на Леванського"
+},
+{
+"t":"2027-01-01T21:25:54+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220976",
+"text":"БпЛА далі на Аеропорт/Наталівку"
+},
+{
+"t":"2027-01-01T21:26:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220977",
+"text":"БпЛА робить коло на Карʼєри"
+},
+{
+"t":"2027-01-01T21:27:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220978",
+"text":"БпЛА завертає на Аеропорт/Наталівку"
+},
+{
+"t":"2027-01-01T21:28:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220979",
+"text":"Акустика ФПВ на Хортицьком, уважно"
 }
 ]
 }
