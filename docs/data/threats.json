@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:55:16Z",
+"updated":"2027-01-01T11:00:27Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -74189,6 +74189,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252466",
 "text":"Ще «Молнія» над Матвіївкою Вилізла"
+},
+{
+"t":"2027-01-01T10:55:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252468",
+"text":"БпЛА «Молнія» на Кушугум та Аеропорт"
+},
+{
+"t":"2027-01-01T10:55:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252469",
+"text":"Нижня Хортиця – уважно по FPV"
 }
 ]
 }
