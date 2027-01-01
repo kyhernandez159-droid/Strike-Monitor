@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:45:19Z",
+"updated":"2027-01-01T23:50:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10542,32 +10542,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216596",
 "text":"КАБи на Підгірне/Зелений Гай"
-},
-{
-"t":"2026-12-25T23:48:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216600",
-"text":"Реактивний на Михайло-Лукашеве"
-},
-{
-"t":"2026-12-25T23:46:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248736",
-"text":"КАБи впали"
 },
 {
 "t":"2026-12-25T23:54:39+00:00",
@@ -74908,6 +74882,72 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221186",
 "text":"Реактивний далі на Новоолександрівку"
+},
+{
+"t":"2027-01-01T23:45:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221190",
+"text":"Реактивний на Українку"
+},
+{
+"t":"2027-01-01T23:47:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221194",
+"text":"Гучно в області, попередньо від ФПВ"
+},
+{
+"t":"2027-01-01T23:47:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221195",
+"text":"Реактивний далі на Юліївку"
+},
+{
+"t":"2027-01-01T23:47:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252695",
+"text":"Гучно від FPV у південних районах Запоріжжя"
+},
+{
+"t":"2027-01-01T23:48:14+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/suspilnepoltava/57225",
+"text":"Трамп підтвердив атаку Сполучених Штатів по Ірану. За його словами, американські військові застосували ракети, авіацію та безпілотні літальні апарати. \n\nУ своєм"
 }
 ]
 }
