@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220825,
-"operatyvnohlep":252433,
+"operatyvnohlep":252434,
 "info_zp":181332,
 "suspilnezaporizhzhya":67005,
 "yuzhny_front_ZOV":29270,
@@ -38,14 +38,14 @@
 "suspilnemykolaiv":81594,
 "suspilnepoltava":57212,
 "poltavskaODA":80361,
-"suspilnecherkasy":78690,
+"suspilnecherkasy":78692,
 "suspilnekherson":86018,
 "suspilnelviv":31079,
 "belgorod01":107218,
 "kurskadm":114925,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5843,
-"AMK_Mapping":42868,
+"AMK_Mapping":42869,
 "GeneralStaffZSU":43352,
 "Sumy_news_ODA":46318,
 "VadymFilashkin":20467,
@@ -56,7 +56,7 @@
 "usf_army":2760,
 "ab3army":7791,
 "DeepStateUA":24358,
-"ssternenko":67988,
+"ssternenko":67989,
 "butusovplus":35948,
 "rybar":85791,
 "dva_majors":104186,
@@ -398,8 +398,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T07:35:32Z",
-"errors":[],
+"last_run":"2027-01-01T07:40:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T06:50:15Z",
 "archive_queue":[],
 "archived":{

@@ -1,36 +1,6 @@
 {
-"updated":"2027-01-01T07:35:32Z",
+"updated":"2027-01-01T07:40:18Z",
 "events":[
-{
-"id":"info_zp/176386/zaporizhzhia",
-"first_t":"2026-12-02T07:36:01+00:00",
-"last_t":"2026-12-02T07:36:01+00:00",
-"place_key":"zaporizhzhia",
-"city":"Zaporizhzhia",
-"region":"Zaporizhzhia",
-"country":"UA",
-"lat":47.838,
-"lon":35.139,
-"targets":[],
-"weapons":[
-"glide bomb",
-"missile"
-],
-"reports":[
-{
-"ch":"info_zp",
-"id":176386,
-"t":"2026-12-02T07:36:01+00:00",
-"url":"https://t.me/info_zp/176386",
-"text":"🤬 У Запоріжжі ворог атакував об’єкти інфраструктури. Внаслідок удару КАБ поранення отримала 60-річна жінка. \n\nОкрім того, через влучання ракети «Бандероль» поранено трьох чоловіків віком 40, 43 та 51 рік, — Нацполіція. \n\nМи в 📲 WhatsApp  📲 Instagram 📲 TikTok 📲 Threads",
-"role":"local",
-"media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/BL7lrBYTPjTViXWn_bhyySsySxeCsnydDph3_XnseDOQ3IVDSKmkhtMPoKYhlwL9B1xSw0fHMrt6c60kRjqzaOQE05T6vVVIgdiwsTjStN1xhID9PQq-_cUwLQ-xGFE5nWIKx9UMpCmjyKodGGnVVqM1Q-vHfBfuL0_1nVNXYd05FiTifbxc-EejfQL9hHKWbXwEE6LnTNGlf7Ca3Ug1EpKaHxdiwoIvU7svbb9zZ_f18rz1Jc9eNBBhlLJOMIV3hyxl0kLYQ6rmuUWq-DQGCB7cndXt9ySdw3wb9Ge2Y5c9lMxZdUSdusQod52CBH3MhDqvo8IKNADqWBL2qIKCxA.jpg"
-}
-],
-"district":null,
-"confirm":{}
-},
 {
 "id":"suspilnezaporizhzhya/65460/zaporizhzhia",
 "first_t":"2026-12-02T07:53:31+00:00",
