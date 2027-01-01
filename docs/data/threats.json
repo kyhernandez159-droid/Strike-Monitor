@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T14:20:17Z",
+"updated":"2027-01-01T14:25:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T14:22:06+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248537",
-"text":"Українські військові дроном доставили новорічну ялинку до прифронтової Дружківки на Донеччині: її встановлено у центрі міста\n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-25T14:25:19+00:00",
@@ -74287,6 +74273,34 @@
 ],
 "url":"https://t.me/mod_russia/70479",
 "text":"Кулибины малого неба\n\n🎮 Специалисты Новороссийского горного соединения ВДВ круглосуточно модернизируют ударные и разведывательные беспилотники, дорабатывая кажд"
+},
+{
+"t":"2027-01-01T14:23:35+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164322",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза по БпЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2027-01-01T14:23:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164323",
+"text":"1 БпЛА на Лісне\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
