@@ -7,7 +7,7 @@
 "yuzhny_front_ZOV":29269,
 "kpszsu":109109,
 "suspilnenews":82011,
-"astrapress":135469,
+"astrapress":135470,
 "zoda_gov_ua":70554,
 "synegubov":29047,
 "dnipropetrovskaODA":34388,
@@ -17,12 +17,12 @@
 "khersonskaODA":74605,
 "dsns_telegram":84475,
 "Ukrenergo":5803,
-"truexanewsua":151425,
+"truexanewsua":151427,
 "monitorwarr":44617,
 "mod_russia":70470,
 "opershtab23":17376,
 "gusev_36":8354,
-"exilenova_plus":36631,
+"exilenova_plus":36632,
 "bazabazon":52140,
 "shot_shot":103799,
 "suspilne_kharkiv":109656,
@@ -49,8 +49,8 @@
 "GeneralStaffZSU":43351,
 "Sumy_news_ODA":46317,
 "VadymFilashkin":20465,
-"suspilnedonbas":48260,
-"vchasnoua":167321,
+"suspilnedonbas":48261,
+"vchasnoua":167322,
 "kirovohradskaODA":55377,
 "robert_magyar":3104,
 "usf_army":2760,
@@ -391,8 +391,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T06:20:39Z",
-"errors":[],
+"last_run":"2027-01-01T06:25:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T05:45:38Z",
 "archive_queue":[],
 "archived":{
