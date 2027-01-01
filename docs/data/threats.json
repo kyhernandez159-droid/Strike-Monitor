@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T22:00:26Z",
+"updated":"2027-01-01T22:05:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10208,30 +10208,6 @@
 "text":"💣 КАБи на Донеччину."
 },
 {
-"t":"2026-12-25T22:01:05+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216440",
-"text":"Реактивний Заводи/Скворцова"
-},
-{
-"t":"2026-12-25T22:02:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216443",
-"text":"Реактивний на Вільнянськ"
-},
-{
 "t":"2026-12-25T22:03:17+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10246,20 +10222,6 @@
 "text":"Пуск КАБ з під Пришибу на Малокатеринівку"
 },
 {
-"t":"2026-12-25T22:03:49+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216445",
-"text":"КАБ проходять ТОТ Василівку на русло в бік Запоріжжя"
-},
-{
 "t":"2026-12-25T22:03:10+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10272,132 +10234,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248613",
 "text":"Ще КАБи на Запоріжжя"
-},
-{
-"t":"2026-12-25T22:03:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/248614",
-"text":"Загроза балістики з Воронєжа"
-},
-{
-"t":"2026-12-25T22:01:39+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107451",
-"text":"🏍 Харківщина: Реактивний БпЛА курсом на Кегичівку/Берестин."
-},
-{
-"t":"2026-12-25T22:02:21+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109311",
-"text":"Реактивний БпЛА на Кегичівку/Берестин — Повітряні сили"
-},
-{
-"t":"2026-12-25T22:02:25+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kharkivlife/164003",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-25T22:04:32+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216446",
-"text":"КАБ проходять руслом повз Плавні на Канівське"
-},
-{
-"t":"2026-12-25T22:04:53+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/eyes_everywhere_ua/216447",
-"text":"Загроза балістики з Воронежа"
-},
-{
-"t":"2026-12-25T22:04:58+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":null,
-"lat":50.9,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107453",
-"text":"Балістична ракета на Сумщині, курсом на Чернігівщину."
-},
-{
-"t":"2026-12-25T22:04:58+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/kpszsu/107453",
-"text":"Балістична ракета на Сумщині, курсом на Чернігівщину."
-},
-{
-"t":"2026-12-25T22:04:43+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/truexanewsua/151118",
-"text":"Балістика на Київ.\n\nНайшвидші попередження про загрозу — тут і зараз: Оперативний Монітор 📡"
 },
 {
 "t":"2026-12-25T22:05:43+00:00",
@@ -75128,6 +74964,166 @@
 ],
 "url":"https://t.me/kpszsu/109121",
 "text":"💣 КАБи на Запорізьку область та Донеччину"
+},
+{
+"t":"2027-01-01T22:00:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221006",
+"text":"Курс КАБ - Біленьке"
+},
+{
+"t":"2027-01-01T22:00:48+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221007",
+"text":"Загальна по Реактивам: \n1 Реактивний вздовж ЛБЗ на Василівку \n1 Реактивний повз Пологи на Токмак \n1 Реактивний з Донеччини на Пологи"
+},
+{
+"t":"2027-01-01T22:01:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221008",
+"text":"КАБи підлітають до Біленького !"
+},
+{
+"t":"2027-01-01T22:01:56+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221009",
+"text":"1 Реактивний завертає на Запасне"
+},
+{
+"t":"2027-01-01T22:02:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221010",
+"text":"КАБи залітають на узбережжя Біленького, курс Марʼївка"
+},
+{
+"t":"2027-01-01T22:02:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221011",
+"text":"1 Реактивний на Одарівку"
+},
+{
+"t":"2027-01-01T22:03:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221014",
+"text":"КАБи впали"
+},
+{
+"t":"2027-01-01T22:03:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221016",
+"text":"1 Реактивний на Новоіванівку"
+},
+{
+"t":"2027-01-01T22:02:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252569",
+"text":"КАБи підлітають до Мар'ївки!"
+},
+{
+"t":"2027-01-01T22:03:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252572",
+"text":"КАБи впали в районі Мар'ївки"
+},
+{
+"t":"2027-01-01T22:03:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilnezaporizhzhya/67026",
+"text":"КАБи на Запорізьку область — Повітряні Сили ЗСУ."
+},
+{
+"t":"2027-01-01T22:05:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109122",
+"text":"🏍 Реактивний БпЛА повз Комишуваху курсом на Запоріжжя"
 }
 ]
 }
