@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T05:00:25Z",
+"updated":"2027-01-01T05:05:16Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73631,6 +73631,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252419",
 "text":"БпЛА «Молнія» курсом на НХ/Розумівку"
+},
+{
+"t":"2027-01-01T05:04:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220815",
+"text":"Акустика ФПВ Піски"
+},
+{
+"t":"2027-01-01T05:05:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252421",
+"text":"Космос (Ромакс) – уважно по FPV"
 }
 ]
 }
