@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:05:15Z",
+"updated":"2027-01-01T10:10:16Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -73981,6 +73981,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/252458",
 "text":"Лежине – уважно по FPV"
+},
+{
+"t":"2027-01-01T10:06:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220854",
+"text":"Крутиться\n\nВисока активність фпв в районі Новоолександрівки"
+},
+{
+"t":"2027-01-01T10:06:20+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220855",
+"text":"Фпв до Кушугума"
+},
+{
+"t":"2027-01-01T10:10:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220856",
+"text":"фпв над Річним в напрямку Кушугума"
 }
 ]
 }
