@@ -3,7 +3,7 @@
 "eyes_everywhere_ua":220916,
 "operatyvnohlep":252503,
 "info_zp":181390,
-"suspilnezaporizhzhya":67018,
+"suspilnezaporizhzhya":67019,
 "yuzhny_front_ZOV":29296,
 "kpszsu":109109,
 "suspilnenews":82038,
@@ -19,7 +19,7 @@
 "Ukrenergo":5805,
 "truexanewsua":151446,
 "monitorwarr":44617,
-"mod_russia":70481,
+"mod_russia":70482,
 "opershtab23":17376,
 "gusev_36":8354,
 "exilenova_plus":36640,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46319,
 "VadymFilashkin":20467,
 "suspilnedonbas":48286,
-"vchasnoua":167390,
+"vchasnoua":167399,
 "kirovohradskaODA":55383,
 "robert_magyar":3105,
 "usf_army":2761,
@@ -409,7 +409,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T18:30:23Z",
+"last_run":"2027-01-01T18:35:16Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
