@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:15:21Z",
+"updated":"2027-01-01T21:20:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -74747,6 +74747,90 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109704",
 "text":"БпЛА над Харковом — Повітряні сили"
+},
+{
+"t":"2027-01-01T21:16:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220964",
+"text":"Молнія від Григорівки на Обласну"
+},
+{
+"t":"2027-01-01T21:17:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220965",
+"text":"Молнія підлітає до Обласної"
+},
+{
+"t":"2027-01-01T21:16:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252539",
+"text":"«Молнія» з півдня на Степне/Ростуще"
+},
+{
+"t":"2027-01-01T21:18:29+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109114",
+"text":"🛵 Ударні БпЛА з Донеччини - на Харківщину, курсом на Барвінкове"
+},
+{
+"t":"2027-01-01T21:18:29+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109114",
+"text":"🛵 Ударні БпЛА з Донеччини - на Харківщину, курсом на Барвінкове"
+},
+{
+"t":"2027-01-01T21:15:23+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164333",
+"text":"БПЛА на Північну Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
