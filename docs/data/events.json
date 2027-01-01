@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T05:45:38Z",
+"updated":"2027-01-01T05:50:16Z",
 "events":[
 {
 "id":"dsns_telegram/82261/region:Chernihiv",
@@ -142068,6 +142068,34 @@
 "url":"https://t.me/operatyvnohlep/252411",
 "text":"Вибух у південному районі міста. Попередньо, від FPV",
 "role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78688/cherkasy",
+"first_t":"2027-01-01T05:49:50+00:00",
+"last_t":"2027-01-01T05:49:50+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78688,
+"t":"2027-01-01T05:49:50+00:00",
+"url":"https://t.me/suspilnecherkasy/78688",
+"text":"Під час новорічного перемир’я між Україною та Росією США зафіксували «періоди активності» на лінії фронту, однак далекобійних ударів не фіксували. Про це повідомило Європейське командування Збройних сил США у соцмережі Х.\n\nТам зазначили, що очікують від обох сторін дотримання домовленостей про припинення вогню.\n\nРаніше у Генштабі ЗСУ звітували, що станом на 20:00 31 грудня війська РФ порушили режи",
+"role":"regional",
 "media":null,
 "thumb":null
 }
