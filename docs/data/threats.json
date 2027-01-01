@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T08:15:18Z",
+"updated":"2027-01-01T08:20:18Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T08:18:57+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248508",
-"text":"Піски – уважно по FPV"
 },
 {
 "t":"2026-12-25T08:44:15+00:00",
@@ -73702,6 +73688,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252437",
 "text":"Загроза FPV на Пісках та Космосі досі актуальна!"
+},
+{
+"t":"2027-01-01T08:18:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220829",
+"text":"Молнія Степне"
+},
+{
+"t":"2027-01-01T08:19:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252439",
+"text":"Степне/Ростуще – БпЛА «Молнія»"
 }
 ]
 }

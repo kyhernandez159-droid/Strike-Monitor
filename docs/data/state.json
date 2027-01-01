@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220828,
-"operatyvnohlep":252438,
-"info_zp":181336,
+"eyes_everywhere_ua":220829,
+"operatyvnohlep":252439,
+"info_zp":181337,
 "suspilnezaporizhzhya":67005,
 "yuzhny_front_ZOV":29271,
 "kpszsu":109109,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23816,
 "chernigivskaODA":33554,
 "khersonskaODA":74607,
-"dsns_telegram":84476,
+"dsns_telegram":84477,
 "Ukrenergo":5803,
 "truexanewsua":151430,
 "monitorwarr":44617,
@@ -34,9 +34,9 @@
 "suspilneodesa":85305,
 "odesa_infoo":85805,
 "vitaliy_klitschko":8597,
-"suspilnesumy":50172,
-"suspilnemykolaiv":81595,
-"suspilnepoltava":57212,
+"suspilnesumy":50173,
+"suspilnemykolaiv":81596,
+"suspilnepoltava":57213,
 "poltavskaODA":80362,
 "suspilnecherkasy":78693,
 "suspilnekherson":86018,
@@ -221,19 +221,16 @@
 "updates_sent":[]
 },
 "UA|Kyiv city":{
-"first_t":"2026-12-30T13:28:48+00:00",
-"last_t":"2026-12-30T16:45:29Z",
-"major":false,
-"why":[],
-"event_ids":[
-"VA_Kyiv/23783/kyiv",
-"astrapress/135361/kyiv",
-"operatyvnohlep/251797/kyiv",
-"truexanewsua/151340/kyiv",
-"truexanewsua/151349/kyiv",
-"truexanewsua/151354/kyiv"
+"first_t":"2027-01-01T08:16:32+00:00",
+"last_t":"2027-01-01T08:16:32Z",
+"major":true,
+"why":[
+"deaths reported"
 ],
-"alerted_at":"2026-12-30T13:50:23Z",
+"event_ids":[
+"dsns_telegram/84477/kyiv"
+],
+"alerted_at":"2027-01-01T08:20:18Z",
 "updates_sent":[]
 },
 "UA|Kirovohrad":{
@@ -398,7 +395,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T08:15:18Z",
+"last_run":"2027-01-01T08:20:18Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1122,7 +1119,8 @@
 "https://suspilne.media/zaporizhzhia/1472394-popri-ogolosene-novoricne-peremira-armia-rf-zavdala-311-udariv-po-zaporizkij-oblasti-odna-ludina-poranena/":"https://web.archive.org/web/2/https://suspilne.media/zaporizhzhia/1472394-popri-ogolosene-novoricne-peremira-armia-rf-zavdala-311-udariv-po-zaporizkij-oblasti-odna-ludina-poranena/",
 "https://t.me/info_zp/181327":"https://web.archive.org/web/2/https://t.me/info_zp/181327",
 "https://t.me/suspilnednipro/76353":"https://web.archive.org/web/2/https://t.me/suspilnednipro/76353",
-"https://t.me/dnepr_operativ/120857":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120857"
+"https://t.me/dnepr_operativ/120857":"https://web.archive.org/web/2/https://t.me/dnepr_operativ/120857",
+"https://t.me/dsns_telegram/84477":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84477"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
@@ -1286,6 +1284,11 @@
 "ch":"dnepr_operativ",
 "t":"2027-01-01T07:58:05+00:00",
 "region":"Dnipropetrovsk"
+},
+"київунаслідокпожежівбагатоповерхівцідарницькогорайонузагинули3людинисередних2дітейу28поверховомужитловомубудинкузагоріласяквартирана26мупове":{
+"ch":"dsns_telegram",
+"t":"2027-01-01T08:16:32+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
