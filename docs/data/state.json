@@ -1,6 +1,6 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220806,
+"eyes_everywhere_ua":220807,
 "operatyvnohlep":252415,
 "info_zp":181320,
 "suspilnezaporizhzhya":67002,
@@ -390,11 +390,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T03:35:13Z",
+"last_run":"2027-01-01T03:40:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
-"firms_last":"2027-01-01T02:35:15Z",
+"firms_last":"2027-01-01T03:40:17Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
