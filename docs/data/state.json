@@ -15,7 +15,7 @@
 "VA_Kyiv":23818,
 "chernigivskaODA":33555,
 "khersonskaODA":74623,
-"dsns_telegram":84514,
+"dsns_telegram":84523,
 "Ukrenergo":5804,
 "truexanewsua":151444,
 "monitorwarr":44617,
@@ -50,14 +50,14 @@
 "Sumy_news_ODA":46319,
 "VadymFilashkin":20467,
 "suspilnedonbas":48279,
-"vchasnoua":167361,
+"vchasnoua":167362,
 "kirovohradskaODA":55383,
 "robert_magyar":3104,
 "usf_army":2761,
 "ab3army":7792,
 "DeepStateUA":24359,
 "ssternenko":68000,
-"butusovplus":35961,
+"butusovplus":35962,
 "rybar":85796,
 "dva_majors":104210,
 "wargonzo":39442,
@@ -408,10 +408,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T16:00:27Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-01T16:05:16Z",
+"errors":[],
 "firms_last":"2027-01-01T16:00:27Z",
 "archive_queue":[],
 "archived":{
@@ -1139,7 +1137,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472603
+"suspilne.media":1472608
 },
 "frontline_last":"2027-01-01T12:30:22Z",
 "geoconfirmed_last":"2027-01-01T15:05:16Z",
