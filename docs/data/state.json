@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220891,
+"eyes_everywhere_ua":220894,
 "operatyvnohlep":252481,
 "info_zp":181370,
 "suspilnezaporizhzhya":67015,
 "yuzhny_front_ZOV":29287,
 "kpszsu":109109,
-"suspilnenews":82025,
+"suspilnenews":82026,
 "astrapress":135480,
 "zoda_gov_ua":70554,
 "synegubov":29050,
@@ -36,7 +36,7 @@
 "vitaliy_klitschko":8597,
 "suspilnesumy":50180,
 "suspilnemykolaiv":81600,
-"suspilnepoltava":57217,
+"suspilnepoltava":57218,
 "poltavskaODA":80365,
 "suspilnecherkasy":78700,
 "suspilnekherson":86018,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T12:28:11Z",
+"last_t":"2027-01-01T13:06:26Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -81,6 +81,7 @@
 "eyes_everywhere_ua/220862/zaporizhzhia",
 "eyes_everywhere_ua/220863/zaporizhzhia",
 "eyes_everywhere_ua/220881/zaporizhzhia",
+"eyes_everywhere_ua/220894/zaporizhzhia",
 "info_zp/181320/zaporizhzhia",
 "info_zp/181329/zaporizhzhia",
 "info_zp/181331/zaporizhzhia",
@@ -404,7 +405,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T13:05:16Z",
+"last_run":"2027-01-01T13:10:20Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
