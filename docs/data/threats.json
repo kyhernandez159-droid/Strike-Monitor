@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:35:14Z",
+"updated":"2027-01-01T23:40:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10472,30 +10472,6 @@
 ],
 "url":"https://t.me/kpszsu/107488",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-25T23:35:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216584",
-"text":"Реактивний далі на Аеропорт/Бекарівка"
-},
-{
-"t":"2026-12-25T23:39:36+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216588",
-"text":"Реактивний далі на Одарівку"
 },
 {
 "t":"2026-12-25T23:42:15+00:00",
@@ -74950,6 +74926,44 @@
 ],
 "url":"https://t.me/kpszsu/109136",
 "text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
+},
+{
+"t":"2027-01-01T23:38:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221180",
+"text":"1 Реактивний на Центр"
+},
+{
+"t":"2027-01-01T23:39:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221183",
+"text":"Реактивний далі на Обласну"
+},
+{
+"t":"2027-01-01T23:35:54+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8360",
+"text":"Внимание! Лискинский и Острогожский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдит"
 }
 ]
 }
