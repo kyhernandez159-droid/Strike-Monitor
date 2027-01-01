@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":220950,
-"operatyvnohlep":252526,
-"info_zp":181401,
+"eyes_everywhere_ua":220954,
+"operatyvnohlep":252530,
+"info_zp":181404,
 "suspilnezaporizhzhya":67024,
 "yuzhny_front_ZOV":29297,
 "kpszsu":109109,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43353,
 "Sumy_news_ODA":46319,
 "VadymFilashkin":20467,
-"suspilnedonbas":48290,
+"suspilnedonbas":48291,
 "vchasnoua":167401,
 "kirovohradskaODA":55383,
 "robert_magyar":3105,
@@ -413,10 +413,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T20:15:19Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-01T20:20:31Z",
+"errors":[],
 "firms_last":"2027-01-01T20:05:32Z",
 "archive_queue":[],
 "archived":{
