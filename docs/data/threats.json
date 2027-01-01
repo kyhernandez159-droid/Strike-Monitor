@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:30:34Z",
+"updated":"2027-01-01T23:35:14Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10472,54 +10472,6 @@
 ],
 "url":"https://t.me/kpszsu/107488",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-25T23:31:45+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216577",
-"text":"Реактивний далі на Річне"
-},
-{
-"t":"2026-12-25T23:33:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216579",
-"text":"Реактивний на Кічкас!"
-},
-{
-"t":"2026-12-25T23:34:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/operatyvnohlep/248727",
-"text":"Реактивний над Кічкасом в бік Лівого"
-},
-{
-"t":"2026-12-25T23:35:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216583",
-"text":"Реактивний далі на Таврійське"
 },
 {
 "t":"2026-12-25T23:35:22+00:00",
@@ -74958,6 +74910,46 @@
 ],
 "url":"https://t.me/kpszsu/109134",
 "text":"🏍 Запоріжжя: реактивні БпЛА над містом"
+},
+{
+"t":"2027-01-01T23:32:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221174",
+"text":"Реактивний повз Тарасівку на Бекарівку"
+},
+{
+"t":"2027-01-01T23:31:59+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109135",
+"text":"🏍 Одещина: Реактивний БпЛА курсом на Роздільну."
+},
+{
+"t":"2027-01-01T23:34:05+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109136",
+"text":"🏍 Київщина: Реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 }
 ]
 }
