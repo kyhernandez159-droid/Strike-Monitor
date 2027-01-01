@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T17:20:20Z",
+"updated":"2027-01-01T17:25:16Z",
 "events":[
 {
 "id":"dsns_telegram/82360/nikopol",
@@ -141224,7 +141224,7 @@
 {
 "id":"suspilnedonbas/48283/kramatorsk",
 "first_t":"2027-01-01T17:07:08+00:00",
-"last_t":"2027-01-01T17:07:08+00:00",
+"last_t":"2027-01-01T17:25:11+00:00",
 "place_key":"kramatorsk",
 "city":"Kramatorsk",
 "region":"Donetsk",
@@ -141247,11 +141247,23 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/T-CeTkIFNBIRor4RPpyi77iEZ1-5BGssjOPoK18oqJ4HAG46e-qaWerNQjW1R5iLNchs2gQ0zNw1LzI3g93CbVMST2vM_7dq6Dw61ZEP08SAaEHRwb0sncV25PCrzt35YmZn6kEMiEg1U-WIQgEuXtKUkAOJRy0k8eWlcaaXn87XR41F2yJ2_gv5OQUk73bRFpEnbAAGjlWYf7xYrZ1KlYxewSamHDRBO9E0sO14niHugl2ju8ZWJKQIcjF-WJ4n5RNTGBaaxBPhU7RpNiIXhiCbWeG3VaBgiigJUg5FUVLW7T0FSAreRYWgedtAkh55Zfv6Qtizvmr4Eu3xifJ-9w.jpg"
+},
+{
+"ch":"suspilnednipro",
+"id":76366,
+"t":"2027-01-01T17:25:11+00:00",
+"url":"https://t.me/suspilnednipro/76366",
+"text":"\"Дронова активність сьогодні максимальна.\"\n\nПопри перемирʼя на Донеччині російські війська атакували три пожежні машини рятувальників, та вдарили по багатоповерхівці у Краматорську, розповів речник ДСНС у Донецькій області Станіслав Балдін.",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/QkTRVtZr4WgIYzqI63u4WuPVIx3NEdH4szTGUrtQUCep8TdwtmdJNfz7Xehnc_XTviaL7X276pn4SM9Wu4SBKEU7u5VftZ3gz_DQlTb6uUDCB_lQd-PlykSzu2O5dti7wh863Q7ffayI16NsYZE-b2yjbxeWGPVDvcYjW5CZVa7K4AS5Aq_lvyC-YnkYaqU0daWC9Sm4ZF0HzHsliSDvptusN40r8GOhKH88fG3hLjf0Qu7PRrxjNv0xsbtL1RWgrDfKgpWgR37zdzeun60Ea9cImhiAZ6ABouuPnLYeBSXwWoON1icN9tOqe7guA49-cYlBZXgwUeeLWEPKLvX2Uw.jpg"
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
