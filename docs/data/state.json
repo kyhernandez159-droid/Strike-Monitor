@@ -1,12 +1,12 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220837,
-"operatyvnohlep":252448,
+"operatyvnohlep":252449,
 "info_zp":181347,
 "suspilnezaporizhzhya":67006,
 "yuzhny_front_ZOV":29271,
 "kpszsu":109109,
-"suspilnenews":82016,
+"suspilnenews":82017,
 "astrapress":135473,
 "zoda_gov_ua":70554,
 "synegubov":29049,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23816,
 "chernigivskaODA":33555,
 "khersonskaODA":74607,
-"dsns_telegram":84477,
+"dsns_telegram":84487,
 "Ukrenergo":5804,
 "truexanewsua":151431,
 "monitorwarr":44617,
@@ -25,7 +25,7 @@
 "exilenova_plus":36633,
 "bazabazon":52141,
 "shot_shot":103803,
-"suspilne_kharkiv":109663,
+"suspilne_kharkiv":109673,
 "kharkivlife":164310,
 "ihor_terekhov":5256,
 "suspilnednipro":76354,
@@ -45,7 +45,7 @@
 "kurskadm":114925,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5843,
-"AMK_Mapping":42880,
+"AMK_Mapping":42881,
 "GeneralStaffZSU":43352,
 "Sumy_news_ODA":46318,
 "VadymFilashkin":20467,
@@ -57,7 +57,7 @@
 "ab3army":7791,
 "DeepStateUA":24358,
 "ssternenko":67991,
-"butusovplus":35950,
+"butusovplus":35953,
 "rybar":85792,
 "dva_majors":104196,
 "wargonzo":39439,
@@ -396,8 +396,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T09:20:32Z",
-"errors":[],
+"last_run":"2027-01-01T09:25:15Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T08:50:18Z",
 "archive_queue":[],
 "archived":{
@@ -1136,16 +1138,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"долікарнізвернуласьжінкаяканапередоднівденьпостраждалачерезросійськудроновуатакуудніпровськомурайоніхерсонапопередньо36річнахерсонкадісталав":{
-"ch":"khersonskaODA",
-"t":"2026-12-31T08:38:28+00:00",
-"region":"Kherson"
-},
-"щоднянашівійськовівідбиваютьворожіштурмиведутьрозвідкузахищаютьнебонадзапоріжжямевакуюютьпораненихзакожнимвиконанимзавданнямроботалюдейякихм":{
-"ch":"zoda_gov_ua",
-"t":"2026-12-31T08:42:57+00:00",
-"region":"Zaporizhzhia"
-},
 "долікарнізвернулисьдвоєжителівкомишаняківдень29грудняпостраждаличерезатакуросійськогодронау59річноїжінкита65річногочоловікадіагностуваливибу":{
 "ch":"khersonskaODA",
 "t":"2026-12-31T09:53:39+00:00",
@@ -1289,6 +1281,11 @@
 "київунаслідокпожежівбагатоповерхівцідарницькогорайонузагинули3людинисередних2дітейу28поверховомужитловомубудинкузагоріласяквартирана26мупове":{
 "ch":"dsns_telegram",
 "t":"2027-01-01T08:16:32+00:00",
+"region":null
+},
+"російськівійськаатакувалирятувальниківназапоріжжітадонеччинінапередодніновогорокунадонеччиніпідчасевакуаціїмаломобільноїжінкизісвятогірської":{
+"ch":"dsns_telegram",
+"t":"2027-01-01T09:19:58+00:00",
 "region":null
 }
 },
