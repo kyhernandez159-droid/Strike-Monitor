@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T12:15:16Z",
+"updated":"2027-01-01T12:20:18Z",
 "events":[
 {
 "id":"info_zp/176428/zaporizhzhia",
@@ -142305,11 +142305,23 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"operatyvnohlep",
+"id":252476,
+"t":"2027-01-01T12:17:57+00:00",
+"url":"https://t.me/operatyvnohlep/252476",
+"text":"Наслідки удару FPV по дитячому майданчику на Пісках",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/rIXvO5THIsXjIgkT-r-SBM-WftXE-R8ePwBGPtJEeFURtCV0gR0NwXLoWQSz-MS7GbXzO2IxN0ggI_7Js1Rx2pWQbtf6UezHbvJi962bLkbTWzXf9IE12bw4XA0cOF4hQYnfCnp29U_Ot-2933UOa4F8syuigcA7BX_Ae-maGT1BoU1QHnmDRYpko7tq_YKVQBEhctp8641IjYF6S1kW4jjt5nJG1wUdHmzwXM12G0ZaBtxM7Oo4haQsdokKJ88OQiZJCorvzxX0YAPgoWa2mCfDGdAwFLndR0GKOo1imFk8AXyT_74Nr2S55t4n9nKOOiMA3Hts2WEu0LptI6hWjQ",
+"followup":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{},
+"followups":1
 }
 ]
 }
