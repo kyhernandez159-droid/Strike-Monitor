@@ -12,7 +12,7 @@
 "synegubov":29050,
 "dnipropetrovskaODA":34390,
 "odeskaODA":23486,
-"VA_Kyiv":23818,
+"VA_Kyiv":23819,
 "chernigivskaODA":33555,
 "khersonskaODA":74623,
 "dsns_telegram":84523,
@@ -31,13 +31,13 @@
 "suspilnednipro":76364,
 "dnepr_operativ":120866,
 "vilkul":19345,
-"suspilneodesa":85319,
+"suspilneodesa":85320,
 "odesa_infoo":85808,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50181,
 "suspilnemykolaiv":81602,
-"suspilnepoltava":57220,
-"poltavskaODA":80368,
+"suspilnepoltava":57221,
+"poltavskaODA":80369,
 "suspilnecherkasy":78707,
 "suspilnekherson":86018,
 "suspilnelviv":31093,
@@ -58,7 +58,7 @@
 "DeepStateUA":24359,
 "ssternenko":68002,
 "butusovplus":35962,
-"rybar":85796,
+"rybar":85797,
 "dva_majors":104210,
 "wargonzo":39442,
 "voenacher":100148,
@@ -409,7 +409,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T16:25:17Z",
+"last_run":"2027-01-01T16:30:24Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
