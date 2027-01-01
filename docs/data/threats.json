@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T19:35:17Z",
+"updated":"2027-01-01T19:40:20Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T19:39:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248571",
-"text":"Невстановлений БпЛА на Лежине з півдня"
 },
 {
 "t":"2026-12-25T19:41:46+00:00",
@@ -74539,6 +74525,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252518",
 "text":"Ще «Молнія» на Балабине зі сходу"
+},
+{
+"t":"2027-01-01T19:38:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220945",
+"text":"Молнія далі на Піски"
 }
 ]
 }
