@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T18:00:42Z",
+"updated":"2027-01-01T18:05:17Z",
 "events":[
 {
 "id":"info_zp/176526/zaporizhzhia",
@@ -141188,7 +141188,7 @@
 {
 "id":"suspilnedonbas/48283/kramatorsk",
 "first_t":"2027-01-01T17:07:08+00:00",
-"last_t":"2027-01-01T17:25:11+00:00",
+"last_t":"2027-01-01T18:02:01+00:00",
 "place_key":"kramatorsk",
 "city":"Kramatorsk",
 "region":"Donetsk",
@@ -141221,12 +141221,22 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/QkTRVtZr4WgIYzqI63u4WuPVIx3NEdH4szTGUrtQUCep8TdwtmdJNfz7Xehnc_XTviaL7X276pn4SM9Wu4SBKEU7u5VftZ3gz_DQlTb6uUDCB_lQd-PlykSzu2O5dti7wh863Q7ffayI16NsYZE-b2yjbxeWGPVDvcYjW5CZVa7K4AS5Aq_lvyC-YnkYaqU0daWC9Sm4ZF0HzHsliSDvptusN40r8GOhKH88fG3hLjf0Qu7PRrxjNv0xsbtL1RWgrDfKgpWgR37zdzeun60Ea9cImhiAZ6ABouuPnLYeBSXwWoON1icN9tOqe7guA49-cYlBZXgwUeeLWEPKLvX2Uw.jpg"
+},
+{
+"ch":"vchasnoua",
+"id":167390,
+"t":"2027-01-01T18:02:01+00:00",
+"url":"https://t.me/vchasnoua/167390",
+"text":"‼️Попри перемирʼя, росіяни вдарили по багатоповерхівці у Краматорську\n\n• У Краматорську унаслідок удару російського FPV-дрона по 4-поверхому будинку виникла пожежа у квартирі на першому поверсі\n\n• Рятувальники оперативно прибули на місце події та ліквідували займання\n\n• Крім того, на території Донецької області під час виконання завдань за призначенням було пошкоджено 3 одиниці пожежної та спеціал",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/l-pvCh6AWfq_2yASVRT0u7-PuTL-HZJ7naQwp6ZNwasrNoLMqgn57AliAQWDMwjYmWOVOZ1yQstODPfkE64fd7mMvFY2A5pyXKxpSk5G5QswFyEPNSfC0fo0ZOUZYuPFjxg7a8J4yUazl7gbq1Ru04LI3cKHN0p2mVVWAeA1BNE62hbrr5R27vFaWhci37VZR6g_de0STdg-KY9nIYSrB2npUyx6yCyGGvFRVLIzGpS8rEBaBwdBDp2f-coN0bFDHciHJu94gIeEoJpChdvl-RvntL4zXUESaDGmdC8O6a50HcD6yuxIkheaMlYRvM2kxfxQLGgb_y9gyCMvHvVCdw.jpg"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":2
+"sources":3
 }
 }
 ]
