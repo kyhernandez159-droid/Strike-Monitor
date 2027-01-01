@@ -59,7 +59,7 @@
 "ssternenko":68006,
 "butusovplus":35970,
 "rybar":85799,
-"dva_majors":104220,
+"dva_majors":104221,
 "wargonzo":39445,
 "voenacher":100149,
 "Brigada_VARYAG":627,
@@ -413,8 +413,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T20:30:22Z",
-"errors":[],
+"last_run":"2027-01-01T20:35:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T20:05:32Z",
 "archive_queue":[],
 "archived":{
