@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221030,
-"operatyvnohlep":252583,
+"eyes_everywhere_ua":221046,
+"operatyvnohlep":252592,
 "info_zp":181415,
 "suspilnezaporizhzhya":67027,
 "yuzhny_front_ZOV":29297,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120871,
 "vilkul":19346,
 "suspilneodesa":85325,
-"odesa_infoo":85818,
+"odesa_infoo":85819,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50184,
 "suspilnemykolaiv":81606,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-01T20:49:23Z",
+"last_t":"2027-01-01T22:13:34Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -88,6 +88,7 @@
 "eyes_everywhere_ua/220959/zaporizhzhia",
 "eyes_everywhere_ua/220961/zaporizhzhia",
 "eyes_everywhere_ua/220999/zaporizhzhia",
+"eyes_everywhere_ua/221041/zaporizhzhia",
 "info_zp/181320/zaporizhzhia",
 "info_zp/181329/zaporizhzhia",
 "info_zp/181331/zaporizhzhia",
@@ -415,11 +416,9 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T22:10:18Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
-"firms_last":"2027-01-01T21:10:37Z",
+"last_run":"2027-01-01T22:15:33Z",
+"errors":[],
+"firms_last":"2027-01-01T22:15:33Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
@@ -1247,6 +1246,11 @@
 "ch":"kurskadm",
 "t":"2027-01-01T21:01:16+00:00",
 "region":"Kursk"
+},
+"станомна0013безфіксаціїкабіввжебмалипроявитисьабовибухнутисхожевпаливбліндажруснявимвиродкам":{
+"ch":"eyes_everywhere_ua",
+"t":"2027-01-01T22:13:34+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,

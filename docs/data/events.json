@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T22:10:18Z",
+"updated":"2027-01-01T22:15:33Z",
 "events":[
 {
 "id":"kharkivlife/162280/kharkiv",
@@ -140760,6 +140760,36 @@
 "kurskadm"
 ]
 }
+},
+{
+"id":"eyes_everywhere_ua/221041/zaporizhzhia",
+"first_t":"2027-01-01T22:13:34+00:00",
+"last_t":"2027-01-01T22:13:34+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":221041,
+"t":"2027-01-01T22:13:34+00:00",
+"url":"https://t.me/eyes_everywhere_ua/221041",
+"text":"Станом на 00:13 без фіксації КАБів.\n\nВже б мали проявитись або вибухнути.\n\nСхоже, впали в бліндаж руснявим виродкам.",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
 }
 ]
 }
