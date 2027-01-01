@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:05:15Z",
+"updated":"2027-01-01T21:10:37Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -74719,6 +74719,48 @@
 ],
 "url":"https://t.me/vchasnoua/167404",
 "text":"⏺Не фіксується. Зникла на Чернігівщині\n\nНаразі без фіксації повітряних цілей. Загроза балістики зберігається."
+},
+{
+"t":"2027-01-01T21:05:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/info_zp/181409",
+"text":"❗ Загроза балістики"
+},
+{
+"t":"2027-01-01T21:04:52+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109112",
+"text":"🛵 Харків: БпЛА над містом!"
+},
+{
+"t":"2027-01-01T21:05:24+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109704",
+"text":"БпЛА над Харковом — Повітряні сили"
 }
 ]
 }
