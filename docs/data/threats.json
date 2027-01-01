@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:40:17Z",
+"updated":"2027-01-01T10:45:17Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T10:42:42+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107444",
-"text":"🛵 Дніпропетровщина:  БпЛА курсом на Синельникове."
 },
 {
 "t":"2026-12-25T11:02:33+00:00",
@@ -74091,6 +74077,20 @@
 ],
 "url":"https://t.me/vchasnoua/167344",
 "text":"🙏❤️З Краматорського району Донеччини перед Новим роком евакуювали 210 тварин, повідомили в організації «Порятунок тварин Харків».\n\nДва екіпажі вивезли 153 нутрі"
+},
+{
+"t":"2027-01-01T10:41:17+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Poltava",
+"lat":49.588,
+"lon":34.551,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/poltavskaoda/80364",
+"text":"Минулий рік був непростий, було багато жахливих російських атак на цивільних. Але на полі бою ми бачимо, як Росія втрачає: зараз вони щомісяця втрачають на тися"
 }
 ]
 }
