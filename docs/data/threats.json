@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T11:00:27Z",
+"updated":"2027-01-01T11:05:15Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T11:02:33+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/truexanewsua/151090",
-"text":"Україна таємно постачає дрони Малі та навчає повстанців, щоб знищувати військових рф, — WP.\n\n▪️Близько 10 бійців з Малі через Молдову приїхали в Україну для нав"
 },
 {
 "t":"2026-12-25T11:10:49+00:00",
@@ -74217,6 +74203,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252469",
 "text":"Нижня Хортиця – уважно по FPV"
+},
+{
+"t":"2027-01-01T11:02:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220872",
+"text":"Загальна:\n\nМолнія Малокатеринівка\nМолнія Веселянка\nФПВ Кушугум\nМолнія Кушугум з півдня"
 }
 ]
 }
