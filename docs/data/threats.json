@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T15:55:21Z",
+"updated":"2027-01-01T16:00:27Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T15:58:37+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/248545",
-"text":"Ймовірне застосування ворогом балістики після завершення перемирʼя о 23:00\n\nОсновна увага – Київщина \n\n@operatyvnohlep"
 },
 {
 "t":"2026-12-25T16:36:21+00:00",
@@ -74273,6 +74259,20 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/67017",
 "text":"Щонайменше 46 автобусів планують випустити на маршрути Запоріжжя у 2027 році, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nТранспорт пройде технічне обслуго"
+},
+{
+"t":"2027-01-01T15:56:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252490",
+"text":"Канівське, Біленьке та Лисогірка весь день під атакою «Молній» та FPV"
 }
 ]
 }
