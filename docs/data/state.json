@@ -1,7 +1,7 @@
 {
 "last_ids":{
 "eyes_everywhere_ua":220798,
-"operatyvnohlep":252409,
+"operatyvnohlep":252410,
 "info_zp":181320,
 "suspilnezaporizhzhya":67002,
 "yuzhny_front_ZOV":29269,
@@ -19,7 +19,7 @@
 "Ukrenergo":5803,
 "truexanewsua":151424,
 "monitorwarr":44617,
-"mod_russia":70468,
+"mod_russia":70469,
 "opershtab23":17376,
 "gusev_36":8354,
 "exilenova_plus":36631,
@@ -389,8 +389,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T03:00:25Z",
-"errors":[],
+"last_run":"2027-01-01T03:05:16Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T02:35:15Z",
 "archive_queue":[],
 "archived":{
@@ -1283,6 +1285,11 @@
 "ch":"operatyvnohlep",
 "t":"2027-01-01T00:04:12+00:00",
 "region":"Zaporizhzhia"
+},
+"точноепопаданиепрямовсердечкобойцыгаубичногоартиллерийскогодивизионавдвпередаютсамыеискренниепоздравлениясновымгодомжелаякаждомудомумирарадо":{
+"ch":"mod_russia",
+"t":"2027-01-01T03:04:02+00:00",
+"region":null
 }
 },
 "fine_loc_v1":true,
