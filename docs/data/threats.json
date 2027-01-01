@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:00:28Z",
+"updated":"2027-01-01T21:05:15Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T21:02:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248585",
-"text":"Гучно на південних околицях Запоріжжя \n\nЦілей не спостерігалося, ймовірно від FPV/«Молнії»"
 },
 {
 "t":"2026-12-25T21:10:44+00:00",
@@ -74593,6 +74579,146 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/85812",
 "text":"⚠️Гвардейск ⚠️\n00:15 если к нам\nОбычные+ реактивные\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-01T21:01:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/eyes_everywhere_ua/220962",
+"text":"Загроза балістики з півночі"
+},
+{
+"t":"2027-01-01T21:00:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/252535",
+"text":"Балістика на Київ"
+},
+{
+"t":"2027-01-01T20:59:47+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109110",
+"text":"🚀Балістична ракета на Чернігівщині"
+},
+{
+"t":"2027-01-01T21:00:30+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/truexanewsua/151452",
+"text":"❗️Балістика на Київ.\n\nUPD: чисто"
+},
+{
+"t":"2027-01-01T21:00:34+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44619",
+"text":"Три балістичні ракети на Київ!"
+},
+{
+"t":"2027-01-01T21:03:38+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109703",
+"text":"О 23:01 завершилося новорічне перемир'я. О 23:02 для Харківщини оголосили повітряну тривогу через загрозу балістичного озброєння.\n\nЗа час перемир'я лише у Харкі"
+},
+{
+"t":"2027-01-01T21:02:25+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kharkivlife/164330",
+"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза балістики\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2027-01-01T21:03:29+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164331",
+"text":"БпЛА курсом на Харків\n\nUPD. На Основу\n\nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2027-01-01T21:01:34+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167403",
+"text":"🤬Ракетна загроза у Києві та низці областей\n\nБалістика на Київ\n\nНавіть хвилину недотерпіли до кінця «перемир’я»🇷🇺"
+},
+{
+"t":"2027-01-01T21:03:23+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/vchasnoua/167404",
+"text":"⏺Не фіксується. Зникла на Чернігівщині\n\nНаразі без фіксації повітряних цілей. Загроза балістики зберігається."
 }
 ]
 }
