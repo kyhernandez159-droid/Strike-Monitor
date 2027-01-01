@@ -31,7 +31,7 @@
 "suspilnednipro":76360,
 "dnepr_operativ":120864,
 "vilkul":19345,
-"suspilneodesa":85315,
+"suspilneodesa":85316,
 "odesa_infoo":85808,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50180,
@@ -49,7 +49,7 @@
 "GeneralStaffZSU":43352,
 "Sumy_news_ODA":46319,
 "VadymFilashkin":20467,
-"suspilnedonbas":48274,
+"suspilnedonbas":48277,
 "vchasnoua":167359,
 "kirovohradskaODA":55383,
 "robert_magyar":3104,
@@ -407,8 +407,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T14:10:28Z",
-"errors":[],
+"last_run":"2027-01-01T14:15:22Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T14:00:26Z",
 "archive_queue":[],
 "archived":{
