@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T11:40:17Z",
+"updated":"2027-01-01T11:45:16Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -10151,20 +10151,6 @@
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
 },
 {
-"t":"2026-12-25T11:43:26+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248521",
-"text":"FPV на Розумівку"
-},
-{
 "t":"2026-12-25T11:45:23+00:00",
 "region":"Mykolaiv",
 "country":"UA",
@@ -10177,20 +10163,6 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81313",
 "text":"🇫🇮 Фінляндія 23 грудня збила у своєму повітряному просторі, ймовірно, російську крилату ракету Х-101. Про це на пресконференції заявив президент країни Стубб, п"
-},
-{
-"t":"2026-12-25T11:44:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216332",
-"text":"Розумівка уважно по фпв"
 },
 {
 "t":"2026-12-25T11:46:24+00:00",
@@ -74245,6 +74217,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252473",
 "text":"Канівське/Розумівка – актуальна увага по FPV"
+},
+{
+"t":"2027-01-01T11:44:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220877",
+"text":"Балабине ФПВ \nДослідна/Космос уважно"
 }
 ]
 }
