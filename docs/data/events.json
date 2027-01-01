@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T09:05:15Z",
+"updated":"2027-01-01T09:10:17Z",
 "events":[
 {
 "id":"synegubov/28271/kharkiv",
@@ -59,39 +59,6 @@
 "name":"Основ’янський район",
 "lat":49.9229,
 "lon":36.2346
-}
-},
-{
-"id":"ivan_fedorov_zp/49336/region:Zaporizhzhia",
-"first_t":"2026-12-02T09:08:59+00:00",
-"last_t":"2026-12-02T09:08:59+00:00",
-"place_key":"region:Zaporizhzhia",
-"city":null,
-"region":"Zaporizhzhia",
-"country":"UA",
-"lat":47.5,
-"lon":35.5,
-"targets":[
-"residential"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"ivan_fedorov_zp",
-"id":49336,
-"t":"2026-12-02T09:08:59+00:00",
-"url":"https://t.me/ivan_fedorov_zp/49336",
-"text":"‼️ Ворог атакував обласний центр.\n\nУдар завдано по приватному сектору. Пошкоджено житлові будинки. Сталася пожежа - загорілися прибудова до будинку та автівка.\n\nВнаслідок ворожої атаки поранення дістав чоловік.\n\n~\n\nІван Федоров \nРада Оборони Запорізької області",
-"role":"official",
-"media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/qI19ziIb-CM-1IGn6yHhKAVndnyMf9-DrrrMwOhNpPKJmAh2yMPwVkdxZ4noZ-pn9iERYwIYQ3yXv2HCoeP2Gj4ab5tkHZ_BzULr8sOeuEtGzawAAVnDe3yBB1f6FUr7n6K0wsGusbNdeC_NkDGHbItjgESWwEFV6KpZ796PL2U8VEPHliWF2Mi55c7WKJ1ErnIpuSHIaFPRGTON1bp1aqOdozyzQZAvaT-yd0fGAW0oNRIdPQyo-1ONDn_XSKI2K9grFRbO1n5wu4KirwPVaNC2XvrZEoyl1UynodS4C8OI9rzXXy9BJ6R2Ng5ywPTLGzItMoMx4_dTMuFDOLicoQ.jpg"
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"ivan_fedorov_zp"
-]
 }
 },
 {
