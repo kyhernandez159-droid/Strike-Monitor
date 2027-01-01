@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:05:16Z",
+"updated":"2027-01-01T23:10:19Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10458,20 +10458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216539",
 "text":"Ще пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-25T23:10:02+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107481",
-"text":"🏍 Кіровоградщина: Реактивні БпЛА курсом на Гайдамацьке/Новомиргород."
 },
 {
 "t":"2026-12-25T23:10:48+00:00",
@@ -74954,6 +74940,44 @@
 ],
 "url":"https://t.me/kpszsu/109129",
 "text":"💣 КАБи на Дніпропетровщину"
+},
+{
+"t":"2027-01-01T23:06:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221134",
+"text":"Реактивний на Центр"
+},
+{
+"t":"2027-01-01T23:09:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221139",
+"text":"Реактивний далі на Нове Запоріжжя"
+},
+{
+"t":"2027-01-01T23:09:26+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/gusev_36/8357",
+"text":"Внимание! Верхнемамонский, Павловский и Петропавловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите "
 }
 ]
 }
