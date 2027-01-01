@@ -7,7 +7,7 @@
 "yuzhny_front_ZOV":29269,
 "kpszsu":109109,
 "suspilnenews":82010,
-"astrapress":135467,
+"astrapress":135468,
 "zoda_gov_ua":70554,
 "synegubov":29047,
 "dnipropetrovskaODA":34388,
@@ -26,7 +26,7 @@
 "bazabazon":52140,
 "shot_shot":103798,
 "suspilne_kharkiv":109655,
-"kharkivlife":164303,
+"kharkivlife":164304,
 "ihor_terekhov":5256,
 "suspilnednipro":76349,
 "dnepr_operativ":120855,
@@ -45,7 +45,7 @@
 "kurskadm":114924,
 "ivan_fedorov_zp":49619,
 "prozaporizhzhia":5841,
-"AMK_Mapping":42864,
+"AMK_Mapping":42865,
 "GeneralStaffZSU":43349,
 "Sumy_news_ODA":46317,
 "VadymFilashkin":20464,
@@ -390,10 +390,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T04:00:26Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-01T04:05:16Z",
+"errors":[],
 "firms_last":"2027-01-01T03:40:17Z",
 "archive_queue":[],
 "archived":{
