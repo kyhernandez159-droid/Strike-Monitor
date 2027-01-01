@@ -390,8 +390,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T03:30:41Z",
-"errors":[],
+"last_run":"2027-01-01T03:35:13Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T02:35:15Z",
 "archive_queue":[],
 "archived":{
