@@ -1,51 +1,6 @@
 {
-"updated":"2027-01-01T06:30:22Z",
+"updated":"2027-01-01T06:35:16Z",
 "events":[
-{
-"id":"odeskaODA/22936/odesa",
-"first_t":"2026-12-02T06:13:10+00:00",
-"last_t":"2026-12-02T06:35:11+00:00",
-"place_key":"odesa",
-"city":"Odesa",
-"region":"Odesa",
-"country":"UA",
-"lat":46.482,
-"lon":30.723,
-"targets":[
-"industry"
-],
-"weapons":[],
-"reports":[
-{
-"ch":"odeskaODA",
-"id":22936,
-"t":"2026-12-02T06:13:10+00:00",
-"url":"https://t.me/odeskaODA/22936",
-"text":"В Одесі внаслідок чергової російської атаки пошкоджено склад з продуктами харчування та побутовою хімією.  \n\nМасштабну пожежу, що виникла, ліквідовано. Постраждалих немає.",
-"role":"official",
-"media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/iiPZo6twlx5s6v81d0IxyW2CZvcF2Z3yj7rIN-Nxv6nLiuMvucgMW11HVL7BWFU0GF_lyUyQ7tgE6YuB-gFD7ndplRzdfGewOnTJJo6e2k13WVnRTYlM1NgIBrXp3Vt3TR_F5teo6onS1n7LX_x8_ItnWklvXn71MgjsznhxL2Nkvn0iFExckT1TAcMbIBjaTg6jtb3m97PHTK0M2rpie8QmfYFmmPXWm1dyuM12l0hkhWe-K_tKMW1oI9ATYAvudtCc7Hztj77Z3UxtIwwdBL_5Ec95KGTRUsVJ69sVrjz-SLoPi8A1nQhkKKANpV6y-6j-FZ_5e1RaffmQ14ybEA.jpg"
-},
-{
-"ch":"dsns_telegram",
-"id":82269,
-"t":"2026-12-02T06:35:11+00:00",
-"url":"https://t.me/dsns_telegram/82269",
-"text":"‼️#Одеса: внаслідок російської атаки виникла масштабна пожежа на складі\n\nВнаслідок влучання загорілася складська будівля, де зберігалися харчові продукти та побутова хімія.\n\nЧерез сильний вітер і високу горючість матеріалів вогонь швидко охопив усю площу складу. Гасіння ускладнювали значне пожежне навантаження та висока температура.\n\nДо ліквідації наслідків атаки залучалися понад 50 рятувальників.",
-"role":"official",
-"media":"video",
-"thumb":"https://cdn4.telesco.pe/file/vDK-1mgWkE4pB18SH3C576SqT7loLEw-oIpqD1k9a6I7io-s7pnlcn2TNQqah0m58nyNTntcSEg-dnw2JSGFWA7NIFolpiGLA03W1ndsQnmAfRsKu-7FzU8RoiZh007mGjKqErtpdtXYL6OGhXIWV6n28JzxU_OlWtxSUVNlOJnEt0sdV_EN7tc76Y9E-2yree3jI06-QSartjwGuQU-s8IBSgzdLdgdhgILwnuWUEHd6u0hswlyivtVEq4gAePdjEUxXCqGj6JLcQqVbQ8FfTiwiHX1a8kDKN70gBFCVwhbx-7nZqp_0ZUlVSkJkobIxQrhwp6O1egerl8sHJIDeg"
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"dsns_telegram",
-"odeskaODA"
-],
-"sources":2
-}
-},
 {
 "id":"poltavskaoda/77593/kremenchuk",
 "first_t":"2026-12-02T06:46:31+00:00",
@@ -141973,7 +141928,8 @@
 "text":"Вибух у південному районі міста. Попередньо, від FPV",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252411"
 }
 ],
 "district":null,
@@ -142039,7 +141995,7 @@
 {
 "id":"eyes_everywhere_ua/220816/zaporizhzhia",
 "first_t":"2027-01-01T06:03:13+00:00",
-"last_t":"2027-01-01T06:07:10Z",
+"last_t":"2027-01-01T06:34:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -142061,7 +142017,8 @@
 "text":"Чули вибух в одному з районів міста \nЙмовірно ФПВ",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/220816"
 },
 {
 "ch":"operatyvnohlep",
@@ -142071,7 +142028,8 @@
 "text":"Знову вибух чули у південному районі міста. Попередньо, від FPV",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/252424"
 },
 {
 "ch":"suspilne.media",
@@ -142081,13 +142039,25 @@
 "text":"Попри оголошене новорічне перемир'я армія РФ завдала 311 ударів по Запорізькій області: одна людина поранена. 31 грудня, попри новорічне перемир'я, армія РФ 311 разів обстріляла територію 39 міст та сіл на Запоріжжі: одна людина дістала поранень",
 "role":"web",
 "media":null,
-"thumb":null
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://suspilne.media/zaporizhzhia/1472394-popri-ogolosene-novoricne-peremira-armia-rf-zavdala-311-udariv-po-zaporizkij-oblasti-odna-ludina-poranena/"
+},
+{
+"ch":"info_zp",
+"id":181327,
+"t":"2027-01-01T06:34:01+00:00",
+"url":"https://t.me/info_zp/181327",
+"text":"‼️ 5726 порушень \"новорічного перемир'я\" з боку Росії фіксують станом на 8:00 1 січня, — Генштаб. \n\n Загинули шість цивільних, ще 15 осіб постраждали. Зокрема окупанти завдали 4681 удар дронами,здійснили 990 обстрілів та 55 штурмових дій. \n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":null,
+"thumb":null,
+"archive":"https://web.archive.org/web/2/https://t.me/info_zp/181327"
 }
 ],
 "district":null,
 "loc":null,
 "confirm":{
-"sources":3
+"sources":4
 }
 },
 {
@@ -142165,6 +142135,36 @@
 "t":"2027-01-01T06:23:04+00:00",
 "url":"https://t.me/suspilnedonbas/48261",
 "text":"Троє людей загинули на Донеччині через російські обстріли у перший день новорічного \"перемирʼя\", повідомив начальник ОВА Філашкін. Окупанти вбили жителів Словʼянська, Краматорська та Суханівки. \n\nЩе шестеро людей поранені у Краматорську, Хрестищі, Суханівці та Словʼянську.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78689/cherkasy",
+"first_t":"2027-01-01T06:33:01+00:00",
+"last_t":"2027-01-01T06:33:01+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78689,
+"t":"2027-01-01T06:33:01+00:00",
+"url":"https://t.me/suspilnecherkasy/78689",
+"text":"Від початку новорічного перемир’я війська РФ 5726 разів порушили режим припинення вогню. Загинули шестеро цивільних, ще 15 людей постраждали, повідомили у Генштабі.\n\nСтаном на 08:00 1 січня зафіксували 4681 удар дронами, 990 обстрілів та 55 штурмових дій.",
 "role":"regional",
 "media":null,
 "thumb":null

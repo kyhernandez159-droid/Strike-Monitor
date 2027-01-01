@@ -2462,6 +2462,39 @@
 "text":"Знову вибух, локаційно цілей не фіксується"
 }
 ]
+},
+{
+"t":"2027-01-01T06:35:16Z",
+"type":"update",
+"region":"Zaporizhzhia",
+"regions":null,
+"count":6,
+"why":[
+"deaths reported"
+],
+"posts":[
+{
+"url":"https://t.me/operatyvnohlep/252411",
+"ch":"operatyvnohlep",
+"t":"2027-01-01T03:18:48+00:00",
+"place":"Zaporizhzhia",
+"text":"Вибух у південному районі міста. Попередньо, від FPV"
+},
+{
+"url":"https://t.me/eyes_everywhere_ua/220816",
+"ch":"eyes_everywhere_ua",
+"t":"2027-01-01T06:03:13+00:00",
+"place":"Zaporizhzhia",
+"text":"Чули вибух в одному з районів міста \nЙмовірно ФПВ"
+},
+{
+"url":"https://t.me/operatyvnohlep/252424",
+"ch":"operatyvnohlep",
+"t":"2027-01-01T06:03:38+00:00",
+"place":"Zaporizhzhia",
+"text":"Знову вибух чули у південному районі міста. Попередньо, від FPV"
+}
+]
 }
 ]
 }
