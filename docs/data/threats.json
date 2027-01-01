@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T23:00:28Z",
+"updated":"2027-01-01T23:05:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10458,18 +10458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216539",
 "text":"Ще пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-25T23:04:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216550",
-"text":"Реактивний на Комишуваху"
 },
 {
 "t":"2026-12-25T23:10:02+00:00",
@@ -74928,6 +74916,44 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221123",
 "text":"Реактивний на Августинівку"
+},
+{
+"t":"2027-01-01T23:04:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221129",
+"text":"Реактивний над Руслом на Розумівку"
+},
+{
+"t":"2027-01-01T23:04:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/operatyvnohlep/252651",
+"text":"Виліз реактивний з півдня на Розумівку"
+},
+{
+"t":"2027-01-01T23:03:01+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109129",
+"text":"💣 КАБи на Дніпропетровщину"
 }
 ]
 }
