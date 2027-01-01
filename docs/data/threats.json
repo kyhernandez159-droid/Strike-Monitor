@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T07:20:15Z",
+"updated":"2027-01-01T07:25:16Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -73646,6 +73646,48 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220822",
 "text":"Дослідна станція ФПВ \nКосмос Піски ФПВ"
+},
+{
+"t":"2027-01-01T07:20:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220823",
+"text":"Молнія з русла в бік Розумівки"
+},
+{
+"t":"2027-01-01T07:20:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252431",
+"text":"Космос/Піски – уважно по FPV"
+},
+{
+"t":"2027-01-01T07:22:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252432",
+"text":"БпЛА «Молнія» на Розумівку/НХ"
 }
 ]
 }
