@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:40:40Z",
+"updated":"2027-01-01T21:45:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,20 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T21:41:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216415",
-"text":"Акустика БпЛА на Шевчику"
 },
 {
 "t":"2026-12-25T21:49:25+00:00",
@@ -75071,6 +75057,70 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/220986",
 "text":"Дослідна ФПВ над вами"
+},
+{
+"t":"2027-01-01T21:42:34+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220987",
+"text":"2 Реактивних на Донеччині взяли курс на Запорізьку область"
+},
+{
+"t":"2027-01-01T21:42:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220987",
+"text":"2 Реактивних на Донеччині взяли курс на Запорізьку область"
+},
+{
+"t":"2027-01-01T21:43:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/220989",
+"text":"За ними ще один Реактивний"
+},
+{
+"t":"2027-01-01T21:43:49+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252551",
+"text":"Трійка реактивних БпЛА з Міллєрово на Донеччині, курсують в бік Запорізької області"
+},
+{
+"t":"2027-01-01T21:43:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252551",
+"text":"Трійка реактивних БпЛА з Міллєрово на Донеччині, курсують в бік Запорізької області"
 }
 ]
 }
