@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T20:55:16Z",
+"updated":"2027-01-01T21:00:28Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -74567,6 +74567,32 @@
 ],
 "url":"https://t.me/info_zp/181408",
 "text":"❗ Гучно в районі через БпЛА"
+},
+{
+"t":"2027-01-01T21:00:23+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/monitorwarr/44618",
+"text":"Балістика на Чернігівщині."
+},
+{
+"t":"2027-01-01T20:58:52+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85812",
+"text":"⚠️Гвардейск ⚠️\n00:15 если к нам\nОбычные+ реактивные\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
