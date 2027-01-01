@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T01:00:25Z",
+"updated":"2027-01-01T01:05:15Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-25T01:04:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216296",
-"text":"Вільнянськ, ФПВ на південних околицях, уважно"
 },
 {
 "t":"2026-12-25T01:10:33+00:00",
@@ -73434,6 +73420,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252378",
 "text":"Гучно у південних районах Запоріжжя \n\nЙмовірно від FPV"
+},
+{
+"t":"2027-01-01T01:03:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220775",
+"text":"БПЛА від Ручаївки на Широке"
+},
+{
+"t":"2027-01-01T01:03:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252381",
+"text":"Невідомий БпЛА на Широке з півдня \n\nЙмовірно «Молнія»"
 }
 ]
 }
