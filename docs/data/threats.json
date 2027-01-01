@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T20:45:17Z",
+"updated":"2027-01-01T20:50:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -74539,6 +74539,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252532",
 "text":"«Молнія» над Біленьким"
+},
+{
+"t":"2027-01-01T20:49:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252534",
+"text":"Гучно у Канівському від «Молнії»/FPV"
 }
 ]
 }
