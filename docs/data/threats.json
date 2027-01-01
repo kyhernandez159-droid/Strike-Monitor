@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T02:05:15Z",
+"updated":"2027-01-01T02:10:21Z",
 "threats":[
 {
 "t":"2026-12-02T08:07:13+00:00",
@@ -10149,20 +10149,6 @@
 ],
 "url":"https://t.me/kpszsu/107436",
 "text":"💣 КАБи на Сумщину."
-},
-{
-"t":"2026-12-25T02:07:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248476",
-"text":"FPV над Новотаврійським"
 },
 {
 "t":"2026-12-25T02:17:36+00:00",
@@ -73574,6 +73560,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/252400",
 "text":"FPV/«Молнія» на околицях Космосу"
+},
+{
+"t":"2027-01-01T02:07:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220794",
+"text":"БПЛА від Смоляного на Бабурку"
+},
+{
+"t":"2027-01-01T02:07:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252403",
+"text":"«Молнія» від Новосергіївики на Хортицький"
 }
 ]
 }
