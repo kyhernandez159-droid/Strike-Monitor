@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T22:55:33Z",
+"updated":"2027-01-01T23:00:28Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10458,46 +10458,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216539",
 "text":"Ще пуск КАБ з Донеччини на Новомиколаївку"
-},
-{
-"t":"2026-12-25T22:56:38+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216541",
-"text":"Реактивний Селище Будівельників"
-},
-{
-"t":"2026-12-25T22:56:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248691",
-"text":"Підгірне/сусіди уважно по КАБ"
-},
-{
-"t":"2026-12-25T22:57:42+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":"Voronezh",
-"lat":51.672,
-"lon":39.184,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8300",
-"text":"Внимание! Калачеевский район — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. \n\nЗайдите в помещение, отойдите от окон. Есл"
 },
 {
 "t":"2026-12-25T23:04:01+00:00",
@@ -74930,6 +74890,44 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221117",
 "text":"Реактивний на Дніпропетровщину"
+},
+{
+"t":"2027-01-01T22:55:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA-occ",
+"city":"Melitopol",
+"lat":46.849,
+"lon":35.365,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221118",
+"text":"1 Реактивних без фіксації на ТОТ\n1 Реактивний повз Токмак на Мелітополь"
+},
+{
+"t":"2027-01-01T22:57:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221120",
+"text":"Акустика ФПВ на Космосі, уважно"
+},
+{
+"t":"2027-01-01T22:58:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221123",
+"text":"Реактивний на Августинівку"
 }
 ]
 }
