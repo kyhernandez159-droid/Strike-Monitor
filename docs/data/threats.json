@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T09:50:18Z",
+"updated":"2027-01-01T09:55:14Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -73855,6 +73855,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/252452",
 "text":"Вільнянськ – загроза FPV досі актуальна!"
+},
+{
+"t":"2027-01-01T09:51:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220842",
+"text":"Вільнянськ фпв по вул. Зачиняєва"
+},
+{
+"t":"2027-01-01T09:52:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220844",
+"text":"ФПВ від Малокатеринівки курсом на Кушугум"
+},
+{
+"t":"2027-01-01T09:53:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220846",
+"text":"Молнія між Пісками та Розумівкою.\n\nУважно по ФПВ"
+},
+{
+"t":"2027-01-01T09:53:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252453",
+"text":"Балабине/Кушугум – уважно по FPV"
+},
+{
+"t":"2027-01-01T09:54:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252454",
+"text":"БпЛА «Молнія» курсом на Острів"
 }
 ]
 }
