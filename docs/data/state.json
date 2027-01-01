@@ -25,7 +25,7 @@
 "exilenova_plus":36635,
 "bazabazon":52142,
 "shot_shot":103805,
-"suspilne_kharkiv":109685,
+"suspilne_kharkiv":109686,
 "kharkivlife":164316,
 "ihor_terekhov":5256,
 "suspilnednipro":76357,
@@ -50,7 +50,7 @@
 "Sumy_news_ODA":46319,
 "VadymFilashkin":20467,
 "suspilnedonbas":48273,
-"vchasnoua":167354,
+"vchasnoua":167355,
 "kirovohradskaODA":55383,
 "robert_magyar":3104,
 "usf_army":2760,
@@ -404,8 +404,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-01T12:35:16Z",
-"errors":[],
+"last_run":"2027-01-01T12:40:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-01T11:50:41Z",
 "archive_queue":[],
 "archived":{
