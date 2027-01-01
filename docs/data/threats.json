@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:45:18Z",
+"updated":"2027-01-01T21:50:19Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10135,18 +10135,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T21:49:25+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216419",
-"text":"Реактивний через Василівку на Енергодар наразі"
 },
 {
 "t":"2026-12-25T21:54:05+00:00",
@@ -75121,6 +75109,77 @@
 ],
 "url":"https://t.me/operatyvnohlep/252551",
 "text":"Трійка реактивних БпЛА з Міллєрово на Донеччині, курсують в бік Запорізької області"
+},
+{
+"t":"2027-01-01T21:46:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252555",
+"text":"Дослідна/Космос – уважно по FPV"
+},
+{
+"t":"2027-01-01T21:47:08+00:00",
+"region":"Moscow",
+"country":"RU",
+"city":"Moscow",
+"lat":55.756,
+"lon":37.617,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/astrapress/135505",
+"text":"Новогоднее перемирье закончено. ВС РФ тут же атаковали Украину\n\nВ 00:01 по Москве закончился второй этап праздничного перемирья и в Киеве тут же прозвучал сигна"
+},
+{
+"t":"2027-01-01T21:47:08+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/astrapress/135505",
+"text":"Новогоднее перемирье закончено. ВС РФ тут же атаковали Украину\n\nВ 00:01 по Москве закончился второй этап праздничного перемирья и в Киеве тут же прозвучал сигна"
+},
+{
+"t":"2027-01-01T21:47:08+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone",
+"missile"
+],
+"url":"https://t.me/astrapress/135505",
+"text":"Новогоднее перемирье закончено. ВС РФ тут же атаковали Украину\n\nВ 00:01 по Москве закончился второй этап праздничного перемирья и в Киеве тут же прозвучал сигна"
+},
+{
+"t":"2027-01-01T21:47:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/85818",
+"text":"Реактивний 1,але далеченько попередньо ОЧАКІВ\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
