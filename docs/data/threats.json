@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T21:35:16Z",
+"updated":"2027-01-01T21:40:40Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75015,6 +75015,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/252546",
 "text":"Кружляє тут \n\nЩе FPV над Дослідною"
+},
+{
+"t":"2027-01-01T21:36:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220984",
+"text":"БпЛА там і кружляє"
+},
+{
+"t":"2027-01-01T21:38:50+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220985",
+"text":"Загроза КАБів.\n\nЛітак з Донеччини курсом на Запорізьку обл"
+},
+{
+"t":"2027-01-01T21:38:50+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/220985",
+"text":"Загроза КАБів.\n\nЛітак з Донеччини курсом на Запорізьку обл"
+},
+{
+"t":"2027-01-01T21:39:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220986",
+"text":"Дослідна ФПВ над вами"
 }
 ]
 }
