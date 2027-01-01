@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T09:55:14Z",
+"updated":"2027-01-01T10:00:26Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -73925,6 +73925,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/252454",
 "text":"БпЛА «Молнія» курсом на Острів"
+},
+{
+"t":"2027-01-01T09:54:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220849",
+"text":"ФПВ над Комишувахою"
+},
+{
+"t":"2027-01-01T09:57:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/220852",
+"text":"Вознесенівський та Олександрівський район уважно по ФПВ"
+},
+{
+"t":"2027-01-01T09:58:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252457",
+"text":"Ця падла могла скинули FPV. Дивіться уважно!"
 }
 ]
 }
