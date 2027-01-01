@@ -1,34 +1,6 @@
 {
-"updated":"2027-01-01T13:20:16Z",
+"updated":"2027-01-01T13:25:16Z",
 "events":[
-{
-"id":"info_zp/176445/zaporizhzhia",
-"first_t":"2026-12-02T13:24:38+00:00",
-"last_t":"2026-12-02T13:24:38+00:00",
-"place_key":"zaporizhzhia",
-"city":"Zaporizhzhia",
-"region":"Zaporizhzhia",
-"country":"UA",
-"lat":47.838,
-"lon":35.139,
-"targets":[],
-"weapons":[],
-"reports":[
-{
-"ch":"info_zp",
-"id":176445,
-"t":"2026-12-02T13:24:38+00:00",
-"url":"https://t.me/info_zp/176445",
-"text":"❗ Вибух",
-"role":"local",
-"media":null,
-"thumb":null,
-"heard":true
-}
-],
-"district":null,
-"confirm":{}
-},
 {
 "id":"vitaliy_klitschko/8310/kyiv",
 "first_t":"2026-12-02T13:25:42+00:00",
@@ -142143,7 +142115,7 @@
 {
 "id":"suspilnenews/82026/kyiv",
 "first_t":"2027-01-01T13:08:54+00:00",
-"last_t":"2027-01-01T13:15:14+00:00",
+"last_t":"2027-01-01T13:23:26+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -142151,9 +142123,13 @@
 "lat":50.45,
 "lon":30.523,
 "targets":[
+"commercial",
+"oil & gas",
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"drone"
+],
 "reports":[
 {
 "ch":"suspilnenews",
@@ -142186,6 +142162,32 @@
 "lat":50.3847,
 "lon":30.7071
 }
+},
+{
+"ch":"dsns_telegram",
+"id":84501,
+"t":"2027-01-01T13:23:26+00:00",
+"url":"https://t.me/dsns_telegram/84501",
+"text":"‼️#Київ: одна особа постраждала внаслідок вибуху туристичного газового балона\n\nПодія трапилась в одній з багатоповерхівок Голосіївського району. Внаслідок події пошкоджені скління вікон та вибиті міжкімнатні двері.\n\nДСНС нагадує правила безпеки під час використання туристичних газових балонів:\n\nНе для тривалого використання: такі прилади підходять лише для швидкого розігріву їжі чи води, а не для ",
+"role":"official",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/g06DzUjpj2S39CbchMFB2Itq0bRw07cgA0oA_rehRVsvRpX7qrJaDpD6mphg4uxG61DejRiu4hXwZk_6tYoieUdm85CeFZjW3zkJozrKht-9-7ioN5ChIGWlbAKwuoLuyX8HNF5UhiHWCL0mVounPW8JLHSrl7svng7UMMTnzIhqyJNw3DF-iL4UT948HhMboJxjQSyjOxGnQhMHtKa1q-m0uQ170JuoMXt00qOcpJzaLmHsRpU7Q0D43DcspQh9tFHuncFFMKaEJGn8hzyqc-FcsLdZg2dyvb0yrxyUYV1q9YoksOFP8p5x-iQZuAVxfHoL56BJowJ8-kf41ZK3_A.jpg"
+},
+{
+"ch":"dnepr_operativ",
+"id":120864,
+"t":"2027-01-01T13:20:24+00:00",
+"url":"https://t.me/dnepr_operativ/120864",
+"text":"💥 У Києві біля житлового будинку вибухнула граната: постраждали троє чоловіків.\n\nВибух стався у Дарницькому районі. Усіх трьох потерпілих госпіталізували.\n\nНа місці працюють слідчі та вибухотехніки. Поліція встановлює обставини події.\n\nПідписатись ❤ Instagram🟥 \n\nНадіслати новину👇\n@dnepr_operativbot",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/diNDLWYbib929Goz-1MlDP3JQ6tMHv_jtWE99w2fuRQ6sOv5-d_6OFy8kgNAWP3QBqgDUlGaSQxLlAAi6oL1Yd55Y8C7oL98lceDk8H_RPOZhqRZQ8MmC2b8M1Z8ymfHoO4nA43RwHXVbXravIR3-2JdN9wJ76pnxHIdQwON65Jl6k-fKOIRDdKbysQALZgUAVN80VArx2vZql7lkKTOLGQllzKgPeET1BM5Zs0kXXCxcbRz-Dp16tN384Abp9gbACta2Bcc4lANNVyxCh4bdOcr33VvuLWvhJeXTjJecAeiStJfgC1V5YCkfTte_p_EL3TntgjmBL7uEQmB9eU0iA",
+"loc":{
+"precision":"district",
+"name":"Дарницький район",
+"lat":50.3847,
+"lon":30.7071
+}
 }
 ],
 "district":null,
@@ -142196,7 +142198,10 @@
 "lon":30.7071
 },
 "confirm":{
-"sources":2
+"sources":4,
+"official":[
+"dsns_telegram"
+]
 }
 },
 {
