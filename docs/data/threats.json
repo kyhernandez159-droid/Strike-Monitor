@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T22:45:18Z",
+"updated":"2027-01-01T22:50:28Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10348,32 +10348,6 @@
 "text":"Пуск КАБ з Донеччини на Новомиколаївку"
 },
 {
-"t":"2026-12-25T22:47:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216525",
-"text":"Марʼївка під атакою ФПВ/Молній"
-},
-{
-"t":"2026-12-25T22:47:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216526",
-"text":"Реактивний на Юліївку"
-},
-{
 "t":"2026-12-25T22:46:09+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10386,20 +10360,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248681",
 "text":"КАБи на Новомиколаївку/сусідів"
-},
-{
-"t":"2026-12-25T22:46:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248683",
-"text":"Гучно на Космосі від FPV"
 },
 {
 "t":"2026-12-25T22:47:09+00:00",
@@ -10442,22 +10402,6 @@
 ],
 "url":"https://t.me/kpszsu/107475",
 "text":"💣 КАБи на Донеччину, Дніпропетровщину та Запорізьку область."
-},
-{
-"t":"2026-12-25T22:46:36+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":"Sloviansk",
-"lat":48.852,
-"lon":37.605,
-"avn":null,
-"weapons":[
-"drone",
-"missile",
-"glide bomb"
-],
-"url":"https://t.me/exilenova_plus/36354",
-"text":"Ракети, Каби, шахеди, полетіло все і схоже темп тільки нарощується.\n\nТяжко кацапу не зайобувати нас, руки чухаються, спина потіє, нігті гризе, аби тільки гроші "
 },
 {
 "t":"2026-12-25T22:50:08+00:00",
@@ -10520,20 +10464,6 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/216536",
 "text":"Ще Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-25T22:50:24+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248686",
-"text":"Ці КАБи впали \n\nЩе пуск тим самим вектором"
 },
 {
 "t":"2026-12-25T22:50:26+00:00",
@@ -75036,6 +74966,70 @@
 ],
 "url":"https://t.me/kpszsu/109127",
 "text":"🏍 Харківщина: реактивний БпЛА повз Барвінкове в північному напрямку"
+},
+{
+"t":"2027-01-01T22:45:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221102",
+"text":"Реактивний завертає на Кічкас"
+},
+{
+"t":"2027-01-01T22:46:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221103",
+"text":"Реактивний далі на Скворцова"
+},
+{
+"t":"2027-01-01T22:49:01+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221105",
+"text":"Реактивний повертається з Дніпропетровщини на Смоляне"
+},
+{
+"t":"2027-01-01T22:48:45+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252635",
+"text":"Відбуваються пуски КАБів по Дніпропетровщині наразі"
+},
+{
+"t":"2027-01-01T22:46:03+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109128",
+"text":"🛵 Ударні БпЛА з акваторії Чорного моря курсом на Миколаївщину"
 }
 ]
 }
