@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:25:15Z",
+"updated":"2027-01-01T10:30:44Z",
 "threats":[
 {
 "t":"2026-12-02T13:19:53+00:00",
@@ -10149,50 +10149,6 @@
 ],
 "url":"https://t.me/AMK_Mapping/42489",
 "text":"Ukrainian authorities have announced the mandatory evacuation of all civilians from 7 more settlements of eastern Dnipropetrovsk Oblast due to intensified Russi"
-},
-{
-"t":"2026-12-25T10:26:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216329",
-"text":"Мар'ївка уважно по фпв"
-},
-{
-"t":"2026-12-25T10:27:55+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/248513",
-"text":"Польща готує для України 51-й пакет військової допомоги\n\nОсновний акцент зроблять на посиленні української протиповітряної оборони для захисту від ракетних і др"
-},
-{
-"t":"2026-12-25T10:26:12+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/dnepr_operativ/120475",
-"text":"👮‍♀️ У Києві затримали спільника фсб, який допоміг зареєструвати для росіян 66 терміналів Starlink і планував активувати ще понад 100.\n\nЧоловік працював у серві"
 },
 {
 "t":"2026-12-25T10:42:42+00:00",
@@ -74079,6 +74035,20 @@
 ],
 "url":"https://t.me/operatyvnohlep/252460",
 "text":"Космос та Піски – загроза FPV досі актуальна"
+},
+{
+"t":"2027-01-01T10:29:34+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/85806",
+"text":"Фіксація шахедів в морі\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }

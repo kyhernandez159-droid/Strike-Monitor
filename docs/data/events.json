@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T10:25:15Z",
+"updated":"2027-01-01T10:30:44Z",
 "events":[
 {
 "id":"dnepr_operativ/119012/dnipro",
@@ -142000,7 +142000,7 @@
 {
 "id":"suspilnesumy/50176/sumy",
 "first_t":"2027-01-01T09:46:21+00:00",
-"last_t":"2027-01-01T09:46:21+00:00",
+"last_t":"2027-01-01T09:59:39Z",
 "place_key":"sumy",
 "city":"Sumy",
 "region":"Sumy",
@@ -142029,6 +142029,22 @@
 "lat":51.6772,
 "lon":33.9042
 }
+},
+{
+"ch":"suspilne.media",
+"id":1472469,
+"t":"2027-01-01T09:59:39Z",
+"url":"https://suspilne.media/sumy/1472469-novoricne-peremira-u-nic-na-1-sicna-gluhiv-buv-pid-atakou-rf/",
+"text":"Новорічне перемир'я: у ніч на 1 січня Глухів був під атакою РФ. Внаслідок російської атаки у ніч на 1 січня у Глухові пошкоджені два автомобілі та домогосподарства, а також окремі квартири у багатоповерхівках. Серія вибухів пролунала у різних локаціях міста",
+"role":"web",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"town",
+"name":"Глухів",
+"lat":51.6772,
+"lon":33.9042
+}
 }
 ],
 "district":null,
@@ -142038,7 +142054,9 @@
 "lat":51.6772,
 "lon":33.9042
 },
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"vchasnoua/167333/kramatorsk",
@@ -142165,6 +142183,17 @@
 "lon":35.4335
 },
 "heard":true
+},
+{
+"ch":"suspilne.media",
+"id":1472466,
+"t":"2027-01-01T09:53:52Z",
+"url":"https://suspilne.media/zaporizhzhia/1472466-na-zaporizzi-rosijskij-bezpilotnik-atakuvav-ratuvalnikiv-e-poranenij/",
+"text":"На Запоріжжі російський безпілотник атакував рятувальників: є поранений. На Запоріжжі 1 січня російський безпілотник атакував рятувальників, які ліквідовували наслідки обстрілів Один співробітник ДСНС дістав акубаротравму",
+"role":"web",
+"media":null,
+"thumb":null,
+"followup":true
 }
 ],
 "district":null,
@@ -142174,7 +142203,10 @@
 "lat":47.9474,
 "lon":35.4335
 },
-"confirm":{}
+"confirm":{
+"sources":2
+},
+"followups":1
 },
 {
 "id":"eyes_everywhere_ua/220862/zaporizhzhia",
