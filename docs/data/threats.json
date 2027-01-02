@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:45:18Z",
+"updated":"2027-01-02T04:50:37Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75499,6 +75499,76 @@
 ],
 "url":"https://t.me/operatyvnohlep/252859",
 "text":"🏍 БпЛА від Лисогірки до Річне"
+},
+{
+"t":"2027-01-02T04:46:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221435",
+"text":"Пуск КАБів в напрямку Юрківка/Одарівка"
+},
+{
+"t":"2027-01-02T04:47:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252864",
+"text":"Знову КАБи на Одарівку/Жовту Кручу"
+},
+{
+"t":"2027-01-02T04:45:33+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109183",
+"text":"🏍 Реактивні БпЛА на Харківщині в напрямку Балаклії з півночі та півдня."
+},
+{
+"t":"2027-01-02T04:46:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109184",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2027-01-02T04:49:29+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109185",
+"text":"🚀КАБи на Донеччину."
 }
 ]
 }
