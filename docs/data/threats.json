@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:50:29Z",
+"updated":"2027-01-02T06:55:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10822,20 +10822,6 @@
 "text":"КАБи на Харківщину — Повітряні сили"
 },
 {
-"t":"2026-12-26T06:54:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248854",
-"text":"🏍 БпЛА в бік Веселянки"
-},
-{
 "t":"2026-12-26T06:49:52+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -10848,118 +10834,6 @@
 ],
 "url":"https://t.me/kpszsu/107589",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T06:51:33+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107590",
-"text":"🏍 Черкащина: реактивні БпЛА повз Лисянку курсом на північний захід (Київщина)."
-},
-{
-"t":"2026-12-26T06:51:33+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107590",
-"text":"🏍 Черкащина: реактивні БпЛА повз Лисянку курсом на північний захід (Київщина)."
-},
-{
-"t":"2026-12-26T06:52:48+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107591",
-"text":"🏍 Реактивний БпЛА на сході Київщини - курсом на Бориспіль, Київ."
-},
-{
-"t":"2026-12-26T06:52:48+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107591",
-"text":"🏍 Реактивний БпЛА на сході Київщини - курсом на Бориспіль, Київ."
-},
-{
-"t":"2026-12-26T06:53:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107592",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря - на південь Одещини, курсом на Татарбунари."
-},
-{
-"t":"2026-12-26T06:55:10+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23624",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
-},
-{
-"t":"2026-12-26T06:51:06+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/164014",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-26T06:52:20+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78339",
-"text":"❗️Реактивні БпЛА повз Лисянку курсом на Київщину, повідомили у Повітряних силах."
 },
 {
 "t":"2026-12-26T06:57:51+00:00",
@@ -11004,20 +10878,6 @@
 "text":"В бік Розумівки 🏍 БпЛА"
 },
 {
-"t":"2026-12-26T06:54:35+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":36.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107593",
-"text":"🏍 Харківщина: реактивні БпЛА курсом на Сахновщину"
-},
-{
 "t":"2026-12-26T06:58:44+00:00",
 "region":"Kyiv city",
 "country":"UA",
@@ -11030,20 +10890,6 @@
 ],
 "url":"https://t.me/kpszsu/107594",
 "text":"🏍 Київ - реактивний БпЛА над містом. (Дарниця)"
-},
-{
-"t":"2026-12-26T06:55:12+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109317",
-"text":"Реактивні БпЛА курсом на Сахновщину — Повітряні сили"
 },
 {
 "t":"2026-12-26T06:55:58+00:00",
@@ -75455,6 +75301,74 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221646",
 "text":"Ще один реактивний до Мар'ївки з півдня"
+},
+{
+"t":"2027-01-02T06:53:47+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109232",
+"text":"🏍 Реактивний БпЛА з Черкащини - на Київщину, курсом на Переяслав."
+},
+{
+"t":"2027-01-02T06:53:47+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109232",
+"text":"🏍 Реактивний БпЛА з Черкащини - на Київщину, курсом на Переяслав."
+},
+{
+"t":"2027-01-02T06:54:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86313",
+"text":"Він один реактивний,просто швидко змінює маршрут\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T06:55:05+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78718",
+"text":"Реактивний БпЛА з Черкащини - на Київщину, повідомили в Повітряних силах."
+},
+{
+"t":"2027-01-02T06:55:05+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnecherkasy/78718",
+"text":"Реактивний БпЛА з Черкащини - на Київщину, повідомили в Повітряних силах."
 }
 ]
 }
