@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T02:55:15Z",
+"updated":"2027-01-02T03:00:47Z",
 "events":[
 {
 "id":"ihor_terekhov/5162/kharkiv",
@@ -141304,6 +141304,36 @@
 "media":null,
 "thumb":null,
 "heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/252807/zaporizhzhia",
+"first_t":"2027-01-02T02:55:53+00:00",
+"last_t":"2027-01-02T02:55:53+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":252807,
+"t":"2027-01-02T02:55:53+00:00",
+"url":"https://t.me/operatyvnohlep/252807",
+"text":"CENTCOM США опублікував  відео удару по базі КВІР на острові в Ірані, застосувавши «матір усіх бомб» (MOAB)\n\nGBU-43/B MOAB – одна з найпотужніших неядерних авіабомб США масою близько 9,8 тонн. Потужність у тротиловому еквіваленті ~11 тонн.\n\n@operatyvnohlep",
+"role":"local",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/WywOK6Aci5OaQmYCo5osD4VANv0BX3d7cIUG94Zo_7__qAT78d9RI7hk_Vpy7PpRH3-R8yh6zW0TbMGMmCxCWCvSZmcXFG295aiv4NiKJu50x_Y3vIFO8PmwOpkcYNLQ1Qh9bL7bSW5N-AOH2j9A16QJQskyTcOg7fPzKANFlvLAK0CJE05wkF3TMhSqZ6RjiMHzOFHIksR-sdLiHuxAlGaWtdO73dCLuSwpGRHgNu-5iik902cSBP6Sn8Wf6mJAFf7RMupOiyjxIckNyJzM7abONrJuWBYNu_p6aypgD3c25ubL5x57PobLv0RcY1UKwvHklgNvu2m8KNNUTVynBQ"
 }
 ],
 "district":null,
