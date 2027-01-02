@@ -1,43 +1,6 @@
 {
-"updated":"2027-01-02T11:15:18Z",
+"updated":"2027-01-02T11:20:40Z",
 "events":[
-{
-"id":"khersonskaODA/72688/kherson",
-"first_t":"2026-12-03T11:17:41+00:00",
-"last_t":"2026-12-03T11:17:41+00:00",
-"place_key":"kherson",
-"city":"Kherson",
-"region":"Kherson",
-"country":"UA",
-"lat":46.636,
-"lon":32.617,
-"targets":[
-"residential",
-"civilian"
-],
-"weapons":[
-"drone"
-],
-"reports":[
-{
-"ch":"khersonskaODA",
-"id":72688,
-"t":"2026-12-03T11:17:41+00:00",
-"url":"https://t.me/khersonskaODA/72688",
-"text":"❗️До лікарні звернувся житель Приозерного, який напередодні постраждав через удар російського безпілотника. \n\nОрієнтовно о 14:10 ворожий FPV-дрон влучив в дах будинку, в якому перебував 54-річний чоловік. \n\nУ постраждалого діагностували вибухову травму та контузію. Після надання меддопомоги йому призначили амбулаторне лікування.",
-"role":"official",
-"media":null,
-"thumb":null,
-"late":true
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"khersonskaODA"
-]
-}
-},
 {
 "id":"zoda_gov_ua/69569/zaporizhzhia",
 "first_t":"2026-12-03T11:26:38+00:00",
@@ -140981,7 +140944,7 @@
 "text":"❗️У Київському районі ворожим дроном був атакований приватний будинок. Пошкоджено паркан та вибиті вікна. На дану хвилину - без постраждалих, — Терехов\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ",
 "role":"local",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/Pwl-Bp5ODU_2Gj3dw8q2wdi3mT36TIh7yNvtIB5ivKtv59hBkAOv7ZCHO1slr6jrq-HVIY_AM6GMYz52XLuzyIMj8gEpV9oLuOByVAvNbBlMB_0QvtA7DtLAMvxHX-o9E1-_RRfqNl4i8Q83W0c5yXOttkVl_jXth4_4d8gAOVrzDaG0DhmOauAEN7MqerEveJvh0KY3u4h2U4t3rajjUcfn83RdmOVr7UpLqJBqgIdQ7DDcgh4Vz3fGgG9GbL633pe1WehXVNVM3ajrBtthx-k6CnRrlb3k8uxZm7LMStXepW7aPn0v4gVAyMe1D_VRMaEKP4rwIxmTk8WJ7YuPcg.jpg",
+"thumb":"https://cdn4.telesco.pe/file/Upnnhsai_GX_8hvCA5On_X4SmORI4bOOO1e3s1vMgx-n_eB-KVVUwenvyABJ9uqRr43_rugfdhrZBPEFmwMS12KhlE1_5EoLOYZIEWRWV452jykiuIjVuLhSO1Bk80-0fNHZxZEV03g3PIuPu7s0yURX8jVSTI2WW3RBbm9q7Vrbdw1Qca53HQWChtWhJrHttmDwXicNR0JCQZ685iIf8CoOE0mv5Rb634i4VML-sHvAQQPWxoTSL9sMmTPr8_qu4NTNdDUuUgWqyP2tZBSQaIlJBNJT01vu_Th6QaAFeosqEsJLk-3pTjCQj4CYi9eN6gzjCjQHyOJJOBgZmbJtoA.jpg",
 "loc":{
 "precision":"district",
 "name":"Київський район",
