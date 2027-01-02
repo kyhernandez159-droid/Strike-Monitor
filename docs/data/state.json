@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221477,
-"operatyvnohlep":252895,
-"info_zp":181417,
+"eyes_everywhere_ua":221484,
+"operatyvnohlep":252897,
+"info_zp":181418,
 "suspilnezaporizhzhya":67028,
 "yuzhny_front_ZOV":29297,
 "kpszsu":109187,
@@ -15,7 +15,7 @@
 "VA_Kyiv":23823,
 "chernigivskaODA":33555,
 "khersonskaODA":74641,
-"dsns_telegram":84524,
+"dsns_telegram":84530,
 "Ukrenergo":5805,
 "truexanewsua":151454,
 "monitorwarr":44624,
@@ -35,17 +35,17 @@
 "odesa_infoo":86221,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50192,
-"suspilnemykolaiv":81608,
+"suspilnemykolaiv":81609,
 "suspilnepoltava":57225,
 "poltavskaODA":80387,
 "suspilnecherkasy":78715,
 "suspilnekherson":86033,
 "suspilnelviv":31094,
-"belgorod01":107240,
+"belgorod01":107241,
 "kurskadm":114936,
 "ivan_fedorov_zp":49621,
 "prozaporizhzhia":5850,
-"AMK_Mapping":43061,
+"AMK_Mapping":43062,
 "GeneralStaffZSU":43355,
 "Sumy_news_ODA":46321,
 "VadymFilashkin":20467,
@@ -56,7 +56,7 @@
 "usf_army":2761,
 "ab3army":7792,
 "DeepStateUA":24362,
-"ssternenko":68012,
+"ssternenko":68013,
 "butusovplus":35970,
 "rybar":85825,
 "dva_majors":104233,
@@ -137,16 +137,15 @@
 "updates_sent":[]
 },
 "UA|Sumy":{
-"first_t":"2026-12-28T22:00:41+00:00",
-"last_t":"2026-12-28T22:00:41Z",
-"major":true,
-"why":[
-"deaths reported"
-],
+"first_t":"2027-01-02T03:20:00+00:00",
+"last_t":"2027-01-02T05:14:07Z",
+"major":false,
+"why":[],
 "event_ids":[
-"dsns_telegram/84233/region:Sumy"
+"astrapress/135526/sumy",
+"dsns_telegram/84530/sumy"
 ],
-"alerted_at":"2026-12-28T22:05:41Z",
+"alerted_at":"2027-01-02T05:15:17Z",
 "updates_sent":[]
 },
 "UA|Kharkiv":{
@@ -427,12 +426,17 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T05:10:19Z",
+"last_run":"2027-01-02T05:15:17Z",
 "errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
+"suspilne.media: HTTP Error 403: Forbidden",
+"wayback https://t.me/astrapress/135526: HTTP Error 404: NOT FOUND"
 ],
 "firms_last":"2027-01-02T04:35:16Z",
-"archive_queue":[],
+"archive_queue":[
+"https://t.me/Sumy_news_ODA/46321",
+"https://t.me/suspilnenews/82057",
+"https://t.me/dsns_telegram/84530"
+],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
 "https://t.me/operatyvnohlep/238786":"https://web.archive.org/web/2/https://t.me/operatyvnohlep/238786",
@@ -1273,6 +1277,11 @@
 "троєлюдейсереднихпідлітокпостраждаливнаслідокнічноїатакиросіяннажитловийбудинокусумахдитинінадаютьнеобхіднумедичнудопомогувлікарнізагрозижит":{
 "ch":"Sumy_news_ODA",
 "t":"2027-01-02T03:44:11+00:00",
+"region":null
+},
+"сумипісляросійськогоударупобагатоповерхівцірятувальникиврятували54людинисередних5дітейвлучаннясталосянарівні4гоповерху9поверховогожитловогоб":{
+"ch":"dsns_telegram",
+"t":"2027-01-02T05:14:07+00:00",
 "region":null
 }
 },

@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:10:19Z",
+"updated":"2027-01-02T05:15:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10610,20 +10610,6 @@
 ],
 "url":"https://t.me/kpszsu/107560",
 "text":"💣 КАБи на Дніпропетровщину"
-},
-{
-"t":"2026-12-26T05:15:02+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":"Cherkasy",
-"lat":49.444,
-"lon":32.06,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnecherkasy/78333",
-"text":"У Польщі заявили про повну солідарність із Фінляндією, над якою 23 грудня збили ймовірно російську ракету. Як стверджує міністр оборони Польщі Косіняк-Камиш, за"
 },
 {
 "t":"2026-12-26T05:15:04+00:00",
@@ -75555,6 +75541,32 @@
 ],
 "url":"https://t.me/kharkivlife/164337",
 "text":"БПЛАна Солоницівку\n\nUPD. На МД\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2027-01-02T05:10:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221478",
+"text":"КАБи довертають на Зарічне/ Комишуваху"
+},
+{
+"t":"2027-01-02T05:13:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221483",
+"text":"Новий реактивний з Донецька на Пологи"
 }
 ]
 }
