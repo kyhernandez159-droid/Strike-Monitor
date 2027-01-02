@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T10:55:16Z",
+"updated":"2027-01-02T11:00:25Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10890,46 +10890,6 @@
 ],
 "url":"https://t.me/kpszsu/107644",
 "text":"🚀КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T10:59:41+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107654",
-"text":"🏍 Реактивні БпЛА над Запоріжжям"
-},
-{
-"t":"2026-12-26T11:00:22+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107655",
-"text":"🏍 Реактивні БпЛА на сході Кіровоградщини західним курсом"
-},
-{
-"t":"2026-12-26T10:58:26+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80792",
-"text":"Лиманка реактивный1, 20 км берег"
 },
 {
 "t":"2026-12-26T11:01:39+00:00",
@@ -75648,6 +75608,90 @@
 ],
 "url":"https://t.me/kpszsu/109313",
 "text":"🏍 Дніпропетровщина: Реактивні БпЛА на сході області повз Томаківку курсом на Кривий Ріг"
+},
+{
+"t":"2027-01-02T10:58:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221928",
+"text":"Пуски КАБ з-під Пришибу в напрямку Запоріжжя"
+},
+{
+"t":"2027-01-02T10:59:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221929",
+"text":"КАБи пролітають західніше Василівки в напрямку русла !\n\nВектор Лисогірка/Канівське"
+},
+{
+"t":"2027-01-02T10:58:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253187",
+"text":"Пуски КАБ вектором на Малокатеринівку"
+},
+{
+"t":"2027-01-02T10:59:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181454",
+"text":"❗ Запоріжжя, уважно теж КАБ"
+},
+{
+"t":"2027-01-02T10:56:37+00:00",
+"region":"Bryansk",
+"country":"RU",
+"city":null,
+"lat":53.0,
+"lon":33.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109314",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
+},
+{
+"t":"2027-01-02T10:56:37+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109314",
+"text":"🏍 Реактивні БпЛА з Брянської обл., рф - на Чернігівщину."
 }
 ]
 }
