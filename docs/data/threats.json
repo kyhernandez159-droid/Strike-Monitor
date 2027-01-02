@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:40:18Z",
+"updated":"2027-01-02T06:45:20Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10820,30 +10820,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109315",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T06:40:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216771",
-"text":"Реактивний з Донецька на Гуляйполе"
-},
-{
-"t":"2026-12-26T06:43:39+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80648",
-"text":"Той реактивний який зник повертається назад\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-26T06:47:00+00:00",
@@ -75495,6 +75471,32 @@
 ],
 "url":"https://t.me/kpszsu/109218",
 "text":"🏍 Реактивні БпЛА на заході від Полтави, курс північ Черкащини."
+},
+{
+"t":"2027-01-02T06:40:48+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221642",
+"text":"Новий реактивний з Херсонщини курсом на Дніпрорудне"
+},
+{
+"t":"2027-01-02T06:40:41+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109219",
+"text":"🏍 Реактивний БпЛА на Київ зі сходу."
 }
 ]
 }

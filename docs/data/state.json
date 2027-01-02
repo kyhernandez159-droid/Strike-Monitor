@@ -1,12 +1,12 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221641,
-"operatyvnohlep":252991,
-"info_zp":181422,
+"eyes_everywhere_ua":221644,
+"operatyvnohlep":252992,
+"info_zp":181423,
 "suspilnezaporizhzhya":67030,
-"yuzhny_front_ZOV":29298,
-"kpszsu":109218,
-"suspilnenews":82063,
+"yuzhny_front_ZOV":29299,
+"kpszsu":109225,
+"suspilnenews":82064,
 "astrapress":135535,
 "zoda_gov_ua":70555,
 "synegubov":29060,
@@ -32,11 +32,11 @@
 "dnepr_operativ":120883,
 "vilkul":19347,
 "suspilneodesa":85326,
-"odesa_infoo":86287,
+"odesa_infoo":86294,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50195,
 "suspilnemykolaiv":81611,
-"suspilnepoltava":57225,
+"suspilnepoltava":57226,
 "poltavskaODA":80392,
 "suspilnecherkasy":78717,
 "suspilnekherson":86034,
@@ -45,12 +45,12 @@
 "kurskadm":114937,
 "ivan_fedorov_zp":49621,
 "prozaporizhzhia":5852,
-"AMK_Mapping":43088,
+"AMK_Mapping":43091,
 "GeneralStaffZSU":43356,
 "Sumy_news_ODA":46322,
 "VadymFilashkin":20468,
 "suspilnedonbas":48292,
-"vchasnoua":167413,
+"vchasnoua":167417,
 "kirovohradskaODA":55390,
 "robert_magyar":3105,
 "usf_army":2761,
@@ -68,10 +68,11 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T06:30:01Z",
+"last_t":"2027-01-02T06:43:01Z",
 "major":true,
 "why":[
-"deaths reported"
+"deaths reported",
+"missile / ballistic strike on Zaporizhzhia"
 ],
 "event_ids":[
 "eyes_everywhere_ua/220773/zaporizhzhia",
@@ -96,6 +97,7 @@
 "info_zp/181329/zaporizhzhia",
 "info_zp/181331/zaporizhzhia",
 "info_zp/181399/zaporizhzhia",
+"info_zp/181423/zaporizhzhia",
 "operatyvnohlep/252371/zaporizhzhia",
 "operatyvnohlep/252379/zaporizhzhia",
 "operatyvnohlep/252411/zaporizhzhia",
@@ -426,7 +428,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T06:40:18Z",
+"last_run":"2027-01-02T06:45:20Z",
 "errors":[],
 "firms_last":"2027-01-02T06:40:18Z",
 "archive_queue":[],
@@ -1174,11 +1176,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"александрхинштейнопубликовалсводкуобоперативнойобстановкевкурскойобластизапрошедшиесуткивсеговпериодс090031декабрядо09001январясбито10вражес":{
-"ch":"kurskadm",
-"t":"2027-01-01T06:39:14+00:00",
-"region":"Kursk"
-},
 "запоріжжялівийберегрозшуккотаубудьякомустаніживиймертвимтравмованиййогонезнайшлипісляобстрілутапожежіввечері22груднягенералхвост380507466090":{
 "ch":"info_zp",
 "t":"2027-01-01T06:54:49+00:00",
@@ -1307,6 +1304,11 @@
 "сшатаізраїльвідновилиударипоіранувибухипролуналивкількохмістахмивwhatsappinstagramtiktokthreads":{
 "ch":"info_zp",
 "t":"2027-01-02T06:30:01+00:00",
+"region":"Zaporizhzhia"
+},
+"1січняо2301завершивсядругийетапрежимуприпиненнявогнюякийтривав48годинповсійукраїнізацейчасгенштабзафіксував9775порушеньзбокурфпопривідсутніс":{
+"ch":"info_zp",
+"t":"2027-01-02T06:43:01+00:00",
 "region":"Zaporizhzhia"
 }
 },

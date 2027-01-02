@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:40:18Z",
+"updated":"2027-01-02T06:45:20Z",
 "events":[
 {
 "id":"VA_Kyiv/23155/kyiv",
@@ -141744,7 +141744,7 @@
 {
 "id":"shot_shot/103830/kyiv",
 "first_t":"2027-01-02T06:01:41+00:00",
-"last_t":"2027-01-02T06:01:41+00:00",
+"last_t":"2027-01-02T06:43:38+00:00",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
@@ -141767,11 +141767,24 @@
 "role":"russia",
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/VF01M8b3JlCzgReFw-_widvJIlnQELdsZjUk4HFLeRXdPWTLm-_4WuF40irduhYPsji4JeQ0eetHrkW2Z3MRiRvN4ec5Hc_mblTLGgvbd3yJYHs4UKMZKUNqIA_KI51KIdNnQSzomcRKhLbuDsFofWnOgD5qaML3vdVUJbtZlLe5S4Fh9Wl2fMOPsO1_F9eoQA1doaYCahTnylh5T4Am1FygG28ZO35HrZ5olfGCaEUZ1tIqTFQoSw_kaW27BpEW24yQCH4w3G7T3T6XlmGsAyMFR8S4gSL0IMBWQ8tLyUN3LchEsQoZX_i93Pha9kxaJVC0aEy6rQOjjsULfXw_GQ"
+},
+{
+"ch":"suspilnenews",
+"id":82064,
+"t":"2027-01-02T06:43:38+00:00",
+"url":"https://t.me/suspilnenews/82064",
+"text":"У Києві чутно вибухи, повідомляють кореспонденти Суспільного.",
+"role":"national",
+"media":null,
+"thumb":null,
+"heard":true
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 },
 {
 "id":"suspilnemykolaiv/81610/region:Mykolaiv",
@@ -142033,6 +142046,38 @@
 "role":"regional",
 "media":null,
 "thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"info_zp/181423/zaporizhzhia",
+"first_t":"2027-01-02T06:43:01+00:00",
+"last_t":"2027-01-02T06:43:01+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone",
+"missile",
+"glide bomb"
+],
+"reports":[
+{
+"ch":"info_zp",
+"id":181423,
+"t":"2027-01-02T06:43:01+00:00",
+"url":"https://t.me/info_zp/181423",
+"text":"❗ 1 січня о 23:01 завершився другий етап режиму припинення вогню, який тривав 48 годин по всій Україні — за цей час Генштаб зафіксував 9775 порушень з боку рф.\n\nПопри відсутність ракетних ударів та авіабомб, росіяни провели 8068 ударів БпЛА, 1615 обстрілів і 92 штурми. Унаслідок цих атак загинули 16 цивільних, ще 44 постраждали.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/C4L7QuTvC8FSwqK-rBXNhTQKeNQyQlNKnxMF9QNVGfK3b5Kv3PZJb8-MsAW-y0B8pvQ7542Jza9CCvm3lpHxHvIWDATdbhz5qWMREmxbU1CBuO4GOsVCY1IqCY9bweoPBpetLK2m91H1PuR1toPks30MJpWbAPiK0U9_o2f-SDz_EEL1NKB9jqHyG5mjCNhs61c63U7RIxmcg_ieBe_UErEgph1XupdkyMb1BHTrhxEZn1-xnzjM1Sivg8QWARlnVqMKe1NiygNoYhn_1vh-WCaLWZGnUNNoCHTkeZPk63cpLYmKQVBkjpvrmb2Jk000igZ7BCxahgLIhia9LR9yxQ.jpg"
 }
 ],
 "district":null,
