@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T07:20:19Z",
+"updated":"2027-01-02T07:25:14Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,32 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T07:21:28+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216795",
-"text":"Пара реактивних вздовж північного перетину курс Славгород"
-},
-{
-"t":"2026-12-26T07:22:22+00:00",
-"region":"Sumy",
-"country":"UA",
-"city":"Sumy",
-"lat":50.907,
-"lon":34.798,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107600",
-"text":"🛵 БпЛА на Суми з півночі."
 },
 {
 "t":"2026-12-26T07:26:42+00:00",
@@ -75561,6 +75535,90 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/86352",
 "text":"Там є три реактивні шах,на косі поки курс Миколаїв\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T07:24:54+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253047",
+"text":"🏍 БпЛА на Лукашеве повертається з Дніпропетровщини"
+},
+{
+"t":"2027-01-02T07:20:27+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109254",
+"text":"🏍 Чернігівщина: Реактивний БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2027-01-02T07:20:27+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109254",
+"text":"🏍 Чернігівщина: Реактивний БпЛА повз Славутич, курсом на Київщину."
+},
+{
+"t":"2027-01-02T07:20:54+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":"Brovary",
+"lat":50.511,
+"lon":30.79,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109255",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Бровари"
+},
+{
+"t":"2027-01-02T07:21:33+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109256",
+"text":"🛵 Суми: БпЛА з півночі"
+},
+{
+"t":"2027-01-02T07:23:08+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109257",
+"text":"⚠ Київ\n🏍 Реактивні БпЛА над містом, перебувайте в укриттях!"
 }
 ]
 }
