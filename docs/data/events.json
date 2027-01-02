@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T12:25:14Z",
+"updated":"2027-01-02T12:30:39Z",
 "events":[
 {
 "id":"khersonskaODA/72692/kherson",
@@ -143110,6 +143110,49 @@
 "district":null,
 "loc":null,
 "confirm":{}
+},
+{
+"id":"info_zp/181485/zaporizhzhia",
+"first_t":"2027-01-02T12:25:27+00:00",
+"last_t":"2027-01-02T12:27:38+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"glide bomb"
+],
+"reports":[
+{
+"ch":"info_zp",
+"id":181485,
+"t":"2027-01-02T12:25:27+00:00",
+"url":"https://t.me/info_zp/181485",
+"text":"😳 Також після вибухів вилетіли вікна в готелі на БШ\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/q7u_Bg1V-L8eeBicqAH353SmYKfOhwE9l7ussotLuorokcvAc_r8h1s3fWf5Bxiz51rSzi08M9Jh3Bvql9ordDfVL7xzVlKZw1aqu1aXZl9aNXmeiFhH_BP7Kq-9BhuIu9CqVuGlY_YaxXIkdyv-ngH9t67y_NVapIRo-Ctozp_ip-jhk-m_uu9FM1RVyiIPswu28LLLuCdswas6YicU9wGeYrmY807yzS0AFayjWdomkxjDVhzj9_uJdpphNSzIYKAMdDHJiPoOd8FLD_ZClZz1GQw1rQNH4kcwNUUug4-CjLqJiAaKehm0Cad4MilBRhWA7Bx3BgfBrcbgcIUSYw.jpg",
+"heard":true
+},
+{
+"ch":"ProZaporizhzhia",
+"id":5861,
+"t":"2027-01-02T12:27:38+00:00",
+"url":"https://t.me/ProZaporizhzhia/5861",
+"text":"Після ударів КАБами у Запоріжжі пошкоджень також зазнав готель \n\n@prozaporizhzhia",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/jgqYxGMMPDm4rKqg2d-vOy9uKCsedrheijiEoOqYt0fvEJ_POQllxlRFne78OfUPN3jo76yKfhdSICRXyrRYNDlUcYiO8H_2c1MUMJAMzcp7ZXepgyaqkA1xegFSUyCVbS3v6rsbcq4XjHTTFJmcHNCWeeqGRV8X_gf6LdXLu1IdpvBfc2tojDTTXu3rfc4OIUElWbm8mH6DI61Fc-AFiMw-h-3e6w4Ev-In1dMIE_G_ubCtRNTktzUN5dwdhgn5rtoYL9X3Y7HTj3VmSljzd7xJ-sSdnhA7beMLd1gltIuu02lhwJ3y_65cY_u6hjc0z48Vq3Y73TkUPAn0UWIVlA.jpg"
+}
+],
+"district":null,
+"loc":null,
+"confirm":{
+"sources":2
+}
 }
 ]
 }

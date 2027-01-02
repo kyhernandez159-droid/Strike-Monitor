@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T12:25:14Z",
+"updated":"2027-01-02T12:30:39Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -11088,20 +11088,6 @@
 "text":"І ще група КАБів на Комишуваху/Щасливе\n\nТварюки"
 },
 {
-"t":"2026-12-26T12:29:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/249061",
-"text":"КАБи впали усі"
-},
-{
 "t":"2026-12-26T12:29:43+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -11170,20 +11156,6 @@
 ],
 "url":"https://t.me/kpszsu/107684",
 "text":"🏍 Реактивний БпЛА з Хмельниччини на Тернопільщину у напрямку Тернополя."
-},
-{
-"t":"2026-12-26T12:30:07+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":null,
-"lat":51.0,
-"lon":40.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/gusev_36/8309",
-"text":"Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА.\n\nЗайдите в помещение, отойдите от окон. Если увидели БПЛА "
 },
 {
 "t":"2026-12-26T12:35:12+00:00",
@@ -75974,6 +75946,62 @@
 ],
 "url":"https://t.me/kpszsu/109334",
 "text":"🏍 Кременчук: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2027-01-02T12:25:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109335",
+"text":"🏍 Харківщина: Реактивний БпЛА курсом на н.п.Балаклія."
+},
+{
+"t":"2027-01-02T12:26:08+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109336",
+"text":"🏍 Миколаїв: реактивний БпЛА з півдня"
+},
+{
+"t":"2027-01-02T12:26:52+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81630",
+"text":"Реактивний БпЛА на Миколаїв з півдня — ПС ЗСУ"
+},
+{
+"t":"2027-01-02T12:26:26+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnepoltava/57233",
+"text":"Реактивний БпЛА в напрямку Кременчука - ПС ЗСУ"
 }
 ]
 }
