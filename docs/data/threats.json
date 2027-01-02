@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T10:40:18Z",
+"updated":"2027-01-02T10:45:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,48 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T10:40:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216878",
-"text":"Молнія Шевчік, уважно"
-},
-{
-"t":"2026-12-26T10:42:34+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248926",
-"text":"БпЛА «Молнія» курсом на Заводи"
-},
-{
-"t":"2026-12-26T10:41:42+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107643",
-"text":"🏍 Реактивний БпЛА на півночі Київщини західним курсом"
 },
 {
 "t":"2026-12-26T10:43:38+00:00",
@@ -75522,6 +75480,90 @@
 ],
 "url":"https://t.me/kpszsu/109307",
 "text":"🛵 Сумщина: Ударні БпЛА з північно-східного напрямку курсом на Білопілля та Лебедин"
+},
+{
+"t":"2027-01-02T10:42:52+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221893",
+"text":"Пуски КАБ курсом на Малокатеринівку"
+},
+{
+"t":"2027-01-02T10:44:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221896",
+"text":"КАБи вилетіли на русло !\n\nЗміна вектору на Розумівку"
+},
+{
+"t":"2027-01-02T10:40:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253174",
+"text":"Загроза КАБ. Літак під Пришиб"
+},
+{
+"t":"2027-01-02T10:43:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253175",
+"text":"Пуски КАБ вектором на Малокатеринівку"
+},
+{
+"t":"2027-01-02T10:40:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181444",
+"text":"❗ Загроза КАБ"
+},
+{
+"t":"2027-01-02T10:42:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181445",
+"text":"❗ Запоріжжя, уважно через КАБ"
 }
 ]
 }
