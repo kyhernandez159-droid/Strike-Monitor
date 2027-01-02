@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:05:16Z",
+"updated":"2027-01-02T06:10:21Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10778,48 +10778,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216750",
 "text":"Пуск КАБів в напрямку Оріхів"
-},
-{
-"t":"2026-12-26T06:08:44+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107579",
-"text":"🏍 Черкащина: реактивний БпЛА повз Жашків у напрямку Київщини."
-},
-{
-"t":"2026-12-26T06:08:44+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107579",
-"text":"🏍 Черкащина: реактивний БпЛА повз Жашків у напрямку Київщини."
-},
-{
-"t":"2026-12-26T06:09:35+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78336",
-"text":"❗️Реактивний БпЛА повз Жашків у напрямку Київщини, повідомили у Повітряних силах."
 },
 {
 "t":"2026-12-26T06:14:03+00:00",
@@ -75519,6 +75477,60 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221564",
 "text":"Виліз реактивний до Дерезівки з півночі"
+},
+{
+"t":"2027-01-02T06:06:37+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221569",
+"text":"Виліз ще один реактивний Розумівка"
+},
+{
+"t":"2027-01-02T06:05:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252947",
+"text":"🏍 БпЛА в бік Українки"
+},
+{
+"t":"2027-01-02T06:06:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252949",
+"text":"🏍 БпЛА Розумівка/НХ"
+},
+{
+"t":"2027-01-02T06:07:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109196",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня та півночі."
 }
 ]
 }
