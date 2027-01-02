@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:05:32Z",
+"updated":"2027-01-02T05:10:19Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10610,20 +10610,6 @@
 ],
 "url":"https://t.me/kpszsu/107560",
 "text":"💣 КАБи на Дніпропетровщину"
-},
-{
-"t":"2026-12-26T05:08:16+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107563",
-"text":"🏍 Реактивний БпЛА повз Яворницьке у напрямку Дніпра"
 },
 {
 "t":"2026-12-26T05:15:02+00:00",
@@ -75527,6 +75513,48 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221466",
 "text":"Реактивний з Донецька курсом на Пологи"
+},
+{
+"t":"2027-01-02T05:06:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221472",
+"text":"Пуск КАБів в напрямку Юрківка/Одарівка"
+},
+{
+"t":"2027-01-02T05:06:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252891",
+"text":"Знову КАБи вектором на Одарівку"
+},
+{
+"t":"2027-01-02T05:05:50+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164337",
+"text":"БПЛАна Солоницівку\n\nUPD. На МД\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
