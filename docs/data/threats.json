@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T00:20:16Z",
+"updated":"2027-01-02T00:25:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75134,6 +75134,58 @@
 ],
 "url":"https://t.me/odesa_infoo/86027",
 "text":"Авіація в море летить \n будуть КАБИ ❗️❗️❗️"
+},
+{
+"t":"2027-01-02T00:22:18+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221239",
+"text":"Реактивний завертає на Богатирівку"
+},
+{
+"t":"2027-01-02T00:23:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221243",
+"text":"Реактивний на ГЕС!"
+},
+{
+"t":"2027-01-02T00:24:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109144",
+"text":"🏍 Запоріжжя: реактивний БпЛА над містом"
+},
+{
+"t":"2027-01-02T00:24:33+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109145",
+"text":"🚀 Керована авіаційна ракета у напрямку Миколаївщини"
 }
 ]
 }
