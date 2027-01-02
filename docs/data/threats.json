@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T09:45:16Z",
+"updated":"2027-01-02T09:50:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,20 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T09:46:04+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/khersonskaODA/74204",
-"text":"💥 23 окрема механізована бригада продовжує набір рекрутів до мобільних вогневих груп.\n\nЯкщо маєш водійські навички та цікавишся великокаліберною зброєю — приєдн"
 },
 {
 "t":"2026-12-26T09:54:02+00:00",
@@ -75556,6 +75542,62 @@
 ],
 "url":"https://t.me/operatyvnohlep/253154",
 "text":"Космос/Піски – уважно по FPV"
+},
+{
+"t":"2027-01-02T09:45:38+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Zhytomyr",
+"lat":50.254,
+"lon":28.658,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109295",
+"text":"🏍 Житомир: реактивний БпЛА в напрямку міста з півночі"
+},
+{
+"t":"2027-01-02T09:46:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109296",
+"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста з півдня"
+},
+{
+"t":"2027-01-02T09:47:06+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109297",
+"text":"💣 КаБИ на північ Харківщини"
+},
+{
+"t":"2027-01-02T09:47:33+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/suspilne_kharkiv/109717",
+"text":"КАБи на північ Харківщини — Повітряні сили"
 }
 ]
 }
