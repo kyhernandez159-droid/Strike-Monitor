@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221755,
-"operatyvnohlep":253070,
+"eyes_everywhere_ua":221756,
+"operatyvnohlep":253073,
 "info_zp":181427,
 "suspilnezaporizhzhya":67032,
-"yuzhny_front_ZOV":29299,
-"kpszsu":109269,
+"yuzhny_front_ZOV":29300,
+"kpszsu":109270,
 "suspilnenews":82065,
 "astrapress":135545,
 "zoda_gov_ua":70556,
@@ -28,14 +28,14 @@
 "suspilne_kharkiv":109714,
 "kharkivlife":164350,
 "ihor_terekhov":5267,
-"suspilnednipro":76377,
+"suspilnednipro":76379,
 "dnepr_operativ":120888,
 "vilkul":19347,
 "suspilneodesa":85327,
-"odesa_infoo":86355,
+"odesa_infoo":86361,
 "vitaliy_klitschko":8598,
 "suspilnesumy":50200,
-"suspilnemykolaiv":81614,
+"suspilnemykolaiv":81615,
 "suspilnepoltava":57227,
 "poltavskaODA":80397,
 "suspilnecherkasy":78723,
@@ -45,12 +45,12 @@
 "kurskadm":114937,
 "ivan_fedorov_zp":49621,
 "prozaporizhzhia":5852,
-"AMK_Mapping":43139,
+"AMK_Mapping":43141,
 "GeneralStaffZSU":43357,
 "Sumy_news_ODA":46324,
 "VadymFilashkin":20470,
 "suspilnedonbas":48294,
-"vchasnoua":167421,
+"vchasnoua":167422,
 "kirovohradskaODA":55391,
 "robert_magyar":3107,
 "usf_army":2761,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T08:10:19Z",
+"last_t":"2027-01-02T08:24:23Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -125,7 +125,8 @@
 "operatyvnohlep/252985/zaporizhzhia",
 "operatyvnohlep/253026/zaporizhzhia",
 "operatyvnohlep/253066/zaporizhzhia",
-"operatyvnohlep/253067/zaporizhzhia"
+"operatyvnohlep/253067/zaporizhzhia",
+"operatyvnohlep/253073/zaporizhzhia"
 ],
 "alerted_at":"2027-01-01T01:00:25Z",
 "updates_sent":[
@@ -434,7 +435,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T08:20:19Z",
+"last_run":"2027-01-02T08:25:15Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1184,11 +1185,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"київунаслідокпожежівбагатоповерхівцідарницькогорайонузагинули3людинисередних2дітейу28поверховомужитловомубудинкузагоріласяквартирана26мупове":{
-"ch":"dsns_telegram",
-"t":"2027-01-01T08:16:32+00:00",
-"region":null
-},
 "російськівійськаатакувалирятувальниківназапоріжжітадонеччинінапередодніновогорокунадонеччиніпідчасевакуаціїмаломобільноїжінкизісвятогірської":{
 "ch":"dsns_telegram",
 "t":"2027-01-01T09:19:58+00:00",
@@ -1333,6 +1329,11 @@
 "ch":"dnepr_operativ",
 "t":"2027-01-02T08:11:26+00:00",
 "region":"Dnipropetrovsk"
+},
+"військовісшапризупинилибезпековупідтримкусуденщопроходятьормузькоюпротокоюпіслявідновленняавіаударівпоіранупопередившищонеможутьгарантуватиб":{
+"ch":"operatyvnohlep",
+"t":"2027-01-02T08:24:23+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
