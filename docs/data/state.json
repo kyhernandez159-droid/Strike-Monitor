@@ -1,7 +1,7 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221594,
-"operatyvnohlep":252964,
+"eyes_everywhere_ua":221602,
+"operatyvnohlep":252970,
 "info_zp":181420,
 "suspilnezaporizhzhya":67029,
 "yuzhny_front_ZOV":29298,
@@ -32,9 +32,9 @@
 "dnepr_operativ":120883,
 "vilkul":19347,
 "suspilneodesa":85326,
-"odesa_infoo":86261,
+"odesa_infoo":86263,
 "vitaliy_klitschko":8597,
-"suspilnesumy":50194,
+"suspilnesumy":50195,
 "suspilnemykolaiv":81610,
 "suspilnepoltava":57225,
 "poltavskaODA":80392,
@@ -42,13 +42,13 @@
 "suspilnekherson":86034,
 "suspilnelviv":31094,
 "belgorod01":107241,
-"kurskadm":114936,
+"kurskadm":114937,
 "ivan_fedorov_zp":49621,
 "prozaporizhzhia":5852,
 "AMK_Mapping":43083,
 "GeneralStaffZSU":43356,
 "Sumy_news_ODA":46322,
-"VadymFilashkin":20467,
+"VadymFilashkin":20468,
 "suspilnedonbas":48291,
 "vchasnoua":167411,
 "kirovohradskaODA":55390,
@@ -425,10 +425,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T06:15:16Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-02T06:20:20Z",
+"errors":[],
 "firms_last":"2027-01-02T05:40:17Z",
 "archive_queue":[],
 "archived":{
@@ -1164,7 +1162,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472691
+"suspilne.media":1472696
 },
 "frontline_last":"2027-01-02T00:31:12Z",
 "geoconfirmed_last":"2027-01-02T05:25:17Z",
@@ -1304,6 +1302,11 @@
 "ch":"ihor_terekhov",
 "t":"2027-01-02T06:00:59+00:00",
 "region":"Kharkiv"
+},
+"александрхинштейнопубликовалсводкуобоперативнойобстановкевкурскойобластизапрошедшиесуткивсеговпериодс09001январядо09002январясбито17вражески":{
+"ch":"kurskadm",
+"t":"2027-01-02T06:18:23+00:00",
+"region":"Kursk"
 }
 },
 "fine_loc_v1":true,
