@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221484,
-"operatyvnohlep":252897,
+"eyes_everywhere_ua":221493,
+"operatyvnohlep":252900,
 "info_zp":181418,
 "suspilnezaporizhzhya":67028,
-"yuzhny_front_ZOV":29297,
-"kpszsu":109187,
+"yuzhny_front_ZOV":29298,
+"kpszsu":109188,
 "suspilnenews":82060,
 "astrapress":135532,
 "zoda_gov_ua":70555,
@@ -44,7 +44,7 @@
 "belgorod01":107241,
 "kurskadm":114936,
 "ivan_fedorov_zp":49621,
-"prozaporizhzhia":5850,
+"prozaporizhzhia":5851,
 "AMK_Mapping":43062,
 "GeneralStaffZSU":43355,
 "Sumy_news_ODA":46321,
@@ -426,15 +426,13 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T05:15:17Z",
+"last_run":"2027-01-02T05:20:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden",
-"wayback https://t.me/astrapress/135526: HTTP Error 404: NOT FOUND"
+"wayback https://t.me/suspilnenews/82057: HTTP Error 520: UNKNOWN"
 ],
 "firms_last":"2027-01-02T04:35:16Z",
 "archive_queue":[
-"https://t.me/Sumy_news_ODA/46321",
-"https://t.me/suspilnenews/82057",
 "https://t.me/dsns_telegram/84530"
 ],
 "archived":{
@@ -1159,7 +1157,8 @@
 "https://t.me/dsns_telegram/84477":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84477",
 "https://t.me/exilenova_plus/36633":"https://web.archive.org/web/2/https://t.me/exilenova_plus/36633",
 "https://t.me/belgorod01/107220":"https://web.archive.org/web/2/https://t.me/belgorod01/107220",
-"https://t.me/kurskadm/114936":"https://web.archive.org/web/2/https://t.me/kurskadm/114936"
+"https://t.me/kurskadm/114936":"https://web.archive.org/web/2/https://t.me/kurskadm/114936",
+"https://t.me/Sumy_news_ODA/46321":"https://web.archive.org/web/2/https://t.me/Sumy_news_ODA/46321"
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{

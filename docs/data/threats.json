@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:15:17Z",
+"updated":"2027-01-02T05:20:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10626,32 +10626,6 @@
 "text":"Пуск КАБів з під Гуляйполе курсом на Тернувате"
 },
 {
-"t":"2026-12-26T05:19:43+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216707",
-"text":"Реактивний з півночі до Томаківки"
-},
-{
-"t":"2026-12-26T05:19:11+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248808",
-"text":"КАБи летять вектором на Новомиколаївку"
-},
-{
 "t":"2026-12-26T05:17:09+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10664,62 +10638,6 @@
 ],
 "url":"https://t.me/kpszsu/107564",
 "text":"🚀КАБи на Запорізьку область."
-},
-{
-"t":"2026-12-26T05:18:01+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107565",
-"text":"🏍 Реактивний БпЛА на заході Хмельниччини повз Теофіполь, курс на північ Тернопільщини."
-},
-{
-"t":"2026-12-26T05:18:01+00:00",
-"region":"Ternopil",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":25.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107565",
-"text":"🏍 Реактивний БпЛА на заході Хмельниччини повз Теофіполь, курс на північ Тернопільщини."
-},
-{
-"t":"2026-12-26T05:18:54+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107566",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Городню, курс південно-західний"
-},
-{
-"t":"2026-12-26T05:20:14+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216708",
-"text":"КАБи далі до Нововікторівки"
 },
 {
 "t":"2026-12-26T05:21:44+00:00",
@@ -75567,6 +75485,90 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221483",
 "text":"Новий реактивний з Донецька на Пологи"
+},
+{
+"t":"2027-01-02T05:14:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221485",
+"text":"Ще пуск КАБ вектором до Юрківки"
+},
+{
+"t":"2027-01-02T05:16:40+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221489",
+"text":"КАБи пролітають ЛБЗ курс Зарічне/Комишуваха"
+},
+{
+"t":"2027-01-02T05:15:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252898",
+"text":"🏍 БпЛА на Малокатеринівку та Привітне"
+},
+{
+"t":"2027-01-02T05:17:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252899",
+"text":"🏍 БпЛА Скелювате"
+},
+{
+"t":"2027-01-02T05:16:23+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109188",
+"text":"🏍 Реактивні БпЛА на Харків та Запоріжжя! Перебувайте у безпечних місцях!"
+},
+{
+"t":"2027-01-02T05:16:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109188",
+"text":"🏍 Реактивні БпЛА на Харків та Запоріжжя! Перебувайте у безпечних місцях!"
 }
 ]
 }
