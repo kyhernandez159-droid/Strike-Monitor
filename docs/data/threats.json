@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T08:30:21Z",
+"updated":"2027-01-02T08:35:15Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,34 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T08:32:16+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107619",
-"text":"🏍 Реактивний БпЛА в р-ні Хмільника курсом на Хмельниччину."
-},
-{
-"t":"2026-12-26T08:32:59+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107620",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря курсом на Миколаївщину (Очаків)"
 },
 {
 "t":"2026-12-26T08:38:09+00:00",
@@ -75437,6 +75409,48 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/86366",
 "text":"Ліски пролітає реактивний курсом КІЛІЯ 1рш\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T08:33:01+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221762",
+"text":"Невстановлений БпЛА Аеропорт з півдня"
+},
+{
+"t":"2027-01-02T08:33:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253079",
+"text":"Додатково БпЛА курсом на Аеропорт"
+},
+{
+"t":"2027-01-02T08:31:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109271",
+"text":"🏍 Запоріжжя: реактивний БпЛА з півдня"
 }
 ]
 }
