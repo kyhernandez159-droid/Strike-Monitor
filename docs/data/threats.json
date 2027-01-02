@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T10:15:33Z",
+"updated":"2027-01-02T10:20:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,20 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T10:15:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107635",
-"text":"🏍 Реактивний БпЛА на м. Запоріжжя з півдня."
 },
 {
 "t":"2026-12-26T10:24:20+00:00",
@@ -75566,6 +75552,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/253166",
 "text":"Пуски КАБ вектором на Тернувате/Самійлівку"
+},
+{
+"t":"2027-01-02T10:16:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221883",
+"text":"КАБи пролітають ЛБЗ курсом до Терсянки/Нововікторівки"
+},
+{
+"t":"2027-01-02T10:16:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253167",
+"text":"Невстановлений БпЛА на Вільнянськ"
+},
+{
+"t":"2027-01-02T10:16:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109302",
+"text":"💣 КАБи на Запорізьку область"
 }
 ]
 }
