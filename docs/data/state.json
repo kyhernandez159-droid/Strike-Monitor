@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221742,
-"operatyvnohlep":253058,
+"eyes_everywhere_ua":221747,
+"operatyvnohlep":253064,
 "info_zp":181426,
 "suspilnezaporizhzhya":67030,
 "yuzhny_front_ZOV":29299,
-"kpszsu":109265,
+"kpszsu":109266,
 "suspilnenews":82064,
 "astrapress":135538,
 "zoda_gov_ua":70555,
@@ -58,7 +58,7 @@
 "DeepStateUA":24362,
 "ssternenko":68021,
 "butusovplus":35973,
-"rybar":85834,
+"rybar":85835,
 "dva_majors":104236,
 "wargonzo":39446,
 "voenacher":100171,
@@ -431,9 +431,11 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T07:40:17Z",
-"errors":[],
-"firms_last":"2027-01-02T06:40:18Z",
+"last_run":"2027-01-02T07:45:19Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
+"firms_last":"2027-01-02T07:45:19Z",
 "archive_queue":[],
 "archived":{
 "https://t.me/eyes_everywhere_ua/203850":"https://web.archive.org/web/2/https://t.me/eyes_everywhere_ua/203850",
