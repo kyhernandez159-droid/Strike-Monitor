@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:00:26Z",
+"updated":"2027-01-02T06:05:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10778,88 +10778,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216750",
 "text":"Пуск КАБів в напрямку Оріхів"
-},
-{
-"t":"2026-12-26T06:03:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216751",
-"text":"КАБи пролітають ТОТ Нестерянку курс беруть на Зарічне \nЩасливе /Кущове уважно"
-},
-{
-"t":"2026-12-26T06:01:35+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Orikhiv",
-"lat":47.567,
-"lon":35.784,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248837",
-"text":"Знову КАБи вектором на Оріхів/Таврійське"
-},
-{
-"t":"2026-12-26T06:04:24+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":30.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107578",
-"text":"🏍 Одещина: реактивні БпЛА курсом на Білгород-Дністровський"
-},
-{
-"t":"2026-12-26T06:04:20+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80524",
-"text":"Розкішне на вас два хочуть реактивних\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-26T06:03:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":null,
-"lat":47.5,
-"lon":35.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vchasnoua/166749",
-"text":"❗️7383 рази росія порушила домовленість про припинення вогню, - Генштаб\n\n25 грудня о 23:01 завершився 48-годинний режим припинення вогню, який мав діяти на всій"
-},
-{
-"t":"2026-12-26T06:03:47+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vchasnoua/166749",
-"text":"❗️7383 рази росія порушила домовленість про припинення вогню, - Генштаб\n\n25 грудня о 23:01 завершився 48-годинний режим припинення вогню, який мав діяти на всій"
 },
 {
 "t":"2026-12-26T06:08:44+00:00",
@@ -75577,6 +75495,30 @@
 ],
 "url":"https://t.me/kharkivlife/164340",
 "text":"❗️Ворог завдав удару реактивним БПЛА по Новобаварському району. Наслідки уточнюємо, — Терехов \nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
+},
+{
+"t":"2027-01-02T06:02:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221560",
+"text":"Реактивний від Полог до Василівки"
+},
+{
+"t":"2027-01-02T06:04:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221564",
+"text":"Виліз реактивний до Дерезівки з півночі"
 }
 ]
 }
