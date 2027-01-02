@@ -2,22 +2,22 @@
 "last_ids":{
 "eyes_everywhere_ua":221754,
 "operatyvnohlep":253070,
-"info_zp":181426,
+"info_zp":181427,
 "suspilnezaporizhzhya":67032,
 "yuzhny_front_ZOV":29299,
 "kpszsu":109267,
 "suspilnenews":82065,
 "astrapress":135545,
-"zoda_gov_ua":70555,
+"zoda_gov_ua":70556,
 "synegubov":29065,
 "dnipropetrovskaODA":34399,
 "odeskaODA":23486,
 "VA_Kyiv":23826,
 "chernigivskaODA":33557,
 "khersonskaODA":74644,
-"dsns_telegram":84540,
+"dsns_telegram":84549,
 "Ukrenergo":5805,
-"truexanewsua":151465,
+"truexanewsua":151467,
 "monitorwarr":44624,
 "mod_russia":70491,
 "opershtab23":17376,
@@ -29,7 +29,7 @@
 "kharkivlife":164350,
 "ihor_terekhov":5267,
 "suspilnednipro":76377,
-"dnepr_operativ":120887,
+"dnepr_operativ":120888,
 "vilkul":19347,
 "suspilneodesa":85327,
 "odesa_infoo":86355,
@@ -41,11 +41,11 @@
 "suspilnecherkasy":78722,
 "suspilnekherson":86035,
 "suspilnelviv":31095,
-"belgorod01":107245,
+"belgorod01":107246,
 "kurskadm":114937,
 "ivan_fedorov_zp":49621,
 "prozaporizhzhia":5852,
-"AMK_Mapping":43132,
+"AMK_Mapping":43136,
 "GeneralStaffZSU":43357,
 "Sumy_news_ODA":46324,
 "VadymFilashkin":20470,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T07:49:26Z",
+"last_t":"2027-01-02T08:10:19Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -99,6 +99,7 @@
 "info_zp/181399/zaporizhzhia",
 "info_zp/181423/zaporizhzhia",
 "info_zp/181426/zaporizhzhia",
+"info_zp/181427/zaporizhzhia",
 "operatyvnohlep/252371/zaporizhzhia",
 "operatyvnohlep/252379/zaporizhzhia",
 "operatyvnohlep/252411/zaporizhzhia",
@@ -433,8 +434,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T08:10:19Z",
-"errors":[],
+"last_run":"2027-01-02T08:15:17Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-02T07:45:19Z",
 "archive_queue":[],
 "archived":{
@@ -1320,6 +1323,16 @@
 "ch":"suspilnezaporizhzhya",
 "t":"2027-01-02T08:07:34+00:00",
 "region":"Zaporizhzhia"
+},
+"узапоріжжівнаслідоквлучаньfpvдронівпожитловійзабудовітаавтомобіляхпораненняотрималижінкататроєчоловіківнацполіціяпошкодженовікнаатбводномузр":{
+"ch":"info_zp",
+"t":"2027-01-02T08:10:19+00:00",
+"region":"Zaporizhzhia"
+},
+"сшатаізраїльвідновилиударипоірануамериканцівпершезастосувалинадпотужнуавіабомбумативсіхбомбїїскинулинаострівфарсідерозташованавійськовабазак":{
+"ch":"dnepr_operativ",
+"t":"2027-01-02T08:11:26+00:00",
+"region":"Dnipropetrovsk"
 }
 },
 "fine_loc_v1":true,
