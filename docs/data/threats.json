@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T08:35:15Z",
+"updated":"2027-01-02T08:40:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,20 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T08:38:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216811",
-"text":"Невстановлений БпЛА від с.Шевкенківське курсом до Тарасівки"
 },
 {
 "t":"2026-12-26T08:41:23+00:00",
@@ -75451,6 +75437,86 @@
 ],
 "url":"https://t.me/kpszsu/109271",
 "text":"🏍 Запоріжжя: реактивний БпЛА з півдня"
+},
+{
+"t":"2027-01-02T08:37:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221771",
+"text":"Реактивний до Новоіванківки зі сходу"
+},
+{
+"t":"2027-01-02T08:37:52+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109272",
+"text":"🏍 Миколаїв: реактивний БпЛА з півдня"
+},
+{
+"t":"2027-01-02T08:38:26+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109273",
+"text":"🏍 Запоріжжя: реактивний БпЛА зі сходу"
+},
+{
+"t":"2027-01-02T08:37:50+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86385",
+"text":"БЕРЕЗІВСЬКИЙ РАЙОН НАРАЗІ ОДИН РЕАКТИВНИЙ ЗАГРОЗА\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T08:37:47+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/vitaliy_klitschko/8599",
+"text":"У Голосіївському районі БпЛА впав на відкритій території. \nЕкстрені служби прямують на місце."
+},
+{
+"t":"2027-01-02T08:38:24+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81617",
+"text":"Реактивний БпЛА з півдня на Миколаїв — Повітряні сили ЗСУ"
 }
 ]
 }
