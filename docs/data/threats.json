@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:35:17Z",
+"updated":"2027-01-02T06:40:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75467,6 +75467,34 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/221632",
 "text":"Невстановлений БпЛА Криничне"
+},
+{
+"t":"2027-01-02T06:36:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252988",
+"text":"🏍 БпЛА курсом на Аеропорт"
+},
+{
+"t":"2027-01-02T06:40:02+00:00",
+"region":"Cherkasy",
+"country":"UA",
+"city":null,
+"lat":49.2,
+"lon":31.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109218",
+"text":"🏍 Реактивні БпЛА на заході від Полтави, курс північ Черкащини."
 }
 ]
 }
