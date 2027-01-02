@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:35:16Z",
+"updated":"2027-01-02T04:40:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10598,60 +10598,6 @@
 "text":"💣 КАБи на Донеччину"
 },
 {
-"t":"2026-12-26T04:38:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216662",
-"text":"Виліз реактивний на Заводи"
-},
-{
-"t":"2026-12-26T04:39:06+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248780",
-"text":"🏍 БпЛА Локаційно Заводи"
-},
-{
-"t":"2026-12-26T04:35:21+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":"Vinnytsia",
-"lat":49.233,
-"lon":28.468,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107555",
-"text":"🏍 Вінниця: реактивний БпЛА курсом на місто зі сходу"
-},
-{
-"t":"2026-12-26T04:37:46+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":"Vinnytsia",
-"lat":49.233,
-"lon":28.468,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107556",
-"text":"🏍Вінниця: реактивний БпЛА над містом (Масложир)!"
-},
-{
 "t":"2026-12-26T04:43:50+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10676,20 +10622,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248787",
 "text":"🏍 БпЛА над Розумівкою виліз"
-},
-{
-"t":"2026-12-26T04:39:54+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107557",
-"text":"🏍Запоріжжя: реактивні БпЛА над містом!"
 },
 {
 "t":"2026-12-26T04:50:42+00:00",
@@ -75429,6 +75361,116 @@
 ],
 "url":"https://t.me/operatyvnohlep/252843",
 "text":"Пуск КАБ вектором на Комишуваху/Таврійське"
+},
+{
+"t":"2027-01-02T04:35:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221415",
+"text":"КАБи далі Одарівка"
+},
+{
+"t":"2027-01-02T04:36:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221417",
+"text":"Піски/ Космос уважно по ФПВ"
+},
+{
+"t":"2027-01-02T04:37:24+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221418",
+"text":"КАБи далі на Дружне/ Дудникове"
+},
+{
+"t":"2027-01-02T04:38:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221420",
+"text":"Виліз реактивний Селище Мокрянка"
+},
+{
+"t":"2027-01-02T04:36:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252848",
+"text":"КАБи повз Таврійське на Новоіванівку/Кущове"
+},
+{
+"t":"2027-01-02T04:37:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252849",
+"text":"Космос та Піски будьте уважні по FPV"
+},
+{
+"t":"2027-01-02T04:38:32+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252850",
+"text":"Впали КАБи"
+},
+{
+"t":"2027-01-02T04:39:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252851",
+"text":"Локаційно 🏍 БпЛА над Мокрянкою"
 }
 ]
 }
