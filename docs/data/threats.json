@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T07:25:14Z",
+"updated":"2027-01-02T07:30:23Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,48 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T07:26:42+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107601",
-"text":"🏍 Реактивний БпЛА із заходу Черкащини на Вінниччину."
-},
-{
-"t":"2026-12-26T07:26:42+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107601",
-"text":"🏍 Реактивний БпЛА із заходу Черкащини на Вінниччину."
-},
-{
-"t":"2026-12-26T07:26:09+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":"Kherson",
-"lat":46.636,
-"lon":32.617,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/suspilnekherson/85900",
-"text":"Україна щойно приєдналася до клубу країн, які мають балістичні ракети. До нього входять 13 держав, – Fire Point."
 },
 {
 "t":"2026-12-26T07:32:30+00:00",
@@ -75619,6 +75577,34 @@
 ],
 "url":"https://t.me/kpszsu/109257",
 "text":"⚠ Київ\n🏍 Реактивні БпЛА над містом, перебувайте в укриттях!"
+},
+{
+"t":"2027-01-02T07:25:16+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109258",
+"text":"🏍 Київ: реактивні БпЛА на Дарницю, Відрадний"
+},
+{
+"t":"2027-01-02T07:29:04+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109261",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Куликівку/Ніжин"
 }
 ]
 }
