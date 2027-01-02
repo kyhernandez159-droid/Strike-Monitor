@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T01:20:36Z",
+"updated":"2027-01-02T01:25:15Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10554,34 +10554,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42498",
 "text":"My view on the alleged Russian X-101 cruise missile incident in Finland.\n\nAccording to the Finnish Air Force commander, Finland received a warning from the Russ"
-},
-{
-"t":"2026-12-26T01:21:08+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107514",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
-},
-{
-"t":"2026-12-26T01:21:08+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107514",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
 },
 {
 "t":"2026-12-26T01:34:30+00:00",
@@ -75430,6 +75402,60 @@
 ],
 "url":"https://t.me/kpszsu/109154",
 "text":"🛵 БпЛА на Суми."
+},
+{
+"t":"2027-01-02T01:20:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221279",
+"text":"ФПВ руслом на Піски"
+},
+{
+"t":"2027-01-02T01:24:38+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109155",
+"text":"🏍 Реактивний БпЛА на Арциз на Одещині.\n🏍 Реактивний БпЛА на Миколаїв з півдня."
+},
+{
+"t":"2027-01-02T01:24:38+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109155",
+"text":"🏍 Реактивний БпЛА на Арциз на Одещині.\n🏍 Реактивний БпЛА на Миколаїв з півдня."
+},
+{
+"t":"2027-01-02T01:21:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86083",
+"text":"Один в морі так і кружляє реактивний✈️"
 }
 ]
 }
