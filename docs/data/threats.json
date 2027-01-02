@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:25:17Z",
+"updated":"2027-01-02T05:30:23Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10652,132 +10652,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216714",
 "text":"Ще пуск КАБів з під Полог курсом на Омельник"
-},
-{
-"t":"2026-12-26T05:26:22+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216719",
-"text":"КАБи пролітають східніше Омельника курсом до Жовтої Кручи"
-},
-{
-"t":"2026-12-26T05:29:37+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216724",
-"text":"КАБи впали"
-},
-{
-"t":"2026-12-26T05:26:40+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248817",
-"text":"КАБи повз Омельник на Жовту Кручу"
-},
-{
-"t":"2026-12-26T05:26:37+00:00",
-"region":"Lviv",
-"country":"UA",
-"city":null,
-"lat":49.7,
-"lon":24.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107567",
-"text":"🏍 Львівщина: Реактивний БпЛА курсом на Броди."
-},
-{
-"t":"2026-12-26T05:27:16+00:00",
-"region":"Chernihiv",
-"country":"UA",
-"city":null,
-"lat":51.3,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107568",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
-},
-{
-"t":"2026-12-26T05:27:16+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107568",
-"text":"🏍 Чернігівщина: Реактивні БпЛА повз Славутич, курсом на Київщину."
-},
-{
-"t":"2026-12-26T05:28:48+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Pavlohrad",
-"lat":48.534,
-"lon":35.871,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107569",
-"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Павлоград/Дніпро."
-},
-{
-"t":"2026-12-26T05:28:48+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107569",
-"text":"🏍 Дніпропетровщина: Реактивні БпЛА курсом на Павлоград/Дніпро."
-},
-{
-"t":"2026-12-26T05:27:22+00:00",
-"region":"Lviv",
-"country":"UA",
-"city":"Lviv",
-"lat":49.839,
-"lon":24.029,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnelviv/30937",
-"text":"Реактивний БпЛА курсом на Броди, повідомили у Повітряних силах."
 },
 {
 "t":"2026-12-26T05:35:33+00:00",
@@ -75595,6 +75469,58 @@
 ],
 "url":"https://t.me/kpszsu/109189",
 "text":"🏍 Реактивний БпЛА в напрямку Дніпра з півдня."
+},
+{
+"t":"2027-01-02T05:25:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221502",
+"text":"Реактивний до Якимівки з півночі"
+},
+{
+"t":"2027-01-02T05:27:09+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221504",
+"text":"Загальна по реактивам \n\n1 реактивний від Якимівки до Петро Михайлівки \n1 реактивний від ТОТ Вербове до Василівки \n1 реактивний від ТОТ Вербове на Дніпрорудне"
+},
+{
+"t":"2027-01-02T05:26:10+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252906",
+"text":"🏍 БпЛА на Новогупалівку/Грізне"
+},
+{
+"t":"2027-01-02T05:25:58+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164338",
+"text":"1 БПЛА на Північну Салтівку\n1 БПЛА на Дергачі\n\nСтежити за цілями в режимі онлайн ➡️ radar.kharkiv\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 }
 ]
 }
