@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T02:30:23Z",
+"updated":"2027-01-02T02:35:14Z",
 "events":[
 {
 "id":"ihor_terekhov/5162/kharkiv",
@@ -141230,6 +141230,36 @@
 "t":"2027-01-02T02:19:45+00:00",
 "url":"https://t.me/operatyvnohlep/252792",
 "text":"Не фіксується \n\nЙмовірно, вибух пролунав раніше, ніж БпЛА почав фіксуватися",
+"role":"local",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"operatyvnohlep/252799/zaporizhzhia",
+"first_t":"2027-01-02T02:35:02+00:00",
+"last_t":"2027-01-02T02:35:02+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"operatyvnohlep",
+"id":252799,
+"t":"2027-01-02T02:35:02+00:00",
+"url":"https://t.me/operatyvnohlep/252799",
+"text":"Вибух у південних районах міста \n\nЙмовірно від FPV",
 "role":"local",
 "media":null,
 "thumb":null
