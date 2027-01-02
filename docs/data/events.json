@@ -1,45 +1,6 @@
 {
-"updated":"2027-01-02T13:20:19Z",
+"updated":"2027-01-02T13:25:31Z",
 "events":[
-{
-"id":"vitaliy_klitschko/8343/kyiv",
-"first_t":"2026-12-03T13:23:28+00:00",
-"last_t":"2026-12-03T13:23:28+00:00",
-"place_key":"kyiv",
-"city":"Kyiv",
-"region":"Kyiv city",
-"country":"UA",
-"lat":50.45,
-"lon":30.523,
-"targets":[],
-"weapons":[
-"drone"
-],
-"reports":[
-{
-"ch":"vitaliy_klitschko",
-"id":8343,
-"t":"2026-12-03T13:23:28+00:00",
-"url":"https://t.me/vitaliy_klitschko/8343",
-"text":"В Оболонському районі влучання БпЛА на парковці біля торгівельного центру.\nЕкстрені служби прямують на місце.",
-"role":"official",
-"media":null,
-"thumb":null
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"vitaliy_klitschko"
-]
-},
-"loc":{
-"precision":"district",
-"name":"Оболонський район",
-"lat":50.5306,
-"lon":30.4301
-}
-},
 {
 "id":"khersonskaODA/72694/region:Kherson",
 "first_t":"2026-12-03T13:31:21+00:00",
