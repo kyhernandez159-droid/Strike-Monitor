@@ -1,8 +1,8 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221858,
-"operatyvnohlep":253150,
-"info_zp":181433,
+"eyes_everywhere_ua":221863,
+"operatyvnohlep":253154,
+"info_zp":181434,
 "suspilnezaporizhzhya":67032,
 "yuzhny_front_ZOV":29300,
 "kpszsu":109294,
@@ -37,8 +37,8 @@
 "suspilnesumy":50202,
 "suspilnemykolaiv":81618,
 "suspilnepoltava":57229,
-"poltavskaODA":80401,
-"suspilnecherkasy":78726,
+"poltavskaODA":80402,
+"suspilnecherkasy":78727,
 "suspilnekherson":86037,
 "suspilnelviv":31096,
 "belgorod01":107247,
@@ -51,13 +51,13 @@
 "VadymFilashkin":20470,
 "suspilnedonbas":48295,
 "vchasnoua":167428,
-"kirovohradskaODA":55393,
+"kirovohradskaODA":55394,
 "robert_magyar":3107,
 "usf_army":2761,
 "ab3army":7792,
 "DeepStateUA":24362,
-"ssternenko":68025,
-"butusovplus":35974,
+"ssternenko":68033,
+"butusovplus":35975,
 "rybar":85840,
 "dva_majors":104246,
 "wargonzo":39451,
@@ -435,8 +435,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T09:40:31Z",
-"errors":[],
+"last_run":"2027-01-02T09:45:16Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-02T08:45:32Z",
 "archive_queue":[],
 "archived":{
