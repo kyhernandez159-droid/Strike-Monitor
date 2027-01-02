@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:30:26Z",
+"updated":"2027-01-02T04:35:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10584,20 +10584,6 @@
 "text":"💣 КАБи на Харківщину."
 },
 {
-"t":"2026-12-26T04:33:47+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248777",
-"text":"🏍БпЛА на Ясну Поляну \n🏍 БпЛА на ТОТ Василівки"
-},
-{
 "t":"2026-12-26T04:30:56+00:00",
 "region":"Donetsk",
 "country":"UA",
@@ -10610,20 +10596,6 @@
 ],
 "url":"https://t.me/kpszsu/107553",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T04:33:17+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107554",
-"text":"🏍 Київщина: реактивний БпЛА повз Рокитне курсом на Білу Церкву."
 },
 {
 "t":"2026-12-26T04:38:30+00:00",
@@ -75429,6 +75401,34 @@
 ],
 "url":"https://t.me/kpszsu/109182",
 "text":"🏍 Реактивний БпЛА на Дніпропетровщині, курс на Кам'янське з півдня."
+},
+{
+"t":"2027-01-02T04:33:00+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221411",
+"text":"Пуск КАБів в напрямку Юрківка/Таврійське"
+},
+{
+"t":"2027-01-02T04:32:17+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252843",
+"text":"Пуск КАБ вектором на Комишуваху/Таврійське"
 }
 ]
 }
