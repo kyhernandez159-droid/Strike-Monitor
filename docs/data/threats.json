@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T00:15:20Z",
+"updated":"2027-01-02T00:20:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75084,6 +75084,56 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221224",
 "text":"Реактивний далі на Августинівку"
+},
+{
+"t":"2027-01-02T00:15:11+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221229",
+"text":"Реактивний далі на Осіпок"
+},
+{
+"t":"2027-01-02T00:17:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221232",
+"text":"Реактивний далі на Розумівку"
+},
+{
+"t":"2027-01-02T00:19:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221235",
+"text":"Реактивний на Мокрянку"
+},
+{
+"t":"2027-01-02T00:16:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/odesa_infoo/86027",
+"text":"Авіація в море летить \n будуть КАБИ ❗️❗️❗️"
 }
 ]
 }
