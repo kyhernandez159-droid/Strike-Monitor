@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T11:40:16Z",
+"updated":"2027-01-02T11:45:40Z",
 "events":[
 {
 "id":"vitaliy_klitschko/8341/kyiv",
@@ -142731,7 +142731,7 @@
 {
 "id":"info_zp/181472/zaporizhzhia",
 "first_t":"2027-01-02T11:32:57+00:00",
-"last_t":"2027-01-02T11:34:21+00:00",
+"last_t":"2027-01-02T11:41:01+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -142741,7 +142741,9 @@
 "targets":[
 "residential"
 ],
-"weapons":[],
+"weapons":[
+"glide bomb"
+],
 "reports":[
 {
 "ch":"info_zp",
@@ -142790,6 +142792,32 @@
 "lat":47.7949,
 "lon":35.2122
 }
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":221998,
+"t":"2027-01-02T11:40:14+00:00",
+"url":"https://t.me/eyes_everywhere_ua/221998",
+"text":"Один із КАБів впав на територію приватної житлової забудови.\n\nСтаном на зараз інформація про постраждалих не надходила.\n\nІнформація уточнюється.",
+"role":"local",
+"media":null,
+"thumb":null
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":67040,
+"t":"2027-01-02T11:41:01+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/67040",
+"text":"Три людини дістали поранень внаслідок атаки РФ по Космічному району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nНа місці удару зруйнований будинок. Під завалами можуть перебувати люди.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/qcCyPPz_V6AFclhRUc1ONM1ircGhrYWUNCAeDP08g9-pJmSWiweD3uQK5jcnh4pClbMDUeueolJRFDpg53DiUxLp_rhqwnW3Xik6x9MwH7cArpwT-ZKwLBLsRZCmHU2x7sCG9O5U7l0t2HRyEGuqEfAyxIGK2kuj-Uev40mNUXyvteWohJHGoK26pdiM-7JRlrs6rRW4o9c5-aqV1WuNl34PHBVWkJyRcFA3Yhgm4dFkb_tD9czZkSunpLLEy-XbiDz1uR14exhKecM7O5fGgwSDySt9w-0aKS1O8cNOLpMQjle5dYxjJmQ17hMD573HF5ivk4KM8elSRuVHLxACkQ.jpg",
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 }
 ],
 "district":null,
@@ -142803,7 +142831,7 @@
 "official":[
 "zoda_gov_ua"
 ],
-"sources":3
+"sources":5
 }
 },
 {

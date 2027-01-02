@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T11:40:16Z",
+"updated":"2027-01-02T11:45:40Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10990,18 +10990,6 @@
 "text":"І ще пуски КАБів на Щасливе"
 },
 {
-"t":"2026-12-26T11:40:32+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80826",
-"text":"Юг области тревога остаётся \nОдин реактивный кружит напротив Затока,Сергеевка\n\n🇺🇦Канал | чат | связь"
-},
-{
 "t":"2026-12-26T11:43:49+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -11028,48 +11016,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/249003",
 "text":"Ще КАБи на Комишуваху/Щасливе"
-},
-{
-"t":"2026-12-26T11:40:43+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107671",
-"text":"🏍 Вінниччина: Реактивний БпЛА курсом на Дашів."
-},
-{
-"t":"2026-12-26T11:42:34+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107672",
-"text":"🏍 Реактивний БпЛА у напрямку Вороновиці (Вінниччина) зі сходу"
-},
-{
-"t":"2026-12-26T11:43:22+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107673",
-"text":"🛵 БпЛА над Києвом повернувся в р-н Нижніх Садів."
 },
 {
 "t":"2026-12-26T11:49:38+00:00",
@@ -76122,6 +76068,48 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81622",
 "text":"Реактивні БпЛА повз Первомайськ, курс західний — ПС ЗСУ"
+},
+{
+"t":"2027-01-02T11:43:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/222003",
+"text":"Пуски КАБів з під Токмака попереднім вектором."
+},
+{
+"t":"2027-01-02T11:43:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253237",
+"text":"Кинув КАБи на Комишуваху"
+},
+{
+"t":"2027-01-02T11:40:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181473",
+"text":"❗ Запоріжжя, уважно через КАБ"
 }
 ]
 }
