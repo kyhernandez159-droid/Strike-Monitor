@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T01:30:22Z",
+"updated":"2027-01-02T01:35:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10554,20 +10554,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42498",
 "text":"My view on the alleged Russian X-101 cruise missile incident in Finland.\n\nAccording to the Finnish Air Force commander, Finland received a warning from the Russ"
-},
-{
-"t":"2026-12-26T01:34:30+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Lozova",
-"lat":48.889,
-"lon":36.317,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107515",
-"text":"🏍 Харківщина: реактивний БпЛА повз Краснопавлівку, Лозову у західному напрямку"
 },
 {
 "t":"2026-12-26T01:35:23+00:00",
@@ -75540,6 +75526,60 @@
 ],
 "url":"https://t.me/kpszsu/109157",
 "text":"🏍 Реактивний БпЛА на південь Одещини з моря."
+},
+{
+"t":"2027-01-02T01:29:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221297",
+"text":"Молнія на Підпорожнянку"
+},
+{
+"t":"2027-01-02T01:31:12+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221299",
+"text":"1 Реактивний на Грізне \n1 Реактивний на Вільнянськ"
+},
+{
+"t":"2027-01-02T01:32:36+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109158",
+"text":"🏍 Реактивний БпЛА на Житомирщину з півночі Київщини."
+},
+{
+"t":"2027-01-02T01:32:36+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109158",
+"text":"🏍 Реактивний БпЛА на Житомирщину з півночі Київщини."
 }
 ]
 }
