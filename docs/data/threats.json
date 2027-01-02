@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T03:55:25Z",
+"updated":"2027-01-02T04:00:29Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75426,6 +75426,62 @@
 ],
 "url":"https://t.me/kpszsu/109176",
 "text":"🚀КАБи на Сумщину."
+},
+{
+"t":"2027-01-02T03:56:51+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221369",
+"text":"БПЛА до Новослобідки"
+},
+{
+"t":"2027-01-02T03:57:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252812",
+"text":"Невстановлений БпЛА курсом до Новослобідки"
+},
+{
+"t":"2027-01-02T03:57:03+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109177",
+"text":"🏍 Реактивний БпЛА на сході від Кропивницького, курс на північ.\n🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2027-01-02T03:57:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109177",
+"text":"🏍 Реактивний БпЛА на сході від Кропивницького, курс на північ.\n🏍 Реактивні БпЛА на Запоріжжя з півдня."
 }
 ]
 }
