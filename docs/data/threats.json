@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T09:00:42Z",
+"updated":"2027-01-02T09:05:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,60 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T09:01:12+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107624",
-"text":"🏍 Реактивний БпЛА на Миколаїв з південного заходу."
-},
-{
-"t":"2026-12-26T09:00:55+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/164019",
-"text":"🚨 м. Харків — повітряна тривога\n\n2 БПЛА на Слатине\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-26T09:05:03+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80776",
-"text":"Два реактивних в Миколаївській області, буде транзит через Одеську область(попередньо)\n\n🇺🇦Канал | чат | связь"
-},
-{
-"t":"2026-12-26T09:02:02+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":"Mykolaiv",
-"lat":46.975,
-"lon":31.995,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81348",
-"text":"Реактивний БпЛА на Миколаїв з південного заходу — Повітряні сили ЗСУ"
 },
 {
 "t":"2026-12-26T09:09:19+00:00",
@@ -75571,6 +75517,48 @@
 ],
 "url":"https://t.me/suspilnepoltava/57228",
 "text":"БпЛА курсом на Нові Санжари - ПС ЗСУ"
+},
+{
+"t":"2027-01-02T09:05:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253111",
+"text":"Від Червонодніпровки ще 1 🏍 БпЛА на Канівське"
+},
+{
+"t":"2027-01-02T09:01:38+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109278",
+"text":"🏍 Реактивний БпЛА на Дніпропетровщині в напрямку н.п.Жовті Води."
+},
+{
+"t":"2027-01-02T09:02:16+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":"Nizhyn",
+"lat":51.048,
+"lon":31.886,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109279",
+"text":"🏍 Чернігівщина: Реактивний БпЛА курсом на Куликівку/Ніжин"
 }
 ]
 }
