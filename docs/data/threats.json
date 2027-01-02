@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T11:10:37Z",
+"updated":"2027-01-02T11:15:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75720,6 +75720,100 @@
 ],
 "url":"https://t.me/kpszsu/109317",
 "text":"🏍 Дніпропетровщина: реактивний БпЛА повз Широке курсом на захід"
+},
+{
+"t":"2027-01-02T11:12:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/181460",
+"text":"❗ Реактивний над містом"
+},
+{
+"t":"2027-01-02T11:12:25+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnezaporizhzhya/67039",
+"text":"Запоріжжя: реактивний БпЛА в напрямку міста, повідомили у Повітряних Силах ЗСУ."
+},
+{
+"t":"2027-01-02T11:10:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109318",
+"text":"🏍 Запоріжжя: реактивний БпЛА в напрямку міста"
+},
+{
+"t":"2027-01-02T11:14:22+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109319",
+"text":"🏍 Миколаївщина: реактивний БпЛА курсом на Єланець"
+},
+{
+"t":"2027-01-02T11:14:55+00:00",
+"region":"Chernihiv",
+"country":"UA",
+"city":null,
+"lat":51.3,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109320",
+"text":"🏍 Чернігівщина: реактивний БпЛА повз Мену південним курсом"
+},
+{
+"t":"2027-01-02T11:14:43+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86500",
+"text":"Красносілка реактивний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T11:15:02+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81621",
+"text":"Реактивний БпЛА курсом на Єланець — Повітряні сили ЗСУ"
 }
 ]
 }
