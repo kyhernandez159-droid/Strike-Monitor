@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221371,
-"operatyvnohlep":252814,
+"eyes_everywhere_ua":221379,
+"operatyvnohlep":252819,
 "info_zp":181415,
 "suspilnezaporizhzhya":67028,
 "yuzhny_front_ZOV":29297,
-"kpszsu":109177,
+"kpszsu":109178,
 "suspilnenews":82057,
 "astrapress":135527,
 "zoda_gov_ua":70555,
@@ -45,7 +45,7 @@
 "kurskadm":114936,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5850,
-"AMK_Mapping":43036,
+"AMK_Mapping":43037,
 "GeneralStaffZSU":43354,
 "Sumy_news_ODA":46321,
 "VadymFilashkin":20467,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T02:55:53Z",
+"last_t":"2027-01-02T04:03:03Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -90,6 +90,7 @@
 "eyes_everywhere_ua/220999/zaporizhzhia",
 "eyes_everywhere_ua/221041/zaporizhzhia",
 "eyes_everywhere_ua/221326/zaporizhzhia",
+"eyes_everywhere_ua/221377/zaporizhzhia",
 "info_zp/181320/zaporizhzhia",
 "info_zp/181329/zaporizhzhia",
 "info_zp/181331/zaporizhzhia",
@@ -425,7 +426,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T04:00:29Z",
+"last_run":"2027-01-02T04:05:35Z",
 "errors":[],
 "firms_last":"2027-01-02T03:35:16Z",
 "archive_queue":[],

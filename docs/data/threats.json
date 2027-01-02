@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:00:29Z",
+"updated":"2027-01-02T04:05:35Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10568,74 +10568,6 @@
 ],
 "url":"https://t.me/kpszsu/107530",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-26T04:02:27+00:00",
-"region":"Donetsk",
-"country":"UA",
-"city":null,
-"lat":48.2,
-"lon":37.7,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216636",
-"text":"Реактивний з Донеччини на Пологи"
-},
-{
-"t":"2026-12-26T04:03:55+00:00",
-"region":"Cherkasy",
-"country":"UA",
-"city":null,
-"lat":49.2,
-"lon":31.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107542",
-"text":"🏍 Реактивний БпЛА на Черкащині, повз Шполу курсом на Вінниччину"
-},
-{
-"t":"2026-12-26T04:03:55+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107542",
-"text":"🏍 Реактивний БпЛА на Черкащині, повз Шполу курсом на Вінниччину"
-},
-{
-"t":"2026-12-26T04:04:50+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107543",
-"text":"🏍 Житомирщина: реактивний БпЛА повз Овруч курсом на захід."
-},
-{
-"t":"2026-12-26T04:05:13+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnecherkasy/78331",
-"text":"Реактивний БпЛА повз Шполу курсом на Вінниччину, повідомили в Повітряних силах."
 },
 {
 "t":"2026-12-26T04:11:18+00:00",
@@ -75482,6 +75414,34 @@
 ],
 "url":"https://t.me/kpszsu/109177",
 "text":"🏍 Реактивний БпЛА на сході від Кропивницького, курс на північ.\n🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2027-01-02T04:00:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252815",
+"text":"🏍 БпЛА в бік Острова"
+},
+{
+"t":"2027-01-02T04:00:12+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":"Kropyvnytskyi",
+"lat":48.508,
+"lon":32.262,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109178",
+"text":"🏍 Реактивний БпЛА на сході від Кропивницького, курс на місто."
 }
 ]
 }
