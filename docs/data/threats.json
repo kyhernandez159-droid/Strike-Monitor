@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:35:13Z",
+"updated":"2027-01-02T05:40:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10652,20 +10652,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216714",
 "text":"Ще пуск КАБів з під Полог курсом на Омельник"
-},
-{
-"t":"2026-12-26T05:35:33+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107570",
-"text":"🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід"
 },
 {
 "t":"2026-12-26T05:43:25+00:00",
@@ -75591,6 +75577,88 @@
 ],
 "url":"https://t.me/vilkul/19347",
 "text":"КРИВИЙ РІГ. НА РАНОК 02.01.27 \nУ Криворізькому обстрілів не було.\nНа нашому напрямку у Нікопольському районі ворог атакував FPV-дронами Нікополь та Марганець. Н"
+},
+{
+"t":"2027-01-02T05:35:35+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221509",
+"text":"Балабине ФПВ \nДослідна уважно"
+},
+{
+"t":"2027-01-02T05:37:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221510",
+"text":"Виліз реактивний Мар'ївка курс Смоляне"
+},
+{
+"t":"2027-01-02T05:38:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252908",
+"text":"🏍 БпЛА на Уділенське від Мар'ївки"
+},
+{
+"t":"2027-01-02T05:35:36+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109190",
+"text":"🛵 БпЛА на Суми з півночі."
+},
+{
+"t":"2027-01-02T05:39:44+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109192",
+"text":"🏍 Реактивні БпЛА на Харків та Запоріжжя!"
+},
+{
+"t":"2027-01-02T05:39:44+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109192",
+"text":"🏍 Реактивні БпЛА на Харків та Запоріжжя!"
 }
 ]
 }
