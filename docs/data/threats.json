@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T01:50:17Z",
+"updated":"2027-01-02T01:55:25Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10554,18 +10554,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42498",
 "text":"My view on the alleged Russian X-101 cruise missile incident in Finland.\n\nAccording to the Finnish Air Force commander, Finland received a warning from the Russ"
-},
-{
-"t":"2026-12-26T01:52:45+00:00",
-"region":"Kherson",
-"country":"UA",
-"city":null,
-"lat":46.8,
-"lon":33.3,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216614",
-"text":"Реактивний з Херсонщини на Дніпрорудне"
 },
 {
 "t":"2026-12-26T01:58:53+00:00",
@@ -75524,6 +75512,32 @@
 ],
 "url":"https://t.me/kpszsu/109158",
 "text":"🏍 Реактивний БпЛА на Житомирщину з півночі Київщини."
+},
+{
+"t":"2027-01-02T01:49:34+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109159",
+"text":"🏍 Реактивний БпЛА на Коростень на Житомирщині з півночі."
+},
+{
+"t":"2027-01-02T01:55:28+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86109",
+"text":"Попередньо Очаків ці два реактивних\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
