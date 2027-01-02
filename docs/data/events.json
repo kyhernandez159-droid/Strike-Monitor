@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T03:40:18Z",
+"updated":"2027-01-02T03:45:18Z",
 "events":[
 {
 "id":"ihor_terekhov/5162/kharkiv",
@@ -141343,7 +141343,7 @@
 {
 "id":"astrapress/135526/sumy",
 "first_t":"2027-01-02T03:20:00+00:00",
-"last_t":"2027-01-02T03:20:00+00:00",
+"last_t":"2027-01-02T03:44:11+00:00",
 "place_key":"sumy",
 "city":"Sumy",
 "region":"Sumy",
@@ -141351,8 +141351,8 @@
 "lat":50.907,
 "lon":34.798,
 "targets":[
-"residential",
-"civilian"
+"civilian",
+"residential"
 ],
 "weapons":[],
 "reports":[
@@ -141365,11 +141365,26 @@
 "role":"russia",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/huYLWXaI6kh6qUTwGcpaIsup1LknCmkXXtEQ7tCUDjDTAhM0wrSbn6UrUA836TCvTeJQyR3vFGY-VELfN6YtHDjT5QbaHjeIU3Ss5hz_-8ZEUvDTSR2Tf-bP3WQf5Qwo-qSxaLt1g9mHnJaVmI2DHTB7ymR3Kuo7-M0wGN1OrEDfNtzH7UAS4y-iMzOzrAWDWnbt8neGrZ84A6lXIderYBQeqXF8UjrL-FJEk-xgKVPqqCpSef86nShdRRDmbntLVgRzOq6wiNQbEb93gJ9xxRsz-ovA99FrWIAOlEek3wrgZTGgrrJOShCmbjTzP0vWpVwLa6sifPPaQqMdLDMdrQ.jpg"
+},
+{
+"ch":"Sumy_news_ODA",
+"id":46321,
+"t":"2027-01-02T03:44:11+00:00",
+"url":"https://t.me/Sumy_news_ODA/46321",
+"text":"❗️Троє людей, серед них – підліток, постраждали внаслідок нічної атаки росіян на житловий будинок у Сумах\n\n• Дитині надають необхідну медичну допомогу в лікарні. Загрози життю немає.\n\nЩе двох постраждалих – дорослих – обстежують медики. Попередньо, їхній стан не тяжкий.\n \n• Пошкоджено щонайменше 8 багатоповерхових будинків та 20 припаркованих поруч автомобілів.\n\nТриває ліквідація наслідків ворожої",
+"role":"official",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"official":[
+"Sumy_news_ODA"
+],
+"sources":2
+}
 }
 ]
 }
