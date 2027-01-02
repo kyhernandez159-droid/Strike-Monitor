@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T10:45:18Z",
+"updated":"2027-01-02T10:50:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10890,76 +10890,6 @@
 ],
 "url":"https://t.me/kpszsu/107644",
 "text":"🚀КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T10:48:30+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216886",
-"text":"Фпв Новомиколаївка"
-},
-{
-"t":"2026-12-26T10:47:00+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107645",
-"text":"🏍 Реактивні БпЛА з акваторії Чорного моря курсом на Одесу"
-},
-{
-"t":"2026-12-26T10:48:41+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107646",
-"text":"🏍 Реактивний БпЛА в районі Димера курсом на Київ"
-},
-{
-"t":"2026-12-26T10:49:52+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23642",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
-},
-{
-"t":"2026-12-26T10:46:06+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/164028",
-"text":"🚨 м. Харків — повітряна тривога\n\nБПЛА на Мерефу\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-26T10:50:33+00:00",
@@ -75564,6 +75494,158 @@
 ],
 "url":"https://t.me/info_zp/181445",
 "text":"❗ Запоріжжя, уважно через КАБ"
+},
+{
+"t":"2027-01-02T10:45:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221897",
+"text":"КАБи завертають до Канівського !"
+},
+{
+"t":"2027-01-02T10:46:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221898",
+"text":"Зміна курсу КАБ - до Розумівки"
+},
+{
+"t":"2027-01-02T10:46:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221900",
+"text":"1 реактивний бере курс до Червонодніпровки \n1 реактивний підлітає до Василівки"
+},
+{
+"t":"2027-01-02T10:47:04+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221901",
+"text":"КАБи проходять околицями Канівського на Розумівку"
+},
+{
+"t":"2027-01-02T10:47:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221902",
+"text":"Вектор КАБ Мостозагін"
+},
+{
+"t":"2027-01-02T10:48:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221906",
+"text":"КАБи падають !"
+},
+{
+"t":"2027-01-02T10:49:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221908",
+"text":"Почули. \n\nВсі КАБи впали."
+},
+{
+"t":"2027-01-02T10:46:15+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181447",
+"text":"❗ КАБи летять, мости, острів та села вздовж берега, уважно"
+},
+{
+"t":"2027-01-02T10:44:36+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109309",
+"text":"💣 КАБи на Донеччину та Запорізьку область"
+},
+{
+"t":"2027-01-02T10:44:36+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":null,
+"lat":47.5,
+"lon":35.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109309",
+"text":"💣 КАБи на Донеччину та Запорізьку область"
+},
+{
+"t":"2027-01-02T10:45:25+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109310",
+"text":"🛵 Сумщина: Ударні БпЛА курсом на Суми з півночі"
 }
 ]
 }
