@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:05:35Z",
+"updated":"2027-01-02T04:10:32Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75442,6 +75442,46 @@
 ],
 "url":"https://t.me/kpszsu/109178",
 "text":"🏍 Реактивний БпЛА на сході від Кропивницького, курс на місто."
+},
+{
+"t":"2027-01-02T04:07:55+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221380",
+"text":"Реактивний Розумівка"
+},
+{
+"t":"2027-01-02T04:08:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252822",
+"text":"🏍 БпЛА на Розумівку/НХ"
+},
+{
+"t":"2027-01-02T04:08:34+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109179",
+"text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
 }
 ]
 }
