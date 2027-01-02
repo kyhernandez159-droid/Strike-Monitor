@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:30:20Z",
+"updated":"2027-01-02T06:35:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75441,6 +75441,32 @@
 "weapons":[],
 "url":"https://t.me/eyes_everywhere_ua/221621",
 "text":"Новий реактивний з Донецька на Пологи"
+},
+{
+"t":"2027-01-02T06:32:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221627",
+"text":"Реактивний до Якимівки з півночі"
+},
+{
+"t":"2027-01-02T06:33:46+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221632",
+"text":"Невстановлений БпЛА Криничне"
 }
 ]
 }

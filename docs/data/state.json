@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221625,
-"operatyvnohlep":252982,
-"info_zp":181421,
+"eyes_everywhere_ua":221634,
+"operatyvnohlep":252986,
+"info_zp":181422,
 "suspilnezaporizhzhya":67030,
 "yuzhny_front_ZOV":29298,
-"kpszsu":109203,
+"kpszsu":109212,
 "suspilnenews":82063,
 "astrapress":135535,
 "zoda_gov_ua":70555,
@@ -25,17 +25,17 @@
 "exilenova_plus":36647,
 "bazabazon":52150,
 "shot_shot":103830,
-"suspilne_kharkiv":109710,
+"suspilne_kharkiv":109711,
 "kharkivlife":164343,
 "ihor_terekhov":5267,
-"suspilnednipro":76375,
+"suspilnednipro":76376,
 "dnepr_operativ":120883,
 "vilkul":19347,
 "suspilneodesa":85326,
-"odesa_infoo":86277,
+"odesa_infoo":86278,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50195,
-"suspilnemykolaiv":81610,
+"suspilnemykolaiv":81611,
 "suspilnepoltava":57225,
 "poltavskaODA":80392,
 "suspilnecherkasy":78717,
@@ -45,12 +45,12 @@
 "kurskadm":114937,
 "ivan_fedorov_zp":49621,
 "prozaporizhzhia":5852,
-"AMK_Mapping":43085,
+"AMK_Mapping":43087,
 "GeneralStaffZSU":43356,
 "Sumy_news_ODA":46322,
 "VadymFilashkin":20468,
 "suspilnedonbas":48292,
-"vchasnoua":167412,
+"vchasnoua":167413,
 "kirovohradskaODA":55390,
 "robert_magyar":3105,
 "usf_army":2761,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T05:20:13Z",
+"last_t":"2027-01-02T06:30:01Z",
 "major":true,
 "why":[
 "deaths reported"
@@ -117,7 +117,8 @@
 "operatyvnohlep/252799/zaporizhzhia",
 "operatyvnohlep/252805/zaporizhzhia",
 "operatyvnohlep/252807/zaporizhzhia",
-"operatyvnohlep/252901/zaporizhzhia"
+"operatyvnohlep/252901/zaporizhzhia",
+"operatyvnohlep/252985/zaporizhzhia"
 ],
 "alerted_at":"2027-01-01T01:00:25Z",
 "updates_sent":[
@@ -425,7 +426,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T06:30:20Z",
+"last_run":"2027-01-02T06:35:17Z",
 "errors":[
 "suspilne.media: HTTP Error 403: Forbidden"
 ],
@@ -1166,7 +1167,7 @@
 "last_feed_ids":{
 "suspilne.media":1472696
 },
-"frontline_last":"2027-01-02T00:31:12Z",
+"frontline_last":"2027-01-02T06:35:17Z",
 "geoconfirmed_last":"2027-01-02T05:25:17Z",
 "digest_last":"2026-12-15",
 "digest_slot":"2027-01-01T20:00:00-05:00",
@@ -1175,11 +1176,6 @@
 "followups_regrouped":true,
 "review2_reflagged":true,
 "sigs":{
-"5726порушеньноворічногоперемирязбокуросіїфіксуютьстаномна8001січнягенштабзагинулишістьцивільнихще15осібпостраждализокремаокупантизавдали4681":{
-"ch":"info_zp",
-"t":"2027-01-01T06:34:01+00:00",
-"region":"Zaporizhzhia"
-},
 "александрхинштейнопубликовалсводкуобоперативнойобстановкевкурскойобластизапрошедшиесуткивсеговпериодс090031декабрядо09001январясбито10вражес":{
 "ch":"kurskadm",
 "t":"2027-01-01T06:39:14+00:00",
@@ -1309,6 +1305,11 @@
 "ch":"kurskadm",
 "t":"2027-01-02T06:18:23+00:00",
 "region":"Kursk"
+},
+"сшатаізраїльвідновилиударипоіранувибухипролуналивкількохмістахмивwhatsappinstagramtiktokthreads":{
+"ch":"info_zp",
+"t":"2027-01-02T06:30:01+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
