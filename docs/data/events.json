@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T12:35:26Z",
+"updated":"2027-01-02T12:40:18Z",
 "events":[
 {
 "id":"mod_russia/69566/region:Zaporizhzhia",
@@ -143078,14 +143078,16 @@
 {
 "id":"info_zp/181485/zaporizhzhia",
 "first_t":"2027-01-02T12:25:27+00:00",
-"last_t":"2027-01-02T12:27:38+00:00",
+"last_t":"2027-01-02T12:36:38+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
 "country":"UA",
 "lat":47.838,
 "lon":35.139,
-"targets":[],
+"targets":[
+"residential"
+],
 "weapons":[
 "glide bomb"
 ],
@@ -143110,13 +143112,46 @@
 "role":"regional",
 "media":"photo",
 "thumb":"https://cdn4.telesco.pe/file/jgqYxGMMPDm4rKqg2d-vOy9uKCsedrheijiEoOqYt0fvEJ_POQllxlRFne78OfUPN3jo76yKfhdSICRXyrRYNDlUcYiO8H_2c1MUMJAMzcp7ZXepgyaqkA1xegFSUyCVbS3v6rsbcq4XjHTTFJmcHNCWeeqGRV8X_gf6LdXLu1IdpvBfc2tojDTTXu3rfc4OIUElWbm8mH6DI61Fc-AFiMw-h-3e6w4Ev-In1dMIE_G_ubCtRNTktzUN5dwdhgn5rtoYL9X3Y7HTj3VmSljzd7xJ-sSdnhA7beMLd1gltIuu02lhwJ3y_65cY_u6hjc0z48Vq3Y73TkUPAn0UWIVlA.jpg"
+},
+{
+"ch":"suspilnezaporizhzhya",
+"id":67053,
+"t":"2027-01-02T12:39:54+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/67053",
+"text":"Шестеро людей поранені внаслідок атаки РФ по Космічному району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nЗ-під завалів дістали ще одну жінку.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/vT8cZ6G9ts8ogEGMIysQ4jy3nX-Z9uRfD7gKSunIKA7V8aZXgy8-to0PEFDWv2YtuTyN2PR4QJLV1p2MaFD5_FCcaUu7g5Q8qlXuiLZiqrG3zfLFQSKf9g2C3P4yajrzIFZMfn6GDe6COJ0PkTdOP7U26umOWHr9b3zfY0HUl0-cZwn_bLw3nc_caolhviX6yZANDjviUhswKSamP2oK_jU6sSfiEFjaj3Cz-3HkeFNowH_BTj8x6uF6qQp_64cWnbVA8g_9jmnZmigXZ517IQIbZGHYRhxQ3OThOhyO-XePltl0eqJXqAnCPSawpgrxYLR79LNB8Ff2qJk3aVGmKg.jpg",
+"followup":true
+},
+{
+"ch":"suspilnenews",
+"id":82073,
+"t":"2027-01-02T12:36:38+00:00",
+"url":"https://t.me/suspilnenews/82073",
+"text":"Пʼятеро людей дістали поранення внаслідок удару РФ по Космічному району Запоріжжя. Усіх госпіталізували, повідомив т.в.о. очільника ОВА Семікін.\n\nЗруйнований будинок, під завалами може бути ще чотири людини. Пошуково-рятувальні роботи тривають.\n\nФото: Telegram/Михайло Семікін",
+"role":"national",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/i_7lDEdF1rq5Fe1s5nKoACRm-s7ObihI8nGlDPmG_TA6VDgDnYx7-Kd_KpUyRKPwjJnvK6kULcF1WOr6UTvxo7jNMoNhIoTyOnOk7OqvLwJZJD-G8nlA-BaHFk8zC5acR3TaVreqRiZqi9oXE3j3EpJ4ihbLDFnSUQsOlTKxmhMSO9wK53CPC8ynmJ_CKZ-svFCzZYlnI7rUvZrlE3GVQNp2sJoeZfHoEPwvmnFwzEcTUMpJtVV1ifAZkJwkDAyxuZbWUPTBCizXlm-Y6qMSEdWt-MuiFfuL5ZL-FDBlpEPZg53qzRLY2UNLO0p10gvBYfAPIGFxzrGJLfZ_K2Iw7Q.jpg",
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
 }
 ],
 "district":null,
-"loc":null,
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+},
 "confirm":{
-"sources":2
-}
+"sources":4
+},
+"followups":1
 }
 ]
 }
