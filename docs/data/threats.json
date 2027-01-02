@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T10:30:21Z",
+"updated":"2027-01-02T10:35:15Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,46 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T10:32:16+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216858",
-"text":"Ще два реактивних по ТОТ на Василівку"
-},
-{
-"t":"2026-12-26T10:31:28+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":"Dnipro",
-"lat":48.465,
-"lon":35.046,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107638",
-"text":"🏍 Реактивний БпЛА з півночі курсом на Дніпро"
-},
-{
-"t":"2026-12-26T10:33:19+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107639",
-"text":"🏍 Реактивний БпЛА південніше Харкова курсом на захід"
 },
 {
 "t":"2026-12-26T10:35:21+00:00",
@@ -75538,6 +75498,102 @@
 ],
 "url":"https://t.me/kpszsu/109303",
 "text":"🏍 Сумщина: реактивний БпЛА курсом на Конотоп."
+},
+{
+"t":"2027-01-02T10:31:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221887",
+"text":"Реактивний з Донецька на Пологи"
+},
+{
+"t":"2027-01-02T10:33:22+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/operatyvnohlep/253172",
+"text":"Вирішили зам'яти інцидент з ракетою, виходить"
+},
+{
+"t":"2027-01-02T10:30:21+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109304",
+"text":"🛵 Сумщина: Ударний БпЛА з північно-східного напрямку курсом на Миколаївку"
+},
+{
+"t":"2027-01-02T10:30:21+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109304",
+"text":"🛵 Сумщина: Ударний БпЛА з північно-східного напрямку курсом на Миколаївку"
+},
+{
+"t":"2027-01-02T10:31:17+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109305",
+"text":"💣 КАБи на північ Харківщини"
+},
+{
+"t":"2027-01-02T10:32:20+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109306",
+"text":"💣 КАБи на Донеччину та Харківщину"
+},
+{
+"t":"2027-01-02T10:32:20+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109306",
+"text":"💣 КАБи на Донеччину та Харківщину"
 }
 ]
 }

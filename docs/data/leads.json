@@ -1,6 +1,18 @@
 {
-"updated":"2027-01-02T10:30:21Z",
+"updated":"2027-01-02T10:35:15Z",
 "leads":[
+{
+"t":"2027-01-02T10:32:02+00:00",
+"ch":"butusovplus",
+"side":"UA",
+"url":"https://t.me/butusovplus/35976",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/fZ4QyiqnQKcFC1h4dLUZ2Sg4kDJur0CtL87DtEshzfRIGuFNH25CxErqtDuyPxSdbZGjeJberUTj2SNH31jze_dkT71V2RKtz9JCadhpvGUNhB0OrtK6uJK7HVY5jEKFMjCGeto4t-Auziw63-eVMDF900dwCQOiuMLqrJ-fdhmdlvw39hh1MlCqn4KplDAdi5NLuJzpfTzOgwpil6lwHN37eL52Hgq-m_LT6l_g1Wcwva8jS09ygqaLVsVlV7yQl4JFqecRdsP8kMpdDtborJPtX904ulo0h43JzRZrumEKOBuEyjXQgstjt5yDYxl__q5hyJsRY-tst7iO0fhpBQ",
+"text":"«Сталевий кордон» накрив ворожі позиції на Сумщині. Оператори дронів знищили чотири укриття, склад боєприпасів, автомобіль, чотири антени та БпЛА. Трьох окупантів ліквідовано, ще одного - поранено.",
+"place":"Sumy",
+"lat":50.9,
+"lon":34.0
+},
 {
 "t":"2027-01-02T10:10:58+00:00",
 "ch":"wargonzo",
@@ -4344,18 +4356,6 @@
 "place":null,
 "lat":null,
 "lon":null
-},
-{
-"t":"2026-12-26T10:32:27+00:00",
-"ch":"wargonzo",
-"side":"RU",
-"url":"https://t.me/wargonzo/39281",
-"media":"video",
-"thumb":"https://cdn4.telesco.pe/file/iKENWgOpzB70Ifwpwz5iUcR-ETbcial6v03HzzjvkOsWg2IyrGkJRRwKxm--ROS4Wi9W3KIlbiX3dNnI0R6PkGFsIStpaHHo-VpRN3hfgnlVZ70DtcJWHgElzJPJYPjShNZQoKgODvP8b578xOQwWCCwV1i780KwQTp44ishsLW7SirScdtMVhpCZm_gxjypO_0b-eAZCN6nC609eP99oy7cLZGntDWzLvHrMVk_5S8oknyESN-TDBkD-cYJlAl9P9XSlD1DMS3kuERI-xiIZh1sNXoE4zpo1kHh1F6b40ve8ldLM9NndUrsNcdXPbb0OJoxxNtWMIBFl4dbA3hI3g",
-"text":"«Мы ещё мировую будем праздновать»: как украинский комбат поверил в мир\n\nУникальный случай, как будто из другой реальности: Донецкий аэропорт, 2014 год. Звенящая тишина, первый Минск, договор – украинцы выходят без оружия. В новом терминале – блокированные «киборги», у старого – «Моторола». В тишине",
-"place":"Donetsk (occ.)",
-"lat":48.016,
-"lon":37.803
 }
 ]
 }
