@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T00:45:17Z",
+"updated":"2027-01-02T00:50:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10542,48 +10542,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216596",
 "text":"КАБи на Підгірне/Зелений Гай"
-},
-{
-"t":"2026-12-26T00:48:08+00:00",
-"region":"Lviv",
-"country":"UA",
-"city":null,
-"lat":49.7,
-"lon":24.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107508",
-"text":"🏍 Львівщина: Реактивний БпЛА курсом на Броди."
-},
-{
-"t":"2026-12-26T00:48:50+00:00",
-"region":"Ternopil",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":25.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107509",
-"text":"🏍 Тернопільщина: Реактивний БпЛА курсом на Гримайлів."
-},
-{
-"t":"2026-12-26T00:49:27+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107510",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Бучмани."
 },
 {
 "t":"2026-12-26T01:08:37+00:00",
@@ -75172,6 +75130,60 @@
 ],
 "url":"https://t.me/kpszsu/109148",
 "text":"🏍 Донеччина: реактивні БпЛА на Слов'янськ, Краматорськ"
+},
+{
+"t":"2027-01-02T00:48:39+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221255",
+"text":"БпЛА зі сходу на Балабине"
+},
+{
+"t":"2027-01-02T00:48:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252737",
+"text":"«Молнія»/FPV  над Балабиним"
+},
+{
+"t":"2027-01-02T00:47:25+00:00",
+"region":"Donetsk",
+"country":"UA",
+"city":null,
+"lat":48.2,
+"lon":37.7,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109149",
+"text":"🚀КАБи на Донеччину."
+},
+{
+"t":"2027-01-02T00:49:46+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86050",
+"text":"Реактивний 1так і летить курсом попереднього Затока міст, ще далеко\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
