@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T10:10:18Z",
+"updated":"2027-01-02T10:15:33Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,20 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T10:13:19+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248892",
-"text":"🏍 БпЛА з ТОТ до Малокатеринівки"
 },
 {
 "t":"2026-12-26T10:15:44+00:00",
@@ -75538,6 +75524,48 @@
 ],
 "url":"https://t.me/operatyvnohlep/253163",
 "text":"Невстановлений БпЛА на Яковлеве з Півдня"
+},
+{
+"t":"2027-01-02T10:13:27+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221878",
+"text":"Пуск КАБів в напрямку Тернувате"
+},
+{
+"t":"2027-01-02T10:14:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221879",
+"text":"Невстановлений БпЛА на Роздолля з півдня"
+},
+{
+"t":"2027-01-02T10:13:48+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253166",
+"text":"Пуски КАБ вектором на Тернувате/Самійлівку"
 }
 ]
 }
