@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T11:35:15Z",
+"updated":"2027-01-02T11:40:16Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10988,18 +10988,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216982",
 "text":"І ще пуски КАБів на Щасливе"
-},
-{
-"t":"2026-12-26T11:35:50+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80815",
-"text":"Санжейка ,укрытие ,залетает реактивный один\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-26T11:40:32+00:00",
@@ -76050,6 +76038,90 @@
 ],
 "url":"https://t.me/vchasnoua/167435",
 "text":"❤️‍🩹 Понад 100 людей евакуювали волонтери з Краматорська, ризикуючи власним життям під загрозою атак російських дронів\n\nКадрами непростої евакуації поділився во"
+},
+{
+"t":"2027-01-02T11:35:41+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221995",
+"text":"Пуски КАБів вектором на Комишуваху."
+},
+{
+"t":"2027-01-02T11:35:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253230",
+"text":"Ці впали і ще група КАБів на Веселянку/Новоолександрівку"
+},
+{
+"t":"2027-01-02T11:37:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253231",
+"text":"КАБи пройшли ЛБЗ курсом Веселянка/Новоолександрівка"
+},
+{
+"t":"2027-01-02T11:35:53+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109326",
+"text":"🏍 Реактивні БпЛА повз Первомайськ на Миколаївщині, курс західний"
+},
+{
+"t":"2027-01-02T11:39:49+00:00",
+"region":"Kirovohrad",
+"country":"UA",
+"city":null,
+"lat":48.5,
+"lon":32.2,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109327",
+"text":"🏍 Реактивні БпЛА на Кіровоградщині, курсом на Гайворон"
+},
+{
+"t":"2027-01-02T11:36:58+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":"Mykolaiv",
+"lat":46.975,
+"lon":31.995,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilnemykolaiv/81622",
+"text":"Реактивні БпЛА повз Первомайськ, курс західний — ПС ЗСУ"
 }
 ]
 }
