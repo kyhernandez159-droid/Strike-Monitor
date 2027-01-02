@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:50:17Z",
+"updated":"2027-01-02T05:55:15Z",
 "events":[
 {
 "id":"kurskadm/113648/region:Kursk",
@@ -141516,7 +141516,7 @@
 {
 "id":"suspilne_kharkiv/109708/kharkiv",
 "first_t":"2027-01-02T05:47:07+00:00",
-"last_t":"2027-01-02T05:47:07+00:00",
+"last_t":"2027-01-02T05:50:54+00:00",
 "place_key":"kharkiv",
 "city":"Kharkiv",
 "region":"Kharkiv",
@@ -141536,11 +141536,37 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"synegubov",
+"id":29058,
+"t":"2027-01-02T05:50:54+00:00",
+"url":"https://t.me/synegubov/29058",
+"text":"▪️ За попередньою інформацією, зафіксовано ворожий удар по Новобаварському району. \n\nЗʼясовуємо наслідки обстрілу.",
+"role":"official",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Новобаварський район",
+"lat":49.9415,
+"lon":36.1743
+}
 }
 ],
 "district":null,
-"loc":null,
-"confirm":{}
+"loc":{
+"precision":"district",
+"name":"Новобаварський район",
+"lat":49.9415,
+"lon":36.1743
+},
+"confirm":{
+"official":[
+"synegubov"
+],
+"sources":2
+}
 },
 {
 "id":"suspilnesumy/50194/sumy",
@@ -141562,6 +141588,36 @@
 "id":50194,
 "t":"2027-01-02T05:48:05+00:00",
 "url":"https://t.me/suspilnesumy/50194",
+"text":"За 48 годин новорічного перемирʼя зафіксували 9775 порушень з боку РФ. Про це повідомили у Генштабі. Зокрема, російські військові здійснили 8068 ударів дронами, 1615 обстрілів та 92 штурмові дії. \n\nУнаслідок цих атак загинули 16 цивільних, ще 44 людини постраждали.",
+"role":"regional",
+"media":null,
+"thumb":null
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78716/cherkasy",
+"first_t":"2027-01-02T05:51:35+00:00",
+"last_t":"2027-01-02T05:51:35+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[],
+"weapons":[
+"drone"
+],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78716,
+"t":"2027-01-02T05:51:35+00:00",
+"url":"https://t.me/suspilnecherkasy/78716",
 "text":"За 48 годин новорічного перемирʼя зафіксували 9775 порушень з боку РФ. Про це повідомили у Генштабі. Зокрема, російські військові здійснили 8068 ударів дронами, 1615 обстрілів та 92 штурмові дії. \n\nУнаслідок цих атак загинули 16 цивільних, ще 44 людини постраждали.",
 "role":"regional",
 "media":null,
