@@ -1,13 +1,13 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":222113,
-"operatyvnohlep":253333,
+"eyes_everywhere_ua":222117,
+"operatyvnohlep":253339,
 "info_zp":181510,
-"suspilnezaporizhzhya":67058,
+"suspilnezaporizhzhya":67059,
 "yuzhny_front_ZOV":29302,
 "kpszsu":109345,
 "suspilnenews":82079,
-"astrapress":135572,
+"astrapress":135576,
 "zoda_gov_ua":70596,
 "synegubov":29067,
 "dnipropetrovskaODA":34401,
@@ -29,7 +29,7 @@
 "kharkivlife":164358,
 "ihor_terekhov":5268,
 "suspilnednipro":76391,
-"dnepr_operativ":120903,
+"dnepr_operativ":120904,
 "vilkul":19349,
 "suspilneodesa":85336,
 "odesa_infoo":86583,
@@ -457,7 +457,7 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T14:30:24Z",
+"last_run":"2027-01-02T14:35:16Z",
 "errors":[],
 "firms_last":"2027-01-02T13:55:26Z",
 "archive_queue":[],
@@ -1200,7 +1200,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472844
+"suspilne.media":1472846
 },
 "frontline_last":"2027-01-02T12:35:26Z",
 "geoconfirmed_last":"2027-01-02T13:40:21Z",
@@ -1455,6 +1455,11 @@
 "ch":"dsns_telegram",
 "t":"2027-01-02T14:28:31+00:00",
 "region":null
+},
+"прокурорирозпочалирозслідуваннязафактомвчиненнявоєнногозлочинущоспричинивзагибельлюдинич2ст438ккукраїнизаостаннімиданимивнаслідок12російськи":{
+"ch":"suspilnezaporizhzhya",
+"t":"2027-01-02T14:30:08+00:00",
+"region":"Zaporizhzhia"
 }
 },
 "fine_loc_v1":true,
