@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T02:10:16Z",
+"updated":"2027-01-02T02:15:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10554,60 +10554,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42498",
 "text":"My view on the alleged Russian X-101 cruise missile incident in Finland.\n\nAccording to the Finnish Air Force commander, Finland received a warning from the Russ"
-},
-{
-"t":"2026-12-26T02:11:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216618",
-"text":"Реактивний далі на Василькове/Самійлівка"
-},
-{
-"t":"2026-12-26T02:12:25+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107522",
-"text":"🏍 Житомирщина: реактивні БпЛА на/повз Чуднів курсом на Вінниччину"
-},
-{
-"t":"2026-12-26T02:12:25+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107522",
-"text":"🏍 Житомирщина: реактивні БпЛА на/повз Чуднів курсом на Вінниччину"
-},
-{
-"t":"2026-12-26T02:14:14+00:00",
-"region":"Dnipropetrovsk",
-"country":"UA",
-"city":null,
-"lat":48.3,
-"lon":35.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107523",
-"text":"🏍 Дніпропетровщина: реактивний БпЛА  на Магдалинівку"
 },
 {
 "t":"2026-12-26T02:15:41+00:00",
@@ -75496,6 +75442,32 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/86110",
 "text":"Один реактивний попередньо на острів Зміїний\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T02:13:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221337",
+"text":"Без фіксації по БПЛА"
+},
+{
+"t":"2027-01-02T02:13:17+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86126",
+"text":"Раухівка на вас реактивний1 летить\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
