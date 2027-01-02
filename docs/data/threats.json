@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:10:32Z",
+"updated":"2027-01-02T04:15:30Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10568,87 +10568,6 @@
 ],
 "url":"https://t.me/kpszsu/107530",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-26T04:11:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216638",
-"text":"Ще один реактивний до Славгорода курс на Солоне"
-},
-{
-"t":"2026-12-26T04:12:13+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107544",
-"text":"🏍 Реактивний БпЛА в напрямку Одеси з півночі."
-},
-{
-"t":"2026-12-26T04:14:18+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":27.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107545",
-"text":"🏍 Хмельниччина: реактивний БпЛА повз н.п.Гриців в напрямку Тернопільщини"
-},
-{
-"t":"2026-12-26T04:14:18+00:00",
-"region":"Ternopil",
-"country":"UA",
-"city":null,
-"lat":49.5,
-"lon":25.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107545",
-"text":"🏍 Хмельниччина: реактивний БпЛА повз н.п.Гриців в напрямку Тернопільщини"
-},
-{
-"t":"2026-12-26T04:14:27+00:00",
-"region":"Voronezh",
-"country":"RU",
-"city":null,
-"lat":51.0,
-"lon":40.0,
-"avn":null,
-"weapons":[
-"drone",
-"missile"
-],
-"url":"https://t.me/gusev_36/8305",
-"text":"Отбой ракетной опасности в регионе!\n\nОтмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области!\n\nРежим опасности атаки БПЛА сохра"
-},
-{
-"t":"2026-12-26T04:14:36+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80442",
-"text":"Новий реактивний \nТихе\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-26T04:15:45+00:00",
@@ -75482,6 +75401,20 @@
 ],
 "url":"https://t.me/kpszsu/109179",
 "text":"🏍 Реактивні БпЛА на Запоріжжя з півдня."
+},
+{
+"t":"2027-01-02T04:14:03+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252828",
+"text":"Додатково загроза КАБ"
 }
 ]
 }
