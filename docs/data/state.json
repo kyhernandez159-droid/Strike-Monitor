@@ -14,7 +14,7 @@
 "odeskaODA":23486,
 "VA_Kyiv":23823,
 "chernigivskaODA":33555,
-"khersonskaODA":74640,
+"khersonskaODA":74641,
 "dsns_telegram":84524,
 "Ukrenergo":5805,
 "truexanewsua":151454,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120877,
 "vilkul":19346,
 "suspilneodesa":85325,
-"odesa_infoo":86217,
+"odesa_infoo":86221,
 "vitaliy_klitschko":8597,
 "suspilnesumy":50192,
 "suspilnemykolaiv":81608,
@@ -45,13 +45,13 @@
 "kurskadm":114936,
 "ivan_fedorov_zp":49620,
 "prozaporizhzhia":5850,
-"AMK_Mapping":43026,
+"AMK_Mapping":43029,
 "GeneralStaffZSU":43353,
 "Sumy_news_ODA":46320,
 "VadymFilashkin":20467,
 "suspilnedonbas":48291,
 "vchasnoua":167404,
-"kirovohradskaODA":55386,
+"kirovohradskaODA":55387,
 "robert_magyar":3105,
 "usf_army":2761,
 "ab3army":7792,
@@ -425,10 +425,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T03:25:15Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-02T03:30:20Z",
+"errors":[],
 "firms_last":"2027-01-02T02:30:23Z",
 "archive_queue":[],
 "archived":{
