@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T13:50:16Z",
+"updated":"2027-01-02T13:55:26Z",
 "events":[
 {
 "id":"vitaliy_klitschko/8344/kyiv",
@@ -143046,6 +143046,17 @@
 "media":"video",
 "thumb":"https://cdn4.telesco.pe/file/bOXFvs6s1Hp15dLREW8SPU-2A4iRTl0yNZ4WQEalRnQRc-VOPbGHgicMJUCov56AoS1bn_xSssdHR_f0wiFeMxZO6uED99aKXDBa5RxyOJO760GL19Pb--QTrTQYMQm-G0axkUuIGJzIyXSwJ9Xtyl0XMCbPwsGI-DUDdnxNTb0L2Y0X1B_vGCVlPM4H-GTKKfRLCF-PmyBj9JrK_NLhZKGQIDmcU6S8mkz6tWm7uA3jv6gyUGU40E32pr9iugnG6qHMsMZ7KzUTvKuHJ5swMvQoJ9HbqUXGCs_V2PPDacsgDwIvhNT0GgbkQpqDlnXR4tjtpGco9-y8hQugf1h-cQ",
 "followup":true
+},
+{
+"ch":"info_zp",
+"id":181504,
+"t":"2027-01-02T13:52:01+00:00",
+"url":"https://t.me/info_zp/181504",
+"text":"❗️Одна загибла людина та 8 поранених — наслідки ворожої атаки на приватний сектор Космічного району міста.\n\nМи в 📲WhatsApp  📲Instagram📲TikTok📲 Threads",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/nBsyNgzxgAN2mg65v77IKU_i0vh-efeHZZhU4lE0YPhxv7sw9eyUjFOcXg0c1vZ5dcGmsOJoXeiahm7PMuIK_7UtczIovQcbc3IbtfVQ5ybM8tDKNIe6SrAxnT9fY80Di_NaCzqO0nYUQdwz1ieryZUy45u8U8c7YtDYATmjmjg-vw8iSXXfDTp2CL4U9EIg9wkVmnU6jNQycOl2IyuUNwpKOFN4ZoS8vFSWaoTT4pEm9e_jDX6ygzllOcKj-aXUlCfG0ixpb0s8WY_ZSrzT7OciYzOb6qPzsJy7D7cYHDRxNA4KSe4do1bc9odNxo014OxVqobdgS_kEiudSGxktA.jpg",
+"followup":true
 }
 ],
 "district":null,
@@ -143056,9 +143067,9 @@
 "lon":35.2122
 },
 "confirm":{
-"sources":2
+"sources":3
 },
-"followups":2
+"followups":3
 },
 {
 "id":"suspilnednipro/76391/dnipro",
