@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T11:50:18Z",
+"updated":"2027-01-02T11:55:17Z",
 "events":[
 {
 "id":"vitaliy_klitschko/8341/kyiv",
@@ -142223,14 +142223,16 @@
 {
 "id":"dsns_telegram/84552/kyiv",
 "first_t":"2027-01-02T10:24:01+00:00",
-"last_t":"2027-01-02T10:24:01+00:00",
+"last_t":"2027-01-02T11:54:56Z",
 "place_key":"kyiv",
 "city":"Kyiv",
 "region":"Kyiv city",
 "country":"UA",
 "lat":50.45,
 "lon":30.523,
-"targets":[],
+"targets":[
+"energy"
+],
 "weapons":[],
 "reports":[
 {
@@ -142249,6 +142251,16 @@
 "lon":30.3127
 },
 "archive":"https://web.archive.org/web/2/https://t.me/dsns_telegram/84552"
+},
+{
+"ch":"suspilne.media",
+"id":1472797,
+"t":"2027-01-02T11:54:56Z",
+"url":"https://suspilne.media/1472797-cerez-rosijski-ataki-u-semi-oblastah-ukraini-masstabni-znestrumlenna-ukrenergo/",
+"text":"Через російські атаки у семи областях України масштабні знеструмлення — Укренерго. Через російські атаки на енергетику у семи областях України зафіксували масштабні знеструмлення. У Києві та двох областях діють аварійні відключення",
+"role":"web",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
@@ -142261,7 +142273,8 @@
 "confirm":{
 "official":[
 "dsns_telegram"
-]
+],
+"sources":2
 }
 },
 {
@@ -142920,7 +142933,7 @@
 "text":"Удар прийшовся по приватному сектору. Зруйновано будинок. \n\nПопередньо відомо про 3 поранених. Під звалами можуть знаходитись люди – ОВА",
 "role":"local",
 "media":null,
-"thumb":null
+"thumb":"https://cdn4.telesco.pe/file/daky9NcEpqZTEpYUzVN7hDByQVlqvpqcT-bxv5xd4RJfwnVb0KqKQeAozhq4g_yJ0fx3bMfl_aD-4h0fJdGETq3-MwM6e3kjDFxZX7UEacGZ7QaGFeGLc8oACHkK-hQRwN0eL3wAOiJdg8ZTE8CMnQToOi4oQ1gcvzcm7xUqIlUd8om_ax71dnSUDxBJNOhLfCmCkCw7lX85K24sHDGpFaJBuL9LKZdsGKPw0sDpWMuVbUkhXVM0c7Z07Vk4Ox4s4AXxXn7FMjOVE8pLrGJpFMLP8hXbPhNXkZ7HtouKLoIChsegT_VLr0uQvdBOuFic2HBQswl9QUS_EagZhXecNg.jpg"
 }
 ],
 "district":null,
