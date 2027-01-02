@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:20:20Z",
+"updated":"2027-01-02T06:25:16Z",
 "events":[
 {
 "id":"VA_Kyiv/23155/kyiv",
@@ -138050,7 +138050,7 @@
 "text":"⚡️ Александр Хинштейн опубликовал сводку об оперативной обстановке в Курской области за прошедшие сутки:\n\n«Всего в период с 09:00 31 декабря до 09:00 1 января сбито 10 вражеских беспилотников различного типа. 15 раз враг применил артиллерию по отселённым районам. 10 раз беспилотники атаковали нашу территорию с помощью взрывных устройств.\n\nВ результате атак в селе Немча Большесолдатского района час",
 "role":"russia_official",
 "media":"photo",
-"thumb":"https://cdn4.telesco.pe/file/jFykuQBDTyYkHFt07knF3ylP5PRCp6hQeXLP4Z4ci50ltPnkL_t-OZa58C4k2IUaOOKX85y6MhG0gzkSz-DiOPKkpSjqiM1sL3djJSRY_qIFHCqbUybEHuYJX-wVUkUQFIVUOET3QD7Tx5hWzqQ3t9tTpYRPKpXw9uglaIfn_yljQBxfW19CY9m4XIM4fHQsIAmzbwUOlPre_RKQNwCEQtp9cy-_HTALDMTUF45ZGhoJ7nz6BW39Ujy6aoxvPzCqc6BIUj59d3gQB0zBXjbhshIsTq8A3oR0ktLWUoRbB1DnBoKxxw7YdbcgOXKFloiZEe4w6Y5_k2gBQN_kTlOnbA.jpg",
+"thumb":"https://cdn4.telesco.pe/file/OBhifUa79HM1zlef6ziUO0xEQwuVJbxh08rKDTK5OXCb0utaPhMUn_-P6xtapWQH7lo2nl8mcCjHlqUIAGCuC9a3ewOhGRws048Livh1XEGgLf3bAv5N1ChZtFwxITXvdud1xwMn-6Tj9KmWYFX112T0OD1Y2Pl9YFqD17WwOxZhJa8neRtviVO-BCA8PSWyLHDcmLksh6Rds2qMqbgd8uUFCi6YfmojDPvKrX4h-F9Kz7ZZlbEQNi5lvZzQY5N3ecx--q0hw-AB1SSUAAqkn4G-zkWMNMqlwB3ILvpBUF9hvGJ_WfZqnbk3wn0wZXYeyj7iDLSxLTQyyMBtAe8Ykg.jpg",
 "summary":true
 }
 ],
@@ -141882,6 +141882,39 @@
 "lat":50.8842,
 "lon":34.8156
 },
+"confirm":{}
+},
+{
+"id":"suspilnecherkasy/78717/cherkasy",
+"first_t":"2027-01-02T06:21:19+00:00",
+"last_t":"2027-01-02T06:21:19+00:00",
+"place_key":"cherkasy",
+"city":"Cherkasy",
+"region":"Cherkasy",
+"country":"UA",
+"lat":49.444,
+"lon":32.06,
+"targets":[
+"military"
+],
+"weapons":[
+"drone",
+"missile"
+],
+"reports":[
+{
+"ch":"suspilnecherkasy",
+"id":78717,
+"t":"2027-01-02T06:21:19+00:00",
+"url":"https://t.me/suspilnecherkasy/78717",
+"text":"Уночі РФ запустила по Україні керовані авіаційні ракети Х-59/69 та 107 ударних дронів. ППО знешкодила 92 безпілотники, повідомили у Повітряних силах.\n\nВлучання зафіксували на девʼяти локаціях. У ПС додали, що атака триває, у повітрі залишається кілька БпЛА.",
+"role":"regional",
+"media":null,
+"thumb":"https://cdn4.telesco.pe/file/BXQZcEWHMEFZRhl7YLAh-PGQVAUXlOMAHguHkwKhK-w5koAxeKhGZARwUso6GU6AsGUzNOD6B9TWeFdv9gUh0txQOQBqwgEFgHD_L7ICy2CiOjUhLP0p-lErBYTaM8mY-TjkZkhhVJk_sU3QPGLsPAut9-ntYMxePFIFmTz9_5MouAr6Ors9EkA7rI2XGHnecWkPpf2a6AJu84qi0G_jXmesofQYDLJb4XvRSFpYxzu4CkdXqvI2i2a28Tw3dgpIez1RlVm7pLX62wAdo9d8Upm-n91uA5APOfJdPOKYveqYz-tDwvuDFeZDWglER-goVNnibqqvGLAYiicNtMkGyQ.jpg"
+}
+],
+"district":null,
+"loc":null,
 "confirm":{}
 }
 ]
