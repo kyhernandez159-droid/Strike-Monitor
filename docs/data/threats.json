@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:20:17Z",
+"updated":"2027-01-02T05:25:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10640,20 +10640,6 @@
 "text":"🚀КАБи на Запорізьку область."
 },
 {
-"t":"2026-12-26T05:21:44+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/eyes_everywhere_ua/216711",
-"text":"КАБи впали"
-},
-{
 "t":"2026-12-26T05:23:18+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10666,20 +10652,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216714",
 "text":"Ще пуск КАБів з під Полог курсом на Омельник"
-},
-{
-"t":"2026-12-26T05:21:02+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248810",
-"text":"КАБи летять на Веселий Гай"
 },
 {
 "t":"2026-12-26T05:26:22+00:00",
@@ -75569,6 +75541,60 @@
 ],
 "url":"https://t.me/kpszsu/109188",
 "text":"🏍 Реактивні БпЛА на Харків та Запоріжжя! Перебувайте у безпечних місцях!"
+},
+{
+"t":"2027-01-02T05:20:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221495",
+"text":"Ще пуск КАБів в напрямку Зарічне/Комишуваха"
+},
+{
+"t":"2027-01-02T05:22:43+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221498",
+"text":"Тут вже пара реактивних"
+},
+{
+"t":"2027-01-02T05:21:21+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252902",
+"text":"Нові КАБи вектором на Зарічне"
+},
+{
+"t":"2027-01-02T05:24:23+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109189",
+"text":"🏍 Реактивний БпЛА в напрямку Дніпра з півдня."
 }
 ]
 }
