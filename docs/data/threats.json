@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:40:18Z",
+"updated":"2027-01-02T04:45:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10596,32 +10596,6 @@
 ],
 "url":"https://t.me/kpszsu/107553",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T04:43:50+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216673",
-"text":"Акустика реактивного Хортицький"
-},
-{
-"t":"2026-12-26T04:45:07+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248787",
-"text":"🏍 БпЛА над Розумівкою виліз"
 },
 {
 "t":"2026-12-26T04:50:42+00:00",
@@ -75471,6 +75445,60 @@
 ],
 "url":"https://t.me/operatyvnohlep/252851",
 "text":"Локаційно 🏍 БпЛА над Мокрянкою"
+},
+{
+"t":"2027-01-02T04:40:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221422",
+"text":"Пуск КАБів в напрямку Юрківка/ Таврійське"
+},
+{
+"t":"2027-01-02T04:41:29+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221424",
+"text":"Реактивний до Лисогірки із заходу"
+},
+{
+"t":"2027-01-02T04:41:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252853",
+"text":"Нові КАБи вектором на Таврійське"
+},
+{
+"t":"2027-01-02T04:43:19+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252859",
+"text":"🏍 БпЛА від Лисогірки до Річне"
 }
 ]
 }
