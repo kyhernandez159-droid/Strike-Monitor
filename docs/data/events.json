@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T13:05:15Z",
+"updated":"2027-01-02T13:10:18Z",
 "events":[
 {
 "id":"dsns_telegram/82430/region:Kyiv",
@@ -143145,6 +143145,45 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilnezaporizhzhya/67054/zaporizhzhia",
+"first_t":"2027-01-02T13:05:19+00:00",
+"last_t":"2027-01-02T13:05:19+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnezaporizhzhya",
+"id":67054,
+"t":"2027-01-02T13:05:19+00:00",
+"url":"https://t.me/suspilnezaporizhzhya/67054",
+"text":"Одна людина загинула, восьмеро — дістали поранень внаслідок атаки РФ по Космічному району Запоріжжя, повідомив т.в.о. очільника ОВА Михайло Семікін.\n\nНа місці російського удару пошуково-рятувальні роботи завершені.",
+"role":"local",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/NUpBQYKpG3s2ng2mV5mGQTlkDzcqpezTv3TluhEfntLq45qRn1HKHh2CD2Sg49KWxBbcoF6IfWnZKrDFGKYqPn7DVIxVfMeASc3zo8_vPfbPaDmnGn1HdIIKpWnLWxyzxjxmhLZd4dpvGsv7ltasaVzm08e5Dh8xP7L5Wc_bd2vp4AaMMP1-9QIlvBWyQiwjL5dYnUHQXba00mIoKDfpCd2wbQQAmA0LR2cXwvW32NkAvdxCD_RcKoCmA1Sjr4S2hG5bCqcDOY_RtDm-FS3dDXj3oHH3DXiEjnchaJQe6RnxuYz_mHdPcV0D3ytrYdOk7b09epsgUYZM3Q0vethHUw.jpg",
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Космічний район",
+"lat":47.7949,
+"lon":35.2122
+},
 "confirm":{}
 }
 ]

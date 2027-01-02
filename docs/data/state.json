@@ -1,17 +1,17 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":222027,
-"operatyvnohlep":253244,
+"eyes_everywhere_ua":222035,
+"operatyvnohlep":253258,
 "info_zp":181499,
-"suspilnezaporizhzhya":67053,
+"suspilnezaporizhzhya":67054,
 "yuzhny_front_ZOV":29301,
 "kpszsu":109340,
 "suspilnenews":82074,
 "astrapress":135565,
-"zoda_gov_ua":70590,
+"zoda_gov_ua":70595,
 "synegubov":29066,
 "dnipropetrovskaODA":34400,
-"odeskaODA":23486,
+"odeskaODA":23487,
 "VA_Kyiv":23830,
 "chernigivskaODA":33565,
 "khersonskaODA":74660,
@@ -32,7 +32,7 @@
 "dnepr_operativ":120901,
 "vilkul":19349,
 "suspilneodesa":85336,
-"odesa_infoo":86571,
+"odesa_infoo":86575,
 "vitaliy_klitschko":8599,
 "suspilnesumy":50213,
 "suspilnemykolaiv":81632,
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T12:25:27Z",
+"last_t":"2027-01-02T13:05:19Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -140,7 +140,8 @@
 "operatyvnohlep/253229/zaporizhzhia",
 "operatyvnohlep/253241/zaporizhzhia",
 "suspilnezaporizhzhya/67038/region:Zaporizhzhia",
-"suspilnezaporizhzhya/67042/zaporizhzhia"
+"suspilnezaporizhzhya/67042/zaporizhzhia",
+"suspilnezaporizhzhya/67054/zaporizhzhia"
 ],
 "alerted_at":"2027-01-01T01:00:25Z",
 "updates_sent":[
@@ -455,8 +456,10 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T13:05:15Z",
-"errors":[],
+"last_run":"2027-01-02T13:10:18Z",
+"errors":[
+"suspilne.media: HTTP Error 403: Forbidden"
+],
 "firms_last":"2027-01-02T12:50:18Z",
 "archive_queue":[],
 "archived":{
@@ -1437,6 +1440,11 @@
 "вже8пораненихвнаслідокворожоїатакинаприватнийсекторкосмічногорайонумістазпідзавалівврятувалищеоднужінкузаданимирятувальниківпошуковорятуваль":{
 "ch":"zoda_gov_ua",
 "t":"2027-01-02T13:03:40+00:00",
+"region":"Zaporizhzhia"
+},
+"одналюдиназагинулавосьмеродісталипораненьвнаслідокатакирфпокосмічномурайонузапоріжжяповідомивтвоочільникаовамихайлосемікіннамісціросійського":{
+"ch":"suspilnezaporizhzhya",
+"t":"2027-01-02T13:05:19+00:00",
 "region":"Zaporizhzhia"
 }
 },
