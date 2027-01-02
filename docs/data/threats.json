@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T00:05:14Z",
+"updated":"2027-01-02T00:10:44Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10542,76 +10542,6 @@
 ],
 "url":"https://t.me/eyes_everywhere_ua/216596",
 "text":"КАБи на Підгірне/Зелений Гай"
-},
-{
-"t":"2026-12-26T00:06:17+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216609",
-"text":"Канівське під атакою ФПВ/Молній"
-},
-{
-"t":"2026-12-26T00:08:00+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248744",
-"text":"Гучно в Канівському від FPV"
-},
-{
-"t":"2026-12-26T00:05:23+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107498",
-"text":"🏍 Житомирщина: Реактивний БпЛА курсом на Пулини."
-},
-{
-"t":"2026-12-26T00:06:09+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107499",
-"text":"🏍 Реактивні БпЛА з Київщини, курсом на Житомирщину (Малин/Чоповичі)"
-},
-{
-"t":"2026-12-26T00:06:09+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107499",
-"text":"🏍 Реактивні БпЛА з Київщини, курсом на Житомирщину (Малин/Чоповичі)"
 },
 {
 "t":"2026-12-26T00:12:04+00:00",
@@ -75204,6 +75134,100 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81607",
 "text":"Крилаті ракети на Миколаївщині — Повітряні сили ЗСУ."
+},
+{
+"t":"2027-01-02T00:05:02+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221214",
+"text":"Реактивний на Райське"
+},
+{
+"t":"2027-01-02T00:05:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221215",
+"text":"КАБ на Новоіванівку"
+},
+{
+"t":"2027-01-02T00:07:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221218",
+"text":"Реактивний далі на Васильківське"
+},
+{
+"t":"2027-01-02T00:09:26+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":"tactical",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221221",
+"text":"Нові літаки на пускові не заходять !\n\nПрикриття залишається в акваторії\nОдна СУ-34 полетіла на Херсонщину кидати КАБи"
+},
+{
+"t":"2027-01-02T00:06:28+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/252708",
+"text":"КАБи впали \n\n⚠️ на Михайло-Лукашеве"
+},
+{
+"t":"2027-01-02T00:05:24+00:00",
+"region":"Mykolaiv",
+"country":"UA",
+"city":null,
+"lat":47.2,
+"lon":32.0,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/kpszsu/109142",
+"text":"🚀Крилаті ракети  повз/на Веселинове Миколаївщина курсом на північ"
+},
+{
+"t":"2027-01-02T00:07:30+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109143",
+"text":"🏍 Одеса: реактивний БпЛА на місто з акваторії Чорного моря"
 }
 ]
 }
