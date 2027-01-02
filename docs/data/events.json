@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T00:00:45Z",
+"updated":"2027-01-02T00:05:14Z",
 "events":[
 {
 "id":"kharkivlife/162280/kharkiv",
@@ -141034,6 +141034,47 @@
 ],
 "sources":2
 }
+},
+{
+"id":"suspilnesumy/50188/sumy",
+"first_t":"2027-01-02T00:02:06+00:00",
+"last_t":"2027-01-02T00:02:06+00:00",
+"place_key":"sumy",
+"city":"Sumy",
+"region":"Sumy",
+"country":"UA",
+"lat":50.907,
+"lon":34.798,
+"targets":[
+"residential"
+],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilnesumy",
+"id":50188,
+"t":"2027-01-02T00:02:06+00:00",
+"url":"https://t.me/suspilnesumy/50188",
+"text":"Влучання у багатоквартирний житловий будинок у Зарічному районі міста Суми, — Артем Кобзар, в.о. міського голови Сум.",
+"role":"regional",
+"media":null,
+"thumb":null,
+"loc":{
+"precision":"district",
+"name":"Зарічний район",
+"lat":50.8842,
+"lon":34.8156
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"district",
+"name":"Зарічний район",
+"lat":50.8842,
+"lon":34.8156
+},
+"confirm":{}
 }
 ]
 }
