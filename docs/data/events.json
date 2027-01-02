@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T09:50:18Z",
+"updated":"2027-01-02T09:55:16Z",
 "events":[
 {
 "id":"suspilnezaporizhzhya/65541/zaporizhzhia",
@@ -142399,7 +142399,7 @@
 {
 "id":"eyes_everywhere_ua/221870/zaporizhzhia",
 "first_t":"2027-01-02T09:48:27+00:00",
-"last_t":"2027-01-02T09:48:27+00:00",
+"last_t":"2027-01-02T09:53:23+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
 "region":"Zaporizhzhia",
@@ -142419,11 +142419,23 @@
 "media":null,
 "thumb":null,
 "heard":true
+},
+{
+"ch":"operatyvnohlep",
+"id":253161,
+"t":"2027-01-02T09:53:23+00:00",
+"url":"https://t.me/operatyvnohlep/253161",
+"text":"Іран готував вбивства Трампа, його родини та членів уряду: розвідка США розкрила плани КВІР\n\nПлани замахів нібито передбачають використання саморобних вибухових пристроїв, озброєних безпілотників і хімічної зброї.\n\n@operatyvnohlep",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
