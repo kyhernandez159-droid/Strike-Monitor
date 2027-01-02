@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T14:55:16Z",
+"updated":"2027-01-02T15:00:25Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -11226,20 +11226,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/249104",
 "text":"FPV руслом на Лисогірку"
-},
-{
-"t":"2026-12-26T15:00:05+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/VA_Kyiv/23647",
-"text":"🟡 Жовтий рівень небезпеки\n\nОголошено повітряну тривогу через дронову загрозу.\n\nЗакликаємо мешканців міста пройти до найближчих укриттів."
 },
 {
 "t":"2026-12-26T15:01:42+00:00",
@@ -75797,6 +75783,34 @@
 ],
 "url":"https://t.me/operatyvnohlep/253349",
 "text":"FPV Зелений на Ліве/ДД"
+},
+{
+"t":"2027-01-02T14:57:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253359",
+"text":"Шевчік – уважно по FPV"
+},
+{
+"t":"2027-01-02T14:59:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253362",
+"text":"«Молнія» над Космосом"
 }
 ]
 }
