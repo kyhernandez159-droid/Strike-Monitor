@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T08:50:16Z",
+"updated":"2027-01-02T08:55:15Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75489,6 +75489,74 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109715",
 "text":"БпЛА курсом на Рогань — Повітряні сили"
+},
+{
+"t":"2027-01-02T08:50:59+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221793",
+"text":"Новий реактивний з Донецька на Пологи"
+},
+{
+"t":"2027-01-02T08:50:43+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109275",
+"text":"🏍 Одеса: БпЛА курсом на місто з півночі"
+},
+{
+"t":"2027-01-02T08:52:01+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109276",
+"text":"🏍 Харківщина:  реактивний БпЛА курсом на Зачепилівку"
+},
+{
+"t":"2027-01-02T08:52:50+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilne_kharkiv/109716",
+"text":"Реактивний БпЛА курсом на Зачепилівку — Повітряні сили"
+},
+{
+"t":"2027-01-02T08:51:33+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/suspilneodesa/85329",
+"text":"❗️Одеса: БпЛА курсом на місто з півночі — Повітряні сили."
 }
 ]
 }

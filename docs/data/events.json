@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T08:50:16Z",
+"updated":"2027-01-02T08:55:15Z",
 "events":[
 {
 "id":"poltavskaoda/77686/kyiv",
@@ -141508,6 +141508,17 @@
 "lat":50.8842,
 "lon":34.8156
 }
+},
+{
+"ch":"dsns_telegram",
+"id":84550,
+"t":"2027-01-02T08:53:21+00:00",
+"url":"https://t.me/dsns_telegram/84550",
+"text":"🎥 Перші хвилини після нічного удару по Сумах: кадри порятунку\n\nОдразу після влучання, у темряві та серед руйнувань, рятувальники евакуйовували мешканців пошкодженої 9-поверхівки та їхніх домашніх улюбленців.\n\n❗️ За оновленою інформацією, кількість травмованих зросла до 13 осіб.\n\nНа місці події продовжують працювати фахівці: тривають пошукові та відновлювальні роботи. Постраждалим надається вся нео",
+"role":"official",
+"media":"video",
+"thumb":"https://cdn4.telesco.pe/file/j6Qhczhgnjcfco8itWGgVhU_4kXl1qn5rhNFVe-zH3kZlf99atZe3Se9uJhVLbOe5QGKbHFUNrsNGOw85j5EkrQI9k9MynUBYRTD7fHig5QZ_IuVAhj2iOQXXCWPFshsUtGM51POk9bpIjkKJeZL6uuBWi2n2evGVDwV686A41eKTnpICr3o5cA7x6dgkNgxHa2Vs5KepH8rRvFPHV7bhaJh8ttSN7UioaPyCUpoEY3-dAARDwIEGfQuYIcR6Fu8QOWnga4KNHned1-J5jaJAL9A2LCV70-4rD5syaKZSlHEbjCp5A5OyYqbxk12xGXrr4u4ueYVGmtbxhbSSmwaSg",
+"followup":true
 }
 ],
 "district":null,
@@ -141517,7 +141528,13 @@
 "lat":50.8842,
 "lon":34.8156
 },
-"confirm":{}
+"confirm":{
+"official":[
+"dsns_telegram"
+],
+"sources":2
+},
+"followups":1
 },
 {
 "id":"suspilnecherkasy/78717/cherkasy",
