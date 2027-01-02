@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T07:05:17Z",
+"updated":"2027-01-02T07:10:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10834,32 +10834,6 @@
 ],
 "url":"https://t.me/kpszsu/107589",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T07:07:27+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216791",
-"text":"Виліз реактивний Новосергіївка"
-},
-{
-"t":"2026-12-26T07:08:03+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248867",
-"text":"🏍 БпЛА на Новослобідку"
 },
 {
 "t":"2026-12-26T07:11:30+00:00",
@@ -75437,6 +75411,74 @@
 ],
 "url":"https://t.me/kpszsu/109241",
 "text":"🏍 Київщина: реактивний БпЛА на Київ зі сходу"
+},
+{
+"t":"2027-01-02T07:07:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221697",
+"text":"Виліз реактивний Вільноуланівське"
+},
+{
+"t":"2027-01-02T07:05:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253027",
+"text":"🏍 БпЛА над Аеропортом"
+},
+{
+"t":"2027-01-02T07:07:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253031",
+"text":"🏍 БпЛА Матвіївка"
+},
+{
+"t":"2027-01-02T07:08:14+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253032",
+"text":"🏍 БпЛА Локаційно Вільноуланівське"
+},
+{
+"t":"2027-01-02T07:06:10+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109242",
+"text":"🏍 Київ: реактивний БпЛА на Нижні Сади"
 }
 ]
 }
