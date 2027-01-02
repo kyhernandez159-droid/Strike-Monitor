@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T01:25:15Z",
+"updated":"2027-01-02T01:30:22Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75456,6 +75456,90 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/86083",
 "text":"Один в морі так і кружляє реактивний✈️"
+},
+{
+"t":"2027-01-02T01:27:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221292",
+"text":"Молнія повз Тельмана на Заводи"
+},
+{
+"t":"2027-01-02T01:28:45+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221295",
+"text":"Молнія Кічкас!"
+},
+{
+"t":"2027-01-02T01:25:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252757",
+"text":"«Молнія» над Тельмана"
+},
+{
+"t":"2027-01-02T01:28:30+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252762",
+"text":"«Молнія» далі на Кічкас"
+},
+{
+"t":"2027-01-02T01:26:26+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109156",
+"text":"🏍 Реактивний БпЛА на Балаклію з півночі на Харківщині."
+},
+{
+"t":"2027-01-02T01:29:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109157",
+"text":"🏍 Реактивний БпЛА на південь Одещини з моря."
 }
 ]
 }
