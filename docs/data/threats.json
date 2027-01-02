@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T07:10:17Z",
+"updated":"2027-01-02T07:15:17Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10834,20 +10834,6 @@
 ],
 "url":"https://t.me/kpszsu/107589",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T07:11:30+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107597",
-"text":"🏍 Вінниччина: реактивний БпЛА повз Погребище курсом на північний захід"
 },
 {
 "t":"2026-12-26T07:16:07+00:00",
@@ -75479,6 +75465,76 @@
 ],
 "url":"https://t.me/kpszsu/109242",
 "text":"🏍 Київ: реактивний БпЛА на Нижні Сади"
+},
+{
+"t":"2027-01-02T07:11:17+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109246",
+"text":"🏍 Київщина: реактивний БпЛА на Кагарлик"
+},
+{
+"t":"2027-01-02T07:12:16+00:00",
+"region":"Kherson",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":33.3,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109247",
+"text":"🏍 Херсонщина: реактивні БпЛА з Чорного моря"
+},
+{
+"t":"2027-01-02T07:12:58+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109248",
+"text":"🏍 Київщина: реактивний БпЛА на Чабани"
+},
+{
+"t":"2027-01-02T07:13:50+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":"Korosten",
+"lat":50.951,
+"lon":28.639,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109249",
+"text":"🏍 Реактивний БпЛА на Коростень на Житомирщині з півночі."
+},
+{
+"t":"2027-01-02T07:14:35+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":"Sumy",
+"lat":50.907,
+"lon":34.798,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109250",
+"text":"🏍 БпЛА на Сумщині повз Хотинь на Суми"
 }
 ]
 }
