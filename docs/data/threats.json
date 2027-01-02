@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:25:16Z",
+"updated":"2027-01-02T06:30:20Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10780,20 +10780,6 @@
 "text":"Пуск КАБів в напрямку Оріхів"
 },
 {
-"t":"2026-12-26T06:25:48+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107584",
-"text":"🛵 БпЛА курсом на Харків з півночі."
-},
-{
 "t":"2026-12-26T06:27:19+00:00",
 "region":"Dnipropetrovsk",
 "country":"UA",
@@ -10822,34 +10808,6 @@
 "text":"💣 КАБи на Дніпропетровщину та Харківщину."
 },
 {
-"t":"2026-12-26T06:28:48+00:00",
-"region":"Khmelnytskyi",
-"country":"UA",
-"city":"Starokostiantyniv",
-"lat":49.756,
-"lon":27.209,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107586",
-"text":"🏍 Хмельниччина: реактивний БпЛА курсом на Старокостянтинів"
-},
-{
-"t":"2026-12-26T06:26:43+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilne_kharkiv/109313",
-"text":"БпЛА курсом на Харків з півночі — Повітряні сили"
-},
-{
 "t":"2026-12-26T06:27:52+00:00",
 "region":"Kharkiv",
 "country":"UA",
@@ -10862,32 +10820,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109315",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T06:25:35+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/164012",
-"text":"БПЛА на Північну Салтівку\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
-},
-{
-"t":"2026-12-26T06:27:59+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/odesa_infoo/80622",
-"text":"НАГАДУВАННЯ ВІН ОДИН РЕАКТИВНИЙ\n\n🇺🇦Канал | чат | связь"
 },
 {
 "t":"2026-12-26T06:40:20+00:00",
@@ -75497,6 +75429,18 @@
 ],
 "url":"https://t.me/vchasnoua/167412",
 "text":"Жовта тривога: загроза БПЛА у Києві та областях, де оголошено тривогу"
+},
+{
+"t":"2027-01-02T06:28:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221621",
+"text":"Новий реактивний з Донецька на Пологи"
 }
 ]
 }
