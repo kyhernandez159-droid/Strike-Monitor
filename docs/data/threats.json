@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T09:30:25Z",
+"updated":"2027-01-02T09:35:32Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,48 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T09:30:59+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"missile"
-],
-"url":"https://t.me/operatyvnohlep/248888",
-"text":"США можуть готувати військову операцію проти Куби – WSJ\n\nЗа 12 км від острова помітили американський десантний корабель USS Hershel «Woody» Williams із гелікопт"
-},
-{
-"t":"2026-12-26T09:31:08+00:00",
-"region":"Poltava",
-"country":"UA",
-"city":null,
-"lat":49.6,
-"lon":34.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107628",
-"text":"🏍 Реактивний БпЛА на Полтавщині в р-ні Оржиці курсом на Київщину."
-},
-{
-"t":"2026-12-26T09:31:08+00:00",
-"region":"Kyiv",
-"country":"UA",
-"city":null,
-"lat":50.25,
-"lon":30.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107628",
-"text":"🏍 Реактивний БпЛА на Полтавщині в р-ні Оржиці курсом на Київщину."
 },
 {
 "t":"2026-12-26T09:44:12+00:00",
@@ -75600,6 +75558,46 @@
 ],
 "url":"https://t.me/kpszsu/109287",
 "text":"🏍 Київ: реактивний БпЛА на центр"
+},
+{
+"t":"2027-01-02T09:31:57+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/info_zp/181433",
+"text":"❗ Реактивний над містом"
+},
+{
+"t":"2027-01-02T09:31:36+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109290",
+"text":"🏍 Київ: реактивний БпЛА на Оболонь"
+},
+{
+"t":"2027-01-02T09:32:58+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109291",
+"text":"🏍 Київ: реактивний БпЛА на Нижні Сади зі сходу"
 }
 ]
 }
