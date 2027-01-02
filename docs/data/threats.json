@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T11:25:15Z",
+"updated":"2027-01-02T11:30:23Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10934,20 +10934,6 @@
 "text":"Ще пуски КАБ курсом на Комишуваху /сусідів"
 },
 {
-"t":"2026-12-26T11:28:53+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216959",
-"text":"Невстановлений БпЛА над НХ"
-},
-{
 "t":"2026-12-26T11:28:25+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10960,20 +10946,6 @@
 ],
 "url":"https://t.me/operatyvnohlep/248981",
 "text":"Ще КАБи на Комишуваху/Щасливе"
-},
-{
-"t":"2026-12-26T11:29:09+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248982",
-"text":"«Молнія» НХ на Острів"
 },
 {
 "t":"2026-12-26T11:30:46+00:00",
@@ -75938,6 +75910,174 @@
 "weapons":[],
 "url":"https://t.me/odesa_infoo/86529",
 "text":"Цей сектор обережно реактивний один\n\n🇺🇦Канал | чат | связь"
+},
+{
+"t":"2027-01-02T11:25:06+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221974",
+"text":"Пуск КАБів попереднім вектором."
+},
+{
+"t":"2027-01-02T11:28:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Orikhiv",
+"lat":47.567,
+"lon":35.784,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/eyes_everywhere_ua/221983",
+"text":"Пуск КАБів вектором на Оріхів/Комишуваху."
+},
+{
+"t":"2027-01-02T11:25:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253217",
+"text":"Ці КАБи повз Розумівку на Мостозагін"
+},
+{
+"t":"2027-01-02T11:26:07+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253218",
+"text":"КАБи повз Балковий на Вантовий"
+},
+{
+"t":"2027-01-02T11:27:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253221",
+"text":"Наступна група КАБів водосховищем на Розумівку"
+},
+{
+"t":"2027-01-02T11:28:16+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253222",
+"text":"КАБи залетіли на Канівське курсом Мостозагін"
+},
+{
+"t":"2027-01-02T11:28:53+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253223",
+"text":"Ще КАБи з району Токмака на Комишуваху"
+},
+{
+"t":"2027-01-02T11:29:23+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253224",
+"text":"Ці КАБи на Балковий/Хортицький"
+},
+{
+"t":"2027-01-02T11:29:47+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/operatyvnohlep/253225",
+"text":"КАБи повз Балковий на Вантовий"
+},
+{
+"t":"2027-01-02T11:28:08+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/info_zp/181468",
+"text":"❗ Ще КАБ летять"
+},
+{
+"t":"2027-01-02T11:28:57+00:00",
+"region":"Poltava",
+"country":"UA",
+"city":"Kremenchuk",
+"lat":49.068,
+"lon":33.42,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109323",
+"text":"🏍 Кременчук: реактивний БпЛА в напрямку міста зі сходу"
+},
+{
+"t":"2027-01-02T11:29:34+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":null,
+"lat":48.3,
+"lon":35.0,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109324",
+"text":"💣 КАБи на Дніпропетровщину"
 }
 ]
 }

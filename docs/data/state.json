@@ -1,11 +1,11 @@
 {
 "last_ids":{
-"eyes_everywhere_ua":221973,
-"operatyvnohlep":253216,
-"info_zp":181465,
+"eyes_everywhere_ua":221985,
+"operatyvnohlep":253225,
+"info_zp":181468,
 "suspilnezaporizhzhya":67039,
 "yuzhny_front_ZOV":29301,
-"kpszsu":109322,
+"kpszsu":109324,
 "suspilnenews":82071,
 "astrapress":135560,
 "zoda_gov_ua":70566,
@@ -17,7 +17,7 @@
 "khersonskaODA":74655,
 "dsns_telegram":84552,
 "Ukrenergo":5806,
-"truexanewsua":151473,
+"truexanewsua":151474,
 "monitorwarr":44624,
 "mod_russia":70494,
 "opershtab23":17376,
@@ -25,7 +25,7 @@
 "exilenova_plus":36658,
 "bazabazon":52160,
 "shot_shot":103840,
-"suspilne_kharkiv":109723,
+"suspilne_kharkiv":109724,
 "kharkivlife":164355,
 "ihor_terekhov":5267,
 "suspilnednipro":76389,
@@ -34,7 +34,7 @@
 "suspilneodesa":85334,
 "odesa_infoo":86532,
 "vitaliy_klitschko":8599,
-"suspilnesumy":50208,
+"suspilnesumy":50209,
 "suspilnemykolaiv":81621,
 "suspilnepoltava":57231,
 "poltavskaODA":80410,
@@ -49,9 +49,9 @@
 "GeneralStaffZSU":43357,
 "Sumy_news_ODA":46324,
 "VadymFilashkin":20470,
-"suspilnedonbas":48297,
+"suspilnedonbas":48298,
 "vchasnoua":167434,
-"kirovohradskaODA":55395,
+"kirovohradskaODA":55397,
 "robert_magyar":3107,
 "usf_army":2761,
 "ab3army":7800,
@@ -60,7 +60,7 @@
 "butusovplus":35977,
 "rybar":85843,
 "dva_majors":104249,
-"wargonzo":39454,
+"wargonzo":39455,
 "voenacher":100185,
 "Brigada_VARYAG":629,
 "sashakots":66797
@@ -68,7 +68,7 @@
 "series":{
 "UA|Zaporizhzhia":{
 "first_t":"2027-01-01T00:04:12+00:00",
-"last_t":"2027-01-02T11:04:33Z",
+"last_t":"2027-01-02T11:26:05Z",
 "major":true,
 "why":[
 "deaths reported",
@@ -105,6 +105,7 @@
 "info_zp/181450/zaporizhzhia",
 "info_zp/181452/zaporizhzhia",
 "info_zp/181459/zaporizhzhia",
+"info_zp/181466/zaporizhzhia",
 "operatyvnohlep/252371/zaporizhzhia",
 "operatyvnohlep/252379/zaporizhzhia",
 "operatyvnohlep/252411/zaporizhzhia",
@@ -447,10 +448,8 @@
 "updates_sent":[]
 }
 },
-"last_run":"2027-01-02T11:25:15Z",
-"errors":[
-"suspilne.media: HTTP Error 403: Forbidden"
-],
+"last_run":"2027-01-02T11:30:23Z",
+"errors":[],
 "firms_last":"2027-01-02T10:50:18Z",
 "archive_queue":[],
 "archived":{
@@ -1191,7 +1190,7 @@
 },
 "wave_last":"2026-12-15T20:25:23Z",
 "last_feed_ids":{
-"suspilne.media":1472779
+"suspilne.media":1472785
 },
 "frontline_last":"2027-01-02T06:35:17Z",
 "geoconfirmed_last":"2027-01-02T09:30:25Z",
