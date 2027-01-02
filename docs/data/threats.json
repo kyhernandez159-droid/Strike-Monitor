@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T05:40:17Z",
+"updated":"2027-01-02T05:45:20Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10654,20 +10654,6 @@
 "text":"Ще пуск КАБів з під Полог курсом на Омельник"
 },
 {
-"t":"2026-12-26T05:43:25+00:00",
-"region":"Zhytomyr",
-"country":"UA",
-"city":null,
-"lat":50.5,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107571",
-"text":"🏍 Житомирщина: реактивний БпЛА повз Овруч курсом на захід."
-},
-{
 "t":"2026-12-26T05:46:26+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10696,20 +10682,6 @@
 "text":"КАБи пролітають східніше Верхні Криниці курс наразі Лисогірка"
 },
 {
-"t":"2026-12-26T05:45:18+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"glide bomb"
-],
-"url":"https://t.me/operatyvnohlep/248828",
-"text":"Загроза КАБ"
-},
-{
 "t":"2026-12-26T05:46:53+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10736,20 +10708,6 @@
 ],
 "url":"https://t.me/suspilnezaporizhzhya/66765",
 "text":"КАБ на Запоріжжя, повідомили в Повітряних Силах ЗСУ."
-},
-{
-"t":"2026-12-26T05:44:46+00:00",
-"region":"Kirovohrad",
-"country":"UA",
-"city":null,
-"lat":48.5,
-"lon":32.2,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107572",
-"text":"🏍 Кіровоградщина: Реактивний БпЛА повз Олександрію курсом на захід"
 },
 {
 "t":"2026-12-26T05:45:43+00:00",
@@ -75659,6 +75617,32 @@
 ],
 "url":"https://t.me/kpszsu/109192",
 "text":"🏍 Реактивні БпЛА на Харків та Запоріжжя!"
+},
+{
+"t":"2027-01-02T05:41:31+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221516",
+"text":"Ще один реактивний виліз Розумівка"
+},
+{
+"t":"2027-01-02T05:45:09+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kharkivlife/164339",
+"text":"БПЛА на Центр"
 }
 ]
 }
