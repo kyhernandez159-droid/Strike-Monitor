@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T02:35:14Z",
+"updated":"2027-01-02T02:40:16Z",
 "events":[
 {
 "id":"ihor_terekhov/5162/kharkiv",
@@ -141241,7 +141241,7 @@
 },
 {
 "id":"operatyvnohlep/252799/zaporizhzhia",
-"first_t":"2027-01-02T02:35:02+00:00",
+"first_t":"2027-01-02T02:34:45+00:00",
 "last_t":"2027-01-02T02:35:02+00:00",
 "place_key":"zaporizhzhia",
 "city":"Zaporizhzhia",
@@ -141263,11 +141263,23 @@
 "role":"local",
 "media":null,
 "thumb":null
+},
+{
+"ch":"eyes_everywhere_ua",
+"id":221344,
+"t":"2027-01-02T02:34:45+00:00",
+"url":"https://t.me/eyes_everywhere_ua/221344",
+"text":"Вибух на південних околицях міста \nІмовірно ФПВ",
+"role":"local",
+"media":null,
+"thumb":null
 }
 ],
 "district":null,
 "loc":null,
-"confirm":{}
+"confirm":{
+"sources":2
+}
 }
 ]
 }
