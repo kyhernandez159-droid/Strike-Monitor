@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:58:40Z",
+"updated":"2027-01-02T07:00:25Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10834,34 +10834,6 @@
 ],
 "url":"https://t.me/kpszsu/107589",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T06:59:01+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248857",
-"text":"В бік Розумівки 🏍 БпЛА"
-},
-{
-"t":"2026-12-26T06:58:44+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107594",
-"text":"🏍 Київ - реактивний БпЛА над містом. (Дарниця)"
 },
 {
 "t":"2026-12-26T07:02:20+00:00",
@@ -75395,6 +75367,20 @@
 ],
 "url":"https://t.me/odesa_infoo/86325",
 "text":"ДЛЯ НОВЕНЬКИХ ✅\nРШ(РЕАКТИВНИЙ ШАХЕД)"
+},
+{
+"t":"2027-01-02T06:58:57+00:00",
+"region":"Sumy",
+"country":"UA",
+"city":null,
+"lat":50.9,
+"lon":34.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109236",
+"text":"🛵 Сумщина: БпЛА курсом на Глухів"
 }
 ]
 }
