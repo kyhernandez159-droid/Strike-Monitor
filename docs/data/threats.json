@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T04:50:37Z",
+"updated":"2027-01-02T04:55:33Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10596,34 +10596,6 @@
 ],
 "url":"https://t.me/kpszsu/107553",
 "text":"💣 КАБи на Донеччину"
-},
-{
-"t":"2026-12-26T04:50:42+00:00",
-"region":"Vinnytsia",
-"country":"UA",
-"city":null,
-"lat":49.0,
-"lon":28.5,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107558",
-"text":"🏍 Вінниччина: реактивний БпЛА повз Погребище курсом на північ"
-},
-{
-"t":"2026-12-26T04:51:19+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Chornomorsk",
-"lat":46.301,
-"lon":30.655,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107559",
-"text":"🏍 Реактивний БпЛА з акваторії Чорного моря, курсом на Чорноморськ"
 },
 {
 "t":"2026-12-26T04:55:53+00:00",
@@ -75569,6 +75541,48 @@
 ],
 "url":"https://t.me/kpszsu/109185",
 "text":"🚀КАБи на Донеччину."
+},
+{
+"t":"2027-01-02T04:54:38+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252872",
+"text":"🏍 БпЛА на Балабине"
+},
+{
+"t":"2027-01-02T04:54:38+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":null,
+"lat":49.6,
+"lon":36.5,
+"avn":"kab_launch",
+"weapons":[
+"glide bomb"
+],
+"url":"https://t.me/kpszsu/109186",
+"text":"🚀КАБи на Харківщину."
+},
+{
+"t":"2027-01-02T04:55:11+00:00",
+"region":"Kharkiv",
+"country":"UA",
+"city":"Kharkiv",
+"lat":49.993,
+"lon":36.23,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109187",
+"text":"🏍 Реактивний БпЛА на Харків з півдня."
 }
 ]
 }
