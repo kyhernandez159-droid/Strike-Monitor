@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T02:20:17Z",
+"updated":"2027-01-02T02:25:15Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10554,20 +10554,6 @@
 "weapons":[],
 "url":"https://t.me/AMK_Mapping/42498",
 "text":"My view on the alleged Russian X-101 cruise missile incident in Finland.\n\nAccording to the Finnish Air Force commander, Finland received a warning from the Russ"
-},
-{
-"t":"2026-12-26T02:21:45+00:00",
-"region":"Kharkiv",
-"country":"UA",
-"city":"Kharkiv",
-"lat":49.993,
-"lon":36.23,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kharkivlife/164008",
-"text":"🚨 м. Харків — повітряна тривога\n\nЗагроза БПЛА\nㅤ \nНадіслати новину @Kharkiv_Lifebot\n👉ПІДПИСАТИСЯ"
 },
 {
 "t":"2026-12-26T02:53:13+00:00",
@@ -75480,6 +75466,48 @@
 ],
 "url":"https://t.me/kpszsu/109163",
 "text":"🏍 Реактивний БпЛА на південь Одещини з моря.\n🏍 Реактивний БпЛА на сході Одещини, курс на Вінниччину."
+},
+{
+"t":"2027-01-02T02:23:57+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109164",
+"text":"🏍 Реактивний БпЛА на Пісківку на заході Київщини з Житомирщини."
+},
+{
+"t":"2027-01-02T02:23:57+00:00",
+"region":"Zhytomyr",
+"country":"UA",
+"city":null,
+"lat":50.5,
+"lon":28.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109164",
+"text":"🏍 Реактивний БпЛА на Пісківку на заході Київщини з Житомирщини."
+},
+{
+"t":"2027-01-02T02:22:42+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8362",
+"text":"Уважаемые воронежцы! Внимание, в регионе объявляется ракетная опасность! Работают системы оповещения.\n\nЕсли вы находитесь дома, необходимо укрыться в помещениях"
 }
 ]
 }
