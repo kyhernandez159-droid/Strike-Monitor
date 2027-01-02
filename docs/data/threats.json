@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T09:15:17Z",
+"updated":"2027-01-02T09:20:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -75558,6 +75558,62 @@
 ],
 "url":"https://t.me/vchasnoua/167427",
 "text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
+},
+{
+"t":"2027-01-02T09:17:13+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221829",
+"text":"Полуторка ФПВ"
+},
+{
+"t":"2027-01-02T09:17:42+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253124",
+"text":"Космос/Піски – уважно по FPV"
+},
+{
+"t":"2027-01-02T09:16:15+00:00",
+"region":"Kyiv city",
+"country":"UA",
+"city":"Kyiv",
+"lat":50.45,
+"lon":30.523,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109285",
+"text":"🏍 Київ: реактивний БпЛА з півночі"
+},
+{
+"t":"2027-01-02T09:17:03+00:00",
+"region":"Dnipropetrovsk",
+"country":"UA",
+"city":"Dnipro",
+"lat":48.465,
+"lon":35.046,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109286",
+"text":"🏍 Дніпро: реактивний БпЛА з півдня"
 }
 ]
 }
