@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T08:25:15Z",
+"updated":"2027-01-02T08:30:21Z",
 "events":[
 {
 "id":"info_zp/176610/zaporizhzhia",
@@ -138208,7 +138208,7 @@
 "text":"Фейерверки в новогоднюю ночь устроили пожары, повредили квартиры и травмировали людей в разных регионах России.\n\n— В Москве на Китай-городе мужчина обстрелял людей из огромной петарды. Одному человеку досталось особенно сильно: его стреляющим фейерверком ещё и избили.\n\n— В посёлке Новонукутский Иркутской области из-за пиротехники загорелась квартира. Погиб 45-летний мужчина, ещё троих человек спас",
 "role":"russia",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/bArzw4OBcohrmCGEeOpZGlyzF65z06Jgwzo7M9ShXflV4p6IFPhV9Nwl4byNf_z2__AqG9bjENVzVOggmHipEfMQwGHoF-eq7BLGdUennsSrOo4RzvsoYxNp2NQfHzLkscToRonkob4KFyW0-XjPfOgRrQ00JCuWaHuvnkbeXURU6rhUyWtClErMjsA-vjP58RvLHXYqbBshVRYS54ZI2uPo9OyGMAfyk9B4J0O_QIxckC2L7NgL4T9QSXh6c07-8rMRdyq42KqQ_v5-FDjPhPliSt5jtRyTZra7yMkLK6pKvLplnGqZ1JjZI3i5gFTuUBVthiININzl3WEKg93Spg"
+"thumb":"https://cdn4.telesco.pe/file/SQ4smQ0q6G7BVuJ9uH3Nzv5P0X8y-tzH5s549_u9HW2fvc37uO-6yOzhkyj3DR0WXGjvIvoB0ch0OTjyZ4o7LeSXMmfc6MraIEdPKiSrzF7NoU-punLWqBiNs9oqqtslnZEEsgv_3oTpJQYy108xxP-rBlFz_WVyhlgAWwjNj3rEj6tKo3oF5fgAiYQiEOLM0i_C_Vmy78YDJcQCajSdMRQ2vk0EZhDXoXWJW6TZMc7QUSRE6x3zLpqN2W4ZNdkOdD-7Uni7TZ2WeeFALDLE3URhPi12ZazrKkxgRx-xs-QZANfw8U5IjSe675ZtbzAzt3hJuA5heY0mR9bS9Ng4pA"
 }
 ],
 "district":null,
@@ -138238,7 +138238,7 @@
 "text":"Фейерверки в новогоднюю ночь устроили пожары, повредили квартиры и травмировали людей в разных регионах России.\n\n— В Москве на Китай-городе мужчина обстрелял людей из огромной петарды. Одному человеку досталось особенно сильно: его стреляющим фейерверком ещё и избили.\n\n— В посёлке Новонукутский Иркутской области из-за пиротехники загорелась квартира. Погиб 45-летний мужчина, ещё троих человек спас",
 "role":"russia",
 "media":"video",
-"thumb":"https://cdn4.telesco.pe/file/bArzw4OBcohrmCGEeOpZGlyzF65z06Jgwzo7M9ShXflV4p6IFPhV9Nwl4byNf_z2__AqG9bjENVzVOggmHipEfMQwGHoF-eq7BLGdUennsSrOo4RzvsoYxNp2NQfHzLkscToRonkob4KFyW0-XjPfOgRrQ00JCuWaHuvnkbeXURU6rhUyWtClErMjsA-vjP58RvLHXYqbBshVRYS54ZI2uPo9OyGMAfyk9B4J0O_QIxckC2L7NgL4T9QSXh6c07-8rMRdyq42KqQ_v5-FDjPhPliSt5jtRyTZra7yMkLK6pKvLplnGqZ1JjZI3i5gFTuUBVthiININzl3WEKg93Spg"
+"thumb":"https://cdn4.telesco.pe/file/SQ4smQ0q6G7BVuJ9uH3Nzv5P0X8y-tzH5s549_u9HW2fvc37uO-6yOzhkyj3DR0WXGjvIvoB0ch0OTjyZ4o7LeSXMmfc6MraIEdPKiSrzF7NoU-punLWqBiNs9oqqtslnZEEsgv_3oTpJQYy108xxP-rBlFz_WVyhlgAWwjNj3rEj6tKo3oF5fgAiYQiEOLM0i_C_Vmy78YDJcQCajSdMRQ2vk0EZhDXoXWJW6TZMc7QUSRE6x3zLpqN2W4ZNdkOdD-7Uni7TZ2WeeFALDLE3URhPi12ZazrKkxgRx-xs-QZANfw8U5IjSe675ZtbzAzt3hJuA5heY0mR9bS9Ng4pA"
 }
 ],
 "district":null,
@@ -142304,6 +142304,45 @@
 ],
 "district":null,
 "loc":null,
+"confirm":{}
+},
+{
+"id":"suspilneodesa/85328/region:Odesa",
+"first_t":"2027-01-02T08:30:19+00:00",
+"last_t":"2027-01-02T08:30:19+00:00",
+"place_key":"region:Odesa",
+"city":null,
+"region":"Odesa",
+"country":"UA",
+"lat":46.8,
+"lon":30.0,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"suspilneodesa",
+"id":85328,
+"t":"2027-01-02T08:30:19+00:00",
+"url":"https://t.me/suspilneodesa/85328",
+"text":"На Одещині в нацпарку «Тузлівські лимани» виявили маслянисту плівку та згустки рослинної олії. Забруднення охопило понад 7 км узбережжя.\n\nЕколог Іван Русєв пов'язує забруднення з наслідками російської агресії, зокрема влучанням у цистерни з рослинною олією, яка потрапила в Чорне море.\n\n👉 Сайт | YouTube | Insta | TikTok | Fb | WhatsApp | Viber",
+"role":"regional",
+"media":"photo",
+"thumb":"https://cdn4.telesco.pe/file/Mrobm68YadcKAHshe3XKYWeXRHtJDM0nQlk1wCH2Eh8qNrF2mFtqB8UJEsURnvRtziR6mvHdcAzQhTLpr8pcJYH3Mqd-edQEo9UXshYIIE0QTznEz_lkOPD_-bWKQblGeSTdWeV_-4D_Zt51VK6_gQMJOKS19IW9mIUFqhpelgh5ejko5eJKITBsCxQO2PMI08OT8IOxOKuI0yhBcgq-IY_wlZSr0AV_ExliiG6i_9pQQSDIofraajDWZxjh_iVxyEv47aJqSsJmhcVGNUEvANwCB0P7NlaeKxq-5wjT2FI7cpgUrzXbwhcw_aN4eyvWwceBwHxTLOJiKRoR44sO1Q.jpg",
+"loc":{
+"precision":"village",
+"name":"Чорна",
+"lat":47.6099,
+"lon":29.3255
+}
+}
+],
+"district":null,
+"loc":{
+"precision":"village",
+"name":"Чорна",
+"lat":47.6099,
+"lon":29.3255
+},
 "confirm":{}
 }
 ]

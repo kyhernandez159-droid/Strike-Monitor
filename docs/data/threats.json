@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T08:25:15Z",
+"updated":"2027-01-02T08:30:21Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10876,62 +10876,6 @@
 ],
 "url":"https://t.me/suspilne_kharkiv/109320",
 "text":"КАБи на Харківщину — Повітряні сили"
-},
-{
-"t":"2026-12-26T08:25:18+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vchasnoua/166766",
-"text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
-},
-{
-"t":"2026-12-26T08:27:09+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/kpszsu/107618",
-"text":"🏍 Реактивні БпЛА з Чорного моря на Миколаївщині в р-ні Березанки"
-},
-{
-"t":"2026-12-26T08:27:37+00:00",
-"region":"Odesa",
-"country":"UA",
-"city":"Odesa",
-"lat":46.482,
-"lon":30.723,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilneodesa/85080",
-"text":"❗️Реактивні БпЛА на Одесу з півночі, повідомили у Повітряних силах"
-},
-{
-"t":"2026-12-26T08:27:44+00:00",
-"region":"Mykolaiv",
-"country":"UA",
-"city":null,
-"lat":47.2,
-"lon":32.0,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/suspilnemykolaiv/81347",
-"text":"Реактивні БпЛА з Чорного моря на Миколаївщині в р-ні Березанки — ПС"
 },
 {
 "t":"2026-12-26T08:32:16+00:00",
@@ -75467,6 +75411,32 @@
 ],
 "url":"https://t.me/suspilnemykolaiv/81615",
 "text":"Реактивний БпЛА з Чорного моря на Миколаївщині в районі Березанки — ПС ЗСУ"
+},
+{
+"t":"2027-01-02T08:28:49+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/253075",
+"text":"🏍 БпЛА в бік Червонодніпровки"
+},
+{
+"t":"2027-01-02T08:29:16+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/odesa_infoo/86366",
+"text":"Ліски пролітає реактивний курсом КІЛІЯ 1рш\n\n🇺🇦Канал | чат | связь"
 }
 ]
 }
