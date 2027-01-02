@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T03:10:17Z",
+"updated":"2027-01-02T03:15:18Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10568,32 +10568,6 @@
 ],
 "url":"https://t.me/kpszsu/107530",
 "text":"💣 КАБи на схід Харківщини."
-},
-{
-"t":"2026-12-26T03:13:10+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[],
-"url":"https://t.me/eyes_everywhere_ua/216624",
-"text":"Реактивний через Біленьке на Лисогірку/Канівське/Розумівку"
-},
-{
-"t":"2026-12-26T03:10:20+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248760",
-"text":"🏍БпЛА на Червонодніпровку з ТОТ"
 },
 {
 "t":"2026-12-26T03:17:53+00:00",
@@ -75520,6 +75494,48 @@
 ],
 "url":"https://t.me/kpszsu/109172",
 "text":"🏍 Реактивний БпЛА на Миколаїв ."
+},
+{
+"t":"2027-01-02T03:12:58+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/eyes_everywhere_ua/221359",
+"text":"БПЛА  в районі Ждановського"
+},
+{
+"t":"2027-01-02T03:13:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/operatyvnohlep/252809",
+"text":"«Ланцет» над Мостами"
+},
+{
+"t":"2027-01-02T03:14:30+00:00",
+"region":"Voronezh",
+"country":"RU",
+"city":"Voronezh",
+"lat":51.672,
+"lon":39.184,
+"avn":null,
+"weapons":[
+"missile"
+],
+"url":"https://t.me/gusev_36/8363",
+"text":"Отбой ракетной опасности в регионе!"
 }
 ]
 }
