@@ -1,55 +1,6 @@
 {
-"updated":"2027-01-02T06:45:20Z",
+"updated":"2027-01-02T06:50:29Z",
 "events":[
-{
-"id":"VA_Kyiv/23155/kyiv",
-"first_t":"2026-12-03T06:47:46+00:00",
-"last_t":"2026-12-03T06:49:50+00:00",
-"place_key":"kyiv",
-"city":"Kyiv",
-"region":"Kyiv city",
-"country":"UA",
-"lat":50.45,
-"lon":30.523,
-"targets":[],
-"weapons":[],
-"reports":[
-{
-"ch":"VA_Kyiv",
-"id":23155,
-"t":"2026-12-03T06:47:46+00:00",
-"url":"https://t.me/VA_Kyiv/23155",
-"text":"За попередньою інформацією, в Оболонському районі внаслідок ворожої атаки пошкоджено будівлю торгівельного центру.",
-"role":"official",
-"media":null,
-"thumb":null
-},
-{
-"ch":"vitaliy_klitschko",
-"id":8323,
-"t":"2026-12-03T06:49:50+00:00",
-"url":"https://t.me/vitaliy_klitschko/8323",
-"text":"В Оболонському районі стався вибух біля одного з торгівельних центрів. Наразі є інформація про задимлення.\nЕкстрені служби прямують на місце.",
-"role":"official",
-"media":null,
-"thumb":null
-}
-],
-"district":null,
-"confirm":{
-"official":[
-"VA_Kyiv",
-"vitaliy_klitschko"
-],
-"sources":2
-},
-"loc":{
-"precision":"district",
-"name":"Оболонський район",
-"lat":50.5306,
-"lon":30.4301
-}
-},
 {
 "id":"vitaliy_klitschko/8324/kyiv",
 "first_t":"2026-12-03T06:56:46+00:00",
