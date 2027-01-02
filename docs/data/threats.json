@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:55:16Z",
+"updated":"2027-01-02T06:58:40Z",
 "threats":[
 {
 "t":"2026-12-04T07:45:51+00:00",
@@ -10836,34 +10836,6 @@
 "text":"💣 КАБи на Донеччину"
 },
 {
-"t":"2026-12-26T06:57:51+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/eyes_everywhere_ua/216778",
-"text":"Невстановлений БпЛА із заходу на Долинське"
-},
-{
-"t":"2026-12-26T06:58:21+00:00",
-"region":"Zaporizhzhia",
-"country":"UA",
-"city":"Zaporizhzhia",
-"lat":47.838,
-"lon":35.139,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/operatyvnohlep/248856",
-"text":"БпЛА «Молнія» в бік Долинського"
-},
-{
 "t":"2026-12-26T06:59:01+00:00",
 "region":"Zaporizhzhia",
 "country":"UA",
@@ -10890,20 +10862,6 @@
 ],
 "url":"https://t.me/kpszsu/107594",
 "text":"🏍 Київ - реактивний БпЛА над містом. (Дарниця)"
-},
-{
-"t":"2026-12-26T06:55:58+00:00",
-"region":"Kyiv city",
-"country":"UA",
-"city":"Kyiv",
-"lat":50.45,
-"lon":30.523,
-"avn":null,
-"weapons":[
-"drone"
-],
-"url":"https://t.me/vchasnoua/166755",
-"text":"⏺Жовтий рівень тривоги! Загроза БпЛА: тривога в Києві та низці областей"
 },
 {
 "t":"2026-12-26T07:02:20+00:00",
@@ -75369,6 +75327,74 @@
 ],
 "url":"https://t.me/suspilnecherkasy/78718",
 "text":"Реактивний БпЛА з Черкащини - на Київщину, повідомили в Повітряних силах."
+},
+{
+"t":"2027-01-02T06:56:33+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[],
+"url":"https://t.me/eyes_everywhere_ua/221668",
+"text":"Виліз ще один реактивний Мокрянка"
+},
+{
+"t":"2027-01-02T06:55:05+00:00",
+"region":"Zaporizhzhia",
+"country":"UA",
+"city":"Zaporizhzhia",
+"lat":47.838,
+"lon":35.139,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109233",
+"text":"🏍 Запоріжжя: реактивні БпЛА курсом на місто з півночі"
+},
+{
+"t":"2027-01-02T06:55:58+00:00",
+"region":"Kyiv",
+"country":"UA",
+"city":null,
+"lat":50.25,
+"lon":30.5,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109234",
+"text":"🏍 Київщина: Реактивний БпЛА курсом на Іванків з півдня"
+},
+{
+"t":"2027-01-02T06:56:35+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":null,
+"lat":46.8,
+"lon":30.0,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/kpszsu/109235",
+"text":"🏍 Одещина: Реактивні БпЛА курсом на Подільськ."
+},
+{
+"t":"2027-01-02T06:58:37+00:00",
+"region":"Odesa",
+"country":"UA",
+"city":"Odesa",
+"lat":46.482,
+"lon":30.723,
+"avn":null,
+"weapons":[
+"drone"
+],
+"url":"https://t.me/odesa_infoo/86325",
+"text":"ДЛЯ НОВЕНЬКИХ ✅\nРШ(РЕАКТИВНИЙ ШАХЕД)"
 }
 ]
 }
