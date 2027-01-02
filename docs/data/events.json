@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T01:45:17Z",
+"updated":"2027-01-02T01:50:17Z",
 "events":[
 {
 "id":"ihor_terekhov/5162/kharkiv",
@@ -141171,6 +141171,35 @@
 "url":"https://t.me/suspilnemykolaiv/81608",
 "text":"У Миколаєві було чутно звук вибуху, повідомляють кореспонденти Суспільного.",
 "role":"regional",
+"media":null,
+"thumb":null,
+"heard":true
+}
+],
+"district":null,
+"loc":null,
+"confirm":{}
+},
+{
+"id":"eyes_everywhere_ua/221326/zaporizhzhia",
+"first_t":"2027-01-02T01:45:59+00:00",
+"last_t":"2027-01-02T01:45:59+00:00",
+"place_key":"zaporizhzhia",
+"city":"Zaporizhzhia",
+"region":"Zaporizhzhia",
+"country":"UA",
+"lat":47.838,
+"lon":35.139,
+"targets":[],
+"weapons":[],
+"reports":[
+{
+"ch":"eyes_everywhere_ua",
+"id":221326,
+"t":"2027-01-02T01:45:59+00:00",
+"url":"https://t.me/eyes_everywhere_ua/221326",
+"text":"Вільнянськ вибух від реактиву",
+"role":"local",
 "media":null,
 "thumb":null,
 "heard":true
